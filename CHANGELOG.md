@@ -4,9 +4,9 @@
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2) · [Offline preview](workshop/r2/preview.html) · [Release record](workshop/uncapped_unusual_locations.json)
 
-- Adds 27 Unusual Locations to Immortal Empires, bringing the total to 47. Each has its own building icon and a painting in the gallery.
+- Adds 27 Unusual Locations to Immortal Empires, bringing the total to 47. Each has its own building icon and discovery painting.
 - Existing locations, choices and progress carry over from r1. New searches can only count campaign events the mod has recorded. Keep a separate save before updating.
-- The launcher emblem opens the gallery. The paintings follow in catalogue order, with the outcomes left for you to discover in the campaign.
+- Marienburg appears on the Workshop cover. The launcher emblem opens the gallery, followed by the full in-game building tooltips in catalogue order.
 
 ## r1 · Under New Management · 26 December 2026
 

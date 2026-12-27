@@ -12,7 +12,7 @@ You can own half the Old World and still have nowhere some of them would care to
 
 Some will see out the campaign quite happily if you leave them alone. Others will eventually want a word. It’s worth having a look at what they’re offering before you pay to get rid of them.
 
-There’s a painting for each of them in the gallery. I’ll leave you to find out what they’re up to.
+The gallery shows the full building tooltip for each of the 47 locations. If you’d rather find out what they do when they turn up in your campaign, stop at the telescope.
 
 [h2]Making room[/h2]
 

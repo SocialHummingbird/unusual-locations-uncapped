@@ -1,11 +1,15 @@
-"""Build a portable Workshop preview with the local paintings and no event spoilers."""
+"""Build a portable Workshop preview from the in-game building tooltips."""
 from html import escape
 from pathlib import Path
 from zipfile import ZipFile, ZipInfo
 import re
 import shutil
+import sys
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent / 'preview'))
+from locations import LOCATIONS
+
 OUT = HERE / 'r2'
 ICON = 'uncapped_unusual_locations.png'
 OFFLINE = 'uncapped_unusual_locations_offline_description.txt'
@@ -24,13 +28,12 @@ def description():
 
 def build():
     OUT.mkdir(exist_ok=True)
-    shutil.copyfile(HERE / 'r1/cover.png', OUT / 'cover.png')
     shutil.copyfile(HERE / ICON, OUT / ICON)
-    gallery = [ICON, *(p.relative_to(OUT).as_posix() for p in sorted((OUT / 'gallery').glob('*.jpg')))]
-    assert gallery[1:] == [f'gallery/ulu-r{1 if i <= 20 else 2}-{i:02d}.jpg' for i in range(1, 48)]
+    gallery = [ICON, *(f'gallery/ulu-tooltip-{site.id % 100:02d}.png' for site in LOCATIONS)]
+    assert sorted((OUT / 'gallery').iterdir()) == [OUT / p for p in gallery[1:]]
     thumbs = []
     for i, path in enumerate(gallery):
-        text = 'Launcher emblem' if i == 0 else f'Location painting {i}'
+        text = 'Launcher emblem' if i == 0 else escape(f'{LOCATIONS[i-1].name} building tooltip')
         thumbs.append(f'<a href="{path}" aria-current="{str(i == 0).lower()}" aria-label="View image {i+1} of {len(gallery)}">'
                       f'<img src="{path}" alt="{text}"></a>')
     page = (HERE / 'preview.template.html').read_text()

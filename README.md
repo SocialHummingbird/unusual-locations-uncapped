@@ -14,7 +14,7 @@ You can still only have one at a time. Each type keeps its usual campaign limit,
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [Download r2](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2) · [Offline gallery](<dist-preview/Unusual Locations Uncapped Workshop preview.zip>) · [Changelog](CHANGELOG.md) · [Release record](workshop/uncapped_unusual_locations.json)
 
-There are **47 new Unusual Locations** to discover in Immortal Empires. Both the original locations and the new arrivals get more chances to turn up. There’s a painting of each newcomer in the gallery. The [campaign guide](preview/README.md) gives away their effects and the choices you’ll face.
+There are **47 new Unusual Locations** to discover in Immortal Empires. Both the original locations and the new arrivals get more chances to turn up. The gallery shows all 47 building tooltips. The [campaign guide](preview/README.md) also gives away the choices you’ll face and how they turn out.
 
 Keep a separate save and leave the mod enabled for that campaign. Your existing locations, choices and progress carry over from r1. If a new location needs a particular event to happen, the mod can only count what it’s recorded.
 

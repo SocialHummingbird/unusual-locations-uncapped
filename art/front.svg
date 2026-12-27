@@ -9,8 +9,8 @@
       <stop offset="1" stop-color="#0b1423" stop-opacity=".99"/>
     </linearGradient>
   </defs>
-  <svg id="campaign" width="640" height="640" viewBox="632 0 727 727" overflow="hidden">
-    <image width="1920" height="1080" xlink:href="@CAMPAIGN@"/>
+  <svg id="campaign" width="640" height="640" viewBox="@CROP@" overflow="hidden">
+    <image width="@WIDTH@" height="@HEIGHT@" xlink:href="@CAMPAIGN@"/>
   </svg>
   <rect width="640" height="640" fill="url(#fade)"/>
   <g font-family="Georgia, Liberation Serif" font-weight="700" fill="#f4e8d2">
