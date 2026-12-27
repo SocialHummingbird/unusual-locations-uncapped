@@ -9,10 +9,20 @@ do
     local function value(key, s, r)
         local n, phase = s.count, s.phase
         local deciding = s.pending or s.request
-        if key == "event" then
+        if key:sub(1,9) == "decision_" then
             if deciding then return "A decision awaits you" end
+            if key == "decision_muster" then
+                local left = s.started + 5 - cm:turn_number()
+                if left < 1 then return "The quartermaster is due to call" end
+                local when = left == 1 and "next turn" or "in " .. left .. " turns"
+                return "A dilemma follows " .. when .. ", or sooner if you successfully defend this settlement"
+            elseif key == "decision_workshop" then
+                local idle = math.min(idle_limit, cm:turn_number() - (s.work or s.started))
+                return "Idle turns " .. idle .. "/" .. idle_limit .. ". A dilemma follows at " .. idle_limit ..
+                    ". Finish recruiting artillery in this province to reset the count."
+            end
         elseif key == "flasks" then return "Blood flasks filled " .. n .. "/3"
-        elseif key == "scrap" then return "Scraplauncher construction " .. n .. "% per turn"
+        elseif key == "scrap" then return n .. "% chance each turn to finish the Scraplauncher"
         elseif key == "wagons" then return "Wagons filled " .. n .. "/3"
         elseif key == "road" or key == "lit" then
             if cm:turn_number() < (s.dark_until or 0) then
@@ -23,13 +33,15 @@ do
             if s.decided then return false end
             if deciding then return "An enemy is on the road. A decision awaits you." end
         elseif key == "rising" then
-            if s.spent then return false end
+            if s.spent or s.request == "investigate" then return false end
             if deciding then return "The Red Crown awaits your decision" end
-            return "2% chance of an uprising each turn"
+        elseif key == "investigate" then
+            if s.request == "rise" then return false end
+            if deciding then return "Your investigator awaits a decision" end
         elseif key == "challenge" then
             if s.host then return "Defeat the Blood Dragon’s army to win the duel", "red" end
             if deciding then return "The knight awaits your answer" end
-            if s.started < cm:turn_number() then return "Bring one of your Lords here to answer the challenge" end
+            if s.started < cm:turn_number() then return "A dilemma awaits the first of your Lords to answer the challenge here" end
         elseif key == "hunt" then
             if s.must_spawn or s.deployed then return "Hunt down the Beastlord’s army", "red" end
         elseif key == "slayers" then
@@ -38,7 +50,9 @@ do
             end
             return false
         elseif key == "reserve" then
-            if s.reserve and s.reserve >= cm:turn_number() then return "Select a Lord here to collect the waiting Gyrocopters" end
+            if s.reserve and s.reserve >= cm:turn_number() then
+                return "Select a Lord here by turn " .. s.reserve .. " to collect the Gyrocopters"
+            end
             return false
         elseif key == "risk" then
             local odds = third.escape_risk(r)
@@ -47,6 +61,9 @@ do
         elseif key == "joints" then
             local paused = phase == "regulars" and third.vacancies(s) <= 0
             return "Joints roasted " .. n .. "/3" .. (paused and "   Cooking paused at capacity" or "")
+        elseif key == "dinner" and phase == "regulars" then
+            if third.vacancies(s) <= 0 then return "Make room for another unit of Maneaters to resume cooking" end
+            return "Start a turn here with a wounded army. Every third joint brings another unit of Maneaters for hire."
         elseif key == "stock" then
             return "Maneaters waiting " .. (s.stock or 0) .. "/2. Select a Lord here to hire them."
         elseif key == "paid" then return "Gold collected " .. n .. "/2,000"
@@ -77,7 +94,7 @@ do
         elseif key == "receipts" then return "+" .. 13 * math.floor(corruption(r, "skaven")) .. " gold per turn"
         elseif key == "prophecy" then
             if s.deployed or s.must_spawn then return "Defeat the invading army to save the settlement!", "red" end
-            if deciding then return "The hour of doom has come" end
+            if deciding then return "The prophet awaits your decision" end
         elseif key == "eggs" then return "Eggs hatched " .. n .. "/3"
         elseif key == "mammoth" then
             if r:owning_faction():subculture() ~= "wh_dlc08_sc_nor_norsca" then return false end
@@ -85,17 +102,23 @@ do
         elseif key == "divers" then
             local uses = r:owning_faction():subculture() == third.grn and 3 or 2
             return "Doom Diver Strikes ×" .. uses .. " per battle for your armies in this province"
-        elseif key == "guard" then return "Grave Guard mustered " .. n .. "/4   One regiment per turn"
+        elseif key == "guard" then
+            return "Grave Guard mustered " .. n .. "/4" .. (n < 4 and "   One regiment per turn" or "")
+        elseif key == "roll_call" then
+            local counts = r:owning_faction():subculture() == "wh_main_sc_vmp_vampire_counts"
+            local when = n < 4 and "the turn after the fourth regiment arrives" or "at the start of your next turn"
+            if counts then return "An event follows " .. when end
+            return "A hostile army will rise " .. when .. "!", "red"
         elseif key == "places" then return "Places filled " .. n .. "/12   +1 per turn, +1 for farms, +1 for armies"
         elseif key == "feast" then
-            if phase == "maw" then return "One-off milestones at 3 and 6 places. Feast every 12." end
-            if not s.horn then return "One-off milestone at 6 places. Feast every 12." end
+            if phase == "maw" then return "One-off events at 3 and 6 places. A feast every 12." end
+            if not s.horn then return "One-off event at 6 places. A feast every 12." end
             if s.fed then return "The Maw once per battle. Every 12 places heals your armies here by 10%.", "green" end
             return "Every 12 places heals your armies in the province by 10%"
         elseif key == "trade" then return "+" .. fourth.trade_share(r:owning_faction()) .. " gold per turn (10% of factionwide trade)"
         elseif key == "convoy" then
-            if s.found and s.lord then return "The last convoy awaits your decision" end
-            if s.found or fourth.no_slavers() then return "End a turn here with one of your Lords to find the last convoy" end
+            if deciding then return "The last convoy awaits your decision" end
+            if s.found or fourth.no_slavers() then return "End a turn here with one of your Lords. A dilemma about the convoy follows next turn." end
         elseif key == "chivalry" then
             if r:owning_faction():subculture() == "wh_main_sc_brt_bretonnia" then return "Chivalry +2 per turn" end
             return false
@@ -115,8 +138,7 @@ do
         elseif key == "favours" then return "Enemy field armies destroyed " .. n .. "/3"
         elseif key == "voice" then
             if deciding then return "The shrine awaits your answer" end
-            if n >= 3 then return "End a turn here with the Lord who will answer the shrine" end
-            return "Each enemy field army you destroy anywhere earns a Favour"
+            if n >= 3 then return "End a turn here with one of your Lords to trigger the dilemma next turn" end
         end
     end
 
@@ -156,11 +178,14 @@ do
     -- WH3 caches the grey/active state of contextual entries across hovers.
     -- Re-read the condition without asking the campaign to rebuild the slot.
     local function enabled(key, s, r)
-        if key == "event" then
-            if s.kind == "loaf" then return r:public_order() >= 25 end
-            if s.kind == "caps" then return r:development_points() >= 4 end
-            if s.kind == "cauldron" then return corruption(r, "nurgle") >= 50 end
-        elseif s.kind == "loaf" then
+        -- Once triggered, a decision or defence survives changes to the original condition.
+        if key and (s.pending or s.request) and (key:sub(1,9) == "decision_" or key == "prophecy") then
+            return true
+        end
+        if key == "decision_loaf" then return r:public_order() >= 25
+        elseif key == "decision_caps" then return r:development_points() >= 4
+        elseif key == "decision_cauldron" then return corruption(r, "nurgle") >= 50
+        elseif s.kind == "loaf" and not key then
             -- The only other conditional row is the native extra Control.
             return r:public_order() < -50
         elseif key == "winds" then return corruption(r, "tzeentch") >= 50
@@ -170,6 +195,7 @@ do
         elseif key == "riot" then return third.escape_risk(r) == 25
         elseif key == "faith" then return r:public_order() < 0
         elseif key == "prophecy" then
+            if s.deployed or s.must_spawn then return true end
             return r:public_order() >= 100 and cm:get_total_corruption_value_in_region(r) == 0
         end
     end

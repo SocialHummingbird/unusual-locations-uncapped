@@ -1,0 +1,80 @@
+Selected observations from the in-game test scripts
+The campaign was staged. See the accompanying notes for how each check was run.
+
+Turn two after the timed checks
+-------------------------------
+2 true
+muster ulu_muster muster -3
+workshop ulu_workshop workshop -3
+
+After paying to keep both
+-------------------------
+muster company nil
+workshop guild nil
+
+Muster with staged battle inputs
+--------------------------------
+staged battle won false garrison true turns elapsed 0 decision nil
+staged battle won true garrison false turns elapsed 0 decision nil
+staged battle won true garrison true turns elapsed 0 decision ulu_muster
+
+Workshop with artillery completing on the fifth day
+---------------------------------------------------
+Workshop after deferred check on day five 1 nil nil
+
+Akshina with repeated checks on an eligible Lord
+------------------------------------------------
+Lord wh3_dlc29_nag_nagash in garrison false in province true trained false
+Assassin Training granted by game on staged check 10 in settlement false trait level 1
+Lord wh3_dlc29_nag_nagash in garrison true in province true trained false
+Assassin Training granted by game on staged check 1 in settlement true trait level 1
+
+Carroburg Kitchen cycles with a wounded army
+--------------------------------------------
+cooking-2 cycle 1 kitchen 1 nil initial
+cycle 2 kitchen 2 nil initial
+cooking-3 cycle 1 regulars 0 nil 2
+cooking-6 cycle 1 regulars 1 nil 2
+cycle 2 regulars 2 nil 2
+cycle 3 regulars 0 1 1
+cooking-full cycle 1 regulars 1 1 1
+cycle 2 regulars 2 1 1
+cycle 3 regulars 0 2 0
+cycle 4 regulars 0 2 0
+cooking-back cycle 1 regulars 1 1 1
+
+Field turn checks and scripted army
+-----------------------------------
+turn check 1 field1 1
+turn check 2 field2 2
+turn check 3 field3 3
+turn check 4 field4 4
+before field4 4
+closed true host wh_main_vmp_vampire_counts_qb1 at war true
+15 wh_main_vmp_master_necromancer
+
+Warshrine after the third Favour
+--------------------------------
+Lord matches true voice
+
+Mushrooms and Cauldron conditions
+---------------------------------
+caps-3 condition inactive The growers will present a dilemma
+caps-4 condition active The growers will present a dilemma
+caps-5 condition active The growers will present a dilemma
+fever-49 condition inactive A dilemma will decide the fate of the brew
+Nurgle 50 ulu_ladle
+Nurgle 51 ulu_ladle
+chosen at 51 strain
+
+Moulder at the corruption limit
+-------------------------------
+pits-99 condition inactive At least 2% attrition each turn for all armies outside settlements in this province, even if immune
+pits-100 condition active At least 2% attrition each turn for all armies outside settlements in this province, even if immune
+
+Prophet with changed province conditions
+----------------------------------------
+prophet prophet 1 60 25
+condition inactive A dilemma follows at the start of your turn
+condition active The prophet awaits your decision
+condition active Defeat the invading army to save the settlement!

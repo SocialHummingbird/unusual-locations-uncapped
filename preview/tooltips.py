@@ -3,9 +3,8 @@
 from collections import Counter
 from dataclasses import dataclass
 
-from locations import ALIGNMENT, ATTRITION
+from locations import ALIGNMENT, ATTRITION, TRAINING, WORKSHOP_IDLE
 
-EVENT = "wh3_main_minor_cults_chance_of_event_dummy"
 EXPENSIVE = "wh3_main_foreign_removal_extremely_costly_dummy"
 SCOPE = "region_to_region_own"
 
@@ -21,8 +20,9 @@ class Notice:
     live: bool = False
 
 
-def event(condition=""):
-    return Notice(EVENT, condition=condition)
+def decision(key, text, condition="", detail=""):
+    """One pending decision replaces its trigger, including on a saved site."""
+    return live("decision_" + key, text, "diplomacy", detail, condition=condition)
 
 
 def live(key, fallback, icon="growth", detail="", colour="yellow", condition=""):
@@ -158,14 +158,11 @@ STORIES = {
 
 # Discovery text stays separate from the short, italic building description.
 DISCOVERY = {
-    "muster": "Three Grave Guard defend the settlement. The quartermaster expects a visit.",
-    "workshop": "New artillery in this province gains 4 ranks and 5% range. Artillery defending this settlement gains 100% ammunition. The engineers expect regular orders.",
-    "akshina": "The hunters expose enemy ambushes here and in neighbouring regions. Kislev can see your armies here. Your Lords in the province may learn Assassin Training. A sack or a successful enemy Hero action closes the house.",
-    "coach": "A Black Coach guards the settlement. Each battle in the region fills a blood flask. There’s room for three.",
+    "coach": "A Black Coach guards the settlement. Each battle in the region fills a blood flask. The third brings a decision.",
     "dragon": "Your armies starting here lose 50% movement. One of your Lords can answer the challenge here from your next turn.",
-    "cairn": "Three Slayers stand guard. Your next victory in the province may put them on the trail.",
-    "nest": "Each victory in this or an adjacent province hatches an egg. The hatchlings eat through the local herds.",
-    "field": "Another regiment of Grave Guard joins the garrison each turn, up to four. Somebody is calling the roll.",
+    "cairn": "Three Slayers stand guard. Your next victory in the province starts a hunt. Expect a hostile army.",
+    "nest": "Each of your victories in this or an adjacent province hatches an egg. The third hatch brings a decision.",
+    "field": "Another regiment of Grave Guard joins the garrison each turn, up to four. On the following turn, whoever called the roll will have an answer.",
 }
 
 
@@ -186,10 +183,9 @@ NOTICES = {
     ],
     "exchange": [
         benefit("salvage", "Post-battle loot +50% for your armies in this province", "treasury"),
-        live("wagons", "Wagons filled in region effects", "treasury",
-             "Your victories in this province fill one wagon each. The last ruin being resettled brings the reckoning forward. Empty wagons leave without payment."),
-        hint("wagon_trigger", "Win battles here to fill three wagons before the last ruin is resettled"),
-        event(),
+        live("wagons", "Wagons filled in region effects", "treasury"),
+        decision("exchange", "Each of your victories in this province fills a wagon. Three full wagons trigger a dilemma. Resettling the last ruin brings it forward.",
+                 detail="If the last ruin in the province is resettled before you fill a single wagon, the traders leave without payment or a decision."),
     ],
     "observatory": [
         danger("alignment", f"{ALIGNMENT}% chance each turn of +100 Tzeentch corruption for one turn",
@@ -199,22 +195,22 @@ NOTICES = {
     ],
     "lanterns": [
         live("road", "Movement range +30% for your armies starting here", "campaign_movement", colour="green"),
-        live("attack", "An enemy army entering this region may trigger an event", "diplomacy"),
+        live("attack", "An enemy army triggers a dilemma on arrival or if already here at the start of your turn", "diplomacy"),
         danger("dark", "The lamplighters leave after two consecutive turns below 0 Control", "public_order"),
         live("lit", "Ambush defence +50% for your armies starting here", "icon_effects_ambush",
              colour="green", condition="PublicOrderGreaterThan50"),
     ],
-    "muster": [event()],
+    "muster": [decision("muster", "A dilemma follows after 5 turns, or sooner if you successfully defend this settlement")],
     "stromfels": [
-        hint("blessing", "One of your Lords in this province gains Seafarer and Master & Commander at full rank",
+        hint("blessing", "At turn start, one of your Lords in this province is chosen at random to gain Seafarer and Master & Commander at full rank",
              "The shrine chooses at random among Lords with armies who lack either blessing. It waits if every Lord already has both at full rank."),
         hint("departure", "The shrine closes once the blessing is bestowed"),
     ],
     "crown": [
         benefit("crown_ambush", "Ambush success +10% for all armies in this province, including enemies", "icon_effects_ambush"),
         benefit("crown_stealth", "Stealth +1 for all armies in this province, including enemies", "cult"),
-        live("rising", "An active camp has a 2% chance to rise each turn", "cult"),
-        hint("investigate", "End a turn here with a Hero outside an army to investigate"),
+        live("rising", "2% chance each turn of an uprising. A dilemma lets you decide how to respond.", "cult"),
+        live("investigate", "End a turn here with a Hero outside an army to investigate. A dilemma follows next turn.", "diplomacy"),
         Notice(EXPENSIVE),
     ],
     "pits": [
@@ -223,7 +219,7 @@ NOTICES = {
         danger("rampage", "At least 2% attrition each turn for all armies outside settlements in this province, even if immune",
                condition="SkavenCorruption100"),
     ],
-    "caps": [event("ulu_surplus_four")],
+    "caps": [decision("caps", "The growers will present a dilemma", "ulu_surplus_four")],
     "growers": [
         benefit("taste", "New spellcasters in this province gain A Taste for Mad Caps permanently", "experience"),
     ],
@@ -239,12 +235,12 @@ NOTICES = {
                 "Local battle casualties cannot supply the graves. The Vampire Counts and Vampire Coast cannot use the Raise Dead button here."),
     ],
     "crypt": [benefit("bodies", "Corpses +100 per turn in this province", "corruption_vampiric")],
-    "workshop": [event()],
+    "workshop": [decision("workshop", f"A dilemma follows after {WORKSHOP_IDLE} turns without completing an artillery order in this province. A completed order resets the count.")],
     "akshina": [
         benefit("expose", "Enemy ambushes exposed here and in adjacent regions at turn start", "icon_effects_ambush"),
         danger("kislev", "Kislevite factions can see your armies here", "cult"),
-        hint("training", "Chance for your Lords in this province to gain Assassin Training",
-             "A Lord in a settlement is more likely to learn the hunters’ ways."),
+        hint("training", f"Each of your Lords in this province has a {TRAINING[0]}% chance per turn of gaining Assassin Training, rising to {TRAINING[1]}% in a settlement",
+             "Each Lord with an army who lacks the trait gets a separate roll at the start of your turn."),
         danger("raided", "A sack or a successful enemy Hero action here closes the safe house", "cult"),
     ],
     "manann": [
@@ -255,7 +251,7 @@ NOTICES = {
     ],
     "dragon": [
         danger("tithe", "Movement range −50% for your armies starting here", "campaign_movement"),
-        live("challenge", "One of your Lords can answer the challenge here from next turn", "diplomacy"),
+        live("challenge", "From next turn, a dilemma awaits the first of your Lords here", "diplomacy"),
     ],
     "keep": [
         benefit("duellists", "Melee attack and melee defence +10% permanently for units recruited in this province", "melee"),
@@ -264,20 +260,21 @@ NOTICES = {
         benefit("dance", "Ambush defence +40% for your armies in this region", "icon_effects_ambush"),
         hint("last_dance", "The troupe leaves after the first defence of this settlement"),
     ],
-    "cask": [hint("cask", "An event may trigger when one of your Lords ends a turn here")],
+    "cask": [decision("cask", "End a turn here with one of your Lords to trigger a dilemma next turn")],
     "rest": [benefit("rangers", "Select a Lord here to hire up to two rank 5 Bugman’s Rangers", "army",
                      "Recruitment costs 800 gold per unit. Normal upkeep applies.")],
-    "cairn": [live("hunt", "An event follows your next victory in this province", "diplomacy")],
+    "cairn": [live("hunt", "Your next victory in this province starts a hunt. A hostile army will appear.", "army", colour="red")],
     "gyro": [
         benefit("bombs", "Gyrocopter Bombs ×2 when defending this settlement", "general_ability"),
-        hint("pilot", "Complete construction or repairs here, or end a turn here with artillery"),
+        hint("pilot", "Complete construction or repairs here, or end a turn here with artillery, to get the pilot airborne"),
     ],
     "airfield": [
         benefit("airfield", "Gyrocopter Bombs ×2 per battle for your armies in this province", "general_ability"),
-        live("reserve", "Check the landing ground for waiting Gyrocopters", "army"),
+        live("reserve", "Select a Lord here to collect the Gyrocopters before they leave", "army"),
     ],
     "zoo": [
-        live("risk", "Current escape risk in region effects", "attrition"),
+        live("risk", "The escape risk depends on Control", "attrition"),
+        danger("escape", "Escaped beasts form a hostile army"),
         danger("low", "10% chance of escape per turn", condition="ulu_uneasy"),
         danger("riot", "25% chance of escape per turn", condition="PublicOrderLessThan-50"),
     ],
@@ -291,14 +288,15 @@ NOTICES = {
     "regulars": [live("stock", "Select a Lord here to hire waiting Maneaters", "army", "Once two units are waiting or in service, cooking stops until there is room.")],
     "arrears": [
         danger("deduction", "The collectors take 40% of this region’s building income per turn", "treasury"),
-        live("paid", "Gold collected in region effects", "treasury", "If the last Dwarf faction you know dies out, the collectors leave and return your money."),
-        event(),
+        live("paid", "Gold collected in region effects", "treasury"),
+        decision("arrears", "A dilemma follows when the collectors have taken 2,000 gold"),
+        hint("refund", "If the last Dwarf faction you know dies out, the collectors leave and return your gold"),
     ],
     "bridge": [benefit("bridge", "Movement range +30% for your armies starting here", "campaign_movement")],
     "plaque": [
         live("learned", "Technologies completed in region effects", "experience"),
         live("relations", "Relations with Lizardmen −10 per completed technology", "diplomacy"),
-        event(),
+        decision("plaque", "The third technology you research triggers a dilemma"),
     ],
     "guardians": [
         hint("walls", "The statues defend intact walls against assault, but cannot sally out"),
@@ -309,46 +307,46 @@ NOTICES = {
     "brood": [
         live("broods", "Broods ready in region effects", "growth", "One brood hatches every two turns, up to three. Using a brood makes room for another."),
         live("appetite", "Growth −20 per brood in this province", "growth"),
-        live("release", "Release once per siege for 8% damage to besiegers per brood", "attrition"),
+        live("release", "Once per siege, all broods attack the besiegers for 8% damage each", "attrition"),
         live("squig_hire", "Broods feed the infestation", "army"),
     ],
     "prophet": [
         benefit("faith", "The garrison is Unbreakable", "defence", condition="PublicOrderLessThan0"),
         hint("fervour", "Six Flagellants at −25 Control or below, eight at −50 or below",
              "These totals replace the previous garrison. Every successful settlement defence restores 25 Control."),
-        live("prophecy", "An event will trigger", "diplomacy", condition="ulu_prophecy"),
+        live("prophecy", "A dilemma follows at the start of your turn", "diplomacy", condition="ulu_prophecy"),
     ],
     "nest": [
         live("eggs", "Eggs hatched in region effects", "growth", "Each of the first two hatchlings adds a Feral Wyvern to the garrison and 3 Exotic Animals. Each costs 15 growth and 3 Control."),
-        hint("hatching", "A victory in this or an adjacent province hatches an egg. An event follows the third."),
+        decision("nest", "Each of your victories in this or an adjacent province hatches an egg. The third hatch triggers a dilemma."),
     ],
     "eyrie": [benefit("eyrie", "Flying units recruited in this province gain +20% speed and +25 charge bonus permanently", "army")],
     "roosted": [benefit("wyvern", "Recruit the Crag-Eater as a Regiment of Renown", "unit_capacity")],
-    "tank": [hint("horses", "End a turn here with two or more cavalry or chariot units in one army")],
+    "tank": [decision("tank", "End a turn here with two or more cavalry or chariot units in one army to trigger a dilemma next turn")],
     "blockhouse": [benefit("ammo", "Ammunition +50% when defending this settlement", "artillery")],
     "ice": [hint("thaw", "A battle here involving artillery on either side breaks the ice")],
     "thaw": [live("mammoth", "Norscan chieftains can hire another Regiment of Renown", "unit_capacity"), benefit("tusk", "Units recruited in this province gain Immunity to Psychology", "defence")],
-    "range": [hint("artillery", "End a turn with artillery garrisoned in this settlement")],
+    "range": [decision("range", "End a turn with artillery garrisoned in this settlement to trigger a dilemma next turn")],
     "waaagh": [
         benefit("gun_range", "Range +5% and ammunition +10% for artillery recruited in this province", "artillery"),
         benefit("gun_damage", "Missile damage +10% and splash damage +30% for the same artillery", "artillery"),
         danger("gun_accuracy", "Accuracy −30% for that artillery. All five changes are permanent.", "artillery"),
     ],
-    "saint": [hint("visitor", "An event may trigger when a non-player Empire, Bretonnian or Kislevite army enters this region")],
-    "field": [live("guard", "Grave Guard mustered in region effects", "army",
-                   "One regiment joins the garrison each turn until four have answered."), event()],
+    "saint": [decision("saint", "A visit from a non-player Empire, Bretonnian or Kislevite army triggers a dilemma while a religious building stands here")],
+    "field": [live("guard", "One regiment of Grave Guard joins the garrison each turn, up to four", "army"),
+              live("roll_call", "After the fourth regiment arrives, an event follows at the start of your next turn", "diplomacy")],
     "market": [
         live("trade", "Your share of trade in region effects", "treasury",
              "At the start of your turn you receive 10% of factionwide trade value, including exported goods, rounded to the nearest gold piece.", "green"),
-        live("convoy", "Defeat a Dark Elf or Chaos Dwarf army anywhere", "diplomacy",
+        live("convoy", "Defeat a Dark Elf or Chaos Dwarf army anywhere to trigger a dilemma", "diplomacy",
              "If both are extinct, end a turn here with one of your Lords."),
     ],
-    "pilgrims": [hint("vigil", "Defend this settlement successfully or end a later turn here with Grail Knights")],
+    "pilgrims": [hint("vigil", "The pilgrims will consecrate this site if you successfully defend the settlement or Grail Knights end a later turn here")],
     "chapel": [
         benefit("blades", "Cavalry recruited in this province gain Magical Attacks and +20 charge bonus permanently", "melee"),
         live("chivalry", "Bretonnia gains 2 Chivalry per turn", "diplomacy", colour="green"),
     ],
-    "cauldron": [event("NurgleCorruption50")],
+    "cauldron": [decision("cauldron", "A dilemma will decide the fate of the brew", "NurgleCorruption50")],
     "strain": [benefit("sickness", "Disease attrition 10% for enemy armies in this province", "plague")],
     "hospital": [benefit("hospital", "Your armies and settlements in this province are protected from hostile plagues", "plague",
                         "Harmful symptoms are suppressed. The infection and its notification may remain.")],
@@ -359,7 +357,7 @@ NOTICES = {
         live("prize", "The first champion earns an extra recruitment place", "unit_capacity"),
     ],
     "residence": [
-        hint("inquiry", "End a turn here with a Hero outside an army to investigate and gain 4,000 experience"),
+        decision("residence", "End a turn here with a Hero outside an army to trigger a dilemma next turn. The investigator gains 4,000 experience once."),
     ],
     "chapter": [benefit("questioning", "Each turn the nearest lone enemy Hero in this province is wounded for five turns", "cult")],
     "burrow": [
@@ -370,9 +368,8 @@ NOTICES = {
         danger("breach", "The tunnels erupt and a hostile army emerges!", condition="SkavenCorruption100"),
     ],
     "refugees": [
-        hint("relief", "Upgrade the settlement, reach its maximum tier or resettle a neighbouring ruin",
-             "Only neighbouring ruins recorded when the refugees arrived count. A settlement already at its maximum tier decides immediately."),
-        event(),
+        decision("refugees", "A dilemma follows a settlement upgrade or resettlement of a neighbouring ruin. At maximum tier it triggers immediately.",
+                 detail="Only neighbouring ruins recorded when the refugees arrived count. Any faction can resettle them."),
     ],
     "charter_brt": [benefit("horse_pay", "Cavalry upkeep −30% in this province", "treasury")],
     "charter_ksl": [
@@ -387,10 +384,11 @@ NOTICES = {
     "charter_lzd": [benefit("terrain", "Your armies in this province ignore mountain and swamp attrition", "defence")],
     "warshrine": [
         live("favours", "Enemy armies destroyed in region effects", "chaos_gifts"),
-        live("voice", "Destroy three enemy field armies anywhere, then end a Lord’s turn here", "diplomacy"),
+        live("voice", "Destroy three enemy field armies anywhere, then end a turn here with one of your Lords to trigger a dilemma", "diplomacy",
+             "Each field army destroyed earns one Favour. Retreating armies and garrisons do not count."),
     ],
-    "loaf": [event("PublicOrderGreaterThan25")],
-    "free": [event()],
+    "loaf": [decision("loaf", "The bakers will present a dilemma at the start of your turn", "PublicOrderGreaterThan25")],
+    "free": [hint("follow_up", "A further event follows 10–20 turns after you accept the offer")],
     "scrap": [
         live("scrap", "Scraplauncher chance in region effects", "construction",
              "Each battle fought in this province after the Gnoblars arrive adds one percentage point, up to 100%."),
@@ -399,8 +397,7 @@ NOTICES = {
     "coach": [
         live("flasks", "Blood flasks filled in region effects", "corruption_vampiric",
              "Every battle in this region fills one flask, whoever fights or wins."),
-        hint("blood", "Each battle in this region fills one flask"),
-        event(),
+        decision("coach", "Each battle in this region fills one flask. The third triggers a dilemma."),
     ],
     "bell": [
         live("tolls", "Tolls and corruption in region effects", "corruption_skaven",
@@ -431,7 +428,7 @@ def shared_notices(key):
     if key in ("kitchen", "regulars"):
         return [benefit("meals", "Casualty replenishment rate +20% for your armies here", "army"),
                 live("joints", "Joints roasted in region effects", "growth"),
-                hint("dinner", "Start a turn here with a wounded army to roast one joint"),
+                live("dinner", "Start a turn here with a wounded army to roast one joint. Every third joint brings guests.", "diplomacy"),
                 danger("farm", "The kitchen closes without a local farm or tavern", "construction")]
     if key in ("arrears", "tollhouse"):
         return [benefit("toll", "Movement range −50% for enemy armies starting here", "campaign_movement")]
@@ -477,7 +474,9 @@ def extra_notices(item):
     if relic:
         yield danger("faith_lost", "The relic leaves if the last religious building here is lost", "construction")
     if key in ("sotek", "sotek2", "sotek3"):
-        yield hint("cohorts_" + key, f"Skink cohorts recruited {len(item.units)}/3")
+        count = len(item.units)
+        yield hint("cohorts_" + key, f"Skink cohorts recruited {count}/3" +
+                   (". Each sacrifice adds a cohort." if count < 3 else ". Sacrifices continue."))
     if key in ("prophet", "zeal", "frenzy"):
         yield benefit("prophet_order", "Control +25 after a successful settlement defence", "public_order")
 
@@ -503,7 +502,7 @@ def add_tooltips(items, tables, loc):
     for key, (expression, heading) in CONDITIONS.items():
         tables["building_effect_context_expressions"].append((expression, key, False, False))
         loc["building_effect_context_expressions_display_text_" + key] = heading
-    defined, bindings = {}, {"event": EVENT}
+    defined, bindings = {}, {}
     for item in items:
         level = "ulu_" + item.key + "_1"
         for rank, row in enumerate(notices(item), 2):

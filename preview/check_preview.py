@@ -7,7 +7,7 @@ import sys
 
 from build_preview import OUTPUT, ROOT, SCHEMA, SCRIPT, build, rows
 from locations import LOCATIONS, OUTCOMES, ABOMINATION
-from check_tooltips import check_tooltips, compare_release
+from check_tooltips import check_tooltips, compare_release, compare_r22
 
 sys.path.insert(0, str(ROOT / "tests"))
 from check import run_campaign, scripts
@@ -31,6 +31,7 @@ def read_text(blob):
 def check(folder):
     assert OUTPUT.read_bytes() == build(folder), "Rebuild with python -B preview/build_preview.py first"
     files = dict(scripts(OUTPUT, 3, re.compile(".*")))
+    compare_r22(ROOT, files, scripts, SCRIPT, read_text)
     mod = files.pop(SCRIPT)
     tables, texts, _ = rows(folder)
     assert set(tables) == set(SCHEMA)
@@ -197,7 +198,7 @@ def check(folder):
     check_tooltips(tables, texts, vanilla, mod)
     compare_release(ROOT, tables, scripts, SCRIPT, mod)
     print(f"PASS  decoded {len(tables)} tables and {len(texts)} strings, checked vanilla references", flush=True)
-    run_campaign(folder / "data_script.pack", mod, "expanded")
+    run_campaign(folder / "data_script.pack", mod, "expanded", texts=texts)
 
 
 if __name__ == "__main__":

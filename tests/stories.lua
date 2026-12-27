@@ -1723,7 +1723,8 @@ if arg[1] == "tooltips" then
         register_repeating=function(name) timer=name end,
         unregister=function(name) assert(timer==name) timer=nil end
     }
-    common = {get_localised_string=function(k) return "[[col:yellow]]"..k.."[[/col]]" end}
+    local labels = dofile("labels.lua")
+    common = {get_localised_string=function(k) return labels[k] or "" end}
     function find_uicomponent(parent, ...)
         local id=select(select("#",...),...)
         if id=="settlement_list" then return list end
@@ -1737,8 +1738,9 @@ if arg[1] == "tooltips" then
     end
     local function hover(key, region)
         core.get_ui_root=noop
-        local effect=key=="event" and "wh3_main_minor_cults_chance_of_event_dummy" or "ulu_tip_"..key
-        local text=common.get_localised_string("effects_description_"..effect)
+        local effect="ulu_tip_"..key
+        local text=common.get_localised_string("effects_description_"..effect):gsub("%%%%","%%")
+        assert(text~="" or key=="control",key)
         local row=component("building_info_generic_entry0","[[col:green]]"..text.."[[/col]][[img:icon_tooltip_available]][[/img]]")
         rows=component("effects_list",nil,{row,component("building_info_generic_entry1","unrelated")})
         local slot=component("foreign",nil,{component("tip")})
@@ -1770,18 +1772,35 @@ if arg[1] == "tooltips" then
         leave()
     end
     local function from(n) return {{n-1,false},{n,true},{n+1,true},{n-1,false}} end
-    threshold("loaf",nil,"event","co",from(25))
+    threshold("loaf",nil,"decision_loaf","co",from(25))
     threshold("loaf",nil,"control","co",{{-51,true},{-50,false},{-49,false}})
     threshold("lanterns",nil,"lit","co",from(50))
     threshold("observatory",nil,"winds","tz",from(50))
-    threshold("caps",nil,"event","surplus",from(4))
+    threshold("caps",nil,"decision_caps","surplus",from(4))
     threshold("pits",four,"rampage","rats",{{99,false},{100,true}})
     threshold("burrow",five,"breach","rats",{{99,false},{100,true}})
-    threshold("cauldron",five,"event","fever",from(50))
+    threshold("cauldron",five,"decision_cauldron","fever",from(50))
     threshold("prophet",four,"faith","co",{{-1,true},{0,false},{1,false}})
     threshold("prophet",four,"prophecy","co",{{99,false},{100,true}})
     threshold("prophet",function(a) four(a) a.co=100 a.rats=1 end,"prophecy","rats",{{1,false},{0,true},{1,false}})
     check("thresholds refresh in place and retain their captions",true)
+    r=place("prophet",four)
+    local warning=hover("prophecy")
+    warning.Id=function()return "entry_effect0" end
+    r.co,r.rats=60,15
+    draw()
+    assert(warning:CurrentState()=="inactive")
+    site(1).request="doom"
+    draw()
+    assert(warning:CurrentState()=="active" and warning.text:match("decision"))
+    site(1).request,site(1).must_spawn=nil,true
+    draw()
+    assert(warning:CurrentState()=="active" and warning.text:match("invading"))
+    site(1).must_spawn,site(1).deployed=nil,true
+    draw()
+    check("the invasion warning stays active if Control or corruption changes after the prophecy",
+          warning:CurrentState()=="active" and warning.text:match("col:red") and warning.text:match("invading"))
+    leave()
     r=place("coach")
     local row=hover("flasks")
     assert(row.text:match("0/3") and row.text:match("icon_tooltip_available"))
@@ -1790,11 +1809,11 @@ if arg[1] == "tooltips" then
     leave()
     assert(hover("flasks").text:match("2/3"))
     leave()
-    assert(hover("flasks","town2").text:match("effects_description"))
+    assert(hover("flasks","town2").text:match("region effects"))
     leave()
     local original=r.owner
     r.owner={name=function()return "other" end}
-    assert(hover("flasks").text:match("effects_description"))
+    assert(hover("flasks").text:match("region effects"))
     leave()
     r.owner=original
     battle() choose(1)
@@ -1867,7 +1886,7 @@ if arg[1] == "tooltips" then
             assert(row.text:match(nurgle and "Infections %+100" or "Growth −40") and #dialogs==0)
             leave()
             r.fever=50 next_turn()
-            assert(hover("event").text:match("decision"))
+            assert(hover("decision_cauldron").text:match("decision"))
             leave()
             choose(i)
             if i==1 then
@@ -1895,10 +1914,95 @@ if arg[1] == "tooltips" then
     check("Greenskin brood hiring and owner-specific Doom Diver allowance",true)
     r=place("warshrine",five)
     row=hover("voice")
-    assert(row.text:match("army"))
+    assert(row.text:match("field armies") and row.text:match("dilemma"))
     site(1).count=3
     draw()
-    check("third Favour switches from field armies to a visiting Lord",row.text:match("Lord"))
+    check("third Favour switches from field armies to a visiting Lord",
+          row.text:match("Lord") and row.text:match("next turn") and not row.text:match("field armies"))
     leave()
+
+    r=place("muster")
+    row=hover("decision_muster")
+    assert(row.text:match("in 5 turns") and row.text:match("defend"))
+    next_turn(4) draw()
+    assert(row.text:match("next turn") and #dialogs==0)
+    next_turn() draw()
+    assert(row.text:match("decision awaits") and #dialogs==1)
+    leave()
+    r=place("muster")
+    battle()
+    check("Muster counts down, and a successful defence brings the decision forward",
+          hover("decision_muster").text:match("decision awaits") and #dialogs==1)
+    leave()
+
+    r=place("workshop")
+    row=hover("decision_workshop")
+    assert(row.text:match("0/5"))
+    next_turn(4) troops(false) draw()
+    assert(row.text:match("4/5"))
+    local resolve_idle
+    function cm:callback(fn) resolve_idle=fn end
+    next_turn() troops(true) resolve_idle() draw()
+    assert(row.text:match("0/5") and #dialogs==0)
+    next_turn(5) resolve_idle() draw()
+    check("Workshop timer resets on the last day and clears when the decision is due",
+          row.text:match("decision awaits") and #dialogs==1)
+    leave()
+
+    r=place("akshina")
+    row=hover("training")
+    assert(row.text:match("5%%") and row.text:match("20%%") and not row.text:match("%%%%"))
+    next_turn()
+    lord.in_settlement=yes
+    next_turn()
+    roll=true
+    next_turn()
+    check("Akshina field and garrison odds match the actual rolls, success ends the rolls",
+          #cases==3 and cases[1]==5 and cases[2]==20 and cases[3]==20 and traits.wh3_trait_assassins_training==1)
+    next_turn()
+    assert(#cases==3)
+    leave()
+
+    r=place("loaf")
+    r.co=25
+    next_turn() choose(1)
+    row=hover("follow_up")
+    check("retained bakers show an interval measured from the offer and keep the date secret",
+          row.text:match("10–20 turns after") and not row.text:match("cult") and site(1).due==turn+10)
+    leave()
+    r=place("kitchen",prepare)
+    cm:grant_unit_to_character(lord,"patient")
+    forces[1].roster[1].hp=60
+    next_turn() next_turn()
+    assert(hover("joints").text:match("2/3"))
+    leave()
+    next_turn()
+    assert(site(1).phase=="regulars" and hover("dinner").text:match("Maneaters"))
+    leave()
+    site(1).stock=2
+    assert(hover("joints").text:match("paused"))
+    leave()
+    local guest=hover("dinner")
+    assert(guest.text:match("resume"))
+    site(1).stock=1
+    draw()
+    check("repeat feasts pause at capacity and restore their trigger when space opens",
+          guest.text:match("wounded") and guest.text:match("third"))
+    leave()
+
+    for _,counts in ipairs({false,true}) do
+        r=place("field",four)
+        if counts then r.owner.subculture=culture("wh_main_sc_vmp_vampire_counts") end
+        for i=1,3 do next_turn() end
+        row=hover("roll_call")
+        assert(row.text:match("fourth") and site(1).count==3)
+        leave()
+        next_turn()
+        row=hover("roll_call")
+        assert(row.text:match("next turn") and site(1).phase=="field4")
+        check("Restless Dead at 4/4 warns only threatened owners, Vampire Counts "..tostring(counts),
+              (row.text:match("hostile")~=nil)~=counts)
+        leave()
+    end
 end
 end

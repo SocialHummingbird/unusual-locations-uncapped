@@ -1,0 +1,5 @@
+PASS  48 unique images in order, full-size links, next, previous, wraparound and cursor keys
+PASS  No horizontal overflow at 688px
+PASS  No horizontal overflow at 390px
+PASS  51 unique files and all PNGs match the offline gallery
+PASS  Approved description, cover and launcher unchanged

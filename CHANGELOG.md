@@ -1,8 +1,17 @@
 # Unusual Locations Uncapped
 
+## r2.3 · Event triggers · 27 December 2026
+
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.3) · [Campaign checks](preview/evidence/event-tooltips-r2.3/README.md) · [Offline gallery](workshop/r2.3/preview.html)
+
+- The building tooltip tells you what brings on a dilemma, what happens automatically and which encounters depend on a roll. You can see what to do next without digging out the discovery message.
+- The Second Muster counts down to pay day. The Dwarfen Engineers’ Workshop tracks idle turns, and the Akshina Safe House gives the odds for each Lord in the field and in a settlement.
+- If you keep the Last Loaf, the building tells you when to expect a further event. Its outcome stays a surprise.
+- The gallery shows the starting tooltip for each of the 47 locations. Placement, rewards, costs and existing campaign progress are unchanged.
+
 ## r2.2 · Untainted · 27 December 2026
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.2) · [Campaign checks](preview/evidence/untainted-r2.2/README.md) · [Offline gallery](workshop/r2.2/preview.html)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.2) · [Campaign checks](preview/evidence/untainted-r2.2/README.md) · [Offline gallery](workshop/r2.2/preview.html) · [Release record](workshop/r2.2/release.json)
 
 - The Pilgrims’ Encampment and Grail Chapel now give +2 Untainted. The Lizardmen Quarter gives +8 Untainted. All three had been increasing every type of corruption.
 - The fix applies to existing buildings when you load your campaign. The Lizardmen charter and the Encampment’s gallery image now show the correct effect.

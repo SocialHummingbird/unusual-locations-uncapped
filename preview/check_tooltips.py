@@ -1,4 +1,4 @@
-"""Independent checks on the decoded pack and, when present, the retained r2."""
+"""Compare the decoded pack with the r2 gameplay rules and the public r2.2 build."""
 from collections import Counter, defaultdict
 from hashlib import sha256
 import json
@@ -6,9 +6,12 @@ import re
 
 from locations import EFFECTS, LOCATIONS, OUTCOMES
 from records import read_table
-from tooltips import EVENT, EXPENSIVE, SCOPE, UNITS
+from tooltips import EXPENSIVE, SCOPE, UNITS
+from events import DILEMMAS
 
 
+# Earlier releases used the native chance notice even for guaranteed events.
+EVENT = "wh3_main_minor_cults_chance_of_event_dummy"
 # The native effect is signed. Its amount is added to each corruption type.
 REDUCTION = "wh3_main_effect_corruption_reduction_buildings"
 CORRECTIONS = {"ulu_pilgrims_1": 2, "ulu_chapel_1": 2, "ulu_charter_lzd_1": 8}
@@ -38,8 +41,9 @@ def check_tooltips(tables, texts, vanilla, mod):
     binding = re.search(rb"    tooltip_keys = \{([^\n]+)\}", mod)
     assert binding
     bindings = dict(re.findall(r'(\w+)="(\w+)"', binding[1].decode()))
-    assert bindings.pop("event") == EVENT
-    assert {"tolls", "receipts", "flasks", "paid", "scrap", "guard", "risk", "rising"} <= bindings.keys()
+    assert {"tolls", "receipts", "flasks", "paid", "scrap", "guard", "risk", "rising",
+            "decision_muster", "decision_workshop", "roll_call", "dinner"} <= bindings.keys()
+    assert all(row[1] != EVENT for row in tables["building_effects_junction"]), "Generic event warning"
     labels = []
     for key, effect in bindings.items():
         assert effect == "ulu_tip_" + key and effect in display
@@ -96,25 +100,48 @@ def check_tooltips(tables, texts, vanilla, mod):
     def effects(place):
         return {k.removeprefix("ulu_tip_"): c for k, _, _, c in rows["ulu_" + place + "_1"]}
     for place, key, condition in [
-        ("loaf", EVENT, "PublicOrderGreaterThan25"), ("free", EVENT, ""),
+        ("loaf", "decision_loaf", "PublicOrderGreaterThan25"), ("free", "follow_up", ""),
         ("observatory", "winds", "TzeentchCorruption50"), ("lanterns", "lit", "PublicOrderGreaterThan50"),
-        ("pits", "rampage", "SkavenCorruption100"), ("caps", EVENT, "ulu_surplus_four"),
+        ("pits", "rampage", "SkavenCorruption100"), ("caps", "decision_caps", "ulu_surplus_four"),
         ("zoo", "low", "ulu_uneasy"), ("zoo", "riot", "PublicOrderLessThan-50"),
-        ("prophet", "prophecy", "ulu_prophecy"), ("cauldron", EVENT, "NurgleCorruption50"),
+        ("prophet", "prophecy", "ulu_prophecy"), ("cauldron", "decision_cauldron", "NurgleCorruption50"),
         ("burrow", "breach", "SkavenCorruption100"), ("crown", EXPENSIVE, ""),
     ]:
         assert effects(place)[key] == condition, place
     for place in ("company","guild","growers","squigs","retinue","remains","chapter","consecrated",
                   "barrow","order","keep","launcher","feast","hospital","strain","eyrie","roosted"):
         assert not {EVENT,"flasks","scrap","voice","favours","inquiry","eggs","challenge","prophecy","guard"}.intersection(effects(place)), place
+    decisions = {entry[0] for entry in DILEMMAS.values()}
+    assert len(decisions) == 22
+    special = {"lanterns": {"attack"}, "crown": {"rising", "investigate"}, "dragon": {"challenge"},
+               "market": {"convoy"}, "warshrine": {"voice"}, "prophet": {"prophecy"}}
+    special_keys = set.union(*special.values())
+    stages = {"chick": "nest", "pair": "nest", "zeal": "prophet", "frenzy": "prophet"}
+    for item in items:
+        prompts = {key for key in effects(item.key) if key.startswith("decision_") or key in special_keys}
+        base = stages.get(item.key, item.key)
+        expected = special.get(base, {"decision_" + base}) if base in decisions else set()
+        assert prompts == expected, (item.key, prompts, expected)
+        for key in prompts:
+            assert "dilemma" in texts["effects_description_ulu_tip_" + key].lower(), (item.key, key)
     for k,v in texts.items():
         if any(x in k for x in ("ulu_loaf", "ulu_intro_loaf", "ulu_free")):
             assert not re.search(r"cult|benefactor|patron|10.{1,5}20|takeover|replaced", v, re.I), v
-    for key in ("muster", "akshina", "workshop"):
-        intro = texts["incidents_localised_description_ulu_intro_" + key]
-        assert not re.search(r"(?:5|five) turns|2,000", intro, re.I)
-        percentages = re.findall(r"\d+%", intro)
-        assert percentages == (["5%", "100%"] if key == "workshop" else []), intro
+    for key, terms in {
+        "decision_muster": ("5 turns", "defend"), "decision_workshop": ("5 turns", "artillery", "province"),
+        "training": ("5%%", "20%%", "turn", "settlement"), "follow_up": ("10–20", "offer"),
+        "decision_tank": ("two", "one army"), "decision_range": ("artillery", "garrison"),
+        "decision_exchange": ("province", "ruin"), "decision_coach": ("battle", "third"),
+        "decision_plaque": ("third", "technology"), "decision_arrears": ("2,000",),
+        "vigil": ("defend", "grail knights", "consecrate"), "roll_call": ("next turn", "fourth"),
+        "dinner": ("third", "wounded"), "pilot": ("repairs", "artillery"),
+    }.items():
+        label = texts["effects_description_ulu_tip_" + key].lower()
+        assert all(term in label for term in terms), (key, label)
+    assert "10–20" not in texts["incidents_localised_description_ulu_intro_loaf"]
+    assert not re.search(r"cult|benefactor|takeover", texts["effects_description_ulu_tip_follow_up"], re.I)
+    assert all(("follow_up" in effects(x.key)) == (x.key == "free") for x in items)
+    print("PASS  22 dilemma locations, automatic events, spent triggers, deadlines and retained bakery secrecy")
     for level, amount in CORRECTIONS.items():
         reduction = [row for row in rows[level] if row[0] == REDUCTION]
         assert reduction == [(REDUCTION, "foreign_building_to_region_own_seen", -amount, "")], (level, reduction)
@@ -122,6 +149,39 @@ def check_tooltips(tables, texts, vanilla, mod):
         assert "+8 Untainted" in texts[key + "ulu_refugees_lzdSECOND"]
     print("PASS  Encampment and Chapel reduce local corruption by 2, Lizardmen Quarter by 8")
     print(f"PASS  {len(levels)} tooltips, {len(display)} display effects, {len(details)} secondary details, {len(UNITS)} defender types")
+
+
+def compare_r22(root, files, scripts, script, read_text):
+    release = json.loads((root / "workshop/r2.2/release.json").read_text())
+    pack = root / "dist-preview/r2.2" / release["pack"]
+    assert release["release"] == "r2.2" and sha256(pack.read_bytes()).hexdigest() == release["sha256"]
+    baseline = dict(scripts(pack, 3, re.compile(".*")))
+    assert files.keys() == baseline.keys()
+
+    def gameplay(lua):
+        start = lua.index(b"local tooltip_keys\n")
+        end = lua.index(b"-- Expanded preview.", start)
+        return re.sub(rb"    tooltip_keys = \{[^\n]+\}\n", b"", lua[:start] + lua[end:])
+
+    def retained(path, blob):
+        if path == script:
+            return gameplay(blob)
+        if path.endswith(".loc"):
+            return {k: v for k, v in read_text(blob).items() if not k.startswith((
+                "effects_description_ulu_tip_", "effects_additional_tooltip_details_localised_description_ulu_tip_",
+                "incidents_localised_description_ulu_intro_"))}
+        if path.startswith("db/"):
+            name = path.split("/")[1].removesuffix("_tables")
+            if name in ("building_effects_junction", "effects", "effects_additional_tooltip_details"):
+                index = 1 if name == "building_effects_junction" else 0
+                return [row for row in read_table(blob, name)
+                        if not row[index].startswith("ulu_tip_") and row[index] != EVENT]
+        return blob
+
+    for path, before in baseline.items():
+        if before != files[path]:
+            assert retained(path, before) == retained(path, files[path]), path
+    print("PASS  r2.2 gameplay Lua, gameplay tables, art, dilemmas and saves retain the same definitions")
 
 
 def compare_release(root, tables, scripts, path_in_pack, mod):

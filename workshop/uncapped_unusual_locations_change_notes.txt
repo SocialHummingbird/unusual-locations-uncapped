@@ -1,5 +1,7 @@
-r2.2 · Untainted
+r2.3 · Event triggers
 
-The Pilgrims’ Encampment and Grail Chapel now give +2 Untainted. The Lizardmen Quarter gives +8 Untainted. All three were increasing every type of corruption by mistake.
+Hover over an Unusual Location to see what will set things off. The Second Muster counts down to pay day, the engineers tell you how long they’ve been idle and the Akshina give you the odds of training each Lord.
 
-The fix applies as soon as you load your campaign. You can keep the buildings you already have. Look for the green −2 or −8 next to Corruption on the building tooltip.
+You’ll see when you’ve got a decision coming up and what you can do to hurry it along or put it off. The Last Loaf keeps its secrets.
+
+The 47 starting tooltips are in the gallery. Your existing locations and progress carry over.

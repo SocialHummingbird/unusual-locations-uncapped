@@ -26,7 +26,7 @@ def description():
             yield '<p>' + text + '</p>'
 
 
-CURRENT = "r2.2"
+CURRENT = "r2.3"
 
 
 def build(release=CURRENT):
@@ -61,5 +61,5 @@ def build(release=CURRENT):
 
 if __name__ == '__main__':
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--release", choices=("r2", "r2.1", CURRENT), default=CURRENT)
+    parser.add_argument("--release", choices=("r2", "r2.1", "r2.2", CURRENT), default=CURRENT)
     build(parser.parse_args().release)

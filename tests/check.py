@@ -1,5 +1,6 @@
 """Run the packed mod with the installation's original campaign scripts in Lua 5.1."""
 
+import json
 from pathlib import Path
 import re
 from struct import unpack_from
@@ -43,7 +44,7 @@ def check(game):
     run_campaign(game, mod)
 
 
-def run_campaign(game, mod, *options):
+def run_campaign(game, mod, *options, texts=None):
     files = re.compile(r"script/(?:_lib/lib_weighted_list|campaign/wh3_campaign_minor_cults|"
                        r"campaign/main_warhammer/minor_cults/mc_[a-z_]+)\.lua")
     with TemporaryDirectory() as folder:
@@ -55,7 +56,13 @@ def run_campaign(game, mod, *options):
         if "expanded" in options:
             slots = re.findall(r'slots\.(\w+) = "(wh3_main_slot_set_minor_cult_\d+)"', mod.decode())
             (dest / "slots.lua").write_text("return {" + ",".join(f'{slot}="{key}"' for key, slot in slots) + "}")
-            modes = ["tooltips"] if b"ulu_building_tooltips" in mod else []
+            modes = []
+            if b"ulu_building_tooltips" in mod:
+                assert texts is not None, "The tooltip tests need the pack's English text"
+                labels = [f'{k}={json.dumps(v, ensure_ascii=False)}' for k, v in texts.items()
+                          if k.startswith("effects_description_ulu_tip_")]
+                (dest / "labels.lua").write_text("return {\n" + ",\n".join(labels) + "\n}")
+                modes.append("tooltips")
             subprocess.run(["lua5.1", str(ROOT / "tests" / "stories.lua"), *modes], cwd=dest, check=True)
 
 
