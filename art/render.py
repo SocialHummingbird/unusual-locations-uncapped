@@ -1,4 +1,4 @@
-"""Render the launcher, Workshop cover and campaign front from one emblem."""
+"""Render the launcher thumbnail separately from the cover artwork."""
 import base64
 import subprocess
 from pathlib import Path
@@ -23,9 +23,9 @@ def campaign_image(data, media, width, height, crop, emblem, output):
 if __name__ == "__main__":
     (WORKSHOP / "r1").mkdir(parents=True, exist_ok=True)
     (WORKSHOP / "r2").mkdir(parents=True, exist_ok=True)
-    launcher = (ART / "launcher.svg").read_text()
-    render(launcher, WORKSHOP / "uncapped_unusual_locations.png")
-    emblem = launcher[launcher.index('<g fill="#d1af66">'):launcher.index("</svg>")]
+    render((ART / "launcher.svg").read_text(), WORKSHOP / "uncapped_unusual_locations.png")
+    original = (ART / "r1-launcher.svg").read_text()
+    emblem = original[original.index('<g fill="#d1af66">'):original.index("</svg>")]
     painting = (ART / "workshop-cover.png").read_bytes()
     image = "data:image/png;base64," + base64.b64encode(painting).decode()
     cover = (ART / "cover.svg").read_text().replace("@OBSERVATORY@", image).replace("<!-- EMBLEM -->", emblem)

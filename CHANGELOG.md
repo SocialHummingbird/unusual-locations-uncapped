@@ -6,7 +6,8 @@
 
 - Adds 27 Unusual Locations to Immortal Empires, bringing the total to 47. Each has its own building icon and discovery painting.
 - Existing locations, choices and progress carry over from r1. New searches can only count campaign events the mod has recorded. Keep a separate save before updating.
-- Marienburg appears on the Workshop cover. The launcher emblem opens the gallery, followed by the full in-game building tooltips in catalogue order.
+- Marienburg appears on the Workshop cover. The gallery opens with the launcher thumbnail, followed by the full in-game building tooltips in catalogue order.
+- The launcher now shows a simplified gold observatory on the collection’s dark green background. The Workshop description explains the extra chances and the risks of sailing past the False Beacon. The gameplay pack is unchanged.
 
 ## r1 · Under New Management · 26 December 2026
 

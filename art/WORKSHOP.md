@@ -1,6 +1,8 @@
 # Workshop artwork
 
-The [r1 Workshop cover](../workshop/r1/cover.png) pairs the Uncapped lettering with the same gold observatory that appears in the [launcher thumbnail](../workshop/uncapped_unusual_locations.png). The [cover template](cover.svg) uses the emblem from [launcher.svg](launcher.svg) and a [square companion painting](workshop-cover.png) of [the Crooked Observatory](batch-01/ui/eventpics/all/ulu_crooked_observatory.png).
+The [launcher thumbnail](../workshop/uncapped_unusual_locations.png) uses a simplified [gold observatory on dark green](launcher.svg). It also opens the Steam gallery.
+
+The [r1 Workshop cover](../workshop/r1/cover.png) pairs the Uncapped lettering with the original observatory. The [cover template](cover.svg) uses the emblem from [the r1 launcher](r1-launcher.svg) and a [square companion painting](workshop-cover.png) of [the Crooked Observatory](batch-01/ui/eventpics/all/ulu_crooked_observatory.png).
 
 The [Steam cover](../workshop/r2/cover.png) uses [Marienburg on the campaign map](../preview/evidence/batch-04/discovery/31.webp). The [GitHub front](../workshop/r2/front.png) uses the same emblem, type and navy fade over a [campaign view of Lothern](lothern.jpg) from the Corruption Uncapped gallery. The [front template](front.svg) sets the crop and lettering.
 
@@ -14,6 +16,6 @@ The built-in ImageGen tool used the original campaign painting as a reference.
 
 ## Steam gallery
 
-The launcher emblem comes first. Each subsequent PNG shows one location’s building icon and full starting tooltip in catalogue order. The discovery paintings stay in the campaign.
+After the launcher emblem, each PNG shows one location’s building icon and full starting tooltip in catalogue order. The discovery paintings stay in the campaign.
 
 These are screenshots from the English r2 pack at 2560 × 1440. A separate test script placed the starting buildings in a disposable campaign, moved the camera and hid unrelated controls for the capture. The scenery illustrates the locations. It does not establish where a location can spawn. The game supplied the icons, wording and effect rows. Each frame includes the full height of the native tooltip.

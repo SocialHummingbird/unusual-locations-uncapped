@@ -13,10 +13,10 @@
   "pack": "uncapped_unusual_locations.pack",
   "pack_path": "../dist-preview/uncapped_unusual_locations.pack",
   "sha256": "b9b155332016d1795da89022a183c3c76d249e98373ab2c8518431f2e66f32a6",
-  "content_bytes": 9142594,
-  "steam_manifest_id": "362228602045181775",
+  "content_bytes": 9143404,
+  "steam_manifest_id": "4482449688395214852",
   "thumbnail": "uncapped_unusual_locations.png",
-  "thumbnail_sha256": "d9261526759aa7b3cbb2d6d485c6b2c909997ba3a2fc7595bb28c5ac37954afb",
+  "thumbnail_sha256": "cc64df1fc5e23a7738ebf3dac8d031d914e13ad060a2d41d42d8aeffe9e9006d",
   "required_key_value_tags": {
     "game_version": "589824",
     "PACK_NAME": "uncapped_unusual_locations.pack"
@@ -27,14 +27,14 @@
     "ui"
   ],
   "launcher_verification": {
-    "content_manifest": "362228602045181775",
-    "verified_utc": "2026-12-27T08:50:00.5298724+00:00",
+    "content_manifest": "4482449688395214852",
+    "verified_utc": "2026-12-27T09:06:18.8599266+00:00",
     "key_value_tags_verified": true
   },
   "submit_result": 1,
-  "submitted_utc": "2026-12-27T08:17:18.925912+00:00",
-  "steam_updated_utc": "2026-12-27T08:17:18+00:00",
-  "steam_verified_utc": "2026-12-27T08:50:00.1240131+00:00",
+  "submitted_utc": "2026-12-27T09:06:03.2917969+00:00",
+  "steam_updated_utc": "2026-12-27T09:06:02+00:00",
+  "steam_verified_utc": "2026-12-27T09:06:16.7495629+00:00",
   "cover": "r2/cover.png",
   "cover_sha256": "3afcbf967cc8e4ce49c82461ecc4a08cfa7a76e073ad9cc021e597bfb7a27adb",
   "preview_url": "https://images.steamusercontent.com/ugc/17482824001637431002/0E712A5C0559E879164D1DD2A64FA51269BCB15E/",
@@ -44,19 +44,19 @@
   "github_front_sha256": "6dcde8aefe5800dcb5062900507f141d9737f20e402fd27917b3d5d1ea8c7ea5",
   "github_release": "https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2",
   "offline_description": "uncapped_unusual_locations_offline_description.txt",
-  "offline_description_sha256": "4677871eb56f0e6fd7482a612969fd1988241be333c5fe7886227fcae8d25a8a",
+  "offline_description_sha256": "e4a7d25aabe8cd68cbeca24e0d576ca25d04dc54388925f169b3ae91e65f3b0d",
   "description": "uncapped_unusual_locations_steam_description.txt",
-  "description_sha256": "4677871eb56f0e6fd7482a612969fd1988241be333c5fe7886227fcae8d25a8a",
-  "description_submitted_utc": "2026-12-27T08:49:43.1065781+00:00",
+  "description_sha256": "e4a7d25aabe8cd68cbeca24e0d576ca25d04dc54388925f169b3ae91e65f3b0d",
+  "description_submitted_utc": "2026-12-27T09:06:03.2917969+00:00",
   "description_verified": true,
   "change_notes": "uncapped_unusual_locations_change_notes.txt",
-  "change_notes_sha256": "41ef5834500575695e248819f74290d4b902eed091da2701ac49a5363db535d8",
+  "change_notes_sha256": "a82289ed017b11ec98f1982424456ce4e57739d972ebdccc7effd617a0de65b3",
   "screenshots": [
     {
       "path": "uncapped_unusual_locations.png",
-      "sha256": "d9261526759aa7b3cbb2d6d485c6b2c909997ba3a2fc7595bb28c5ac37954afb",
-      "uploaded_sha256": "d9261526759aa7b3cbb2d6d485c6b2c909997ba3a2fc7595bb28c5ac37954afb",
-      "preview_url": "https://images.steamusercontent.com/ugc/12649644575310938758/19175D595C998C5B4BA493866669B1DADD0B5A9C/"
+      "sha256": "cc64df1fc5e23a7738ebf3dac8d031d914e13ad060a2d41d42d8aeffe9e9006d",
+      "uploaded_sha256": "cc64df1fc5e23a7738ebf3dac8d031d914e13ad060a2d41d42d8aeffe9e9006d",
+      "preview_url": "https://images.steamusercontent.com/ugc/15530600781853506553/ED032012E8E9074CC3F2469B3404C10B495D8992/"
     },
     {
       "path": "r2/gallery/ulu-tooltip-01.png",
@@ -341,13 +341,13 @@
       "preview_url": "https://images.steamusercontent.com/ugc/13989637283339698508/8CB2236493A939E7AC602751F3C814A343D2BAD9/"
     }
   ],
-  "gallery_submitted_utc": "2026-12-27T08:49:43.1065781+00:00",
+  "gallery_submitted_utc": "2026-12-27T09:06:03.2917969+00:00",
   "steamworks_gallery_order_verified": true,
   "inline_screenshots": [],
   "inline_image_urls": {},
-  "images_verified_utc": "2026-12-27T08:50:20.003761+00:00",
+  "images_verified_utc": "2026-12-27T09:06:11.398289+00:00",
   "download_sha256": "b9b155332016d1795da89022a183c3c76d249e98373ab2c8518431f2e66f32a6",
-  "download_thumbnail_sha256": "d9261526759aa7b3cbb2d6d485c6b2c909997ba3a2fc7595bb28c5ac37954afb",
-  "download_verified_utc": "2026-12-27T08:50:00.5298724+00:00",
+  "download_thumbnail_sha256": "cc64df1fc5e23a7738ebf3dac8d031d914e13ad060a2d41d42d8aeffe9e9006d",
+  "download_verified_utc": "2026-12-27T09:06:18.8599266+00:00",
   "verification_scope": "Steamworks confirmed the publisher, private visibility, tags, description, Marienburg cover and gallery order. The launcher PNG appears once, ahead of 47 in-game building tooltips. The Steam download matched the expanded pack and launcher PNG. All 194 image requests passed, including the cover, card, gallery originals, thumbnails, slides and enlarged images."
 }
