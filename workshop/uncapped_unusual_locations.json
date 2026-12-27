@@ -423,13 +423,13 @@
   "steamworks_gallery_order_verified": true,
   "inline_screenshots": [],
   "inline_image_urls": {},
-  "images_verified_utc": "2026-12-27T17:07:41.900050+00:00",
+  "images_verified_utc": "2026-12-27T17:09:13.669240+00:00",
   "download_sha256": "7d0383d2e0db7997141d81c791c06a5510fedc875371d8b160e331a993f8887b",
   "download_thumbnail_sha256": "cc64df1fc5e23a7738ebf3dac8d031d914e13ad060a2d41d42d8aeffe9e9006d",
   "download_verified_utc": "2026-12-27T17:07:29.7868759+00:00",
-  "verification_scope": "Steamworks and the public Steam API confirmed the existing public item, content manifest, launcher tags and collection membership. The subscribed pack and thumbnail matched the release. Steamworks returned the original launcher followed by all 60 new tooltips in catalogue order. The 61 gallery originals and Marienburg cover matched the local files byte for byte.",
+  "verification_scope": "Steamworks and the public Steam API confirmed the existing public item, content manifest, launcher tags and collection membership. The subscribed pack and thumbnail matched the release. The signed-out Workshop page shows the launcher first and 60 updated tooltip captures in catalogue order. All 62 originals matched byte for byte and the thumbnail, slideshow and enlarged images loaded. Public GitHub release downloads matched the subscribed Steam files.",
   "steam_published_utc": "2026-12-27T09:24:20.569887+00:00",
-  "public_page_verified": false,
+  "public_page_verified": true,
   "public_details_api_verified": true,
   "public_verified_utc": "2026-12-27T17:07:34.101169+00:00",
   "github_visibility": "public",
@@ -442,5 +442,6 @@
   },
   "collection_membership_verified": true,
   "collection_added_utc": "2026-12-27T09:24:23.775195+00:00",
-  "collection_verified_utc": "2026-12-27T17:07:34.101169+00:00"
+  "collection_verified_utc": "2026-12-27T17:07:34.101169+00:00",
+  "github_verified_utc": "2026-12-27T17:08:32.638447+00:00"
 }
