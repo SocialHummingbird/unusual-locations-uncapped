@@ -515,7 +515,7 @@
   "download_sha256": "3cac4a2813be244ffc2969018c6b82dc151315993eeab116e9f02bcd2ddb10ce",
   "download_thumbnail_sha256": "cc64df1fc5e23a7738ebf3dac8d031d914e13ad060a2d41d42d8aeffe9e9006d",
   "download_verified_utc": "2026-12-27T22:21:19.4661586+00:00",
-  "verification_scope": "Steamworks and the public Steam API confirmed the item, launcher tags and collection membership. The subscribed pack and thumbnail match the release. The signed-out Workshop page showed the approved description and separate cover. All 75 thumbnails loaded in the recorded order. Each enlarged image opened and matched its thumbnail. The launcher leads the gallery. Each regiment follows the building where it is unlocked. The 76 original files matched their SHA-256 checksums. All 228 display files loaded.",
+  "verification_scope": "Steamworks and the public Steam API confirmed the item, launcher tags and collection membership. The subscribed pack and thumbnail match the release. The signed-out Workshop page showed the approved description and separate cover. All 75 thumbnails loaded in the recorded order. Each enlarged image opened and matched its thumbnail. The launcher leads the gallery. Each regiment follows the building where it is unlocked. The 76 original files matched their SHA-256 checksums. All 228 display files loaded. The public GitHub downloads matched the subscribed Steam pack and launcher thumbnail byte for byte. Both gallery and regiment screenshot archives matched the local files.",
   "steam_published_utc": "2026-12-27T09:24:20.569887+00:00",
   "public_page_verified": true,
   "public_details_api_verified": true,
@@ -546,5 +546,6 @@
     ],
     "cover_and_gallery_files_checked": 304,
     "order_matches_steamworks": true
-  }
+  },
+  "github_verified_utc": "2026-12-27T22:40:57.333891+00:00"
 }
