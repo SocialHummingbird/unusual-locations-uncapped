@@ -2,11 +2,11 @@
 
 The False Beacon can bring a good deal of money into Marienburg. It can also make the place rather difficult to govern. If you can spare the Control, keep it. If you’d sooner take your chances on the Counting House, you can have the beacon pulled down and another Unusual Location can turn up there later.
 
-[r2.1 pack](../dist-preview/uncapped_unusual_locations.pack) · [Previous r2 pack](../dist-preview/r2/uncapped_unusual_locations.pack) · [Original settlement fix](../README.md)
+[r2.2 pack](../dist-preview/uncapped_unusual_locations.pack) · [Previous r2.1 pack](../dist-preview/r2.1/uncapped_unusual_locations.pack) · [r2 pack](../dist-preview/r2/uncapped_unusual_locations.pack) · [Original settlement fix](../README.md)
 
 These are alternative builds of the same mod. The expanded pack includes the settlement fix. It adds buildings to the campaign database, so try it on a separate save and keep it enabled for that campaign. All builds use the same filename. Choose one and copy it into the game’s `data` directory, then enable it in the mod manager.
 
-## Reading a location in r2.1
+## Reading a location
 
 Open the settlement’s Unusual Location tab and hover over the building. The Black Coach, for instance, shows how many blood flasks you’ve filled. If you’re at **2/3**, one more battle in that region will fill the last flask. You’ll find out who’s in the coach when the door opens.
 
@@ -15,6 +15,8 @@ A grey line under a condition shows what could apply later. At +24 Control the L
 Let the tooltip settle, then hover over a line with the small eye for details. The Gnoblars’ percentage is their chance of finishing **this turn**. Each subsequent battle in the province adds one percentage point, up to 100%. The original regional effects still show the campaign counters.
 
 Defenders listed under **Additional garrison** fight alongside the units on the cards below them. A Regiment of Renown offered for recruitment still needs hiring.
+
+The green −2 next to Corruption at a Pilgrims’ Encampment means +2 Untainted. It reduces every type of corruption. You can see the [three corrected tooltips](evidence/untainted-r2.2/README.md) in the campaign test.
 
 The [campaign checks](evidence/tooltips-r2.1/README.md) include screenshots of later forms. The tables below also give away the outcomes.
 
@@ -108,12 +110,12 @@ The chances below apply when the search reaches an eligible type. Recent events 
 
 | Location | First turn and chance | What to watch for |
 | --- | --- | --- |
-| A Pilgrims’ Encampment | 8 · 10% after a Grail visit, in the Empire, Bretonnia or Kislev | Spend 100 gold a turn for 3 Battle Pilgrims, a Grail Reliquae, +2 local corruption and +10 Bretonnian relations. Defend the town or bring Grail Knights back for the chapel. It adds one Grail Knights unit and gives new provincial cavalry Magical Attacks and +20 charge bonus. Bretonnian owners earn 2 Chivalry a turn. |
+| A Pilgrims’ Encampment | 8 · 10% after a Grail visit, in the Empire, Bretonnia or Kislev | Spend 100 gold a turn for 3 Battle Pilgrims, a Grail Reliquae, +2 Untainted and +10 Bretonnian relations. Defend the town or bring Grail Knights back for the chapel. The chapel keeps the +2 Untainted, adds one Grail Knights unit and gives new provincial cavalry Magical Attacks and +20 charge bonus. Bretonnian owners earn 2 Chivalry a turn. |
 | An Abandoned Plague Cauldron | 5 · 15% after a Nurgle plague ends | Protect local armies at the cost of +8 Nurgle corruption and −40 growth. Nurgle gets 100 Infections instead of losing growth. At 50 corruption, remove 50 and build a hospital, or inflict disease on enemy armies throughout the province and double the Infections. Keeping the brew gives the province three entries in an eligible [Nurgle return draw](../LOCATIONS.md#the-cauldron-and-returning-daemons). |
 | A Greenskin Fightin’ Pit | 5 · 12% for another race taking a Greenskin town | Two Black Orcs defend the pit for −6 Control and −20 growth. Local melee infantry trained in the province gain two ranks. Every third gains five instead and keeps Frenzy. The first champion earns one recruitment slot for Krimson Killerz. |
 | A Burnt-out Witch Hunter’s Residence | 10 · 15% after a Hero is assassinated, for the Empire, Bretonnia or Kislev | One corruption rises by 5, enemy Heroes lose 30 points of action success and all armies lose 1 Stealth in the province. End a turn here with a lone Hero for 4,000 XP. Open a chapter house to wound enemy Heroes and burn out corruption, or send the investigator after enemy cults with +30 points of success and half-price actions. |
 | A Skaven Burrow Collapse | 5 · 15% after destroying an Under-City, for non-Skaven owners | Gain +40% starting movement at the cost of 40 points of ambush defence and +5 Skaven corruption. Each collapse in your lands, including the first, adds 30 here and exposes another Under-City if possible. At 100, hunt down the Master Assassin to earn Stalk and Vanguard Deployment. |
-| A Refugee Quarter | 5 · 12% beside two recently razed towns still in ruins, for the [listed hosts](../LOCATIONS.md#all-47-locations) | Gain 80 growth for 150 gold a turn until you upgrade the town or someone resettles a recorded ruin. A fully developed settlement decides straight away. The company adds two population surplus up to the cap. A charter keeps the growth. Both end the bill. |
+| A Refugee Quarter | 5 · 12% beside two recently razed towns still in ruins, for the [listed hosts](../LOCATIONS.md#all-47-locations) | Gain 80 growth for 150 gold a turn until you upgrade the town or someone resettles a recorded ruin. A fully developed settlement decides straight away. The company adds two population surplus up to the cap. A charter keeps the growth. Both end the bill. The Lizardmen Quarter gives +8 Untainted, adds two Red Crested Skinks to the garrison and protects your armies in the province from mountain and swamp attrition. |
 | A Deserted Chaos Warshrine | 15 · 12% after a Chaos army loses here with a Warshrine | +8 Undivided corruption and disease attrition for enemies here. Destroy three armies anywhere and end a turn here with a Lord. Shattering clears 50 corruption and gives their army Magical Attacks and +15% spell resistance. Answering gives that Lord +30% weapon strength, Regeneration and Rampage. The garrison gains a Warshrine, corruption rises to +20 in total and Chaos relations improve by 10. |
 
 The Cauldron reduces infection chance by 100 and protects armies from plague attrition. The hospital extends protection to your settlements in the province. A plague placed by script can bypass the spread roll. Disease at the Warshrine and the cultivated Cauldron uses the game’s normal immunities and targets 10% losses before other modifiers.

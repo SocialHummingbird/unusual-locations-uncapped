@@ -1,8 +1,15 @@
 # Unusual Locations Uncapped
 
+## r2.2 · Untainted · 27 December 2026
+
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.2) · [Campaign checks](preview/evidence/untainted-r2.2/README.md) · [Offline gallery](workshop/r2.2/preview.html)
+
+- The Pilgrims’ Encampment and Grail Chapel now give +2 Untainted. The Lizardmen Quarter gives +8 Untainted. All three had been increasing every type of corruption.
+- The fix applies to existing buildings when you load your campaign. The Lizardmen charter and the Encampment’s gallery image now show the correct effect.
+
 ## r2.1 · Building tooltips · 27 December 2026
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.1) · [Campaign guide](preview/README.md) · [Campaign checks](preview/evidence/tooltips-r2.1/README.md) · [Offline gallery](workshop/r2.1/preview.html)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.1) · [Campaign guide](preview/README.md) · [Campaign checks](preview/evidence/tooltips-r2.1/README.md) · [Offline gallery](workshop/r2.1/preview.html) · [Release record](workshop/r2.1/release.json)
 
 - All 47 locations and their later forms show their effects, defenders and conditions on the building. Hover over the eye for details.
 - The Coach counts flasks, the Scrapheap shows its current chance of completion and the Bell shows its tolls, corruption, income and demolition price. Completed objectives clear as the story moves on.

@@ -26,13 +26,16 @@ def description():
             yield '<p>' + text + '</p>'
 
 
-def build(release="r2.1"):
+CURRENT = "r2.2"
+
+
+def build(release=CURRENT):
     out = HERE / release
     dist = HERE.parent / "dist-preview"
     out.mkdir(exist_ok=True)
-    if release == "r2":
+    if release != CURRENT:
         dist /= release
-    else:
+    if release != "r2":
         shutil.copyfile(HERE / "r2/cover.png", out / "cover.png")
     shutil.copyfile(HERE / ICON, out / ICON)
     gallery = [ICON, *(f'gallery/ulu-tooltip-{site.id % 100:02d}.png' for site in LOCATIONS)]
@@ -58,5 +61,5 @@ def build(release="r2.1"):
 
 if __name__ == '__main__':
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--release", choices=("r2", "r2.1"), default="r2.1")
+    parser.add_argument("--release", choices=("r2", "r2.1", CURRENT), default=CURRENT)
     build(parser.parse_args().release)

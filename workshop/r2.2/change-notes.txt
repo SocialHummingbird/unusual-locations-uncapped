@@ -1,0 +1,5 @@
+r2.2 · Untainted
+
+The Pilgrims’ Encampment and Grail Chapel now give +2 Untainted. The Lizardmen Quarter gives +8 Untainted. All three were increasing every type of corruption by mistake.
+
+The fix applies as soon as you load your campaign. You can keep the buildings you already have. Look for the green −2 or −8 next to Corruption on the building tooltip.

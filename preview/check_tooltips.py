@@ -9,6 +9,11 @@ from records import read_table
 from tooltips import EVENT, EXPENSIVE, SCOPE, UNITS
 
 
+# The native effect is signed. Its amount is added to each corruption type.
+REDUCTION = "wh3_main_effect_corruption_reduction_buildings"
+CORRECTIONS = {"ulu_pilgrims_1": 2, "ulu_chapel_1": 2, "ulu_charter_lzd_1": 8}
+
+
 def check_tooltips(tables, texts, vanilla, mod):
     items = LOCATIONS + OUTCOMES
     assert len(LOCATIONS) == 47 and len(OUTCOMES) == 277
@@ -110,7 +115,12 @@ def check_tooltips(tables, texts, vanilla, mod):
         assert not re.search(r"(?:5|five) turns|2,000", intro, re.I)
         percentages = re.findall(r"\d+%", intro)
         assert percentages == (["5%", "100%"] if key == "workshop" else []), intro
-    assert "+8 local corruption" in texts["campaign_payload_ui_details_description_ulu_refugees_lzdSECOND"]
+    for level, amount in CORRECTIONS.items():
+        reduction = [row for row in rows[level] if row[0] == REDUCTION]
+        assert reduction == [(REDUCTION, "foreign_building_to_region_own_seen", -amount, "")], (level, reduction)
+    for key in ("campaign_payload_ui_details_description_", "cdir_events_dilemma_choice_details_localised_choice_title_"):
+        assert "+8 Untainted" in texts[key + "ulu_refugees_lzdSECOND"]
+    print("PASS  Encampment and Chapel reduce local corruption by 2, Lizardmen Quarter by 8")
     print(f"PASS  {len(levels)} tooltips, {len(display)} display effects, {len(details)} secondary details, {len(UNITS)} defender types")
 
 
@@ -136,6 +146,11 @@ def compare_release(root, tables, scripts, path_in_pack, mod):
         before = read_table(blob, name)
         after = tables[name]
         if name == "building_effects_junction":
+            # r2 and r2.1 had the sign reversed on these three rows only.
+            for level, amount in CORRECTIONS.items():
+                old = (level, REDUCTION, "foreign_building_to_region_own_seen", amount, amount, 0, "")
+                assert before.count(old) == 1, level
+                before[before.index(old)] = (*old[:3], -amount, -amount, *old[5:])
             after = [row for row in after if not row[1].startswith("ulu_tip_") and row[1] not in (EVENT, EXPENSIVE)]
         elif name == "effects":
             after = [row for row in after if not row[0].startswith("ulu_tip_")]
@@ -143,4 +158,4 @@ def compare_release(root, tables, scripts, path_in_pack, mod):
             before = [(k, i, 1 if k == "ulu_gunners" else p, neg, cat, good and k != "ulu_progress_bill")
                       for k, i, p, neg, cat, good in before]
         assert before == after, name
-    print("PASS  retained r2 SHA-256, existing campaign script and gameplay records")
+    print("PASS  retained r2 SHA-256, unchanged campaign script and only three corrected gameplay rows")

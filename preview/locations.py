@@ -445,7 +445,7 @@ COMMUNITIES = {
     "wef": Community("wh_dlc05_sc_wef_wood_elves", "Wood Elf", "wh_pro04_wef_inf_eternal_guard_ror_0", "Winterheart Guard",
                      "wh_dlc05_wef_inf_eternal_guard_0", "Eternal Guard", "Missile infantry recruited here permanently gain Stalk and Vanguard Deployment."),
     "lzd": Community("wh2_main_sc_lzd_lizardmen", "Lizardmen", "wh2_dlc12_lzd_inf_skink_red_crested_ror_0", "Cohort of Sotek",
-                     SKINK[0], "Red Crested Skinks", "+8 local corruption. Your armies ignore mountain and swamp attrition.", (("cleanse", 8),)),
+                     SKINK[0], "Red Crested Skinks", "+8 Untainted. Your armies ignore mountain and swamp attrition.", (("cleanse", -8),)),
 }
 EFFECTS.update({
     "bill": ("ulu_progress_bill", REGION),
@@ -461,7 +461,7 @@ PILGRIMS = ("wh_dlc07_brt_inf_battle_pilgrims_0",)*3 + ("wh_dlc07_brt_inf_grail_
 LOCATIONS += (
     Location(63732041, "pilgrims", "A Pilgrims’ Encampment", "A Splinter of the Lance",
              "Six men swear they saw the knight break his lance. Three hundred have arrived to venerate the splinter. The baker would like a word.",
-             "pilgrims", 1000, 8, 10, "pilgrims", (("bill", 100), ("cleanse", 2), ("bretonnia", 10)),
+             "pilgrims", 1000, 8, 10, "pilgrims", (("bill", 100), ("cleanse", -2), ("bretonnia", 10)),
              "Feeding 3 Battle Pilgrims and a Grail Reliquae costs 100 gold per turn. Defend the town or have Grail Knights end a later turn here to consecrate a chapel.", PILGRIMS),
     Location(63732042, "cauldron", "An Abandoned Plague Cauldron", "The Last Ladle",
              "The last victim was buried a week ago. Somebody still comes every night to stir the pot.",
