@@ -1,0 +1,59 @@
+Immortal Empires start command and loaded mod
+game_startup_mode campaign "wh3_main_combi" "wh_main_emp_empire";
+mod "uncapped_unusual_locations.pack";
+Loading mod file [script\campaign\mod\uncapped_unusual_locations.lua]
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+uncapped_unusual_locations() not found, continuing
+b493218fbb68ab47993208215ba53a807ee360c12665c533df17286746cf916f  uncapped_unusual_locations.pack
+
+Copy of the new quick save and subsequent launch
+283de8df0d4404791c06e9c82bb07bf31b6f3eb9c525e73b377f2e7dc4e79c50  clean-r21.save
+game_startup_mode campaign_load "clean-r21.save";
+mod "uncapped_unusual_locations.pack";
+Loading mod file [script\campaign\mod\uncapped_unusual_locations.lua]
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+uncapped_unusual_locations() not found, continuing
+b493218fbb68ab47993208215ba53a807ee360c12665c533df17286746cf916f  uncapped_unusual_locations.pack
+
+Staged campaign alongside three companion mods
+game_startup_mode campaign_load "r2-progress.save";
+mod "uncapped_unusual_locations.pack";
+mod "zz_ulu_paths_trial.pack";
+mod "uncapped_corruption.pack";
+mod "uncapped_public_order.pack";
+mod "uncapped_ambush.pack";
+Mod [script\campaign\mod\uncapped_ambush.lua] loaded successfully
+Mod [script\campaign\mod\uncapped_ambush_terrain.lua] loaded successfully
+Mod [script\campaign\mod\uncapped_corruption.lua] loaded successfully
+Mod [script\campaign\mod\uncapped_public_order.lua] loaded successfully
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+Mod [script\campaign\mod\zz_ulu_paths_trial.lua] loaded successfully
+first tick wh3_dlc29_nag_host_of_nagash
+wh3_main_combi_region_altdorf scrap nil nil 28
+wh3_main_combi_region_eilhart muster ulu_muster nil 0
+wh3_main_combi_region_ubersreik free nil nil 0
+wh3_main_combi_region_grunburg crown nil true 0
+changed wh_main_emp_empire nil
+spread true
+wh3_main_combi_region_ubersreik crown nil
+wh3_main_combi_region_black_pyramid_of_nagash crown true
+moved true
+wh3_main_combi_region_ubersreik crown nil
+wh3_main_combi_region_grunburg crown true
+
+Spread and relocation save reloaded with delivery pack, external UI probe and three companion mods
+game_startup_mode campaign_load "r21-spread.save";
+mod "uncapped_unusual_locations.pack";
+mod "zz_ulu_paths_trial.pack";
+mod "uncapped_corruption.pack";
+mod "uncapped_public_order.pack";
+mod "uncapped_ambush.pack";
+b493218fbb68ab47993208215ba53a807ee360c12665c533df17286746cf916f  uncapped_unusual_locations.pack
+8003c282f3957c408f786554ebe573f56bbe0cc02fd953f3c4b7e5c5138cbd18  r21-spread.save
+wh3_main_combi_region_altdorf scrap 28 nil
+    building_info_generic_entry0 690 783 400 30 [[col:yellow]]Scraplauncher construction 28% per turn[[/col]][[img:icon_tooltip_available]][[/img]]
+wh3_main_combi_region_grunburg crown 0 true
+    building_info_generic_entry4 1434 881 400 49 [[col:green]][[col:yellow]]End a turn here with a Hero outside an army to investigate[[/col]][[/col]]
+wh3_main_combi_region_ubersreik crown 0 nil
+    building_info_generic_entry3 1226 851 400 30 [[col:yellow]]2% chance of an uprising each turn[[/col]]
+    building_info_generic_entry4 1226 881 400 49 [[col:green]][[col:yellow]]End a turn here with a Hero outside an army to investigate[[/col]][[/col]]

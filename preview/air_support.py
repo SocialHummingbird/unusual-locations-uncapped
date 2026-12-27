@@ -103,5 +103,5 @@ def air_support(tables, loc):
         "seats": "Local recruits available %n", "reserve": "Gyrocopters waiting %n",
     }.items():
         key = "ulu_progress_" + kind
-        tables["effects"].append((key, "growth.png", 1, "growth.png", "campaign", kind != "risk"))
+        tables["effects"].append((key, "growth.png", 1, "growth.png", "campaign", kind not in ("bill", "risk")))
         loc["effects_description_" + key] = label

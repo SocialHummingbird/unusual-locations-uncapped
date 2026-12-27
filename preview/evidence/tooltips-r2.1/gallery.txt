@@ -1,0 +1,7 @@
+PASS  48 unique images in order, full-size links, next, previous, wraparound and cursor keys
+PASS  No horizontal overflow at 688px
+PASS  No horizontal overflow at 390px
+PASS  51 archived files, CRC, local paths, unchanged Marienburg cover and launcher, same description
+PASS  All 47 PNGs match the 688 px campaign captures
+b9093d9b23d30dac11f8099a943ff55d23ff533406fbfdf09204f55a3f769048 dist-preview/Unusual Locations Uncapped Workshop preview.zip
+PASS  Public Steam gallery order at 116, 637 and 5,000 px. All 49 originals matched and all 196 original and resized image requests passed.

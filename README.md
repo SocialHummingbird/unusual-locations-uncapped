@@ -12,15 +12,17 @@ You can still only have one at a time. Each type keeps its usual campaign limit,
 
 ## Immortal Empires
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [Download r2](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2) · [Offline gallery](<dist-preview/Unusual Locations Uncapped Workshop preview.zip>) · [Changelog](CHANGELOG.md) · [Release record](workshop/uncapped_unusual_locations.json)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [Download r2.1](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.1) · [Offline gallery](<dist-preview/Unusual Locations Uncapped Workshop preview.zip>) · [Changelog](CHANGELOG.md) · [Release record](workshop/uncapped_unusual_locations.json)
 
 There are **47 new Unusual Locations** to discover in Immortal Empires. From turn 5 onwards, the game sometimes has a second go if it hasn’t placed a location that turn. The original locations get the extra chances too.
 
 Suppose you pull down the Healer’s Camp and get the False Beacon instead. You’ll earn 40% more from Marienburg’s port at the cost of 5 Control in the province. If Wulfrik sails into the adjoining sea region, his army suffers 8% attrition a turn. If you sail out to meet him, so does yours. You’re quite safe in port.
 
+Hover over a building to see what might happen there. The Black Coach counts the blood flasks you’ve filled and the Gnoblar Scrapheap shows the chance of finishing a Scraplauncher this turn.
+
 The gallery shows all 47 building tooltips. The [campaign guide](preview/README.md) also gives away the choices you’ll face and how they turn out.
 
-Keep a separate save and leave the mod enabled for that campaign. Your existing locations, choices and progress carry over from r1. If a new location needs a particular event to happen, the mod can only count what it’s recorded.
+Keep a separate save and leave the mod enabled for that campaign. Your existing locations, choices and progress carry over from r1 and r2. If a new location needs a particular event to happen, the mod can only count what it’s recorded.
 
 Subscribe on Steam or copy the pack and its matching PNG from the GitHub release into the game’s `data` folder and enable the mod in the launcher. Use one copy at a time.
 

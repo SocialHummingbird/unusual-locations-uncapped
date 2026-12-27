@@ -28,6 +28,8 @@ SCHEMA = {
     "building_chain_set_items": (0, "o?so"),
     "building_chains": (10, "sooo?soio??"),
     "building_culture_variants": (5, "sooooo?o?o"),
+    "building_effect_context_expressions": (2, "ss??"),
+    "effects_additional_tooltip_details": (1, "sso"),
     "building_effects_junction": (0, "sssfffs"),
     "building_levels": (3, "ssiiiio??oo?o?fi?io?iioioi?"),
     "building_set_to_building_junctions": (0, "oos?"),

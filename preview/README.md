@@ -2,13 +2,23 @@
 
 The False Beacon can bring a good deal of money into Marienburg. It can also make the place rather difficult to govern. If you can spare the Control, keep it. If you’d sooner take your chances on the Counting House, you can have the beacon pulled down and another Unusual Location can turn up there later.
 
-[Expanded pack](../dist-preview/uncapped_unusual_locations.pack) · [Original settlement fix](../README.md)
+[r2.1 pack](../dist-preview/uncapped_unusual_locations.pack) · [Previous r2 pack](../dist-preview/r2/uncapped_unusual_locations.pack) · [Original settlement fix](../README.md)
 
-These are alternative builds of the same mod. The expanded pack includes the settlement fix. It adds buildings to the campaign database, so try it on a separate save and keep it enabled for that campaign. Both packs use the same filename. Choose one and copy it into the game’s `data` directory, then enable it in the mod manager.
+These are alternative builds of the same mod. The expanded pack includes the settlement fix. It adds buildings to the campaign database, so try it on a separate save and keep it enabled for that campaign. All builds use the same filename. Choose one and copy it into the game’s `data` directory, then enable it in the mod manager.
+
+## Reading a location in r2.1
+
+Open the settlement’s Unusual Location tab and hover over the building. The Black Coach, for instance, shows how many blood flasks you’ve filled. If you’re at **2/3**, one more battle in that region will fill the last flask. You’ll find out who’s in the coach when the door opens.
+
+A grey line under a condition shows what could apply later. At +24 Control the Last Loaf still has a queue. At +25 the guild can make you an offer. A yellow event notice means there’s a story to follow. Some places give you a more pressing reason to act. Check the warning on the Thirteenth Bell before you decide to keep it.
+
+Let the tooltip settle, then hover over a line with the small eye for details. The Gnoblars’ percentage is their chance of finishing **this turn**. Each subsequent battle in the province adds one percentage point, up to 100%. The original regional effects still show the campaign counters.
+
+Defenders listed under **Additional garrison** fight alongside the units on the cards below them. A Regiment of Renown offered for recruitment still needs hiring.
+
+The [campaign checks](evidence/tooltips-r2.1/README.md) include screenshots of later forms. The tables below also give away the outcomes.
 
 ## Locations 1–10
-
-You’ll get a painting and an explanation when a location appears. Look at the regional effects to see how many wagons or flasks you’ve filled, or the Gnoblars’ current chance of finishing their Scraplauncher.
 
 | Location | Where and when | What you can do |
 | --- | --- | --- |
@@ -98,7 +108,7 @@ The chances below apply when the search reaches an eligible type. Recent events 
 
 | Location | First turn and chance | What to watch for |
 | --- | --- | --- |
-| A Pilgrims’ Encampment | 8 · 10% after a Grail visit, in the Empire, Bretonnia or Kislev | Spend 100 gold a turn for 3 Battle Pilgrims, a Grail Reliquae, +2 Untainted and +10 Bretonnian relations. Defend the town or bring Grail Knights back for the chapel. It adds one Grail Knights unit and gives new provincial cavalry Magical Attacks and +20 charge bonus. Bretonnian owners earn 2 Chivalry a turn. |
+| A Pilgrims’ Encampment | 8 · 10% after a Grail visit, in the Empire, Bretonnia or Kislev | Spend 100 gold a turn for 3 Battle Pilgrims, a Grail Reliquae, +2 local corruption and +10 Bretonnian relations. Defend the town or bring Grail Knights back for the chapel. It adds one Grail Knights unit and gives new provincial cavalry Magical Attacks and +20 charge bonus. Bretonnian owners earn 2 Chivalry a turn. |
 | An Abandoned Plague Cauldron | 5 · 15% after a Nurgle plague ends | Protect local armies at the cost of +8 Nurgle corruption and −40 growth. Nurgle gets 100 Infections instead of losing growth. At 50 corruption, remove 50 and build a hospital, or inflict disease on enemy armies throughout the province and double the Infections. Keeping the brew gives the province three entries in an eligible [Nurgle return draw](../LOCATIONS.md#the-cauldron-and-returning-daemons). |
 | A Greenskin Fightin’ Pit | 5 · 12% for another race taking a Greenskin town | Two Black Orcs defend the pit for −6 Control and −20 growth. Local melee infantry trained in the province gain two ranks. Every third gains five instead and keeps Frenzy. The first champion earns one recruitment slot for Krimson Killerz. |
 | A Burnt-out Witch Hunter’s Residence | 10 · 15% after a Hero is assassinated, for the Empire, Bretonnia or Kislev | One corruption rises by 5, enemy Heroes lose 30 points of action success and all armies lose 1 Stealth in the province. End a turn here with a lone Hero for 4,000 XP. Open a chapter house to wound enemy Heroes and burn out corruption, or send the investigator after enemy cults with +30 points of success and half-price actions. |
@@ -150,6 +160,8 @@ python -B preview/build_preview.py
 python -B preview/check_preview.py
 python -B tests/check.py
 ```
+
+The build goes to `dist-preview/uncapped_unusual_locations.pack`. Keep the r2 file in `dist-preview/r2/` for the baseline comparison.
 
 The checker decodes the packed tables and English text, compares keys and references with the installed database and runs the packaged Lua alongside the game’s original placement, removal, event and save callbacks with simulated campaign interfaces. The original pack is built and tested separately.
 

@@ -1,4 +1,5 @@
 """Build a portable Workshop preview from the in-game building tooltips."""
+from argparse import ArgumentParser
 from html import escape
 from pathlib import Path
 from zipfile import ZipFile, ZipInfo
@@ -10,10 +11,9 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / 'preview'))
 from locations import LOCATIONS
 
-OUT = HERE / 'r2'
 ICON = 'uncapped_unusual_locations.png'
 OFFLINE = 'uncapped_unusual_locations_offline_description.txt'
-ARCHIVE = HERE.parent / 'dist-preview' / 'Unusual Locations Uncapped Workshop preview.zip'
+ARCHIVE = 'Unusual Locations Uncapped Workshop preview.zip'
 
 
 def description():
@@ -26,29 +26,37 @@ def description():
             yield '<p>' + text + '</p>'
 
 
-def build():
-    OUT.mkdir(exist_ok=True)
-    shutil.copyfile(HERE / ICON, OUT / ICON)
+def build(release="r2.1"):
+    out = HERE / release
+    dist = HERE.parent / "dist-preview"
+    out.mkdir(exist_ok=True)
+    if release == "r2":
+        dist /= release
+    else:
+        shutil.copyfile(HERE / "r2/cover.png", out / "cover.png")
+    shutil.copyfile(HERE / ICON, out / ICON)
     gallery = [ICON, *(f'gallery/ulu-tooltip-{site.id % 100:02d}.png' for site in LOCATIONS)]
-    assert sorted((OUT / 'gallery').iterdir()) == [OUT / p for p in gallery[1:]]
+    assert sorted((out / 'gallery').iterdir()) == [out / p for p in gallery[1:]]
     thumbs = []
     for i, path in enumerate(gallery):
         text = 'Launcher emblem' if i == 0 else escape(f'{LOCATIONS[i-1].name} building tooltip')
         thumbs.append(f'<a href="{path}" aria-current="{str(i == 0).lower()}" aria-label="View image {i+1} of {len(gallery)}">'
                       f'<img src="{path}" alt="{text}"></a>')
     page = (HERE / 'preview.template.html').read_text()
-    for key, value in {'MAIN': ICON, 'COUNT': str(len(gallery)), 'THUMBS': '\n'.join(thumbs),
+    for key, value in {'RELEASE': release, 'MAIN': ICON, 'COUNT': str(len(gallery)), 'THUMBS': '\n'.join(thumbs),
                        'CAPTION': 'Launcher emblem', 'DESCRIPTION': '\n'.join(description())}.items():
         page = page.replace(f'@{key}@', value)
     assert not re.search(r'@[A-Z]+@|\[/?(?:url|img|b|h2)\]', page)
-    (OUT / 'preview.html').write_text(page)
-    ARCHIVE.parent.mkdir(exist_ok=True)
-    with ZipFile(ARCHIVE, 'w') as z:
+    (out / 'preview.html').write_text(page)
+    dist.mkdir(parents=True, exist_ok=True)
+    with ZipFile(dist / ARCHIVE, 'w') as z:
         z.writestr(ZipInfo('preview.html'), page.replace('../' + OFFLINE, OFFLINE))
         z.writestr(ZipInfo(OFFLINE), (HERE / OFFLINE).read_bytes())
         for path in ['cover.png', *gallery]:
-            z.writestr(ZipInfo(path), (OUT / path).read_bytes())
+            z.writestr(ZipInfo(path), (out / path).read_bytes())
 
 
 if __name__ == '__main__':
-    build()
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--release", choices=("r2", "r2.1"), default="r2.1")
+    build(parser.parse_args().release)

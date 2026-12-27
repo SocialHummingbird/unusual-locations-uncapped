@@ -1,0 +1,528 @@
+"""Native settlement notices. These keys never go in a bonus or a campaign bundle."""
+
+from collections import Counter
+from dataclasses import dataclass
+
+from locations import ALIGNMENT, ATTRITION
+
+EVENT = "wh3_main_minor_cults_chance_of_event_dummy"
+EXPENSIVE = "wh3_main_foreign_removal_extremely_costly_dummy"
+SCOPE = "region_to_region_own"
+
+
+@dataclass(frozen=True)
+class Notice:
+    key: str
+    text: str = ""
+    icon: str = "diplomacy"
+    colour: str = "yellow"
+    detail: str = ""
+    condition: str = ""
+    live: bool = False
+
+
+def event(condition=""):
+    return Notice(EVENT, condition=condition)
+
+
+def live(key, fallback, icon="growth", detail="", colour="yellow", condition=""):
+    return Notice(key, fallback, icon, colour, detail, condition, True)
+
+
+def benefit(key, text, icon, detail="", condition=""):
+    return Notice(key, text, icon, "green", detail, condition)
+
+
+def danger(key, text, icon="attrition", detail="", condition=""):
+    return Notice(key, text, icon, "red", detail, condition)
+
+
+def hint(key, text, detail="", condition=""):
+    return Notice(key, text, detail=detail, condition=condition)
+
+
+CORRUPTIONS = ("skaven", "vampiric", "chaos", "khorne", "slaanesh", "nurgle", "tzeentch")
+CONDITIONS = {
+    "ulu_uneasy": ("Region.PublicOrder >= -50 && Region.PublicOrder < 0", "When Control is between −50 and −1"),
+    "ulu_prophecy": ("Region.PublicOrder >= 100 && " + " && ".join(
+        f'Region.Province.PooledResourceContextForKey("wh3_main_corruption_{k}").Total == 0' for k in CORRUPTIONS),
+        "When Control is 100 and all corruption is at zero"),
+    "ulu_surplus_four": ("Region.DevelopmentPoints >= 4", "When population surplus is 4 or more"),
+}
+
+# One name for each distinct defender. Count duplicates from the building's
+# armed citizenry list, including units that share a card but have different keys.
+UNITS = {
+    "wh_main_vmp_inf_grave_guard_0": "Grave Guard",
+    "wh_main_vmp_veh_black_coach": "Black Coach",
+    "wh_dlc03_bst_inf_ungor_herd_1": "Ungor Herd",
+    "wh2_main_skv_mon_rat_ogres": "Rat Ogres",
+    "wh2_dlc16_skv_cha_packmaster_0": "Packmaster",
+    "wh_main_grn_inf_night_goblin_fanatics": "Night Goblins (Fanatics)",
+    "wh2_dlc13_emp_cav_empire_knights_ror_1": "Knights of Morr (Empire Knights)",
+    "wh2_dlc12_lzd_inf_skink_red_crested_0": "Red Crested Skinks",
+    "wh_dlc05_wef_inf_wardancers_0": "Wardancers",
+    "wh_dlc06_dwf_inf_bugmans_rangers_0": "Bugman's Rangers",
+    "wh_main_dwf_inf_slayers": "Slayers",
+    "wh2_dlc10_def_mon_feral_manticore_0": "Feral Manticore",
+    "wh2_main_def_mon_war_hydra": "War Hydra",
+    "wh2_main_lzd_mon_carnosaur_0": "Feral Carnosaur",
+    "wh2_dlc09_tmb_mon_ushabti_0": "Ushabti",
+    "wh2_dlc09_tmb_mon_ushabti_1": "Ushabti (Great Bows)",
+    "wh_dlc04_emp_inf_flagellants_0": "Flagellants",
+    "wh3_main_ogr_inf_ironguts_0": "Ironguts",
+    "wh_dlc04_emp_inf_free_company_militia_0": "Free Company Militia",
+    "wh_dlc07_brt_inf_battle_pilgrims_0": "Battle Pilgrims",
+    "wh_dlc07_brt_inf_grail_reliquae_0": "Grail Reliquae",
+    "wh_main_grn_inf_black_orcs": "Black Orcs (Great Weapons)",
+    "wh3_main_ogr_veh_gnoblar_scraplauncher_0": "Gnoblar Scraplauncher",
+    "wh_main_emp_cha_witch_hunter": "Witch Hunter",
+    "wh_main_emp_cha_warrior_priest_0": "Warrior Priest",
+    "wh3_dlc29_emp_cha_priest_of_ulric": "Priest of Ulric",
+    "wh_main_grn_inf_night_goblin_fanatics_1": "Night Goblin Archers (Fanatics)",
+    "wh_main_grn_cha_night_goblin_shaman": "Night Goblin Shaman",
+    "wh_dlc06_grn_inf_squig_herd_0": "Squig Herd",
+    "wh_dlc02_vmp_cav_blood_knights_0": "Blood Knights (Lances)",
+    "wh2_dlc10_dwf_inf_giant_slayers": "Giant Slayers",
+    "wh3_main_ogr_inf_ogres_0": "Ogre Bulls",
+    "wh_main_dwf_inf_ironbreakers": "Ironbreakers",
+    "wh_main_dwf_art_organ_gun": "Organ Guns",
+    "wh2_main_lzd_inf_chameleon_skinks_0": "Chameleon Skinks",
+    "wh2_dlc09_tmb_mon_tomb_scorpion_0": "Tomb Scorpion",
+    "wh2_dlc15_grn_mon_wyvern_waaagh_0": "Feral Wyvern",
+    "wh_main_emp_veh_steam_tank": "Steam Tank",
+    "wh_dlc08_nor_mon_war_mammoth_1": "War Mammoth",
+    "wh_main_grn_art_doom_diver_catapult": "Doom Diver Catapults",
+    "wh_main_grn_art_goblin_rock_lobber": "Goblin Rock Lobbers",
+    "wh_main_emp_art_helstorm_rocket_battery": "Helstorm Rocket Battery",
+    "wh_main_emp_cav_reiksguard": "Reiksguard",
+    "wh_main_brt_cav_grail_knights": "Grail Knights",
+    "wh3_dlc29_emp_cav_knights_of_the_white_wolf": "Knights of the White Wolf",
+    "wh3_main_ksl_cav_war_bear_riders_1": "War Bear Riders",
+    "wh3_main_ogr_mon_stonehorn_0": "Stonehorn",
+    "wh_main_emp_inf_handgunners": "Handgunners",
+    "wh_main_brt_cav_knights_of_the_realm": "Knights of the Realm",
+    "wh3_main_ksl_inf_armoured_kossars_0": "Armoured Kossars",
+    "wh3_main_cth_inf_jade_warriors_0": "Jade Warriors",
+    "wh_main_dwf_inf_longbeards": "Longbeards",
+    "wh2_main_hef_inf_lothern_sea_guard_0": "Lothern Sea Guard",
+    "wh2_main_def_inf_darkshards_0": "Darkshards",
+    "wh_dlc05_wef_inf_eternal_guard_0": "Eternal Guard",
+    "wh3_dlc20_chs_mon_warshrine": "Chaos Warshrine",
+}
+
+STORIES = {
+    "company": "The pay chest is empty. The names on the muster roll have been written in ink this time.",
+    "growers": "The court wizard has taken to wearing a hood. His new assistants are very particular about the light.",
+    "squigs": "The growers have fled. The Squigs ate the last of the props yesterday.",
+    "crypt": "The cemetery register lies open on the gatepost. Someone is ticking off the names as they leave.",
+    "sotek2": "A second cohort files up the steps. The priest has sent for a bigger whetstone.",
+    "sotek3": "There’s no more room on the steps. The priest says there’s plenty on the altar.",
+    "guild": "A guild seal hangs above the door. The prototype has acquired a second barrel.",
+    "keep": "The challenger’s gauntlet hangs above the gate. At dusk the students file into the yard.",
+    "rest": "The last drop went to the innkeeper. He’s expecting a fresh delivery from the mountains.",
+    "oath": "A second axe rests upon the cairn. The hoofprints end here.",
+    "airfield": "The pilot has returned the spanner. He’d now like to borrow the entire meadow.",
+    "regulars": "The cook has ordered a larger spit. His regulars have ordered a second breakfast.",
+    "tollhouse": "The Dwarfs have stamped the invoice paid. They’ve also brought an Organ Gun, just in case.",
+    "bridge": "The toll chain has been taken down. The road is busy again.",
+    "embassy": "The Skinks have accepted the apology. They have yet to return the merchant’s best tablecloth.",
+    "study": "The scholars work behind locked doors. A small blue handprint has appeared on the window.",
+    "awake": "The stone feet have worn a path from the crypt to the gate.",
+    "silent": "The passage down to the crypt has fallen silent.",
+    "order": "The world survived Tuesday. On Wednesday the congregation laid the first stone.",
+    "chick": "Two eggs remain. The first hatchling has eaten its shell and half the nest.",
+    "pair": "Two hungry heads peer over the rim. Something is tapping inside the last egg.",
+    "eyrie": "Instructors come from miles around to watch the Wyverns dive.",
+    "roosted": "The Orcs have chosen their mount. The remaining two are distinctly put out.",
+    "blockhouse": "The commander has stopped asking for a tow. The masons are building round him.",
+    "thaw": "The ice has melted. The graveyard is full of enormous footprints.",
+    "waaagh": "Both batteries have agreed a range. Nobody has thought to tell the village in between.",
+    "sigmar": "The priests have found a hammer callus on the palm. The matter is settled.",
+    "lady": "A drop of clear water rests in the palm. No one has seen it dry.",
+    "ulric": "The wolves of Middenheim bowed their heads as the reliquary passed.",
+    "ursun": "The hand was warm throughout the blizzard. The bear beside it has yet to stir.",
+    "barrow": "Four regiments answer the roll each evening. No one has missed a muster.",
+    "feast": "The Stonehorn has been tethered outside. The cooks think it best to keep it out of sight of the guests.",
+    "quarter": "The auctioneer’s bell now calls the muster.",
+    "chapel": "The splinter rests behind glass. The pilgrims have moved their beds into the nave.",
+    "hospital": "The copper has been scoured bright. Clean linen boils in it day and night.",
+    "strain": "A second ladle hangs beside the pot. There’s a queue for seconds.",
+    "chapter": "A fresh register lies open by the fire. The first page is already full.",
+    "consecrated": "New bearers have shouldered the altar. The voice that answers is their own.",
+    "free": "The bread still comes out hot at dawn. The governor hasn’t seen a bill in weeks.",
+    "launcher": "The Gnoblars have run out of scrap. The governor has taken to counting his cutlery.",
+    "retinue": "The carriage curtains are open. A footman is counting the guests.",
+    "remains": "Three men stand watch over the ashes. None will take the night watch alone.",
+}
+
+# Discovery text stays separate from the short, italic building description.
+DISCOVERY = {
+    "muster": "Three Grave Guard defend the settlement. The quartermaster expects a visit.",
+    "workshop": "New artillery in this province gains 4 ranks and 5% range. Artillery defending this settlement gains 100% ammunition. The engineers expect regular orders.",
+    "akshina": "The hunters expose enemy ambushes here and in neighbouring regions. Kislev can see your armies here. Your Lords in the province may learn Assassin Training. A sack or a successful enemy Hero action closes the house.",
+    "coach": "A Black Coach guards the settlement. Each battle in the region fills a blood flask. There’s room for three.",
+    "dragon": "Your armies starting here lose 50% movement. One of your Lords can answer the challenge here from your next turn.",
+    "cairn": "Three Slayers stand guard. Your next victory in the province may put them on the trail.",
+    "nest": "Each victory in this or an adjacent province hatches an egg. The hatchlings eat through the local herds.",
+    "field": "Another regiment of Grave Guard joins the garrison each turn, up to four. Somebody is calling the roll.",
+}
+
+
+def flavour(item):
+    if item.key.startswith("charter_"):
+        return "The keys still hang by the gate. One by one they are finding new doors."
+    return STORIES.get(item.key, item.story)
+
+
+def discovery(item):
+    return item.story + "\n\n" + DISCOVERY.get(item.key, item.rules)
+
+
+NOTICES = {
+    "beacon": [
+        danger("wrecks", f"Attrition {ATTRITION}% per turn for all armies at sea off this port, including your own",
+               detail="Only armies afloat in the sea region served by this port suffer. Docked armies and those protected by a Temple of Manann are safe."),
+    ],
+    "exchange": [
+        benefit("salvage", "Post-battle loot +50% for your armies in this province", "treasury"),
+        live("wagons", "Wagons filled in region effects", "treasury",
+             "Your victories in this province fill one wagon each. The last ruin being resettled brings the reckoning forward. Empty wagons leave without payment."),
+        hint("wagon_trigger", "Win battles here to fill three wagons before the last ruin is resettled"),
+        event(),
+    ],
+    "observatory": [
+        danger("alignment", f"{ALIGNMENT}% chance each turn of +100 Tzeentch corruption for one turn",
+               "corruption_tzeentch", "Lords with armies here may also gain the Tzeentch corruption trait, including enemies. Warriors of Chaos, Norsca, Beastmen, Daemons of Chaos, Tzeentch and Chaos Dwarfs are exempt."),
+        benefit("winds", "Winds of Magic reserve capacity +30 for five turns for your armies starting here",
+                "magic", condition="TzeentchCorruption50"),
+    ],
+    "lanterns": [
+        live("road", "Movement range +30% for your armies starting here", "campaign_movement", colour="green"),
+        live("attack", "An enemy army entering this region may trigger an event", "diplomacy"),
+        danger("dark", "The lamplighters leave after two consecutive turns below 0 Control", "public_order"),
+        live("lit", "Ambush defence +50% for your armies starting here", "icon_effects_ambush",
+             colour="green", condition="PublicOrderGreaterThan50"),
+    ],
+    "muster": [event()],
+    "stromfels": [
+        hint("blessing", "One of your Lords in this province gains Seafarer and Master & Commander at full rank",
+             "The shrine chooses at random among Lords with armies who lack either blessing. It waits if every Lord already has both at full rank."),
+        hint("departure", "The shrine closes once the blessing is bestowed"),
+    ],
+    "crown": [
+        benefit("crown_ambush", "Ambush success +10% for all armies in this province, including enemies", "icon_effects_ambush"),
+        benefit("crown_stealth", "Stealth +1 for all armies in this province, including enemies", "cult"),
+        live("rising", "An active camp has a 2% chance to rise each turn", "cult"),
+        hint("investigate", "End a turn here with a Hero outside an army to investigate"),
+        Notice(EXPENSIVE),
+    ],
+    "pits": [
+        benefit("thing", "Recruit The Thing-Thing as a Regiment of Renown", "unit_capacity",
+                "Skaven gain one extra place for The Thing-Thing. Recruitment costs and upkeep still apply."),
+        danger("rampage", "At least 2% attrition each turn for all armies outside settlements in this province, even if immune",
+               condition="SkavenCorruption100"),
+    ],
+    "caps": [event("ulu_surplus_four")],
+    "growers": [
+        benefit("taste", "New spellcasters in this province gain A Taste for Mad Caps permanently", "experience"),
+    ],
+    "roost": [
+        danger("spies", "Factions of Grand Cathay can see armies here", "cult"),
+        benefit("crowmen", "Enemy Hero action success chance −40% here", "defence"),
+        hint("crow", "1% chance per turn to assassinate one enemy Hero anywhere in your lands",
+             "One roll covers all unwounded Heroes of factions at war with you in regions you own. An immortal target is wounded for five turns instead."),
+        danger("scattered", "The Crowmen leave if the settlement is sacked", "cult"),
+    ],
+    "garden": [
+        benefit("morr", "Graves sealed against Raise Dead in this region", "defence",
+                "Local battle casualties cannot supply the graves. The Vampire Counts and Vampire Coast cannot use the Raise Dead button here."),
+    ],
+    "crypt": [benefit("bodies", "Corpses +100 per turn in this province", "corruption_vampiric")],
+    "workshop": [event()],
+    "akshina": [
+        benefit("expose", "Enemy ambushes exposed here and in adjacent regions at turn start", "icon_effects_ambush"),
+        danger("kislev", "Kislevite factions can see your armies here", "cult"),
+        hint("training", "Chance for your Lords in this province to gain Assassin Training",
+             "A Lord in a settlement is more likely to learn the hunters’ ways."),
+        danger("raided", "A sack or a successful enemy Hero action here closes the safe house", "cult"),
+    ],
+    "manann": [
+        benefit("tides", "Movement range +30% for your armies starting in this province", "campaign_movement"),
+        benefit("shelter", "Your armies ignore sea attrition off this province and in adjoining seas", "defence",
+                "Covers the province’s coastal sea regions and the seas adjoining them, even within reach of a False Beacon."),
+        danger("port", "A sack or the loss of the working port ends the blessing", "construction"),
+    ],
+    "dragon": [
+        danger("tithe", "Movement range −50% for your armies starting here", "campaign_movement"),
+        live("challenge", "One of your Lords can answer the challenge here from next turn", "diplomacy"),
+    ],
+    "keep": [
+        benefit("duellists", "Melee attack and melee defence +10% permanently for units recruited in this province", "melee"),
+    ],
+    "dancers": [
+        benefit("dance", "Ambush defence +40% for your armies in this region", "icon_effects_ambush"),
+        hint("last_dance", "The troupe leaves after the first defence of this settlement"),
+    ],
+    "cask": [hint("cask", "An event may trigger when one of your Lords ends a turn here")],
+    "rest": [benefit("rangers", "Select a Lord here to hire up to two rank 5 Bugman’s Rangers", "army",
+                     "Recruitment costs 800 gold per unit. Normal upkeep applies.")],
+    "cairn": [live("hunt", "An event follows your next victory in this province", "diplomacy")],
+    "gyro": [
+        benefit("bombs", "Gyrocopter Bombs ×2 when defending this settlement", "general_ability"),
+        hint("pilot", "Complete construction or repairs here, or end a turn here with artillery"),
+    ],
+    "airfield": [
+        benefit("airfield", "Gyrocopter Bombs ×2 per battle for your armies in this province", "general_ability"),
+        live("reserve", "Check the landing ground for waiting Gyrocopters", "army"),
+    ],
+    "zoo": [
+        live("risk", "Current escape risk in region effects", "attrition"),
+        danger("low", "10% chance of escape per turn", condition="ulu_uneasy"),
+        danger("riot", "25% chance of escape per turn", condition="PublicOrderLessThan-50"),
+    ],
+    "loft": [
+        benefit("pigeons", "Pigeon Bombs ×3 when defending this settlement", "general_ability"),
+        benefit("pigeon_hero", "Pigeon Bombs +1 per battle for Heroes recruited in this province", "general_ability"),
+        hint("siege", "Each turn under siege, an 80% chance the besieging army loses 10% strength"),
+        danger("misfire", "Otherwise (20%) the main settlement building takes 25% damage", "construction"),
+        danger("sack", "A sack closes the loft", "construction"),
+    ],
+    "regulars": [live("stock", "Select a Lord here to hire waiting Maneaters", "army", "Once two units are waiting or in service, cooking stops until there is room.")],
+    "arrears": [
+        danger("deduction", "The collectors take 40% of this region’s building income per turn", "treasury"),
+        live("paid", "Gold collected in region effects", "treasury", "If the last Dwarf faction you know dies out, the collectors leave and return your money."),
+        event(),
+    ],
+    "bridge": [benefit("bridge", "Movement range +30% for your armies starting here", "campaign_movement")],
+    "plaque": [
+        live("learned", "Technologies completed in region effects", "experience"),
+        live("relations", "Relations with Lizardmen −10 per completed technology", "diplomacy"),
+        event(),
+    ],
+    "guardians": [
+        hint("walls", "The statues defend intact walls against assault, but cannot sally out"),
+        hint("awaken", "Repel an assault on the settlement to awaken them"),
+    ],
+    "silent": [live("silent", "The guardians need walls and cannot sally while asleep", "defence")],
+    "awake": [benefit("awake", "While the walls stand, the guardians also join sallies", "defence")],
+    "brood": [
+        live("broods", "Broods ready in region effects", "growth", "One brood hatches every two turns, up to three. Using a brood makes room for another."),
+        live("appetite", "Growth −20 per brood in this province", "growth"),
+        live("release", "Release once per siege for 8% damage to besiegers per brood", "attrition"),
+        live("squig_hire", "Broods feed the infestation", "army"),
+    ],
+    "prophet": [
+        benefit("faith", "The garrison is Unbreakable", "defence", condition="PublicOrderLessThan0"),
+        hint("fervour", "Six Flagellants at −25 Control or below, eight at −50 or below",
+             "These totals replace the previous garrison. Every successful settlement defence restores 25 Control."),
+        live("prophecy", "An event will trigger", "diplomacy", condition="ulu_prophecy"),
+    ],
+    "nest": [
+        live("eggs", "Eggs hatched in region effects", "growth", "Each of the first two hatchlings adds a Feral Wyvern to the garrison and 3 Exotic Animals. Each costs 15 growth and 3 Control."),
+        hint("hatching", "A victory in this or an adjacent province hatches an egg. An event follows the third."),
+    ],
+    "eyrie": [benefit("eyrie", "Flying units recruited in this province gain +20% speed and +25 charge bonus permanently", "army")],
+    "roosted": [benefit("wyvern", "Recruit the Crag-Eater as a Regiment of Renown", "unit_capacity")],
+    "tank": [hint("horses", "End a turn here with two or more cavalry or chariot units in one army")],
+    "blockhouse": [benefit("ammo", "Ammunition +50% when defending this settlement", "artillery")],
+    "ice": [hint("thaw", "A battle here involving artillery on either side breaks the ice")],
+    "thaw": [live("mammoth", "Norscan chieftains can hire another Regiment of Renown", "unit_capacity"), benefit("tusk", "Units recruited in this province gain Immunity to Psychology", "defence")],
+    "range": [hint("artillery", "End a turn with artillery garrisoned in this settlement")],
+    "waaagh": [
+        benefit("gun_range", "Range +5% and ammunition +10% for artillery recruited in this province", "artillery"),
+        benefit("gun_damage", "Missile damage +10% and splash damage +30% for the same artillery", "artillery"),
+        danger("gun_accuracy", "Accuracy −30% for that artillery. All five changes are permanent.", "artillery"),
+    ],
+    "saint": [hint("visitor", "An event may trigger when a non-player Empire, Bretonnian or Kislevite army enters this region")],
+    "field": [live("guard", "Grave Guard mustered in region effects", "army",
+                   "One regiment joins the garrison each turn until four have answered."), event()],
+    "market": [
+        live("trade", "Your share of trade in region effects", "treasury",
+             "At the start of your turn you receive 10% of factionwide trade value, including exported goods, rounded to the nearest gold piece.", "green"),
+        live("convoy", "Defeat a Dark Elf or Chaos Dwarf army anywhere", "diplomacy",
+             "If both are extinct, end a turn here with one of your Lords."),
+    ],
+    "pilgrims": [hint("vigil", "Defend this settlement successfully or end a later turn here with Grail Knights")],
+    "chapel": [
+        benefit("blades", "Cavalry recruited in this province gain Magical Attacks and +20 charge bonus permanently", "melee"),
+        live("chivalry", "Bretonnia gains 2 Chivalry per turn", "diplomacy", colour="green"),
+    ],
+    "cauldron": [event("NurgleCorruption50")],
+    "strain": [benefit("sickness", "Disease attrition 10% for enemy armies in this province", "plague")],
+    "hospital": [benefit("hospital", "Your armies and settlements in this province are protected from hostile plagues", "plague",
+                        "Harmful symptoms are suppressed. The infection and its notification may remain.")],
+    "pit": [
+        live("champions", "Recruits trained in region effects", "experience"),
+        benefit("pit_rank", "Local melee infantry recruits in this province gain +2 ranks", "experience"),
+        benefit("winner", "Every third recruit gains +5 ranks instead and permanent Frenzy", "melee"),
+        live("prize", "The first champion earns an extra recruitment place", "unit_capacity"),
+    ],
+    "residence": [
+        hint("inquiry", "End a turn here with a Hero outside an army to investigate and gain 4,000 experience"),
+    ],
+    "chapter": [benefit("questioning", "Each turn the nearest lone enemy Hero in this province is wounded for five turns", "cult")],
+    "burrow": [
+        benefit("tunnels", "Movement range +40% for your armies starting here", "campaign_movement"),
+        danger("exposed", "Ambush defence −40% for your armies here", "icon_effects_ambush"),
+        danger("collapse", "Local Skaven corruption +30 per Under-City destroyed anywhere in your lands", "corruption_skaven",
+               "The first collapse counts. After each one, the search exposes another Under-City in your lands if there is one."),
+        danger("breach", "The tunnels erupt and a hostile army emerges!", condition="SkavenCorruption100"),
+    ],
+    "refugees": [
+        hint("relief", "Upgrade the settlement, reach its maximum tier or resettle a neighbouring ruin",
+             "Only neighbouring ruins recorded when the refugees arrived count. A settlement already at its maximum tier decides immediately."),
+        event(),
+    ],
+    "charter_brt": [benefit("horse_pay", "Cavalry upkeep −30% in this province", "treasury")],
+    "charter_ksl": [
+        benefit("healing", "Casualty replenishment rate +15% for your armies in this province", "army"),
+    ],
+    "charter_hef": [
+        benefit("reserve_winds", "Winds of Magic reserve capacity +30 in this province", "magic"),
+        benefit("mages", "Spellcaster recruit rank +5 in this province", "experience"),
+    ],
+    "charter_def": [benefit("poison", "Missile infantry recruited in this province gain Poison Attacks permanently", "army")],
+    "charter_wef": [benefit("stalk", "Missile infantry recruited in this province gain Stalk and Vanguard Deployment permanently", "army")],
+    "charter_lzd": [benefit("terrain", "Your armies in this province ignore mountain and swamp attrition", "defence")],
+    "warshrine": [
+        live("favours", "Enemy armies destroyed in region effects", "chaos_gifts"),
+        live("voice", "Destroy three enemy field armies anywhere, then end a Lord’s turn here", "diplomacy"),
+    ],
+    "loaf": [event("PublicOrderGreaterThan25")],
+    "free": [event()],
+    "scrap": [
+        live("scrap", "Scraplauncher chance in region effects", "construction",
+             "Each battle fought in this province after the Gnoblars arrive adds one percentage point, up to 100%."),
+        hint("scrap_battle", "+1 percentage point per battle in this province, up to 100%"),
+    ],
+    "coach": [
+        live("flasks", "Blood flasks filled in region effects", "corruption_vampiric",
+             "Every battle in this region fills one flask, whoever fights or wins."),
+        hint("blood", "Each battle in this region fills one flask"),
+        event(),
+    ],
+    "bell": [
+        live("tolls", "Tolls and corruption in region effects", "corruption_skaven",
+             "Each turn there is a 2 in 3 chance of +13 Skaven corruption. Otherwise it falls by 13. "
+             "Up to three tolls are tested in succession. The chance of each is the current Skaven corruption as a percentage. "
+             "Each of the first twelve tolls adds 5 corruption, up to 100. The last toll requires 100."),
+        live("receipts", "Income in region effects", "income", "Gain 13 gold each turn per point of Skaven corruption.", "green"),
+        benefit("bell_winds", "Winds of Magic reserve capacity +13 for your armies in this province", "magic"),
+        hint("silence", "At zero Skaven corruption the Bell falls silent and disappears"),
+        danger("loss", "At 100 Skaven corruption the thirteenth toll hands this settlement to the Skaven!", "corruption_skaven"),
+    ],
+}
+
+
+def shared_notices(key):
+    if key in ("caps", "growers"):
+        amount = 20 if key == "caps" else 40
+        return [benefit("magic_" + key, f"Winds of Magic reserve capacity +{amount} for all armies in this province", "magic"),
+                danger("miscast_" + key, f"Miscast chance +{amount}% for all spellcasters in those armies", "magic")]
+    if key in ("sotek", "sotek2", "sotek3"):
+        return [benefit("sacrifice", "Skaven corruption −30 for each Skaven army defeated in this or an adjacent province", "corruption_skaven",
+                        "The first sacrifice counts. Sacrifices continue after three cohorts have joined the garrison.")]
+    if key in ("workshop", "guild"):
+        return [benefit("range", "Range +5% permanently for artillery recruited in this province", "artillery"),
+                benefit("munitions", "Artillery ammunition +100% when defending this settlement", "artillery")]
+    if key in ("gyro", "airfield"):
+        return [benefit("scouting", "Reveals enemy armies here and in adjacent regions", "defence")]
+    if key in ("kitchen", "regulars"):
+        return [benefit("meals", "Casualty replenishment rate +20% for your armies here", "army"),
+                live("joints", "Joints roasted in region effects", "growth"),
+                hint("dinner", "Start a turn here with a wounded army to roast one joint"),
+                danger("farm", "The kitchen closes without a local farm or tavern", "construction")]
+    if key in ("arrears", "tollhouse"):
+        return [benefit("toll", "Movement range −50% for enemy armies starting here", "campaign_movement")]
+    if key in ("tank", "blockhouse"):
+        return [benefit("cannon", "Steam Cannon ×3 when defending this settlement", "artillery"),
+                benefit("block", "Movement range −40% for enemy armies starting here", "campaign_movement")]
+    if key in ("range", "waaagh"):
+        rate = 4 if key == "waaagh" else 2
+        return [danger("barrage_" + key, f"Attrition {rate}% per turn for all field armies in this province, even if immune"),
+                live("divers", "Doom Diver Strikes for your armies in this province", "artillery", colour="green")]
+    if key in ("maw", "feast"):
+        return [benefit("salvage", "Post-battle loot +50% for your armies in this province", "treasury"),
+                benefit("meat", "Meat +15 for Ogre armies starting in this region", "skaven_food"),
+                live("places", "Places filled in region effects", "growth",
+                     "Fill one place each turn. Add one for a farm or pasture you own in this province and one for the presence of your armies here. Surplus places carry over."),
+                live("feast", "First milestones at 3 and 6 places. Feast every 12 places.", "army",
+                     "A feast restores 10% strength to your surviving units in the province. The first two milestones happen only once.")]
+    if key in ("cauldron", "strain"):
+        return [benefit("plague", "Your armies in this province resist hostile plagues", "plague"),
+                live("brew", "Growth −40 in this province except for Nurgle", "growth"),
+                danger("return", "Triple weight for this province when Nurgle chooses where to return", "corruption_nurgle",
+                       "Only eligible provinces enter the draw. The chance depends on the other provinces in it.")]
+    if key in ("residence", "chapter"):
+        return [live("taint", "Recorded corruption in region effects", "corruption"),
+                benefit("actions", "Enemy Hero action success chance −30% in this province", "defence"),
+                danger("stealth", "Stealth −1 for all armies in this province", "cult")]
+    if key in ("warshrine", "consecrated"):
+        return [benefit("sacrifice_armies", "Enemy armies in this region suffer 10% attrition each turn", "attrition")]
+    return []
+
+
+def extra_notices(item):
+    key = item.key
+    if key in ("cairn", "oath"):
+        yield live("slayers", "Dwarfs can hire up to three rank 5 Slayers here", "army")
+    if key in ("guardians", "awake", "silent"):
+        yield live("statues", "While walled, Tomb Kings gain +2 capacity for both types of Ushabti", "unit_capacity")
+    if key in ("ice", "thaw", "charter_ksl"):
+        yield benefit("snow", "Your armies in this province ignore snow attrition", "defence")
+    relic = key in ("saint", "sigmar", "lady", "ulric", "ursun")
+    if key == "ice" or relic:
+        yield benefit("gold", "+200 gold at the start of your turn", "treasury")
+    if relic:
+        yield danger("faith_lost", "The relic leaves if the last religious building here is lost", "construction")
+    if key in ("sotek", "sotek2", "sotek3"):
+        yield hint("cohorts_" + key, f"Skink cohorts recruited {len(item.units)}/3")
+    if key in ("prophet", "zeal", "frenzy"):
+        yield benefit("prophet_order", "Control +25 after a successful settlement defence", "public_order")
+
+
+def notices(item):
+    key = "bell" if item.key.startswith("bell") else item.key
+    if key in ("zeal", "frenzy"):
+        key = "prophet"
+    elif key in ("chick", "pair"):
+        key = "nest"
+    elif key in ("field1", "field2", "field3", "field4"):
+        key = "field"
+    rows = list(NOTICES.get(key, ())) + shared_notices(key) + list(extra_notices(item))
+    if key == "bell":
+        rows.append(danger(f"cost_{item.cost}", f"Demolition costs {item.cost // 4:,} gold", "treasury"))
+    if item.units:
+        names = ", ".join(f"{n} × {UNITS[u]}" for u, n in Counter(item.units).items())
+        rows.append(benefit(item.key + "_guard", "Garrison   " + names, "defence"))
+    return rows
+
+
+def add_tooltips(items, tables, loc):
+    for key, (expression, heading) in CONDITIONS.items():
+        tables["building_effect_context_expressions"].append((expression, key, False, False))
+        loc["building_effect_context_expressions_display_text_" + key] = heading
+    defined, bindings = {}, {"event": EVENT}
+    for item in items:
+        level = "ulu_" + item.key + "_1"
+        for rank, row in enumerate(notices(item), 2):
+            key = row.key
+            if row.text:
+                key = "ulu_tip_" + key
+                if key not in defined:
+                    defined[key] = row
+                    icon = row.icon + ".png"
+                    tables["effects"].append((key, icon, rank, icon, "campaign", True))
+                    # A literal percent in an effect goes through WH3's %n formatter.
+                    label = row.text.replace("%", "%%")
+                    loc["effects_description_" + key] = f"[[col:{row.colour}]]{label}[[/col]]"
+                    if row.detail:
+                        tables["effects_additional_tooltip_details"].append((key, "ui/campaign ui/effect_bundles/" + icon, None))
+                        loc["effects_additional_tooltip_details_localised_description_" + key] = row.detail
+                    if row.live or row.condition:
+                        bindings[row.key] = key
+                else:
+                    assert defined[key] == row, key
+            tables["building_effects_junction"].append((level, key, SCOPE, 1, 1, 0, row.condition))
+    return ", ".join(f'{k}="{v}"' for k,v in sorted(bindings.items()))

@@ -92,7 +92,7 @@ def add_recruitment(tables, loc, folder):
             ("ulu_gunners", "experience.png", "Recruit rank: %+n for artillery"),
             ("ulu_thing", "unit_capacity.png", "Unit capacity: %+n for The Thing-Thing"),
             ("ulu_sealed", "vampiric_corruption.png", "Raise Dead is forbidden here")]:
-        tables["effects"].append((key, icon, 0, icon, "campaign", True))
+        tables["effects"].append((key, icon, 1 if key == "ulu_gunners" else 0, icon, "campaign", True))
         loc["effects_description_" + key] = title
     tables["effect_bonus_value_unit_record_junctions"].append(("unit_cap", "ulu_thing", ABOMINATION))
     tables["effect_bonus_value_ids_unit_sets"].append(("unit_xp_mod", "ulu_gunners", "all_land_artillery"))

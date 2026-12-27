@@ -1,0 +1,4 @@
+b9b155332016d1795da89022a183c3c76d249e98373ab2c8518431f2e66f32a6  dist-preview/r2/uncapped_unusual_locations.pack
+b493218fbb68ab47993208215ba53a807ee360c12665c533df17286746cf916f  dist-preview/uncapped_unusual_locations.pack
+PASS  Two consecutive builds are byte-identical. Original matches the preserved r2 pack.
+PASS  Matched all 211 shared campaign checks and four placement reports against the preserved r2 pack, line for line.

@@ -19,3 +19,5 @@ The built-in ImageGen tool used the original campaign painting as a reference.
 After the launcher emblem, each PNG shows one location’s building icon and full starting tooltip in catalogue order. The discovery paintings stay in the campaign.
 
 These are screenshots from the English r2 pack at 2560 × 1440. A separate test script placed the starting buildings in a disposable campaign, moved the camera and hid unrelated controls for the capture. The scenery illustrates the locations. It does not establish where a location can spawn. The game supplied the icons, wording and effect rows. Each frame includes the full height of the native tooltip.
+
+The [r2.1 gallery](../workshop/r2.1/preview.html) uses fresh in-game captures at 2560 × 1440. The launcher and Marienburg cover are unchanged. The [campaign record](../preview/evidence/tooltips-r2.1/README.md) describes the staged conditions and links to the later forms separately. Run `python -B workshop/preview.py --release r2.1` to rebuild the local page and portable archive.

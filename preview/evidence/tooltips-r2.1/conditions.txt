@@ -1,0 +1,105 @@
+prophecy ['SITE wh3_main_combi_region_black_pyramid_of_nagash prophet prophet 0', 'phase prophet 0 nil nil'] 521x467+904+535
+condition inactive [[col:green]][[col:green]]The garrison is Unbreakable[[/col]][[/col]]
+condition active [[col:green]][[col:yellow]]An event will trigger[[/col]][[/col]]
+
+blocked ['phase prophet 0 nil nil'] 521x467+904+535
+condition inactive [[col:green]][[col:green]]The garrison is Unbreakable[[/col]][[/col]]
+condition inactive [[col:green]][[col:yellow]]An event will trigger[[/col]][[/col]]
+
+winds ['SITE wh3_main_combi_region_black_pyramid_of_nagash observatory observatory 0', 'phase observatory 0 nil nil'] 521x410+904+592
+condition active [[col:green]][[col:green]]Winds of Magic reserve capacity +30 for five turns for your armies starting here[[/col]][[/col]]
+
+road50 ['SITE wh3_main_combi_region_black_pyramid_of_nagash lanterns lanterns 0', 'phase lanterns 0 nil nil'] 521x478+904+524
+condition active [[col:green]][[col:green]]Ambush defence +50% for your armies starting here[[/col]][[/col]]
+
+loaf-51 ['SITE wh3_main_combi_region_black_pyramid_of_nagash loaf loaf 0', 'phase loaf 0 nil nil'] 521x388+904+614
+condition inactive [[col:green]][[col:yellow]]Chance for events to trigger related to this location[[/col]][[/col]]
+condition active [[col:green]]Control: +10[[/col]]
+
+loaf-50 ['phase loaf 0 nil nil'] 521x388+904+614
+condition inactive [[col:green]][[col:yellow]]Chance for events to trigger related to this location[[/col]][[/col]]
+condition inactive [[col:green]]Control: +10[[/col]]
+
+loaf-26 ['phase loaf 0 nil nil'] 521x388+904+614
+condition active [[col:green]][[col:yellow]]Chance for events to trigger related to this location[[/col]][[/col]]
+condition inactive [[col:green]]Control: +10[[/col]]
+
+kept ['phase free 0 nil nil'] 521x304+904+698
+condition inactive [[col:green]]Control: +10[[/col]]
+
+again ['phase free 0 nil nil'] 521x304+904+698
+condition inactive [[col:green]]Control: +10[[/col]]
+
+bell0 ['SITE wh3_main_combi_region_black_pyramid_of_nagash bell bell 0', 'ulu_chimes ulu_progress_price=4800 ulu_progress_receipts=520 ulu_progress_taint=40 ulu_progress_tolls=3 wh3_main_effect_winds_of_magic_pool_cap=13'] 521x435+904+567
+
+loaf-24 ['SITE wh3_main_combi_region_black_pyramid_of_nagash loaf loaf 0', 'phase loaf 0 nil nil'] 521x388+904+614
+condition inactive [[col:green]][[col:yellow]]Chance for events to trigger related to this location[[/col]][[/col]]
+condition inactive [[col:green]]Control: +10[[/col]]
+
+loaf-25 ['phase loaf 0 nil nil'] 521x388+904+614
+condition active [[col:green]][[col:yellow]]Chance for events to trigger related to this location[[/col]][[/col]]
+condition inactive [[col:green]]Control: +10[[/col]]
+
+loaf-kept ['phase free 0 nil nil'] 521x304+904+698
+condition inactive [[col:green]]Control: +10[[/col]]
+
+moulder99 ['SITE wh3_main_combi_region_black_pyramid_of_nagash pits pits 0', 'phase pits 0 nil nil'] 521x470+904+532
+condition inactive [[col:green]][[col:red]]At least 2% attrition each turn for all armies outside settlements in this province, even if immune[[/col]][[/col]]
+
+moulder100 ['phase pits 0 nil nil'] 521x470+904+532
+condition active [[col:green]][[col:red]]At least 2% attrition each turn for all armies outside settlements in this province, even if immune[[/col]][[/col]]
+
+zoo-boundary ['SITE wh3_main_combi_region_black_pyramid_of_nagash zoo zoo 0', 'phase zoo 0 nil nil'] 521x537+904+465
+condition inactive [[col:green]][[col:red]]25% chance of escape per turn[[/col]][[/col]]
+condition active [[col:green]][[col:red]]10% chance of escape per turn[[/col]][[/col]]
+
+coach-save ['SITE wh3_main_combi_region_black_pyramid_of_nagash coach coach 0', 'phase coach 2 nil nil'] 521x386+904+616
+
+reload ['phase coach 2 nil nil', 'ulu_flasks ulu_progress_flasks=2'] 521x386+904+616
+
+paid ['SITE wh3_main_combi_region_black_pyramid_of_nagash arrears arrears 0', 'phase arrears 1999 nil nil'] 521x375+904+627
+
+field4 ['SITE wh3_main_combi_region_black_pyramid_of_nagash field field 0', 'phase field4 4 nil nil'] 521x356+904+646
+
+bell-2-50 ['SITE wh3_main_combi_region_black_pyramid_of_nagash bell bell 0', 'ulu_chimes ulu_progress_price=4800 ulu_progress_receipts=650 ulu_progress_taint=50 ulu_progress_tolls=2 wh3_main_effect_winds_of_magic_pool_cap=13'] 521x435+904+567
+
+bell-3-40 ['ulu_chimes ulu_progress_price=4800 ulu_progress_receipts=520 ulu_progress_taint=40 ulu_progress_tolls=3 wh3_main_effect_winds_of_magic_pool_cap=13', 'BELL bell70 3'] 521x435+904+567
+
+zoo-51 ['SITE wh3_main_combi_region_black_pyramid_of_nagash zoo zoo 0', 'phase zoo 0 nil nil'] 521x537+904+465
+condition active [[col:green]][[col:red]]25% chance of escape per turn[[/col]][[/col]]
+condition inactive [[col:green]][[col:red]]10% chance of escape per turn[[/col]][[/col]]
+
+zoo-50 ['phase zoo 0 nil nil', 'ulu_contract ulu_progress_risk=25'] 521x537+904+465
+condition inactive [[col:green]][[col:red]]25% chance of escape per turn[[/col]][[/col]]
+condition active [[col:green]][[col:red]]10% chance of escape per turn[[/col]][[/col]]
+
+zoo-1 ['phase zoo 0 nil nil', 'ulu_contract ulu_progress_risk=25'] 521x537+904+465
+condition inactive [[col:green]][[col:red]]25% chance of escape per turn[[/col]][[/col]]
+condition active [[col:green]][[col:red]]10% chance of escape per turn[[/col]][[/col]]
+
+zoo0 ['phase zoo 0 nil nil', 'ulu_contract ulu_progress_risk=25'] 521x537+904+465
+condition inactive [[col:green]][[col:red]]25% chance of escape per turn[[/col]][[/col]]
+condition inactive [[col:green]][[col:red]]10% chance of escape per turn[[/col]][[/col]]
+
+loaf-24 ['SITE wh3_main_combi_region_black_pyramid_of_nagash loaf loaf 0', 'phase loaf 0 nil nil'] 521x388+904+614
+condition inactive [[col:green]][[col:yellow]]Chance for events to trigger related to this location[[/col]][[/col]]
+condition inactive [[col:green]]Control: +10[[/col]]
+
+loaf-25 ['phase loaf 0 nil nil'] 521x388+904+614
+condition active [[col:green]][[col:yellow]]Chance for events to trigger related to this location[[/col]][[/col]]
+condition inactive [[col:green]]Control: +10[[/col]]
+
+invasion ['SITE wh3_main_combi_region_black_pyramid_of_nagash prophet prophet 0', 'phase prophet 0 nil nil'] 521x451+904+551
+condition inactive [[col:green]][[col:green]]The garrison is Unbreakable[[/col]][[/col]]
+condition inactive [[col:red]]Defeat the invading army to save the settlement![[/col]]
+
+free ['SITE wh3_main_combi_region_black_pyramid_of_nagash loaf loaf 0', 'phase free 0 nil nil'] 521x304+904+698
+condition inactive [[col:green]]Control: +10[[/col]]
+
+shrine-3 ['SITE wh3_main_combi_region_black_pyramid_of_nagash warshrine warshrine 0', 'phase warshrine 3 nil nil'] 521x375+904+627
+
+scrap-99 ['SITE wh3_main_combi_region_black_pyramid_of_nagash scrap scrap 2', 'phase scrap 99 nil nil'] 521x375+904+627
+
+scrap-100 ['phase scrap 100 nil nil', 'ulu_chance ulu_progress_chance=100'] 521x375+904+627
+
+launcher ['phase launcher 100 nil nil'] 521x258+904+744

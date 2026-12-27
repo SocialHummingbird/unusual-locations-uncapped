@@ -86,6 +86,7 @@ do
     local function trade_share(f)
         return math.max(0,math.floor(f:trade_value()*0.1+0.5))
     end
+    fourth.trade_share = trade_share
     function fourth.sync(s,r)
         local kind=s.kind
         if not gauges[kind] then return end
@@ -352,6 +353,7 @@ do
         end
         return true
     end
+    fourth.no_slavers = no_slavers
     function fourth.finish(f)
         local s,r=current("range")
         if s then

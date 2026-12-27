@@ -7,6 +7,7 @@ import sys
 
 from build_preview import OUTPUT, ROOT, SCHEMA, SCRIPT, build, rows
 from locations import LOCATIONS, OUTCOMES, ABOMINATION
+from check_tooltips import check_tooltips, compare_release
 
 sys.path.insert(0, str(ROOT / "tests"))
 from check import run_campaign, scripts
@@ -40,7 +41,7 @@ def check(folder):
         path = "db/" + name + "_tables/uncapped_unusual_locations"
         assert read_table(files.pop(path), name) == entries
         original = read_table(vanilla[name], name)
-        column = {"mercenary_pool_to_groups_junctions": 2, "campaign_mercenary_unit_character_level_restrictions": 1, "mercenary_unit_groups": 1, "land_units": 7, "main_units": 14, "unit_variants": 1, "projectile_bombardments": 1,
+        column = {"building_effect_context_expressions": 1, "mercenary_pool_to_groups_junctions": 2, "campaign_mercenary_unit_character_level_restrictions": 1, "mercenary_unit_groups": 1, "land_units": 7, "main_units": 14, "unit_variants": 1, "projectile_bombardments": 1,
                   "effect_bonus_value_faction_junctions": 1, "effect_bonus_value_military_force_ability_junctions": 1, "dilemmas": 1, "incidents": 1, "cdir_events_dilemma_choice_details": 1,
                   "cdir_events_dilemma_option_junctions": 1, "cdir_events_dilemma_payloads": 2,
                   "unit_purchasable_effects_categories": 1, "unit_purchasable_effects": 2,
@@ -52,7 +53,8 @@ def check(folder):
             assert not {r[column] for r in original}.intersection(r[column] for r in entries), name
         assert len(set(entries)) == len(entries), name
         if name == "building_effects_junction":
-            assert {r[-1] for r in entries} <= {r[-1] for r in original}
+            conditions = read_table(vanilla["building_effect_context_expressions"], "building_effect_context_expressions")
+            assert {r[-1] for r in entries} <= {""} | {r[1] for r in conditions + tables["building_effect_context_expressions"]}
         if name == "settlement_type_to_building_chains_junctions":
             assert {r[1] for r in entries} == {r[1] for r in original if r[0] == "wh3_main_minor_cult_shallya"}
         if name in ("slot_sets", "slot_set_items", "building_levels", "building_chains"):
@@ -192,6 +194,8 @@ def check(folder):
     assert not re.search(rb":find\([^)]*,\s*1,\s*true\)", mod)
     assert not any(bad in mod for bad in [b"loadstring", b"probe.log", b"debug.getupvalue", b"ULU_TEST"])
     assert not files, list(files)
+    check_tooltips(tables, texts, vanilla, mod)
+    compare_release(ROOT, tables, scripts, SCRIPT, mod)
     print(f"PASS  decoded {len(tables)} tables and {len(texts)} strings, checked vanilla references", flush=True)
     run_campaign(folder / "data_script.pack", mod, "expanded")
 

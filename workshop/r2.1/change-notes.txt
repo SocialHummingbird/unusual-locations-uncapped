@@ -1,0 +1,7 @@
+r2.1 · Building tooltips
+
+How close are the Gnoblars to finishing their Scraplauncher? Hover over the Scrapheap to see this turn’s odds and what you can do to improve them.
+
+All 47 Unusual Locations and their later forms now show their effects, defenders and event conditions on the building. Look for the small eye for more detail. The Black Coach counts blood flasks and the Thirteenth Bell shows how much it’ll cost to pull down.
+
+Your existing locations and their progress carry over from r2.

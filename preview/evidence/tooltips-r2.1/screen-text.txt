@@ -1,0 +1,304 @@
+01  The False Beacon
+Attrition 8% per turn for all armies at sea off this port, including your own • Control: -5 • Income from Ports: +40% (local region)
+
+
+02  The Last Loaf
+Control: +10 • Income from all buildings: -10% (local region) • When Control is 25 or more: • Chance for events to trigger related to this location • When Control is below -50: • Control: +10
+
+loaf-51  Control: +10 • Income from all buildings: -10% (local region) • When Control is 25 or more: • Chance for events to trigger related to this location • When Control is below -50: • Control: +10
+loaf-50  Control: +10 • Income from all buildings: -10% (local region) • When Control is 25 or more: • Chance for events to trigger related to this location • When Control is below -50: • Control: +10
+loaf-24  Control: +10 • Income from all buildings: -10% (local region) • When Control is 25 or more: • Chance for events to trigger related to this location • When Control is below -50: • Control: +10
+loaf-25  Control: +10 • Income from all buildings: -10% (local region) • When Control is 25 or more: • Chance for events to trigger related to this location • When Control is below -50: • Control: +10
+loaf-26  Control: +10 • Income from all buildings: -10% (local region) • When Control is 25 or more: • Chance for events to trigger related to this location • When Control is below -50: • Control: +10
+free  Chance for events to trigger related to this location • Control: +10 • When Control is below -50: • Control: +10
+kept  Chance for events to trigger related to this location • Control: +10 • When Control is below -50: • Control: +10
+again  Chance for events to trigger related to this location • Control: +10 • When Control is below -50: • Control: +10
+suite-ubersreik  Chance for events to trigger related to this location • Control: +10 • When Control is below -50: • Control: +10
+
+03  The Carrion Exchange
+Chance for events to trigger related to this location • Post-battle loot +50% for your armies in this province • Wagons filled 0/3 • Win battles here to fill three wagons before the last ruin is resettled • Control: -4 • Growth: +40 (local province)
+
+wagons  Chance for events to trigger related to this location • Post-battle loot +50% for your armies in this province • Wagons filled 2/3 • Win battles here to fill three wagons before the last ruin is resettled • Control: -4 • Growth: +40 (local province)
+
+04  The Crooked Observatory
+3% chance each turn of +100 Tzeentch corruption for one turn • Research rate: +25 (settlement owner) • Tzeentch corruption: +6 (local region) • When Tzeentch corruption is 50 or more: • Winds of Magic reserve capacity +30 for five turns for your armies starting here
+
+winds  3% chance each turn of +100 Tzeentch corruption for one turn • Research rate: +25 (settlement owner) • Tzeentch corruption: +6 (local region) • When Tzeentch corruption is 50 or more: • Winds of Magic reserve capacity +30 for five turns for your armies starting here
+
+05  The Lantern Road
+Movement range +30% for your armies starting here • An enemy army entering this region may trigger an event • The lamplighters leave after two consecutive turns below 0 Control • Income from all buildings: -15% (local region) • When Control is 50 or more: • Ambush defence +50% for your armies starting here
+
+road50  Movement range +30% for your armies starting here • An enemy army entering this region may trigger an event • The lamplighters leave after two consecutive turns below 0 Control • Income from all buildings: -15% (local region) • When Control is 50 or more: • Ambush defence +50% for your armies starting here
+road  Lamps doused. Ambush success +50% here • The lamplighters leave after two consecutive turns below 0 Control • Income from all buildings: -15% (local region) • When Control is 50 or more: • Ambush defence suspended while the road is dark
+
+06  The Second Muster
+Chance for events to trigger related to this location • Garrison   3 × Grave Guard • Growth: -30 (local province) • Vampiric corruption: +6 (local region) • Recruitment capacity: +2 (settlement owner)
+
+suite-eilhart  A decision awaits you • Garrison   3 × Grave Guard • Growth: -30 (local province) • Vampiric corruption: +6 (local region) • Recruitment capacity: +2 (settlement owner)
+company  Garrison   3 × Grave Guard
+
+07  Shrine of Stromfels
+One of your Lords in this province gains Seafarer and Master & Commander at full rank • The shrine closes once the blessing is bestowed
+
+
+08  A Gnoblar Scrapheap
+Scraplauncher construction 2% per turn • +1 percentage point per battle in this province, up to 100% • Recruitment cost: -30% (local province) • Recruit rank: -2 for all units (local province)
+
+suite-altdorf  Scraplauncher construction 28% per turn • +1 percentage point per battle in this province, up to 100% • Recruitment cost: -30% (local province) • Recruit rank: -2 for all units (local province)
+reload-altdorf  Scraplauncher construction 28% per turn • +1 percentage point per battle in this province, up to 100% • Recruitment cost: -30% (local province) • Recruit rank: -2 for all units (local province)
+scrap-99  Scraplauncher construction 99% per turn • +1 percentage point per battle in this province, up to 100% • Recruitment cost: -30% (local province) • Recruit rank: -2 for all units (local province)
+scrap-100  Scraplauncher construction 100% per turn • +1 percentage point per battle in this province, up to 100% • Recruitment cost: -30% (local province) • Recruit rank: -2 for all units (local province)
+launcher  Garrison   1 × Gnoblar Scraplauncher • Control: -3
+
+09  The Black Coach
+Chance for events to trigger related to this location • Blood flasks filled 0/3 • Each battle in this region fills one flask • Garrison   1 × Black Coach • Vampiric corruption: +8 (local region)
+
+coach-2  Chance for events to trigger related to this location • Blood flasks filled 2/3 • Each battle in this region fills one flask • Garrison   1 × Black Coach • Vampiric corruption: +8 (local region)
+retinue  Garrison   1 × Black Coach • Control: -5 • Diplomatic relations: -5 with Humans, High Elves, Wood Elves, Lizardmen and Dwarfs (settlement owner) • Vampiric corruption: +10 (local region)
+remains  Additional garrison   1 × Warrior Priest, 1 × Priest of Ulric • Corruption: -5 (local region) • Witch Hunter
+suite-coach  Chance for events to trigger related to this location • Blood flasks filled 2/3 • Each battle in this region fills one flask • Garrison   1 × Black Coach • Vampiric corruption: +8 (local region)
+reload  Chance for events to trigger related to this location • Blood flasks filled 2/3 • Each battle in this region fills one flask • Garrison   1 × Black Coach • Vampiric corruption: +8 (local region)
+small-coach  Chance for events to trigger related to this location • Blood flasks filled 2/3 • Each battle in this region fills one flask • Garrison   1 × Black Coach • Vampiric corruption: +8 (local region)
+
+10  Red Crown Encampment
+Ambush success +10% for all armies in this province, including enemies • This location will be extremely costly to remove • Stealth +1 for all armies in this province, including enemies • 2% chance of an uprising each turn • End a turn here with a Hero outside an army to investigate • Garrison   2 × Ungor Herd
+
+crown  Ambush success +10% for all armies in this province, including enemies • This location will be extremely costly to remove • Stealth +1 for all armies in this province, including enemies • 2% chance of an uprising each turn • End a turn here with a Hero outside an army to investigate • Garrison   2 × Ungor Herd
+spent  Ambush success +10% for all armies in this province, including enemies • This location will be extremely costly to remove • Stealth +1 for all armies in this province, including enemies • End a turn here with a Hero outside an army to investigate • Garrison   2 × Ungor Herd
+suite-grunburg  Ambush success +10% for all armies in this province, including enemies • This location will be extremely costly to remove • Stealth +1 for all armies in this province, including enemies • End a turn here with a Hero outside an army to investigate • Garrison   2 × Ungor Herd
+old-camp  Ambush success +10% for all armies in this province, including enemies • This location will be extremely costly to remove • Stealth +1 for all armies in this province, including enemies • End a turn here with a Hero outside an army to investigate • Garrison   2 × Ungor Herd
+camp-ubersreik  Ambush success +10% for all armies in this province, including enemies • This location will be extremely costly to remove • Stealth +1 for all armies in this province, including enemies • 2% chance of an uprising each turn • End a turn here with a Hero outside an army to investigate • Garrison   2 × Ungor Herd
+camp-grunburg  Ambush success +10% for all armies in this province, including enemies • This location will be extremely costly to remove • Stealth +1 for all armies in this province, including enemies • End a turn here with a Hero outside an army to investigate • Garrison   2 × Ungor Herd
+reload-ubersreik  Ambush success +10% for all armies in this province, including enemies • This location will be extremely costly to remove • Stealth +1 for all armies in this province, including enemies • 2% chance of an uprising each turn • End a turn here with a Hero outside an army to investigate • Garrison   2 × Ungor Herd
+reload-grunburg  Ambush success +10% for all armies in this province, including enemies • This location will be extremely costly to remove • Stealth +1 for all armies in this province, including enemies • End a turn here with a Hero outside an army to investigate • Garrison   2 × Ungor Herd
+
+11  Clan Moulder Breeding Pits
+Recruit The Thing-Thing as a Regiment of Renown • Garrison   2 × Rat Ogres, 1 × Packmaster • Control: -10 • Growth: +40 (local province) • Skaven corruption: +6 (local region) • When Skaven corruption is 100 or more: • At least 2% attrition each turn for all armies outside settlements in this province, even if immune
+
+moulder99  Recruit The Thing-Thing as a Regiment of Renown • Garrison   2 × Rat Ogres, 1 × Packmaster • Control: -10 • Growth: +40 (local province) • Skaven corruption: +6 (local region) • When Skaven corruption is 100 or more: • At least 2% attrition each turn for all armies outside settlements in this province, even if immune
+moulder100  Recruit The Thing-Thing as a Regiment of Renown • Garrison   2 × Rat Ogres, 1 × Packmaster • Control: -10 • Growth: +40 (local province) • Skaven corruption: +6 (local region) • When Skaven corruption is 100 or more: • At least 2% attrition each turn for all armies outside settlements in this province, even if immune
+
+12  Mad Cap Mushroom Caverns
+Winds of Magic reserve capacity +20 for all armies in this province • Miscast chance +20% for all spellcasters in those armies • Garrison   1 × Night Goblins (Fanatics) • Control: -5 • Chance of Winds of Magic increasing in strength when changing: +20% (local province) • When population surplus is 4 or more • Chance for events to trigger related to this location
+
+growers  New spellcasters in this province gain A Taste for Mad Caps permanently • Winds of Magic reserve capacity +40 for all armies in this province • Miscast chance +40% for all spellcasters in those armies • Garrison   1 × Night Goblins (Fanatics), 1 × Night Goblin Archers (Fanatics), 1 × Night Goblin Shaman • Control: -10 • Chance of Winds of Magic increasing in strength when changing: +40% (local province)
+squigs  Garrison   5 × Squig Herd • Control: -5 • Growth: -30 (local province)
+
+13  The Moon Empress’s Roost
+Factions of Grand Cathay can see armies here • Enemy Hero action success chance −40% here • 1% chance per turn to assassinate one enemy Hero anywhere in your lands • The Crowmen leave if the settlement is sacked • Diplomatic relations: +5 with Grand Cathay (settlement owner) • Chaos Undivided corruption: +2 (local region) • Khorne corruption: +2 (local region) • Nurgle corruption: +2 (local region) • Skaven corruption: +2 (local region) • Slaanesh corruption: +2 (local region) • Tzeentch corruption: +2 (local region) • Vampiric corruption: +2 (local region)
+
+small-roost  Factions of Grand Cathay can see armies here • Enemy Hero action success chance −40% here • 1% chance per turn to assassinate one enemy Hero anywhere in your lands • The Crowmen leave if the settlement is sacked • Diplomatic relations: +5 with Grand Cathay (settlement owner) • Chaos Undivided corruption: +2 (local region) • Khorne corruption: +2 (local region) • Nurgle corruption: +2 (local region) • Skaven corruption: +2 (local region) • Slaanesh corruption: +2 (local region) • Tzeentch corruption: +2 (local region) • Vampiric corruption: +2 (local region)
+
+14  A Garden of Morr
+Graves sealed against Raise Dead in this region • Garrison   1 × Knights of Morr (Empire Knights) • Vampiric corruption: -10 (local region)
+
+crypt  Corpses +100 per turn in this province • Garrison   3 × Grave Guard • Diplomatic relations: -10 with all Kislev factions (settlement owner) • Diplomatic relations: -10 with Bretonnia (settlement owner) • Diplomatic relations: -10 with Empire (settlement owner) • Vampiric corruption: +4 (local region) • Vampiric corruption in adjacent provinces: +1
+
+15  A Cult of Sotek Sacrificial Pit
+Skaven corruption −30 for each Skaven army defeated in this or an adjacent province • Skink cohorts recruited 1/3 • Garrison   1 × Red Crested Skinks
+
+sotek2  Skaven corruption −30 for each Skaven army defeated in this or an adjacent province • Skink cohorts recruited 2/3 • Garrison   2 × Red Crested Skinks
+sotek3  Skaven corruption −30 for each Skaven army defeated in this or an adjacent province • Skink cohorts recruited 3/3 • Garrison   3 × Red Crested Skinks
+
+16  A Dwarfen Engineers’ Workshop
+Recruit rank: +4 for artillery (local province) • Chance for events to trigger related to this location • Range +5% permanently for artillery recruited in this province • Artillery ammunition +100% when defending this settlement
+
+guild  Recruit rank: +4 for artillery (local province) • Range +5% permanently for artillery recruited in this province • Artillery ammunition +100% when defending this settlement
+
+17  An Akshina Safe House
+Enemy ambushes exposed here and in adjacent regions at turn start • Kislevite factions can see your armies here • Chance for your Lords in this province to gain Assassin Training • A sack or a successful enemy Hero action here closes the safe house
+
+
+18  A Temple of Manann
+Movement range +30% for your armies starting in this province • Your armies ignore sea attrition off this province and in adjoining seas • A sack or the loss of the working port ends the blessing
+
+
+19  A Blood Dragon’s Challenge
+Movement range −50% for your armies starting here • One of your Lords can answer the challenge here from next turn
+
+duel  Movement range −50% for your armies starting here • Defeat the Blood Dragon’s army to win the duel
+keep  Melee attack and melee defence +10% permanently for units recruited in this province • Garrison   1 × Blood Knights (Lances) • Vampiric corruption: +10 (local region)
+
+20  A Troupe of Wardancers
+Ambush defence +40% for your armies in this region • The troupe leaves after the first defence of this settlement • Garrison   2 × Wardancers
+
+
+21  A Forgotten Cask of Bugman’s XXXXXX
++500 gold at the start of your turn (local region) • An event may trigger when one of your Lords ends a turn here • Garrison   2 × Bugman's Rangers
+
+rest  +500 gold at the start of your turn (local region) • Select a Lord here to hire up to two rank 5 Bugman’s Rangers • Garrison   2 × Bugman's Rangers
+
+22  A Slayer’s Last Stand
+An event follows your next victory in this province • Garrison   3 × Slayers
+
+hunt  Hunt down the Beastlord’s army • Garrison   3 × Slayers
+oath  Garrison   3 × Giant Slayers
+
+23  A Stranded Dwarfen Gyrocopter
+Gyrocopter Bombs ×2 when defending this settlement • Complete construction or repairs here, or end a turn here with artillery • Reveals enemy armies here and in adjacent regions
+
+airfield  Gyrocopter Bombs ×2 per battle for your armies in this province • Reveals enemy armies here and in adjacent regions
+
+24  The Abandoned Menagerie
++1200 gold at the start of your turn (local region) • No escape risk at 0 Control or above • Additional garrison   1 × Feral Manticore, 1 × Feral Carnosaur • Growth: -40 (local province) • When Control is below -50: • 25% chance of escape per turn • When Control is between −50 and −1 • 10% chance of escape per turn • War Hydra
+
+zoo-51  +1200 gold at the start of your turn (local region) • Current escape risk 25% per turn • Additional garrison   1 × Feral Manticore, 1 × Feral Carnosaur • Growth: -40 (local province) • When Control is below -50: • 25% chance of escape per turn • When Control is between −50 and −1 • 10% chance of escape per turn • War Hydra
+zoo-50  +1200 gold at the start of your turn (local region) • Current escape risk 10% per turn • Additional garrison   1 × Feral Manticore, 1 × Feral Carnosaur • Growth: -40 (local province) • When Control is below -50: • 25% chance of escape per turn • When Control is between −50 and −1 • 10% chance of escape per turn • War Hydra
+zoo-1  +1200 gold at the start of your turn (local region) • Current escape risk 10% per turn • Additional garrison   1 × Feral Manticore, 1 × Feral Carnosaur • Growth: -40 (local province) • When Control is below -50: • 25% chance of escape per turn • When Control is between −50 and −1 • 10% chance of escape per turn • War Hydra
+zoo0  +1200 gold at the start of your turn (local region) • No escape risk at 0 Control or above • Additional garrison   1 × Feral Manticore, 1 × Feral Carnosaur • Growth: -40 (local province) • When Control is below -50: • 25% chance of escape per turn • When Control is between −50 and −1 • 10% chance of escape per turn • War Hydra
+zoo-boundary  +1200 gold at the start of your turn (local region) • Current escape risk 10% per turn • Additional garrison   1 × Feral Manticore, 1 × Feral Carnosaur • Growth: -40 (local province) • When Control is below -50: • 25% chance of escape per turn • When Control is between −50 and −1 • 10% chance of escape per turn • War Hydra
+
+25  The Pigeon Loft
+Pigeon Bombs ×3 when defending this settlement • Pigeon Bombs +1 per battle for Heroes recruited in this province • Each turn under siege, an 80% chance the besieging army loses 10% strength • Otherwise (20%) the main settlement building takes 25% damage • A sack closes the loft
+
+
+26  The Halfling’s Kitchen
+Casualty replenishment rate +20% for your armies here • Joints roasted 0/3 • Start a turn here with a wounded army to roast one joint • The kitchen closes without a local farm or tavern
+
+two  Casualty replenishment rate +20% for your armies here • Joints roasted 2/3 • Start a turn here with a wounded army to roast one joint • The kitchen closes without a local farm or tavern
+regulars  Casualty replenishment rate +20% for your armies here • Maneaters waiting 0/2. Select a Lord here to hire them. • Joints roasted 0/3 • Start a turn here with a wounded army to roast one joint • The kitchen closes without a local farm or tavern • Garrison   3 × Ogre Bulls • Growth: -30 (local province)
+stock  Casualty replenishment rate +20% for your armies here • Maneaters waiting 2/2. Select a Lord here to hire them. • Joints roasted 2/3   Cooking paused at capacity • Start a turn here with a wounded army to roast one joint • The kitchen closes without a local farm or tavern • Garrison   3 × Ogre Bulls • Growth: -30 (local province)
+
+27  The Unpaid Toll
+Chance for events to trigger related to this location • The collectors take 40% of this region’s building income per turn • Gold collected 0/2,000 • Movement range −50% for enemy armies starting here
+
+paid  Chance for events to trigger related to this location • The collectors take 40% of this region’s building income per turn • Gold collected 1999/2,000 • Movement range −50% for enemy armies starting here
+tollhouse  Garrison   2 × Ironbreakers, 1 × Organ Guns • Movement range −50% for enemy armies starting here
+bridge  Movement range +30% for your armies starting here • Income from all buildings: +20% (local region)
+
+28  A Misplaced Plaque of the Old Ones
+Chance for events to trigger related to this location • Technologies completed 0/3 • Relations with Lizardmen 0 (−10 per technology) • Research rate: +40 (settlement owner)
+
+learned  Chance for events to trigger related to this location • Technologies completed 2/3 • Relations with Lizardmen -20 (−10 per technology) • Research rate: +40 (settlement owner)
+embassy  Garrison   2 × Chameleon Skinks • Diplomatic relations: +40 with Lizardmen (settlement owner)
+study  Diplomatic relations: -60 with Lizardmen (settlement owner) • Research rate: +40 (settlement owner)
+
+29  The Sleeping Guardians
+The statues defend intact walls against assault, but cannot sally out • Repel an assault on the settlement to awaken them • Garrison   4 × Ushabti, 2 × Ushabti (Great Bows)
+
+silent  The sleepers can defend the walls but cannot sally out
+awake  While the walls stand, the guardians also join sallies • Garrison   4 × Ushabti, 2 × Ushabti (Great Bows), 1 × Tomb Scorpion
+
+30  A Squig Infestation
+Broods ready 0/3   One hatches every two turns • Growth 0 (−20 per brood) • Once per siege, all broods attack for 8% damage each
+
+broods  Broods ready 3/3   No room to hatch • Growth -60 (−20 per brood) • Once per siege, all broods attack for 8% damage each
+
+31  The Thirteenth Bell
+Tolls 0/13   Skaven corruption 40 • +520 gold per turn • Winds of Magic reserve capacity +13 for your armies in this province • At zero Skaven corruption the Bell falls silent and disappears • At 100 Skaven corruption the thirteenth toll hands this settlement to the Skaven! • Demolition costs 3,300 gold
+
+bell-2-50  Tolls 2/13   Skaven corruption 50 • +650 gold per turn • Winds of Magic reserve capacity +13 for your armies in this province • At zero Skaven corruption the Bell falls silent and disappears • At 100 Skaven corruption the thirteenth toll hands this settlement to the Skaven! • Demolition costs 4,800 gold
+bell-3-40  Tolls 3/13   Skaven corruption 40 • +520 gold per turn • Winds of Magic reserve capacity +13 for your armies in this province • At zero Skaven corruption the Bell falls silent and disappears • At 100 Skaven corruption the thirteenth toll hands this settlement to the Skaven! • Demolition costs 4,800 gold
+bell-12-99  Tolls 12/13   Skaven corruption 99 • +1287 gold per turn • Winds of Magic reserve capacity +13 for your armies in this province • At zero Skaven corruption the Bell falls silent and disappears • At 100 Skaven corruption the thirteenth toll hands this settlement to the Skaven! • Demolition costs 12,250 gold
+bell-12-100  Tolls 12/13   Skaven corruption 100 • +1300 gold per turn • Winds of Magic reserve capacity +13 for your armies in this province • At zero Skaven corruption the Bell falls silent and disappears • At 100 Skaven corruption the thirteenth toll hands this settlement to the Skaven! • Demolition costs 12,300 gold
+small-bell  Tolls 3/13   Skaven corruption 40 • +520 gold per turn • Winds of Magic reserve capacity +13 for your armies in this province • At zero Skaven corruption the Bell falls silent and disappears • At 100 Skaven corruption the thirteenth toll hands this settlement to the Skaven! • Demolition costs 4,800 gold
+
+32  The Prophet of Doom
+Six Flagellants at −25 Control or below, eight at −50 or below • Control +25 after a successful settlement defence • Garrison   4 × Flagellants • Income from all buildings: -25% (local region) • When Control is negative: • The garrison is Unbreakable • When Control is 100 and all corruption is at zero • An event will trigger
+
+zeal  Six Flagellants at −25 Control or below, eight at −50 or below • Control +25 after a successful settlement defence • Garrison   6 × Flagellants • Income from all buildings: -25% (local region) • When Control is negative: • The garrison is Unbreakable • When Control is 100 and all corruption is at zero • An event will trigger
+frenzy  Six Flagellants at −25 Control or below, eight at −50 or below • Control +25 after a successful settlement defence • Garrison   8 × Flagellants • Income from all buildings: -25% (local region) • When Control is negative: • The garrison is Unbreakable • When Control is 100 and all corruption is at zero • An event will trigger
+prophecy  Six Flagellants at −25 Control or below, eight at −50 or below • Control +25 after a successful settlement defence • Garrison   4 × Flagellants • Income from all buildings: -25% (local region) • When Control is negative: • The garrison is Unbreakable • When Control is 100 and all corruption is at zero • An event will trigger
+blocked  Six Flagellants at −25 Control or below, eight at −50 or below • Control +25 after a successful settlement defence • Garrison   4 × Flagellants • Income from all buildings: -25% (local region) • When Control is negative: • The garrison is Unbreakable • When Control is 100 and all corruption is at zero • An event will trigger
+invasion  Six Flagellants at −25 Control or below, eight at −50 or below • Control +25 after a successful settlement defence • Garrison   4 × Flagellants • Income from all buildings: -25% (local region) • When Control is negative: • The garrison is Unbreakable • Defeat the invading army to save the settlement!
+order  Relations with factions that favour no corruption: +10 (settlement owner) • Garrison   4 × Flagellants, 1 × Warrior Priest • Iron resource production: 5 ingots (local region) • Marble resource production: 5 slabs (local region) • Medicinal Plants resource production: 5 bundles (local region) • Wine resource production: 5 barrels (local region) • Control: +5 • Corruption: -5 (local region) • Income from all buildings: +5% (local province)
+
+33  A Wyvern’s Nest
+Eggs hatched 0/3 • A victory in this or an adjacent province hatches an egg. An event follows the third.
+
+chick  Eggs hatched 1/3 • Exotic Animals resource production: 3 cages (local region) • A victory in this or an adjacent province hatches an egg. An event follows the third. • Garrison   1 × Feral Wyvern • Control: -3 • Growth: -15 (local province)
+pair  Eggs hatched 2/3 • Exotic Animals resource production: 6 cages (local region) • A victory in this or an adjacent province hatches an egg. An event follows the third. • Garrison   2 × Feral Wyvern • Control: -6 • Growth: -30 (local province)
+eyrie  Flying units recruited in this province gain +20% speed and +25 charge bonus permanently • Exotic Animals resource production: 6 cages (local region) • Garrison   2 × Feral Wyvern • Control: -6 • Growth: -30 (local province)
+roosted  Recruit the Crag-Eater as a Regiment of Renown • Exotic Animals resource production: 6 cages (local region) • Garrison   2 × Feral Wyvern • Control: -6 • Growth: -30 (local province)
+
+34  A Stranded Steam Tank
+End a turn here with two or more cavalry or chariot units in one army • Steam Cannon ×3 when defending this settlement • Movement range −40% for enemy armies starting here • Income from all buildings: -30% (local region)
+
+blockhouse  Ammunition +50% when defending this settlement • Steam Cannon ×3 when defending this settlement • Movement range −40% for enemy armies starting here • Garrison   1 × Steam Tank
+
+35  The Frozen Mammoth
+A battle here involving artillery on either side breaks the ice • Ivory resource production: 2 tusks (local region) • Furs resource production: 4 bundles (local region) • Salt resource production: 2 barrels (local region) • Your armies in this province ignore snow attrition • +200 gold at the start of your turn
+
+thaw  Your armies in this province ignore snow attrition • Units recruited in this province gain Immunity to Psychology • Garrison   1 × War Mammoth
+
+36  A Doom Diver Proving Ground
+End a turn with artillery garrisoned in this settlement • Attrition 2% per turn for all field armies in this province, even if immune • Doom Diver Strikes ×2 per battle for your armies in this province • Diplomatic relations: +20 with Greenskins (settlement owner) • Growth: -20 (local province)
+
+waaagh  Range +5% and ammunition +10% for artillery recruited in this province • Missile damage +10% and splash damage +30% for the same artillery • Doom Diver Strikes ×2 per battle for your armies in this province • Accuracy −30% for that artillery. All five changes are permanent. • Attrition 4% per turn for all field armies in this province, even if immune • Control: -10 • Diplomatic relations: +30 with Greenskins (settlement owner) • Garrison   1 × Doom Diver Catapults, 1 × Goblin Rock Lobbers, 1 × Helstorm Rocket Battery, 1 × Organ Guns • Growth: -20 (local province) • Income from all buildings: -5% (local province)
+small-waaagh  Range +5% and ammunition +10% for artillery recruited in this province • Missile damage +10% and splash damage +30% for the same artillery • Doom Diver Strikes ×2 per battle for your armies in this province • Accuracy −30% for that artillery. All five changes are permanent. • Attrition 4% per turn for all field armies in this province, even if immune • Control: -10 • Diplomatic relations: +30 with Greenskins (settlement owner) • Garrison   1 × Doom Diver Catapults, 1 × Goblin Rock Lobbers, 1 × Helstorm Rocket Battery, 1 × Organ Guns • Growth: -20 (local province) • Income from all buildings: -5% (local province)
+
+37  The Relic of Saint Someone
+An event may trigger when a non-player Empire, Bretonnian or Kislevite army enters this region • The relic leaves if the last religious building here is lost • +200 gold at the start of your turn • Control: +5
+
+sigmar  Relations with Reikland: +5 (settlement owner) • The relic leaves if the last religious building here is lost • +200 gold at the start of your turn • Garrison   1 × Reiksguard • Control: +5
+lady  Relations with Couronne: +5 (settlement owner) • The relic leaves if the last religious building here is lost • +200 gold at the start of your turn • Control: +5 • Grail Knights
+ulric  Relations with Middenland: +5 (settlement owner) • The relic leaves if the last religious building here is lost • +200 gold at the start of your turn • Garrison   1 × Knights of the White Wolf • Control: +5
+ursun  Relations with the Ice Court: +5 (settlement owner) • The relic leaves if the last religious building here is lost • +200 gold at the start of your turn • Garrison   1 × War Bear Riders • Control: +5
+
+38  A Field of the Restless Dead
+Chance for events to trigger related to this location • Grave Guard mustered 0/4   One regiment per turn • Vampiric corruption: +10 (local region)
+
+field1  Chance for events to trigger related to this location • Grave Guard mustered 1/4   One regiment per turn • Garrison   1 × Grave Guard • Vampiric corruption: +10 (local region)
+field2  Chance for events to trigger related to this location • Grave Guard mustered 2/4   One regiment per turn • Garrison   2 × Grave Guard • Vampiric corruption: +10 (local region)
+field3  Chance for events to trigger related to this location • Grave Guard mustered 3/4   One regiment per turn • Garrison   3 × Grave Guard • Vampiric corruption: +10 (local region)
+field4  Chance for events to trigger related to this location • Grave Guard mustered 4/4   One regiment per turn • Garrison   4 × Grave Guard • Vampiric corruption: +10 (local region)
+barrow  Garrison   4 × Grave Guard
+
+39  A Shrine to the Great Maw
+Post-battle loot +50% for your armies in this province • Meat +15 for Ogre armies starting in this region • Places filled 0/12   +1 per turn, +1 for farms, +1 for armies • One-off milestones at 3 and 6 places. Feast every 12. • Garrison   2 × Ironguts • Growth: -40 (local province)
+
+feast  Post-battle loot +50% for your armies in this province • Meat +15 for Ogre armies starting in this region • Places filled 0/12   +1 per turn, +1 for farms, +1 for armies • One-off milestone at 6 places. Feast every 12. • Garrison   2 × Ironguts, 1 × Stonehorn • Growth: -40 (local province)
+maw6  Post-battle loot +50% for your armies in this province • Meat +15 for Ogre armies starting in this region • Places filled 6/12   +1 per turn, +1 for farms, +1 for armies • Every 12 places heals your armies in the province by 10% • Garrison   2 × Ironguts, 1 × Stonehorn • Growth: -40 (local province)
+maw12  Post-battle loot +50% for your armies in this province • Meat +15 for Ogre armies starting in this region • Places filled 1/12   +1 per turn, +1 for farms, +1 for armies • The Maw once per battle. Every 12 places heals your armies here by 10%. • Garrison   2 × Ironguts, 1 × Stonehorn • Growth: -40 (local province)
+
+40  A Deserted Slave Market
++0 gold per turn (10% of factionwide trade) • Defeat a Dark Elf or Chaos Dwarf army anywhere • Garrison   3 × Free Company Militia • Growth: +60 (local province) • Income from all buildings: -20% (local region)
+
+quarter  Garrison   3 × Free Company Militia • Control: +8 • Growth: +60 (local province) • Income from all buildings: +30% (local region)
+
+41  A Pilgrims’ Encampment
+−100 gold at the start of your turn (local region) • Defend this settlement successfully or end a later turn here with Grail Knights • Additional garrison   3 × Battle Pilgrims • Diplomatic relations: +10 with Bretonnia (settlement owner) • Corruption: +2 (local region) • Grail Reliquae
+
+chapel  −100 gold at the start of your turn (local region) • Cavalry recruited in this province gain Magical Attacks and +20 charge bonus permanently • Additional garrison   3 × Battle Pilgrims • Diplomatic relations: +10 with Bretonnia (settlement owner) • Corruption: +2 (local region) • Grail Reliquae • Grail Knights
+
+42  An Abandoned Plague Cauldron
+Your armies in this province resist hostile plagues • Growth −40 in this province • Triple weight for this province when Nurgle chooses where to return • Nurgle corruption: +8 (local region) • When Nurgle corruption is 50 or more: • Chance for events to trigger related to this location
+
+post-ladle  Your armies and settlements in this province are protected from hostile plagues
+hospital  Your armies and settlements in this province are protected from hostile plagues
+strain  Disease attrition 10% for enemy armies in this province • Your armies in this province resist hostile plagues • Growth −40 in this province • Triple weight for this province when Nurgle chooses where to return • Nurgle corruption: +8 (local region)
+
+43  A Greenskin Fightin’ Pit
+Local melee infantry trained 0/3 • Local melee infantry recruits in this province gain +2 ranks • Every third recruit gains +5 ranks instead and permanent Frenzy • The first champion earns an extra recruitment place • Control: -6 • Garrison   2 × Black Orcs (Great Weapons) • Growth: -20 (local province)
+
+pit2  Recruits trained 2/3   The next is a champion! • Local melee infantry recruits in this province gain +2 ranks • Every third recruit gains +5 ranks instead and permanent Frenzy • The first champion earns an extra recruitment place • Control: -6 • Garrison   2 × Black Orcs (Great Weapons) • Growth: -20 (local province)
+pit0  Local melee infantry trained 0/3 • Local melee infantry recruits in this province gain +2 ranks • Every third recruit gains +5 ranks instead and permanent Frenzy • Control: -6 • Garrison   2 × Black Orcs (Great Weapons) • Growth: -20 (local province)
+
+44  A Burnt-out Witch Hunter’s Residence
+End a turn here with a Hero outside an army to investigate and gain 4,000 experience • Skaven corruption +5 per turn • Enemy Hero action success chance −30% in this province • Stealth −1 for all armies in this province
+
+residence  End a turn here with a Hero outside an army to investigate and gain 4,000 experience • Skaven corruption +5 per turn • Enemy Hero action success chance −30% in this province • Stealth −1 for all armies in this province
+chapter  Each turn the nearest lone enemy Hero in this province is wounded for five turns • Skaven corruption −8 per turn • Enemy Hero action success chance −30% in this province • Stealth −1 for all armies in this province
+
+45  A Skaven Burrow Collapse
+Movement range +40% for your armies starting here • Ambush defence −40% for your armies here • Local Skaven corruption +30 per Under-City destroyed anywhere in your lands • Skaven corruption: +5 (local region) • When Skaven corruption is 100 or more: • The tunnels erupt and a hostile army emerges!
+
+
+46  A Refugee Quarter
+−150 gold at the start of your turn (local region) • Chance for events to trigger related to this location • Upgrade the settlement, reach its maximum tier or resettle a neighbouring ruin • Growth: +80 (local province)
+
+charter_emp  Infantry recruit rank +3 (local province) • Garrison   2 × Handgunners • Growth: +80 (local province) • Global recruitment capacity: +2 (local province)
+charter_brt  Cavalry recruit rank +3 (local province) • Cavalry upkeep −30% in this province • Garrison   2 × Knights of the Realm • Growth: +80 (local province)
+charter_ksl  Casualty replenishment rate +15% for your armies in this province • Your armies in this province ignore snow attrition • Garrison   2 × Armoured Kossars • Growth: +80 (local province)
+charter_cth  Garrison   2 × Jade Warriors • Dyes resource production: 8 ounces (local region) • Medicinal Plants resource production: 8 bundles (local region) • Spices resource production: 8 sacks (local region) • Growth: +80 (local province)
+charter_dwf  Garrison   2 × Longbeards • Growth: +80 (local province) • Construction time: -1 for all buildings (minimum of 1 turn) (local province) • Construction cost: -40% for all buildings (local province)
+charter_hef  Winds of Magic reserve capacity +30 in this province • Spellcaster recruit rank +5 in this province • Garrison   2 × Lothern Sea Guard • Growth: +80 (local province)
+charter_def  Missile infantry recruited in this province gain Poison Attacks permanently • Garrison   2 × Darkshards • Growth: +80 (local province)
+charter_wef  Missile infantry recruited in this province gain Stalk and Vanguard Deployment permanently • Garrison   2 × Eternal Guard • Growth: +80 (local province)
+charter_lzd  Your armies in this province ignore mountain and swamp attrition • Garrison   2 × Red Crested Skinks • Growth: +80 (local province) • Corruption: +8 (local region)
+
+47  A Deserted Chaos Warshrine
+Enemy field armies destroyed 0/3 • Each enemy field army you destroy anywhere earns a Favour • Enemy armies in this region suffer 10% attrition each turn • Chaos Undivided corruption: +8 (local region)
+
+shrine-3  Enemy field armies destroyed 3/3 • End a turn here with the Lord who will answer the shrine • Enemy armies in this region suffer 10% attrition each turn • Chaos Undivided corruption: +8 (local region)
+consecrated  Relations with Chaos-aligned factions +10 (settlement owner) • Garrison   1 × Chaos Warshrine • Enemy armies in this region suffer 10% attrition each turn • Chaos Undivided corruption: +20 (local region)

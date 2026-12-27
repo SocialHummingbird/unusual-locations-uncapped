@@ -11,6 +11,7 @@ sys.path.insert(0, str(ROOT))
 from build import SCRIPT
 from locations import (EFFECTS, LOCATIONS, OUTCOMES, BY_KEY, ATTRITION, ALIGNMENT, DAMAGE,
                        INVESTIGATION_COST, PAIRS, RECENT)
+from tooltips import add_tooltips, discovery, flavour
 from events import DILEMMAS, INCIDENTS, BUNDLES
 
 OUTPUT = ROOT / "dist-preview" / "uncapped_unusual_locations.pack"
@@ -84,12 +85,15 @@ def rows(folder=DEFAULT_DATA):
                     (item.id * 10 + i, 2000, unit, level))
         loc["building_chains_chain_tooltip_" + chain] = item.group
         loc["building_chains_encyclopedia_name_" + chain] = item.name
-        loc["building_chains_encyclopedia_description_" + chain] = item.story
+        loc["building_chains_encyclopedia_description_" + chain] = flavour(item)
         loc["building_culture_variants_name_" + level + "wh2_main_rogue"] = item.name
-        loc["building_short_description_texts_short_description_" + level] = item.rules
+        loc["building_short_description_texts_short_description_" + level] = flavour(item)
         scripts.append(f'    slots.{item.key} = "{slot}"')
         if item in LOCATIONS:
             scripts.append(f'    register("{item.key}", {item.first_turn}, {item.roll}, conditions.{item.requirement})')
+
+    bindings = add_tooltips(LOCATIONS + OUTCOMES, tables, loc)
+    scripts.append("    tooltip_keys = {" + bindings + "}")
 
     for what, (scope, name) in BUNDLES.items():
         key = "ulu_" + what
@@ -101,7 +105,7 @@ def rows(folder=DEFAULT_DATA):
         tables["effects"].append((key, "growth.png", 1, "growth.png", "campaign", True))
         loc["effects_description_" + key] = phrase + (r" %n% per turn" if what == "chance" else r" %n of 3")
 
-    incidents = {f"intro_{x.key}": (x.key, x.name, x.story + "\n\n" + x.rules) for x in LOCATIONS}
+    incidents = {f"intro_{x.key}": (x.key, x.name, discovery(x)) for x in LOCATIONS}
     # Preserve the original incident junction IDs, including the first ten endings.
     first = {x.key for x in LOCATIONS[:10]}
     second = {x.key for x in LOCATIONS[10:20]}
@@ -182,7 +186,7 @@ def build(folder=DEFAULT_DATA):
                f"local field_chance, town_chance = {TRAINING[0]}, {TRAINING[1]}\n"
                f'local prize_unit = "{ABOMINATION}"\n')
     extra = config + "\n".join((HERE / name).read_text(encoding="utf-8")
-                               for name in ("sites.lua", "coasts.lua", "batch2.lua", "third_sites.lua", "fourth_sites.lua", "fifth_sites.lua", "expansion.lua", "armies.lua", "choices.lua", "batch3.lua", "muster.lua", "batch4.lua", "batch5.lua", "turns.lua", "campaign.lua"))
+                               for name in ("sites.lua", "coasts.lua", "batch2.lua", "third_sites.lua", "fourth_sites.lua", "fifth_sites.lua", "tooltips.lua", "expansion.lua", "armies.lua", "choices.lua", "batch3.lua", "muster.lua", "batch4.lua", "batch5.lua", "turns.lua", "campaign.lua"))
     assert extra.count("    -- CATALOGUE") == 1
     files[SCRIPT] = (base + "\n" + extra.replace("    -- CATALOGUE", calls)).encode()
     index, payload = bytearray(), bytearray()
@@ -193,6 +197,6 @@ def build(folder=DEFAULT_DATA):
 
 
 if __name__ == "__main__":
-    OUTPUT.parent.mkdir(exist_ok=True)
+    OUTPUT.parent.mkdir(exist_ok=True, parents=True)
     OUTPUT.write_bytes(build(Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_DATA))
     print(f"{OUTPUT} ({len(LOCATIONS)} additions, {OUTPUT.stat().st_size:,} bytes)")

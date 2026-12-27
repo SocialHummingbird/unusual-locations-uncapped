@@ -55,7 +55,8 @@ def run_campaign(game, mod, *options):
         if "expanded" in options:
             slots = re.findall(r'slots\.(\w+) = "(wh3_main_slot_set_minor_cult_\d+)"', mod.decode())
             (dest / "slots.lua").write_text("return {" + ",".join(f'{slot}="{key}"' for key, slot in slots) + "}")
-            subprocess.run(["lua5.1", str(ROOT / "tests" / "stories.lua")], cwd=dest, check=True)
+            modes = ["tooltips"] if b"ulu_building_tooltips" in mod else []
+            subprocess.run(["lua5.1", str(ROOT / "tests" / "stories.lua"), *modes], cwd=dest, check=True)
 
 
 if __name__ == "__main__":

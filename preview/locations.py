@@ -445,7 +445,7 @@ COMMUNITIES = {
     "wef": Community("wh_dlc05_sc_wef_wood_elves", "Wood Elf", "wh_pro04_wef_inf_eternal_guard_ror_0", "Winterheart Guard",
                      "wh_dlc05_wef_inf_eternal_guard_0", "Eternal Guard", "Missile infantry recruited here permanently gain Stalk and Vanguard Deployment."),
     "lzd": Community("wh2_main_sc_lzd_lizardmen", "Lizardmen", "wh2_dlc12_lzd_inf_skink_red_crested_ror_0", "Cohort of Sotek",
-                     SKINK[0], "Red Crested Skinks", "+8 Untainted. Your armies ignore mountain and swamp attrition.", (("cleanse", 8),)),
+                     SKINK[0], "Red Crested Skinks", "+8 local corruption. Your armies ignore mountain and swamp attrition.", (("cleanse", 8),)),
 }
 EFFECTS.update({
     "bill": ("ulu_progress_bill", REGION),

@@ -1700,4 +1700,205 @@ for choice=0,1 do
     check("Witch Hunter target order and five-turn wounds, choice "..choice,
         table.concat(wounded,",")==(choice==0 and "52" or "51,52,53"))
 end
+
+-- Give the packed UI listener a native-looking settlement tree. No instrumented
+-- version of the renderer or direct access to its local functions is needed.
+if arg[1] == "tooltips" then
+    local function component(id, text, children)
+        local x = {children=children or {}, visible=true, text=text or ""}
+        function x:Id() return id end
+        function x:Find(i) return self.children[i+1] end
+        function x:Visible() return self.visible end
+        function x:SetVisible(v) self.visible=v end
+        function x:ChildCount() return #self.children end
+        function x:GetStateText() return self.text, "" end
+        function x:SetStateText(t) self.text=t end
+        function x:CurrentState() return self.state end
+        function x:SetState(id) self.state=id self.text="dy_effect" end
+        return x
+    end
+    local timer, rows, list
+    UIComponent = function(x) return x end
+    real_timer = {
+        register_repeating=function(name) timer=name end,
+        unregister=function(name) assert(timer==name) timer=nil end
+    }
+    common = {get_localised_string=function(k) return "[[col:yellow]]"..k.."[[/col]]" end}
+    function find_uicomponent(parent, ...)
+        local id=select(select("#",...),...)
+        if id=="settlement_list" then return list end
+        if id=="slots" or id=="building_information" then return parent:Find(0) end
+        if id=="effects_list" then return rows end
+        for _,child in ipairs(parent.children) do if child:Id()==id then return child end end
+        return false
+    end
+    local function draw()
+        emit("RealTimeTrigger",{string=timer})
+    end
+    local function hover(key, region)
+        core.get_ui_root=noop
+        local effect=key=="event" and "wh3_main_minor_cults_chance_of_event_dummy" or "ulu_tip_"..key
+        local text=common.get_localised_string("effects_description_"..effect)
+        local row=component("building_info_generic_entry0","[[col:green]]"..text.."[[/col]][[img:icon_tooltip_available]][[/img]]")
+        rows=component("effects_list",nil,{row,component("building_info_generic_entry1","unrelated")})
+        local slot=component("foreign",nil,{component("tip")})
+        local town=component("CcoCampaignSettlement"..(region or "town1"),nil,{component("slots",nil,{slot})})
+        list=component("settlement_list",nil,{town})
+        emit("PanelOpenedCampaign",{string="settlement_panel"})
+        assert(timer)
+        local before=gold
+        local rolls, dialogs_before, count=#cases, #dialogs, site(1).count
+        for i=1,4 do draw() end
+        assert(gold==before and #cases==rolls and #dialogs==dialogs_before and site(1).count==count)
+        assert(rows.children[2].text=="unrelated")
+        return row
+    end
+    local function leave()
+        emit("PanelClosedCampaign",{string="settlement_panel"})
+        assert(not timer)
+    end
+    local function threshold(kind, prepare_site, key, field, cases)
+        r=place(kind,prepare_site)
+        local label=hover(key)
+        label.Id=function()return "entry_effect0" end
+        for _,pair in ipairs(cases) do
+            r[field]=pair[1]
+            draw()
+            assert(label:CurrentState()==(pair[2] and "active" or "inactive"),kind.." "..pair[1])
+            assert(label.text~="dy_effect")
+        end
+        leave()
+    end
+    local function from(n) return {{n-1,false},{n,true},{n+1,true},{n-1,false}} end
+    threshold("loaf",nil,"event","co",from(25))
+    threshold("loaf",nil,"control","co",{{-51,true},{-50,false},{-49,false}})
+    threshold("lanterns",nil,"lit","co",from(50))
+    threshold("observatory",nil,"winds","tz",from(50))
+    threshold("caps",nil,"event","surplus",from(4))
+    threshold("pits",four,"rampage","rats",{{99,false},{100,true}})
+    threshold("burrow",five,"breach","rats",{{99,false},{100,true}})
+    threshold("cauldron",five,"event","fever",from(50))
+    threshold("prophet",four,"faith","co",{{-1,true},{0,false},{1,false}})
+    threshold("prophet",four,"prophecy","co",{{99,false},{100,true}})
+    threshold("prophet",function(a) four(a) a.co=100 a.rats=1 end,"prophecy","rats",{{1,false},{0,true},{1,false}})
+    check("thresholds refresh in place and retain their captions",true)
+    r=place("coach")
+    local row=hover("flasks")
+    assert(row.text:match("0/3") and row.text:match("icon_tooltip_available"))
+    battle() battle() draw()
+    assert(row.text:match("2/3"))
+    leave()
+    assert(hover("flasks").text:match("2/3"))
+    leave()
+    assert(hover("flasks","town2").text:match("effects_description"))
+    leave()
+    local original=r.owner
+    r.owner={name=function()return "other" end}
+    assert(hover("flasks").text:match("effects_description"))
+    leave()
+    r.owner=original
+    battle() choose(1)
+    check("native hover refreshes 0 to 2 flasks, ignores other towns and owners, preserves one pending choice",
+          site(1).phase=="remains" and #dialogs==1)
+    r=place("zoo",prepare)
+    row=hover("risk")
+    local unit=component("unit_1",nil,{component("unit_name","War Hydra"),component("garrison_size","1")})
+    local entries=component("entry_parent",nil,{unit})
+    table.insert(rows.children,component("building_info_garrison_effects",nil,{entries}))
+    row.text="[[col:green]][[col:green]]Garrison   1 × Feral Manticore, 1 × War Hydra[[/col]][[/col]]"
+    draw()
+    assert(row.text:match("Additional garrison") and row.text:match("Feral Manticore") and not row.text:match("War Hydra"))
+    row.text="[[col:green]][[col:green]]Garrison   1 × War Hydra[[/col]][[/col]]"
+    draw()
+    check("partial and complete native garrisons show each unit once",not row.visible and unit.visible)
+    leave()
+    r=place("crown")
+    row=hover("rising")
+    assert(row.text:match("2%%"))
+    site(1).spent=true
+    draw()
+    check("spent camp drops the uprising row in place",not row.visible)
+    leave()
+    r=place("scrap")
+    row=hover("scrap")
+    assert(row.text:match("2%%"))
+    site(1).count=99
+    battle() battle() draw()
+    check("scrap construction stops at 100 percent without a hover roll",row.text:match("100%%") and #cases==0)
+    leave()
+    r=place("bell",four)
+    local s=site(1)
+    s.count,r.rats,s.phase,r.level=2,50,"bell70","ulu_bell70_1"
+    row=hover("tolls")
+    assert(row.text:match("2/13") and row.text:match("50"))
+    leave()
+    row=hover("receipts")
+    assert(row.text:match("650 gold"))
+    s.count,r.rats=3,40
+    draw()
+    assert(row.text:match("520 gold"))
+    leave()
+    check("same Bell price still reads current tolls and corruption",hover("tolls").text:match("3/13.*40") and #cases==0)
+    leave()
+    for _,v in ipairs({{-51,25},{-50,10},{-49,10},{-1,10},{0,0},{1,0}}) do
+        r=place("zoo",prepare)
+        r.co=v[1]
+        row=hover("risk")
+        assert(v[2]==0 and row.text:match("No escape") or row.text:match(v[2].."%%"))
+        leave()
+        next_turn()
+        assert(r.bundles.ulu_contract.ulu_progress_risk==v[2])
+    end
+    check("display and regional risk agree on both sides of both Menagerie boundaries",true)
+    r=place("pit",five)
+    site(1).count=2
+    row=hover("champions")
+    assert(row.text:match("2/3") and row.text:match("champion"))
+    site(1).count,site(1).winner=0,true
+    draw()
+    leave()
+    check("new cycle clears the champion warning and first unlock",row.text:match("0/3") and not hover("prize").visible)
+    leave()
+    for _,nurgle in ipairs({false,true}) do
+        for i=0,1 do
+            r=place("cauldron",function(a) five(a) a.fever=49 end)
+            if nurgle then r.owner.subculture=culture("wh3_main_sc_nur_nurgle") end
+            row=hover("brew")
+            assert(row.text:match(nurgle and "Infections %+100" or "Growth −40") and #dialogs==0)
+            leave()
+            r.fever=50 next_turn()
+            assert(hover("event").text:match("decision"))
+            leave()
+            choose(i)
+            if i==1 then
+                assert(hover("brew").text:match(nurgle and "Infections %+200" or "Growth −40"))
+                leave()
+            else
+                assert(site(1).phase=="hospital")
+            end
+        end
+    end
+    check("both Cauldron outcomes at 50 for Nurgle and other owners",true)
+    r=place("brood",prepare)
+    assert(not hover("squig_hire").visible)
+    leave()
+    r.owner.subculture=culture("wh_main_sc_grn_greenskins")
+    assert(hover("squig_hire").text:match("Colossal Squig"))
+    leave()
+    r=place("range",four)
+    r.owner.subculture=culture("wh_main_sc_grn_greenskins")
+    assert(hover("divers").text:match("×3"))
+    leave()
+    r.owner.subculture=culture("wh_main_sc_dwf_dwarfs")
+    assert(hover("divers").text:match("×2"))
+    leave()
+    check("Greenskin brood hiring and owner-specific Doom Diver allowance",true)
+    r=place("warshrine",five)
+    row=hover("voice")
+    assert(row.text:match("army"))
+    site(1).count=3
+    draw()
+    check("third Favour switches from field armies to a visiting Lord",row.text:match("Lord"))
+    leave()
+end
 end

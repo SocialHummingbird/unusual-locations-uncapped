@@ -19,6 +19,7 @@ do
         local order = r:public_order()
         return order < -50 and 25 or order < 0 and 10 or 0
     end
+    third.escape_risk = risk
     -- A sally originates during the defender's turn. Stand the unawakened
     -- statues down for the duration of that window and restore them at turn end.
     local function statues(s, r, defending)
