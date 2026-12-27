@@ -349,7 +349,7 @@
   "download_sha256": "b493218fbb68ab47993208215ba53a807ee360c12665c533df17286746cf916f",
   "download_thumbnail_sha256": "cc64df1fc5e23a7738ebf3dac8d031d914e13ad060a2d41d42d8aeffe9e9006d",
   "download_verified_utc": "2026-12-27T10:33:47.7529751+00:00",
-  "verification_scope": "Steamworks and the public Steam API confirmed the existing public item, content manifest, launcher tags and collection membership. The subscribed pack and thumbnail matched the release. The signed-out Workshop page shows the launcher first and 47 updated tooltip captures in catalogue order. All 49 originals matched byte for byte and the thumbnail, slideshow and enlarged images loaded.",
+  "verification_scope": "Steamworks and the public Steam API confirmed the existing public item, content manifest, launcher tags and collection membership. The subscribed pack and thumbnail matched the release. The signed-out Workshop page shows the launcher first and 47 updated tooltip captures in catalogue order. All 49 originals matched byte for byte and the thumbnail, slideshow and enlarged images loaded. Public GitHub release downloads matched the subscribed Steam files.",
   "steam_published_utc": "2026-12-27T09:24:20.569887+00:00",
   "public_page_verified": true,
   "public_details_api_verified": true,
@@ -364,5 +364,6 @@
   },
   "collection_membership_verified": true,
   "collection_added_utc": "2026-12-27T09:24:23.775195+00:00",
-  "collection_verified_utc": "2026-12-27T10:34:23.107557+00:00"
+  "collection_verified_utc": "2026-12-27T10:34:23.107557+00:00",
+  "github_verified_utc": "2026-12-27T10:36:09.950446+00:00"
 }
