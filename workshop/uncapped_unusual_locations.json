@@ -511,13 +511,13 @@
   "steamworks_gallery_order_verified": true,
   "inline_screenshots": [],
   "inline_image_urls": {},
-  "images_verified_utc": "2026-12-27T21:07:37.042467+00:00",
+  "images_verified_utc": "2026-12-27T21:09:20.949960+00:00",
   "download_sha256": "6e2276d5a7333bb2c8b22030c6e1ba53bc9a3601fab195081deb39acbd0ce0cd",
   "download_thumbnail_sha256": "cc64df1fc5e23a7738ebf3dac8d031d914e13ad060a2d41d42d8aeffe9e9006d",
   "download_verified_utc": "2026-12-27T21:07:58.1238277+00:00",
-  "verification_scope": "Steamworks and the public Steam API confirmed the existing public item, content manifest, launcher tags and collection membership. The subscribed pack and thumbnail matched the release. Steamworks returned the original launcher followed by 70 tooltips in order, with four regiment shots immediately after their buildings. The 75 gallery originals and cover matched the uploaded files byte for byte.",
+  "verification_scope": "Steamworks and the public Steam API confirmed the existing public item, content manifest, launcher tags and collection membership. The subscribed pack and thumbnail matched the release. The signed-out Workshop page shows the launcher first and 70 tooltips in order, with four regiment shots immediately after the associated buildings. All 76 originals matched the uploaded files. The thumbnail, slideshow and enlarged images loaded. Public GitHub release downloads matched the subscribed Steam files.",
   "steam_published_utc": "2026-12-27T09:24:20.569887+00:00",
-  "public_page_verified": false,
+  "public_page_verified": true,
   "public_details_api_verified": true,
   "public_verified_utc": "2026-12-27T21:07:59.232476+00:00",
   "github_visibility": "public",
@@ -530,5 +530,6 @@
   },
   "collection_membership_verified": true,
   "collection_added_utc": "2026-12-27T09:24:23.775195+00:00",
-  "collection_verified_utc": "2026-12-27T21:07:59.232476+00:00"
+  "collection_verified_utc": "2026-12-27T21:07:59.232476+00:00",
+  "github_verified_utc": "2026-12-27T21:09:15.631793+00:00"
 }
