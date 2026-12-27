@@ -1,0 +1,16 @@
+START riddle 0
+SITE wh3_main_combi_region_black_pyramid_of_nagash riddle riddle 0
+STATE 3 15472 riddle 0 ulu_riddle riddle nil
+HUNT runaway wh_main_chs_chaos_qb2 956
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100
+Oh! We Know This One! | Help them | Tease them
+STATE 3 15472 none nil nil nil nil
+HUNT runaway wh_main_chs_chaos_qb2 956
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100
+HERO wh3_dlc29_tmb_tomb_herald 6 true false 2
+HERO wh3_main_tze_iridescent_horror_tzeentch 1 false true 1121
+HERO wh3_main_tze_iridescent_horror_tzeentch 15 false true 1149
+HERO wh2_main_lzd_skink_priest_heavens 1 false false 1408
+HERO wh3_main_tze_iridescent_horror_tzeentch 15 false true 1492

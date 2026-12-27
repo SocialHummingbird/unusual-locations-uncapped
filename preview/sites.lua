@@ -1,6 +1,6 @@
 -- All mutable records use region keys, never live campaign interfaces.
 local slots, catalogue, batch, third = {}, {}, {}, {conditions={}}
-local fourth, fifth = {}, {}
+local fourth, fifth, sixth = {}, {}, {}
 local save_key = "ulu_batch_one"
 local function state()
     local data = cm:get_saved_value(save_key)
@@ -91,6 +91,7 @@ local function start(kind, region, marker)
     third.start(s, region)
     fourth.sync(s, region)
     fifth.start(s, region)
+    sixth.start(s, region)
     if kind == "crown" or kind == "exchange" then refresh_province(region) end
     return s
 end
@@ -147,10 +148,11 @@ local function forget(s)
     third.remove(s)
     fourth.remove(s)
     fifth.remove(s)
+    sixth.remove(s)
     if MINOR_CULT_REGIONS[s.key] == s.marker then MINOR_CULT_REGIONS[s.key] = nil end
     local data = catalogue[s.kind].saved_data
     if data.region_key == s.key then retire(data) end
-    if (garrisons[s.phase] or fourth.garrisons[s.kind]) and not changing[s.key] and vacant(s.key) then
+    if (garrisons[s.phase] or fourth.garrisons[s.kind] or sixth.guards[s.phase]) and not changing[s.key] and vacant(s.key) then
         cm:callback(function() recount(s.key) end, 0.1)
     end
     if s.kind == "crown" or s.kind == "exchange" then refresh_province(cm:get_region(s.key)) end

@@ -10,6 +10,7 @@ PRIZES = {
     "pit": ("wh_dlc06_grn_inf_krimson_killerz_0", "Krimson Killerz"),
     **{"company_"+k: (c.regiment, c.title) for k, c in COMMUNITIES.items()},
     "market": ("wh_dlc04_emp_inf_stirlands_revenge_0", "Stirland’s Revenge"),
+    "runaway": ("wh_pro04_chs_art_hellcannon_ror_0", "The Soul of Damnation"),
 }
 
 

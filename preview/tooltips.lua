@@ -9,9 +9,40 @@ do
     local function value(key, s, r)
         local n, phase = s.count, s.phase
         local deciding = s.pending or s.request
-        if key:sub(1,9) == "decision_" then
+        if key == "lastnight" then
+            local k = s.story or 0
+            local line = k < -10 and "Luna told a story. Half the village fled."
+                or k < -5 and "The argument spread to three other taverns."
+                or k < 0 and "Nobody liked the bit where the knight died."
+                or k == 0 and "Both storytellers fell asleep."
+                or k <= 5 and "Somebody bought another round."
+                or k <= 10 and "Even the watch stayed for the ending."
+                or "Judy told the one about the pig."
+            return line .. "  Control " .. string.format("%+d",k), k<0 and "red" or k>0 and "green" or "white"
+        elseif key == "peace" then
+            if s.must_spawn then return "The Knight is preparing to attack", "red" end
+            local need = n<10 and "After ten, the Knight attacks if a Lord of yours is garrisoned here."
+                or "Garrison a Lord here and the Knight will attack."
+            return "Peaceful turns "..n.."/10. "..need.." Any battle in the province resets the count."
+        elseif key == "stocked" and s.goods then
+            local value = phase=="emporium" and 6 or 3
+            return "Produces "..value.." of each per turn   "..table.concat(s.goods,", ")
+        elseif key == "delivery" then
+            local left = math.max(0,(s.due or 0)-cm:turn_number())
+            return "Next magical item in "..left.." turns, then every ten turns"
+        elseif key == "fissure" and s.taint then
+            return corruptions[s.taint].." corruption +10 this turn. One random corruption each turn.", "red"
+        elseif key:sub(1,9) == "decision_" then
             if deciding then return "A decision awaits you" end
-            if key == "decision_muster" then
+            if key == "decision_renderers" and (s.deployed or s.must_spawn) then
+                return "Defeat the Troll army to trigger a dilemma."
+            elseif key == "decision_runaway" then
+                return n.."% chance each turn of a dilemma. Each defensive battle here adds 1 percentage point, up to 100%."
+            elseif key == "decision_curios" then
+                return "Magical items "..n.."/3. Next in "..math.max(0,(s.due or 0)-cm:turn_number()).." turns. Every five turns until the third triggers a dilemma."
+            elseif key == "decision_anvil" then
+                return "Local recruits "..n.."/10. Finish ten in this province to trigger a dilemma."
+            elseif key == "decision_muster" then
                 local left = s.started + 5 - cm:turn_number()
                 if left < 1 then return "The quartermaster is due to call" end
                 local when = left == 1 and "next turn" or "in " .. left .. " turns"
@@ -162,37 +193,6 @@ do
 
     local timer = "ulu_building_tooltips"
     local keys, colours = {}, {}
-    -- Some foreign garrisons expose only part of the roster to the native
-    -- card list. Leave those cards in place and name just the missing units.
-    local function supplement(row, list, label)
-        local cards = find_uicomponent(list, "building_info_garrison_effects")
-        if not cards or not cards:Visible() then return end
-        local entries = find_uicomponent(cards, "entry_parent")
-        if not entries then return end
-        local shown, missing = {}, {}
-        for i = 0, entries:ChildCount() - 1 do
-            local unit = UIComponent(entries:Find(i))
-            if unit:Visible() then
-                local name = find_uicomponent(unit, "unit_name")
-                local size = find_uicomponent(unit, "garrison_size")
-                if name and size then
-                    local id = name:GetStateText()
-                    shown[id] = (shown[id] or 0) + (tonumber((size:GetStateText())) or 0)
-                end
-            end
-        end
-        if not next(shown) then return end
-        for number, unit in label:gmatch("(%d+) × ([^,]+)") do
-            local extra = tonumber(number) - (shown[unit] or 0)
-            if extra > 0 then missing[#missing+1] = extra .. " × " .. unit end
-        end
-        if #missing == 0 then
-            row:SetVisible(false)
-        else
-            row:SetStateText("[[col:green]]Additional garrison   " .. table.concat(missing, ", ") .. "[[/col]]")
-        end
-    end
-
     -- WH3 caches the grey/active state of contextual entries across hovers.
     -- Re-read the condition without asking the campaign to rebuild the slot.
     local function enabled(key, s, r)
@@ -246,10 +246,7 @@ do
                             row:SetStateText(text) -- SetState restores the template caption.
                         end
                     end
-                    local guard = label and label:match("^%[%[col:green%]%]Garrison   (.*)%[%[/col%]%]$")
-                    if guard then
-                        supplement(row, list, guard)
-                    elseif key then
+                    if key then
                         local display, colour = value(key, s, r)
                         if display == false then
                             row:SetVisible(false)

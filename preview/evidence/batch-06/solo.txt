@@ -1,0 +1,12 @@
+game_startup_mode campaign "wh3_main_combi" "wh_main_emp_empire";
+mod "uncapped_unusual_locations.pack";
+7d0383d2e0db7997141d81c791c06a5510fedc875371d8b160e331a993f8887b  uncapped_unusual_locations.pack
+Verified against the delivery file with cmp. No test listener or probe.
+0252196748bd243687039e4f9aa5602810e36af8d8cce8593b163f0be2f76655  solo6.save
+game_startup_mode campaign "wh3_main_combi" "wh_main_emp_empire";
+mod "uncapped_unusual_locations.pack";
+7d0383d2e0db7997141d81c791c06a5510fedc875371d8b160e331a993f8887b  uncapped_unusual_locations.pack
+Verified against the delivery file with cmp. No test listener or probe.
+
+Last end-turn save
+c038841e00e3935bd3db45b096dcd049bbee61808f5db0cfccefe029856628fc  Host of Nagash_Auto-save.18704703750.save

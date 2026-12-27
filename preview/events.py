@@ -226,3 +226,67 @@ BUNDLES.update({
     "passage": ("region", "The tunnel roads"), "charter": ("region", "A Street of Their Own"),
     "quarantine": ("region", "Plague Hospital"), "breach_warning": ("region", "Skaven below"),
 })
+
+# Site and event share a key in batch six. Keep names separate from the
+# trigger notices so the player sees the offer only on opening the dilemma.
+DILEMMAS.update({
+    "giant": ("giant", "Let Sleeping Giants Lie",
+              "A head the size of a haywain appears over the palisade. He wants breakfast. The brewer has a suggestion of his own.",
+              ("Feed him", "Keep one Giant in the garrison and −20 growth permanently. The road reopens and he will sleep soundly."),
+              ("Get him drunk", "Spend 500 gold. He recalls the ancient memories of his people. Gain +20% research for ten turns. The Giant leaves and the road reopens.")),
+    "renderers": ("renderers", "A Matter of Taste",
+              "A representative of the Grandmarkt Gourmand Club of Altdorf has heard of our particularly fine Trolls. He offers to buy the lot, vats and all.",
+              ("Accept the offer", "Receive 10,000 gold. Close the renderers and end all their effects."),
+              ("Turn them down", "Pay 2,000 gold. Keep −30 growth, Regeneration and 25% weakness to fire for all armies in the province. No more Troll armies will appear.")),
+    "waystone": ("waystone", "The Great Vortex",
+              "The last stain has faded from the land. With the right tools the crack might be sealed. A hammer would suffice for the alternative.",
+              ("Restore the stone", "End the Winds penalty. Gain +15 Untainted in total."),
+              ("Shatter it", "A permanent fissure grants all armies in this province +40 Winds reserve capacity. Lose the cleansing and add +10 of one random corruption each turn.")),
+    "curios": ("curios", "Everything Must Go!",
+              "The market has sold its last curiosity. The proprietor offers us a very good price for the stall. His cousins are already unloading another cart.",
+              ("Give them a lease", "Produce six of each of the same three resources. Pay 300 gold per turn in total. Receive a new magical item every ten turns."),
+              ("Send them away", "Receive an extra rare item. The market closes and the payments end.")),
+    "gallows": ("gallows", "A Shortage of Criminals",
+              "The cells stand empty. The hangman has sent in a list of volunteers. Several names have been crossed out in the same hand.",
+              ("Stop the executions", "Remove the tree. End the Control, growth, corruption and ambush effects."),
+              ("Leave it to the dead", "Lose the Control bonus and growth penalty. Keep +20 Vampiric corruption and +10% friendly ambush success. Three Cairn Wraiths and two Hexwraiths join the garrison.")),
+    "runaway": ("runaway", "Off the Chain",
+              "The smith has a length of black iron ready. He wants his fee in perpetuity. The cannon has begun to wag its tail.",
+              ("Reinforce the chains", "Pay 50 gold a turn. Keep the Hellcannon, −5 Control, +5 Undivided corruption and −5 Chaos Dwarf relations. End the risk."),
+              ("Let it loose", "Lose the location and face a hostile army with Hellcannons. Defeat it to recruit The Soul of Damnation or add one more place for it.")),
+    "anvil": ("anvil", "The Smith’s Due",
+              "Ten regiments equipped, and not a single farthing paid in guild dues. The smiths would like either a pension or a very large hammer.",
+              ("Pay the smiths", "Pay 100 gold each turn. Keep provincial training, −10% building income and −2 Control."),
+              ("Break the Anvil", "Receive a rare weapon. Lose the location. Units already trained keep their improvements.")),
+    "door": ("door", "What’s on the Other Side?",
+             "There is a polite cough from the empty field. A key turns in the lock. Our visitor has a hand on the latch.",
+             ("Open it", "The visiting Hero gains five ranks and a permanent trait granting +15% action success and +20 Winds reserve capacity for their army. The Door disappears."),
+             ("Seal it", "Replace the Door with a Sealed Threshold granting +5 Untainted and −30% enemy Hero action success in the province."),
+             ("Best Leave It Alone…", "Keep +20% research, +5 Tzeentch corruption and −5 Control indefinitely. No further visitors will trouble the Door.")),
+    "riddle": ("riddle", "Oh! We Know This One!",
+               "Our latest discovery answers part of their riddle. The Horrors arrive at the gates, delighted, with eight hundred and eighty-eight supplementary questions.",
+               ("Help them", "Lose 100 percentage points of research rate for ten turns. The cave empties. An immortal rank 15 Exalted Horror Hero joins you with the Nearly There trait, granting +10 research while active."),
+               ("Tease them", "The Cave of Befuddlement keeps all existing effects, adds +10 research and houses one regiment each of Blue, Pink and Exalted Pink Horrors.")),
+})
+for event in ("giant", "renderers"):
+    site, title, story, first, second = DILEMMAS[event]
+    DILEMMAS[event+"_no1"] = (site, title, story, first, ("Ask for time", "Insufficient funds. Reconsider next turn."))
+INCIDENTS.update({
+    "trolls": ("renderers", "Some Assembly Required", "The vats have grown legs. A hostile army of Trolls is on the loose. Defeat it to hear an offer."),
+    "boiling": ("curios", "Something for the Mantelpiece", "Beneath three layers of sacking lies a magical item. The bill for the sacking will follow."),
+    "unleashed": ("runaway", "Fetch!", "The Hellcannon has found friends. Defeat their army to claim The Soul of Damnation."),
+    "damnation": ("runaway", "The Soul of Damnation", "Your faction can now hire one more regiment of The Soul of Damnation."),
+    "insult": ("blackgrail", "An Insult to My Honour!", "Ten turns and not one challenger. Deeply offended, the Knight has left his post and turned his lance towards the gates."),
+    "grave": ("blackgrail", "The Last Crossing", "The Black Grail Knight lies beneath the bridge. The road is open again."),
+    "powder": ("cellars", "A Particularly Loud Goodbye", "The cellars have exploded. Every building still standing has been damaged and the looters have lost a quarter of their strength."),
+    "ruins": ("cellars", "Nothing Left to Sack", "The enemy razed the town. The powder took their army with it."),
+})
+BUNDLES.update({
+    "memories": ("faction", "The Giants Remember"), "answers": ("faction", "Eight Hundred and Eighty-Eight Questions"),
+    "fat": ("force", "Troll fat"), "blocked_road": ("force", "The Sleeping Giant"),
+    "vow": ("force", "None shall pass"), "stone_winds": ("force", "The Waystone"),
+    "noose": ("force", "The Gallows Tree"), "bickering": ("force", "A Bickering of Horrors"),
+    "goods": ("region", "Gnoblar goods"), "lastnight": ("region", "Last night at the inn"),
+    "rift": ("region", "A Magical Fissure"), "threshold": ("region", "The Sealed Threshold"),
+    "cellar_shot": ("region", "Blackpowder Cellars"),
+})

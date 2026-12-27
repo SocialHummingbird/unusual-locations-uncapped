@@ -1,0 +1,126 @@
+START giant 0
+Let Sleeping Giants Lie | Feed him | Get him drunk
+STATE 1 6000 fed 0 nil nil nil
+START giant 1
+Let Sleeping Giants Lie | Feed him | Get him drunk
+STATE 1 5500 none nil nil nil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+START renderers 0
+STATE 1 5500 renderers 0 ulu_renderers renderers nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+A Matter of Taste | Accept the offer | Turn them down
+STATE 1 15500 none nil nil nil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+START renderers 1
+STATE 1 15500 renderers 0 ulu_renderers renderers nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+A Matter of Taste | Accept the offer | Turn them down
+STATE 1 13500 kettles 0 nil nil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+START waystone 0
+STATE 1 13500 waystone 0 ulu_waystone waystone nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+The Great Vortex | Restore the stone | Shatter it
+STATE 1 13500 restored 0 nil nil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+START waystone 1
+STATE 1 13500 waystone 0 ulu_waystone waystone nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+The Great Vortex | Restore the stone | Shatter it
+STATE 1 13500 fissure 0 nil nil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+ulu_rift wh3_main_effect_corruption_skaven_buildings_bad=10
+START curios 0
+STATE 1 13500 curios 3 ulu_curios curios nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+ulu_goods wh_main_effect_region_resource_dyes_production=3 wh_main_effect_region_resource_salt_production=3 wh_main_effect_region_resource_wine_production=3
+Everything Must Go! | Give them a lease | Send them away
+STATE 1 13500 emporium 3 nil nil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+ulu_goods wh_main_effect_region_resource_dyes_production=6 wh_main_effect_region_resource_salt_production=6 wh_main_effect_region_resource_wine_production=6
+START curios 1
+STATE 1 13500 curios 3 ulu_curios curios nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+ulu_goods wh_main_effect_region_resource_furs_production=3 wh_main_effect_region_resource_timber_production=3 wh_main_effect_region_resource_wine_production=3
+Everything Must Go! | Give them a lease | Send them away
+STATE 1 13500 none nil nil nil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+START gallows 0
+STATE 1 13500 gallows 0 ulu_gallows gallows nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+A Shortage of Criminals | Stop the executions | Leave it to the dead
+STATE 1 13500 none nil nil nil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+START gallows 1
+STATE 1 13500 gallows 0 ulu_gallows gallows nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+A Shortage of Criminals | Stop the executions | Leave it to the dead
+STATE 1 13500 haunted 0 nil nil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+START anvil 0
+STATE 1 13500 anvil 10 ulu_anvil anvil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+The Smith’s Due | Pay the smiths | Break the Anvil
+STATE 1 13500 smiths 10 nil nil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+START anvil 1
+STATE 1 13500 anvil 10 ulu_anvil anvil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+The Smith’s Due | Pay the smiths | Break the Anvil
+STATE 1 13500 none nil nil nil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+START door 0
+STATE 1 13500 door 0 ulu_door door nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+What’s on the Other Side? | Open it | Seal it | Best Leave It Alone…
+STATE 1 13500 none nil nil nil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+HERO wh3_dlc29_tmb_tomb_herald 6 true false 2
+START door 1
+STATE 1 13500 door 0 ulu_door door nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+What’s on the Other Side? | Open it | Seal it | Best Leave It Alone…
+STATE 1 13500 sealed 0 nil nil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+ulu_threshold wh_main_effect_agent_action_success_chance_enemy_building=-30
+HERO wh3_dlc29_tmb_tomb_herald 6 true false 2
+START door 2
+STATE 1 13500 door 0 ulu_door door nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+What’s on the Other Side? | Open it | Seal it | Best Leave It Alone…
+STATE 1 13500 untouched 0 nil nil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+HERO wh3_dlc29_tmb_tomb_herald 6 true false 2
+START riddle 1
+STATE 1 13500 riddle 0 ulu_riddle riddle nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+Oh! We Know This One! | Help them | Tease them
+STATE 1 13500 befuddled 0 nil nil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+HERO wh3_dlc29_tmb_tomb_herald 6 true false 2
+START riddle 0
+STATE 1 13500 riddle 0 ulu_riddle riddle nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+Oh! We Know This One! | Help them | Tease them
+STATE 1 13500 none nil nil nil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100
+HERO wh3_dlc29_tmb_tomb_herald 6 true false 2
+HERO wh3_main_tze_iridescent_horror_tzeentch 1 false true 1121
+START runaway 0
+STATE 1 13500 runaway 2 ulu_runaway runaway nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100
+Off the Chain | Reinforce the chains | Let it loose
+STATE 1 13500 chained 2 nil nil nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100
+START runaway 1
+STATE 1 13500 runaway 2 ulu_runaway runaway nil
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100
+Off the Chain | Reinforce the chains | Let it loose
+STATE 1 13500 none nil nil nil nil
+HUNT runaway wh_main_chs_chaos_qb2 956
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100

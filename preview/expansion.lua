@@ -1,6 +1,7 @@
 -- Expanded preview. The build appends this chunk to the original mod script.
 local cooldown_key = "uncapped_unusual_locations_last_"
 local conditions = {
+    anywhere = function() return true end,
     old_port = old_port,
     ogres = function(region) return fought(state().ogres, region) end,
     blood = function(region) return fought(state().battles, region) and corruption(region, "vampiric") >= 20 end,

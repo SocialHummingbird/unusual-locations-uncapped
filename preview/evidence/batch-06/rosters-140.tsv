@@ -1,0 +1,96 @@
+Number	Building	UI names and counts	Expected contribution	In garrison	UI matches quantity	Panel size	Capture
+06	The Second Muster	3 Grave Guard	3 wh_main_vmp_inf_grave_guard_0	True	True	400 458	140/06-muster.webp
+06	The Unquiet Company	3 Grave Guard	3 wh_main_vmp_inf_grave_guard_0	True	True	400 226	140/06-company.webp
+08	A Gnoblar Scrapheap	1 Gnoblar Scraplauncher	1 wh3_main_ogr_veh_gnoblar_scraplauncher_0	True	True	400 258	140/08-launcher.webp
+09	The Black Coach	1 Black Coach	1 wh_main_vmp_veh_black_coach	True	True	400 384	140/09-coach.webp
+09	The Black Coach	1 Black Coach	1 wh_main_vmp_veh_black_coach	True	True	400 384	140/09-retinue.webp
+09	The Black Coach’s Remains	1 Warrior Priest, 1 Priest of Ulric, 1 Witch Hunter	1 wh_main_emp_cha_witch_hunter, 1 wh_main_emp_cha_warrior_priest_0, 1 wh3_dlc29_emp_cha_priest_of_ulric	True	True	400 345	140/09-remains.webp
+10	Red Crown Encampment	2 Ungor Herd	2 wh_dlc03_bst_inf_ungor_herd_1	True	True	400 511	140/10-crown.webp
+11	Clan Moulder Breeding Pits	2 Rat Ogres, 1 Packmaster	2 wh2_main_skv_mon_rat_ogres, 1 wh2_dlc16_skv_cha_packmaster_0	True	True	400 561	140/11-pits.webp
+12	Mad Cap Mushroom Caverns	1 Night Goblins (Fanatics)	1 wh_main_grn_inf_night_goblin_fanatics	True	True	400 548	140/12-caps.webp
+12	Mad Cap Mushroom Caverns	1 Night Goblin Shaman, 1 Night Goblins (Fanatics), 1 Night Goblin Archers (Fanatics)	1 wh_main_grn_inf_night_goblin_fanatics, 1 wh_main_grn_inf_night_goblin_fanatics_1, 1 wh_main_grn_cha_night_goblin_shaman	True	True	400 617	140/12-growers.webp
+12	A Nasty Cave of Squigs	5 Squig Herd	5 wh_dlc06_grn_inf_squig_herd_0	True	True	400 311	140/12-squigs.webp
+14	A Garden of Morr	1 Knights of Morr (Empire Knights)	1 wh2_dlc13_emp_cav_empire_knights_ror_1	True	True	400 352	140/14-garden.webp
+14	A Garden of Morr	3 Grave Guard	3 wh_main_vmp_inf_grave_guard_0	True	True	400 522	140/14-crypt.webp
+15	A Cult of Sotek Sacrificial Pit	1 Red Crested Skinks	1 wh2_dlc12_lzd_inf_skink_red_crested_0	True	True	400 352	140/15-sotek.webp
+15	A Cult of Sotek Sacrificial Pit	2 Red Crested Skinks	2 wh2_dlc12_lzd_inf_skink_red_crested_0	True	True	400 332	140/15-sotek2.webp
+15	A Cult of Sotek Sacrificial Pit	3 Red Crested Skinks	3 wh2_dlc12_lzd_inf_skink_red_crested_0	True	True	400 332	140/15-sotek3.webp
+19	Blood Dragon Keep	1 Blood Knights (Lances)	1 wh_dlc02_vmp_cav_blood_knights_0	True	True	400 352	140/19-keep.webp
+20	A Troupe of Wardancers	2 Wardancers	2 wh_dlc05_wef_inf_wardancers_0	True	True	400 352	140/20-dancers.webp
+21	A Forgotten Cask of Bugman’s XXXXXX	2 Bugman's Rangers	2 wh_dlc06_dwf_inf_bugmans_rangers_0	True	True	400 393	140/21-cask.webp
+21	Rangers’ Rest	2 Bugman's Rangers	2 wh_dlc06_dwf_inf_bugmans_rangers_0	True	True	400 332	140/21-rest.webp
+22	A Slayer’s Last Stand	3 Slayers	3 wh_main_dwf_inf_slayers	True	True	400 393	140/22-cairn.webp
+22	The Fulfilled Oath	3 Giant Slayers	3 wh2_dlc10_dwf_inf_giant_slayers	True	True	400 226	140/22-oath.webp
+24	The Abandoned Menagerie	1 Feral Manticore, 1 Feral Carnosaur, 1 War Hydra	1 wh2_dlc10_def_mon_feral_manticore_0, 1 wh2_main_def_mon_war_hydra, 1 wh2_main_lzd_mon_carnosaur_0	True	True	400 676	140/24-zoo.webp
+26	The Halfling’s Kitchen	3 Ogre Bulls	3 wh3_main_ogr_inf_ogres_0	True	True	400 543	140/26-regulars.webp
+27	Dwarfen Tollhouse	2 Ironbreakers, 1 Organ Guns	2 wh_main_dwf_inf_ironbreakers, 1 wh_main_dwf_art_organ_gun	True	True	400 332	140/27-tollhouse.webp
+28	Skink Embassy	2 Chameleon Skinks	2 wh2_main_lzd_inf_chameleon_skinks_0	True	True	400 299	140/28-embassy.webp
+29	The Sleeping Guardians	4 Ushabti, 2 Ushabti (Great Bows)	4 wh2_dlc09_tmb_mon_ushabti_0, 2 wh2_dlc09_tmb_mon_ushabti_1	True	True	400 385	140/29-guardians.webp
+29	The Awakened Guardians	4 Ushabti, 2 Ushabti (Great Bows), 1 Tomb Scorpion	4 wh2_dlc09_tmb_mon_ushabti_0, 2 wh2_dlc09_tmb_mon_ushabti_1, 1 wh2_dlc09_tmb_mon_tomb_scorpion_0	True	True	400 345	140/29-awake.webp
+32	The Prophet of Doom	4 Flagellants	4 wh_dlc04_emp_inf_flagellants_0	True	True	400 526	140/32-prophet.webp
+32	The Prophet of Doom	6 Flagellants	6 wh_dlc04_emp_inf_flagellants_0	True	True	400 526	140/32-zeal.webp
+32	The Prophet of Doom	8 Flagellants	8 wh_dlc04_emp_inf_flagellants_0	True	True	400 526	140/32-frenzy.webp
+32	Shrine to Order	4 Flagellants, 1 Warrior Priest	4 wh_dlc04_emp_inf_flagellants_0, 1 wh_main_emp_cha_warrior_priest_0	True	True	400 702	140/32-order.webp
+33	A Wyvern’s Nest	1 Feral Wyvern	1 wh2_dlc15_grn_mon_wyvern_waaagh_0	True	True	400 542	140/33-chick.webp
+33	A Wyvern’s Nest	2 Feral Wyvern	2 wh2_dlc15_grn_mon_wyvern_waaagh_0	True	True	400 469	140/33-pair.webp
+33	The Wyvern Eyrie	2 Feral Wyvern	2 wh2_dlc15_grn_mon_wyvern_waaagh_0	True	True	400 437	140/33-eyrie.webp
+33	The Orcs’ Pick	2 Feral Wyvern	2 wh2_dlc15_grn_mon_wyvern_waaagh_0	True	True	400 417	140/33-roosted.webp
+34	A Stranded Steam Tank			True	True	400 405	140/34-tank.webp
+34	The Iron Blockhouse	1 Steam Tank	1 wh_main_emp_veh_steam_tank	True	True	400 385	140/34-blockhouse.webp
+35	Mammoth Graveyard	1 War Mammoth	1 wh_dlc08_nor_mon_war_mammoth_1	True	True	400 332	140/35-thaw.webp
+36	Long Range Waaagh!	1 Goblin Rock Lobbers, 1 Doom Diver Catapults, 1 Organ Guns, 1 Helstorm Rocket Battery	1 wh_main_grn_art_doom_diver_catapult, 1 wh_main_grn_art_goblin_rock_lobber, 1 wh_main_emp_art_helstorm_rocket_battery, 1 wh_main_dwf_art_organ_gun	True	True	400 781	140/36-waaagh.webp
+37	Relic of Sigmar	1 Reiksguard	1 wh_main_emp_cav_reiksguard	True	True	400 396	140/37-sigmar.webp
+37	Relic of the Lady of the Lake	1 Grail Knights	1 wh_main_brt_cav_grail_knights	True	True	400 396	140/37-lady.webp
+37	Relic of Ulric	1 Knights of the White Wolf	1 wh3_dlc29_emp_cav_knights_of_the_white_wolf	True	True	400 396	140/37-ulric.webp
+37	Relic of Ursun	1 War Bear Riders	1 wh3_main_ksl_cav_war_bear_riders_1	True	True	400 396	140/37-ursun.webp
+38	A Field of the Restless Dead	1 Grave Guard	1 wh_main_vmp_inf_grave_guard_0	True	True	400 479	140/38-field1.webp
+38	A Field of the Restless Dead	2 Grave Guard	2 wh_main_vmp_inf_grave_guard_0	True	True	400 479	140/38-field2.webp
+38	A Field of the Restless Dead	3 Grave Guard	3 wh_main_vmp_inf_grave_guard_0	True	True	400 479	140/38-field3.webp
+38	A Field of the Restless Dead	4 Grave Guard	4 wh_main_vmp_inf_grave_guard_0	True	True	400 458	140/38-field4.webp
+38	The Graveyard of the Guard	4 Grave Guard	4 wh_main_vmp_inf_grave_guard_0	True	True	400 226	140/38-barrow.webp
+39	A Shrine to the Great Maw	2 Ironguts	2 wh3_main_ogr_inf_ironguts_0	True	True	400 551	140/39-maw.webp
+39	A Shrine to the Great Maw	2 Ironguts, 1 Stonehorn	2 wh3_main_ogr_inf_ironguts_0, 1 wh3_main_ogr_mon_stonehorn_0	True	True	400 584	140/39-feast.webp
+40	A Deserted Slave Market	3 Free Company Militia	3 wh_dlc04_emp_inf_free_company_militia_0	True	True	400 478	140/40-market.webp
+40	Freedmen’s Quarter	3 Free Company Militia	3 wh_dlc04_emp_inf_free_company_militia_0	True	True	400 343	140/40-quarter.webp
+41	A Pilgrims’ Encampment	3 Battle Pilgrims, 1 Grail Reliquae	3 wh_dlc07_brt_inf_battle_pilgrims_0, 1 wh_dlc07_brt_inf_grail_reliquae_0	True	True	400 511	140/41-pilgrims.webp
+41	Grail Chapel	3 Battle Pilgrims, 1 Grail Reliquae, 1 Grail Knights	3 wh_dlc07_brt_inf_battle_pilgrims_0, 1 wh_dlc07_brt_inf_grail_reliquae_0, 1 wh_main_brt_cav_grail_knights	True	True	400 524	140/41-chapel.webp
+43	A Greenskin Fightin’ Pit	2 Black Orcs (Great Weapons)	2 wh_main_grn_inf_black_orcs	True	True	400 502	140/43-pit.webp
+46	Empire Quarter	2 Handgunners	2 wh_main_emp_inf_handgunners	True	True	400 385	140/46-charter_emp.webp
+46	Bretonnian Quarter	2 Knights of the Realm	2 wh_main_brt_cav_knights_of_the_realm	True	True	400 364	140/46-charter_brt.webp
+46	Kislevite Quarter	2 Armoured Kossars	2 wh3_main_ksl_inf_armoured_kossars_0	True	True	400 385	140/46-charter_ksl.webp
+46	Cathayan Quarter	2 Jade Warriors	2 wh3_main_cth_inf_jade_warriors_0	True	True	400 458	140/46-charter_cth.webp
+46	Dwarf Quarter	2 Longbeards	2 wh_main_dwf_inf_longbeards	True	True	400 405	140/46-charter_dwf.webp
+46	High Elf Quarter	2 Lothern Sea Guard	2 wh2_main_hef_inf_lothern_sea_guard_0	True	True	400 364	140/46-charter_hef.webp
+46	Dark Elf Quarter	2 Darkshards	2 wh2_main_def_inf_darkshards_0	True	True	400 332	140/46-charter_def.webp
+46	Wood Elf Quarter	2 Eternal Guard	2 wh_dlc05_wef_inf_eternal_guard_0	True	True	400 332	140/46-charter_wef.webp
+46	Lizardmen Quarter	2 Red Crested Skinks	2 wh2_dlc12_lzd_inf_skink_red_crested_0	True	True	400 385	140/46-charter_lzd.webp
+47	Consecrated Warshrine	1 Chaos Warshrine	1 wh3_dlc20_chs_mon_warshrine	True	True	400 385	140/47-consecrated.webp
+48	The Sleeping Giant	1 Giant	1 wh_main_grn_mon_giant	True	True	400 385	140/48-giant.webp
+48	The Well-Fed Giant	1 Giant	1 wh_main_grn_mon_giant	True	True	400 299	140/48-fed.webp
+49	The Troll-Fat Renderers			True	True	400 405	140/49-renderers.webp
+49	The Licensed Renderers			True	True	400 332	140/49-kettles.webp
+50	Blackpowder Cellars	2 Great Cannons	2 wh_main_emp_art_great_cannon	True	True	400 426	140/50-cellars.webp
+51	A Cracked Waystone			True	True	400 332	140/51-waystone.webp
+51	A Restored Waystone			True	True	400 226	140/51-restored.webp
+51	A Magical Fissure			True	True	400 279	140/51-fissure.webp
+52	The Gnoblar Curiosity Market			True	True	400 332	140/52-curios.webp
+52	The Gnoblar Emporium			True	True	400 332	140/52-emporium.webp
+53	The Gallows Tree			True	True	400 417	140/53-gallows.webp
+53	The Haunted Gallows	3 Cairn Wraiths, 2 Hexwraiths	3 wh_main_vmp_inf_cairn_wraiths, 2 wh_main_vmp_cav_hexwraiths	True	True	400 365	140/53-haunted.webp
+54	A Runaway Hellcannon	1 Hellcannon	1 wh_main_chs_art_hellcannon	True	True	400 457	140/54-runaway.webp
+54	The Chained Hellcannon	1 Hellcannon	1 wh_main_chs_art_hellcannon	True	True	400 417	140/54-chained.webp
+55	The Anvil That Hammers Itself			True	True	400 404	140/55-anvil.webp
+55	The Chartered Anvil			True	True	400 384	140/55-smiths.webp
+56	The Harpy Roost	3 Harpies	3 wh2_main_def_inf_harpies	True	True	400 405	140/56-harpies.webp
+56	The Harpy Roost	4 Harpies	4 wh2_main_def_inf_harpies	True	True	400 405	140/56-harpies4.webp
+56	The Harpy Roost	5 Harpies	5 wh2_main_def_inf_harpies	True	True	400 405	140/56-harpies5.webp
+56	The Harpy Roost	6 Harpies	6 wh2_main_def_inf_harpies	True	True	400 352	140/56-harpies6.webp
+57	Door Without a Wall			True	True	400 404	140/57-door.webp
+57	The Sealed Threshold			True	True	400 279	140/57-sealed.webp
+57	Door Without a Wall			True	True	400 311	140/57-untouched.webp
+58	The Black Grail Knight	1 The Black Grail Knight	1 ulu_black_grail_knight	True	True	400 425	140/58-blackgrail.webp
+58	The Knight’s Challenge			True	True	400 332	140/58-challenge_road.webp
+58	The Black Grail Knight’s Grave	1 Grail Reliquae, 1 Grail Knights	1 wh_main_brt_cav_grail_knights, 1 wh_dlc07_brt_inf_grail_reliquae_0	True	True	400 458	140/58-blackgrave.webp
+59	A Bickering of Horrors			True	True	400 424	140/59-riddle.webp
+59	Cave of Befuddlement	1 Blue Horrors of Tzeentch, 1 Pink Horrors of Tzeentch, 1 Exalted Pink Horrors of Tzeentch	1 wh3_main_tze_inf_blue_horrors_0, 1 wh3_main_tze_inf_pink_horrors_0, 1 wh3_main_tze_inf_pink_horrors_1	True	True	400 503	140/59-befuddled.webp
+60	The Storyteller and the Daemon	1 Judy, 1 Luna	1 ulu_judy, 1 ulu_luna	True	True	400 491	140/60-inn.webp

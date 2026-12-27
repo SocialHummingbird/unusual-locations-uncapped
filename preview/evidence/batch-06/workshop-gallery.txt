@@ -1,0 +1,6 @@
+PASS  60 unique starting tooltips in order after the launcher PNG. Cover unchanged. All images match the game captures.
+1f709ebb9f7d5fc2e9209fe92c82722dce9360dbb3e130e1e736467acd6a6dfe Unusual Locations Uncapped Workshop preview.zip
+PASS  r2.5 390 pixels, 61 images, links and navigation, keyboard, wraparound and width
+PASS  r2.5 688 pixels, 61 images, links and navigation, keyboard, wraparound and width
+PASS  portable 390 pixels, 61 images, links and navigation, keyboard, wraparound and width
+PASS  portable 688 pixels, 61 images, links and navigation, keyboard, wraparound and width

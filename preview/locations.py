@@ -50,6 +50,8 @@ class Location:
 
     @property
     def art_folder(self):
+        if 48 <= self.id % 100 <= 60:
+            return "art/batch-06"
         return f"art/batch-{(self.id % 100 - 1) // 10 + 1:02d}"
 
     @property
@@ -504,4 +506,87 @@ OUTCOMES += (
       for i,(k,c) in enumerate(COMMUNITIES.items(), 1)),
     variant("warshrine", 1, "consecrated", name="Consecrated Warshrine", effects=(("chaos", 20), ("ruinous", 10)),
             units=("wh3_dlc20_chs_mon_warshrine",), rules="Enemy armies here suffer 10% attrition each turn. +10 relations with Chaos-aligned factions."),
+)
+
+# Travellers and curiosities. Only the search date and a vacant slot matter.
+EFFECTS["dawi_zharr"] = ("wh3_dlc23_faction_political_diplomacy_mod_chaos_dwarfs", FACTION)
+HARPY = "wh2_main_def_inf_harpies"
+HORN = "wh_main_chs_art_hellcannon"
+FIREWORKS = ("wh_main_emp_art_great_cannon",)*2
+HORRORS = ("wh3_main_tze_inf_blue_horrors_0", "wh3_main_tze_inf_pink_horrors_0", "wh3_main_tze_inf_pink_horrors_1")
+KNIGHT, JUDY, LUNA = "ulu_black_grail_knight", "ulu_judy", "ulu_luna"
+ANVIL = (("control", -2), ("province_income", -10))
+RIDDLE = (("tzeentch", 10), ("control", -5))
+LOCATIONS += (
+    Location(63732048, "giant", "The Sleeping Giant", "The King’s Highway",
+             "Six villages have sent men to clear the road. The men have sent back for a longer stick.",
+             "giant", 1000, 8, 5, "anywhere", (("growth", -20),),
+             "All armies starting here lose 25% movement. The Giant defends the town. Each turn there is a 5% chance he wakes up.", ("wh_main_grn_mon_giant",)),
+    Location(63732049, "renderers", "The Troll-Fat Renderers", "Waste Nothing",
+             "A pound of flesh makes a pound of fat. By morning the leg is whole again. The butcher has ordered a second vat.",
+             "renderers", 1200, 10, 5, "anywhere", (("growth", -30),),
+             "Every army in this province gains Regeneration and 25% weakness to fire while here. Each turn there is a 3% chance the Trolls come looking for their legs."),
+    Location(63732050, "cellars", "Blackpowder Cellars", "A Particularly Loud Goodbye",
+             "The powder runs the full length of the high street. So, unfortunately, does the fuse.",
+             "cellars", 1000, 8, 6, "anywhere", (("price", 5),),
+             "Two Great Cannons guard the town. Defenders get double ammunition. A sack sets off the stores. Razing the town destroys the razing army.", FIREWORKS),
+    Location(63732051, "waystone", "A Cracked Waystone", "A Fracture in the Vortex",
+             "The crack widens every winter. Today the rain fell upwards and vanished into it.",
+             "waystone", 1100, 12, 5, "anywhere", (("cleanse", -10),),
+             "All armies in the province lose 30 Winds of Magic reserve capacity. Start a later turn with no corruption here to decide the stone’s fate."),
+    Location(63732052, "curios", "The Gnoblar Curiosity Market", "Strictly No Refunds",
+             "One stall sells left boots. The next sells right boots. A third offers to find the missing feet.",
+             "curios", 800, 5, 6, "anywhere", (("bill", 200),),
+             "Pay 200 gold per turn for three kinds of goods and a magical item every five turns. The third item brings a dilemma."),
+    Location(63732053, "gallows", "The Gallows Tree", "The Hanging Judge",
+             "Only the crows can remember the last time the judge took off his black cap.",
+             "gallows", 1200, 5, 6, "anywhere", (("control", 15), ("growth", -40), ("vampiric", 20)),
+             "Friendly armies gain 10% ambush success in this province. At 50 Control the hangman will need new instructions."),
+    Location(63732054, "runaway", "A Runaway Hellcannon", "Off the Chain",
+             "The first chain snapped on Tuesday. The second was bitten clean through. The smith refuses to discuss the third.",
+             "runaway", 1500, 15, 4, "anywhere", (("control", -5), ("chaos", 5), ("dawi_zharr", -5)),
+             "A Hellcannon defends the town. The chains have a 2% chance of breaking each turn, rising by one percentage point per defensive battle.", (HORN,)),
+    Location(63732055, "anvil", "The Anvil That Hammers Itself", "The Smith’s Due",
+             "The guild has brought a complaint against the new smith. Its chief objection is that there isn’t one.",
+             "anvil", 1000, 25, 4, "anywhere", ANVIL,
+             "Units recruited locally in this province gain +10 armour and +10% weapon strength permanently. The guild will call after ten units."),
+    Location(63732056, "harpies", "The Harpy Roost", "A Growing Flock",
+             "The watch can tell how long a siege will last by counting the nests. They no longer bother counting the enemy.",
+             "harpies", 1000, 5, 5, "anywhere", (("income", -10),),
+             "Besiegers suffer 8% attrition each turn even with immunity. Each successful defence attracts another flock, up to six.", (HARPY,)*3),
+    Location(63732057, "door", "Door Without a Wall", "A Draught from Somewhere",
+             "A locksmith walked round the back and knocked. From the other side, someone knocked back.",
+             "door", 1200, 30, 4, "anywhere", (("research", 20), ("tzeentch", 5), ("control", -5)),
+             "End a turn here with a Hero outside an army to investigate the Door."),
+    Location(63732058, "blackgrail", "The Black Grail Knight", "Keeper of the Road",
+             "He vowed that none should pass. The carters have taken him at his word and the bridge is growing moss.",
+             "blackgrail", 1800, 15, 5, "anywhere", (("province_income", -50),),
+             "All armies starting in this province lose half their movement. After ten peaceful turns in the province, the Knight challenges a Lord garrisoned here.", (KNIGHT,)),
+    Location(63732059, "riddle", "A Bickering of Horrors", "A Riddle in Nine Parts",
+             "They agree on the answer. They have spent the last century arguing over which question it belongs to.",
+             "riddle", 1000, 10, 6, "anywhere", RIDDLE,
+             "Friendly armies gain +20 Winds reserve capacity and +20% recharge in this province. Your next technology will give the Horrors an idea."),
+    Location(63732060, "inn", "The Storyteller and the Daemon", "Another Round",
+             "Judy and Luna are still swapping tales. The Witch Hunter has gone home with a headache and the inn refuses to catch fire.",
+             "inn", 1000, 5, 4, "anywhere", (("research", 5), ("province_income", 5)),
+             "Judy and Luna defend the inn. Last night’s story gives between −15 and +15 Control, rolled afresh each turn.", (JUDY, LUNA)),
+)
+BY_KEY.update({s.key: s for s in LOCATIONS[-13:]})
+OUTCOMES += (
+    variant("giant", 1, "fed", name="The Well-Fed Giant", story="He has agreed to sleep in the field beside the road. The field was full of turnips this morning."),
+    variant("renderers", 1, "kettles", name="The Licensed Renderers", story="The cooks of Altdorf have gone home empty-handed. The vats are still bubbling."),
+    variant("waystone", 1, "restored", name="A Restored Waystone", effects=(("cleanse", -15),), story="The rain has started falling in the usual direction."),
+    variant("waystone", 2, "fissure", name="A Magical Fissure", effects=(), story="Every morning a different colour leaks out of the earth."),
+    variant("curios", 1, "emporium", name="The Gnoblar Emporium", effects=(("bill", 300),), story="The little fellows have taken a lease. On closer inspection it appears to be the town charter."),
+    variant("gallows", 1, "haunted", name="The Haunted Gallows", effects=(("vampiric", 20),),
+            units=("wh_main_vmp_inf_cairn_wraiths",)*3+("wh_main_vmp_cav_hexwraiths",)*2, story="The ropes hang empty. The road beneath them is crowded."),
+    variant("runaway", 1, "chained", name="The Chained Hellcannon", effects=BY_KEY["runaway"].effects+(("bill", 50),), story="Each morning the smith counts the links. Each evening he replaces one."),
+    variant("anvil", 1, "smiths", name="The Chartered Anvil", effects=ANVIL+(("bill", 100),), story="The guild now employs seven men to watch the Anvil work."),
+    *(variant("harpies", n-3, "harpies"+str(n), name="The Harpy Roost", units=(HARPY,)*n) for n in range(4,7)),
+    variant("door", 1, "sealed", name="The Sealed Threshold", effects=(("cleanse", -5),), story="Nobody has disturbed the wax. There are fresh fingerprints on the inside."),
+    variant("door", 2, "untouched", name="Door Without a Wall", story="A notice advises travellers to go round. For once they do."),
+    variant("blackgrail", 1, "challenge_road", name="The Knight’s Challenge", units=(), story="After ten turns without a challenger he has ridden up to the gates to demand satisfaction."),
+    variant("blackgrail", 2, "blackgrave", name="The Black Grail Knight’s Grave", effects=(("control", 2), ("cleanse", -10)),
+            units=("wh_main_brt_cav_grail_knights","wh_dlc07_brt_inf_grail_reliquae_0"), story="Even in death he watches the crossing. Every traveller leaves a stone."),
+    variant("riddle", 1, "befuddled", name="Cave of Befuddlement", effects=RIDDLE+(("research", 10),), units=HORRORS, story="They have gone back to their cave. The argument can be heard from the town square."),
 )

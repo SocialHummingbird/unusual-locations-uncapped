@@ -1,0 +1,12 @@
+STATE 3 15337 inn 0 nil nil 9
+HUNT runaway wh_main_chs_chaos_qb2 956
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100
+ulu_lastnight wh_main_effect_public_order_base=9
+button_attack_container 952 1030 80 80 9
+button_attack 952 1030 80 80 10
+popup_pre_battle 0 0 1988 1118 1
+RANK 15
+ulu_goods wh_main_effect_region_resource_dyes_production=3 wh_main_effect_region_resource_iron_production=3 wh_main_effect_region_resource_pottery_production=3
+POST fissure chaos 3
+ok

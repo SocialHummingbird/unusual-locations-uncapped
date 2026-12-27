@@ -3,6 +3,12 @@
 CHAR = "character_to_character_own"
 ARMY = "character_to_force_own_alt_text"
 TRAITS = {
+    "ulu_beyond": ("Beyond the Door", "Knows a short cut through a place that should not exist.",
+                   [("wh_main_effect_agent_action_success_chance", CHAR, 15),
+                    ("wh3_main_effect_winds_of_magic_pool_cap", ARMY, 20)]),
+    "ulu_nearly": ("Nearly There", "The answer is on the tip of one of its tongues.",
+                   [("wh_main_effect_technology_research_points", "character_to_faction", 10),
+                    ("wh2_main_effect_grant_immortality_hero", CHAR, 1)]),
     "ulu_inquisitor": ("The Last Three Names", "A trail of smoke and empty cult houses.",
                        [("wh_main_effect_agent_action_success_chance", CHAR, 30),
                         ("wh_main_effect_agent_action_cost_mod", CHAR, -50)]),

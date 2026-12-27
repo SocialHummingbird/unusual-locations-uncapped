@@ -1,0 +1,13 @@
+STATE 2 14483 inn 0 nil nil 5
+HUNT runaway wh_main_chs_chaos_qb2 956
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100
+ulu_lastnight wh_main_effect_public_order_base=5
+Besieger wh_main_brt_lord
+ulu_goods wh_main_effect_region_resource_dyes_production=3 wh_main_effect_region_resource_iron_production=3 wh_main_effect_region_resource_pottery_production=3
+ulu_rift wh3_main_effect_corruption_vampiric_buildings_bad=10
+Hero wh3_dlc29_tmb_tomb_herald 2 6 false false
+Hero wh3_main_tze_iridescent_horror_tzeentch 1121 1 false true
+Hero wh3_main_tze_iridescent_horror_tzeentch 1149 15 true true
+Hero wh2_main_lzd_skink_priest_heavens 1408 1 false false
+ok

@@ -1,0 +1,13 @@
+VALID giant 8 5 wh3_main_combi_region_carroburg 22
+VALID renderers 10 5 wh3_main_combi_region_black_pyramid_of_nagash 39
+VALID cellars 8 6 wh3_main_combi_region_carroburg 23
+VALID waystone 12 5 wh3_main_combi_region_black_pyramid_of_nagash 21
+VALID curios 5 6 wh3_main_combi_region_carroburg 12
+VALID gallows 5 6 wh3_main_combi_region_black_pyramid_of_nagash 24
+VALID runaway 15 4 wh3_main_combi_region_altdorf 22
+VALID anvil 25 4 wh3_main_combi_region_helmgart 33
+VALID harpies 5 5 wh3_main_combi_region_black_pyramid_of_nagash 5
+VALID door 30 4 wh3_main_combi_region_carroburg 9
+VALID blackgrail 15 5 wh3_main_combi_region_altdorf 2
+VALID riddle 10 6 wh3_main_combi_region_helmgart 12
+VALID inn 5 4 wh3_main_combi_region_black_pyramid_of_nagash 22

@@ -13,6 +13,8 @@ from check import scripts
 
 DEFAULT_DATA = Path.home() / ".local/share/Steam/steamapps/common/Total War WARHAMMER III/data"
 UPGRADES = {
+    "ulu_anvil": ("The Anvil That Hammers Itself", [
+        ("wh_main_effect_character_stat_armour", 10), ("wh_main_effect_character_stat_weapon_strength", 10)]),
     "ulu_lance": ("A Splinter of the Lance", [
         ("wh_main_effect_character_stat_enable_magic_attacks", 1), ("wh_main_effect_character_stat_charge_bonus_add", 20)]),
     "ulu_champion": ("Champion of the Fightin’ Pit", [("wh_dlc08_effect_ability_enable_frenzy", 1)]),
@@ -35,10 +37,13 @@ UPGRADES = {
 
 def add_recruitment(tables, loc, folder):
     pattern = re.compile(r"db/(main_units|land_units|unit_set_to_unit_junctions|"
-                         r"faction_set_effect_bundles|plague_effects|unit_variants|factions|cultures_subcultures|faction_set_items|mercenary_pool_to_groups_junctions|mercenary_unit_groups)_tables/data__")
+                         r"unit_abilities|unit_special_abilities|special_ability_to_special_ability_phase_junctions|"
+                         r"special_ability_groups|variants|land_units_to_unit_abilites_junctions|special_ability_groups_to_units_junctions|units_to_groupings_military_permissions|faction_set_effect_bundles|plague_effects|unit_variants|factions|cultures_subcultures|faction_set_items|mercenary_pool_to_groups_junctions|mercenary_unit_groups)_tables/data__")
     data = {pattern.fullmatch(p)[1]: read_table(blob, pattern.fullmatch(p)[1])
             for p, blob in scripts(folder / "db.pack", 1, pattern)}
     records(tables, loc, data)
+    from sixth_records import defenders
+    defenders(tables, loc, data)
     flyers = {row[4] for row in data["unit_set_to_unit_junctions"] + tables["unit_set_to_unit_junctions"]
               if row[5] == "flying_units" and row[4] and not row[0]}
     # Some ordinary flying units only appear as exclusions from the land set.
@@ -63,6 +68,7 @@ def add_recruitment(tables, loc, folder):
             continue
         key = unit[14]
         links = tables["unit_purchasable_effect_sets"]
+        links.append((key, "ulu_anvil", False))
         links.append((key, "ulu_drill", False))
         links.append((key, "ulu_tusk", False))
         if unit[2] in ("melee_cavalry", "missile_cavalry", "monstrous_cavalry"):

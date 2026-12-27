@@ -68,6 +68,7 @@ REFERENCE = {
     "mercenary_unit_groups": (3, "fsis?fi"),
     "main_units": (7, "oisi?siiioiiiisiooi?ssi?so?off?s?si??i??of?i?"),
     "agent_subtypes": (3, "s??oos?i????ooo??so??ioo?"),
+    "faction_agent_permitted_subtypes": (1, "sss?"),
 }
 
 
@@ -110,4 +111,12 @@ REFERENCE.update({
     "faction_set_items": (1, "oo?soq"),
     "cultures_subcultures": (6, "ssioooo"),
     "factions": (6, "sqsssso?sfffffffffffffffffffffsosssfffsssooo?sssos?IIIIIII?ss"),
+})
+SCHEMA.update({
+    "land_units_to_unit_abilites_junctions": (1, "sss"),  # CA spelling
+    "special_ability_groups_to_units_junctions": (1, "ssi"),
+    "special_ability_to_special_ability_phase_junctions": (2, "iss???"),
+    "special_ability_groups_to_unit_abilities_junctions": (1, "ss"),
+    "special_ability_groups": (11, "ssii?iiiso?qo?"),
+    "variants": (6, "sooofffo"),
 })

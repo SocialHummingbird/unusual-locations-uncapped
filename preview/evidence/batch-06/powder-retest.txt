@@ -1,0 +1,12 @@
+TOWER false cellars charge 1
+Building wh2_dlc09_tmb_settlement_major_2 100
+Building wh2_dlc09_tmb_cavalry_2 100
+Force 1 20 81.8,81.7,78.3,65.0,66.5,83.8,86.9,100.0,100.0,91.7,83.3,91.7,100.0,91.7,100.0,100.0,100.0,66.7,75.0,100.0
+LEADER 1 false
+ok
+TOWER false nil charge nil
+Building wh2_dlc09_tmb_settlement_major_1 0
+Building wh2_dlc09_tmb_cavalry_1 50
+Force 1 20 56.8,56.7,53.3,40.0,41.5,58.7,61.9,75.0,75.0,66.7,58.3,66.7,75.0,66.7,75.0,75.0,75.0,41.7,50.0,75.0
+LEADER 1 false
+ok

@@ -1,0 +1,96 @@
+SITE wh3_main_combi_region_carroburg waystone waystone 0
+ulu_rift wh3_main_effect_corruption_tzeentch_buildings_bad=10
+SITE wh3_main_combi_region_black_pyramid_of_nagash blackgrail blackgrail 0
+NAGASH true 100
+STATE 3 15472 challenge_road 10 nil nil nil
+HUNT runaway wh_main_chs_chaos_qb2 956
+HUNT blackgrail wh_main_brt_bretonnia_qb2 1173
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100
+LOC 1535 569 284 false
+BUTTON button_accept 1433 468 56 56 active
+ok
+STATE 3 15607 challenge_road 10 nil nil nil
+HUNT runaway wh_main_chs_chaos_qb2 956
+HUNT blackgrail wh_main_brt_bretonnia_qb2 1173
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100
+deployed true
+started 3
+phase challenge_road
+owner wh3_dlc29_nag_host_of_nagash
+count 10
+kind blackgrail
+marker mc_ulu_blackgrail
+key wh3_main_combi_region_black_pyramid_of_nagash
+ok
+STATE 3 15607 challenge_road 10 nil nil nil
+HUNT runaway wh_main_chs_chaos_qb2 956
+HUNT blackgrail wh_main_brt_bretonnia_qb2 1173
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100
+deployed true
+started 3
+phase challenge_road
+owner wh3_dlc29_nag_host_of_nagash
+count 10
+kind blackgrail
+marker mc_ulu_blackgrail
+key wh3_main_combi_region_black_pyramid_of_nagash
+ok
+STATE 3 15607 challenge_road 10 nil nil nil
+HUNT runaway wh_main_chs_chaos_qb2 956
+HUNT blackgrail wh_main_brt_bretonnia_qb2 1173
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100
+LIVE true
+UNITS 1
+ok
+STATE 3 15607 challenge_road 10 nil nil nil
+HUNT runaway wh_main_chs_chaos_qb2 956
+HUNT blackgrail wh_main_brt_bretonnia_qb2 1173
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100
+deployed true
+started 3
+phase challenge_road
+owner wh3_dlc29_nag_host_of_nagash
+count 10
+kind blackgrail
+marker mc_ulu_blackgrail
+key wh3_main_combi_region_black_pyramid_of_nagash
+ok
+STATE 3 15607 blackgrave 0 nil nil nil
+HUNT runaway wh_main_chs_chaos_qb2 956
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100
+started 3
+phase blackgrave
+owner wh3_dlc29_nag_host_of_nagash
+count 0
+kind blackgrail
+marker mc_ulu_blackgrail
+key wh3_main_combi_region_black_pyramid_of_nagash
+BUTTON button_accept 1481 516 56 56 active
+ok
+ACCEPT
+STATE 3 15607 blackgrave 0 nil nil nil
+HUNT runaway wh_main_chs_chaos_qb2 956
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100
+ulu_rift wh3_main_effect_corruption_tzeentch_buildings_bad=10
+ok
+STATE 4 16386 blackgrave 0 nil nil nil
+HUNT runaway wh_main_chs_chaos_qb2 956
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100
+ulu_rift wh3_main_effect_corruption_khorne_buildings_bad=10
+TAINT khorne
+LEADER 560 280
+wh3_main_combi_region_el_kalabad wh2_dlc09_tmb_rakaph_dynasty true 532 273
+wh3_main_combi_region_black_tower_of_arkhan wh2_dlc09_tmb_rakaph_dynasty true 550 294
+wh3_main_combi_region_sudenburg wh3_main_emp_cult_of_sigmar false 550 254
+wh3_main_combi_region_bhagar wh_main_vmp_vampire_counts false 598 246
+wh3_main_combi_region_khemri wh2_dlc09_tmb_khemri false 612 289
+wh3_main_combi_region_springs_of_eternal_life wh2_main_vmp_necrarch_brotherhood false 628 268
+ok

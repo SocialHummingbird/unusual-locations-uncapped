@@ -243,7 +243,7 @@ for _,entry in ipairs(MINOR_CULT_LIST) do
     assert(data.event_triggers == 7 and data.event_cooldown == 3, entry.key)
     tested = tested+1
 end
-check("live and removed records checked for "..tested.." types", tested==(expanded and 87 or 40))
+check("live and removed records checked for "..tested.." types", tested==(expanded and 100 or 40))
 
 boot(true)
 place_old()
@@ -369,6 +369,19 @@ rolls={-8}
 turn()
 check("exhausted pool does not roll for extra attempts", not next(rolls))
 
+boot(true)
+now=40
+local universal={}
+for _,name in ipairs({"giant","renderers","cellars","waystone","curios","gallows","runaway",
+                       "anvil","harpies","door","blackgrail","riddle","inn"}) do
+    universal["mc_ulu_"..name]=true
+end
+for key,item in pairs(by_key) do if not universal[key] then item.saved_data.status=-1 end end
+order,rolls="mc_ulu_door",{-8,12,4}
+turn()
+check("with only the thirteen worldwide sites left, the second roll is 12%",live==by_key[order].slot_key)
+now=20
+
 -- Sample a fixed set of eligible settlements using the installed scripts'
 -- own is_valid functions. Report the odds without simulating a full campaign.
 boot(true)
@@ -387,9 +400,13 @@ local function sample(name, faction, subculture, expected)
     function player:subculture() return subculture end
     cm.random_percent=yes
     local q0, q1, originals, additions = 1,1,0,0
+    local rates, expanded, open = {}, {}, 0
     for _,entry in ipairs(MINOR_CULT_LIST) do
         local cult=entry.cult
+        if cult.saved_data.status==0 and now>=cult.valid_from_turn
+            and (not cult.valid_subcultures or cult.valid_subcultures[subculture]) then open=open+1 end
         if cult.saved_data.status==0 and cult:is_valid(MINOR_CULT_REGIONS) then
+            table.insert(universal[entry.key] and expanded or rates, cult.chance_if_valid)
             local fail = 1-cult.chance_if_valid/100
             q1 = q1*fail
             if entry.key:find("^mc_ulu_") then
@@ -408,9 +425,11 @@ local function sample(name, faction, subculture, expected)
     turn()
     local bonus = chances[2]
     assert(#chances==2 and chances[1]==8 and bonus==expected, name.." "..tostring(bonus))
+    assert(#expanded==11)
+    print("POOL",name,open,table.concat(rates,","),table.concat(expanded,","))
     local base = 0.08*(1-q0)
     local preview = 1-(1-0.08*(1-q1))*(1-bonus/100*(1-q1))
-    assert(originals>0 and additions==(name=="Reikland" and 5 or 2) and preview>base)
+    assert(originals>0 and additions==11+(name=="Reikland" and 5 or 2) and preview>base)
     print(("%s, turn 20, free port capital at 0 Control: %d original + %d added candidates. " ..
         "Mean turns to first discovery %.3f -> %.3f."):format(name, originals, additions, 1/base, 1/preview))
 end

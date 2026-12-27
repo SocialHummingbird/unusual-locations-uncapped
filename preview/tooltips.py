@@ -1,6 +1,5 @@
 """Native settlement notices. These keys never go in a bonus or a campaign bundle."""
 
-from collections import Counter
 from dataclasses import dataclass
 
 from locations import ALIGNMENT, ATTRITION, MAD_MISCAST, MAD_RESERVE, TRAINING, WORKSHOP_IDLE
@@ -52,65 +51,6 @@ CONDITIONS = {
 
 # One name for each distinct defender. Count duplicates from the building's
 # armed citizenry list, including units that share a card but have different keys.
-UNITS = {
-    "wh_main_vmp_inf_grave_guard_0": "Grave Guard",
-    "wh_main_vmp_veh_black_coach": "Black Coach",
-    "wh_dlc03_bst_inf_ungor_herd_1": "Ungor Herd",
-    "wh2_main_skv_mon_rat_ogres": "Rat Ogres",
-    "wh2_dlc16_skv_cha_packmaster_0": "Packmaster",
-    "wh_main_grn_inf_night_goblin_fanatics": "Night Goblins (Fanatics)",
-    "wh2_dlc13_emp_cav_empire_knights_ror_1": "Knights of Morr (Empire Knights)",
-    "wh2_dlc12_lzd_inf_skink_red_crested_0": "Red Crested Skinks",
-    "wh_dlc05_wef_inf_wardancers_0": "Wardancers",
-    "wh_dlc06_dwf_inf_bugmans_rangers_0": "Bugman's Rangers",
-    "wh_main_dwf_inf_slayers": "Slayers",
-    "wh2_dlc10_def_mon_feral_manticore_0": "Feral Manticore",
-    "wh2_main_def_mon_war_hydra": "War Hydra",
-    "wh2_main_lzd_mon_carnosaur_0": "Feral Carnosaur",
-    "wh2_dlc09_tmb_mon_ushabti_0": "Ushabti",
-    "wh2_dlc09_tmb_mon_ushabti_1": "Ushabti (Great Bows)",
-    "wh_dlc04_emp_inf_flagellants_0": "Flagellants",
-    "wh3_main_ogr_inf_ironguts_0": "Ironguts",
-    "wh_dlc04_emp_inf_free_company_militia_0": "Free Company Militia",
-    "wh_dlc07_brt_inf_battle_pilgrims_0": "Battle Pilgrims",
-    "wh_dlc07_brt_inf_grail_reliquae_0": "Grail Reliquae",
-    "wh_main_grn_inf_black_orcs": "Black Orcs (Great Weapons)",
-    "wh3_main_ogr_veh_gnoblar_scraplauncher_0": "Gnoblar Scraplauncher",
-    "wh_main_emp_cha_witch_hunter": "Witch Hunter",
-    "wh_main_emp_cha_warrior_priest_0": "Warrior Priest",
-    "wh3_dlc29_emp_cha_priest_of_ulric": "Priest of Ulric",
-    "wh_main_grn_inf_night_goblin_fanatics_1": "Night Goblin Archers (Fanatics)",
-    "wh_main_grn_cha_night_goblin_shaman": "Night Goblin Shaman",
-    "wh_dlc06_grn_inf_squig_herd_0": "Squig Herd",
-    "wh_dlc02_vmp_cav_blood_knights_0": "Blood Knights (Lances)",
-    "wh2_dlc10_dwf_inf_giant_slayers": "Giant Slayers",
-    "wh3_main_ogr_inf_ogres_0": "Ogre Bulls",
-    "wh_main_dwf_inf_ironbreakers": "Ironbreakers",
-    "wh_main_dwf_art_organ_gun": "Organ Guns",
-    "wh2_main_lzd_inf_chameleon_skinks_0": "Chameleon Skinks",
-    "wh2_dlc09_tmb_mon_tomb_scorpion_0": "Tomb Scorpion",
-    "wh2_dlc15_grn_mon_wyvern_waaagh_0": "Feral Wyvern",
-    "wh_main_emp_veh_steam_tank": "Steam Tank",
-    "wh_dlc08_nor_mon_war_mammoth_1": "War Mammoth",
-    "wh_main_grn_art_doom_diver_catapult": "Doom Diver Catapults",
-    "wh_main_grn_art_goblin_rock_lobber": "Goblin Rock Lobbers",
-    "wh_main_emp_art_helstorm_rocket_battery": "Helstorm Rocket Battery",
-    "wh_main_emp_cav_reiksguard": "Reiksguard",
-    "wh_main_brt_cav_grail_knights": "Grail Knights",
-    "wh3_dlc29_emp_cav_knights_of_the_white_wolf": "Knights of the White Wolf",
-    "wh3_main_ksl_cav_war_bear_riders_1": "War Bear Riders",
-    "wh3_main_ogr_mon_stonehorn_0": "Stonehorn",
-    "wh_main_emp_inf_handgunners": "Handgunners",
-    "wh_main_brt_cav_knights_of_the_realm": "Knights of the Realm",
-    "wh3_main_ksl_inf_armoured_kossars_0": "Armoured Kossars",
-    "wh3_main_cth_inf_jade_warriors_0": "Jade Warriors",
-    "wh_main_dwf_inf_longbeards": "Longbeards",
-    "wh2_main_hef_inf_lothern_sea_guard_0": "Lothern Sea Guard",
-    "wh2_main_def_inf_darkshards_0": "Darkshards",
-    "wh_dlc05_wef_inf_eternal_guard_0": "Eternal Guard",
-    "wh3_dlc20_chs_mon_warshrine": "Chaos Warshrine",
-}
-
 STORIES = {
     "company": "The pay chest is empty. The names on the muster roll have been written in ink this time.",
     "growers": "The court wizard has taken to wearing a hood. His new assistants are very particular about the light.",
@@ -508,9 +448,7 @@ def notices(item):
     rows = list(NOTICES.get(key, ())) + shared_notices(key) + list(extra_notices(item))
     if key == "bell":
         rows.append(danger(f"cost_{item.cost}", f"Demolition costs {item.cost // 4:,} gold", "treasury"))
-    if item.units:
-        names = ", ".join(f"{n} × {UNITS[u]}" for u, n in Counter(item.units).items())
-        rows.append(benefit(item.key + "_guard", "Garrison   " + names, "defence"))
+    rows.extend(travellers(item))
     return rows
 
 
@@ -541,3 +479,64 @@ def add_tooltips(items, tables, loc):
                     assert defined[key] == row, key
             tables["building_effects_junction"].append((level, key, SCOPE, 1, 1, 0, row.condition))
     return ", ".join(f'{k}="{v}"' for k,v in sorted(bindings.items()))
+
+
+def travellers(item):
+    key = item.key
+    if key in ("giant", "blackgrail", "challenge_road"):
+        if key == "giant":
+            yield danger("sleep", "Movement range −25% for all armies starting their turn in this region", "campaign_movement")
+            yield decision("giant", "5% chance each turn that the Giant wakes and triggers a dilemma")
+        else:
+            yield danger("barred", "Movement range −50% for all armies starting their turn in this province", "campaign_movement")
+            if key == "blackgrail":
+                yield live("peace", "After ten turns without a provincial battle, the Knight attacks when your Lord is garrisoned here.")
+            else:
+                yield danger("duelling", "The Knight has left the garrison. Defeat his army to end the challenge.")
+    elif key in ("renderers", "kettles"):
+        yield benefit("regen", "Regeneration for all armies while in this province, including enemies", "defence")
+        yield danger("flammable", "Weakness to fire +25% for those armies. Both effects end on leaving.")
+        if key == "renderers":
+            yield decision(key, "3% chance each turn of a hostile Troll army. Defeat it to trigger a dilemma.")
+    elif key == "cellars":
+        yield benefit("powder", "Ammunition +100% for armies defending this settlement", "army")
+        yield danger("fuse", "Sacking destroys the Cellars, damages surviving buildings by 50% and costs the looters 25% of their strength. Razing destroys the entire razing army.")
+    elif key == "waystone":
+        yield danger("drain", "Winds of Magic reserve capacity −30 for all armies in the province", "magic")
+        yield decision(key, "Start a later turn with all corruption here at zero to trigger a dilemma")
+    elif key == "fissure":
+        yield benefit("overflow", "Winds of Magic reserve capacity +40 for all armies in the province", "magic")
+        yield live("fissure", "One random corruption +10 each turn", "corruption", colour="red")
+    elif key in ("curios", "emporium"):
+        yield live("stocked", "Three kinds of trade goods produced here", "treasury", colour="green")
+        if key == "curios":
+            yield decision(key, "A magical item every five turns. The third triggers a dilemma.")
+        else:
+            yield live("delivery", "A magical item every ten turns", "magic", colour="green")
+    elif key in ("gallows", "haunted"):
+        yield benefit("noose", "Ambush success chance +10% for friendly armies in this province", "army")
+        if key == "gallows":
+            yield decision(key, "At 50 Control or higher, a dilemma follows at the start of your turn")
+    elif key == "runaway":
+        yield decision(key, "2% chance of a dilemma each turn. Each defensive battle adds 1 percentage point.")
+    elif key in ("anvil", "smiths"):
+        yield benefit("forge", "Local recruits in this province gain +10 armour and +10% weapon strength permanently", "army")
+        if key == "anvil":
+            yield decision(key, "Complete ten local recruits in the province to trigger a dilemma")
+    elif key.startswith("harpies"):
+        yield danger("flock", "Besiegers suffer 8% attrition per turn, even with attrition immunity")
+        if len(item.units) < 6:
+            yield hint("nesting", "Each successful defence of this settlement adds one more unit of Harpies, up to six")
+    elif key == "door":
+        yield decision(key, "End a turn here with a Hero outside an army. A dilemma follows next turn. The visiting Hero can gain a permanent trait.")
+    elif key == "sealed":
+        yield benefit("shut", "Enemy Hero action success chance −30% in this province", "defence")
+    elif key == "blackgrave":
+        yield hint("lady_grave", "At 75 Control or higher, each of your characters starting here has a 5% chance per turn of gaining The Blessing of the Lady trait, rising to 20% in the settlement. Excludes Bretonnian owners.")
+    elif key in ("riddle", "befuddled"):
+        yield benefit("puzzle", "Friendly armies in the province gain +20 Winds of Magic reserve capacity and +20% power recharge in battle", "magic")
+        if key == "riddle":
+            yield decision(key, "Completing your next technology triggers a dilemma. A Hero with a special trait may join your faction.")
+    elif key == "inn":
+        yield live("lastnight", "Last night’s story", "public_order")
+        yield hint("yarn", "Control changes each turn. Every value from −15 to +15 is equally likely.")

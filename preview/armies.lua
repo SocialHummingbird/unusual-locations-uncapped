@@ -15,6 +15,7 @@ local function refresh_lord(lord)
     batch.refresh(lord)
     fourth.refresh(lord)
     fifth.refresh(lord)
+    sixth.refresh(lord)
     local data, faction, force = state(), lord:faction(), lord:military_force()
     local province = lord:has_region() and lord:region():province_name()
     local bonuses = {}

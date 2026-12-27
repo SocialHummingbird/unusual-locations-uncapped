@@ -7,7 +7,8 @@ import sys
 
 from build_preview import OUTPUT, ROOT, SCHEMA, SCRIPT, build, rows
 from locations import LOCATIONS, OUTCOMES, ABOMINATION
-from check_tooltips import check_tooltips, compare_release, compare_gameplay
+from check_tooltips import check_tooltips, compare_release, compare_gameplay, check_existing
+from sixth_records import DEFENDERS, ABILITIES, LORES, PERMISSIONS, PHASES, SPELLS, files as defender_files
 
 sys.path.insert(0, str(ROOT / "tests"))
 from check import run_campaign, scripts
@@ -31,8 +32,9 @@ def read_text(blob):
 def check(folder):
     assert OUTPUT.read_bytes() == build(folder), "Rebuild with python -B preview/build_preview.py first"
     files = dict(scripts(OUTPUT, 3, re.compile(".*")))
+    archived = check_existing(ROOT, files, scripts, SCRIPT, read_text)
     for version in ("r2.2", "r2.3"):
-        compare_gameplay(ROOT, files, scripts, SCRIPT, read_text, version)
+        compare_gameplay(ROOT, archived, scripts, SCRIPT, read_text, version)
     mod = files.pop(SCRIPT)
     tables, texts, _ = rows(folder)
     assert set(tables) == set(SCHEMA)
@@ -49,7 +51,7 @@ def check(folder):
                   "unit_purchasable_effects_categories": 1, "unit_purchasable_effects": 2,
                   "unit_purchasable_effect_sets": 1, "effect_bonus_value_ids_unit_sets": 1,
                   "effect_bonus_value_attrition_record_junctions": 2, "effect_bonus_value_unit_record_junctions": 1, "unit_set_to_unit_junctions": 5}.get(name, 0)
-        if name == "unit_set_to_unit_junctions":
+        if name in ("unit_set_to_unit_junctions", PERMISSIONS, ABILITIES, LORES, PHASES, SPELLS):
             assert not set(original).intersection(entries)
         else:
             assert not {r[column] for r in original}.intersection(r[column] for r in entries), name
@@ -61,7 +63,7 @@ def check(folder):
             assert {r[1] for r in entries} == {r[1] for r in original if r[0] == "wh3_main_minor_cult_shallya"}
         if name in ("slot_sets", "slot_set_items", "building_levels", "building_chains"):
             assert len(set(r[0] for r in entries)) == len(LOCATIONS + OUTCOMES) == len(entries)
-    assert [s.id for s in LOCATIONS] == list(range(63732001, 63732048))
+    assert [s.id for s in LOCATIONS] == list(range(63732001, 63732061))
     assert [s.key for s in LOCATIONS[:6]] == ["beacon", "loaf", "exchange", "observatory", "lanterns", "muster"]
     for name, index in [("effects", 1), ("campaign_effect_scopes", 2)]:
         available = {r[0] for r in read_table(vanilla[name], name) + tables.get(name, [])}
@@ -77,17 +79,43 @@ def check(folder):
             assert bad <= bundles
             assert {k for k in bad if ('["'+k+'"]=true').encode() in mod} == bad
             names -= bad
+            names -= {"wh_main_effect_region_resource_", "wh3_main_effect_corruption_"}
+            names.update("wh_main_effect_region_resource_"+k+"_production" for k in ("dyes","pottery","spices","furs","wine","timber","salt","iron"))
+            names.update("wh3_main_effect_corruption_"+k+"_buildings_bad" for k in ("chaos","skaven","vampiric","tzeentch","slaanesh","nurgle","khorne"))
             assert names <= available, names - available
         else:
             assert {"region_to_region_own", "region_to_province_own", "region_to_force_own",
                     "force_to_force_own", "force_to_general_own", "region_to_character_enemy_text"} <= available
+    # A wizard-class Horror spawns but cannot gain a rank. Its native agent
+    # type must match the class used by the installed skill tree.
+    agents = {(a, subtype) for a, _, subtype, _ in read_table(
+        vanilla["faction_agent_permitted_subtypes"], "faction_agent_permitted_subtypes")}
+    hero = re.search(rb'cm:create_agent\(s.owner,"(\w+)","(wh3_main_tze_iridescent_horror_tzeentch)"', mod)
+    assert hero and tuple(field.decode() for field in hero.groups()) in agents
+    assert b"getfenv(cm.get_region).ulu5" not in mod
     unit_prices = {r[14]: r[13] for r in read_table(vanilla["main_units"], "main_units")}
     from fourth_records import WYVERN, PRIZES
-    units = set(unit_prices) | {WYVERN}
-    assert {r[14] for r in tables["main_units"]} == {WYVERN}
-    assert all(r[5] == WYVERN and r[44] for r in tables["main_units"])
-    assert {r[7] for r in tables["land_units"]} == {WYVERN}
-    assert {r[2] for r in tables["unit_variants"]} == {WYVERN}
+    custom = {WYVERN, *DEFENDERS}
+    units = set(unit_prices) | custom
+    assert {r[14] for r in tables["main_units"]} == custom
+    assert all(r[5]==r[14] for r in tables["main_units"]) and tables["main_units"][0][44]
+    assert {r[0] for r in tables["variants"]} == set(DEFENDERS)
+    known = {r[0] for r in read_table(vanilla["unit_abilities"], "unit_abilities")}
+    magic = {"ulu_"+spell for _, _, spells in DEFENDERS.values() for spell in spells}
+    assert {a for a, enabled_by_effect, *_ in tables["unit_abilities"]
+            if not enabled_by_effect and a in magic} == magic
+    assert {a for _, a in tables[SPELLS]} == magic
+    assert all(a in known and u in DEFENDERS for a,u,_ in tables[ABILITIES])
+    for key, (title, base, spells) in DEFENDERS.items():
+        assert texts["land_units_onscreen_name_"+key] == title and base in unit_prices
+        books = {group for group, unit, _ in tables[LORES] if unit == key}
+        assert len(books) == int(bool(spells))
+        assert {"ulu_"+name for name in spells} == {a for group,a in tables[SPELLS] if group in books}
+        assert not magic.intersection(a for a,u,_ in tables[ABILITIES] if u==key)
+    for name, data in defender_files():
+        assert files.pop(name)==data
+    assert {r[7] for r in tables["land_units"]} == custom
+    assert {r[2] for r in tables["unit_variants"]} == custom
     assert all(k in units and k in mod.decode() for k, _ in PRIZES.values())
     assert not any(key in mod for key in (b"ulu5", b"fifth.probe", b"ulu4", b"fourth.probe", b"loadstring", b"set_skip_faction_turn"))
     assert tables["main_units"][0][1] == 1
@@ -130,13 +158,13 @@ def check(folder):
     payloads = {r[20] for r in read_table(vanilla["unit_special_abilities"], "unit_special_abilities")}
     assert {r[20] for r in tables["unit_special_abilities"]} <= payloads | {x[1] for x in tables["projectile_bombardments"]}
     assert {r[0] for r in tables["army_special_abilities"]} == {"ulu_strike_"+s[0] for s in STRIKES if s[0] != "bird"}
-    assert {r[0] for r in tables["unit_abilities"]} == {"ulu_strike_"+s[0] for s in STRIKES}
+    assert {r[0] for r in tables["unit_abilities"]} == magic | {"ulu_strike_"+s[0] for s in STRIKES}
     assert {t[0] for t in tables["trait_info"]} == set(TRAITS) | {"ulu_mad_cap_taste"}
-    assert {r[0]: r[3] for r in tables["unit_special_abilities"]} == {"ulu_strike_"+s[0]: s[4] for s in STRIKES}
+    assert {r[0]: r[3] for r in tables["unit_special_abilities"] if r[0] not in magic} == {"ulu_strike_"+s[0]: s[4] for s in STRIKES}
     assert {r[0] for r in tables["trait_info"]} == {r[0] for r in tables["character_traits"]}
     assert {r[2] for r in tables["character_trait_levels"]} == {r[0] for r in tables["trait_info"]}
     grants = {r[2] for r in tables["unit_purchasable_effects"]}
-    assert grants == {"ulu_lance", "ulu_champion", "ulu_venom", "ulu_path", "ulu_drill", "ulu_rifling", "ulu_eyrie", "ulu_tusk", "ulu_goblin"}
+    assert grants == {"ulu_anvil", "ulu_lance", "ulu_champion", "ulu_venom", "ulu_path", "ulu_drill", "ulu_rifling", "ulu_eyrie", "ulu_tusk", "ulu_goblin"}
     links = {(unit, key) for unit, key, _ in tables["unit_purchasable_effect_sets"]}
     assert all(unit in units and key in grants for unit, key in links)
     assert all((unit, "ulu_drill") in links for unit, _ in links)
@@ -145,7 +173,7 @@ def check(folder):
     assert ("wh_main_emp_art_mortar", "ulu_rifling") in links
     assert ("wh_main_emp_inf_swordsmen", "ulu_rifling") not in links
     from locations import COMMUNITIES
-    assert len(COMMUNITIES) == 9 and len(PRIZES) == 16
+    assert len(COMMUNITIES) == 9 and len(PRIZES) == 17
     assert len([name for name in DILEMMAS if name.startswith("refugees_")]) == 9
     assert all(len(DILEMMAS[e]) == 5 for e in ("ladle", "names", "voice"))
     assert ("wh_main_emp_inf_swordsmen", "ulu_champion") in links
@@ -192,12 +220,14 @@ def check(folder):
         if "ulu_loaf" in key or "ulu_intro_loaf" in key:
             assert not any(spoiler in value.lower() for spoiler in ("cult", "10–20", "takeover"))
     for row in tables["dilemmas"]:
-        assert {r[0] for r in tables["cdir_events_dilemma_choice_details"] if r[1] == row[1]} == ({"FIRST", "SECOND", "THIRD", "FOURTH"} if row[1]=="ulu_patron" else {"FIRST","SECOND"})
+        assert {r[0] for r in tables["cdir_events_dilemma_choice_details"] if r[1] == row[1]} == ({"FIRST", "SECOND", "THIRD", "FOURTH"} if row[1]=="ulu_patron" else {"FIRST","SECOND","THIRD"} if row[1]=="ulu_door" else {"FIRST","SECOND"})
     assert not re.search(rb":find\([^)]*,\s*1,\s*true\)", mod)
     assert not any(bad in mod for bad in [b"loadstring", b"probe.log", b"debug.getupvalue", b"ULU_TEST"])
     assert not files, list(files)
     check_tooltips(tables, texts, vanilla, mod)
-    compare_release(ROOT, tables, scripts, SCRIPT, mod)
+    retained = {k: read_table(archived["db/"+k+"_tables/uncapped_unusual_locations"],k)
+                for k in tables if "db/"+k+"_tables/uncapped_unusual_locations" in archived}
+    compare_release(ROOT, retained, scripts, SCRIPT, archived[SCRIPT])
     print(f"PASS  decoded {len(tables)} tables and {len(texts)} strings, checked vanilla references", flush=True)
     run_campaign(folder / "data_script.pack", mod, "expanded", texts=texts)
 

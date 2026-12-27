@@ -1,8 +1,17 @@
 # Unusual Locations Uncapped
 
+## r2.5 · Thirteen more Unusual Locations · 27 December 2026
+
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.5) · [Campaign checks](preview/evidence/batch-06/README.md) · [Offline gallery](workshop/r2.5/preview.html)
+
+- Thirteen places can turn up anywhere in Immortal Empires, bringing the total to 60. You can find them in an existing campaign, whichever race you’re playing.
+- Nine new dilemmas give you 19 choices. You might find it’s worth getting a Giant drunk. You might also think twice about sacking a town with Blackpowder Cellars.
+- All 38 locations that can add defenders list the units and their numbers under **Provides garrison**. The list follows the building through all 79 forms with defenders. The existing locations keep the same troops.
+- The Workshop gallery shows all 60 starting buildings. The [guide](preview/README.md#locations-4860) also covers their later forms. There are spoilers in both.
+
 ## r2.4 · Trait warnings · 27 December 2026
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.4) · [Campaign checks](preview/evidence/trait-tooltips-r2.4/README.md) · [Offline gallery](workshop/r2.4/preview.html)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.4) · [Campaign checks](preview/evidence/trait-tooltips-r2.4/README.md) · [Offline gallery](workshop/r2.4/preview.html) · [Release record](workshop/r2.4/release.json)
 
 - The Crooked Observatory now tells you about the 3% roll on the building itself. When the stars align, every susceptible Lord leading an army in the region gains Corrupted by Tzeentch. That includes enemy Lords. It can happen even at zero corruption.
 - You can see which hunts earn a trait and who needs to win the battle. If a dilemma can give a Lord or Hero a trait, the building gives you fair warning and leaves the choice for the event.

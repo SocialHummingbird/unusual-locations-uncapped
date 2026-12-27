@@ -305,6 +305,13 @@ do
     raids.field={{"wh_main_vmp_vampire_counts_qb1","wh_main_vmp_vampire_counts_qb2","wh_main_vmp_vampire_counts_qb3"},
         "wh_main_vmp_master_necromancer",{"wh_main_vmp_inf_grave_guard_0",4},
         {"wh_main_vmp_inf_zombie",8},{"wh_main_vmp_cav_black_knights_0",2}}
+    raids.renderers={{"wh_main_grn_greenskins_qb1","wh_main_grn_greenskins_qb2","wh_main_grn_greenskins_qb3"},
+        "wh_main_grn_orc_warboss",{"wh_main_grn_mon_trolls",4},{"wh2_dlc15_grn_mon_river_trolls_0",3},
+        {"wh2_dlc15_grn_mon_stone_trolls_0",3}}
+    raids.runaway={{"wh_main_chs_chaos_qb2","wh_main_chs_chaos_qb3","wh_main_chs_chaos_qb1"},
+        "wh_main_chs_lord",{"wh_main_chs_art_hellcannon",3},{"wh_main_chs_inf_chaos_marauders_0",6}}
+    raids.blackgrail={{"wh_main_brt_bretonnia_qb1","wh_main_brt_bretonnia_qb2","wh_main_brt_bretonnia_qb3"},
+        "wh_main_brt_lord",{"ulu_black_grail_knight",1}}
     local function deploy(s,r)
         if s.launching==cm:turn_number() or s.deployed then return end
         local spec,host=raids[s.kind]
@@ -328,7 +335,8 @@ do
                     cm:force_declare_war(host:name(),s.owner,false,false)
                 end
                 if not site or s.deployed or not host:at_war_with(site:owning_faction())
-                    or ((s.kind=="zoo" or s.kind=="field" or s.kind=="burrow") and not close(s)) or (s.kind=="plaque" and not transform(s,"study")) then
+                    or (s.kind=="blackgrail" and not transform(s,"challenge_road"))
+                    or ((s.kind=="zoo" or s.kind=="field" or s.kind=="burrow" or s.kind=="runaway") and not close(s)) or (s.kind=="plaque" and not transform(s,"study")) then
                     cm:kill_character(cm:char_lookup_str(c),true,true)
                     return
                 end
@@ -348,7 +356,8 @@ do
                 if s.kind~="plaque" then
                     d.hunts=d.hunts or {}
                     d.hunts[s.kind]={force=raid.force,owner=s.owner,host=host:name(),region=s.key}
-                    if s.kind=="burrow" then incident(site,"breach")
+                    if sixth.raids[s.kind] then incident(site,sixth.raids[s.kind])
+                    elseif s.kind=="burrow" then incident(site,"breach")
                     elseif s.kind=="field" then incident(site,"rising")
                     elseif s.kind~="prophet" then incident(site,s.kind=="zoo" and "escape" or "quarry") end
                 else third.sync(s,site) end
@@ -468,6 +477,7 @@ do
         local hunts=state().hunts
         if not hunts or hunts[kind]~=hunt or exists(hunt.force) then return end
         hunts[kind]=nil
+        if sixth.raids[kind] then return sixth.victory(kind,hunt,cqi) end
         if kind=="burrow" then fifth.victory(hunt,cqi) return end
         if kind=="field" or kind=="prophet" then
             if not fourth.victory(kind,hunt,cqi) then hunts[kind]=hunt end

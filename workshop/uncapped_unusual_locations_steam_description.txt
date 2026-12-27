@@ -6,7 +6,9 @@ As far as the game’s concerned, Marienburg has already had its Unusual Locatio
 
 [h2]Who’s moved in?[/h2]
 
-There are [b]47 new Unusual Locations[/b] to discover in Immortal Empires. From turn 5 onwards, the game sometimes has a second go if it hasn’t placed a location that turn. The original locations get the extra chances too.
+There are [b]60 new Unusual Locations[/b] to discover in Immortal Empires. Thirteen of them can turn up in any settlement you own with a free slot, whichever race you’re playing.
+
+From turn 5 onwards, the game sometimes has a second go if it hasn’t placed a location that turn. The original locations get the extra chances too.
 
 Suppose you pull down the Healer’s Camp and get the False Beacon instead. You’ll earn 40% more from Marienburg’s port at the cost of 5 Control in the province.
 
@@ -24,7 +26,7 @@ You can still only have one Unusual Location in a settlement at a time. Each typ
 
 If you’re quite fond of the Healer’s Camp, bear in mind that the Counting House might never turn up anyway.
 
-The gallery shows the full building tooltip for each of the 47 new locations. If you’d rather discover them as you go, there are spoilers from the second picture onwards.
+The gallery shows the full building tooltip for each of the 60 new locations. If you’d rather discover them as you go, there are spoilers from the second picture onwards.
 
 [h2]Compatibility[/h2]
 

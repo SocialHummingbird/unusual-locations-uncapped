@@ -6,7 +6,7 @@ import re
 
 from locations import ALIGNMENT, EFFECTS, LOCATIONS, OUTCOMES, TRAINING
 from records import read_table
-from tooltips import EXPENSIVE, SCOPE, UNITS
+from tooltips import EXPENSIVE, SCOPE
 from events import DILEMMAS
 
 
@@ -36,6 +36,8 @@ def check_main_notices(effects, texts, tables, script):
         "ulu_tunnel": ("burrow", "tunnel", "Lord", "destroy"),
     }
     choices = {
+        "ulu_beyond": ("door", "decision_door", "Hero"),
+        "ulu_nearly": ("riddle", "decision_riddle", "Hero"),
         "ulu_toast": ("cask", "decision_cask", "Lord"),
         "ulu_convoy": ("market", "convoy", "Lord"),
         "ulu_inquisitor": ("residence", "decision_residence", "Hero"),
@@ -58,9 +60,12 @@ def check_main_notices(effects, texts, tables, script):
     # Vanilla traits have no entry in the mod's character_traits table. Check
     # the campaign script as well so a new one needs a corresponding notice.
     vanilla = set(re.findall(r"\bwh\w+_trait_\w+\b", script.decode()))
-    covered = {"wh2_main_trait_sea_legs", "wh2_main_trait_wins_at_sea",
+    covered = {"wh3_trait_blessing_of_the_lady", "wh2_main_trait_sea_legs", "wh2_main_trait_wins_at_sea",
                "wh3_trait_assassins_training", "wh3_main_trait_corrupted_tzeentch"}
     assert vanilla == covered, ("Review main building notices for vanilla traits", vanilla ^ covered)
+    main("blackgrave","lady_grave","The Blessing of the Lady","trait","75 Control","5%","20%","Bretonnian")
+    main("cellars","fuse","Razing","entire","50%","25%")
+    main("inn","yarn","−15","+15","each turn")
     main("stromfels", "blessing", "trait", "Seafarer", "Master & Commander", "province")
     main("akshina", "training", "trait", "Assassin Training", *(f"{p}%" for p in TRAINING))
     warning = main("observatory", "alignment", f"{ALIGNMENT}%", "turn", "+100 Tzeentch corruption",
@@ -73,7 +78,7 @@ def check_main_notices(effects, texts, tables, script):
 
 def check_tooltips(tables, texts, vanilla, mod):
     items = LOCATIONS + OUTCOMES
-    assert len(LOCATIONS) == 47 and len(OUTCOMES) == 277
+    assert len(LOCATIONS) == 60 and len(OUTCOMES) == 293
     assert sum(x.key.startswith("bell") for x in items) == 221
     levels = {"ulu_" + x.key + "_1": x for x in items}
     assert set(levels) == {r[0] for r in tables["building_levels"]}
@@ -130,7 +135,14 @@ def check_tooltips(tables, texts, vanilla, mod):
     assert conditions == {c for entries in rows.values() for *_, c in entries if c.startswith("ulu_")}
     for _, _, unit, level in tables["armed_citizenry_units_to_unit_groups_junctions"]:
         rosters[level][unit] += 1
-    assert set(UNITS) == {u for counts in rosters.values() for u in counts}
+    from sixth_records import PERMISSIONS, GROUP
+    units = {u for counts in rosters.values() for u in counts}
+    old=set(read_table(vanilla[PERMISSIONS],PERMISSIONS))
+    assert {p for p in tables[PERMISSIONS] if p[1]==GROUP} == {(u,GROUP) for u in units}-old
+    assert len(rosters)==79, len(rosters)
+    assert len({x.art for x in items if x.units})==38
+    assert not any("Additional garrison" in text or "Garrison   " in text for text in texts.values())
+    assert b'building_info_garrison_effects' not in mod
     for level, item in levels.items():
         description = texts["building_short_description_texts_short_description_" + level]
         assert description != item.rules and "[[" not in description and len(description) < 260
@@ -139,11 +151,7 @@ def check_tooltips(tables, texts, vanilla, mod):
         assert len(entries) == len({(k, c) for k, _, _, c in entries}), level
         mechanical = [(k, sc, n, c) for k, sc, n, c in entries if k not in display and k not in (EVENT, EXPENSIVE)]
         assert mechanical == [(*EFFECTS[k], n, condition[0] if condition else "") for k, n, *condition in item.effects]
-        if item.units:
-            name = "ulu_tip_" + item.key + "_guard"
-            assert (name, SCOPE, 1, "") in entries
-            roster = ", ".join(f"{n} × {UNITS[u]}" for u, n in Counter(item.units).items())
-            assert roster in texts["effects_description_" + name]
+        assert ("ulu_tip_"+item.key+"_guard", SCOPE, 1, "") not in entries
         if item.key.startswith("bell"):
             assert ("ulu_tip_cost_" + str(item.cost), SCOPE, 1, "") in entries
             assert f"{item.cost//4:,} gold" in texts["effects_description_ulu_tip_cost_" + str(item.cost)]
@@ -167,7 +175,7 @@ def check_tooltips(tables, texts, vanilla, mod):
                   "barrow","order","keep","launcher","feast","hospital","strain","eyrie","roosted"):
         assert not {EVENT,"flasks","scrap","voice","favours","inquiry","eggs","challenge","prophecy","guard"}.intersection(effects(place)), place
     decisions = {entry[0] for entry in DILEMMAS.values()}
-    assert len(decisions) == 22
+    assert len(decisions) == 31
     special = {"lanterns": {"attack"}, "crown": {"rising", "investigate"}, "dragon": {"challenge"},
                "market": {"convoy"}, "warshrine": {"voice"}, "prophet": {"prophecy"}}
     special_keys = set.union(*special.values())
@@ -196,14 +204,14 @@ def check_tooltips(tables, texts, vanilla, mod):
     assert "10–20" not in texts["incidents_localised_description_ulu_intro_loaf"]
     assert not re.search(r"cult|benefactor|takeover", texts["effects_description_ulu_tip_follow_up"], re.I)
     assert all(("follow_up" in effects(x.key)) == (x.key == "free") for x in items)
-    print("PASS  22 dilemma locations, automatic events, spent triggers, deadlines and retained bakery secrecy")
+    print("PASS  31 dilemma locations, automatic events, spent triggers, deadlines and retained bakery secrecy")
     for level, amount in CORRECTIONS.items():
         reduction = [row for row in rows[level] if row[0] == REDUCTION]
         assert reduction == [(REDUCTION, "foreign_building_to_region_own_seen", -amount, "")], (level, reduction)
     for key in ("campaign_payload_ui_details_description_", "cdir_events_dilemma_choice_details_localised_choice_title_"):
         assert "+8 Untainted" in texts[key + "ulu_refugees_lzdSECOND"]
     print("PASS  Encampment and Chapel reduce local corruption by 2, Lizardmen Quarter by 8")
-    print(f"PASS  {len(levels)} tooltips, {len(display)} display effects, {len(details)} secondary details, {len(UNITS)} defender types")
+    print(f"PASS  {len(levels)} tooltips, {len(display)} display effects, {len(details)} secondary details, {len(units)} defender types")
 
 
 def compare_gameplay(root, files, scripts, script, read_text, version):
@@ -249,7 +257,7 @@ def compare_release(root, tables, scripts, path_in_pack, mod):
     original = dict(scripts(pack, 3, re.compile(re.escape(path_in_pack))))[path_in_pack]
     # Exclude only the UI chunk, its generated bindings and three function aliases.
     # An edit to any of the existing placement or story code must be reviewed.
-    renderer = (root / "preview/tooltips.lua").read_text().encode() + b"\n"
+    renderer = mod[mod.index(b"-- The campaign owns every value."):mod.index(b"-- Expanded preview.")]
     assert mod.count(renderer) == 1
     gameplay = re.sub(rb"    tooltip_keys = \{[^\n]+\}\n", b"", mod.replace(renderer, b""))
     for line in (b"third.escape_risk = risk", b"fourth.trade_share = trade_share",
@@ -274,3 +282,30 @@ def compare_release(root, tables, scripts, path_in_pack, mod):
                       for k, i, p, neg, cat, good in before]
         assert before == after, name
     print("PASS  retained r2 SHA-256, unchanged campaign script and only three corrected gameplay rows")
+
+
+def check_existing(root, files, scripts, script, read_text):
+    """Keep the frozen release comparisons and check each retained record in this expansion."""
+    release=json.loads((root/"workshop/r2.4/release.json").read_text())
+    archive=root/"dist-preview/r2.4"/release["pack"]
+    assert sha256(archive.read_bytes()).hexdigest()==release["sha256"]
+    old=dict(scripts(archive,3,re.compile(".*")))
+    guards = {"ulu_tip_"+x.key+"_guard" for x in LOCATIONS+OUTCOMES if x.units}
+    for path,blob in old.items():
+        if path==script:
+            for key in re.findall(rb'    register\("[^\n]+',blob):
+                assert key in files[path],key
+        elif path.endswith(".loc"):
+            after=read_text(files[path])
+            for k,v in read_text(blob).items():
+                if k.removeprefix("effects_description_") not in guards:
+                    assert after.get(k)==v,k
+        elif path.startswith("db/"):
+            name=path.split("/")[1].removesuffix("_tables")
+            before=Counter(row for row in read_table(blob,name) if not guards.intersection(row))
+            removed=before-Counter(read_table(files[path],name))
+            assert not removed, (name,list(removed)[:2])
+        else:
+            assert files[path]==blob,path
+    print("PASS  r2.4 retained buildings, garrisons, events, keys, notices and illustrations")
+    return old

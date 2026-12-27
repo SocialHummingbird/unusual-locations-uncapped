@@ -39,6 +39,7 @@ def rows(folder=DEFAULT_DATA):
     loc = {}
     scripts = []
     roster, symptoms = add_recruitment(tables, loc, folder)
+    scripts.append("    sixth.guards = {" + ",".join(x.key+"=true" for x in LOCATIONS+OUTCOMES if x.units) + "}")
     scripts.append("    fifth.symptoms = {" + ",".join('["'+key+'"]=true' for key in symptoms) + "}")
     air_support(tables, loc)
     # Track the host's enemies across a divided province. A separate effect on
@@ -112,7 +113,8 @@ def rows(folder=DEFAULT_DATA):
     third = {x.key for x in LOCATIONS[20:30]}
     fourth = {x.key for x in LOCATIONS[30:40]}
     entries = list((incidents | INCIDENTS).items())
-    entries.sort(key=lambda pair: 0 if pair[1][0] in first else 1 if pair[1][0] in second else 2 if pair[1][0] in third else 3 if pair[1][0] in fourth else 4)
+    fifth = {x.key for x in LOCATIONS[40:47]}
+    entries.sort(key=lambda pair: next(i for i, group in enumerate((first, second, third, fourth, fifth, BY_KEY)) if pair[1][0] in group))
     for n, (event, (slug, title, story)) in enumerate(entries):
         key = "ulu_" + event
         tables["incidents"].append((False, key, "all/" + BY_KEY[slug].icon, True, "Event", None, False, None, 1.0, False))
@@ -175,6 +177,8 @@ def build(folder=DEFAULT_DATA):
              for name, data in tables.items()}
     files["text/db/uncapped_unusual_locations.loc"] = b"\xff\xfeLOC\0" + pack("<II", 1, len(texts)) + b"".join(
         wide(k) + wide(v) + b"\0" for k, v in sorted(texts.items()))
+    from sixth_records import files as defender_files
+    files.update(defender_files())
     base = (ROOT / "src" / SCRIPT).read_text(encoding="utf-8")
     for item in LOCATIONS:
         for subdir in ("buildings/icons", "eventpics/all"):
@@ -186,7 +190,7 @@ def build(folder=DEFAULT_DATA):
                f"local field_chance, town_chance = {TRAINING[0]}, {TRAINING[1]}\n"
                f'local prize_unit = "{ABOMINATION}"\n')
     extra = config + "\n".join((HERE / name).read_text(encoding="utf-8")
-                               for name in ("sites.lua", "coasts.lua", "batch2.lua", "third_sites.lua", "fourth_sites.lua", "fifth_sites.lua", "tooltips.lua", "expansion.lua", "armies.lua", "choices.lua", "batch3.lua", "muster.lua", "batch4.lua", "batch5.lua", "turns.lua", "campaign.lua"))
+                               for name in ("sites.lua", "coasts.lua", "batch2.lua", "third_sites.lua", "fourth_sites.lua", "fifth_sites.lua", "tooltips.lua", "expansion.lua", "armies.lua", "choices.lua", "batch3.lua", "muster.lua", "batch4.lua", "batch5.lua", "batch6.lua", "turns.lua", "campaign.lua"))
     assert extra.count("    -- CATALOGUE") == 1
     files[SCRIPT] = (base + "\n" + extra.replace("    -- CATALOGUE", calls)).encode()
     index, payload = bytearray(), bytearray()

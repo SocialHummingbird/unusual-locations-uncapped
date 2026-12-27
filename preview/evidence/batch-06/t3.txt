@@ -1,0 +1,11 @@
+STATE 3 15337 inn 0 nil nil 9
+HUNT runaway wh_main_chs_chaos_qb2 956
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100
+ulu_lastnight wh_main_effect_public_order_base=9
+BUTTON button_accept 1673 521 56 56 active
+BATTLE settlement_unfortified true
+ulu_goods wh_main_effect_region_resource_dyes_production=3 wh_main_effect_region_resource_iron_production=3 wh_main_effect_region_resource_pottery_production=3
+MARKET 1 7
+SIEGE true
+ok

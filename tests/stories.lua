@@ -1743,6 +1743,235 @@ for choice=0,1 do
         table.concat(wounded,",")==(choice==0 and "52" or "51,52,53"))
 end
 
+-- Batch 6. Drive the packed listeners twice where the engine can repeat a notification.
+do
+local function six(t)
+    cm:get_faction("foe").is_dead=no
+    prepare(t)
+    t.foe.allied_with=no
+    lord.is_besieging=no
+    spy.command_queue_index=function()return 43 end
+    spy.rank=function()return 10 end
+    t.owner.faction_leader=function()return lord end
+    t.owner.allied_with=no
+    cm.get_character_by_cqi=function(_,id) if id==42 then return lord elseif id==43 then return spy end end
+    cm.get_total_corruption_value_in_region=function(_,a)return a.vamp+a.tz end
+    cm.force_add_ancillary=function(_,c,k) assert(c==lord) t.items=(t.items or 0)+1 end
+    cm.random_number=function(_,hi,lo)return t.draw or lo or 1 end
+    cm.add_agent_experience=function(_,c,n)assert(c==spy) t.xp=n end
+    cm.change_character_custom_name=function(_,c,name)assert(c==spy and name=="Exalted Horror")end
+    cm.create_agent=function(_,_,kind,key)
+        assert(kind=="runesmith" and key=="wh3_main_tze_iridescent_horror_tzeentch")
+        t.spawn=(t.spawn or 0)+1
+        return spy
+    end
+    cm.apply_custom_effect_bundle_to_faction=function(_,b)t.study=b end
+    cm.trigger_incident=noop
+end
+for _,k in ipairs({"giant","renderers","cellars","waystone","curios","gallows","runaway",
+                   "anvil","harpies","door","blackgrail","riddle","inn"}) do
+    r=setup() six(r)
+    local a=register(k)
+    turn,roll=a.valid_from_turn-1,true
+    assert(not a:is_valid(),k)
+    turn=turn+1
+    assert(a:is_valid()==r.key and cases[#cases]==a.chance_if_valid,k)
+    r.owner.is_human=no
+    assert(not a:is_valid())
+    r.owner.is_human=yes
+    assert(not a:is_valid({town1="occupied"}))
+    world[2].ruin=false
+    cm.random_number=function(_,n)assert(n==2) return 2 end
+    local before=#cases
+    check(k.." opens on turn "..turn..", one roll for two towns",a:is_valid()=="town2" and #cases==before+1)
+end
+for i=0,1 do
+    r=place("giant",six)
+    next_turn()
+    assert(#dialogs==0 and forces[1].bundles.ulu_blocked_road)
+    roll=true gold=499 next_turn()
+    assert(dialogs[1]=="ulu_giant_no1")
+    choose(1) assert(site(1) and gold==499)
+    gold=500 next_turn() choose(i)
+    check("Giant at 499 and 500 gold, choice "..i,not forces[1].bundles.ulu_blocked_road and
+        (i==0 and gold==500 and site(1).phase=="fed" or i==1 and not site(1) and gold==0
+        and r.study.duration==10 and r.study.wh_main_effect_technology_research_points==20))
+    r=place("renderers",six)
+    assert(forces[1].bundles.ulu_fat)
+    next_turn()
+    assert(cases[#cases]==3)
+    site(1).request="renderers"
+    gold=1999 next_turn() choose(1) assert(gold==1999)
+    gold=2000 next_turn() choose(i)
+    check("Renderers reject an unaffordable payment and settle once, choice "..i,
+        i==0 and not site(1) and gold==12000 and not forces[1].bundles.ulu_fat
+        or i==1 and site(1).phase=="kettles" and gold==0 and forces[1].bundles.ulu_fat)
+    r=place("waystone",six)
+    r.tz,r.vamp=1,0 next_turn() assert(#dialogs==0)
+    r.tz=0 next_turn() choose(i)
+    local wind=forces[1].bundles.ulu_stone_winds
+    check("One corruption delays the Waystone, choice "..i,i==0 and site(1).phase=="restored" and not wind
+        or i==1 and wind.wh3_main_effect_winds_of_magic_pool_cap==40 and r.bundles.ulu_rift.duration==0)
+    if i==1 then
+        for _,draw in ipairs({1,1,4}) do
+            r.draw=draw next_turn()
+            local b=r.bundles.ulu_rift
+            assert(b["wh3_main_effect_corruption_"..(draw==1 and "chaos" or "skaven").."_buildings_bad"]==10)
+            assert(draw==1 or not b.wh3_main_effect_corruption_chaos_buildings_bad)
+        end
+        cm:remove_faction_foreign_slots_from_region(1,1)
+        check("Fissure replaces each draw and clears on demolition",not r.bundles.ulu_rift)
+    end
+    r=place("curios",six)
+    local goods=site(1).goods
+    assert(goods[1]~=goods[2] and goods[1]~=goods[3] and goods[2]~=goods[3])
+    for n=1,15 do next_turn() assert((r.items or 0)==math.floor(n/5) and gold==20000-200*n) end
+    choose(i)
+    if i==0 then for n=1,10 do next_turn() assert(gold==17000-300*n) end end
+    check("Three resources, item timing and market upkeep, choice "..i,r.items==4 and
+        (i==0 and site(1).phase=="emporium" and site(1).goods==goods or i==1 and not site(1)))
+    r=place("gallows",six)
+    r.co=49 next_turn() assert(#dialogs==0)
+    r.co=50+i next_turn() choose(i)
+    check("Gallows at +49 and +"..r.co,i==0 and not site(1) and not forces[1].bundles.ulu_noose
+        or i==1 and site(1).phase=="haunted" and forces[1].bundles.ulu_noose)
+    r=place("runaway",six)
+    battle() battle() battle() next_turn()
+    assert(cases[#cases]==5 and #dialogs==0)
+    site(1).count=100 battle() roll=true next_turn() choose(i)
+    if i==0 then next_turn() end
+    check("Hellcannon cap, upkeep and failed spawn, choice "..i,i==0 and site(1).phase=="chained" and gold==19950
+        or i==1 and site(1).count==100 and site(1).must_spawn)
+    r=place("anvil",six)
+    for n=0,11 do
+        local u=row("local")
+        u.has_force_commander=yes
+        u.force_commander=function()return lord end
+        u.military_force,u.faction=lord.military_force,lord.faction
+        u.recruitment_source_key=culture(n>0 and "province_recruitment" or "faction_recruitment")
+        u.get_unit_purchased_effects=function()return list({}) end
+        u.get_unit_purchasable_effects=function()return list({{record_key=culture("ulu_anvil")}}) end
+        cm.faction_purchase_unit_effect=function(_,_,unit)assert(not unit.paid) unit.paid=true end
+        local ctx={unit=function()return u end}
+        emit("UnitTrained",ctx) emit("UnitTrained",ctx)
+        assert((not not u.paid)==(n>0) and site(1).count==math.min(n,10))
+    end
+    assert(#dialogs==1) choose(i) next_turn()
+    check("Anvil counts eleven local completions once and excludes global recruits, choice "..i,
+        i==0 and gold==19900 or i==1 and not site(1) and r.items==1)
+    r=place("riddle",six)
+    emit("ResearchCompleted",{faction=function() return r.foe end})
+    assert(#dialogs==0)
+    local ctx={faction=lord.faction}
+    emit("ResearchCompleted",ctx) choose(i) emit("ResearchCompleted",ctx)
+    check("Only the owner's next technology solves the riddle, choice "..i,#dialogs==1 and
+        (i==0 and not site(1) and r.spawn==1 and r.xp==5 and traits.ulu_nearly==1
+        and r.study.wh_main_effect_technology_research_points==-100 and r.study.duration==10
+        or i==1 and site(1).phase=="befuddled"))
+end
+for i=0,2 do
+    r=place("door",six)
+    spy.is_embedded_in_military_force=yes finish() next_turn() assert(#dialogs==0)
+    spy.is_embedded_in_military_force=no finish() next_turn() choose(i) finish() next_turn()
+    check("Door visitor and permanent choice "..i,#dialogs==1 and (i==0 and not site(1) and r.xp==5 and traits.ulu_beyond==1
+        or i==1 and site(1).phase=="sealed" or i==2 and site(1).phase=="untouched"))
+end
+-- Match the defeated force, including a released gun whose building is gone.
+for _,kind in ipairs({"renderers","blackgrail","runaway"}) do
+    for _,outcome in ipairs({"other force","survived","third party","winner"}) do
+        r=place(kind=="runaway" and "tank" or kind,six)
+        local pool={}
+        function r.owner:mercenary_pool()return {mercenary_pool_units=function()return list(pool) end} end
+        cm.add_unit_to_faction_mercenary_pool=function(_,_,key,_,n)
+            assert(key=="wh_pro04_chs_art_hellcannon_ror_0" and n==1)
+            pool[#pool+1]={unit_record=function()return {key=culture(key)} end}
+        end
+        local record=values.ulu_batch_one
+        site(1).deployed=true
+        record.hunts={[kind]={owner="test",host="foe",force=55,region="town1"}}
+        local lookup=cm.get_faction
+        cm.get_faction=function(self,k)if k=="foe" then return r.foe end return lookup(self,k) end
+        cm.pending_battle=won
+        cm.pending_battle_cache_num_attackers=function()return 1 end
+        cm.pending_battle_cache_num_defenders=function()return 1 end
+        cm.pending_battle_cache_get_attacker=function()return 100,outcome=="other force" and 56 or 55,"foe" end
+        cm.pending_battle_cache_get_defender=function()return 42,1,outcome=="third party" and "elsewhere" or "test" end
+        if outcome=="survived" then
+            row("survivor")
+            cm.get_military_force_by_cqi=function()return forces[1] end
+        end
+        battle()
+        local won_by_player=outcome=="winner"
+        local open=outcome=="other force" or outcome=="survived"
+        assert((not not record.hunts[kind])==open)
+        if kind=="blackgrail" then
+            assert((site(1).phase=="blackgrave")==won_by_player)
+        elseif kind=="runaway" then
+            assert(#pool==(won_by_player and 1 or 0))
+        else
+            assert((dialogs[1]=="ulu_renderers")==won_by_player and #dialogs<=1)
+        end
+        check(kind.." hunt identity and reward, "..outcome,true)
+    end
+end
+for _,outcome in ipairs({"sack","raze","occupy"}) do
+    r=place("cellars",six)
+    local foe={faction=function()return r.foe end, has_military_force=yes, military_force=lord.military_force,
+        is_null_interface=no,has_region=yes,region=lord.region,in_settlement=no}
+    local ctx={character=function()return foe end,garrison_residence=r.garrison_residence,previous_owner=culture("test"),
+        occupation_decision_type=culture("occupation_decision_"..outcome)}
+    local pb=cm:pending_battle()
+    pb.attacker,pb.has_attacker=function()return foe end,yes
+    cm.pending_battle=function()return pb end
+    local raider=row("infantry")
+    raider.uses_hitpoints_in_campaign=no
+    local killed=0
+    cm.kill_character=function(_,c,kill_force)assert(c==foe and kill_force) killed=killed+1 end
+    forces[1].general_character=function()return foe end
+    emit("PendingBattle")
+    if outcome=="sack" then
+        local delayed,callback={},cm.callback
+        function cm:callback(fn) delayed[#delayed+1]=fn end
+        emit("CharacterSackedSettlement",ctx)
+        emit("CharacterSackedSettlement",ctx)
+        cm.callback=callback
+        check("First sack consumes powder once",raider.hp==75 and not site(1))
+        -- Sacking swaps in the damaged lower level after the notification.
+        r.hp=90
+        for _,fn in ipairs(delayed) do fn() end
+        check("Powder hits the replacement building once after downgrading",r.hp==40)
+    else
+        cm:remove_faction_foreign_slots_from_region(1,1)
+    end
+    emit("CharacterPerformsSettlementOccupationDecision",ctx)
+    ctx.occupation_decision_type=culture("occupation_decision_raze")
+    emit("CharacterPerformsSettlementOccupationDecision",ctx)
+    check("Cellars and later razing after "..outcome,killed==(outcome=="raze" and 1 or 0))
+end
+r=place("harpies",six)
+local victim=row("host")
+victim.uses_hitpoints_in_campaign=no
+lord.is_besieging=yes
+next_turn()
+assert(victim.hp==92)
+cm.pending_battle_cache_faction_won_battle=no battle()
+assert(site(1).count==3)
+cm.pending_battle_cache_faction_won_battle=yes
+for n=4,7 do battle() assert(site(1).count==math.min(6,n)) end
+check("Roost attrition and six-flock cap",site(1).phase=="harpies6")
+r=place("blackgrail",six)
+for n=1,11 do next_turn() assert(site(1).count==math.min(n,10)) end
+battle() next_turn()
+assert(site(1).count==0)
+lord.in_settlement=yes
+for n=1,10 do next_turn() end
+check("Knight resets after a battle and waits for a Lord",site(1).count==10 and site(1).must_spawn)
+r=place("inn",six)
+assert(site(1).story==-15)
+for n=1,31 do r.draw=n next_turn() assert(site(1).story==n-16) end
+check("One inn story per turn, both extremes included",r.bundles.ulu_lastnight.wh_main_effect_public_order_base==15)
+end
+
 -- Give the packed UI listener a native-looking settlement tree. No instrumented
 -- version of the renderer or direct access to its local functions is needed.
 if arg[1] == "tooltips" then
@@ -1878,12 +2107,41 @@ if arg[1] == "tooltips" then
     local unit=component("unit_1",nil,{component("unit_name","War Hydra"),component("garrison_size","1")})
     local entries=component("entry_parent",nil,{unit})
     table.insert(rows.children,component("building_info_garrison_effects",nil,{entries}))
-    row.text="[[col:green]][[col:green]]Garrison   1 × Feral Manticore, 1 × War Hydra[[/col]][[/col]]"
+    draw() draw()
+    check("the tooltip leaves the native roster and quantity untouched",unit.visible and entries:ChildCount()==1
+        and unit.children[1].text=="War Hydra" and unit.children[2].text=="1")
+    entries.children={}
     draw()
-    assert(row.text:match("Additional garrison") and row.text:match("Feral Manticore") and not row.text:match("War Hydra"))
-    row.text="[[col:green]][[col:green]]Garrison   1 × War Hydra[[/col]][[/col]]"
-    draw()
-    check("partial and complete native garrisons show each unit once",not row.visible and unit.visible)
+    assert(entries:ChildCount()==0)
+    entries.children={unit,component("unit_2",nil,{component("unit_name","Feral Carnosaur"),component("garrison_size","1")}),
+        component("unit_3",nil,{component("unit_name","Feral Manticore"),component("garrison_size","1")})}
+    draw() draw()
+    check("no synthetic unit rows for absent, partial or full native lists",entries:ChildCount()==3
+        and entries.children[1]==unit and entries.children[3].children[1].text=="Feral Manticore")
+    leave()
+    r=place("inn")
+    row=hover("lastnight")
+    for _,n in ipairs({-15,-11,-10,-6,-5,-1,0,1,5,6,10,11,15}) do
+        site(1).story=n
+        draw() draw()
+        assert(row.text:find(string.format("%+d",n),1,true),row.text)
+        assert(site(1).story==n)
+    end
+    check("inn hovers show the current result without rerolling",row.text:match("Judy"))
+    leave()
+    r=place("runaway")
+    row=hover("decision_runaway")
+    for _,n in ipairs({2,5,100}) do
+        site(1).count=n
+        draw() draw()
+        assert(row.text:find(n.."%",1,true),row.text)
+    end
+    check("the Hellcannon tooltip follows the defensive battle count",site(1).count==100)
+    leave()
+    r=place("blackgrail")
+    site(1).count=10
+    row=hover("peace")
+    check("the peaceful Knight tells the player when a Lord is missing",row.text:find("Garrison a Lord",1,true))
     leave()
     r=place("crown")
     row=hover("rising")

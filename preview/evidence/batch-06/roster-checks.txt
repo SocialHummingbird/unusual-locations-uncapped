@@ -1,0 +1,2 @@
+PASS  140% scale, 95 tooltips, all 79 garrison lists match the English names and packed quantities
+PASS  160% scale, 96 tooltips, all 79 garrison lists match the English names and packed quantities

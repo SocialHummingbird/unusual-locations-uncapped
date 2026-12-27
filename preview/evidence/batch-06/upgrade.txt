@@ -1,0 +1,8 @@
+wh3_dlc29_nag_host_of_nagash wh3_main_combi_region_black_pyramid_of_nagash 1
+NOW wh3_main_combi_region_eilhart plaque 3 ulu_plaque plaque true
+NOW wh3_main_combi_region_marienburg kitchen 2 nil nil true
+NOW wh3_main_combi_region_ubersreik coach 2 nil nil true
+NOW wh3_main_combi_region_black_pyramid_of_nagash muster 0 nil nil true
+NOW wh3_main_combi_region_altdorf workshop 0 nil nil true
+NOW wh3_main_combi_region_grunburg crown 0 nil nil true
+ok

@@ -1,0 +1,25 @@
+TOWER false cellars charge 1
+Building wh2_dlc09_tmb_settlement_major_2 100
+Building wh2_dlc09_tmb_cavalry_2 100
+Force 1 20 81.8,81.7,78.3,65.0,66.5,83.8,86.9,100.0,100.0,91.7,83.3,91.7,100.0,91.7,100.0,100.0,100.0,66.7,75.0,100.0
+LEADER 1 false
+ok
+TOWER true nil charge nil
+Force 1 gone
+LEADER 1658 true
+ok
+ACCEPT
+WOUNDED wh3_main_tze_iridescent_horror_tzeentch 15
+WOUNDED wh3_dlc29_nag_nagash 4
+ok
+After reload
+TOWER true nil charge nil
+Force 1 gone
+LEADER 1658 true
+ok
+STATE 4 17431 harpies 3 nil nil nil
+HUNT runaway wh_main_chs_chaos_qb2 956
+FACTION ulu_memories wh_main_effect_technology_research_points 20
+FACTION ulu_answers wh_main_effect_technology_research_points -100
+ulu_rift wh3_main_effect_corruption_khorne_buildings_bad=10
+ok

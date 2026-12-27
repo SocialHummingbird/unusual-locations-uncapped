@@ -1,0 +1,437 @@
+01 The False Beacon  (688 × 471)
+    Attrition 8% per turn for all armies at sea off this port, including your own. Docked armies are safe.
+    Control: -5
+    Income from Ports: +40% (local region)
+
+02 The Last Loaf  (688 × 530)
+    Control: +10
+    Income from all buildings: -10% (local region)
+    When Control is 25 or more:
+    The bakers will present a dilemma at the start of your turn
+    When Control is below -50:
+    Control: +10
+
+03 The Carrion Exchange  (688 × 599)
+    Post-battle loot +50% for your armies in this province
+    Wagons filled 0/3
+    Each of your victories in this province fills a wagon. Three full wagons or resettling the last ruin trigger a dilemma. If all wagons are empty, the traders leave without paying.
+    Control: -4
+    Growth: +40 (local province)
+
+04 The Crooked Observatory  (688 × 579)
+    3% chance each turn of +100 Tzeentch corruption for one turn. All susceptible Lords leading armies in this region then gain the Corrupted by Tzeentch trait, even enemies.
+    Research rate: +25 (settlement owner)
+    Tzeentch corruption: +6 (local region)
+    When Tzeentch corruption is 50 or more:
+    Winds of Magic reserve capacity +30 for five turns for your armies starting here
+
+05 The Lantern Road  (688 × 618)
+    Movement range +30% for your armies starting here
+    An enemy army triggers a dilemma on arrival or if already here at the start of your turn
+    The lamplighters leave after two consecutive turns below 0 Control
+    Income from all buildings: -15% (local region)
+    When Control is 50 or more:
+    Ambush defence +50% for your armies starting here
+
+06 The Second Muster  (688 × 600)
+    A dilemma follows in 5 turns, or sooner if you successfully defend this settlement
+    Growth: -30 (local province)
+    Vampiric corruption: +6 (local region)
+    Recruitment capacity: +2 (settlement owner)
+    Grave Guard
+    3
+
+07 Shrine of Stromfels  (688 × 407)
+    At turn start, one of your Lords in this province gains the Seafarer and Master & Commander traits at full rank
+    The shrine waits for an eligible Lord, chooses one at random and then closes
+
+08 A Gnoblar Scrapheap  (688 × 597)
+    2% chance each turn to finish the Scraplauncher
+    +1 percentage point per battle in this province, up to 100%
+    Once built, the Scraplauncher joins the garrison. Recruitment returns to normal and the crew cost 3 Control.
+    Recruitment cost: -30% (local province)
+    Recruit rank: -2 for all units (local province)
+
+09 The Black Coach  (688 × 514)
+    Blood flasks filled 0/3
+    Each battle in this region fills one flask, whoever wins. The third triggers a dilemma.
+    Vampiric corruption: +8 (local region)
+    Black Coach
+    1
+
+10 Red Crown Encampment  (688 × 640)
+    Ambush success +10% for all armies in this province, including enemies
+    This location will be extremely costly to remove
+    Stealth +1 for all armies in this province, including enemies
+    2% chance each turn of an uprising. A dilemma lets you decide how to respond.
+    End a turn here with a Hero outside an army to investigate. A dilemma follows next turn.
+    Ungor Herd
+    2
+
+11 Clan Moulder Breeding Pits  (688 × 703)
+    Recruit The Thing-Thing as a Regiment of Renown. Skaven gain one extra slot.
+    Control: -10
+    Growth: +40 (local province)
+    Skaven corruption: +6 (local region)
+    When Skaven corruption is 100 or more:
+    At least 2% attrition each turn for all armies outside settlements in this province, even if immune
+    Rat Ogres
+    2
+    Packmaster
+    1
+
+12 Mad Cap Mushroom Caverns  (688 × 711)
+    Winds of Magic reserve capacity +20 for all armies in this province
+    Miscast chance +20% for all spellcasters in those armies
+    Control: -5
+    Chance of Winds of Magic increasing in strength when changing: +20% (local province)
+    When population surplus is 4 or more
+    The growers will present a dilemma. Your choice can give new spellcasters in this province a permanent trait.
+    Night Goblins (Fanatics)
+    1
+
+13 The Moon Empress’s Roost  (688 × 968)
+    Factions of Grand Cathay can see armies here
+    Enemy Hero action success chance −40% here
+    1% chance per turn to assassinate one random enemy Hero in your lands. Immortal Heroes are wounded for five turns.
+    The Crowmen leave if the settlement is sacked
+    Diplomatic relations: +5 with Grand Cathay (settlement owner)
+    Chaos Undivided corruption: +2 (local region)
+    Khorne corruption: +2 (local region)
+    Nurgle corruption: +2 (local region)
+    Skaven corruption: +2 (local region)
+    Slaanesh corruption: +2 (local region)
+    Tzeentch corruption: +2 (local region)
+    Vampiric corruption: +2 (local region)
+
+14 A Garden of Morr  (688 × 474)
+    Raise Dead is blocked here. Battles in this region supply no corpses.
+    Vampiric corruption: -10 (local region)
+    Knights of Morr (Empire Knights)
+    1
+
+15 A Cult of Sotek Sacrificial Pit  (688 × 474)
+    Skaven corruption −30 for each Skaven army defeated in this or an adjacent province
+    Skink cohorts recruited 1/3. Each sacrifice adds a cohort.
+    Red Crested Skinks
+    1
+
+16 A Dwarfen Engineers’ Workshop  (688 × 533)
+    Recruit rank: +4 for artillery (local province)
+    Idle turns 0/5. A dilemma follows at 5. Finish recruiting artillery in this province to reset the count.
+    Range +5% permanently for artillery recruited in this province
+    Artillery ammunition +100% when defending this settlement
+
+17 An Akshina Safe House  (688 × 534)
+    Enemy ambushes exposed here and in adjacent regions at turn start
+    Kislevite factions can see your armies here
+    Each of your Lords in this province has a 5% chance per turn of gaining the Assassin Training trait, rising to 20% in a settlement
+    A sack or a successful enemy Hero action here closes the safe house
+
+18 A Temple of Manann  (688 × 445)
+    Movement range +30% for your armies starting in this province
+    Your armies ignore sea attrition off this province and in adjoining seas
+    A sack or the loss of the working port ends the blessing
+
+19 A Blood Dragon’s Challenge  (688 × 407)
+    Movement range −50% for your armies starting here
+    From next turn, a dilemma awaits the first of your Lords here
+
+20 A Troupe of Wardancers  (688 × 474)
+    Ambush defence +40% for your armies in this region
+    The troupe leaves after the first defence of this settlement
+    Wardancers
+    2
+
+21 A Forgotten Cask of Bugman’s XXXXXX  (688 × 498)
+    +500 gold at the start of your turn (local region)
+    End a turn here with one of your Lords to trigger a dilemma next turn. That Lord can gain a permanent trait.
+    Bugman's Rangers
+    2
+
+22 A Slayer’s Last Stand  (688 × 498)
+    Your next victory in this province starts a hunt. A hostile army will appear.
+    Destroy that army to earn a trait for your victorious Lord. The Second Ghorgon grants Terror and +20 bonus vs Large.
+    Slayers
+    3
+
+23 A Stranded Dwarfen Gyrocopter  (688 × 534)
+    Gyrocopter Bombs ×2 when defending this settlement
+    Complete construction or repairs here, or end a turn here with artillery, to gain Gyrocopters (Brimstone Guns)
+    If there is no room in your army, the pilot waits here for five turns
+    Reveals enemy armies here and in adjacent regions
+
+24 The Abandoned Menagerie  (688 × 870)
+    +1200 gold at the start of your turn (local region)
+    No escape risk at 0 Control or above
+    If the beasts escape, the Menagerie closes and they form a hostile army
+    Destroy that army to earn a trait for your victorious Lord. The Last Ticket grants Fear and +25 bonus vs Large.
+    Growth: -40 (local province)
+    When Control is below -50:
+    25% chance of escape per turn
+    When Control is between −50 and −1
+    10% chance of escape per turn
+    Feral Manticore
+    1
+    Feral Carnosaur
+    1
+    War Hydra
+    1
+
+25 The Pigeon Loft  (688 × 574)
+    Pigeon Bombs ×3 when defending this settlement
+    Heroes recruited in this province gain the trait A Bird in Hand and keep one extra Pigeon Bomb per battle
+    Each turn under siege, an 80% chance the besieging army loses 10% strength
+    Otherwise (20%) the main settlement building takes 25% damage
+    A sack closes the loft
+
+26 The Halfling’s Kitchen  (688 × 511)
+    Casualty replenishment rate +20% for your armies here
+    Joints roasted 0/3
+    Start a turn here with a wounded army to roast one joint. The third brings three Ogre Bulls to the garrison at a cost of 30 growth.
+    The kitchen closes without a local farm or tavern
+
+27 The Unpaid Toll  (688 × 573)
+    The collectors take 40% of this region’s building income per turn
+    Gold collected 0/2,000
+    A dilemma follows when the collectors have taken 2,000 gold
+    If the last Dwarf faction you know dies out, the collectors leave and return your gold
+    Movement range −50% for enemy armies starting here
+
+28 A Misplaced Plaque of the Old Ones  (688 × 487)
+    Technologies completed 0/3
+    Relations with Lizardmen 0 (−10 per technology)
+    The third technology you research triggers a dilemma
+    Research rate: +40 (settlement owner)
+
+29 The Sleeping Guardians  (688 × 467)
+    The statues defend intact walls against assault, but cannot sally out
+    Repel an assault on the settlement to awaken them
+    Ushabti
+    4
+    Ushabti (Great Bows)
+    2
+
+30 A Squig Infestation  (688 × 424)
+    Broods ready 0/3   One hatches every two turns
+    Growth 0 (−20 per brood)
+    Once per siege, all broods attack for 8% damage each
+
+31 The Thirteenth Bell  (688 × 716)
+    Tolls 0/13   Skaven corruption 40
+    Each turn, Skaven corruption has a 2 in 3 chance of rising by 13. Otherwise it falls by 13.
+    Up to three rolls per turn. Each has a chance to ring equal to the Skaven corruption percentage. The first twelve tolls each add 5 corruption.
+    +520 gold per turn
+    Winds of Magic reserve capacity +13 for your armies in this province
+    At zero Skaven corruption the Bell falls silent and disappears
+    At 100 Skaven corruption the thirteenth toll hands this settlement to the Skaven!
+    Demolition costs 3,300 gold
+
+32 The Prophet of Doom  (688 × 637)
+    Six Flagellants at −25 Control or below, eight at −50 or below
+    Control +25 after a successful settlement defence
+    Income from all buildings: -25% (local region)
+    When Control is negative:
+    The garrison is Unbreakable
+    When Control is 100 and all corruption is at zero
+    A dilemma follows at the start of your turn
+    Flagellants
+    4
+
+33 A Wyvern’s Nest  (688 × 448)
+    Eggs hatched 0/3
+    Each of your victories in this or an adjacent province hatches an egg. The third hatch triggers a dilemma.
+    Each of the first two adds a Feral Wyvern to the garrison, +3 Exotic Animals, −15 growth and −3 Control
+
+34 A Stranded Steam Tank  (688 × 510)
+    End a turn here with two or more cavalry or chariot units in one army to trigger a dilemma next turn
+    Steam Cannon ×3 when defending this settlement
+    Movement range −40% for enemy armies starting here
+    Income from all buildings: -30% (local region)
+
+35 The Frozen Mammoth  (688 × 613)
+    A battle here involving artillery on either side frees the Mammoth. It joins the garrison and the gold and trade goods stop.
+    Ivory resource production: 2 tusks (local region)
+    Furs resource production: 4 bundles (local region)
+    Salt resource production: 2 barrels (local region)
+    Your armies in this province ignore snow attrition
+    +200 gold at the start of your turn
+
+36 A Doom Diver Proving Ground  (688 × 572)
+    End a turn with artillery garrisoned in this settlement to trigger a dilemma next turn
+    Attrition 2% per turn for all field armies in this province, even if immune
+    Doom Diver Strikes ×2 per battle for your armies in this province
+    Diplomatic relations: +20 with Greenskins (settlement owner)
+    Growth: -20 (local province)
+
+37 The Relic of Saint Someone  (688 × 487)
+    A visit from a non-player Empire, Bretonnian or Kislevite army triggers a dilemma while a religious building stands here
+    The relic leaves if the last religious building here is lost
+    +200 gold at the start of your turn
+    Control: +5
+
+38 A Field of the Restless Dead  (688 × 533)
+    Grave Guard mustered 0/4   One regiment per turn
+    A hostile army will rise the turn after the fourth regiment arrives!
+    Destroy the risen army to give your victorious Lord the Keeper of the Pyre trait and remove 60 Vampiric corruption from this province.
+    Vampiric corruption: +10 (local region)
+
+39 A Shrine to the Great Maw  (688 × 689)
+    Post-battle loot +50% for your armies in this province
+    Meat +15 for Ogre armies starting in this region
+    Places filled 0/12. Each turn, +1 place, +1 for owning a farm or pasture and +1 for having an army in this province.
+    One-off events at 3 and 6 places. Every 12 places, your armies in this province recover 10% strength. Spare places carry over.
+    Growth: -40 (local province)
+    Ironguts
+    2
+
+40 A Deserted Slave Market  (688 × 577)
+    +0 gold per turn (10% of factionwide trade)
+    Defeat a Dark Elf or Chaos Dwarf army anywhere to trigger a dilemma. Your victorious Lord can gain a trait.
+    Growth: +60 (local province)
+    Income from all buildings: -20% (local region)
+    Free Company Militia
+    3
+
+41 A Pilgrims’ Encampment  (688 × 666)
+    −100 gold at the start of your turn (local region)
+    The pilgrims will consecrate this site if you successfully defend the settlement or Grail Knights end a later turn here
+    Diplomatic relations: +10 with Bretonnia (settlement owner)
+    Corruption: -2 (local region)
+    Battle Pilgrims
+    3
+    Grail Reliquae
+    1
+
+42 An Abandoned Plague Cauldron  (688 × 547)
+    Your armies in this province have −100% chance of infection and immunity to plague attrition
+    Growth −40 in this province
+    Triple weight for this province when Nurgle chooses where to return
+    Nurgle corruption: +8 (local region)
+    When Nurgle corruption is 50 or more:
+    A dilemma will decide the fate of the brew
+
+43 A Greenskin Fightin’ Pit  (688 × 655)
+    Local melee infantry trained 0/3
+    Local melee infantry recruits in this province gain +2 ranks
+    Every third recruit gains +5 ranks instead and permanent Frenzy
+    The first champion earns one extra recruitment slot for Krimson Killerz
+    Control: -6
+    Growth: -20 (local province)
+    Black Orcs (Great Weapons)
+    2
+
+44 A Burnt-out Witch Hunter’s Residence  (688 × 511)
+    End a turn here with a Hero outside an army to trigger a dilemma next turn. The Hero gains 4,000 experience once and can earn a permanent trait.
+    Skaven corruption +5 per turn
+    Enemy Hero action success chance −30% in this province
+    Stealth −1 for all armies in this province
+
+45 A Skaven Burrow Collapse  (688 × 684)
+    Movement range +40% for your armies starting here
+    Ambush defence −40% for your armies here
+    Each Under-City destroyed in your lands, including the first, adds 30 Skaven corruption here and reveals another Under-City if possible
+    Skaven corruption: +5 (local region)
+    When Skaven corruption is 100 or more:
+    The tunnels collapse and a hostile army emerges!
+    Destroy it and your victorious Lord gains the Through the Rat Runs trait, granting Stalk and Vanguard Deployment
+
+46 A Refugee Quarter  (688 × 470)
+    −150 gold at the start of your turn (local region)
+    A dilemma follows a settlement upgrade or the resettlement of a neighbouring ruin recorded on arrival. At maximum tier it triggers immediately.
+    Growth: +80 (local province)
+
+47 A Deserted Chaos Warshrine  (688 × 510)
+    Enemy field armies destroyed 0/3
+    Destroy three enemy field armies anywhere, then end a turn here with a Lord to trigger a dilemma. That Lord will gain a permanent trait.
+    Enemy armies in this region suffer 10% attrition each turn
+    Chaos Undivided corruption: +8 (local region)
+
+48 The Sleeping Giant  (688 × 512)
+    Movement range −25% for all armies starting their turn in this region
+    5% chance each turn that the Giant wakes and triggers a dilemma
+    Growth: -20 (local province)
+    Giant
+    1
+
+49 The Troll-Fat Renderers  (688 × 533)
+    Regeneration for all armies while in this province, including enemies
+    Weakness to fire +25% for those armies. Both effects end on leaving.
+    3% chance each turn of a hostile Troll army. Defeat it to trigger a dilemma.
+    Growth: -30 (local province)
+
+50 Blackpowder Cellars  (688 × 561)
+    Ammunition +100% for armies defending this settlement
+    Sacking destroys the Cellars, damages surviving buildings by 50% and costs the looters 25% of their strength. Razing destroys the entire razing army.
+    Recruitment cost: +5% (local province)
+    Great Cannons
+    2
+
+51 A Cracked Waystone  (688 × 445)
+    Winds of Magic reserve capacity −30 for all armies in the province
+    Start a later turn with all corruption here at zero to trigger a dilemma
+    Corruption: -10 (local region)
+
+52 The Gnoblar Curiosity Market  (688 × 422)
+    −200 gold at the start of your turn (local region)
+    Produces 3 of each per turn   Iron, Spices, Furs
+    Magical items 0/3. Next in 5 turns. Every five turns until the third triggers a dilemma.
+
+53 The Gallows Tree  (688 × 548)
+    Ambush success chance +10% for friendly armies in this province
+    At 50 Control or higher, a dilemma follows at the start of your turn
+    Control: +15
+    Growth: -40 (local province)
+    Vampiric corruption: +20 (local region)
+
+54 A Runaway Hellcannon  (688 × 577)
+    2% chance each turn of a dilemma. Each defensive battle here adds 1 percentage point, up to 100%.
+    Diplomatic relations: -5 with Chaos Dwarfs (settlement owner)
+    Control: -5
+    Chaos Undivided corruption: +5 (local region)
+    Hellcannon
+    1
+
+55 The Anvil That Hammers Itself  (688 × 485)
+    Local recruits in this province gain +10 armour and +10% weapon strength permanently
+    Local recruits 0/10. Finish ten in this province to trigger a dilemma.
+    Control: -2
+    Income from all buildings: -10% (local province)
+
+56 The Harpy Roost  (688 × 537)
+    Besiegers suffer 8% attrition per turn, even with attrition immunity
+    Each successful defence of this settlement adds one more unit of Harpies, up to six
+    Income from all buildings: -10% (local region)
+    Harpies
+    3
+
+57 Door Without a Wall  (688 × 510)
+    End a turn here with a Hero outside an army. A dilemma follows next turn. The visiting Hero can gain a permanent trait.
+    Control: -5
+    Research rate: +20 (settlement owner)
+    Tzeentch corruption: +5 (local region)
+
+58 The Black Grail Knight  (688 × 561)
+    Movement range −50% for all armies starting their turn in this province
+    Peaceful turns 0/10. After ten, the Knight attacks if a Lord of yours is garrisoned here. Any battle in the province resets the count.
+    Income from all buildings: -50% (local province)
+    The Black Grail Knight
+    1
+
+59 A Bickering of Horrors  (688 × 534)
+    Friendly armies in the province gain +20 Winds of Magic reserve capacity and +20% power recharge in battle
+    Completing your next technology triggers a dilemma. A Hero with a special trait may join your faction.
+    Control: -5
+    Tzeentch corruption: +10 (local region)
+
+60 The Storyteller and the Daemon  (688 × 618)
+    Even the watch stayed for the ending.  Control +7
+    Control changes each turn. Every value from −15 to +15 is equally likely.
+    Research rate: +5 (settlement owner)
+    Income from all buildings: +5% (local province)
+    Judy
+    1
+    Luna
+    1
+
+PASS 60 starting tooltips with 23 garrisons

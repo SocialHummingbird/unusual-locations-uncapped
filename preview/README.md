@@ -2,7 +2,7 @@
 
 The False Beacon can bring a good deal of money into Marienburg. It can also make the place rather difficult to govern. If you can spare the Control, keep it. If you’d sooner take your chances on the Counting House, you can have the beacon pulled down and another Unusual Location can turn up there later.
 
-[r2.4 pack](../dist-preview/uncapped_unusual_locations.pack) · [r2.3 pack](../dist-preview/r2.3/uncapped_unusual_locations.pack) · [r2.2 pack](../dist-preview/r2.2/uncapped_unusual_locations.pack) · [r2.1 pack](../dist-preview/r2.1/uncapped_unusual_locations.pack) · [r2 pack](../dist-preview/r2/uncapped_unusual_locations.pack) · [Original settlement fix](../README.md)
+[r2.5 pack](../dist-preview/uncapped_unusual_locations.pack) · [r2.4 pack](../dist-preview/r2.4/uncapped_unusual_locations.pack) · [r2.3 pack](../dist-preview/r2.3/uncapped_unusual_locations.pack) · [r2.2 pack](../dist-preview/r2.2/uncapped_unusual_locations.pack) · [r2.1 pack](../dist-preview/r2.1/uncapped_unusual_locations.pack) · [r2 pack](../dist-preview/r2/uncapped_unusual_locations.pack) · [Original settlement fix](../README.md)
 
 These are alternative builds of the same mod. The expanded pack includes the settlement fix. It adds buildings to the campaign database, so try it on a separate save and keep it enabled for that campaign. All builds use the same filename. Choose one and copy it into the game’s `data` directory, then enable it in the mod manager.
 
@@ -16,11 +16,11 @@ The building tells you who can gain a trait. If you’re hunting an escaped beas
 
 Let the tooltip settle, then hover over a line with the small eye for details. The Gnoblars’ percentage is their chance of finishing **this turn**. Each subsequent battle in the province adds one percentage point, up to 100%. The original regional effects still show the campaign counters.
 
-Defenders listed under **Additional garrison** fight alongside the units on the cards below them. A Regiment of Renown offered for recruitment still needs hiring.
+Look under **Provides garrison** to see what this building adds. For instance, the [Pilgrims’ Encampment](evidence/batch-06/140/41-pilgrims.webp) contributes three Battle Pilgrims and a Grail Reliquae. The [Grail Chapel](evidence/batch-06/140/41-chapel.webp) adds Grail Knights to the same list. A Regiment of Renown offered for recruitment still needs hiring.
 
 The green −2 next to Corruption at a Pilgrims’ Encampment means +2 Untainted. It reduces every type of corruption. You can see the [three corrected tooltips](evidence/untainted-r2.2/README.md) in the campaign test.
 
-See [all 47 starting buildings](../workshop/r2.4/preview.html), the [r2.4 trait checks](evidence/trait-tooltips-r2.4/README.md) and the [r2.3 event checks](evidence/event-tooltips-r2.3/README.md) for examples of later forms, including a pending decision. The tables below also give away the outcomes.
+See [all 60 starting buildings in r2.5](../workshop/r2.5/preview.html), [the 47 starting buildings in r2.4](../workshop/r2.4/preview.html), the [r2.4 trait checks](evidence/trait-tooltips-r2.4/README.md) and the [r2.3 event checks](evidence/event-tooltips-r2.3/README.md) for examples of later forms, including a pending decision. The tables below also give away the outcomes.
 
 ## Locations 1–10
 
@@ -122,7 +122,31 @@ The chances below apply when the search reaches an eligible type. Recent events 
 
 The Cauldron reduces infection chance by 100 and protects armies from plague attrition. The hospital extends protection to your settlements in the province. A plague placed by script can bypass the spread roll. Disease at the Warshrine and the cultivated Cauldron uses the game’s normal immunities and targets 10% losses before other modifiers.
 
+## Locations 48–60
+
+A Giant is just as likely to fall asleep on the road to Skavenblight as he is on the road to Altdorf. All thirteen can turn up in any settled town you own with a free slot. The percentage beside the turn is the chance when a search checks that location. Once it’s there, the building tells you what might happen next.
+
+| Unusual Location | Earliest turn · chance | Effects, events and outcomes |
+| --- | --- | --- |
+| [The Sleeping Giant](evidence/batch-06/140/48-giant.webp) | 8 · 5% | One Giant defends the town. −20 growth. Every army starting in the region loses 25% movement. 5% each turn that he wakes up. Feed him to clear the road and keep him and the growth penalty. Get him drunk for 500 gold to hear the Giants’ stories and gain +20% research for ten turns. He leaves after a drink. |
+| [The Troll-Fat Renderers](evidence/batch-06/140/49-renderers.webp) | 10 · 5% | −30 growth. All armies in the province gain Regeneration and 25% weakness to fire while there, including invaders. 3% each turn for a hostile Troll army. Defeat it to hear from the Grandmarkt Gourmand Club. Sell the business for 10,000 gold or pay 2,000 to keep it without further breakouts. Selling clears the site. |
+| [Blackpowder Cellars](evidence/batch-06/140/50-cellars.webp) | 8 · 6% | Two Great Cannons. Double ammunition for the garrison and the army stationed here. Local recruitment costs 5% more. Sacking or razing sets off the powder. A sack damages surviving buildings by 50 points and costs the sacking army up to 25% strength. Razing destroys the army responsible and leaves the settlement in ruins. One explosion consumes the stores. |
+| [A Cracked Waystone](evidence/batch-06/140/51-waystone.webp) | 12 · 5% | +10 Untainted. All armies in the province lose 30 Winds of Magic reserve capacity. Start a later turn with every corruption at zero. Restore it for +15 Untainted in total or shatter it for +40 reserve capacity instead. The fissure adds +10 of one randomly chosen corruption each turn. Both changes are permanent. |
+| [The Gnoblar Curiosity Market](evidence/batch-06/140/52-curios.webp) | 5 · 6% | Pay 200 gold per turn for three of each of three randomly selected resources. A magical item arrives every five turns. The third item arrives after 15 turns. Give the Gnoblars a lease for 300 gold per turn in total, six of each original resource and an item every ten turns. Sending them away gives one extra rare item. The lease is permanent. Sending them away closes the market. |
+| [The Gallows Tree](evidence/batch-06/140/53-gallows.webp) | 5 · 6% | +15 Control, −40 growth, +20 Vampiric corruption and +10% friendly ambush success in the province. Reach +50 Control. Stop the executions or keep the Haunted Gallows. Keep the corruption and ambush bonus and gain three Cairn Wraiths and two Hexwraiths in place of the Control and growth effects. Stopping clears the slot. |
+| [A Runaway Hellcannon](evidence/batch-06/140/54-runaway.webp) | 15 · 4% | One Hellcannon. −5 Control, +5 Chaos Undivided corruption and −5 relations with Chaos Dwarfs. 2% per turn. Each defence adds one percentage point, up to 100%. Reinforce the chains for 50 gold per turn to keep the gun safely. Let it loose and defeat its army for one extra recruitment of The Soul of Damnation. Releasing the gun clears the site. The hunt continues. |
+| [The Anvil That Hammers Itself](evidence/batch-06/140/55-anvil.webp) | 25 · 4% | −2 Control and −10% provincial building income. Local recruits gain +10 armour and +10% weapon strength permanently. Complete ten local recruits in the province. Give the smiths 100 gold per turn to keep the Anvil or break it for a rare weapon. Existing recruits keep their improvements either way. |
+| [The Harpy Roost](evidence/batch-06/140/56-harpies.webp) | 5 · 5% | Three Harpies. −10% building income here. Besiegers suffer 8% attrition each turn through immunity. Win a settlement defence here. Each victory adds another unit of Harpies, up to six. The flock stays at six. |
+| [Door Without a Wall](evidence/batch-06/140/57-door.webp) | 30 · 4% | +20% research, +5 Tzeentch corruption and −5 Control. End a turn here with one of your Heroes outside an army. Open it for five ranks, +15% action success and +20 Winds reserve capacity for that Hero’s army. Sealing it replaces its effects with +5 Untainted and −30% enemy Hero action success in the province. Best Leave It Alone… keeps the original effects indefinitely. Opening clears the site. The other two choices retire the event. |
+| [The Black Grail Knight](evidence/batch-06/140/58-blackgrail.webp) | 15 · 5% | The Knight defends the town. −50% building income in the province and −50% movement for every army starting there. Ten consecutive turns without a battle in the province and a Lord of yours inside the settlement. A battle resets the count even while he waits for a Lord. He leaves the garrison and challenges the town with a Bretonnian Lord. Defeat his force for the Black Grail Knight’s Grave, +2 Control, +10 Untainted, Grail Knights and a Grail Reliquae. At +75 Control, each non-Bretonnian owner’s character starting here has a 5% chance of the Blessing of the Lady, rising to 20% inside the settlement. |
+| [A Bickering of Horrors](evidence/batch-06/140/59-riddle.webp) | 10 · 6% | +10 Tzeentch corruption, −5 Control, +20 Winds reserve capacity and faster recharge for friendly armies in the province. Complete your next technology, including one already under way. Help them for an immortal Horror of Tzeentch with Nearly There (+10 research) at the cost of 100 research points for ten turns. Tease them for +10 research and one unit each of Blue, Pink and Exalted Pink Horrors on top of the original effects. Helping clears the cave. Teasing leaves the Cave of Befuddlement. |
+| [The Storyteller and the Daemon](evidence/batch-06/140/60-inn.webp) | 5 · 4% | Judy and Luna defend the inn. +5 research and +5% provincial building income. On discovery and at the start of each of your turns, last night’s story sets Control anywhere from −15 to +15. Each value is equally likely and replaces the previous one. They’re still buying rounds. |
+
+See the [campaign checks and outstanding tests](evidence/batch-06/README.md) and [art gallery](../art/batch-06/index.html). The income percentages apply to building income. The Knight can wait at ten for as long as you like, provided nobody fights in the province. You’ll be paying for the privilege.
+
 ## Upgrading a save
+
+Keep a separate copy of your r2.4 save before upgrading. Existing counters and decisions use the same save keys. Start with the pack alone and load only one version. The new sites join the unused pool on upgrade.
 
 The 47-location pack carries forward the sites, hunts, choices and recruitment rights already recorded in your campaign. The seven new searches can only use events recorded since the upgrade. Back up your save and enable one version at a time. The [forty-location build](../dist-preview/batch-04/uncapped_unusual_locations.pack) is archived separately.
 
@@ -144,14 +168,14 @@ The second roll depends on how many unused types are open to your race and have 
 
 Here’s what that means if Marienburg is your only available settlement on turn 20, with 0 Control, no ruins, no corruption, 600 regional income, no qualifying farm, tavern, neighbours, contacts or trade, all campaign options for Unusual Locations enabled and all types unused.
 
-| Owner | Vanilla candidates | Extra candidates | Mean wait in vanilla | Mean wait in r2 |
-| --- | ---: | ---: | ---: | ---: |
-| Reikland | 28 | 5 | 15.6 turns | 9.9 turns |
-| Lizardmen | 16 | 2 | 22.9 turns | 13.9 turns |
-| Dark Elves | 12 | 2 | 28.3 turns | 16.2 turns |
-| Greenskins | 10 | 2 | 32.7 turns | 17.9 turns |
+| Owner | Vanilla candidates | With r2.4 | With r2.5 | Vanilla wait | r2.4 wait | r2.5 wait |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Reikland | 28 | 33 | 44 | 15.6 | 9.9 | 9.3 |
+| Lizardmen | 16 | 18 | 29 | 22.9 | 13.9 | 10.9 |
+| Dark Elves | 12 | 14 | 25 | 28.3 | 16.2 | 11.6 |
+| Greenskins | 10 | 12 | 23 | 32.7 | 17.9 | 12.0 |
 
-The 30-, 40- and 47-location builds give the same four results here. None of the seven new types finds the event it needs in this example. Compared with the twenty-location build, Dark Elves and Greenskins move from 8% to 4% on the second roll without gaining another qualifying location in this example. Their previous mean waits were 12.2 and 13.5 turns respectively. Reikland and the Lizardmen keep the same odds. The search bands are unchanged.
+The Anvil and the Door open later. With all thirteen available on turn 40, the estimated mean wait in Zanbaijin for Nurgle drops from 25 turns to 12.9. In Altdorf for the Empire it drops from 10.2 to 9.3. If you’re hoping for a particular old favourite, it now has more competition. In Zanbaijin the chance of finding one of the original eight eligible sites falls from 4.01% to 2.96% per turn. See the [full comparison](evidence/batch-06/odds.md).
 
 These estimates use the game’s eligibility scripts with the conditions held fixed until the first discovery. Individual campaigns vary. As you use up locations, you can still go a long time without finding one. If no type qualifies, nothing appears.
 
@@ -165,10 +189,10 @@ python -B preview/check_preview.py
 python -B tests/check.py
 ```
 
-The build goes to `dist-preview/uncapped_unusual_locations.pack`. Keep the r2, r2.2 and r2.3 packs in their version directories under `dist-preview/` for the baseline comparisons. Run `python -B workshop/preview.py` to rebuild the r2.4 gallery from the campaign captures.
+The build goes to `dist-preview/uncapped_unusual_locations.pack`. Keep the r2, r2.2, r2.3 and r2.4 packs in their version directories under `dist-preview/` for the baseline comparisons. Run `python -B workshop/preview.py` to rebuild the r2.5 gallery from the campaign captures.
 
 The checker decodes the packed tables and English text, compares keys and references with the installed database and runs the packaged Lua alongside the game’s original placement, removal, event and save callbacks with simulated campaign interfaces. The original pack is built and tested separately.
 
 For the estimates, the probability that a search succeeds is `q = 1 − product(1 − individual chance)` over eligible types. The mod’s probability of a discovery on a turn outside the pause is `1 − (1 − 0.08q)(1 − bq)`, where `b` is the second roll. The mean wait for the first discovery is the reciprocal of that probability. The next discovery has one additional turn of enforced delay if the pool stays the same.
 
-The [catalogue](locations.py) holds the permanent IDs, tuning values and building variants. [Event text](events.py) lives alongside it. The pack builder combines the original settlement fix with [site state](sites.lua), [placement](expansion.lua), [army effects](armies.lua), [choices](choices.lua), [turn and battle rules](turns.lua) and [campaign listeners](campaign.lua). The pack uses English text and artwork for [locations 1–10](../art/batch-01/overview.png), [locations 11–20](../art/batch-02/overview.png), [locations 21–30](../art/batch-03/overview.png), [locations 31–40](../art/batch-04/overview.png) and [locations 41–47](../art/batch-05/overview.png). [Batch two](batch2.lua) includes the named crossings and uses [Immortal Empires sea borders](coasts.lua). [Batch three](batch3.lua) uses [placement rules](third_sites.lua), [local hiring](muster.lua) and [bombardments and traits](air_support.py). [Batch four](batch4.lua) has separate [eligibility rules](fourth_sites.lua) and [regiment and diplomacy records](fourth_records.py). [Batch five](batch5.lua) uses [recent campaign events](fifth_sites.lua) to pick suitable towns. Multiplayer and other mods that replace the Unusual Locations system remain untested.
+The [catalogue](locations.py) holds the permanent IDs, tuning values and building variants. [Event text](events.py) lives alongside it. The pack builder combines the original settlement fix with [site state](sites.lua), [placement](expansion.lua), [army effects](armies.lua), [choices](choices.lua), [turn and battle rules](turns.lua) and [campaign listeners](campaign.lua). The pack uses English text and artwork for [locations 1–10](../art/batch-01/overview.png), [locations 11–20](../art/batch-02/overview.png), [locations 21–30](../art/batch-03/overview.png), [locations 31–40](../art/batch-04/overview.png) and [locations 41–47](../art/batch-05/overview.png). [Batch two](batch2.lua) includes the named crossings and uses [Immortal Empires sea borders](coasts.lua). [Batch three](batch3.lua) uses [placement rules](third_sites.lua), [local hiring](muster.lua) and [bombardments and traits](air_support.py). [Batch four](batch4.lua) has separate [eligibility rules](fourth_sites.lua) and [regiment and diplomacy records](fourth_records.py). [Batch five](batch5.lua) uses [recent campaign events](fifth_sites.lua) to pick suitable towns. [Batch six](batch6.lua) handles the worldwide discoveries. Its [database records](sixth_records.py) include the three named defenders, spell groups and garrison visibility for all six batches. Multiplayer and other mods that replace the Unusual Locations system remain untested.

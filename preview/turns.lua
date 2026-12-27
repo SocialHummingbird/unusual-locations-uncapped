@@ -106,6 +106,7 @@ local function tick(s, region, turn)
     batch.tick(s, region, turn)
     third.tick(s, region, turn)
     fourth.tick(s, region, turn)
+    sixth.tick(s, region, turn)
     if s.phase == "loaf" and region:public_order() >= 25 then
         offer(s, region, "loaf")
     elseif s.phase == "free" and turn >= s.due then
@@ -138,6 +139,7 @@ local function turn_start(context)
     end
     third.begin(faction, turn)
     fourth.begin(faction, turn)
+    sixth.begin(faction)
     visit(function(s, region)
         if s.phase == "beacon" then afloat(s, region, faction) end
         if s.owner == name then tick(s, region, turn) end
@@ -179,6 +181,7 @@ local function result(context)
     data.battles[key] = turn
     batch.battle(pb, region, turn)
     third.battle(pb, region, turn)
+    sixth.battle(pb,region,turn)
     local ogres = "wh3_main_sc_ogr_ogre_kingdoms"
     if cm:pending_battle_cache_subculture_is_attacker(ogres) or cm:pending_battle_cache_subculture_is_defender(ogres) then
         data.ogres[key] = turn
