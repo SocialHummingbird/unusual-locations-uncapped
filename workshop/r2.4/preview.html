@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Unusual Locations Uncapped · Workshop preview · r2.4</title>
+<style>
+*{box-sizing:border-box}
+:root{--gold:#e4c17e;--vellum:#f6edda;--edge:#38485e;--subtle:#afbfd3;--text:#dce3ef}
+body{margin:0;color:var(--text);background:#0e1520;font:17px/1.6 system-ui,sans-serif}
+main{width:min(1050px,94%);margin:auto}
+header,nav,.controls,.actions,footer{display:flex;align-items:center;gap:1.1rem}
+header{padding:24px 0;flex-wrap:wrap}
+header img{width:84px;height:84px;border:1px solid #8b7656}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.15;margin:0;color:var(--vellum)}
+h1{font-size:clamp(1.7rem,4vw,2.8rem)}
+.eyebrow,nav,.controls,footer{font-size:.85rem}
+.subtitle{color:var(--subtle);font-family:Georgia,serif;font-style:italic;font-size:1.25rem}
+.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.15em;font-size:.71rem;font-weight:650;margin:0 0 6px}
+nav{margin-left:auto}
+a{color:var(--gold);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:white}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+img{max-width:100%;display:block}
+#full{display:block;background:#0a1019}
+#main-photo{width:100%;height:clamp(390px,65vh,850px);object-fit:contain}
+.controls{justify-content:space-between;padding:12px 0;gap:12px}
+.actions{gap:8px}
+#count{color:var(--subtle);font-variant-numeric:tabular-nums;min-width:60px;text-align:center}
+button{font:inherit;font-size:1rem;cursor:pointer;border:1px solid #6d546d;border-radius:3px;padding:2px 14px;background:#18253a;color:var(--vellum)}
+button:hover{background:#253e5f}
+#thumbs{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;padding:2px}
+#thumbs a{display:block;opacity:.74;position:relative}
+#thumbs a:hover,#thumbs a[aria-current=true]{opacity:1;outline:2px solid var(--gold);outline-offset:1px}
+#thumbs img{width:100%;aspect-ratio:16/9;object-fit:contain}
+article{margin:42px auto 62px;width:min(100%,630px);border-top:1px solid var(--edge);padding-top:30px}
+h2{font-size:clamp(1.6rem,3vw,2.05rem);margin:2.8rem 0 1rem}
+article .eyebrow+h2{margin-top:12px}
+p{margin:.9rem 0}
+strong{color:var(--vellum)}
+figure{margin:1.6rem 0 2rem}
+figure a{display:block;width:fit-content;max-width:100%;margin:auto}
+figure img{width: min(100%, 640px);margin:auto;height:auto}
+figcaption{font-size:1rem;color:#d9ced7;line-height:1.55;border-left:2px solid #af9057;padding:0 0 0 15px;margin:13px auto 0}
+figcaption em{font-style:normal}
+footer{border-top:1px solid var(--edge);padding:22px 0 48px;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:790px){
+header{gap:.8rem;padding:16px 0}header img{width:62px;height:62px}nav{margin:0;width:100%}
+#thumbs{grid-template-columns:repeat(4,1fr);gap:6px}
+body{font-size:16px}.eyebrow{font-size:.63rem}.controls{padding:10px 0}article{margin-top:28px;padding-top:22px}
+button{padding:5px 13px}h2{margin-top:2.1rem}figure{margin:1.4rem 0}
+}
+@media(max-width:375px){header img{width:48px;height:48px}h1{font-size:1.45rem}nav{gap:12px;font-size:.79rem}}
+</style>
+<main>
+<header>
+  <a href="cover.png" aria-label="View the Workshop cover"><img src="cover.png" alt=""></a>
+  <div><div class="eyebrow">Workshop preview · r2.4</div><h1>Unusual Locations Uncapped</h1><div class="subtitle">Under New Management</div></div>
+  <nav aria-label="Preview"><a href="#gallery">Gallery</a><a href="#description">Description</a><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991">Steam Workshop ↗</a></nav>
+</header>
+<section id="gallery" aria-label="Workshop gallery" tabindex="0">
+  <a id="full" href="uncapped_unusual_locations.png" target="_blank" rel="noopener"><img id="main-photo" src="uncapped_unusual_locations.png" alt="Launcher emblem"></a>
+  <div class="controls">
+    <div class="actions"><button type="button" id="prev" aria-label="Previous image">←</button>
+    <span id="count" aria-live="polite">01 / 48</span>
+    <button type="button" id="next" aria-label="Next image">→</button></div>
+    <a id="original" href="uncapped_unusual_locations.png" target="_blank" rel="noopener">Full size ↗</a>
+  </div>
+  <div id="thumbs">
+<a href="uncapped_unusual_locations.png" aria-current="true" aria-label="View image 1 of 48"><img src="uncapped_unusual_locations.png" alt="Launcher emblem"></a>
+<a href="gallery/ulu-tooltip-01.png" aria-current="false" aria-label="View image 2 of 48"><img src="gallery/ulu-tooltip-01.png" alt="The False Beacon building tooltip"></a>
+<a href="gallery/ulu-tooltip-02.png" aria-current="false" aria-label="View image 3 of 48"><img src="gallery/ulu-tooltip-02.png" alt="The Last Loaf building tooltip"></a>
+<a href="gallery/ulu-tooltip-03.png" aria-current="false" aria-label="View image 4 of 48"><img src="gallery/ulu-tooltip-03.png" alt="The Carrion Exchange building tooltip"></a>
+<a href="gallery/ulu-tooltip-04.png" aria-current="false" aria-label="View image 5 of 48"><img src="gallery/ulu-tooltip-04.png" alt="The Crooked Observatory building tooltip"></a>
+<a href="gallery/ulu-tooltip-05.png" aria-current="false" aria-label="View image 6 of 48"><img src="gallery/ulu-tooltip-05.png" alt="The Lantern Road building tooltip"></a>
+<a href="gallery/ulu-tooltip-06.png" aria-current="false" aria-label="View image 7 of 48"><img src="gallery/ulu-tooltip-06.png" alt="The Second Muster building tooltip"></a>
+<a href="gallery/ulu-tooltip-07.png" aria-current="false" aria-label="View image 8 of 48"><img src="gallery/ulu-tooltip-07.png" alt="Shrine of Stromfels building tooltip"></a>
+<a href="gallery/ulu-tooltip-08.png" aria-current="false" aria-label="View image 9 of 48"><img src="gallery/ulu-tooltip-08.png" alt="A Gnoblar Scrapheap building tooltip"></a>
+<a href="gallery/ulu-tooltip-09.png" aria-current="false" aria-label="View image 10 of 48"><img src="gallery/ulu-tooltip-09.png" alt="The Black Coach building tooltip"></a>
+<a href="gallery/ulu-tooltip-10.png" aria-current="false" aria-label="View image 11 of 48"><img src="gallery/ulu-tooltip-10.png" alt="Red Crown Encampment building tooltip"></a>
+<a href="gallery/ulu-tooltip-11.png" aria-current="false" aria-label="View image 12 of 48"><img src="gallery/ulu-tooltip-11.png" alt="Clan Moulder Breeding Pits building tooltip"></a>
+<a href="gallery/ulu-tooltip-12.png" aria-current="false" aria-label="View image 13 of 48"><img src="gallery/ulu-tooltip-12.png" alt="Mad Cap Mushroom Caverns building tooltip"></a>
+<a href="gallery/ulu-tooltip-13.png" aria-current="false" aria-label="View image 14 of 48"><img src="gallery/ulu-tooltip-13.png" alt="The Moon Empress’s Roost building tooltip"></a>
+<a href="gallery/ulu-tooltip-14.png" aria-current="false" aria-label="View image 15 of 48"><img src="gallery/ulu-tooltip-14.png" alt="A Garden of Morr building tooltip"></a>
+<a href="gallery/ulu-tooltip-15.png" aria-current="false" aria-label="View image 16 of 48"><img src="gallery/ulu-tooltip-15.png" alt="A Cult of Sotek Sacrificial Pit building tooltip"></a>
+<a href="gallery/ulu-tooltip-16.png" aria-current="false" aria-label="View image 17 of 48"><img src="gallery/ulu-tooltip-16.png" alt="A Dwarfen Engineers’ Workshop building tooltip"></a>
+<a href="gallery/ulu-tooltip-17.png" aria-current="false" aria-label="View image 18 of 48"><img src="gallery/ulu-tooltip-17.png" alt="An Akshina Safe House building tooltip"></a>
+<a href="gallery/ulu-tooltip-18.png" aria-current="false" aria-label="View image 19 of 48"><img src="gallery/ulu-tooltip-18.png" alt="A Temple of Manann building tooltip"></a>
+<a href="gallery/ulu-tooltip-19.png" aria-current="false" aria-label="View image 20 of 48"><img src="gallery/ulu-tooltip-19.png" alt="A Blood Dragon’s Challenge building tooltip"></a>
+<a href="gallery/ulu-tooltip-20.png" aria-current="false" aria-label="View image 21 of 48"><img src="gallery/ulu-tooltip-20.png" alt="A Troupe of Wardancers building tooltip"></a>
+<a href="gallery/ulu-tooltip-21.png" aria-current="false" aria-label="View image 22 of 48"><img src="gallery/ulu-tooltip-21.png" alt="A Forgotten Cask of Bugman’s XXXXXX building tooltip"></a>
+<a href="gallery/ulu-tooltip-22.png" aria-current="false" aria-label="View image 23 of 48"><img src="gallery/ulu-tooltip-22.png" alt="A Slayer’s Last Stand building tooltip"></a>
+<a href="gallery/ulu-tooltip-23.png" aria-current="false" aria-label="View image 24 of 48"><img src="gallery/ulu-tooltip-23.png" alt="A Stranded Dwarfen Gyrocopter building tooltip"></a>
+<a href="gallery/ulu-tooltip-24.png" aria-current="false" aria-label="View image 25 of 48"><img src="gallery/ulu-tooltip-24.png" alt="The Abandoned Menagerie building tooltip"></a>
+<a href="gallery/ulu-tooltip-25.png" aria-current="false" aria-label="View image 26 of 48"><img src="gallery/ulu-tooltip-25.png" alt="The Pigeon Loft building tooltip"></a>
+<a href="gallery/ulu-tooltip-26.png" aria-current="false" aria-label="View image 27 of 48"><img src="gallery/ulu-tooltip-26.png" alt="The Halfling’s Kitchen building tooltip"></a>
+<a href="gallery/ulu-tooltip-27.png" aria-current="false" aria-label="View image 28 of 48"><img src="gallery/ulu-tooltip-27.png" alt="The Unpaid Toll building tooltip"></a>
+<a href="gallery/ulu-tooltip-28.png" aria-current="false" aria-label="View image 29 of 48"><img src="gallery/ulu-tooltip-28.png" alt="A Misplaced Plaque of the Old Ones building tooltip"></a>
+<a href="gallery/ulu-tooltip-29.png" aria-current="false" aria-label="View image 30 of 48"><img src="gallery/ulu-tooltip-29.png" alt="The Sleeping Guardians building tooltip"></a>
+<a href="gallery/ulu-tooltip-30.png" aria-current="false" aria-label="View image 31 of 48"><img src="gallery/ulu-tooltip-30.png" alt="A Squig Infestation building tooltip"></a>
+<a href="gallery/ulu-tooltip-31.png" aria-current="false" aria-label="View image 32 of 48"><img src="gallery/ulu-tooltip-31.png" alt="The Thirteenth Bell building tooltip"></a>
+<a href="gallery/ulu-tooltip-32.png" aria-current="false" aria-label="View image 33 of 48"><img src="gallery/ulu-tooltip-32.png" alt="The Prophet of Doom building tooltip"></a>
+<a href="gallery/ulu-tooltip-33.png" aria-current="false" aria-label="View image 34 of 48"><img src="gallery/ulu-tooltip-33.png" alt="A Wyvern’s Nest building tooltip"></a>
+<a href="gallery/ulu-tooltip-34.png" aria-current="false" aria-label="View image 35 of 48"><img src="gallery/ulu-tooltip-34.png" alt="A Stranded Steam Tank building tooltip"></a>
+<a href="gallery/ulu-tooltip-35.png" aria-current="false" aria-label="View image 36 of 48"><img src="gallery/ulu-tooltip-35.png" alt="The Frozen Mammoth building tooltip"></a>
+<a href="gallery/ulu-tooltip-36.png" aria-current="false" aria-label="View image 37 of 48"><img src="gallery/ulu-tooltip-36.png" alt="A Doom Diver Proving Ground building tooltip"></a>
+<a href="gallery/ulu-tooltip-37.png" aria-current="false" aria-label="View image 38 of 48"><img src="gallery/ulu-tooltip-37.png" alt="The Relic of Saint Someone building tooltip"></a>
+<a href="gallery/ulu-tooltip-38.png" aria-current="false" aria-label="View image 39 of 48"><img src="gallery/ulu-tooltip-38.png" alt="A Field of the Restless Dead building tooltip"></a>
+<a href="gallery/ulu-tooltip-39.png" aria-current="false" aria-label="View image 40 of 48"><img src="gallery/ulu-tooltip-39.png" alt="A Shrine to the Great Maw building tooltip"></a>
+<a href="gallery/ulu-tooltip-40.png" aria-current="false" aria-label="View image 41 of 48"><img src="gallery/ulu-tooltip-40.png" alt="A Deserted Slave Market building tooltip"></a>
+<a href="gallery/ulu-tooltip-41.png" aria-current="false" aria-label="View image 42 of 48"><img src="gallery/ulu-tooltip-41.png" alt="A Pilgrims’ Encampment building tooltip"></a>
+<a href="gallery/ulu-tooltip-42.png" aria-current="false" aria-label="View image 43 of 48"><img src="gallery/ulu-tooltip-42.png" alt="An Abandoned Plague Cauldron building tooltip"></a>
+<a href="gallery/ulu-tooltip-43.png" aria-current="false" aria-label="View image 44 of 48"><img src="gallery/ulu-tooltip-43.png" alt="A Greenskin Fightin’ Pit building tooltip"></a>
+<a href="gallery/ulu-tooltip-44.png" aria-current="false" aria-label="View image 45 of 48"><img src="gallery/ulu-tooltip-44.png" alt="A Burnt-out Witch Hunter’s Residence building tooltip"></a>
+<a href="gallery/ulu-tooltip-45.png" aria-current="false" aria-label="View image 46 of 48"><img src="gallery/ulu-tooltip-45.png" alt="A Skaven Burrow Collapse building tooltip"></a>
+<a href="gallery/ulu-tooltip-46.png" aria-current="false" aria-label="View image 47 of 48"><img src="gallery/ulu-tooltip-46.png" alt="A Refugee Quarter building tooltip"></a>
+<a href="gallery/ulu-tooltip-47.png" aria-current="false" aria-label="View image 48 of 48"><img src="gallery/ulu-tooltip-47.png" alt="A Deserted Chaos Warshrine building tooltip"></a>
+  </div>
+</section>
+<article id="description">
+<div class="eyebrow">Workshop description</div>
+<p>The Counting House can only turn up in Marienburg. If a Healer’s Camp gets there first, you can pay to have it demolished and still spend the rest of the campaign waiting for the Counting House.</p>
+<p>As far as the game’s concerned, Marienburg has already had its Unusual Location.</p>
+<p><strong>Unusual Locations Uncapped</strong> gives the settlement another chance once the old location has gone. You can keep the camp for as long as it’s useful. If you get rid of it, Marienburg can draw the Counting House or any other Unusual Location it qualifies for.</p>
+<h2>Who’s moved in?</h2>
+<p>There are <strong>47 new Unusual Locations</strong> to discover in Immortal Empires. From turn 5 onwards, the game sometimes has a second go if it hasn’t placed a location that turn. The original locations get the extra chances too.</p>
+<p>Suppose you pull down the Healer’s Camp and get the False Beacon instead. You’ll earn 40% more from Marienburg’s port at the cost of 5 Control in the province.</p>
+<p>If Wulfrik sails into the adjoining sea region, his army suffers 8% attrition a turn. If you sail out to meet him, so does yours.</p>
+<p>You’re quite safe in port.</p>
+<p>If the Ogres have been fighting in one of your regions, you may find yourself the proud owner of a Gnoblar Scrapheap. Every subsequent battle in the province improves the Gnoblars’ chances of finishing a Scraplauncher. They don’t much mind who wins.</p>
+<p>Some of the new arrivals will see out the campaign quite happily if you leave them alone. Others will eventually want a word.</p>
+<h2>Making room</h2>
+<p>You can still only have one Unusual Location in a settlement at a time. Each type keeps its usual campaign limit. Demolishing one won’t bring it back somewhere else or prompt another search.</p>
+<p>If you’re quite fond of the Healer’s Camp, bear in mind that the Counting House might never turn up anyway.</p>
+<p>The gallery shows the full building tooltip for each of the 47 new locations. If you’d rather discover them as you go, there are spoilers from the second picture onwards.</p>
+<h2>Compatibility</h2>
+<p>This is a standalone mod for <strong>Immortal Empires</strong>. It adds buildings to the campaign, so keep a separate save and leave the mod enabled for that campaign. If you’ve been playing with the local preview, use only one copy.</p>
+<p>Tested in single-player on Warhammer III 9.0.6. Multiplayer and other mods that change how Unusual Locations appear are untested.</p>
+<h2>The Uncapped Collection</h2>
+<p>Unusual Locations Uncapped is part of a series of standalone mods for Warhammer III. It’s been tested alongside <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841558938">Ambush Uncapped</a>, <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3854920447">Corruption Uncapped</a> and <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3855439556">Public Order Uncapped</a>.</p>
+<p><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3854847281">Browse the Uncapped Collection</a></p>
+</article>
+<footer><a href="#gallery">↑ Back to gallery</a><a href="../uncapped_unusual_locations_offline_description.txt">Open Offline BBCode</a></footer>
+</main>
+<script>
+const thumbs=Array.from(document.querySelectorAll('#thumbs a'));
+const photo=document.getElementById('main-photo');
+let current=0;
+function show(index){
+  current=(index+thumbs.length)%thumbs.length;
+  thumbs.forEach((a,i)=>a.setAttribute('aria-current',String(i===current)));
+  const active=thumbs[current];
+  photo.src=active.href;
+  photo.alt=active.firstElementChild.alt;
+  document.getElementById('full').href=active.href;
+  document.getElementById('original').href=active.href;
+  document.getElementById('count').textContent=String(current+1).padStart(2,'0')+' / '+String(thumbs.length).padStart(2,'0');
+}
+thumbs.forEach((a,i)=>a.addEventListener('click',event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();
+  show(i);
+}));
+document.getElementById('prev').onclick=()=>show(current-1);
+document.getElementById('next').onclick=()=>show(current+1);
+document.getElementById('gallery').addEventListener('keydown',e=>{
+  if(e.key!=='ArrowRight' && e.key!=='ArrowLeft')return;
+  e.preventDefault();
+  show(current+(e.key==='ArrowRight'?1:-1));
+  if(e.target.closest('#thumbs'))thumbs[current].focus();
+});
+</script>
+</html>

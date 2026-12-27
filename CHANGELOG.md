@@ -1,8 +1,17 @@
 # Unusual Locations Uncapped
 
+## r2.4 · Trait warnings · 27 December 2026
+
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.4) · [Campaign checks](preview/evidence/trait-tooltips-r2.4/README.md) · [Offline gallery](workshop/r2.4/preview.html)
+
+- The Crooked Observatory now tells you about the 3% roll on the building itself. When the stars align, every susceptible Lord leading an army in the region gains Corrupted by Tzeentch. That includes enemy Lords. It can happen even at zero corruption.
+- You can see which hunts earn a trait and who needs to win the battle. If a dilemma can give a Lord or Hero a trait, the building gives you fair warning and leaves the choice for the event.
+- The Lantern Road shows how long the lamps will stay lit. The Wyvern Nest shows what another hatchling will cost you in Control and Growth.
+- The gallery has fresh captures of all 47 starting buildings. The rules, odds and campaign progress are unchanged.
+
 ## r2.3 · Event triggers · 27 December 2026
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.3) · [Campaign checks](preview/evidence/event-tooltips-r2.3/README.md) · [Offline gallery](workshop/r2.3/preview.html)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.3) · [Campaign checks](preview/evidence/event-tooltips-r2.3/README.md) · [Offline gallery](workshop/r2.3/preview.html) · [Release record](workshop/r2.3/release.json)
 
 - The building tooltip tells you what brings on a dilemma, what happens automatically and which encounters depend on a roll. You can see what to do next without digging out the discovery message.
 - The Second Muster counts down to pay day. The Dwarfen Engineers’ Workshop tracks idle turns, and the Akshina Safe House gives the odds for each Lord in the field and in a settlement.

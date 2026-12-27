@@ -74,7 +74,7 @@ LOCATIONS = (
     Location(63732004, "observatory", "The Crooked Observatory", "Astronomers of the Ninth House",
              "The roof turns to follow the stars. On a clear night you can see the stars turn to follow the roof.",
              "crooked_observatory", 6000, 10, 7, "capital", (("research", 25), ("tzeentch", 6)),
-             f"At 50 Tzeentch corruption, your armies starting here gain +30 Winds of Magic reserve capacity for five turns. Each turn there’s a {ALIGNMENT}% risk of +100 Tzeentch corruption for one turn and a corruption trait for susceptible Lords here."),
+             f"Each turn there’s a {ALIGNMENT}% risk of +100 Tzeentch corruption for one turn. On the same roll, all susceptible Lords leading armies in this region gain the Corrupted by Tzeentch trait. At 50 or more Tzeentch corruption, your armies starting here gain +30 Winds of Magic reserve capacity for five turns."),
     Location(63732005, "lanterns", "The Lantern Road", "Company of Lamplighters",
              "The locals pay for fresh oil at every milepost. They’re beginning to wonder why the army gets to use the road for free.",
              "lantern_road", 4000, 8, 8, "settled", (("income", -15),),

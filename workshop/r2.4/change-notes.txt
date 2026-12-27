@@ -1,0 +1,7 @@
+r2.4 · Trait warnings
+
+Have a look at the Crooked Observatory before you park an army there. Each turn there’s a 3% chance that every susceptible Lord leading an army in the region will gain Corrupted by Tzeentch. You can catch an enemy Lord with it too.
+
+The buildings now tell you who can gain a trait from a hunt, a visit or a new posting. Where it depends on your choice, you’ll get the details in the dilemma.
+
+The gallery shows all 47 starting tooltips. The odds and your campaign progress stay the same.

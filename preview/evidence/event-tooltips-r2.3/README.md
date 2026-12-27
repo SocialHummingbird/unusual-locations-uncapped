@@ -2,7 +2,7 @@
 
 English single-player Immortal Empires, Warhammer III 9.0.6.0, Steam build 27229048, Proton 10, 27 December 2026.
 
-[r2.3 pack](../../../dist-preview/uncapped_unusual_locations.pack) · [Starting gallery](../../../workshop/r2.3/preview.html) · [Campaign guide](../../README.md) · [Change notes](../../../workshop/r2.3/change-notes.txt)
+[r2.3 pack](../../../dist-preview/r2.3/uncapped_unusual_locations.pack) · [Starting gallery](../../../workshop/r2.3/preview.html) · [Campaign guide](../../README.md) · [Change notes](../../../workshop/r2.3/change-notes.txt)
 
 All 47 starting buildings were inspected in the game. Exactly 22 describe a dilemma. The Red Crown can take two routes to a decision, so the word appears twice there. A ready counter can also lead straight to an event. The Field of the Restless Dead tells the owner when the danger arrives without promising a choice.
 

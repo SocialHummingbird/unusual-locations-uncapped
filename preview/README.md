@@ -2,7 +2,7 @@
 
 The False Beacon can bring a good deal of money into Marienburg. It can also make the place rather difficult to govern. If you can spare the Control, keep it. If you’d sooner take your chances on the Counting House, you can have the beacon pulled down and another Unusual Location can turn up there later.
 
-[r2.3 pack](../dist-preview/uncapped_unusual_locations.pack) · [r2.2 pack](../dist-preview/r2.2/uncapped_unusual_locations.pack) · [Previous r2.1 pack](../dist-preview/r2.1/uncapped_unusual_locations.pack) · [r2 pack](../dist-preview/r2/uncapped_unusual_locations.pack) · [Original settlement fix](../README.md)
+[r2.4 pack](../dist-preview/uncapped_unusual_locations.pack) · [r2.3 pack](../dist-preview/r2.3/uncapped_unusual_locations.pack) · [r2.2 pack](../dist-preview/r2.2/uncapped_unusual_locations.pack) · [r2.1 pack](../dist-preview/r2.1/uncapped_unusual_locations.pack) · [r2 pack](../dist-preview/r2/uncapped_unusual_locations.pack) · [Original settlement fix](../README.md)
 
 These are alternative builds of the same mod. The expanded pack includes the settlement fix. It adds buildings to the campaign database, so try it on a separate save and keep it enabled for that campaign. All builds use the same filename. Choose one and copy it into the game’s `data` directory, then enable it in the mod manager.
 
@@ -12,13 +12,15 @@ Open the settlement’s Unusual Location tab and hover over the building. The Bl
 
 A grey line under a condition shows what could apply later. At +24 Control the Last Loaf still has a queue. At +25 or above the bakers will put a choice to you at the start of your turn. A yellow notice tells you when a dilemma is due. Other sites change of their own accord. Some places give you a more pressing reason to act. Check the warning on the Thirteenth Bell before you decide to keep it.
 
+The building tells you who can gain a trait. If you’re hunting an escaped beast, the Lord who destroys its army gets the reward. If a trait depends on what you decide, the dilemma gives you the details.
+
 Let the tooltip settle, then hover over a line with the small eye for details. The Gnoblars’ percentage is their chance of finishing **this turn**. Each subsequent battle in the province adds one percentage point, up to 100%. The original regional effects still show the campaign counters.
 
 Defenders listed under **Additional garrison** fight alongside the units on the cards below them. A Regiment of Renown offered for recruitment still needs hiring.
 
 The green −2 next to Corruption at a Pilgrims’ Encampment means +2 Untainted. It reduces every type of corruption. You can see the [three corrected tooltips](evidence/untainted-r2.2/README.md) in the campaign test.
 
-See [all 47 starting buildings](../workshop/r2.3/preview.html) and the [r2.3 campaign checks](evidence/event-tooltips-r2.3/README.md) for examples of later forms, including a pending decision. The tables below also give away the outcomes.
+See [all 47 starting buildings](../workshop/r2.4/preview.html), the [r2.4 trait checks](evidence/trait-tooltips-r2.4/README.md) and the [r2.3 event checks](evidence/event-tooltips-r2.3/README.md) for examples of later forms, including a pending decision. The tables below also give away the outcomes.
 
 ## Locations 1–10
 
@@ -28,7 +30,7 @@ See [all 47 starting buildings](../workshop/r2.3/preview.html) and the [r2.3 cam
 | The Last Loaf | Below 0 Control, turn 5 | Pay 10% of building income for +10 Control, or +20 below −50. At +25 you can close the bakehouse or accept the guild’s offer. If you accept, expect a further event 10–20 turns after your decision. |
 | The Carrion Exchange | A ruin in the province, turn 5 | Gain +40 growth, −4 Control and +50% post-battle loot in the province. If the last ruin is resettled before your first win, the traders leave empty-handed. At three provincial victories or the last resettlement, take 1,500 gold per wagon or +1 recruit rank and −15% recruitment cost per wagon for five turns. |
 | The Lantern Road | At least 20 Control, turn 8 | Pay 15% of building income for +30% movement on starting here and +50 ambush defence at 50 Control. On enemy arrival, douse the lamps for two turns of +50 ambush success instead, or keep them lit for −30 enemy ambush success and −5 enemy Stealth across the province for five turns. Two consecutive starts below 0 Control close the road. |
-| The Crooked Observatory | Provincial capital, turn 10 | Gain +25% research and +6 Tzeentch corruption. At 50 corruption, armies starting here gain +30 Winds capacity for five turns. Each turn carries a 3% risk of +100 corruption for one turn and the corruption trait for susceptible local Lords. |
+| The Crooked Observatory | Provincial capital, turn 10 | Gain +25% research and +6 Tzeentch corruption. At the start of the owner’s turn there’s one 3% roll, even at zero corruption. On a hit, the region gets +100 Tzeentch corruption for one turn and every susceptible Lord leading an army in that region gains Corrupted by Tzeentch, including enemy Lords. At 50 or more Tzeentch corruption, your armies starting here also gain +30 Winds of Magic reserve capacity for five turns. |
 | The Second Muster | Minor settlement, turn 12 | Get three Grave Guard, +2 global recruitment slots, −30 growth and +6 Vampiric corruption. After five turns, or sooner if you successfully defend this settlement, pay 2,000 gold to keep the garrison permanently or dismiss it for +25 Control and −20 Vampiric corruption immediately. |
 | Shrine of Stromfels | Old World port, turn 8 | Bring a Lord to the province. One eligible Lord chosen at random gains both Seafarer and Master & Commander at full rank, then the shrine closes. |
 | A Gnoblar Scrapheap | Recent Ogre Kingdoms battle here, turn 8 | Local recruits cost 30% less and lose two starting ranks. The construction chance starts at 2% and rises by one point per subsequent provincial battle. On completion those modifiers give way to a permanent Scraplauncher and −3 Control. |
@@ -163,7 +165,7 @@ python -B preview/check_preview.py
 python -B tests/check.py
 ```
 
-The build goes to `dist-preview/uncapped_unusual_locations.pack`. Keep the r2 and r2.2 packs in `dist-preview/r2/` and `dist-preview/r2.2/` for the baseline comparisons. Run `python -B workshop/preview.py` to rebuild the r2.3 gallery from the campaign captures.
+The build goes to `dist-preview/uncapped_unusual_locations.pack`. Keep the r2, r2.2 and r2.3 packs in their version directories under `dist-preview/` for the baseline comparisons. Run `python -B workshop/preview.py` to rebuild the r2.4 gallery from the campaign captures.
 
 The checker decodes the packed tables and English text, compares keys and references with the installed database and runs the packaged Lua alongside the game’s original placement, removal, event and save callbacks with simulated campaign interfaces. The original pack is built and tested separately.
 

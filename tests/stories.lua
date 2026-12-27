@@ -250,6 +250,41 @@ roll=true
 next_turn() next_turn()
 check("recurrent alignment and one application of the trait",#cases==2 and cases[1]==3 and r.bundles.ulu_alignment.duration==1
     and forces[1].bundles.ulu_winds.duration==5 and traits.wh3_main_trait_corrupted_tzeentch==20)
+do
+    r=place("observatory")
+    local trait="wh3_main_trait_corrupted_tzeentch"
+    -- Put a visitor, an immune Lord and a Lord from the neighbouring region
+    -- through the same check. Both regions are in the same province.
+    local function visitor(region, culture, points)
+        local faction={culture=function() return culture end, at_war_with=yes}
+        return setmetatable({
+            region=function() return region end, faction=function() return faction end,
+            has_trait=function() return points==20 end, trait_points=function() return points end,
+        }, {__index=lord})
+    end
+    local enemy=visitor(r,"wh_main_brt_bretonnia",4)
+    local immune=visitor(r,"wh3_main_tze_tzeentch",0)
+    local trained=visitor(r,"wh_main_emp_empire",20)
+    local away=visitor(world[2],"wh_main_emp_empire",0)
+    r.characters_in_region=function() return list({lord,spy,enemy,immune,trained,away}) end
+    local awards={}
+    cm.force_add_trait=function(_,recipient,key,_,points)
+        assert(key==trait and not awards[recipient])
+        awards[recipient]=points
+    end
+    r.tz=50
+    next_turn()
+    check("a missed alignment at 50 gives Winds alone",#cases==1 and cases[1]==3 and not next(awards)
+        and not r.bundles.ulu_alignment and forces[1].bundles.ulu_winds.duration==5)
+    forces[1].bundles.ulu_winds=nil
+    r.tz,roll=0,true
+    next_turn()
+    check("one alignment roll at zero affects susceptible local Lords on both sides",
+        #cases==2 and cases[2]==3 and not forces[1].bundles.ulu_winds and #dialogs==0
+        and r.bundles.ulu_alignment.wh3_main_effect_corruption_tzeentch_buildings_bad==100
+        and r.bundles.ulu_alignment.duration==1 and awards[lord]==20 and awards[enemy]==16
+        and not awards[spy] and not awards[immune] and not awards[trained] and not awards[away])
+end
 r=place("muster")
 next_turn(4)
 assert(#dialogs==0)
@@ -1066,13 +1101,15 @@ assert(register("arrears"):is_valid())
 check("contact, race exclusions, live neighbours and trade partners",
     not register("loft"):is_valid() and not register("cask"):is_valid() and not register("kitchen"):is_valid())
 
-for _,cause in ipairs({"third party","target lost","wounded","winner"}) do
-    r=place("cairn",prepare)
+local function test_hunt(kind,trait,cause)
+    -- The Menagerie closes on escape. Its hunt must still pay out even if
+    -- a different building has since occupied the same town.
+    r=place(kind=="cairn" and "cairn" or "tank",prepare)
     local record=values.ulu_batch_one
     local lookup=cm.get_faction
     cm.get_faction=function(self,k) if k=="foe" then return r.foe end return lookup(self,k) end
     site(1).deployed=true
-    record.hunts={cairn={owner="test",host="foe",force=55,region="town1"}}
+    record.hunts={[kind]={owner="test",host="foe",force=55,region="town1"}}
     cm.pending_battle=won
     cm.pending_battle_cache_num_attackers=function()return 1 end
     cm.pending_battle_cache_num_defenders=function()return 1 end
@@ -1083,8 +1120,13 @@ for _,cause in ipairs({"third party","target lost","wounded","winner"}) do
         cm.get_military_force_by_cqi=function()return forces[1] end
     end
     if cause=="target lost" then next_turn() else battle() end
-    check("the tracked hunt, "..cause,(not not record.hunts.cairn)==(cause=="wounded")
-        and (site(1).phase=="oath")== (cause=="winner") and (traits.ulu_hunter==1)==(cause=="winner"))
+    local expected=kind=="zoo" and "tank" or cause=="winner" and "oath" or "cairn"
+    check("the tracked "..kind.." hunt, "..cause,(not not record.hunts[kind])==(cause=="wounded")
+        and site(1).phase==expected and (traits[trait]==1)==(cause=="winner"))
+end
+for _,cause in ipairs({"third party","target lost","wounded","winner"}) do
+    test_hunt("cairn","ulu_hunter",cause)
+    test_hunt("zoo","ulu_tamer",cause)
 end
 
 -- The fourth batch uses real slot IDs from the packed script and the same
@@ -1776,9 +1818,21 @@ if arg[1] == "tooltips" then
     threshold("loaf",nil,"control","co",{{-51,true},{-50,false},{-49,false}})
     threshold("lanterns",nil,"lit","co",from(50))
     threshold("observatory",nil,"winds","tz",from(50))
+    r=place("observatory")
+    local row=hover("alignment")
+    for _,tz in ipairs({0,49,50,51,100}) do
+        r.tz=tz
+        draw()
+        assert(row.visible and row.text:match("3%%") and row.text:match("this region")
+            and row.text:match("Corrupted by Tzeentch trait") and row.text:match("enemies"))
+    end
+    check("Observatory trait warning stays visible either side of the Winds threshold",
+        #cases==0 and not next(traits) and not next(r.bundles))
+    leave()
     threshold("caps",nil,"decision_caps","surplus",from(4))
     threshold("pits",four,"rampage","rats",{{99,false},{100,true}})
     threshold("burrow",five,"breach","rats",{{99,false},{100,true}})
+    threshold("burrow",five,"tunnel","rats",{{99,false},{100,true}})
     threshold("cauldron",five,"decision_cauldron","fever",from(50))
     threshold("prophet",four,"faith","co",{{-1,true},{0,false},{1,false}})
     threshold("prophet",four,"prophecy","co",{{99,false},{100,true}})
@@ -1802,7 +1856,7 @@ if arg[1] == "tooltips" then
           warning:CurrentState()=="active" and warning.text:match("col:red") and warning.text:match("invading"))
     leave()
     r=place("coach")
-    local row=hover("flasks")
+    row=hover("flasks")
     assert(row.text:match("0/3") and row.text:match("icon_tooltip_available"))
     battle() battle() draw()
     assert(row.text:match("2/3"))
@@ -1912,13 +1966,51 @@ if arg[1] == "tooltips" then
     assert(hover("divers").text:match("×2"))
     leave()
     check("Greenskin brood hiring and owner-specific Doom Diver allowance",true)
+    r=place("lanterns")
+    site(1).decided=true
+    values.ulu_batch_one.lights={province=r:province_name(),owner=site(1).owner,expires=turn+5}
+    row=hover("attack")
+    assert(row.text:match("−30 ambush success") and row.text:match("−5 Stealth") and row.text:match("5 more turns"))
+    turn=turn+4
+    draw()
+    assert(row.text:match("1 more turn") and not row.text:match("dilemma"))
+    turn=turn+1
+    draw()
+    check("Lantern Road shows the remaining enemy penalty and removes it on expiry",not row.visible)
+    leave()
+    r=place("nest",four)
+    row=hover("hatchlings")
+    assert(row.text:match("first two") and row.text:match("−3 Control"))
+    battle() draw()
+    assert(row.text:match("second hatch") and row.text:match("−15 growth"))
+    battle() draw()
+    check("the Wyvern costs are prospective only while a defender can still hatch",
+          not row.visible and site(1).phase=="pair")
+    leave()
+    r=place("market",four)
+    site(1).found=true
+    row=hover("convoy")
+    check("the stranded convoy names the visiting Lord and hints at a trait",
+          row.text:match("End a turn") and row.text:match("Lord") and row.text:match("trait"))
+    leave()
+    r=place("maw",four)
+    row=hover("feast")
+    assert(row.text:match("3 and 6") and row.text:match("12 places"))
+    r.inn="wh_main_emp_farm_basic_1"
+    next_turn() draw()
+    assert(row.text:match("at 6 places") and not row.text:match("3 and 6"))
+    for i=1,3 do next_turn() end
+    draw()
+    check("the first two Maw events retire, the recurring heal and surplus remain visible",
+          not row.text:match("One%-off") and row.text:match("Maw once") and row.text:match("10%%") and row.text:match("carry over"))
+    leave()
     r=place("warshrine",five)
     row=hover("voice")
-    assert(row.text:match("field armies") and row.text:match("dilemma"))
+    assert(row.text:match("field armies") and row.text:match("dilemma") and row.text:match("trait"))
     site(1).count=3
     draw()
     check("third Favour switches from field armies to a visiting Lord",
-          row.text:match("Lord") and row.text:match("next turn") and not row.text:match("field armies"))
+          row.text:match("Lord") and row.text:match("next turn") and row.text:match("trait") and not row.text:match("field armies"))
     leave()
 
     r=place("muster")
@@ -2002,6 +2094,10 @@ if arg[1] == "tooltips" then
         assert(row.text:match("next turn") and site(1).phase=="field4")
         check("Restless Dead at 4/4 warns only threatened owners, Vampire Counts "..tostring(counts),
               (row.text:match("hostile")~=nil)~=counts)
+        leave()
+        row=hover("pyre")
+        check("only a hostile muster offers a trait, Vampire Counts "..tostring(counts),
+              row.visible~=counts and row.text:match("Keeper of the Pyre"))
         leave()
     end
 end

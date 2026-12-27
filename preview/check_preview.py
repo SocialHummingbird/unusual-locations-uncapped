@@ -7,7 +7,7 @@ import sys
 
 from build_preview import OUTPUT, ROOT, SCHEMA, SCRIPT, build, rows
 from locations import LOCATIONS, OUTCOMES, ABOMINATION
-from check_tooltips import check_tooltips, compare_release, compare_r22
+from check_tooltips import check_tooltips, compare_release, compare_gameplay
 
 sys.path.insert(0, str(ROOT / "tests"))
 from check import run_campaign, scripts
@@ -31,7 +31,8 @@ def read_text(blob):
 def check(folder):
     assert OUTPUT.read_bytes() == build(folder), "Rebuild with python -B preview/build_preview.py first"
     files = dict(scripts(OUTPUT, 3, re.compile(".*")))
-    compare_r22(ROOT, files, scripts, SCRIPT, read_text)
+    for version in ("r2.2", "r2.3"):
+        compare_gameplay(ROOT, files, scripts, SCRIPT, read_text, version)
     mod = files.pop(SCRIPT)
     tables, texts, _ = rows(folder)
     assert set(tables) == set(SCHEMA)

@@ -20,7 +20,9 @@ After the launcher emblem, each PNG shows one location’s building icon and ful
 
 These are screenshots from the English r2 pack at 2560 × 1440. A separate test script placed the starting buildings in a disposable campaign, moved the camera and hid unrelated controls for the capture. The scenery illustrates the locations. It does not establish where a location can spawn. The game supplied the icons, wording and effect rows. Each frame includes the full height of the native tooltip.
 
-The [r2.3 gallery](../workshop/r2.3/preview.html) uses 47 fresh building captures in catalogue order, following the launcher. The Marienburg cover and the description are unchanged. See the [campaign record](../preview/evidence/event-tooltips-r2.3/README.md) for the later forms. Run `python -B workshop/preview.py` to rebuild the local page and archive.
+The [r2.4 gallery](../workshop/r2.4/preview.html) opens with the launcher, followed by 47 fresh captures in catalogue order. The [campaign record](../preview/evidence/trait-tooltips-r2.4/README.md) lists the 13 buildings that can grant a trait and shows the later forms. The Marienburg cover and the description are unchanged. Run `python -B workshop/preview.py` to rebuild the local page and archive.
+
+The [r2.3 gallery](../workshop/r2.3/preview.html) uses 47 fresh building captures in catalogue order, following the launcher. The Marienburg cover and the description are unchanged. See the [campaign record](../preview/evidence/event-tooltips-r2.3/README.md) for the later forms. Run `python -B workshop/preview.py --release r2.3` to rebuild the previous page and archive.
 
 The [r2.2 gallery](../workshop/r2.2/preview.html) replaces the Pilgrims’ Encampment tooltip at position 41 after the launcher. The green −2 shows the reduction in local corruption. The [campaign checks](../preview/evidence/untainted-r2.2/README.md) include the Grail Chapel and Lizardmen Quarter separately. Run `python -B workshop/preview.py --release r2.2` to rebuild the previous page and archive.
 

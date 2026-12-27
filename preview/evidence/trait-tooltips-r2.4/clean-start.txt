@@ -1,0 +1,7 @@
+game_startup_mode campaign_load "r24-observatory.save";
+mod "uncapped_unusual_locations.pack";
+68bb587655ce789dfc0e083547e43dabbf87cb6cf183edc15bc297cce7cd7224  data/uncapped_unusual_locations.pack
+No test pack in the data directory.
+x_res 2560;
+y_res 1440;
+ui_scale 1.4;

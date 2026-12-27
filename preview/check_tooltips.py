@@ -1,10 +1,10 @@
-"""Compare the decoded pack with the r2 gameplay rules and the public r2.2 build."""
+"""Check what the building shows and compare gameplay with the released packs."""
 from collections import Counter, defaultdict
 from hashlib import sha256
 import json
 import re
 
-from locations import EFFECTS, LOCATIONS, OUTCOMES
+from locations import ALIGNMENT, EFFECTS, LOCATIONS, OUTCOMES, TRAINING
 from records import read_table
 from tooltips import EXPENSIVE, SCOPE, UNITS
 from events import DILEMMAS
@@ -15,6 +15,60 @@ EVENT = "wh3_main_minor_cults_chance_of_event_dummy"
 # The native effect is signed. Its amount is added to each corruption type.
 REDUCTION = "wh3_main_effect_corruption_reduction_buildings"
 CORRECTIONS = {"ulu_pilgrims_1": 2, "ulu_chapel_1": 2, "ulu_charter_lzd_1": 8}
+
+
+def check_main_notices(effects, texts, tables, script):
+    """A discovery message, dilemma or eye detail cannot satisfy a building check."""
+    def main(place, key, *terms, condition=""):
+        assert effects(place).get(key) == condition, (place, key)
+        row = texts["effects_description_ulu_tip_" + key].replace("%%", "%")
+        assert all(word.lower() in row.lower() for word in terms), (place, key, terms, row)
+        return row
+
+    # Every new trait must be accounted for. A future choice may hint at a
+    # trait, but its name and the alternative rewards belong in the dilemma.
+    automatic = {
+        "ulu_hunter": ("cairn", "hunt_prize", "Lord", "destroy"),
+        "ulu_tamer": ("zoo", "escape_prize", "Lord", "destroy"),
+        "ulu_bird": ("loft", "pigeon_hero", "Heroes", "province", "Pigeon Bomb"),
+        "ulu_mad_cap_taste": ("growers", "taste", "spellcasters", "province", "miscast"),
+        "ulu_pyre": ("field", "pyre", "Lord", "destroy"),
+        "ulu_tunnel": ("burrow", "tunnel", "Lord", "destroy"),
+    }
+    choices = {
+        "ulu_toast": ("cask", "decision_cask", "Lord"),
+        "ulu_convoy": ("market", "convoy", "Lord"),
+        "ulu_inquisitor": ("residence", "decision_residence", "Hero"),
+        "ulu_shattered": ("warshrine", "voice", "Lord"),
+        "ulu_answered": ("warshrine", "voice", "Lord"),
+    }
+    assert automatic.keys() | choices.keys() == {row[0] for row in tables["character_traits"]}
+    for trait, (place, key, *terms) in automatic.items():
+        name = texts["character_trait_levels_onscreen_name_" + trait]
+        main(place, key, name, "trait", *terms, condition="SkavenCorruption100" if place == "burrow" else "")
+    for trait, (place, key, who) in choices.items():
+        row = main(place, key, "trait", "dilemma", who)
+        assert texts["character_trait_levels_onscreen_name_" + trait] not in row
+    for phase in ("field1", "field2", "field3", "field4"):
+        main(phase, "pyre", "Keeper of the Pyre")
+    for phase in ("oath", "barrow", "chapter", "rest", "quarter", "consecrated"):
+        assert not set(effects(phase)).intersection({"hunt_prize", "pyre", "decision_residence",
+                                                    "decision_cask", "convoy", "voice"})
+    main("caps", "decision_caps", "spellcasters", "trait", condition="ulu_surplus_four")
+    # Vanilla traits have no entry in the mod's character_traits table. Check
+    # the campaign script as well so a new one needs a corresponding notice.
+    vanilla = set(re.findall(r"\bwh\w+_trait_\w+\b", script.decode()))
+    covered = {"wh2_main_trait_sea_legs", "wh2_main_trait_wins_at_sea",
+               "wh3_trait_assassins_training", "wh3_main_trait_corrupted_tzeentch"}
+    assert vanilla == covered, ("Review main building notices for vanilla traits", vanilla ^ covered)
+    main("stromfels", "blessing", "trait", "Seafarer", "Master & Commander", "province")
+    main("akshina", "training", "trait", "Assassin Training", *(f"{p}%" for p in TRAINING))
+    warning = main("observatory", "alignment", f"{ALIGNMENT}%", "turn", "+100 Tzeentch corruption",
+                   "one turn", "susceptible Lords", "armies", "this region", "trait",
+                   "Corrupted by Tzeentch", "enemies")
+    assert warning.count("%") == 1 and "province" not in warning and "50" not in warning
+    main("observatory", "winds", "+30", "five turns", condition="TzeentchCorruption50")
+    print("PASS  Main building rows cover all custom traits and the three vanilla trait sources")
 
 
 def check_tooltips(tables, texts, vanilla, mod):
@@ -99,6 +153,7 @@ def check_tooltips(tables, texts, vanilla, mod):
 
     def effects(place):
         return {k.removeprefix("ulu_tip_"): c for k, _, _, c in rows["ulu_" + place + "_1"]}
+    check_main_notices(effects, texts, tables, mod)
     for place, key, condition in [
         ("loaf", "decision_loaf", "PublicOrderGreaterThan25"), ("free", "follow_up", ""),
         ("observatory", "winds", "TzeentchCorruption50"), ("lanterns", "lit", "PublicOrderGreaterThan50"),
@@ -131,7 +186,7 @@ def check_tooltips(tables, texts, vanilla, mod):
         "decision_muster": ("5 turns", "defend"), "decision_workshop": ("5 turns", "artillery", "province"),
         "training": ("5%%", "20%%", "turn", "settlement"), "follow_up": ("10–20", "offer"),
         "decision_tank": ("two", "one army"), "decision_range": ("artillery", "garrison"),
-        "decision_exchange": ("province", "ruin"), "decision_coach": ("battle", "third"),
+        "decision_exchange": ("province", "wagon", "ruin", "empty"), "decision_coach": ("battle", "third"),
         "decision_plaque": ("third", "technology"), "decision_arrears": ("2,000",),
         "vigil": ("defend", "grail knights", "consecrate"), "roll_call": ("next turn", "fourth"),
         "dinner": ("third", "wounded"), "pilot": ("repairs", "artillery"),
@@ -151,10 +206,10 @@ def check_tooltips(tables, texts, vanilla, mod):
     print(f"PASS  {len(levels)} tooltips, {len(display)} display effects, {len(details)} secondary details, {len(UNITS)} defender types")
 
 
-def compare_r22(root, files, scripts, script, read_text):
-    release = json.loads((root / "workshop/r2.2/release.json").read_text())
-    pack = root / "dist-preview/r2.2" / release["pack"]
-    assert release["release"] == "r2.2" and sha256(pack.read_bytes()).hexdigest() == release["sha256"]
+def compare_gameplay(root, files, scripts, script, read_text, version):
+    release = json.loads((root / "workshop" / version / "release.json").read_text())
+    pack = root / "dist-preview" / version / release["pack"]
+    assert release["release"] == version and sha256(pack.read_bytes()).hexdigest() == release["sha256"]
     baseline = dict(scripts(pack, 3, re.compile(".*")))
     assert files.keys() == baseline.keys()
 
@@ -181,7 +236,7 @@ def compare_r22(root, files, scripts, script, read_text):
     for path, before in baseline.items():
         if before != files[path]:
             assert retained(path, before) == retained(path, files[path]), path
-    print("PASS  r2.2 gameplay Lua, gameplay tables, art, dilemmas and saves retain the same definitions")
+    print(f"PASS  {version} gameplay Lua, gameplay tables, art, dilemmas and saves retain the same definitions")
 
 
 def compare_release(root, tables, scripts, path_in_pack, mod):

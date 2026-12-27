@@ -30,6 +30,15 @@ do
                 return "Ambush defence suspended while the road is dark", "white"
             end
         elseif key == "attack" then
+            local data = cm:get_saved_value(save_key)
+            local lights = data and data.lights
+            if s.decided and lights and lights.owner == s.owner and lights.province == r:province_name() then
+                local left = lights.expires - cm:turn_number()
+                if left > 0 then
+                    return "Enemy armies in this province suffer −30 ambush success and −5 Stealth for " ..
+                        left .. (left == 1 and " more turn" or " more turns"), "green"
+                end
+            end
             if s.decided then return false end
             if deciding then return "An enemy is on the road. A decision awaits you." end
         elseif key == "rising" then
@@ -63,7 +72,7 @@ do
             return "Joints roasted " .. n .. "/3" .. (paused and "   Cooking paused at capacity" or "")
         elseif key == "dinner" and phase == "regulars" then
             if third.vacancies(s) <= 0 then return "Make room for another unit of Maneaters to resume cooking" end
-            return "Start a turn here with a wounded army. Every third joint brings another unit of Maneaters for hire."
+            return "Start a turn here with a wounded army to roast one joint. Every third joint brings another unit of Maneaters for hire."
         elseif key == "stock" then
             return "Maneaters waiting " .. (s.stock or 0) .. "/2. Select a Lord here to hire them."
         elseif key == "paid" then return "Gold collected " .. n .. "/2,000"
@@ -96,6 +105,9 @@ do
             if s.deployed or s.must_spawn then return "Defeat the invading army to save the settlement!", "red" end
             if deciding then return "The prophet awaits your decision" end
         elseif key == "eggs" then return "Eggs hatched " .. n .. "/3"
+        elseif key == "hatchlings" then
+            if n >= 2 then return false end
+            if n == 1 then return "The second hatch adds a Feral Wyvern to the garrison, +3 Exotic Animals, −15 growth and −3 Control" end
         elseif key == "mammoth" then
             if r:owning_faction():subculture() ~= "wh_dlc08_sc_nor_norsca" then return false end
             return "An extra War Mammoth is available through Regiments of Renown", "green"
@@ -104,21 +116,27 @@ do
             return "Doom Diver Strikes ×" .. uses .. " per battle for your armies in this province"
         elseif key == "guard" then
             return "Grave Guard mustered " .. n .. "/4" .. (n < 4 and "   One regiment per turn" or "")
-        elseif key == "roll_call" then
+        elseif key == "roll_call" or key == "pyre" then
             local counts = r:owning_faction():subculture() == "wh_main_sc_vmp_vampire_counts"
+            if key == "pyre" then
+                if counts then return false end
+                return
+            end
             local when = n < 4 and "the turn after the fourth regiment arrives" or "at the start of your next turn"
-            if counts then return "An event follows " .. when end
+            if counts then return "The Grave Guard join your garrison permanently " .. when end
             return "A hostile army will rise " .. when .. "!", "red"
-        elseif key == "places" then return "Places filled " .. n .. "/12   +1 per turn, +1 for farms, +1 for armies"
+        elseif key == "places" then
+            return "Places filled " .. n .. "/12. Each turn, +1 place, +1 for owning a farm or pasture and +1 for having an army in this province."
         elseif key == "feast" then
-            if phase == "maw" then return "One-off events at 3 and 6 places. A feast every 12." end
-            if not s.horn then return "One-off event at 6 places. A feast every 12." end
-            if s.fed then return "The Maw once per battle. Every 12 places heals your armies here by 10%.", "green" end
-            return "Every 12 places heals your armies in the province by 10%"
+            local feast = "Every 12 places, your armies in this province recover 10% strength. Spare places carry over."
+            if phase == "maw" then return "One-off events at 3 and 6 places. " .. feast end
+            if not s.horn then return "One-off event at 6 places. " .. feast end
+            if s.fed then return "The Maw once per battle. " .. feast, "green" end
+            return feast
         elseif key == "trade" then return "+" .. fourth.trade_share(r:owning_faction()) .. " gold per turn (10% of factionwide trade)"
         elseif key == "convoy" then
             if deciding then return "The last convoy awaits your decision" end
-            if s.found or fourth.no_slavers() then return "End a turn here with one of your Lords. A dilemma about the convoy follows next turn." end
+            if s.found or fourth.no_slavers() then return "End a turn here with one of your Lords. A dilemma follows next turn and that Lord can gain a trait." end
         elseif key == "chivalry" then
             if r:owning_faction():subculture() == "wh_main_sc_brt_bretonnia" then return "Chivalry +2 per turn" end
             return false
@@ -138,7 +156,7 @@ do
         elseif key == "favours" then return "Enemy field armies destroyed " .. n .. "/3"
         elseif key == "voice" then
             if deciding then return "The shrine awaits your answer" end
-            if n >= 3 then return "End a turn here with one of your Lords to trigger the dilemma next turn" end
+            if n >= 3 then return "End a turn here with one of your Lords to trigger the dilemma next turn. That Lord will gain a permanent trait." end
         end
     end
 
@@ -190,7 +208,7 @@ do
             return r:public_order() < -50
         elseif key == "winds" then return corruption(r, "tzeentch") >= 50
         elseif key == "lit" then return r:public_order() >= 50
-        elseif key == "rampage" or key == "breach" then return corruption(r, "skaven") >= 100
+        elseif key == "rampage" or key == "breach" or key == "tunnel" then return corruption(r, "skaven") >= 100
         elseif key == "low" then return third.escape_risk(r) == 10
         elseif key == "riot" then return third.escape_risk(r) == 25
         elseif key == "faith" then return r:public_order() < 0

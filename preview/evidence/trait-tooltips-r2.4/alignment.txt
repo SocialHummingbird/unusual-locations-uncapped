@@ -1,0 +1,8 @@
+observatory-low ['SITE wh3_main_combi_region_black_pyramid_of_nagash observatory observatory 0', 'phase observatory 0 nil nil'] 658x573+1215+762
+precheck wh3_dlc29_nag_nagash wh3_main_combi_region_black_pyramid_of_nagash wh3_main_combi_region_black_pyramid_of_nagash 0 false -1 0 false
+successful alignment after staged checks 50
+after wh3_dlc29_nag_nagash wh3_main_combi_region_black_pyramid_of_nagash wh3_main_combi_region_black_pyramid_of_nagash 0 true 1 20 false
+ulu_alignment wh3_main_effect_corruption_tzeentch_buildings_bad=100
+
+observatory-high ['phase observatory 0 nil nil', 'ulu_alignment wh3_main_effect_corruption_tzeentch_buildings_bad=100'] 658x573+1215+762
+at 50 50 1 20 true
