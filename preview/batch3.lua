@@ -1,0 +1,566 @@
+-- Only primitive values, region keys and campaign IDs go in the saved state.
+do
+    local current = batch.current
+    local function gift(c, key)
+        if c and not c:is_null_interface() and not c:has_trait(key) then
+            cm:force_add_trait(cm:char_lookup_str(c), key, true, 1)
+        end
+    end
+    local function meter(name, n)
+        return {"ulu_progress_" .. name, "region_to_region_own", n}
+    end
+    local function clear(s, name) cm:remove_effect_bundle_from_region("ulu_" .. name, s.key) end
+    local bundles = {
+        cask={"contract"}, cairn={"contract"}, gyro={"aviation","hangar"}, zoo={"contract"},
+        loft={"birds"}, kitchen={"pantry"}, arrears={"account"}, plaque={"letters"},
+        guardians={"watch"}, brood={"tunnels"}
+    }
+    local function risk(r)
+        local order = r:public_order()
+        return order < -50 and 25 or order < 0 and 10 or 0
+    end
+    -- A sally originates during the defender's turn. Stand the unawakened
+    -- statues down for the duration of that window and restore them at turn end.
+    local function statues(s, r, defending)
+        local walls = r:settlement():is_walled_settlement()
+        local sally = walls and not s.awake and not defending and r:owning_faction():is_factions_turn()
+            and r:garrison_residence():is_under_siege()
+        local phase = (not walls or sally) and "silent" or s.awake and "awake" or "guardians"
+        if phase ~= s.phase and not transform(s, phase) then return end
+        if not walls then clear(s,"watch")
+        elseif r:owning_faction():subculture()==third.tmb then
+            region_effect(r, "watch", 0, {
+                {"wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0","region_to_faction_own",2},
+                {"wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1","region_to_faction_own",2}})
+        end
+    end
+    local defend = "region_to_force_own_regionwide_if_garrison"
+    function third.sync(s, r)
+        if s.kind == "gyro" then
+            region_effect(r, "aviation", 0, {{"ulu_gyro_charge",
+                s.phase == "airfield" and "region_to_force_own_provincewide" or defend, 1}})
+            if s.reserve then region_effect(r, "hangar", 0, {meter("reserve",1)}) else clear(s,"hangar") end
+        elseif s.kind == "loft" then
+            region_effect(r, "birds", 0, {{"ulu_loft_charge", defend, 1}})
+        elseif s.kind == "kitchen" then
+            region_effect(r, "pantry", 0, {
+                {"wh_main_effect_force_all_campaign_replenishment_rate","region_to_force_own",20},
+                meter("joints",s.count),meter("stock",s.stock or 0)})
+        elseif s.kind == "brood" then
+            region_effect(r, "tunnels", 0, {meter("broods",s.count),
+                {"wh_main_effect_province_growth_building","region_to_province_own",-20*s.count}})
+        elseif s.kind == "plaque" then
+            if s.phase == "plaque" then
+                region_effect(r, "letters", 0, {meter("learned",s.count),
+                    {"wh2_main_faction_political_diplomacy_mod_technology_lizardmen","region_to_faction_own",-10*s.count}})
+            else clear(s,"letters") end
+        elseif s.kind == "arrears" then
+            if s.phase == "arrears" then region_effect(r,"account",0,{meter("paid",s.count)})
+            else clear(s,"account") end
+        elseif s.kind == "guardians" then
+            statues(s,r)
+        elseif s.kind == "zoo" then
+            region_effect(r, "contract", 0, {meter("risk",risk(r))})
+        elseif s.phase=="rest" or s.kind=="cairn" and r:owning_faction():subculture()==third.dwf then
+            region_effect(r,"contract",0,{meter("seats",third.vacancies(s))})
+        end
+    end
+    local function scout(s,r)
+        each(r:characters_in_region(),function(c)
+            if cm:char_is_general_with_army(c) and c:faction():at_war_with(cm:get_faction(s.owner)) then
+                cm:make_character_seen_in_shroud(cm:char_lookup_str(c),s.owner,1)
+            end
+        end)
+    end
+    local function lookout(s,r)
+        scout(s,r)
+        each(r:adjacent_region_list(),function(n) scout(s,n) end)
+    end
+    function third.arrive(c,r)
+        local s,home=current("gyro")
+        if not s or not cm:char_is_general_with_army(c) then return end
+        if home:name()==r:name() then scout(s,r) return end
+        each(home:adjacent_region_list(),function(n) if n:name()==r:name() then scout(s,r) end end)
+    end
+    function third.recruit(c)
+        local s,r=current("loft")
+        if s and cm:char_is_agent(c) and c:faction():name()==s.owner and c:has_region()
+            and c:region():province_name()==r:province_name() then gift(c,"ulu_bird") end
+    end
+    local function inventory(r)
+        local buildings={}
+        each(r:slot_list(),function(slot)
+            if slot:has_building() then
+                local b=slot:building()
+                buildings[b:name()]=(buildings[b:name()] or 0)+b:percent_health()
+            end
+        end)
+        return buildings
+    end
+    function third.start(s,r)
+        if s.kind=="gyro" then s.buildings=inventory(r) lookout(s,r) end
+        if s.kind=="brood" then
+            s.siege=r:garrison_residence():is_under_siege()
+            s.hatch=s.started+2
+        end
+        third.sync(s,r)
+    end
+    local function lift(s)
+        for _,id in ipairs(s.moving or {}) do
+            local force=cm:get_military_force_by_cqi(id)
+            if force and not force:is_null_interface() and force:has_effect_bundle("ulu_crossing") then
+                cm:remove_effect_bundle_from_force("ulu_crossing",id)
+            end
+        end
+        s.moving={}
+    end
+    function third.remove(s)
+        if s.moving then lift(s) end
+        for _,b in ipairs(bundles[s.kind] or {}) do clear(s,b) end
+        if s.kind=="cairn" and state().hunts then state().hunts.cairn=nil end
+        third.refresh_ui()
+    end
+    local function repair(s,r,lord)
+        if s.phase~="gyro" or not transform(s,"airfield") then return end
+        s.buildings=nil
+        s.reserve=cm:turn_number()+5
+        third.deliver(s,r,lord)
+        third.sync(s,r)
+        incident(r,"flight")
+    end
+    local function benefit(s,r,c)
+        return c and not c:is_null_interface() and cm:char_is_general_with_army(c)
+            and c:faction():name()==s.owner and c:has_region() and c:region():name()==r:name()
+    end
+    function third.finish(f)
+        if not f:is_human() then return end
+        local s,r=current("guardians")
+        if s and s.owner==f:name() then statues(s,r,true) end
+        for _,key in ipairs({"cask","gyro"}) do
+            local site,region=current(key)
+            if site and site.owner==f:name() and site.phase==key then
+                local visitor
+                each(f:character_list(),function(c)
+                    if not benefit(site,region,c) then return end
+                    local valid=key=="cask"
+                    if not valid then
+                        each(c:military_force():unit_list(),function(u)
+                            if u:is_unit_in_set("all_land_artillery") then valid=true end
+                        end)
+                    end
+                    if valid and (not visitor or visitor:command_queue_index()>c:command_queue_index()) then visitor=c end
+                end)
+                if visitor then
+                    if key=="gyro" then repair(site,region,visitor)
+                    elseif not site.request then
+                        site.visitor=visitor:command_queue_index()
+                        site.request="cask"
+                    end
+                end
+            end
+        end
+    end
+    local function strike(force,amount)
+        each(force:unit_list(),function(u)
+            local n=u:percentage_proportion_of_full_strength()
+            -- Leave the final model alive. Campaign HP is quantised by model count.
+            if n>0 then cm:set_unit_hp_to_unary_of_maximum(u,math.max(1,n-amount)/100) end
+        end)
+    end
+    local function release(s,r,lord)
+        if s.siege or not lord or lord:is_null_interface() or not lord:has_military_force()
+            or not lord:faction():at_war_with(r:owning_faction()) then return end
+        s.siege=true
+        if s.count==0 then return end
+        local n=s.count
+        third.spend(s,n)
+        strike(lord:military_force(),n*8)
+        third.sync(s,r)
+        incident(r,"loose")
+    end
+    local function birds(r)
+        local g=r:garrison_residence()
+        if not g:is_under_siege() then return end
+        local c=g:besieging_character()
+        if c:is_null_interface() or not c:has_military_force() then return end
+        if cm:model():random_percent(80) then strike(c:military_force(),10)
+        else
+            local b=r:settlement():primary_slot():building()
+            cm:instant_set_building_health_percent(r:name(),b:name(),math.max(0,b:percent_health()-25))
+            incident(r,"misfire")
+        end
+    end
+    function third.pending(pb)
+        if not pb:has_contested_garrison() then return end
+        local region=pb:region_data():region()
+        if not region or region:is_null_interface() then return end
+        local s,r=current("brood")
+        if s and pb:has_attacker() and region:name()==s.key
+            and cm:pending_battle_cache_faction_is_defender(s.owner) then release(s,r,pb:attacker()) end
+        s,r=current("guardians")
+        if s and region:name()==s.key then
+            statues(s,r,cm:pending_battle_cache_faction_is_defender(s.owner))
+        end
+    end
+    local function food(s,r)
+        if not conditions.kitchen(r) then close(s) return end
+        if s.phase=="regulars" and third.vacancies(s)<=0 then return end
+        local hungry=false
+        each(r:characters_in_region(),function(c)
+            if benefit(s,r,c) and not hungry then
+                each(c:military_force():unit_list(),function(u)
+                    if u:percentage_proportion_of_full_strength()<100 then hungry=true end
+                end)
+            end
+        end)
+        if not hungry then return end
+        if s.count<2 then s.count=s.count+1
+        elseif s.phase=="kitchen" then
+            if not transform(s,"regulars") then return end
+            s.count=0
+            incident(r,"feast")
+        else
+            s.stock=(s.stock or 0)+1
+            s.count=0
+            incident(r,"dinner")
+        end
+    end
+    local function priest(s)
+        if s.priest then return end
+        local x,y=cm:find_valid_spawn_location_for_character_from_settlement(s.owner,s.key,false,true,9)
+        if not x or x<0 then return end
+        local c=cm:create_agent(s.owner,"wizard","wh2_main_lzd_skink_priest_heavens",x,y,true)
+        if c and not c:is_null_interface() then s.priest=true end
+    end
+    local function crossing(s,r,f)
+        local own=s.owner==f:name()
+        if not (s.phase=="bridge" and own or s.phase~="bridge" and f:at_war_with(r:owning_faction())) then return end
+        each(r:characters_in_region(),function(c)
+            if cm:char_is_general_with_army(c) and c:faction():name()==f:name() then
+                force_effect(c,"crossing",1,{{"wh_main_effect_force_all_campaign_movement_range",own and 30 or -50}})
+                s.moving=s.moving or {}
+                local id=c:military_force():command_queue_index()
+                for _,old in ipairs(s.moving) do if old==id then return end end
+                s.moving[#s.moving+1]=id
+            end
+        end)
+    end
+    local function exists(force)
+        local mf=cm:get_military_force_by_cqi(force)
+        if mf and not mf:is_null_interface() and mf:unit_list():num_items()>0 then return mf end
+    end
+    local finish_hunt
+    function third.begin(f,turn)
+        local s,r=current("arrears")
+        if s then crossing(s,r,f) end
+        if not f:is_human() then return end
+        local d=state()
+        for kind,job in pairs(d.hunts or {}) do
+            if job.owner==f:name() and not exists(job.force) then
+                -- Disbanded and scripted removals have no winning Lord.
+                -- Retry a failed oath replacement with the original victor.
+                finish_hunt(kind,job,job.victor)
+            end
+        end
+        for _,history in ipairs({d.slain or {},d.flight or {}}) do
+            for k,t in pairs(history) do if t+recent<turn then history[k]=nil end end
+        end
+        -- The foreign building's flat GDP goes to the minor cult. Credit
+        -- the settlement owner directly, including on a decision turn.
+        for _,kind in ipairs({"cask","zoo"}) do
+            local site=current(kind)
+            if site and site.owner==f:name() and site.started<turn and site.paid_turn~=turn then
+                site.paid_turn=turn
+                cm:treasury_mod(site.owner,kind=="cask" and 500 or 1200)
+            end
+        end
+        s,r=current("cask")
+        if s and s.owner==f:name() and s.request=="cask" and not benefit(s,r,cm:get_character_by_cqi(s.visitor)) then
+            s.request,s.visitor,s.pending=nil,nil,nil
+        end
+    end
+    -- Use only inactive quest factions. Keep the target force ID after a
+    -- breakout, since the settlement may already house another location.
+    local raids={
+        cairn={{"wh2_dlc17_bst_beastmen_qb6","wh2_dlc17_bst_beastmen_qb7","wh_dlc03_bst_beastmen_qb2"},
+            "wh_dlc03_bst_beastlord", {"wh2_dlc17_bst_mon_ghorgon_0",1},
+            {"wh_dlc03_bst_inf_minotaurs_0",2},{"wh_dlc03_bst_inf_gor_herd_0",6}},
+        zoo={{"wh3_dlc26_def_dark_elves_invasion","wh2_main_def_dark_elves_qb1","wh2_main_def_dark_elves_qb2"},
+            "wh2_dlc14_def_high_beastmaster",{"wh2_dlc10_def_mon_feral_manticore_0",1},
+            {"wh2_main_def_mon_war_hydra",1},{"wh2_main_lzd_mon_carnosaur_0",1},{"wh2_main_def_inf_dreadspears_0",4}},
+        plaque={{"wh3_dlc24_lzd_lizardmen_invasion","wh2_main_lzd_lizardmen_qb1","wh2_main_lzd_lizardmen_qb2"},
+            "wh2_main_lzd_saurus_old_blood",{"wh2_main_lzd_inf_saurus_warriors_1",6},
+            {"wh2_main_lzd_inf_chameleon_skinks_0",2},{"wh2_main_lzd_mon_stegadon_1",2}}
+    }
+    raids.burrow={{"wh2_main_skv_skaven_qb3","wh2_main_skv_skaven_qb2","wh2_main_skv_skaven_qb1"},
+        "wh2_dlc14_skv_master_assassin",{"wh2_main_skv_inf_gutter_runners_0",6},{"wh2_main_skv_inf_death_runners_0",2}}
+    raids.bell={{"wh2_main_skv_skaven_qb1","wh2_main_skv_skaven_qb2","wh2_main_skv_skaven_qb3"},
+        "wh2_main_skv_grey_seer_ruin",{"wh2_main_skv_inf_stormvermin_0",6},
+        {"wh2_main_skv_inf_clanrats_0",4},{"wh2_main_skv_art_plagueclaw_catapult",2}}
+    raids.prophet={{"wh_main_chs_chaos_qb1","wh_main_chs_chaos_qb2","wh_main_chs_chaos_qb3"},
+        "wh_main_chs_lord",{"wh_main_chs_inf_chosen_0",6},{"wh_main_chs_inf_chaos_warriors_1",4},
+        {"wh_main_chs_cav_chaos_knights_0",4},{"wh_main_chs_mon_chaos_spawn",2},
+        {"wh_main_chs_art_hellcannon",2},{"wh_dlc01_chs_mon_dragon_ogre_shaggoth",1}}
+    raids.field={{"wh_main_vmp_vampire_counts_qb1","wh_main_vmp_vampire_counts_qb2","wh_main_vmp_vampire_counts_qb3"},
+        "wh_main_vmp_master_necromancer",{"wh_main_vmp_inf_grave_guard_0",4},
+        {"wh_main_vmp_inf_zombie",8},{"wh_main_vmp_cav_black_knights_0",2}}
+    local function deploy(s,r)
+        if s.launching==cm:turn_number() or s.deployed then return end
+        local spec,host=raids[s.kind]
+        for _,key in ipairs(spec[1]) do
+            local candidate=cm:get_faction(key)
+            if candidate and not candidate:is_null_interface() and candidate:is_dead() then host=candidate break end
+        end
+        if not host then return end
+        local x,y=cm:find_valid_spawn_location_for_character_from_settlement(host:name(),s.key,false,true,10)
+        if not x or x<0 then return end
+        local troops={}
+        for i=3,#spec do for _=1,spec[i][2] do troops[#troops+1]=spec[i][1] end end
+        s.launching=cm:turn_number()
+        cm:create_force_with_general(host:name(),table.concat(troops,","),s.key,x,y,"general",spec[2],
+            "","","","",true,function(id)
+                s.launching=nil
+                local c=cm:get_character_by_cqi(id)
+                if not c or c:is_null_interface() or not c:has_military_force() then return end
+                local site=active(s)
+                if site and not host:at_war_with(site:owning_faction()) then
+                    cm:force_declare_war(host:name(),s.owner,false,false)
+                end
+                if not site or s.deployed or not host:at_war_with(site:owning_faction())
+                    or ((s.kind=="zoo" or s.kind=="field" or s.kind=="burrow") and not close(s)) or (s.kind=="plaque" and not transform(s,"study")) then
+                    cm:kill_character(cm:char_lookup_str(c),true,true)
+                    return
+                end
+                if s.kind=="bell" then
+                    if not fourth.transfer_bell(s,site,host) then cm:kill_character(cm:char_lookup_str(c),true,true) end
+                    return
+                end
+                if s.kind=="prophet" then
+                    cm:add_agent_experience(cm:char_lookup_str(c), math.max(0,30-c:rank()), true)
+                    s.invader=host:name()
+                end
+                s.deployed,s.must_spawn=true,nil
+                local d=state()
+                local raid={leader=id,force=c:military_force():command_queue_index(),target=s.key,enemy=s.owner,host=host:name()}
+                d.raids=d.raids or {}
+                d.raids[host:name()]=raid
+                if s.kind~="plaque" then
+                    d.hunts=d.hunts or {}
+                    d.hunts[s.kind]={force=raid.force,owner=s.owner,host=host:name(),region=s.key}
+                    if s.kind=="burrow" then incident(site,"breach")
+                    elseif s.kind=="field" then incident(site,"rising")
+                    elseif s.kind~="prophet" then incident(site,s.kind=="zoo" and "escape" or "quarry") end
+                else third.sync(s,site) end
+                if s.kind=="prophet" then
+                    -- Only the normal AI phase accepts a scripted settlement
+                    -- attack reliably. Prevent independent retargeting first.
+                    raid.doom=true
+                    cm:cai_disable_movement_for_character(cm:char_lookup_str(c))
+                else order_attack(host,raid) end
+            end,true)
+    end
+
+    fourth.deploy=deploy
+    third.choices={
+        cask=function(s,r,first)
+            if first then
+                local c=cm:get_character_by_cqi(s.visitor)
+                if not benefit(s,r,c) or not close(s) then return false end
+                gift(c,"ulu_toast")
+            else
+                if not transform(s,"rest") then return false end
+                third.sync(s,r)
+            end
+            return true
+        end,
+        arrears=function(s,r,first)
+            if not transform(s,first and "tollhouse" or "bridge") then return false end
+            if not first then
+                lift(s)
+                cm:treasury_mod(s.owner,4000)
+                crossing(s,r,r:owning_faction())
+            end
+            third.sync(s,r)
+            return true
+        end,
+        plaque=function(s,r,first)
+            if first then
+                if not transform(s,"embassy") then return false end
+                third.sync(s,r)
+                priest(s)
+            else
+                s.must_spawn=true
+                deploy(s,r)
+            end
+            return true
+        end
+    }
+    function third.tick(s,r,turn)
+        if not bundles[s.kind] then return end
+        if s.must_spawn then deploy(s,r) return end
+        if s.phase=="arrears" then
+            if not third.contact(r:owning_faction()) then
+                if close(s) then cm:treasury_mod(s.owner,s.count) incident(r,"receipt") end
+                return
+            end
+            local take=math.min(2000-s.count,math.max(0,math.floor(r:gdp()*0.4+0.5)))
+            if take>0 then cm:treasury_mod(s.owner,-take) s.count=s.count+take end
+            if s.count>=2000 then offer(s,r,"arrears") end
+        elseif s.phase=="embassy" then priest(s)
+        elseif s.phase=="loft" then birds(r)
+        elseif s.phase=="zoo" then
+            local chance=risk(r)
+            if chance>0 and cm:model():random_percent(chance) then
+                s.must_spawn=true
+                deploy(s,r)
+                return
+            end
+        elseif s.kind=="kitchen" then food(s,r)
+        elseif s.kind=="gyro" then
+            lookout(s,r)
+            if s.phase=="gyro" then
+                local list=inventory(r)
+                for key,health in pairs(list) do
+                    if health>(s.buildings[key] or 0) then repair(s,r) break end
+                end
+                if s.phase=="gyro" then s.buildings=list end
+            elseif s.reserve then third.deliver(s,r) end
+        elseif s.kind=="brood" then
+            if not r:garrison_residence():is_under_siege() then s.siege=false end
+            if s.hatch and turn>=s.hatch and s.count<3 then
+                s.count=s.count+1
+                if s.count==3 then s.hatch=nil else s.hatch=turn+2 end
+            end
+        end
+        if state().sites[s.key]==s then third.sync(s,r) end
+    end
+
+    local function history(faction,force,units,region,turn)
+        if not faction or faction:subculture()~=third.dwf then return end
+        local d=state()
+        for _,row in ipairs(units) do
+            -- WH3's four-argument string.find failed on the cached keys in
+            -- live combat. Match the unit family on the cached key instead.
+            local key=row.unit_key
+            if key:match("_veh_gyrocopter_") then
+                d.flight=d.flight or {}
+                d.flight[region]=turn
+            elseif key:match("_inf_slayers") or key:match("_inf_giant_slayers")
+                or key:match("_inf_dragonback_slayers") then
+                -- Destroyed armies can be in the process of being removed
+                -- during BattleCompleted. Only inspect the surviving roster.
+                local alive=false
+                if not faction:is_dead() then
+                    each(faction:military_force_list(),function(army)
+                        if army:command_queue_index()==force then
+                            each(army:unit_list(),function(u)
+                                if u:command_queue_index()==row.unit_cqi and u:percentage_proportion_of_full_strength()>0 then alive=true end
+                            end)
+                        end
+                    end)
+                end
+                if not alive then d.slain=d.slain or {} d.slain[region]=turn end
+            end
+        end
+    end
+    finish_hunt=function(kind,hunt,cqi)
+        local hunts=state().hunts
+        if not hunts or hunts[kind]~=hunt or exists(hunt.force) then return end
+        hunts[kind]=nil
+        if kind=="burrow" then fifth.victory(hunt,cqi) return end
+        if kind=="field" or kind=="prophet" then
+            if not fourth.victory(kind,hunt,cqi) then hunts[kind]=hunt end
+            return
+        end
+        if not cqi then return end
+        local c=cm:get_character_by_cqi(cqi)
+        if not c or c:is_null_interface() or c:faction():name()~=hunt.owner then return end
+        if kind=="cairn" then
+            local s,r=current("cairn")
+            if not s or s.owner~=hunt.owner or s.key~=hunt.region then return end
+            if not transform(s,"oath") then
+                hunt.victor=cqi
+                hunts[kind]=hunt
+                return
+            end
+            third.sync(s,r)
+            gift(c,"ulu_hunter")
+            incident(r,"oath")
+        else
+            gift(c,"ulu_tamer")
+            local r=cm:get_region(hunt.region)
+            if not r:is_abandoned() and r:owning_faction():name()==hunt.owner then incident(r,"tamer") end
+        end
+    end
+    function third.battle(pb,r,turn)
+        local d=state()
+        if not pb:attacker_won() and not pb:defender_won() then return end
+        local winners,targets={},{}
+        for _,side in ipairs({"attacker","defender"}) do
+            local victory=(side=="attacker")==pb:attacker_won()
+            for i=1,cm["pending_battle_cache_num_"..side.."s"](cm) do
+                local id,force,name=cm["pending_battle_cache_get_"..side](cm,i)
+                if victory then winners[name]=winners[name] or id
+                elseif force then targets[force]=name end
+                if force and cm["pending_battle_cache_get_"..side.."_units"] then
+                    local units=cm["pending_battle_cache_get_"..side.."_units"](cm,i)
+                    history(cm:get_faction(name),force,units,r:name(),turn)
+                end
+            end
+        end
+        fourth.battle(pb,r,turn,winners,targets)
+        fifth.battle(pb,r,winners,targets)
+        for key,job in pairs(d.hunts or {}) do
+            if targets[job.force]==job.host then
+                local kind,hunt=key,job
+                hunt.victor=winners[hunt.owner]
+                cm:callback(function()
+                    if exists(hunt.force) then hunt.victor=nil
+                    else finish_hunt(kind,hunt,hunt.victor) end
+                end,0.5)
+            end
+        end
+        local s,home=current("cairn")
+        if s and not s.deployed and winners[s.owner] and home:province_name()==r:province_name() then
+            s.must_spawn=true
+            deploy(s,home)
+        end
+        s=current("guardians")
+        if s and s.key==r:name() and not s.awake and pb:defender_won()
+            and cm:pending_battle_cache_faction_is_defender(s.owner) and pb:has_contested_garrison()
+            and r:settlement():is_walled_settlement() then
+            s.awake=true
+            statues(s,r,true)
+            incident(r,"woken")
+        end
+    end
+    function third.listen(listen)
+        listen("ResearchCompleted",true,function(ctx)
+            local s,r=current("plaque")
+            if not s or s.phase~="plaque" or s.owner~=ctx:faction():name() or s.count>=3 then return end
+            local tech=ctx:technology()
+            s.finished=s.finished or {}
+            if s.finished[tech] then return end
+            s.finished[tech]=true
+            s.count=s.count+1
+            third.sync(s,r)
+            if s.count==3 then offer(s,r,"plaque") end
+        end)
+        listen("BuildingCompleted",true,function(ctx)
+            local r=ctx:building():region()
+            local s=state().sites[r:name()]
+            if not s or not active(s) then return end
+            if s.phase=="gyro" then repair(s,r)
+            elseif s.kind=="guardians" then statues(s,r) end
+        end)
+        listen("CharacterBesiegesSettlement",true,function(ctx)
+            local s,r=current("brood")
+            if s and s.key==ctx:region():name() then release(s,r,ctx:character()) end
+        end)
+        listen("CharacterSackedSettlement",true,function(ctx)
+            local s=current("loft")
+            if s and s.key==ctx:garrison_residence():region():name() then close(s) end
+        end)
+        third.hiring(listen)
+    end
+end

@@ -1,0 +1,33 @@
+The Counting House can only turn up in Marienburg. If a Healer’s Camp gets there first, you can pay to have it demolished and still spend the rest of the campaign waiting for the Counting House.
+
+As far as the game’s concerned, Marienburg has already had its Unusual Location.
+
+[b]Unusual Locations Uncapped[/b] gives the settlement another chance once the old location has gone. You can keep the camp for as long as it’s useful. If you get rid of it, Marienburg can draw the Counting House or any other Unusual Location it qualifies for.
+
+[h2]Who’s moved in?[/h2]
+
+There are [b]47 new Unusual Locations[/b] to discover in Immortal Empires. The game checks for new arrivals more often, and the original locations get the extra chances too.
+
+You can own half the Old World and still have nowhere some of them would care to settle. For others, what’s happened in a province lately matters just as much as where it is.
+
+Some will see out the campaign quite happily if you leave them alone. Others will eventually want a word. It’s worth having a look at what they’re offering before you pay to get rid of them.
+
+There’s a painting for each of them in the gallery. I’ll leave you to find out what they’re up to.
+
+[h2]Making room[/h2]
+
+You can still only have one Unusual Location in a settlement at a time. Each type keeps its usual campaign limit. Pulling one down won’t bring it back somewhere else or give you an extra roll that turn.
+
+If you’re quite fond of the Healer’s Camp, bear in mind that the Counting House might never turn up anyway.
+
+[h2]Compatibility[/h2]
+
+This is a standalone mod for [b]Immortal Empires[/b]. It adds buildings to the campaign, so keep a separate save and leave the mod enabled for that campaign. If you’ve been playing with the local preview, use only one copy.
+
+Tested in single-player on Warhammer III 9.0.6. Multiplayer and other mods that change how Unusual Locations appear are untested.
+
+[h2]The Uncapped Collection[/h2]
+
+Unusual Locations Uncapped is part of a series of standalone mods for Warhammer III. It’s been tested alongside [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3841558938]Ambush Uncapped[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3854920447]Corruption Uncapped[/url] and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3855439556]Public Order Uncapped[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3854847281]Browse the Uncapped Collection[/url]

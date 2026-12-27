@@ -1,0 +1,145 @@
+Expanded preview
+PASS  decoded 40 tables and 629 strings, checked vanilla references
+PASS  vanilla still excludes the vacant settlement
+PASS  existing campaign repaired, old story stays completed
+PASS  saving and loading keeps the settlement open
+PASS  normal 8% roll and 15% Counting House roll place it in Marienburg
+PASS  the old type cannot return and its removal incident ran once
+PASS  loading protects the live replacement
+PASS  transfer closes the replacement's events
+PASS  a third type can use the same settlement
+PASS  orphaned STARTED record retired without a reward
+PASS  a surviving Purple Hand hideout is protected
+PASS  a removed hideout reopens independently
+PASS  the pawnbroker keeps its event origin without reserving a site
+PASS  a sale or conquest ends the old story and cleans up the new occupant
+PASS  unknown records and missing regions are left alone
+PASS  live and removed records checked for 70 types
+PASS  AI turns do not run the placement cleanup
+PASS  campaigns without the mechanic are skipped
+PASS  mc_ulu_beacon checks its conditions, survives reload and frees the site
+PASS  mc_ulu_loaf checks its conditions, survives reload and frees the site
+PASS  mc_ulu_exchange checks its conditions, survives reload and frees the site
+PASS  mc_ulu_observatory checks its conditions, survives reload and frees the site
+PASS  mc_ulu_lanterns checks its conditions, survives reload and frees the site
+PASS  mc_ulu_muster checks its conditions, survives reload and frees the site
+PASS  no additional roll before turn five
+PASS  failed normal and bonus rolls leave the settlement alone
+PASS  a bonus attempt uses CA's slot and incident
+PASS  bonus placement blocks both rolls next turn after a reload
+PASS  ordinary placement resumes after the break without a bonus roll
+PASS  a normal placement also keeps the break on reload
+PASS  the extra pass also places vanilla types
+PASS  the placement pause leaves CA's follow-up events running
+PASS  disabled campaign options stay out of the bonus search
+PASS  1 eligible, 12% extra roll
+PASS  20 eligible, 12% extra roll
+PASS  21 eligible, 8% extra roll
+PASS  25 eligible, 8% extra roll
+PASS  30 eligible, 8% extra roll
+PASS  31 eligible, 4% extra roll
+PASS  a failed individual roll still qualifies for a second attempt
+PASS  exhausted pool does not roll for extra attempts
+Reikland, turn 20, free port capital at 0 Control: 28 original + 5 added candidates. Mean turns to first discovery 15.568 -> 9.917.
+Lizardmen, turn 20, free port capital at 0 Control: 16 original + 2 added candidates. Mean turns to first discovery 22.899 -> 13.855.
+Dark Elves, turn 20, free port capital at 0 Control: 12 original + 2 added candidates. Mean turns to first discovery 28.251 -> 16.160.
+Greenskins, turn 20, free port capital at 0 Control: 10 original + 2 added candidates. Mean turns to first discovery 32.703 -> 17.902.
+PASS  owner, map, corruption and recent Ogre battle gates
+PASS  bakery delay 10 and no qualifying cult
+PASS  bakery delay 20 and no qualifying cult
+PASS  free disband
+PASS  empty, one and three wagons with simultaneous resettlement
+PASS  Lantern Road at 49, 50 and two turns of unrest
+PASS  recurrent alignment and one application of the trait
+PASS  pay once beyond T+10, or dismiss on defence
+PASS  shrine waits then tops up both traits
+PASS  scrap chance 2, 5, 5 then stops
+PASS  three unique Coach Heroes, no repeat
+PASS  burnt Coach gives no mobile Heroes
+PASS  investigation priority and one discounted charge
+PASS  failed spread preserves camp, successful spread leaves a single new roll
+PASS  no destination still offers the fight
+PASS  a lost destination cannot consume or damage the source
+PASS  capture cancels a pending Coach reward
+PASS  razing cancels the bakery timer
+PASS  the camp bonus falls off on crossing a province boundary
+PASS  five turns of light and no second lighting choice
+PASS  all allegiances at sea, docked exemption and crossing the sea boundary
+PASS  ten selectors, first turns, one roll per type, races and nine versus ten turns
+PASS  Pits floor rounds to whole models, preserves higher losses and spares garrisons
+PASS  growers double the army effects and train new casters once
+PASS  surplus on discovery, Squigs remove both magic effects
+PASS  one Crowmen roll for distant targets, immortality and sack
+PASS  the Counts use their own Garden and receive one corpse transaction per turn
+PASS  living Garden stays sealed
+PASS  both Raise Dead buttons follow the selected army and restore the original tooltip
+PASS  the fourth sacrifice cleanses even after the garrison is full
+PASS  only trained guns reset the clock and one endowment is permanent
+PASS  dismissed engineers leave upgrades on completed guns
+PASS  endowment rechecks the treasury
+PASS  a final artillery completion on the deadline cancels the warning
+PASS  one training roll per Lord and turn, permanent even after a successful attack
+PASS  movement at turn start, sea protection follows the fleet and ends on losing port
+PASS  one tithe releases the slot and lifts the toll
+PASS  a penniless traveller may wait for the next turn
+PASS  defeating the specific challenger rewards future recruits once
+PASS  Wardancers ignore nine turns and field battles, depart even on a lost defence
+PASS  cask honours the turn, requirements and occupied slot
+PASS  cairn honours the turn, requirements and occupied slot
+PASS  gyro honours the turn, requirements and occupied slot
+PASS  zoo honours the turn, requirements and occupied slot
+PASS  loft honours the turn, requirements and occupied slot
+PASS  kitchen honours the turn, requirements and occupied slot
+PASS  arrears honours the turn, requirements and occupied slot
+PASS  plaque honours the turn, requirements and occupied slot
+PASS  guardians honours the turn, requirements and occupied slot
+PASS  brood honours the turn, requirements and occupied slot
+PASS  The Last Round at turn nine grants once and frees the town
+PASS  two extra Rangers and a replaceable vacancy
+PASS  only Dwarfs can hire the three Slayers
+PASS  one repair or time-limited reserve, new
+PASS  one repair or time-limited reserve, repair
+PASS  one repair or time-limited reserve, guns
+PASS  one repair or time-limited reserve, full
+PASS  menagerie receipts and breakout at 0
+PASS  menagerie receipts and breakout at -1
+PASS  menagerie receipts and breakout at -50
+PASS  menagerie receipts and breakout at -51
+PASS  siege rolls once, the sack leaves a trained Hero
+PASS  food pauses at two, resumes and never removes hired troops
+PASS  Toll payment and decision once, branch 0
+PASS  Toll payment and decision once, branch 1
+PASS  the last Dwarf's death refunds just the deductions
+PASS  three distinct technologies and one Embassy or waiting army
+PASS  three distinct technologies and one Embassy or waiting army
+PASS  the Scorpion returns after wall repairs and can sally
+PASS  0 broods, no repeat damage
+PASS  1 broods, no repeat damage
+PASS  2 broods, no repeat damage
+PASS  3 broods, no repeat damage
+PASS  one Colossal Squig, with smaller herds still available
+PASS  Dwarf reinforcements, Gyrocopter participation and a dead Slayer
+PASS  contact, race exclusions, live neighbours and trade partners
+PASS  the tracked hunt, third party
+PASS  the tracked hunt, target lost
+PASS  the tracked hunt, wounded
+PASS  the tracked hunt, winner
+
+Standalone settlement fix
+PASS  vanilla still excludes the vacant settlement
+PASS  existing campaign repaired, old story stays completed
+PASS  saving and loading keeps the settlement open
+PASS  normal 8% roll and 15% Counting House roll place it in Marienburg
+PASS  the old type cannot return and its removal incident ran once
+PASS  loading protects the live replacement
+PASS  transfer closes the replacement's events
+PASS  a third type can use the same settlement
+PASS  orphaned STARTED record retired without a reward
+PASS  a surviving Purple Hand hideout is protected
+PASS  a removed hideout reopens independently
+PASS  the pawnbroker keeps its event origin without reserving a site
+PASS  a sale or conquest ends the old story and cleans up the new occupant
+PASS  unknown records and missing regions are left alone
+PASS  live and removed records checked for 40 types
+PASS  AI turns do not run the placement cleanup
+PASS  campaigns without the mechanic are skipped

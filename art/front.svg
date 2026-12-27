@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="640" viewBox="0 0 640 640">
+  <title>Unusual Locations Uncapped • Campaign front</title>
+  <defs>
+    <linearGradient id="fade" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#18253a" stop-opacity=".04"/>
+      <stop offset=".41" stop-color="#18253a" stop-opacity=".03"/>
+      <stop offset=".59" stop-color="#101c2e" stop-opacity=".47"/>
+      <stop offset=".71" stop-color="#111d31" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#0b1423" stop-opacity=".99"/>
+    </linearGradient>
+  </defs>
+  <svg id="campaign" width="640" height="640" viewBox="632 0 727 727" overflow="hidden">
+    <image width="1920" height="1080" xlink:href="@CAMPAIGN@"/>
+  </svg>
+  <rect width="640" height="640" fill="url(#fade)"/>
+  <g font-family="Georgia, Liberation Serif" font-weight="700" fill="#f4e8d2">
+    <text transform="translate(37 478) scale(.746 1)" font-size="61" letter-spacing="-1.2">UNUSUAL LOCATIONS</text>
+    <text x="36" y="563" font-size="96">UNCAPPED</text>
+  </g>
+  <g transform="translate(524 412) scale(.132)"><!-- EMBLEM --></g>
+</svg>

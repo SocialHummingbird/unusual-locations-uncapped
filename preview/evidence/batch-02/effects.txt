@@ -1,0 +1,60 @@
+MEASURE_start 1 wh3_main_combi_region_altdorf wh3_main_combi_region_altdorf false
+MEASURE baseline altdorf wh_main_emp_empire province.growth=20 province.control=1 25
+MEASURE pens altdorf wh_main_emp_empire town.skaven=6 province.growth=60 province.control=-9 owner.thing=1 65
+MEASURE empty altdorf wh_main_emp_empire province.growth=20 province.control=1 25
+MEASURE caps altdorf wh_main_emp_empire province.growth=20 province.control=-4 province.wind_chance=20 lord.miscast=20 army.pool=20 25
+MEASURE growers altdorf wh_main_emp_empire province.growth=20 province.control=-9 province.wind_chance=40 lord.miscast=40 army.pool=40 25
+MEASURE squigs altdorf wh_main_emp_empire province.growth=-10 province.control=-4 4294967296
+MEASURE removed altdorf wh_main_emp_empire province.growth=20 province.control=1 25
+MEASURE roost altdorf wh_main_emp_empire town.skaven=2 town.vampiric=2 town.tzeentch=2 town.chaos=2 town.khorne=2 town.nurgle=2 town.slaanesh=2 province.growth=20 province.control=1 owner.cathay=5 25
+MEASURE_owner wh3_main_combi_region_eilhart wh_main_emp_empire_separatists
+MEASURE_owner wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists
+MEASURE_owner wh3_main_combi_region_grunburg wh_main_emp_empire_separatists
+MEASURE_owner wh3_main_combi_region_altdorf wh_main_emp_empire
+MEASURE living altdorf wh_main_emp_empire town.morr=-10 province.growth=20 province.control=1 25
+MEASURE crypt altdorf wh_main_emp_empire town.vampiric=4 province.growth=20 province.control=1 province.spread=1 owner.empire=-10 owner.kislev=-10 owner.bretonnia=-10 25
+MEASURE troupe altdorf wh_main_emp_empire province.growth=20 province.control=1 army.defence=40 25
+MEASURE departed altdorf wh_main_emp_empire province.growth=20 province.control=1 25
+MEASURE_ambush_begin wh3_main_combi_region_eilhart true wh3_main_combi_region_altdorf true
+MEASURE_ambush_end false false true true
+MEASURE challenge altdorf wh_main_emp_empire province.growth=20 province.control=1 army.movement=-50 25
+MEASURE keep altdorf wh_main_emp_empire town.vampiric=10 province.growth=20 province.control=1 army.movement=-50 25
+MEASURE_wiz true 45
+MEASURE magic altdorf wh_main_emp_empire province.growth=20 province.control=-9 province.wind_chance=40 lord.miscast=40 army.pool=50 25
+MEASURE_wiz_after true 5
+MEASURE magicAfter altdorf wh_main_emp_empire province.growth=20 province.control=1 army.pool=10 25
+MEASURE temple altdorf wh_main_emp_empire province.growth=20 province.control=1 army.pool=10 army.movement=30 25
+MEASURE_raze true true false
+MEASURE_started wh_main_emp_empire wh3_main_combi_region_altdorf 1
+CROW_TEST before enemyHero 1061 wh3_main_combi_region_altdorf 0 enemyLord 0 outside 0 friendly 0 Roost false
+CROW_TEST with enemyHero 1061 wh3_main_combi_region_altdorf -40 enemyLord -40 outside 0 friendly 0 Roost true
+MEASURE roostFixed altdorf wh_main_emp_empire town.skaven=2 town.vampiric=2 town.tzeentch=2 town.chaos=2 town.khorne=2 town.nurgle=2 town.slaanesh=2 province.growth=20 province.control=1 owner.cathay=5 lord.roost=-40 army.defence=15 25
+CROW_TEST repeat enemyHero 1061 wh3_main_combi_region_altdorf -40 enemyLord -40 outside 0 friendly 0 Roost true
+MEASURE_where wh3_main_combi_region_altdorf wh3_main_combi_region_eilhart
+CROW_TEST moved enemyHero 1061 wh3_main_combi_region_eilhart 0 enemyLord -40 outside 0 friendly 0 Roost true
+CROW_TEST returned enemyHero 1061 wh3_main_combi_region_altdorf -40 enemyLord -40 outside 0 friendly 0 Roost true
+CROW_TEST sacked enemyHero 1061 wh3_main_combi_region_altdorf 0 enemyLord 0 outside 0 friendly 0 Roost false
+MEASURE again altdorf wh_main_emp_empire province.growth=20 province.control=1 25
+CROW_VISION hidden wh3_main_cth_the_western_provinces false false
+CROW_VISION hidden wh3_main_cth_the_northern_provinces false false
+CROW_VISION hidden wh3_main_ksl_the_ice_court false false
+CROW_VISION hidden wh3_main_ksl_the_great_orthodoxy false false
+CROW_VISION revealed wh3_main_cth_the_western_provinces false false
+CROW_VISION revealed wh3_main_cth_the_northern_provinces false false
+CROW_VISION revealed wh3_main_ksl_the_ice_court false false
+CROW_VISION revealed wh3_main_ksl_the_great_orthodoxy false false
+MEASURE_visibility wh_main_emp_empire 46 18 false
+MEASURE_visibility wh_main_emp_empire 46 21 true
+MEASURE beforeCrypt ka_sabar wh_main_vmp_vampire_counts town.morr=3 province.growth=64.25 army.pool=15 69
+MEASURE actualCrypt ka_sabar wh_main_vmp_vampire_counts town.vampiric=4 town.morr=3 province.growth=64.25 province.spread=1 owner.empire=-10 owner.kislev=-10 owner.bretonnia=-10 army.pool=15 69
+MEASURE_enemy_action true
+MEASURE_store empty 0 0 false
+MEASURE_store visitor 100 0 false
+MEASURE workshop altdorf wh_main_emp_empire province.growth=20 province.control=1 province.art_rank=4 25
+MEASURE_transfer_pre wh_main_emp_empire_separatists
+MEASURE_transfer_active wh_main_emp_empire dancers
+MEASURE_transfer_after wh_main_emp_empire_separatists true
+MEASURE_stores inTown 0 0 true
+MEASURE_stores inside 100 100 true
+MEASURE inside altdorf wh_main_emp_empire province.growth=20 province.control=1 province.art_rank=4 army.ammo=100 25
+MEASURE_stores dismissal 0 0 true

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+  <title>Unusual Locations Uncapped</title>
+  <rect width="640" height="640" fill="#18253a"/>
+  <g fill="#d1af66">
+    <path d="M132 354a167 167 0 0 1 211-161l-65 103a37 37 0 0 0 12 58H132Zm212 0 93-90a167 167 0 0 1 29 90Z"/>
+    <path d="M115 374h368v28l-26 14H141l-26-14zM155 435h288v89H155zM130 541h338v25H130z"/>
+    <path fill="#18253a" d="M201 524v-40q0-14 18-26 18 12 18 26v40zm80 0v-40q0-14 18-26 18 12 18 26v40zm80 0v-40q0-14 18-26 18 12 18 26v40z"/>
+    <g transform="translate(304 321) rotate(-42)">
+      <path stroke="#18253a" stroke-width="13" paint-order="stroke" d="M6-22h67v44H6a22 22 0 0 1 0-44ZM87-34h109v68H87zM211-46h47v92h-47z"/>
+    </g>
+    <path d="m197 63 15 39 39 15-39 15-15 39-15-39-39-15 39-15zM389 59l9 25 25 9-25 9-9 25-9-25-25-9 25-9zM513 269l11 27 27 11-27 11-11 27-11-27-27-11 27-11z"/>
+  </g>
+</svg>

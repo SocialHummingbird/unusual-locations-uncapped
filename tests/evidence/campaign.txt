@@ -1,0 +1,29 @@
+Mod: uncapped_unusual_locations.pack
+Mod: zz_ulu_test.pack
+ready main_warhammer wh_main_emp_empire records=table
+seeded t=1 owner=wh_main_emp_marienburg live=false record=mc_dwarf_miners mc_dwarf_miners=-1/wh3_main_combi_region_marienburg mc_cult_of_shallya=0/ mc_cult_of_haendryk=0/
+post t=1 owner=wh_main_emp_marienburg live=false record=nil mc_dwarf_miners=-1/ mc_cult_of_shallya=0/ mc_cult_of_haendryk=0/
+ordered uncapped_unusual_locations_placement
+ordered MinorCults_FactionBeginTurnPhaseNormal
+normal t=1 owner=wh_main_emp_marienburg live=false record=nil mc_dwarf_miners=-1/ mc_cult_of_shallya=0/ mc_cult_of_haendryk=0/
+after claim t=1 owner=wh_main_emp_empire live=false record=nil mc_dwarf_miners=-1/ mc_cult_of_shallya=0/ mc_cult_of_haendryk=0/
+after create t=1 owner=wh_main_emp_empire live=true record=mc_cult_of_shallya mc_dwarf_miners=-1/ mc_cult_of_shallya=1/wh3_main_combi_region_marienburg mc_cult_of_haendryk=0/
+Counting House eligible=nil
+removal t=1 owner=wh_main_emp_empire live=false record=mc_cult_of_shallya mc_dwarf_miners=-1/ mc_cult_of_shallya=-1/wh3_main_combi_region_marienburg mc_cult_of_haendryk=0/
+normal t=2 owner=wh_main_emp_empire live=false record=nil mc_dwarf_miners=-1/ mc_cult_of_shallya=-1/ mc_cult_of_haendryk=0/
+Counting House eligible=wh3_main_combi_region_marienburg
+after second t=2 owner=wh_main_emp_empire live=true record=mc_cult_of_haendryk mc_dwarf_miners=-1/ mc_cult_of_shallya=-1/ mc_cult_of_haendryk=1/wh3_main_combi_region_marienburg
+removal t=2 owner=wh_main_emp_middenland live=false record=mc_cult_of_haendryk mc_dwarf_miners=-1/ mc_cult_of_shallya=-1/ mc_cult_of_haendryk=-1/wh3_main_combi_region_marienburg
+after transfer t=2 owner=wh_main_emp_middenland live=false record=mc_cult_of_haendryk mc_dwarf_miners=-1/ mc_cult_of_shallya=-1/ mc_cult_of_haendryk=-1/wh3_main_combi_region_marienburg
+ready main_warhammer wh_main_emp_empire records=table
+post t=1 owner=wh_main_emp_empire live=false record=nil mc_dwarf_miners=-1/ mc_cult_of_shallya=-1/ mc_cult_of_haendryk=0/
+ordered uncapped_unusual_locations_placement
+ordered MinorCults_FactionBeginTurnPhaseNormal
+Counting House eligible=wh3_main_combi_region_marienburg
+Counting House eligible=wh3_main_combi_region_marienburg
+after second t=1 owner=wh_main_emp_empire live=true record=mc_cult_of_haendryk mc_dwarf_miners=-1/ mc_cult_of_shallya=-1/ mc_cult_of_haendryk=1/wh3_main_combi_region_marienburg
+ready main_warhammer wh_main_emp_empire records=table
+post t=1 owner=wh_main_emp_empire live=true record=mc_cult_of_haendryk mc_dwarf_miners=-1/ mc_cult_of_shallya=-1/ mc_cult_of_haendryk=1/wh3_main_combi_region_marienburg
+ordered uncapped_unusual_locations_placement
+ordered MinorCults_FactionBeginTurnPhaseNormal
+Counting House eligible=nil

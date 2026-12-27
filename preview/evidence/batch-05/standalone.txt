@@ -1,0 +1,17 @@
+PASS  vanilla still excludes the vacant settlement
+PASS  existing campaign repaired, old story stays completed
+PASS  saving and loading keeps the settlement open
+PASS  normal 8% roll and 15% Counting House roll place it in Marienburg
+PASS  the old type cannot return and its removal incident ran once
+PASS  loading protects the live replacement
+PASS  transfer closes the replacement's events
+PASS  a third type can use the same settlement
+PASS  orphaned STARTED record retired without a reward
+PASS  a surviving Purple Hand hideout is protected
+PASS  a removed hideout reopens independently
+PASS  the pawnbroker keeps its event origin without reserving a site
+PASS  a sale or conquest ends the old story and cleans up the new occupant
+PASS  unknown records and missing regions are left alone
+PASS  live and removed records checked for 40 types
+PASS  AI turns do not run the placement cleanup
+PASS  campaigns without the mechanic are skipped

@@ -1,0 +1,51 @@
+# Unusual Locations Uncapped
+
+<img align="right" src="workshop/r2/front.png" alt="Unusual Locations Uncapped above the harbour of Lothern" width="265">
+
+The Counting House can only turn up in Marienburg. If a Healer’s Camp gets there first, you can pay to have it demolished and still spend the rest of the campaign waiting for the Counting House. The game remembers that Marienburg has already had its Unusual Location.
+
+**Unusual Locations Uncapped** gives the settlement another chance once the old location has gone. You can keep the camp for as long as it’s useful. If you get rid of it, Marienburg can draw the Counting House or any other Unusual Location it qualifies for.
+
+You can still only have one at a time. Each type keeps its usual campaign limit, and demolishing one neither guarantees a replacement nor gives you another roll. The first opportunity is the next normal placement check.
+
+<br clear="right">
+
+## Immortal Empires
+
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [Download r2](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2) · [Offline gallery](<dist-preview/Unusual Locations Uncapped Workshop preview.zip>) · [Changelog](CHANGELOG.md) · [Release record](workshop/uncapped_unusual_locations.json)
+
+There are **47 new Unusual Locations** to discover in Immortal Empires. Both the original locations and the new arrivals get more chances to turn up. There’s a painting of each newcomer in the gallery. The [campaign guide](preview/README.md) gives away their effects and the choices you’ll face.
+
+Keep a separate save and leave the mod enabled for that campaign. Your existing locations, choices and progress carry over from r1. If a new location needs a particular event to happen, the mod can only count what it’s recorded.
+
+Subscribe on Steam or copy the pack and its matching PNG from the GitHub release into the game’s `data` folder and enable the mod in the launcher. Use one copy at a time.
+
+Tested in single-player on the Windows build of Warhammer III 9.0.6 under Proton, on its own and alongside Ambush Uncapped, Corruption Uncapped and Public Order Uncapped. Multiplayer and combinations with other mods that change Unusual Locations are untested.
+
+## Settlement fix on its own
+
+The [original pack](dist/uncapped_unusual_locations.pack) only changes settlement reuse. Existing saves get the same check when you load them, including settlements where you demolished a location before installing the mod. The changes to the settlement records persist in subsequent saves. Both versions use the same filename. Pick one per campaign.
+
+## How the settlement fix works
+
+The [campaign script](src/script/campaign/mod/uncapped_unusual_locations.lua) checks the settlement records after loading and just before vanilla tries to place a location on each human turn. It registers before CA’s first-tick listeners so the check runs ahead of `MinorCults_FactionBeginTurnPhaseNormal`. Vanilla handles demolition rewards, effects and dilemmas while the original references are still present.
+
+- A live foreign slot manager belonging to `wh3_main_rogue_minor_cults` keeps the settlement occupied. Other foreign buildings do not count.
+- Once that manager has gone, the script releases the settlement in `MINOR_CULT_REGIONS` and clears the completed location’s `saved_data.region_key`. Otherwise the next ownership change could find the previous occupant. The old type remains spent.
+- Purple Hand hideouts have their own settlement entries. Removing one leaves the others alone. The Peg Street Pawnbroker can have an outstanding event after leaving. Its original region stays available to the event until it finishes or ownership changes.
+- In the settlement-only build, the game still controls timing, odds, race and province restrictions, campaign settings and AI eligibility. That build makes no random rolls and replaces no game files.
+
+## Building and checking the settlement fix
+
+The [expanded build and test instructions](preview/README.md#building-and-testing) produce the 47-location Workshop pack. The [archived twenty-location pack](dist-preview/r1/uncapped_unusual_locations.pack) matches the first Workshop release.
+
+Run these commands from this directory with Python 3.14 and Lua 5.1.
+
+```sh
+python -B build.py
+python -B tests/check.py
+```
+
+The test runner reads `data_script.pack` from the default Linux Steam library. Pass the path to that pack as the first argument to `tests/check.py` for another installation. The tests run the packaged mod alongside CA’s location scripts with simulated campaign interfaces. Only the mod’s own Lua file goes into the pack.
+
+See the [campaign check](tests/README.md) for the Marienburg screenshots, test conditions and results.

@@ -1,0 +1,201 @@
+"""Check the expanded pack against installed WH3 data and campaign scripts."""
+
+from io import BytesIO
+from pathlib import Path
+import re
+import sys
+
+from build_preview import OUTPUT, ROOT, SCHEMA, SCRIPT, build, rows
+from locations import LOCATIONS, OUTCOMES, ABOMINATION
+
+sys.path.insert(0, str(ROOT / "tests"))
+from check import run_campaign, scripts
+
+
+from records import REFERENCE, read_table, read, string
+
+
+def read_text(blob):
+    data = BytesIO(blob)
+    assert data.read(6) == b"\xff\xfeLOC\0" and read(data, "I") == 1
+    result = {}
+    for _ in range(read(data, "I")):
+        key, text = string(data, True), string(data, True)
+        assert key not in result and text and not read(data, "?")
+        result[key] = text
+    assert data.read() == b""
+    return result
+
+
+def check(folder):
+    assert OUTPUT.read_bytes() == build(folder), "Rebuild with python -B preview/build_preview.py first"
+    files = dict(scripts(OUTPUT, 3, re.compile(".*")))
+    mod = files.pop(SCRIPT)
+    tables, texts, _ = rows(folder)
+    assert set(tables) == set(SCHEMA)
+    assert read_text(files.pop("text/db/uncapped_unusual_locations.loc")) == texts
+    pattern = re.compile(r"db/(" + "|".join([*SCHEMA, *REFERENCE]) + r")_tables/data__")
+    vanilla = {pattern.fullmatch(path)[1]: blob for path, blob in scripts(folder / "db.pack", 1, pattern)}
+    for name, entries in tables.items():
+        path = "db/" + name + "_tables/uncapped_unusual_locations"
+        assert read_table(files.pop(path), name) == entries
+        original = read_table(vanilla[name], name)
+        column = {"mercenary_pool_to_groups_junctions": 2, "campaign_mercenary_unit_character_level_restrictions": 1, "mercenary_unit_groups": 1, "land_units": 7, "main_units": 14, "unit_variants": 1, "projectile_bombardments": 1,
+                  "effect_bonus_value_faction_junctions": 1, "effect_bonus_value_military_force_ability_junctions": 1, "dilemmas": 1, "incidents": 1, "cdir_events_dilemma_choice_details": 1,
+                  "cdir_events_dilemma_option_junctions": 1, "cdir_events_dilemma_payloads": 2,
+                  "unit_purchasable_effects_categories": 1, "unit_purchasable_effects": 2,
+                  "unit_purchasable_effect_sets": 1, "effect_bonus_value_ids_unit_sets": 1,
+                  "effect_bonus_value_attrition_record_junctions": 2, "effect_bonus_value_unit_record_junctions": 1, "unit_set_to_unit_junctions": 5}.get(name, 0)
+        if name == "unit_set_to_unit_junctions":
+            assert not set(original).intersection(entries)
+        else:
+            assert not {r[column] for r in original}.intersection(r[column] for r in entries), name
+        assert len(set(entries)) == len(entries), name
+        if name == "building_effects_junction":
+            assert {r[-1] for r in entries} <= {r[-1] for r in original}
+        if name == "settlement_type_to_building_chains_junctions":
+            assert {r[1] for r in entries} == {r[1] for r in original if r[0] == "wh3_main_minor_cult_shallya"}
+        if name in ("slot_sets", "slot_set_items", "building_levels", "building_chains"):
+            assert len(set(r[0] for r in entries)) == len(LOCATIONS + OUTCOMES) == len(entries)
+    assert [s.id for s in LOCATIONS] == list(range(63732001, 63732048))
+    assert [s.key for s in LOCATIONS[:6]] == ["beacon", "loaf", "exchange", "observatory", "lanterns", "muster"]
+    for name, index in [("effects", 1), ("campaign_effect_scopes", 2)]:
+        available = {r[0] for r in read_table(vanilla[name], name) + tables.get(name, [])}
+        assert {r[index] for r in tables["building_effects_junction"]} <= available
+        if name == "effects":
+            names = set(re.findall(r'"(wh[a-z0-9_]+effect[a-z0-9_]+)"', mod.decode()))
+            symptoms = read_table(vanilla["plague_effects"], "plague_effects")
+            penalties = {k for r in symptoms for k in (r[2], r[4]) if k}
+            bonuses = {k for r in symptoms for k in (r[1], r[3]) if k}
+            bundles = {r[0] for r in read_table(vanilla["effect_bundles"], "effect_bundles")}
+            refs = read_table(vanilla["faction_set_effect_bundles"], "faction_set_effect_bundles")
+            bad = {b for b, _, k in refs if k in penalties} - {b for b, _, k in refs if k in bonuses}
+            assert bad <= bundles
+            assert {k for k in bad if ('["'+k+'"]=true').encode() in mod} == bad
+            names -= bad
+            assert names <= available, names - available
+        else:
+            assert {"region_to_region_own", "region_to_province_own", "region_to_force_own",
+                    "force_to_force_own", "force_to_general_own", "region_to_character_enemy_text"} <= available
+    unit_prices = {r[14]: r[13] for r in read_table(vanilla["main_units"], "main_units")}
+    from fourth_records import WYVERN, PRIZES
+    units = set(unit_prices) | {WYVERN}
+    assert {r[14] for r in tables["main_units"]} == {WYVERN}
+    assert all(r[5] == WYVERN and r[44] for r in tables["main_units"])
+    assert {r[7] for r in tables["land_units"]} == {WYVERN}
+    assert {r[2] for r in tables["unit_variants"]} == {WYVERN}
+    assert all(k in units and k in mod.decode() for k, _ in PRIZES.values())
+    assert not any(key in mod for key in (b"ulu5", b"fifth.probe", b"ulu4", b"fourth.probe", b"loadstring", b"set_skip_faction_turn"))
+    assert tables["main_units"][0][1] == 1
+    assert tables["main_units"][0][13:16] == (1300, WYVERN, 325)
+    assert tables["mercenary_unit_groups"][0][1:4] == (WYVERN, 1, WYVERN)
+    assert tables["mercenary_pool_to_groups_junctions"][0][0:2] == (WYVERN, 0)
+    assert tables["mercenary_pool_to_groups_junctions"][0][4] == "wh3_main_rogue_minor_cults"
+    assert any(row[4:] == (WYVERN, "wh2_main_ror_units_all") for row in tables["unit_set_to_unit_junctions"])
+    assert len([s for s in LOCATIONS if 63732031 <= s.id <= 63732040]) == 10
+    from events import DILEMMAS
+    choices = {k: len(DILEMMAS[k])-3 for k in ("doom", "hatch", "horses", "artillery", "patron", "pages")}
+    assert choices["patron"] == 4 and sum(choices.values()) == 14
+    assert {s.key: s.cost//4 for s in OUTCOMES + LOCATIONS if s.key.startswith("bell")} == {
+        "bell" + (str(n) if n else ""): 1300 + 50*n for n in range(221)}
+    assert len(set(s.id for s in LOCATIONS + OUTCOMES)) == len(LOCATIONS + OUTCOMES)
+    assert sum(row[1] == "ulu_goblin" for row in tables["unit_purchasable_effect_sets"]) > 20
+    assert ("wh2_dlc09_tmb_mon_carrion_0", "ulu_eyrie", False) in tables["unit_purchasable_effect_sets"]
+    assert all("ulu_goblin" != upgrade for unit,upgrade,_ in tables["unit_purchasable_effect_sets"]
+               if unit == "wh_main_emp_inf_swordsmen")
+    factions = {r[0] for r in read_table(vanilla["factions"],"factions")}
+    dip = tables["effect_bonus_value_faction_junctions"]
+    assert {r[2] for r in dip} <= factions
+    friends = {r[2] for r in dip if r[1] == "ulu_untainted_friends"}
+    assert {"wh_main_emp_empire", "wh_main_grn_greenskins", "wh2_dlc09_tmb_khemri"} <= friends
+    assert not {"wh2_main_def_cult_of_pleasure", "wh_main_vmp_vampire_counts"} & friends
+    assert {x.cost // 4 for x in OUTCOMES if x.key.startswith("bell")} == set(range(1350,12301,50))
+    assert all(s.id not in {t.id for t in LOCATIONS} for s in OUTCOMES)
+    for unit, price in re.findall(r'key="(wh[^"]+)",name="[^"]+",rank=5,cost=(\d+)', mod.decode()):
+        assert int(price) == unit_prices[unit], unit
+    roster = set(re.findall(r'key="(wh[^"]+)",name="', mod.decode()))
+    roster.update(re.findall(r'\{"(wh[^"]+)",[1-9]\}', mod.decode().split("local raids={")[-1].split("local function deploy")[0]))
+    assert len(roster) >= 15 and roster <= units, roster-units
+    assert {"region_to_force_own_regionwide_if_garrison", "region_to_force_own_provincewide",
+            "region_to_faction_own"} <= available
+    sealed = {r[4] for r in tables["unit_set_to_unit_junctions"] if r[5] == "ulu_raise_dead"}
+    assert {"wh_main_vmp_inf_zombie", "wh2_dlc11_cst_mon_fell_bats", "wh_main_vmp_veh_black_coach"} <= sealed <= units
+    assert not any("_ror" in unit for unit in sealed)
+    assert ("mercenary_cost_mod", "ulu_sealed", "ulu_raise_dead") in tables["effect_bonus_value_ids_unit_sets"]
+    from air_support import TRAITS, STRIKES
+    payloads = {r[20] for r in read_table(vanilla["unit_special_abilities"], "unit_special_abilities")}
+    assert {r[20] for r in tables["unit_special_abilities"]} <= payloads | {x[1] for x in tables["projectile_bombardments"]}
+    assert {r[0] for r in tables["army_special_abilities"]} == {"ulu_strike_"+s[0] for s in STRIKES if s[0] != "bird"}
+    assert {r[0] for r in tables["unit_abilities"]} == {"ulu_strike_"+s[0] for s in STRIKES}
+    assert {t[0] for t in tables["trait_info"]} == set(TRAITS) | {"ulu_mad_cap_taste"}
+    assert {r[0]: r[3] for r in tables["unit_special_abilities"]} == {"ulu_strike_"+s[0]: s[4] for s in STRIKES}
+    assert {r[0] for r in tables["trait_info"]} == {r[0] for r in tables["character_traits"]}
+    assert {r[2] for r in tables["character_trait_levels"]} == {r[0] for r in tables["trait_info"]}
+    grants = {r[2] for r in tables["unit_purchasable_effects"]}
+    assert grants == {"ulu_lance", "ulu_champion", "ulu_venom", "ulu_path", "ulu_drill", "ulu_rifling", "ulu_eyrie", "ulu_tusk", "ulu_goblin"}
+    links = {(unit, key) for unit, key, _ in tables["unit_purchasable_effect_sets"]}
+    assert all(unit in units and key in grants for unit, key in links)
+    assert all((unit, "ulu_drill") in links for unit, _ in links)
+    assert {u for u,k in links if k=="ulu_rifling"} == {u for u,k in links if k=="ulu_goblin"}
+    assert (WYVERN,"ulu_eyrie") in links
+    assert ("wh_main_emp_art_mortar", "ulu_rifling") in links
+    assert ("wh_main_emp_inf_swordsmen", "ulu_rifling") not in links
+    from locations import COMMUNITIES
+    assert len(COMMUNITIES) == 9 and len(PRIZES) == 16
+    assert len([name for name in DILEMMAS if name.startswith("refugees_")]) == 9
+    assert all(len(DILEMMAS[e]) == 5 for e in ("ladle", "names", "voice"))
+    assert ("wh_main_emp_inf_swordsmen", "ulu_champion") in links
+    assert ("wh_main_emp_inf_handgunners", "ulu_venom") in links
+    assert ("wh_main_emp_inf_handgunners", "ulu_champion") not in links
+    assert ("wh_main_brt_cav_grail_knights", "ulu_lance") in links
+    chaos = {r[2] for r in dip if r[1] == "ulu_ruinous_friends"}
+    assert b'["wh3_dlc25_nur_random_plague_1_force_negative"]=true' in mod
+    assert b'["wh3_dlc25_nur_random_plague_1_force_positive"]=true' not in mod
+    assert tables["campaign_effect_scopes"] == [("ulu_dragnet", "provincewide", "enemy", "region", "character", "any")]
+    assert b'"ulu_dragnet",-30' in mod
+    assert {"wh_main_chs_chaos", "wh3_main_nur_poxmakers_of_nurgle"} <= chaos
+    assert not {"wh2_main_skv_clan_mors", "wh3_dlc23_chd_zhatan", "wh_main_emp_empire"} & chaos
+    assert (ABOMINATION, "ulu_drill") in links
+    assert {"force_to_character_own", "character_to_force_own_alt_text", "character_to_character_own"} <= available
+    for _, _, unit, level in tables["armed_citizenry_units_to_unit_groups_junctions"]:
+        assert unit in units, unit
+    assert {"wh_main_chs_inf_chaos_marauders_0", "wh_dlc03_bst_inf_ungor_herd_1",
+            "wh2_dlc17_bst_mon_jabberslythe_0"} <= units
+    subtypes = {r[0] for r in read_table(vanilla["agent_subtypes"], "agent_subtypes")}
+    assert {"wh_main_vmp_vampire_death", "wh_main_vmp_wight_king", "wh_main_vmp_banshee",
+            "wh2_twa04_bst_great_bray_shaman_wild", "wh2_dlc11_vmp_bloodline_blood_dragon"} <= subtypes
+    assert {"wh_dlc03_bst_beastlord","wh2_dlc14_def_high_beastmaster","wh2_main_lzd_saurus_old_blood",
+            "wh2_main_lzd_skink_priest_heavens"} <= subtypes
+    assert {"wh_main_emp_witch_hunter", "wh_dlc07_brt_fay_enchantress", "wh_dlc07_brt_green_knight",
+            "wh2_dlc14_brt_repanse", "wh_main_brt_louen_leoncouer", "wh2_dlc14_skv_master_assassin"} <= subtypes
+    for trait in ("ulu_shattered", "ulu_answered", "ulu_tunnel", "ulu_inquisitor"):
+        assert any(row[0] == trait for row in tables["trait_level_effects"])
+    levels = read_table(vanilla["character_trait_levels"], "character_trait_levels")
+    for trait, rank, points in [("wh2_main_trait_sea_legs", 1, 8), ("wh2_main_trait_wins_at_sea", 3, 9),
+                                ("wh3_main_trait_corrupted_tzeentch", 1, 20)]:
+        assert max((r[1], r[3]) for r in levels if r[2] == trait) == (rank, points)
+    assert ("wh2_main_trait_wins_at_sea_3", 3, "wh2_main_trait_wins_at_sea", 9) in levels
+    for site in LOCATIONS + OUTCOMES:
+        level = "ulu_" + site.key + "_1"
+        assert [r[2] for r in tables["armed_citizenry_units_to_unit_groups_junctions"] if r[3] == level] == list(site.units)
+    for site in LOCATIONS:
+        for path in ("buildings/icons", "eventpics/all"):
+            name = "ui/" + path + "/" + site.icon + ".png"
+            blob = files.pop(name)
+            assert blob == (ROOT / site.art_folder / name).read_bytes() and blob.startswith(b"\x89PNG")
+        assert any(row[1:3] == ("ulu_intro_" + site.key, "all/" + site.icon) for row in tables["incidents"])
+    for key, value in texts.items():
+        if "ulu_loaf" in key or "ulu_intro_loaf" in key:
+            assert not any(spoiler in value.lower() for spoiler in ("cult", "10–20", "takeover"))
+    for row in tables["dilemmas"]:
+        assert {r[0] for r in tables["cdir_events_dilemma_choice_details"] if r[1] == row[1]} == ({"FIRST", "SECOND", "THIRD", "FOURTH"} if row[1]=="ulu_patron" else {"FIRST","SECOND"})
+    assert not re.search(rb":find\([^)]*,\s*1,\s*true\)", mod)
+    assert not any(bad in mod for bad in [b"loadstring", b"probe.log", b"debug.getupvalue", b"ULU_TEST"])
+    assert not files, list(files)
+    print(f"PASS  decoded {len(tables)} tables and {len(texts)} strings, checked vanilla references", flush=True)
+    run_campaign(folder / "data_script.pack", mod, "expanded")
+
+
+if __name__ == "__main__":
+    default = Path.home() / ".local/share/Steam/steamapps/common/Total War WARHAMMER III/data"
+    check(Path(sys.argv[1]) if len(sys.argv)>1 else default)

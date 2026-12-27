@@ -1,0 +1,13 @@
+b9b155332016d1795da89022a183c3c76d249e98373ab2c8518431f2e66f32a6  dist-preview/uncapped_unusual_locations.pack
+game_startup_mode campaign "wh3_main_combi" "wh3_dlc29_nag_host_of_nagash";
+mod "uncapped_unusual_locations.pack";
+Loading mod file [script\campaign\mod\uncapped_unusual_locations.lua]
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+uncapped_unusual_locations() not found, continuing
+c0c3d876b866f9340250d18b484156f0617af6bd418324a105942d51a1754553  Host of NagashPreview47.13403546095.save
+c0c3d876b866f9340250d18b484156f0617af6bd418324a105942d51a1754553  Preview47.save
+game_startup_mode campaign_load "Preview47.save";
+mod "uncapped_unusual_locations.pack";
+Loading mod file [script\campaign\mod\uncapped_unusual_locations.lua]
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+uncapped_unusual_locations() not found, continuing

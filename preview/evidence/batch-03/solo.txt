@@ -1,0 +1,7 @@
+game_startup_mode campaign_load "breakout.save";
+mod "uncapped_unusual_locations.pack";
+
+Loading mod file [script\campaign\mod\uncapped_unusual_locations.lua]
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+
+2f625b09a38cf206da834ee838dd166220a387f79459bf104758aeee8e5e9e58  uncapped_unusual_locations.pack

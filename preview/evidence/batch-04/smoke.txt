@@ -1,0 +1,6 @@
+Pack loaded in isolated Warhammer III 9.0.6, Immortal Empires
+d3137fac67f996681c72e0f11f921a5ab32f92f18a4a668c5df42508edf18fb4  dist-preview/uncapped_unusual_locations.pack
+mod "uncapped_unusual_locations.pack";
+Loading mod file [script\campaign\mod\uncapped_unusual_locations.lua]
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+uncapped_unusual_locations() not found, continuing

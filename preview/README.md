@@ -1,0 +1,158 @@
+# Unusual Locations Uncapped · Campaign guide
+
+The False Beacon can bring a good deal of money into Marienburg. It can also make the place rather difficult to govern. If you can spare the Control, keep it. If you’d sooner take your chances on the Counting House, you can have the beacon pulled down and another Unusual Location can turn up there later.
+
+[Expanded pack](../dist-preview/uncapped_unusual_locations.pack) · [Original settlement fix](../README.md)
+
+These are alternative builds of the same mod. The expanded pack includes the settlement fix. It adds buildings to the campaign database, so try it on a separate save and keep it enabled for that campaign. Both packs use the same filename. Choose one and copy it into the game’s `data` directory, then enable it in the mod manager.
+
+## Locations 1–10
+
+You’ll get a painting and an explanation when a location appears. Look at the regional effects to see how many wagons or flasks you’ve filled, or the Gnoblars’ current chance of finishing their Scraplauncher.
+
+| Location | Where and when | What you can do |
+| --- | --- | --- |
+| The False Beacon | Port, turn 5 | Earn 40% more from ports for −5 Control. Every army afloat in the port’s sea region takes 8% attrition each turn, including your own. |
+| The Last Loaf | Below 0 Control, turn 5 | Pay 10% of building income for +10 Control, or +20 below −50. At +25 you can close the bakehouse or accept the guild’s offer. |
+| The Carrion Exchange | A ruin in the province, turn 5 | Gain +40 growth, −4 Control and +50% post-battle loot in the province. At three victories or the last resettlement, take 1,500 gold per wagon or +1 recruit rank and −15% recruitment cost per wagon for five turns. |
+| The Lantern Road | At least 20 Control, turn 8 | Pay 15% of building income for +30% movement on starting here and +50 ambush defence at 50 Control. On enemy arrival, douse the lamps for two turns of +50 ambush success instead, or keep them lit for −30 enemy ambush success and −5 enemy Stealth across the province for five turns. Two consecutive starts below 0 Control close the road. |
+| The Crooked Observatory | Provincial capital, turn 10 | Gain +25% research and +6 Tzeentch corruption. At 50 corruption, armies starting here gain +30 Winds capacity for five turns. Each turn carries a 3% risk of +100 corruption for one turn and the corruption trait for susceptible local Lords. |
+| The Second Muster | Minor settlement, turn 12 | Get three Grave Guard, +2 global recruitment slots, −30 growth and +6 Vampiric corruption. At the first successful defence or after five turns, pay 2,000 gold to keep the garrison permanently or dismiss it for +25 Control and −20 Vampiric corruption immediately. |
+| Shrine of Stromfels | Old World port, turn 8 | Bring a Lord to the province. One eligible Lord gains both Seafarer and Master & Commander at full rank, then the shrine closes. |
+| A Gnoblar Scrapheap | Recent Ogre Kingdoms battle here, turn 8 | Local recruits cost 30% less and lose two starting ranks. The construction chance starts at 2% and rises by one point per subsequent provincial battle. On completion those modifiers give way to a permanent Scraplauncher and −3 Control. |
+| The Black Coach | Recent battle here and at least 20 Vampiric corruption, turn 20 | Gain a garrison Coach and +8 Vampiric corruption. After three more local battles, keep it for three mobile Heroes, +10 total corruption, −5 Control and −5 relations with Order factions, or burn it for three garrison defenders and +5 Untainted. |
+| Red Crown Encampment | Old World minor settlement below 0 Control or at 10 Tzeentch corruption, turn 10 | All armies in the province get +10 ambush success and +1 Stealth. Two Ungor Herds defend the settlement. Pay 10,000 gold for demolition, or send a lone Hero to remove it for 2,000 or move it. Left alone, the camp has a 2% chance per turn to force a choice between spreading with 50% building damage and fighting a Great Bray-Shaman. |
+
+The Empire, Bretonnia and Kislev can find Red Crown camps in those three lands. The same races, Norsca and the Vampire Coast can find Stromfels in ports there, in the Wasteland, Tilea or Estalia. The other eight are open to all races. Recent battles include this turn and the preceding nine. Only battles after discovery count towards the wagons, flasks and construction bonus.
+
+## Locations 11–20
+
+| Location | Earliest turn and setting | What to watch for |
+| --- | --- | --- |
+| Clan Moulder Breeding Pits | 15, Skaven owner or 20 Skaven corruption | The Thing-Thing joins your Regiments of Renown. Skaven get an extra copy. At 100 Skaven corruption even an encamped army loses at least 2% a turn. Get inside a settlement. |
+| Mad Cap Mushroom Caverns | 5, mountains or the Badlands | The extra reserves come with a higher chance of miscasting. At four population surplus you can double the effects. If you’d rather have five Squig Herds, flush the growers out. You keep the surplus. |
+| The Moon Empress’s Roost | 10, a capital in Cathay or recently visited by a Cathayan caravan | The Crowmen protect the capital and occasionally assassinate an enemy Hero anywhere in your lands. Cathay can see your armies here. |
+| A Garden of Morr | 5, the Empire, Wasteland, Bretonnia, Kislev or Sylvania | The living get Knights of Morr and the priests seal the graves. Vampire Counts get three Grave Guard and 100 extra corpses a turn. |
+| A Cult of Sotek Sacrificial Pit | 10, a recent win over Skaven in Lustria or the Southlands | Each sacrifice removes 30 Skaven corruption. The first three also supply Red Crested Skinks. Defeats across the provincial border count too. |
+| A Dwarfen Engineers’ Workshop | 15, tier 3 or above, Dwarf owner or trading partner | New artillery gets four ranks and 5% more range. Leave the engineers idle for five turns and you’ll need 1,000 gold to persuade them to stay for good. The guns keep their improvements either way. |
+| An Akshina Safe House | 10, capital in or bordering Kislev | Spot nearby ambushes. Your Lords have a 5% chance of Assassin Training each turn in the province, rising to 20% inside a settlement. |
+| A Temple of Manann | 5, a port | Your armies starting in the province gain 30% movement. A fleet from another port can still shelter from attrition in the coastal waters and the next sea over. |
+| A Blood Dragon’s Challenge | 15, one of your Lords at a crossing or pass | Lose 50% movement here until you pay 2,500 gold or defeat the challenger. Victory earns a Keep where new recruits gain 10% melee attack and defence for good. |
+| A Troupe of Wardancers | 10, in or beside a Magical Forest | Two units join the garrison and your armies gain 40 ambush defence here. The troupe waits for the first defence of the town, however long that takes. |
+
+[Campaign checks for locations 11–20](evidence/batch-02/README.md) · [Full placement table and endings, including spoilers](../LOCATIONS.md#all-47-locations) · [Campaign checks for locations 1–10](evidence/batch-01/README.md)
+
+The priests of Morr disable Raise Dead for a visiting player’s army. The AI faces a very high recruitment cost in the region and may bypass it if it can recruit for free. The Roost lets Cathay see armies through the fog of war. Armies in ambush can still hide. The [test report](evidence/batch-02/README.md#limits-and-balance) covers these limits, the supported roster and the campaign checks still outstanding.
+
+## Locations 21–30
+
+If the Rangers offer you the last pint, check who is standing outside the inn. The first Lord to end a turn there gets the choice. An army in need of two good missile units might prefer to leave the bung alone.
+
+| Location | First opportunity | What changes |
+| --- | --- | --- |
+| A Forgotten Cask of Bugman’s XXXXXX | Turn 15, 3% at an inn or brewery | Gain 500 gold per turn and two Rangers. Drink it for permanent Regeneration and immunity to psychology for the Lord’s army. Returning it keeps the guards and gold and lets you hire two more rank 5 Rangers. |
+| A Slayer’s Last Stand | Turn 10, 10% after a Dwarf army loses a whole Slayer unit here | Three Slayers guard the cairn. Win in the province to draw out a Beastlord. Destroy his force yourself for Giant Slayers, Terror and +20 bonus vs Large for the winning Lord. Dwarfs can hire three rank 5 Slayers. |
+| A Stranded Dwarfen Gyrocopter | Turn 10, 10% after Dwarf Gyrocopters fight here | Spot hostile armies here and next door. Defenders get two bomb drops. Finish construction or repairs here, or end a turn with artillery, for one unit of Brimstone Guns and two drops in every friendly battle in the province. |
+| The Abandoned Menagerie | Turn 10, 5% at a port or capital earning at least 1,000 | Collect 1,200 gold per turn and three monsters for −40 growth. Escape risk is 10% below 0 Control and 25% below −50. Kill the escaped Beastmaster’s army for Fear and +25 bonus vs Large. |
+| The Pigeon Loft | Turn 8, 5% at tier 2 or higher with an Empire owner or trading partner | Three defensive bombs and an extra one for each new local Hero. Each turn under siege, the birds hit the attackers for 10% or, one time in five, your main building for 25%. A sack destroys the loft. |
+| The Halfling’s Kitchen | Turn 5, 5% at a farm or inn | Gain 20 points of replenishment. Wounded troops earn one joint per turn. The first three bring three Ogre Bulls and −30 growth. Every three thereafter attract pistol Maneaters. Cooking stops at two units in service or waiting. |
+| The Unpaid Toll | Turn 15, 5% at a crossing with a known surviving Dwarf faction | Enemies lose half their movement here. Pay 40% of building income up to 2,000. Keep the Tollhouse, two Ironbreakers and an Organ Gun, or take 4,000 gold, +30% movement and +20% income. If your last Dwarf contact falls first, recover what you paid. |
+| A Misplaced Plaque of the Old Ones | Turn 10, 8% at a port or capital in Lustria or the Southlands, or with a Lizardmen trade partner | Gain +40% research and lose 10 relations per technology. At three, return it for +40 relations, two Chameleon Skinks and a Heavens Priest, or keep researching at −60 relations and face an Oldblood. |
+| The Sleeping Guardians | Turn 20, 4% behind walls in Nehekhara | Four Ushabti and two with Great Bows defend the walls. Tomb Kings gain two capacity for each. Withstand an assault to wake a Scorpion and take all seven on sallies. Losing the walls suspends the guard. |
+| A Squig Infestation | Turn 5, 5% at a minor settlement in the mountains, the Badlands or next to Greenskins | A brood hatches every two turns up to three. Each costs 20 growth and takes 8% off the besiegers once per siege. Greenskins may spend one on a herd or three on a Colossal Squig. |
+
+Select a Lord with room in the local army to see available recruits at the top of the screen. Recruitment is immediate. Rangers cost 800 gold and Slayers 900. Maneaters, Squigs and the repaired Gyrocopters have no hiring fee. Normal upkeep applies. The pilot waits five turns for a place if the army is full. Garrison units and troops hired elsewhere use none of the allowance.
+
+The three choices are the cask, the bridge and the plaque. The rest happen automatically. The [full placement rules](../LOCATIONS.md#all-47-locations) include owner restrictions and spoilers. See the [art gallery](../art/batch-03/index.html) and [campaign report](evidence/batch-03/README.md) for the checks and remaining limits.
+
+## Locations 31–40
+
+The [fourth gallery](../art/batch-04/index.html) has all ten paintings and their rules. The chance in the table applies when a search reaches an eligible type. A recent event counts for ten turns including the turn it happened.
+
+| Location | First turn and chance | What to watch for |
+| --- | --- | --- |
+| The Thirteenth Bell | 13 · 5% in an Empire, Bretonnian, Kislevite, Cathayan or Dwarf capital with at least 10 Skaven corruption | Collect 13 gold per point of Skaven corruption and get +13 Winds capacity in the province. Corruption can fall as well as rise. Each toll adds five points. If you hear the thirteenth at 100 corruption, hostile Skaven take the settlement. |
+| The Prophet of Doom | 5 · 8% in an Empire, Bretonnian or Kislevite settlement below −25 Control or recently sacked | Collections cost 25% of local building income. The more miserable the town, the more Flagellants defend it. At 100 Control with every corruption at zero, send them home or face a Chaos army intent on razing the town. Destroy it while holding the settlement to earn a Shrine to Order and +10 relations with factions that favour no corruption. |
+| A Wyvern’s Nest | 15 · 5% in the mountains or Badlands | Victories here or in a neighbouring province hatch eggs. The first two Wyverns guard the town. Each costs 3 Control and 15 growth and supplies 3 Exotic Animals. At the third hatch, train faster flying recruits with +25 charge bonus or add the Crag-Eater to your Regiments of Renown. Both defenders stay. |
+| A Stranded Steam Tank | 25 · 15% after an Empire army has fought here with a Steam Tank | End a turn here with two cavalry or chariot units. Tow it out for a slot for the Emperor’s Wrath, or make a blockhouse with a garrison tank, three Steam Cannon shots and +50% ammunition for defenders. Both choices end the 30% income penalty. |
+| The Frozen Mammoth | 20 · 4% in frozen country | The cutters bring in 200 gold, 4 Furs, 2 Tusks and 2 Salt. Artillery on either side of a battle here breaks the ice. You keep snow protection, get a War Mammoth in the garrison and train recruits immune to psychology. Norsca also gets another Soulcrusher slot. |
+| A Doom Diver Proving Ground | 10 · 8% in a minor settlement owned by or bordering Greenskins | All field armies in the province suffer at least 2% attrition. You get two Doom Diver Strikes per battle, three as Greenskins. Garrison artillery here at turn end to flatten the place or join the Long Range Waaagh! |
+| The Relic of Saint Someone | 8 · 5% in an Empire, Bretonnian or Kislevite town with a religious building | The pilgrims bring 200 gold and 5 Control. When an AI army from any of those races visits, dedicate the relic to Sigmar, the Lady, Ulric or Ursun for cavalry and +5 relations with the corresponding faction. Keep a place of worship open. |
+| A Field of the Restless Dead | 10 · 10% after a battle of 30 or more units with at least half the combatants killed | One more regiment of Grave Guard rises each turn. On turn five Vampire Counts keep them, gain a Necromancer and get a slot for the Claw of Nagash. Other owners can hunt down the Master Necromancer for −60 Vampiric corruption. The winning Lord gets Flaming Attacks and +15 melee attack against everyone. Their army gets +10 leadership against Undead. |
+| A Shrine to the Great Maw | 5 · 10% after an Ogre Kingdoms army ends a turn here | Farms and armies fill the table faster. At three places a Stonehorn joins the two Ironguts. At six you can hire the Snowhorn of Mourn. At twelve your armies get a free cast of the Maw in the province. Every feast restores 10 percentage points of strength to surviving units there. Surplus places carry over. |
+| A Deserted Slave Market | 5 · 15% after taking the town from Dark Elves or Chaos Dwarfs, unless you play either race | Earn 10% of factionwide trade value each turn, rounded to the nearest gold. Defeat either race anywhere or, when neither survives, bring a Lord here. Keep a Freedmen’s Quarter or take three Stirland’s Revenge slots. In the second case the Lord recovers 30% movement after the first victory of each of your turns. |
+
+**The Bell.** Each owner turn, corruption rises by 13 two times in three and falls by 13 otherwise. At zero the Bell goes silent. There are up to three rolls per turn, each at the current corruption percentage. At twelve tolls the Bell waits for 100 corruption and a roll still has to be available. Demolition costs 1,300 gold, plus 50 per point of corruption and 500 per toll. Check the price again after corruption falls.
+
+**Long Range Waaagh!** The four guns in the garrison are a Doom Diver, a Rock Lobber, a Helstorm and an Organ Gun. Attrition rises to 4%, relations with Greenskins rise to +30 and growth stays at −20. You give up 10 Control and 5% of provincial building income. Only artillery recruited in the province after accepting gains +5% range, +10% direct damage, +30% explosive damage, +10% ammunition and −30% accuracy. The guns keep the training wherever they go.
+
+**Recruitment.** The regiment offers add places to your recruitment pool. Hire the unit and pay its upkeep as usual. An army with no space must make room first. Existing requirements such as Lord rank still apply. Look for the Emperor’s Wrath among Empire State Troops if you already have it. Losing a settlement costs you the garrison and local effects. You keep recruitment rights you have earned.
+
+See [campaign checks, limitations and screenshots](evidence/batch-04/README.md) for the results on Warhammer III 9.0.6.
+
+## Locations 41–47
+
+A ruined town can send you two quite different sorts of reinforcements. If you give its refugees a charter, they defend their new home and teach your people a trade. If you raise a relief company, you can take their regiment with you. The [nine communities](../LOCATIONS.md#refugee-quarter-rewards) have different troops and trades. You can see both offers before you decide.
+
+The chances below apply when the search reaches an eligible type. Recent events count for ten turns including the turn they happened. See the [illustrated gallery](../art/batch-05/index.html) and [campaign results](evidence/batch-05/README.md).
+
+| Location | First turn and chance | What to watch for |
+| --- | --- | --- |
+| A Pilgrims’ Encampment | 8 · 10% after a Grail visit, in the Empire, Bretonnia or Kislev | Spend 100 gold a turn for 3 Battle Pilgrims, a Grail Reliquae, +2 Untainted and +10 Bretonnian relations. Defend the town or bring Grail Knights back for the chapel. It adds one Grail Knights unit and gives new provincial cavalry Magical Attacks and +20 charge bonus. Bretonnian owners earn 2 Chivalry a turn. |
+| An Abandoned Plague Cauldron | 5 · 15% after a Nurgle plague ends | Protect local armies at the cost of +8 Nurgle corruption and −40 growth. Nurgle gets 100 Infections instead of losing growth. At 50 corruption, remove 50 and build a hospital, or inflict disease on enemy armies throughout the province and double the Infections. Keeping the brew gives the province three entries in an eligible [Nurgle return draw](../LOCATIONS.md#the-cauldron-and-returning-daemons). |
+| A Greenskin Fightin’ Pit | 5 · 12% for another race taking a Greenskin town | Two Black Orcs defend the pit for −6 Control and −20 growth. Local melee infantry trained in the province gain two ranks. Every third gains five instead and keeps Frenzy. The first champion earns one recruitment slot for Krimson Killerz. |
+| A Burnt-out Witch Hunter’s Residence | 10 · 15% after a Hero is assassinated, for the Empire, Bretonnia or Kislev | One corruption rises by 5, enemy Heroes lose 30 points of action success and all armies lose 1 Stealth in the province. End a turn here with a lone Hero for 4,000 XP. Open a chapter house to wound enemy Heroes and burn out corruption, or send the investigator after enemy cults with +30 points of success and half-price actions. |
+| A Skaven Burrow Collapse | 5 · 15% after destroying an Under-City, for non-Skaven owners | Gain +40% starting movement at the cost of 40 points of ambush defence and +5 Skaven corruption. Each collapse in your lands, including the first, adds 30 here and exposes another Under-City if possible. At 100, hunt down the Master Assassin to earn Stalk and Vanguard Deployment. |
+| A Refugee Quarter | 5 · 12% beside two recently razed towns still in ruins, for the [listed hosts](../LOCATIONS.md#all-47-locations) | Gain 80 growth for 150 gold a turn until you upgrade the town or someone resettles a recorded ruin. A fully developed settlement decides straight away. The company adds two population surplus up to the cap. A charter keeps the growth. Both end the bill. |
+| A Deserted Chaos Warshrine | 15 · 12% after a Chaos army loses here with a Warshrine | +8 Undivided corruption and disease attrition for enemies here. Destroy three armies anywhere and end a turn here with a Lord. Shattering clears 50 corruption and gives their army Magical Attacks and +15% spell resistance. Answering gives that Lord +30% weapon strength, Regeneration and Rampage. The garrison gains a Warshrine, corruption rises to +20 in total and Chaos relations improve by 10. |
+
+The Cauldron reduces infection chance by 100 and protects armies from plague attrition. The hospital extends protection to your settlements in the province. A plague placed by script can bypass the spread roll. Disease at the Warshrine and the cultivated Cauldron uses the game’s normal immunities and targets 10% losses before other modifiers.
+
+## Upgrading a save
+
+The 47-location pack carries forward the sites, hunts, choices and recruitment rights already recorded in your campaign. The seven new searches can only use events recorded since the upgrade. Back up your save and enable one version at a time. The [forty-location build](../dist-preview/batch-04/uncapped_unusual_locations.pack) is archived separately.
+
+The forty-location build keeps existing locations, choices and counters. The new requirements rely on recorded events. An older save cannot supply the composition of previous battles, earlier sacks, visits by Ogre armies or captures from slavers. Make a copy before upgrading. Use the [archived thirty-location pack](../dist-preview/batch-03/uncapped_unusual_locations.pack) if you want to continue on that version.
+
+The thirty-location pack preserves records from the twenty-location build. Earlier saves have no record of which Dwarf units fought or died. Only battles fought after the upgrade count for the cairn and the Gyrocopter. Keep a copy of the old save and use one version at a time.
+
+The twenty-location pack reads the ten-location save records, including unfinished dilemmas, permanent variants and progress. Only caravan visits and Skaven victories recorded since the upgrade count towards the new searches.
+
+#### From the six-location version
+
+Keep a copy of the old save. Replace the preview pack and load the copy. Surviving locations retain their keys and settlements. Their new counters start at zero and timers start on the upgrade turn. The old version recorded neither earlier battles nor how long a site had stood. The first load refreshes the Second Muster’s garrison. The two builds share a filename and should never be loaded together.
+
+## How often they appear
+
+From turn 5, the game makes its usual 8% roll. If it places nothing, the mod gives both original and new locations another chance. It skips the turn after a discovery, even if you reload. Demolition doesn’t trigger a roll.
+
+The second roll depends on how many unused types are open to your race and have reached their earliest turn. Disabled types are excluded. With **31 or more** the chance of another attempt is **4%**, with **21–30** it’s **8%**, and with **1–20** it’s **12%**. A successful roll starts a search. Each location must still pass its own checks for a suitable settlement and its individual chance.
+
+Here’s what that means if Marienburg is your only available settlement on turn 20, with 0 Control, no ruins, no corruption, 600 regional income, no qualifying farm, tavern, neighbours, contacts or trade, all campaign options for Unusual Locations enabled and all types unused.
+
+| Owner | Vanilla candidates | Extra candidates | Mean wait in vanilla | Mean wait in r2 |
+| --- | ---: | ---: | ---: | ---: |
+| Reikland | 28 | 5 | 15.6 turns | 9.9 turns |
+| Lizardmen | 16 | 2 | 22.9 turns | 13.9 turns |
+| Dark Elves | 12 | 2 | 28.3 turns | 16.2 turns |
+| Greenskins | 10 | 2 | 32.7 turns | 17.9 turns |
+
+The 30-, 40- and 47-location builds give the same four results here. None of the seven new types finds the event it needs in this example. Compared with the twenty-location build, Dark Elves and Greenskins move from 8% to 4% on the second roll without gaining another qualifying location in this example. Their previous mean waits were 12.2 and 13.5 turns respectively. Reikland and the Lizardmen keep the same odds. The search bands are unchanged.
+
+These estimates use the game’s eligibility scripts with the conditions held fixed until the first discovery. Individual campaigns vary. As you use up locations, you can still go a long time without finding one. If no type qualifies, nothing appears.
+
+## Building and testing
+
+Run from the repository root with Python 3.14, Lua 5.1 and the installed game data. The builder uses the unit roster in `db.pack` for the permanent recruitment bonuses. Pass the same optional path to the game’s `data` directory to both preview commands.
+
+```sh
+python -B preview/build_preview.py
+python -B preview/check_preview.py
+python -B tests/check.py
+```
+
+The checker decodes the packed tables and English text, compares keys and references with the installed database and runs the packaged Lua alongside the game’s original placement, removal, event and save callbacks with simulated campaign interfaces. The original pack is built and tested separately.
+
+For the estimates, the probability that a search succeeds is `q = 1 − product(1 − individual chance)` over eligible types. The mod’s probability of a discovery on a turn outside the pause is `1 − (1 − 0.08q)(1 − bq)`, where `b` is the second roll. The mean wait for the first discovery is the reciprocal of that probability. The next discovery has one additional turn of enforced delay if the pool stays the same.
+
+The [catalogue](locations.py) holds the permanent IDs, tuning values and building variants. [Event text](events.py) lives alongside it. The pack builder combines the original settlement fix with [site state](sites.lua), [placement](expansion.lua), [army effects](armies.lua), [choices](choices.lua), [turn and battle rules](turns.lua) and [campaign listeners](campaign.lua). The pack uses English text and artwork for [locations 1–10](../art/batch-01/overview.png), [locations 11–20](../art/batch-02/overview.png), [locations 21–30](../art/batch-03/overview.png), [locations 31–40](../art/batch-04/overview.png) and [locations 41–47](../art/batch-05/overview.png). [Batch two](batch2.lua) includes the named crossings and uses [Immortal Empires sea borders](coasts.lua). [Batch three](batch3.lua) uses [placement rules](third_sites.lua), [local hiring](muster.lua) and [bombardments and traits](air_support.py). [Batch four](batch4.lua) has separate [eligibility rules](fourth_sites.lua) and [regiment and diplomacy records](fourth_records.py). [Batch five](batch5.lua) uses [recent campaign events](fifth_sites.lua) to pick suitable towns. Multiplayer and other mods that replace the Unusual Locations system remain untested.

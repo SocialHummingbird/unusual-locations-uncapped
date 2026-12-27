@@ -1,0 +1,358 @@
+Selected lines from separate runs of the isolated Immortal Empires campaign.
+Line numbers refer to the original test log. See README.md for the test conditions.
+
+Upgrade from six to ten. Reikland, turn 1
+0180  first tick wh_main_emp_empire
+0181  turn=1 pool=50 gold=7750
+0182  eilhart wh_main_emp_empire ulu_exchange_1 exchange 0 -
+0183  marienburg wh_main_emp_empire ulu_beacon_1 beacon 0 wh3_main_combi_region_river_reik
+0184  ubersreik wh_main_emp_empire ulu_lanterns_1 lanterns 0 -
+0185  altdorf wh_main_emp_empire ulu_observatory_1 observatory 0 -
+0186  helmgart wh_main_emp_empire ulu_muster_1 muster 0 -
+0187  grunburg wh_main_emp_empire ulu_loaf_1 loaf 0 -
+0188  helmgart wh_main_emp_inf_halberdiers=1,wh_main_emp_inf_crossbowmen=5,wh_main_emp_inf_spearmen_0=4,wh_main_emp_cav_empire_knights=1,wh_main_emp_inf_swordsmen=3,wh_main_vmp_inf_grave_guard_0=3
+0201  carroburg wh_main_emp_empire ulu_stromfels_1 stromfels 0 -
+0202  marienburg wh_main_emp_empire ulu_beacon_1 beacon 0 wh3_main_combi_region_river_reik
+0203  ubersreik wh_main_emp_empire ulu_lanterns_1 lanterns 0 -
+0204  nuln wh_main_emp_empire ulu_scrap_1 scrap 2 -
+0205  altdorf wh_main_emp_empire ulu_observatory_1 observatory 0 -
+0206  weismund wh_main_emp_empire ulu_crown_1 crown 0 -
+0207  grunburg wh_main_emp_empire ulu_loaf_1 loaf 0 -
+0208  pfeildorf wh_main_emp_empire ulu_coach_1 coach 0 -
+0209  helmgart wh_main_emp_empire ulu_muster_1 muster 0 -
+0210  eilhart wh_main_emp_empire ulu_exchange_1 exchange 0 -
+0211  pfeildorf wh_main_emp_inf_spearmen_1=2,wh_main_emp_inf_crossbowmen=4,wh_main_emp_inf_swordsmen=3,wh_main_vmp_veh_black_coach=1,wh_main_emp_inf_halberdiers=2
+0212  weismund wh_main_emp_inf_swordsmen=3,wh_main_emp_inf_spearmen_1=3,wh_main_emp_inf_crossbowmen=2,wh_dlc03_bst_inf_ungor_herd_1=2
+
+Stromfels. Partial sea victories trait before the blessing
+0215  before 3
+0216  wh2_main_trait_sea_legs points=8 level=1
+0217  wh2_main_trait_wins_at_sea points=9 level=3
+0218  retired=true
+
+Loaf decision, then a forced advance to its saved deadline
+0219  bakery ulu_loaf
+0227  grunburg wh_main_emp_empire ulu_free_1 free 0 20
+0231  control=25
+0440  loaf due 20
+0441  after true nil mc_cult_of_yellow_fang nil
+0442  bakery result wh3_main_minor_cult_yellow_fang_1
+
+Control totals at the threshold after recalculating building effects
+0667  refreshed -51 ctrl 21
+0668  refreshed -50 ctrl 11
+0669  refreshed 25 ctrl 11
+
+Beacon exposure on two fleets and a move between seas
+0289  wh_main_emp_empire 1079 wh3_main_combi_region_river_reik port=false hp=100
+0290  wh_main_emp_empire 1081 wh3_main_combi_region_gulf_of_kislev port=false hp=100
+0291  wh_main_emp_empire 1079 wh3_main_combi_region_river_reik port=false hp=92.010810852051
+0292  wh_main_emp_empire 1081 wh3_main_combi_region_gulf_of_kislev port=false hp=100
+0293  wh_main_emp_middenland 1083 wh3_main_combi_region_river_reik port=false hp=100
+0294  wh_main_emp_middenland 1083 wh3_main_combi_region_river_reik port=false hp=92.000930786133
+0314  moved to wh3_main_combi_region_gulf_of_kislev
+0315  wh_main_emp_empire 1079 wh3_main_combi_region_gulf_of_kislev port=false hp=92.010810852051
+0316  wh_main_emp_empire 1081 wh3_main_combi_region_gulf_of_kislev port=false hp=100
+0317  wh_main_emp_empire 1079 wh3_main_combi_region_gulf_of_kislev port=false hp=92.010810852051
+0318  wh_main_emp_empire 1081 wh3_main_combi_region_gulf_of_kislev port=false hp=100
+
+Observatory hazard with the roll forced
+0275  tz 60
+0276  altdorf roll 3 -> true
+0277  altdorf ulu_alignment duration 1
+0278  wh3_main_effect_corruption_tzeentch_buildings_bad 100
+0279  trait Tzeentch rank=1 points=20 winds=true
+
+Muster paid. A second run tests the alternative
+0232  ulu_muster
+0234  helmgart wh_main_emp_inf_halberdiers=1,wh_main_emp_inf_crossbowmen=5,wh_main_emp_inf_spearmen_0=4,wh_main_emp_cav_empire_knights=1,wh_main_emp_inf_swordsmen=3,wh_main_vmp_inf_grave_guard_0=3
+0235  paid company 30750
+0555  unpaid 0 40
+0556  dismiss true
+0557  helmgart wh_main_emp_inf_halberdiers=1,wh_main_emp_inf_crossbowmen=5,wh_main_emp_inf_spearmen_0=4,wh_main_emp_cav_empire_knights=1,wh_main_emp_inf_swordsmen=3
+0558  dismissed 25 20
+
+Mid-chain reload and burning the Coach. The pending offer was retried at owner turn start
+0355  first tick wh_main_emp_empire
+0356  turn=1 pool=50 gold=30750
+0357  eilhart wh_main_emp_empire ulu_exchange_1 exchange 0 -
+0358  marienburg wh_main_emp_empire ulu_beacon_1 beacon 0 wh3_main_combi_region_river_reik
+0359  ubersreik wh_main_emp_empire ulu_lanterns_1 lanterns 0 -
+0360  nuln wh_main_emp_empire ulu_scrap_1 scrap 5 -
+0361  altdorf wh_main_emp_empire ulu_observatory_1 observatory 0 -
+0362  weismund wh_main_emp_empire ulu_crown_1 crown 0 -
+0363  grunburg wh_main_emp_empire ulu_free_1 free 0 20
+0364  pfeildorf wh_main_emp_empire ulu_coach_1 coach 3 ulu_coach
+0365  helmgart wh_main_emp_empire ulu_company_1 company 0 -
+0376  heroes=0
+0377  pfeildorf wh_main_emp_inf_spearmen_1=2,wh_main_emp_inf_crossbowmen=4,wh_main_emp_inf_swordsmen=3,wh_main_vmp_veh_black_coach=1,wh_main_emp_inf_halberdiers=2
+0378  nuln ulu_chance duration 0
+0379  ulu_progress_chance 5
+0381  retried pending ulu_coach
+0395  pfeildorf wh3_dlc29_emp_cha_priest_of_ulric=1,wh_main_emp_inf_spearmen_1=2,wh_main_emp_inf_crossbowmen=4,wh_main_emp_inf_swordsmen=3,wh_main_emp_cha_witch_hunter=1,wh_main_emp_cha_warrior_priest_0=1,wh_main_emp_inf_halberdiers=2
+0396  heroes=0
+0397  phase remains
+0398  agent wh_main_emp_witch_hunter
+0399  wh3_main_combi_region_weismund
+0400  hero request investigate
+0548  burn true
+0549  pfeildorf region cleanse=-7
+0550  pfeildorf faction research=35 recruitment=2 loot=-50
+0551  pfeildorf army ambush=8.5
+0552  pfeildorf lord loot=15
+0553  pfeildorf province control=1 growth=20
+0554  pfeildorf wh3_dlc29_emp_cha_priest_of_ulric=1,wh_main_emp_inf_spearmen_1=2,wh_main_emp_inf_crossbowmen=4,wh_main_emp_inf_swordsmen=3,wh_main_emp_cha_witch_hunter=1,wh_main_emp_cha_warrior_priest_0=1,wh_main_emp_inf_halberdiers=2
+
+Immediate demolition, transfer, razing and replacement
+0342  grunburg record=nil map=nil vacant=true ruin=false
+0343  pfeildorf record=nil map=nil vacant=true ruin=false
+0344  nuln record=nil map=nil vacant=true ruin=true
+0345  hero wh_main_vmp_vampire_death 1075 embedded=false
+0346  hero wh_main_vmp_wight_king 1076 embedded=false
+0347  hero wh_main_vmp_banshee 1077 embedded=false
+0348  heroes=3
+0349  reuse mc_cult_of_shallya
+
+Road doused, plus the equipment branch with three wagons
+0382  kit true
+0383  eilhart ulu_kit duration 5
+0384  wh_main_effect_force_all_campaign_experience_base_all 3
+0385  wh_main_effect_force_all_campaign_recruitment_cost -45
+0386  road wh3_main_combi_region_ubersreik
+0387  lights true
+0388  wh_main_effect_force_all_campaign_movement_range 30
+0389  wh_main_effect_force_army_campaign_ambush_defence_success_chance 50
+0390  douse true
+0391  ubersreik ulu_dark duration 2
+0392  wh_main_effect_force_army_campaign_ambush_attack_success_chance 50
+0393  moved effect false
+
+Spread following a forced roll, both buildings began at full health
+0286  weismund roll 2 -> true
+0287  wh3_main_combi_region_carroburg
+0296  wh_main_emp_settlement_minor_2 100
+0297  wh_main_emp_barracks_1 100
+0299  wh_main_emp_settlement_minor_2 50
+0300  wh_main_emp_barracks_1 50
+0301  weismund wh_main_emp_inf_swordsmen=3,wh_main_emp_inf_spearmen_1=3,wh_main_emp_inf_crossbowmen=2,wh_dlc03_bst_inf_ungor_herd_1=2
+0302  carroburg wh_main_emp_inf_spearmen_0=3,wh_main_emp_inf_swordsmen=3,wh_main_emp_inf_crossbowmen=1,wh_dlc03_bst_inf_ungor_herd_1=2
+
+Force values with the three companion mods. The enemy is 1076 and Karl is 122
+0780  wh3_main_combi_region_carroburg army ambush=28 lord stealth=1 lord loot=0
+0781  wh3_main_combi_region_carroburg army ambush=18.5 lord stealth=1 lord loot=15
+0782  wh3_main_combi_region_carroburg army ambush=18.5 lord stealth=1 lord loot=15
+0783  Moved 1076 to wh3_main_combi_region_altdorf
+0784  wh3_main_combi_region_altdorf army ambush=18 lord stealth=0 lord loot=0
+0785  Moved 122 to wh3_main_combi_region_altdorf
+0786  wh3_main_combi_region_altdorf army ambush=8.5 lord stealth=0 lord loot=65
+0787  lamp decision true
+0788  wh3_main_combi_region_altdorf army ambush=8.5 lord stealth=0 lord loot=65
+0789  wh3_main_combi_region_altdorf army ambush=-12 lord stealth=-5 lord loot=0
+0790  Moved 122 to wh3_main_combi_region_kemperbad
+0791  wh3_main_combi_region_kemperbad army ambush=8.5 lord stealth=0 lord loot=15
+0792  Moved 1076 to wh3_main_combi_region_kemperbad
+0793  wh3_main_combi_region_kemperbad army ambush=18 lord stealth=0 lord loot=0
+0794  relocate split true
+0795  weismund wh_main_emp_inf_spearmen_1=3,wh_main_emp_inf_crossbowmen=2,wh_main_emp_inf_swordsmen=3
+0796  kemperbad wh_main_emp_inf_spearmen_0=3,wh_main_emp_inf_swordsmen=3,wh_main_emp_inf_crossbowmen=1,wh_dlc03_bst_inf_ungor_herd_1=2
+0797  wh3_main_combi_region_kemperbad army ambush=18.5 lord stealth=1 lord loot=15
+0798  wh3_main_combi_region_kemperbad army ambush=28 lord stealth=1 lord loot=0
+0799  demolition true
+0800  wh3_main_combi_region_kemperbad army ambush=8.5 lord stealth=0 lord loot=15
+0801  wh3_main_combi_region_kemperbad army ambush=18 lord stealth=0 lord loot=0
+0802  kemperbad wh_main_emp_inf_swordsmen=3,wh_main_emp_inf_crossbowmen=1,wh_main_emp_inf_spearmen_0=3
+
+A real autoresolve and resettlement. The monitor rechecks after the post-battle choice
+0807  Moved 1076 to wh3_main_combi_region_altdorf
+0808  wh3_main_combi_region_altdorf army ambush=-12 lord stealth=-5 lord loot=0
+0809  before battle 0
+0820  autoresolve after counted true site 1 local 1
+0821  eilhart ulu_wagons duration 0
+0822  ulu_progress_wagons 1
+0823  has fought true active false
+0825  last ruin restored wh_main_emp_empire gold 31680
+0827  sale final gold 33180 site empty true
+0828  wh3_main_combi_region_altdorf army ambush=8.5 lord stealth=0 lord loot=15
+
+Kept branch, reloaded. Three Heroes, two camps, paid Muster, completed launcher
+0844  first tick wh_main_emp_empire
+0845  turn=1 pool=50 gold=30750
+0846  carroburg wh_main_emp_empire ulu_crown_1 crown 0 -
+0847  marienburg wh_main_emp_empire ulu_beacon_1 beacon 0 wh3_main_combi_region_river_reik
+0848  ubersreik wh_main_emp_empire ulu_lanterns_1 lanterns 0 -
+0849  nuln wh_main_emp_empire ulu_launcher_1 launcher 5 -
+0850  altdorf wh_main_emp_empire ulu_observatory_1 observatory 0 -
+0851  weismund wh_main_emp_empire ulu_crown_1 crown 0 true
+0852  grunburg wh_main_emp_empire ulu_free_1 free 0 20
+0853  pfeildorf wh_main_emp_empire ulu_retinue_1 retinue 3 3
+0854  helmgart wh_main_emp_empire ulu_company_1 company 0 -
+0855  eilhart wh_main_emp_empire ulu_exchange_1 exchange 0 -
+0856  helmgart wh_main_emp_inf_halberdiers=1,wh_main_emp_inf_crossbowmen=5,wh_main_emp_inf_spearmen_0=4,wh_main_emp_cav_empire_knights=1,wh_main_emp_inf_swordsmen=3,wh_main_vmp_inf_grave_guard_0=3
+0866  hero wh_main_vmp_vampire_death 1075 embedded=false
+0867  hero wh_main_vmp_wight_king 1076 embedded=false
+0868  hero wh_main_vmp_banshee 1077 embedded=false
+0869  heroes=3
+0870  pfeildorf wh_main_emp_inf_spearmen_1=2,wh_main_emp_inf_crossbowmen=4,wh_main_emp_inf_swordsmen=3,wh_main_vmp_veh_black_coach=1,wh_main_emp_inf_halberdiers=2
+0871  nuln wh_main_emp_inf_spearmen_1=2,wh_main_emp_inf_crossbowmen=4,wh_main_emp_inf_swordsmen=3,wh3_main_ogr_veh_gnoblar_scraplauncher_0=1,wh_main_emp_inf_halberdiers=2
+0872  weismund wh_main_emp_inf_swordsmen=3,wh_main_emp_inf_spearmen_1=3,wh_main_emp_inf_crossbowmen=2,wh_dlc03_bst_inf_ungor_herd_1=2
+0873  carroburg wh_main_emp_inf_spearmen_0=3,wh_main_emp_inf_swordsmen=3,wh_main_emp_inf_crossbowmen=1,wh_dlc03_bst_inf_ungor_herd_1=2
+0874  pfeildorf region vampiric=10 cleanse=-2
+0875  pfeildorf faction research=35 order=-5 loot=-50
+0876  pfeildorf army movement=5
+0877  pfeildorf lord loot=65
+0878  pfeildorf province control=-4 growth=20
+0879  reload turn 1 gold 30750
+0880  wh2_main_trait_sea_legs points=8 level=1
+0881  wh2_main_trait_wins_at_sea points=9 level=3
+0882  prior spent=true active secondary=true
+
+Fight branch. Command sent to the game, army inspected after the callback
+0884  issued attack_region character_cqi:1085 wh3_main_combi_region_carroburg siege=true
+0885  fight requested true
+0887  fought=true forces=1 site=nil besieged=false
+0888  wh2_twa04_bst_great_bray_shaman_wild units=16
+0889  wh2_dlc17_bst_mon_jabberslythe_0 1
+0890  wh_dlc03_bst_inf_ungor_herd_1 7
+0891  wh_main_chs_inf_chaos_marauders_0 7
+0892  wh2_twa04_bst_cha_great_bray_shaman_wild_0 1
+0893  carroburg wh_main_emp_inf_swordsmen=3,wh_main_emp_inf_crossbowmen=1,wh_main_emp_inf_spearmen_0=3
+0894  weismund wh_main_emp_inf_swordsmen=3,wh_main_emp_inf_spearmen_1=3,wh_main_emp_inf_crossbowmen=2,wh_dlc03_bst_inf_ungor_herd_1=2
+0895  spent survives sibling true
+0896  hero wh_main_vmp_vampire_death 1075 embedded=false
+0897  hero wh_main_vmp_wight_king 1076 embedded=false
+0898  hero wh_main_vmp_banshee 1077 embedded=false
+0899  heroes=3
+0900  timer before 20
+0901  timer after 20
+
+Burnt branch, reloaded with the three companion mods
+0903  first tick wh_main_emp_empire
+0904  turn=1 pool=50 gold=30750
+0905  kemperbad wh_main_emp_empire ulu_crown_1 crown 0 -
+0906  marienburg wh_main_emp_empire ulu_beacon_1 beacon 0 wh3_main_combi_region_river_reik
+0907  ubersreik wh_main_emp_empire ulu_lanterns_1 lanterns 0 -
+0908  nuln wh_main_emp_empire ulu_scrap_1 scrap 5 -
+0909  altdorf wh_main_emp_empire ulu_observatory_1 observatory 0 -
+0910  pfeildorf wh_main_emp_empire ulu_remains_1 remains 3 -
+0911  helmgart wh_main_emp_empire ulu_company_1 company 0 -
+0912  grunburg wh_main_emp_empire ulu_free_1 free 0 20
+0913  helmgart wh_main_emp_inf_halberdiers=1,wh_main_emp_inf_crossbowmen=5,wh_main_emp_inf_spearmen_0=4,wh_main_emp_cav_empire_knights=1,wh_main_emp_inf_swordsmen=3,wh_main_vmp_inf_grave_guard_0=3
+0923  burnt branch reload
+0924  heroes=0
+0925  pfeildorf wh3_dlc29_emp_cha_priest_of_ulric=1,wh_main_emp_inf_spearmen_1=2,wh_main_emp_inf_crossbowmen=4,wh_main_emp_inf_swordsmen=3,wh_main_emp_cha_witch_hunter=1,wh_main_emp_cha_warrior_priest_0=1,wh_main_emp_inf_halberdiers=2
+0926  kemperbad wh_main_emp_inf_spearmen_0=3,wh_main_emp_inf_swordsmen=3,wh_main_emp_inf_crossbowmen=1,wh_dlc03_bst_inf_ungor_herd_1=2
+0927  pfeildorf region cleanse=-7
+0928  pfeildorf faction research=35 loot=-50
+0929  pfeildorf army ambush=18.5 movement=5
+0930  pfeildorf lord stealth=1 loot=15
+0931  pfeildorf province control=1 growth=20
+0932  retained deadline 20
+0933  nuln ulu_chance duration 0
+0934  ulu_progress_chance 5
+0935  wh3_main_combi_region_kemperbad army ambush=18.5 lord stealth=1 lord loot=15
+0936  wh3_main_combi_region_kemperbad army ambush=28 lord stealth=1 lord loot=0
+0941  no fresh heroes after 13
+0942  heroes=0
+0943  pfeildorf wh3_dlc29_emp_cha_priest_of_ulric=1,wh_main_emp_inf_spearmen_1=2,wh_main_emp_inf_crossbowmen=4,wh_main_emp_inf_swordsmen=3,wh_main_emp_cha_witch_hunter=1,wh_main_emp_cha_warrior_priest_0=1,wh_main_emp_inf_halberdiers=2
+0944  due 20
+
+Full-price UI demolition and immediate vanilla reuse after the fix
+0978  final burn and manual demolition trial
+0979  heroes=0
+0980  pfeildorf wh3_dlc29_emp_cha_priest_of_ulric=1,wh_main_emp_inf_spearmen_1=2,wh_main_emp_inf_crossbowmen=4,wh_main_emp_inf_swordsmen=3,wh_main_emp_cha_witch_hunter=1,wh_main_emp_cha_warrior_priest_0=1,wh_main_emp_inf_halberdiers=2
+0981  kemperbad wh_main_emp_inf_spearmen_0=3,wh_main_emp_inf_swordsmen=3,wh_main_emp_inf_crossbowmen=1,wh_dlc03_bst_inf_ungor_herd_1=2
+0982  pfeildorf region cleanse=-7
+0983  pfeildorf faction research=35 loot=-50
+0984  pfeildorf army ambush=18.5 movement=5
+0985  pfeildorf lord stealth=1 loot=15
+0986  pfeildorf province control=1 growth=20
+0987  current gold 30750
+0989  after manual button: gold 20750 record=nil map=nil
+0990  kemperbad wh_main_emp_inf_swordsmen=3,wh_main_emp_inf_crossbowmen=1,wh_main_emp_inf_spearmen_0=3
+0991  wh3_main_combi_region_kemperbad army ambush=8.5 lord stealth=0 lord loot=15
+0992  vacant true
+0994  reused mc_cult_of_shallya wh3_main_minor_cult_shallya_1
+0995  kemperbad wh_main_emp_inf_swordsmen=3,wh_main_emp_inf_crossbowmen=1,wh_main_emp_inf_spearmen_0=3
+0996  pfeildorf wh3_dlc29_emp_cha_priest_of_ulric=1,wh_main_emp_inf_spearmen_1=2,wh_main_emp_inf_crossbowmen=4,wh_main_emp_inf_swordsmen=3,wh_main_emp_cha_witch_hunter=1,wh_main_emp_cha_warrior_priest_0=1,wh_main_emp_inf_halberdiers=2
+0997  heroes=0
+0998  timer 20
+
+Marienburg adjacent seas. Same build with Ambush, Public Order and Corruption Uncapped
+1000  sea adjacent to Marienburg wh3_main_combi_region_southern_sea_of_chaos selected=false
+1001  sea adjacent to Marienburg wh3_main_combi_region_river_reik selected=true
+1003  fleet wh_main_emp_empire 460 654 wh3_main_combi_region_river_reik
+1004  created 1080 true wh3_main_combi_region_river_reik
+1005  fleet wh_main_emp_empire_separatists 450 665 wh3_main_combi_region_southern_sea_of_chaos
+1006  created 1082 true wh3_main_combi_region_southern_sea_of_chaos
+1007  at war true
+1008  settlement settlement:wh3_main_combi_region_marienburg
+1011  wh_main_emp_empire 1080 wh3_main_combi_region_river_reik port=false hp=100
+1012  wh_main_emp_empire 1080 wh3_main_combi_region_river_reik port=false hp=92.010810852051
+1013  wh_main_emp_empire_separatists 1082 wh3_main_combi_region_southern_sea_of_chaos port=false hp=100
+1014  wh_main_emp_empire_separatists 1082 wh3_main_combi_region_southern_sea_of_chaos port=false hp=100
+1019  in garrison, in_port=true afloat=false strength before 92.010810852051
+1020  garrison strength after 92.010810852051
+1022  target by Altdorf 525 653
+1023  actual sea before attrition wh3_main_combi_region_river_reik
+1024  wh_main_emp_empire_separatists 1082 wh3_main_combi_region_river_reik port=false hp=100
+1025  wh_main_emp_empire_separatists 1082 wh3_main_combi_region_river_reik port=false hp=92.000930786133
+1026  owner docked true
+
+Fresh standalone campaign. Staged turn and conditions, actual game RNG. All ten selectors accepted a settlement
+1040  search coach try=15 candidate=wh3_main_combi_region_pfeildorf accepted=true building=ulu_coach_1
+1041  search scrap try=3 candidate=wh3_main_combi_region_nuln accepted=true building=ulu_scrap_1
+1042  search exchange try=1 candidate=wh3_main_combi_region_altdorf accepted=true building=ulu_exchange_1
+1043  search crown try=2 candidate=wh3_main_combi_region_carroburg accepted=true building=ulu_crown_1
+1044  search lanterns try=9 candidate=wh3_main_combi_region_averheim accepted=true building=ulu_lanterns_1
+1045  search loaf try=12 candidate=wh3_main_combi_region_weismund accepted=true building=ulu_loaf_1
+1046  search stromfels try=26 candidate=wh3_main_combi_region_marienburg accepted=true building=ulu_stromfels_1
+1047  search beacon try=1 candidate=wh3_main_combi_region_bordeleaux accepted=true building=ulu_beacon_1
+1048  search muster try=12 candidate=wh3_main_combi_region_eilhart accepted=true building=ulu_muster_1
+1049  search observatory try=56 candidate=wh3_main_combi_region_hergig accepted=true building=ulu_observatory_1
+1050  turn=1 pool=50 gold=6000
+1051  carroburg wh_main_emp_empire ulu_crown_1 crown 0 -
+1052  marienburg wh_main_emp_empire ulu_stromfels_1 stromfels 0 -
+1053  nuln wh_main_emp_empire ulu_scrap_1 scrap 2 -
+1054  altdorf wh_main_emp_empire ulu_exchange_1 exchange 0 -
+1055  bordeleaux wh_main_emp_empire ulu_beacon_1 beacon 0 wh3_main_combi_region_middle_sea
+1056  weismund wh_main_emp_empire ulu_loaf_1 loaf 0 -
+1057  hergig wh_main_emp_empire ulu_observatory_1 observatory 0 -
+1058  averheim wh_main_emp_empire ulu_lanterns_1 lanterns 0 -
+1059  eilhart wh_main_emp_empire ulu_muster_1 muster 0 -
+1060  pfeildorf wh_main_emp_empire ulu_coach_1 coach 0 -
+1062  final ten buildings
+1063  eilhart wh_main_vmp_inf_grave_guard_0=3,wh_main_emp_inf_swordsmen=3,wh_main_emp_inf_crossbowmen=1,wh_main_emp_inf_spearmen_0=3
+1064  pfeildorf wh_main_emp_inf_spearmen_1=2,wh_main_emp_inf_crossbowmen=4,wh_main_emp_inf_swordsmen=3,wh_main_vmp_veh_black_coach=1,wh_main_emp_inf_halberdiers=2
+1065  carroburg wh_main_emp_inf_spearmen_0=3,wh_main_emp_inf_swordsmen=3,wh_main_emp_inf_crossbowmen=1,wh_dlc03_bst_inf_ungor_herd_1=2
+1066  altdorf ulu_progress_wagons 0
+1067  pfeildorf ulu_progress_flasks 0
+1068  nuln ulu_progress_chance 2
+1069  live site count 10
+
+Normal AI turn after placing the ten. Eilhart fell, Grunburg was resettled
+1074  Eilhart after defence owner=wh_main_emp_empire_separatists site=nil map=nil battle=1
+1075  eilhart wh_main_emp_inf_swordsmen=3,wh_main_emp_inf_crossbowmen=1,wh_main_emp_inf_spearmen_0=3
+1076  real turn 1
+1078  next real turn 2 treasury 11817
+1079  turn=2 pool=50 gold=11817
+1080  carroburg wh_main_emp_empire ulu_crown_1 crown 0 -
+1081  marienburg wh_main_emp_empire ulu_stromfels_1 stromfels 0 -
+1082  nuln wh_main_emp_empire ulu_scrap_1 scrap 4 -
+1083  bordeleaux wh_main_emp_empire ulu_beacon_1 beacon 0 wh3_main_combi_region_middle_sea
+1084  weismund wh_main_emp_empire ulu_loaf_1 loaf 0 -
+1085  hergig wh_main_emp_empire ulu_observatory_1 observatory 0 -
+1086  averheim wh_main_emp_empire ulu_lanterns_1 lanterns 0 -
+1087  pfeildorf wh_main_emp_empire ulu_coach_1 coach 0 -
+1088  wh3_main_combi_region_carroburg phase=crown began=1 last=2 request=nil
+1089  wh3_main_combi_region_marienburg phase=stromfels began=1 last=2 request=nil
+1090  wh3_main_combi_region_nuln phase=scrap began=1 last=2 request=nil
+1091  wh3_main_combi_region_bordeleaux phase=beacon began=1 last=2 request=nil
+1092  wh3_main_combi_region_weismund phase=loaf began=1 last=2 request=nil
+1093  wh3_main_combi_region_hergig phase=observatory began=1 last=2 request=nil
+1094  wh3_main_combi_region_averheim phase=lanterns began=1 last=2 request=nil
+1095  wh3_main_combi_region_pfeildorf phase=coach began=1 last=2 request=nil
+1096  real battle: Eilhart after turn owner=wh_main_emp_empire_separatists recorded=1 gave reward=false
+1098  Grunburg now held by wh_main_emp_empire_separatists, empty exchange=true
+1099  nuln ulu_progress_chance 4
+1100  Carroburg army effects
+1101  wh3_main_combi_region_carroburg red crown=true

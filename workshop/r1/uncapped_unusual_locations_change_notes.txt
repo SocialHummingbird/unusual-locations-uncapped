@@ -1,0 +1,3 @@
+Unusual Locations Uncapped r1 · Under New Management
+
+Settlements can now attract another Unusual Location after the previous one has gone. Adds 20 new locations to Immortal Empires, each with its own painting and building icon. Both new and original locations get more chances to appear.

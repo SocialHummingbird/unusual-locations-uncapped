@@ -1,0 +1,299 @@
+## Imported twenty-location save and staged Nagash selectors
+
+0076  first tick wh3_dlc29_nag_host_of_nagash
+0077  MIGRATION 70 2 true
+0078  wh3_dlc29_nag_host_of_nagash 1 wh3_main_combi_region_black_pyramid_of_nagash 100 0 exchange 2 nil nil
+0099  guardians before 6 0
+0100  SELECT guardians 1 100 wh3_main_combi_region_black_pyramid_of_nagash
+0101  SELECT plaque 10 8 wh3_main_combi_region_black_pyramid_of_nagash
+0102  owner wh3_dlc29_nag_host_of_nagash
+0103  PLACED plaque wh3_main_combi_region_black_pyramid_of_nagash ulu_plaque_1
+
+## Embassy, retained plaque and two hostile forces
+
+0111  wh3_main_combi_region_black_pyramid_of_nagash wh3_dlc29_nag_host_of_nagash 100 Control 0 growth 0 embassy 3 nil
+0112  guards 2
+0113  priest wh2_main_lzd_skink_priest_heavens
+0115  PLACED plaque wh3_main_combi_region_black_pyramid_of_nagash ulu_plaque_1
+0117  wh3_main_combi_region_black_pyramid_of_nagash wh3_dlc29_nag_host_of_nagash 100 Control 0 growth 0 study 3 nil
+0118  host wh3_dlc24_lzd_lizardmen_invasion war true wh2_main_lzd_saurus_old_blood 11
+0119  2 wh2_main_lzd_mon_stegadon_1
+0120  1 wh2_main_lzd_cha_saurus_old_blood_0
+0121  6 wh2_main_lzd_inf_saurus_warriors_1
+0122  2 wh2_main_lzd_inf_chameleon_skinks_0
+0123  PLACED zoo wh3_main_combi_region_black_pyramid_of_nagash ulu_zoo_1
+0124  wh3_main_combi_region_black_pyramid_of_nagash wh3_dlc29_nag_host_of_nagash 100 Control 0 growth 4294967296 zoo 0 nil
+0125  1 1 1
+0130  wh3_main_combi_region_black_pyramid_of_nagash wh3_dlc29_nag_host_of_nagash 100 Control 0 growth 0 nil nil nil
+0131  host wh3_dlc26_def_dark_elves_invasion war true wh2_dlc14_def_high_beastmaster 8
+0132  1 wh2_main_lzd_mon_carnosaur_0
+0133  1 wh2_main_def_mon_war_hydra
+0134  1 wh2_dlc14_def_cha_high_beastmaster_0
+0135  4 wh2_main_def_inf_dreadspears_0
+0136  1 wh2_dlc10_def_mon_feral_manticore_0
+0137  host wh3_dlc24_lzd_lizardmen_invasion war true wh2_main_lzd_saurus_old_blood 11
+0138  2 wh2_main_lzd_mon_stegadon_1
+0139  1 wh2_main_lzd_cha_saurus_old_blood_0
+0140  6 wh2_main_lzd_inf_saurus_warriors_1
+0141  2 wh2_main_lzd_inf_chameleon_skinks_0
+
+## Quatar and Black Pyramid. Staged ticks, awakening and repeated siege callback
+
+0155  income 3200 839
+0156  SELECT brood 5 5 wh3_main_combi_region_quatar
+0157  PLACED brood wh3_main_combi_region_quatar ulu_brood_1
+0158  hatch 2 0 0
+0159  hatch 3 1 4294967296
+0160  hatch 4 1 4294967296
+0161  hatch 5 2 4294967296
+0162  hatch 6 2 4294967296
+0163  hatch 7 3 4294967296
+0164  PLACED guardians wh3_main_combi_region_black_pyramid_of_nagash ulu_guardians_1
+0165  temple 6 0
+0166  awake 6 1
+0168  3 100,100,100,100,100,100,100,100
+0169  0 75.992874145508,75.833335876465,75.833335876465,75.833335876465,75.833335876465,75.994514465332,75.99446105957,76
+0170  0 75.992874145508,75.833335876465,75.833335876465,75.833335876465,75.833335876465,75.994514465332,75.99446105957,76
+0171  zoo id 950
+
+## Altdorf and Ubersreik. Selector, toll and hiring observations
+
+0207  SELECT cask 15 3 wh3_main_combi_region_altdorf
+0208  SELECT zoo 10 5 no match
+0209  SELECT kitchen 5 5 wh3_main_combi_region_altdorf
+0210  SELECT loft 8 5 wh3_main_combi_region_altdorf
+0211  300 3315 1771
+0212  PLACED cask wh3_main_combi_region_altdorf ulu_cask_1
+0213  2 122 cask
+0223  wh3_main_combi_region_altdorf wh_main_emp_empire 300 Control 0 growth 55 rest 0 nil
+0224  1992 2 2
+0225  40 4500
+0226  2000 4490
+0228  wh3_main_combi_region_ubersreik wh_main_emp_empire 40 Control 0 growth 55 tollhouse 2000 nil
+0229  2 1 4490
+0236  hired 2 2890 0
+0237  rank 5
+0238  rank 5
+0239  before 3456 1612
+0244  SELECT arrears 15 5 wh3_main_combi_region_altdorf
+0245  PLACED arrears wh3_main_combi_region_ubersreik ulu_arrears_1
+0254  cask drunk true nil 3456 1612
+0255  2890
+0256  2889
+0258  bridge 6889 48
+
+## Food, growth, guards, hire, demolition, gyro and wizard
+
+0259  PLACED kitchen wh3_main_combi_region_altdorf ulu_kitchen_1
+0260  wh3_main_combi_region_altdorf wh_main_emp_empire 300 Control 0 growth 55 kitchen 0 nil
+0261  food 100
+0262  0
+0263  joint 1 nil kitchen
+0264  joint 2 nil kitchen
+0265  joint 0 nil regulars
+0266  joint 1 nil regulars
+0267  joint 2 nil regulars
+0268  joint 0 1 regulars
+0269  joint 1 1 regulars
+0270  joint 2 1 regulars
+0271  joint 0 2 regulars
+0272  joint 0 2 regulars
+0273  0
+0274  wh3_main_combi_region_altdorf wh_main_emp_empire 300 Control 0 growth 25 regulars 0 nil
+0276  wh3_main_combi_region_altdorf 18 emp_inf_halberdiers emp_inf_halberdiers emp_inf_halberdiers emp_inf_halberdiers emp_inf_halberdiers emp_inf_halberdiers emp_inf_swordsmen emp_inf_swordsmen emp_inf_swordsmen emp_inf_greatswords ogr_inf_ogres_0 ogr_inf_ogres_0 ogr_inf_ogres_0 emp_inf_crossbowmen emp_inf_handgunners emp_inf_handgunners emp_cav_reiksguard emp_art_mortar
+0277  stock 2 true 1 1 6889
+0278  vacant 0
+0280  kitchen demolition nil 1
+0281  PLACED gyro wh3_main_combi_region_altdorf ulu_gyro_1
+0282  airfield 1 nil
+0283  growth 55
+0284  army 14
+0286  PLACED cairn wh3_main_combi_region_ubersreik ulu_cairn_1
+0287  dwarf 3
+0288  PLACED loft wh3_main_combi_region_eilhart ulu_loft_1
+0289  loft true 1067
+
+## Manual battle, hunt roster and autoresolved oath
+
+0309  hunt 948 true 1 true nil nil
+0310  host wh2_dlc17_bst_beastmen_qb6 war true wh_dlc03_bst_beastlord 10
+0311  6 wh_dlc03_bst_inf_gor_herd_0
+0312  1 wh_dlc03_bst_cha_beastlord_0
+0313  2 wh_dlc03_bst_inf_minotaurs_0
+0314  1 wh2_dlc17_bst_mon_ghorgon_0
+0321  hunt result nil oath 3 true true
+0322  cache 1068 948 wh2_dlc17_bst_beastmen_qb6
+
+## Combined load. Pending Lord, 1,999 collected, duplicate income test and permanent decisions
+
+0344  first tick wh_main_emp_empire
+0345  wh3_main_combi_region_altdorf wh_main_emp_empire 300 Control 0 growth 55 cask 0 nil
+0346  wh3_main_combi_region_ubersreik wh_main_emp_empire 40 Control 0 growth 55 arrears 1999 nil
+0347  visitor 122 cask 122
+0348  payment 2890
+0349  after 3390
+0350  round 2
+0353  rest 2000 3389
+0355  receipt tollhouse 3389
+
+## Reikland rematch. Actual army losses, regional battle flags and qualifying capital
+
+0396  spawn 529 638
+0397  foe wh3_main_combi_region_altdorf 1061
+0399  postmatch true 1 1
+0400  SELECT cairn 10 10 wh3_main_combi_region_altdorf
+0401  SELECT gyro 10 10 wh3_main_combi_region_altdorf
+0402  capital 1300
+0403  SELECT zoo 10 5 wh3_main_combi_region_altdorf
+0405  intro 1300 5774 85
+0406  PLACED zoo wh3_main_combi_region_altdorf ulu_zoo_1
+0407  menagerie payout 6974 45
+
+## Game UI icon paths
+
+0408  1 bugmans_cask ui\buildings\icons\ulu_bugmans_cask.png
+0409  2 slayer_cairn ui\buildings\icons\ulu_slayer_cairn.png
+0410  3 stranded_gyro ui\buildings\icons\ulu_stranded_gyro.png
+0411  4 menagerie ui\buildings\icons\ulu_menagerie.png
+0412  5 pigeon_loft ui\buildings\icons\ulu_pigeon_loft.png
+0413  6 halfling_kitchen ui\buildings\icons\ulu_halfling_kitchen.png
+0414  7 dwarf_toll ui\buildings\icons\ulu_dwarf_toll.png
+0415  8 misplaced_plaque ui\buildings\icons\ulu_misplaced_plaque.png
+0416  9 sleeping_guardians ui\buildings\icons\ulu_sleeping_guardians.png
+0417  10 squig_infestation ui\buildings\icons\ulu_squig_infestation.png
+
+## Skipped AI turns. Each season reports turn, treasury, net income and last payment
+
+0429  season 2 10320 3415 2
+0432  season 3 14935 3415 3
+0436  season 4 19550 3415 4
+0437  season 5 24165 3415 5
+0438  season 6 28780 3415 6
+0439  season 7 33395 3415 7
+0440  8 true
+0442  season 9 42625 3415 9
+0443  season 10 47240 3415 10
+0444  discovery 11 wh3_main_combi_region_grunburg mc_warpstone_meteor
+0445  season 11 51855 3415 11
+0446  search 11 mc_warpstone_meteor wh3_main_minor_cult_warpstone_meteor_1 11
+0447  75 40 false
+0448  75 40 false
+0449  wh3_main_combi_region_altdorf 529 638
+
+## Reused region, hunt, live siege, razing and transfer
+
+0451  forced nil 951
+0453  hunt nil 951
+0454  host wh3_dlc26_def_dark_elves_invasion war true wh2_dlc14_def_high_beastmaster 8
+0455  1 wh2_main_lzd_mon_carnosaur_0
+0456  1 wh2_main_def_mon_war_hydra
+0457  1 wh2_dlc14_def_cha_high_beastmaster_0
+0458  4 wh2_main_def_inf_dreadspears_0
+0459  1 wh2_dlc10_def_mon_feral_manticore_0
+0460  PLACED brood wh3_main_combi_region_altdorf ulu_brood_1
+0461  pen 3 90 false
+0463  broods 3 false false 90 11
+0464  escaped 951 wh3_main_combi_region_altdorf false 100,100,100,100,100,100,100,100
+0467  broods 3 false false 90 11
+0468  escaped 951 wh3_main_combi_region_altdorf false 100,100,100,100,100,100,100,100
+0470  side 122 66 wh_main_emp_empire
+0471  siege false wh3_main_combi_region_altdorf
+0473  tamer true nil
+0474  broods 3 false false 100 12
+0476  tamer confirmed true 3 nil
+0477  PLACED brood wh3_main_combi_region_ubersreik ulu_brood_1
+0478  issued 100 false
+0479  assault wh3_main_combi_region_ubersreik 498 617
+0480  besieger wh3_main_combi_region_ubersreik 1082
+0482  siege 12 3 false false 100
+0483  invader 1082 wh3_main_combi_region_ubersreik false 100 100
+0486  siege 12 3 false false 100
+0487  invader 1082 wh3_main_combi_region_ubersreik false 100 100
+0489  player true
+0491  siege 12 3 false false 100
+0492  invader 1082 wh3_main_combi_region_ubersreik false 100 100
+0495  siege 12 3 false false 100
+0496  invader 1082 wh3_main_combi_region_ubersreik false 100 100
+0498  12 false
+0500  siege 12 0 true true 150
+0501  invader 1082 wh3_main_combi_region_ubersreik true 75.99137878418 76
+0503  siege 12 0 true true 150
+0504  invader 1082 wh3_main_combi_region_ubersreik true 75.99137878418 76
+0505  repeat 75.99137878418
+0507  after defeat 13 true rebels nil nil nil
+0508  tamer carried true
+0510  PLACED loft wh3_main_combi_region_ubersreik ulu_loft_1
+0511  reuse loft ulu_loft_1 mc_ulu_loft
+0512  capture wh_main_emp_wissenland nil
+0513  PLACED guardians wh3_main_combi_region_altdorf ulu_guardians_1
+0514  sleep guardians
+0515  PLACED loft wh3_main_combi_region_eilhart ulu_loft_1
+0516  loaded loft loft
+0517  temple true
+0519  temple 6 0
+0520  loom wh3_main_combi_region_altdorf
+0521  assault wh3_main_combi_region_altdorf 520 647
+0522  besieger wh3_main_combi_region_altdorf 1083
+0524  false true true wh3_main_combi_region_marienburg
+0526  13 false
+0528  wh3_main_combi_region_eilhart true loft true
+
+## Companion mods, reload and later battles
+
+0530  first tick wh_main_emp_empire
+0531  suite reload 13 6 guardians true loft
+0532  pending true false
+0534  first tick wh_main_emp_empire
+0535  assault setup wh2_main_lzd_lizardmen_qb1 guardians
+0560  spawn 524 650
+0561  foe wh3_main_combi_region_altdorf 1092
+0563  combined fight 16 16 16
+0564  retained true
+0566  wh3_main_combi_region_altdorf 11 true
+0567  forces 20 20
+0569  defence 16 false true guardians nil 6 0 true true
+0570  loft true nil
+0572  town true wh3_main_combi_region_altdorf true 4 2
+0573  staged 6 100
+0575  updated true
+0577  defence 17 true false awake true 6 1 false true
+0578  loft true nil
+0580  real awake true 4 2 1
+0581  repeat awake 1
+0582  wall wh_main_special_settlement_altdorf_5_emp true
+0583  wall downgrade true awake 6 1
+0585  PLACED guardians wh3_main_combi_region_ubersreik ulu_silent_1
+0592  wh_main_emp_settlement_minor_3
+0593  walls false silent
+0595  wh_main_emp_settlement_minor_3
+0596  wh_main_emp_garrison_2
+0597  minor check false silent 0
+0598  after fight 17 16 16
+
+## Nagash reload and staged research callback
+
+0600  first tick wh3_dlc29_nag_host_of_nagash
+0601  wh3_main_combi_region_black_pyramid_of_nagash wh3_dlc29_nag_host_of_nagash 100 Control 0 growth 0 awake 0 nil
+0602  wh3_main_combi_region_quatar wh3_dlc29_nag_host_of_nagash 50 Control 0 growth 0 brood 0 nil
+0603  restored true 4 2 1 0 3 950
+0604  host wh3_dlc26_def_dark_elves_invasion war true wh2_dlc14_def_high_beastmaster 8
+0605  1 wh2_main_lzd_mon_carnosaur_0
+0606  1 wh2_main_def_mon_war_hydra
+0607  1 wh2_dlc14_def_cha_high_beastmaster_0
+0608  4 wh2_main_def_inf_dreadspears_0
+0609  1 wh2_dlc10_def_mon_feral_manticore_0
+0610  host wh3_dlc24_lzd_lizardmen_invasion war true wh2_main_lzd_saurus_old_blood 11
+0611  2 wh2_main_lzd_mon_stegadon_1
+0612  1 wh2_main_lzd_cha_saurus_old_blood_0
+0613  6 wh2_main_lzd_inf_saurus_warriors_1
+0614  2 wh2_main_lzd_inf_chameleon_skinks_0
+0616  PLACED plaque wh3_main_combi_region_black_pyramid_of_nagash ulu_plaque_1
+0617  research one 1 nil
+0618  research one 1 nil
+0619  research two 2 nil
+0620  research three 3 ulu_plaque
+0621  research four 3 ulu_plaque
+0622  hunt remains 950
+0624  separate plaque embassy true 2 3 950
+0625  restored hatch t2 0
+0626  restored hatch t3 1

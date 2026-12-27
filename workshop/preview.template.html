@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Unusual Locations Uncapped · Workshop preview · r2</title>
+<style>
+*{box-sizing:border-box}
+:root{--gold:#e4c17e;--vellum:#f6edda;--edge:#38485e;--subtle:#afbfd3;--text:#dce3ef}
+body{margin:0;color:var(--text);background:#0e1520;font:17px/1.6 system-ui,sans-serif}
+main{width:min(1050px,94%);margin:auto}
+header,nav,.controls,.actions,footer{display:flex;align-items:center;gap:1.1rem}
+header{padding:24px 0;flex-wrap:wrap}
+header img{width:84px;height:84px;border:1px solid #8b7656}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.15;margin:0;color:var(--vellum)}
+h1{font-size:clamp(1.7rem,4vw,2.8rem)}
+.eyebrow,nav,.controls,footer{font-size:.85rem}
+.subtitle{color:var(--subtle);font-family:Georgia,serif;font-style:italic;font-size:1.25rem}
+.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.15em;font-size:.71rem;font-weight:650;margin:0 0 6px}
+nav{margin-left:auto}
+a{color:var(--gold);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:white}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+img{max-width:100%;display:block}
+#full{display:block;background:#0a1019}
+#main-photo{width:100%;aspect-ratio:16/9;height:auto;object-fit:contain}
+.controls{justify-content:space-between;padding:12px 0;gap:12px}
+.actions{gap:8px}
+#count{color:var(--subtle);font-variant-numeric:tabular-nums;min-width:60px;text-align:center}
+button{font:inherit;font-size:1rem;cursor:pointer;border:1px solid #6d546d;border-radius:3px;padding:2px 14px;background:#18253a;color:var(--vellum)}
+button:hover{background:#253e5f}
+#thumbs{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;padding:2px}
+#thumbs a{display:block;opacity:.74;position:relative}
+#thumbs a:hover,#thumbs a[aria-current=true]{opacity:1;outline:2px solid var(--gold);outline-offset:1px}
+#thumbs img{width:100%;aspect-ratio:16/9;object-fit:contain}
+article{margin:42px auto 62px;width:min(100%,630px);border-top:1px solid var(--edge);padding-top:30px}
+h2{font-size:clamp(1.6rem,3vw,2.05rem);margin:2.8rem 0 1rem}
+article .eyebrow+h2{margin-top:12px}
+p{margin:.9rem 0}
+strong{color:var(--vellum)}
+figure{margin:1.6rem 0 2rem}
+figure a{display:block;width:fit-content;max-width:100%;margin:auto}
+figure img{width: min(100%, 640px);margin:auto;height:auto}
+figcaption{font-size:1rem;color:#d9ced7;line-height:1.55;border-left:2px solid #af9057;padding:0 0 0 15px;margin:13px auto 0}
+figcaption em{font-style:normal}
+footer{border-top:1px solid var(--edge);padding:22px 0 48px;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:790px){
+header{gap:.8rem;padding:16px 0}header img{width:62px;height:62px}nav{margin:0;width:100%}
+#thumbs{grid-template-columns:repeat(4,1fr);gap:6px}
+body{font-size:16px}.eyebrow{font-size:.63rem}.controls{padding:10px 0}article{margin-top:28px;padding-top:22px}
+button{padding:5px 13px}h2{margin-top:2.1rem}figure{margin:1.4rem 0}
+}
+@media(max-width:375px){header img{width:48px;height:48px}h1{font-size:1.45rem}nav{gap:12px;font-size:.79rem}}
+</style>
+<main>
+<header>
+  <a href="cover.png" aria-label="View the Workshop cover"><img src="cover.png" alt=""></a>
+  <div><div class="eyebrow">Workshop preview · r2</div><h1>Unusual Locations Uncapped</h1><div class="subtitle">Under New Management</div></div>
+  <nav aria-label="Preview"><a href="#gallery">Gallery</a><a href="#description">Description</a><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991">Steam Workshop ↗</a></nav>
+</header>
+<section id="gallery" aria-label="Workshop gallery" tabindex="0">
+  <a id="full" href="@MAIN@" target="_blank" rel="noopener"><img id="main-photo" src="@MAIN@" alt="@CAPTION@"></a>
+  <div class="controls">
+    <div class="actions"><button type="button" id="prev" aria-label="Previous image">←</button>
+    <span id="count" aria-live="polite">01 / @COUNT@</span>
+    <button type="button" id="next" aria-label="Next image">→</button></div>
+    <a id="original" href="@MAIN@" target="_blank" rel="noopener">Full size ↗</a>
+  </div>
+  <div id="thumbs">
+@THUMBS@
+  </div>
+</section>
+<article id="description">
+<div class="eyebrow">Workshop description</div>
+@DESCRIPTION@
+</article>
+<footer><a href="#gallery">↑ Back to gallery</a><a href="../uncapped_unusual_locations_offline_description.txt">Open Offline BBCode</a></footer>
+</main>
+<script>
+const thumbs=Array.from(document.querySelectorAll('#thumbs a'));
+const photo=document.getElementById('main-photo');
+let current=0;
+function show(index){
+  current=(index+thumbs.length)%thumbs.length;
+  thumbs.forEach((a,i)=>a.setAttribute('aria-current',String(i===current)));
+  const active=thumbs[current];
+  photo.src=active.href;
+  photo.alt=active.firstElementChild.alt;
+  document.getElementById('full').href=active.href;
+  document.getElementById('original').href=active.href;
+  document.getElementById('count').textContent=String(current+1).padStart(2,'0')+' / '+String(thumbs.length).padStart(2,'0');
+}
+thumbs.forEach((a,i)=>a.addEventListener('click',event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();
+  show(i);
+}));
+document.getElementById('prev').onclick=()=>show(current-1);
+document.getElementById('next').onclick=()=>show(current+1);
+document.getElementById('gallery').addEventListener('keydown',e=>{
+  if(e.key!=='ArrowRight' && e.key!=='ArrowLeft')return;
+  e.preventDefault();
+  show(current+(e.key==='ArrowRight'?1:-1));
+  if(e.target.closest('#thumbs'))thumbs[current].focus();
+});
+</script>
+</html>

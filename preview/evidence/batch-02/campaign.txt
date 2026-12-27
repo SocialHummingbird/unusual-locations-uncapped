@@ -1,0 +1,240 @@
+Selected game readings in run order. The report describes staging and build changes.
+
+upgrade 1 60 wh3_main_combi_region_altdorf wh3_main_combi_region_altdorf 6000
+restored wh3_main_combi_region_altdorf exchange 2
+status 1 caps wh3_main_combi_region_grunburg caps 0 nil nil nil nil 6000 wh_main_grn_inf_night_goblin_fanatics
+before 3 true true
+status 1 workshop wh3_main_combi_region_eilhart workshop 0 nil nil nil nil 6000
+status 1 dragon wh3_main_combi_region_altdorf dragon 0 nil nil nil nil 6000
+status 1 dancers wh3_main_combi_region_ubersreik dancers 0 nil nil nil nil 6000 wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0
+surplus 4
+status 1 caps wh3_main_combi_region_grunburg squigs 0 nil nil nil nil 3500 wh_dlc06_grn_inf_squig_herd_0,wh_dlc06_grn_inf_squig_herd_0,wh_dlc06_grn_inf_squig_herd_0,wh_dlc06_grn_inf_squig_herd_0,wh_dlc06_grn_inf_squig_herd_0
+status 1 workshop wh3_main_combi_region_eilhart workshop 0 ulu_workshop nil nil nil 3500
+status 1 dancers wh3_main_combi_region_ubersreik dancers 0 nil nil nil nil 3500 wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0
+status right false false 4
+status 1 pits wh3_main_combi_region_altdorf pits 0 nil nil nil nil 3500 wh2_dlc16_skv_cha_packmaster_0,wh2_main_skv_mon_rat_ogres,wh2_main_skv_mon_rat_ogres
+RECRUITED wh2_dlc16_skv_mon_hell_pit_abomination_ror_0 0 1300
+TRAIT true 1
+sacked true
+stock wh2_main_skv_clan_skryre 1 1 0
+status 1 garden wh3_main_combi_region_eilhart garden 0 nil nil nil nil 1300 wh2_dlc13_emp_cav_empire_knights_ror_1
+stock wh2_main_skv_clan_skryre 2 2 1
+corpse wh_main_vmp_vampire_counts 500
+status 1 garden wh3_main_combi_region_ka_sabar crypt 0 nil nil nil nil 1300 wh_main_vmp_inf_skeleton_warriors_1,wh_main_vmp_inf_skeleton_warriors_1,wh_main_vmp_inf_skeleton_warriors_1,wh_main_vmp_inf_grave_guard_0,wh_main_vmp_inf_grave_guard_0,wh_main_vmp_inf_grave_guard_0,wh_main_vmp_inf_skeleton_warriors_0,wh_main_vmp_inf_skeleton_warriors_0,wh_main_vmp_inf_skeleton_warriors_0,wh_main_vmp_inf_zombie,wh_main_vmp_inf_zombie,wh_main_vmp_inf_zombie,wh_main_vmp_inf_crypt_ghouls,wh_main_vmp_inf_crypt_ghouls,wh_main_vmp_mon_fell_bats,wh_main_vmp_mon_fell_bats
+corpse wh_main_vmp_vampire_counts 600
+skaven 99
+skaven 69
+status 1 sotek wh3_main_combi_region_eilhart sotek 1 nil nil nil nil 1300 wh2_dlc12_lzd_inf_skink_red_crested_0
+skirmish true nil
+skaven 9
+status 1 sotek wh3_main_combi_region_eilhart sotek3 3 nil nil nil nil 1300 wh2_dlc12_lzd_inf_skink_red_crested_0,wh2_dlc12_lzd_inf_skink_red_crested_0,wh2_dlc12_lzd_inf_skink_red_crested_0
+skaven 0
+natural 2 false 3147 42601 wh3_main_combi_region_altdorf
+natural 3 false 2518 43666 wh3_main_combi_region_altdorf
+natural 5 true 3147 45796 wh3_main_combi_region_altdorf
+natural 8 true 3147 48991 wh3_main_combi_region_altdorf
+status 8 dancers wh3_main_combi_region_ubersreik dancers 0 nil nil nil nil 48991 wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0
+status 9 dancers wh3_main_combi_region_ubersreik dancers 0 nil nil nil nil 50056 wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0
+Search pits true wh3_main_combi_region_nuln
+Search caps true wh3_main_combi_region_karak_ziflin
+Search roost true wh3_main_combi_region_nan_gau
+Search garden true wh3_main_combi_region_nuln
+Search sotek true wh3_main_combi_region_hexoatl
+Search workshop true wh3_main_combi_region_marienburg
+Search akshina true wh3_main_combi_region_kislev
+Search manann true wh3_main_combi_region_marienburg
+Search dancers true wh3_main_combi_region_laurelorn_forest
+Search dragon true wh3_main_combi_region_marienburg
+harbour wh3_main_combi_region_river_reik
+beacon 100 100
+sea 423 704 true true wh3_main_combi_region_southern_sea_of_chaos true true true
+beacon 100 100
+sea 379 566 true true wh3_main_combi_region_middle_sea true false false
+beacon 100 91.66667175293
+status 11 dancers wh3_main_combi_region_ubersreik dancers 0 nil nil nil nil 56386 wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0
+status 12 dancers wh3_main_combi_region_ubersreik dancers 0 nil nil nil nil 59554 wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0
+natural 26 false 2518 103004 wh3_main_combi_region_ubersreik
+status 26 dancers wh3_main_combi_region_ubersreik dancers 0 nil nil nil nil 103004 wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0
+Discovery 26 26
+loc wh3_main_combi_region_marienburg mc_ulu_stromfels
+WardSave 9 wh_main_emp_empire true true 3125
+status 9 caps wh3_main_combi_region_grunburg squigs 0 nil nil nil nil 50056 wh_dlc06_grn_inf_squig_herd_0,wh_dlc06_grn_inf_squig_herd_0,wh_dlc06_grn_inf_squig_herd_0,wh_dlc06_grn_inf_squig_herd_0,wh_dlc06_grn_inf_squig_herd_0
+losses 99 100 100 100 100 100 100 100 100 100 100
+losses 99 100 100 100 100 100 100 100 100 100 100
+losses 100 97.994003295898 97.5 97.5 97.5 97.5 97.77799987793 97.77799987793 96.666999816895 98 97.726997375488
+losses 99 97.994003295898 97.5 97.5 97.5 97.5 97.77799987793 97.77799987793 96.666999816895 98 97.726997375488
+inUbersreik wh3_main_combi_region_ubersreik true
+after wh3_main_combi_region_altdorf false
+defence wh3_main_combi_region_helmgart settlement_unfortified true true
+afterDef 9 settlement_unfortified true true false true true
+status 9 dancers wh3_main_combi_region_ubersreik dancers 0 nil nil nil nil 51305 wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0
+status 11 dancers wh3_main_combi_region_ubersreik dancers 0 nil nil nil nil 53685 wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0
+defence wh3_main_combi_region_ubersreik settlement_unfortified true true
+afterDef 12 settlement_unfortified true true true false true
+ended 13 wh3_dlc26_vmp_templehof_qb nil nil -1
+reclaim wh_main_emp_empire nil nil
+reuse ulu_beacon_1
+status 1 caps wh3_main_combi_region_grunburg growers 0 nil nil nil nil 6000 wh_main_grn_cha_night_goblin_shaman,wh_main_grn_inf_night_goblin_fanatics,wh_main_grn_inf_night_goblin_fanatics_1
+status 1 workshop wh3_main_combi_region_eilhart workshop 0 ulu_workshop nil nil nil 6000
+status 1 dragon wh3_main_combi_region_altdorf dragon 0 nil nil wh3_dlc26_vmp_templehof_qb 949 6000
+magic 4 true 2518
+status 1 workshop wh3_main_combi_region_eilhart guild 0 nil nil nil nil 5000
+status 1 dragon wh3_main_combi_region_altdorf dragon 0 nil nil wh3_dlc26_vmp_templehof_qb 949 5000
+host wh3_dlc26_vmp_templehof_qb true wh2_dlc11_vmp_bloodline_blood_dragon 8 wh3_main_combi_region_altdorf
+status 1 caps wh3_main_combi_region_grunburg growers 0 nil nil nil nil 35000 wh_main_grn_cha_night_goblin_shaman,wh_main_grn_inf_night_goblin_fanatics,wh_main_grn_inf_night_goblin_fanatics_1
+status 1 workshop wh3_main_combi_region_eilhart guild 0 nil nil nil nil 35000
+status 1 dragon wh3_main_combi_region_altdorf dragon 0 nil nil wh3_dlc26_vmp_templehof_qb 949 35000
+status 1 dancers wh3_main_combi_region_ubersreik dancers 0 nil nil nil nil 35000 wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0
+trained 1068 true true 1
+challenger wh2_dlc11_vmp_bloodline_blood_dragon 1065 true wh3_main_combi_region_altdorf 520 647 525 636
+caster 447 658 wh3_main_combi_region_marienburg true
+battle land_normal true false true 1065 949 wh3_dlc26_vmp_templehof_qb
+status 1 dragon wh3_main_combi_region_altdorf keep 0 nil nil wh3_dlc26_vmp_templehof_qb 949 36688 wh_dlc02_vmp_cav_blood_knights_0
+noToll false 36688 1468 wh3_main_combi_region_altdorf
+trainedUnit 2 8100 wh_main_emp_art_mortar 4 province_recruitment ulu_drill ulu_rifling
+trainedUnit 2 8101 wh_main_emp_inf_swordsmen 0 province_recruitment ulu_drill
+Reikland order 2
+outside orders 2 35498
+trainedUnit 3 8115 wh_main_emp_inf_swordsmen 0 province_recruitment
+trainedUnit 3 8116 wh_main_emp_art_mortar 0 province_recruitment
+shut true true true
+casterKept true
+same 3 16 wh3_main_combi_region_marienburg
+manual 12 false
+status 12 dancers wh3_main_combi_region_ubersreik dancers 0 nil nil nil nil 54500 wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0
+MANUAL_POST 12 true ulu_dancers_1 true
+status 12 dancers wh3_main_combi_region_ubersreik dancers 0 nil nil nil nil 54500
+MANUAL_RESULT 12 settlement_unfortified true true false true false -1
+DEPARTED 13 wh3_dlc26_vmp_templehof_qb nil nil -1
+AFTER_RELOAD 4 wh3_main_combi_region_marienburg 16 true false true true true
+AFTER_RELOAD 569 wh_main_emp_cha_karl_franz_0 0 false
+AFTER_RELOAD 567 wh_main_emp_inf_halberdiers 0 false
+AFTER_RELOAD 565 wh_main_emp_inf_swordsmen 0 false
+AFTER_RELOAD 566 wh_main_emp_inf_swordsmen 0 false
+AFTER_RELOAD 8101 wh_main_emp_inf_swordsmen 0 false ulu_drill
+AFTER_RELOAD 8115 wh_main_emp_inf_swordsmen 0 false
+AFTER_RELOAD 561 wh2_dlc13_emp_inf_greatswords_ror_0 0 false
+AFTER_RELOAD 8096 wh_main_emp_inf_greatswords 0 false
+AFTER_RELOAD 8097 wh_main_emp_inf_greatswords 0 false
+AFTER_RELOAD 8098 wh_main_emp_inf_greatswords 0 false
+AFTER_RELOAD 562 wh_main_emp_inf_handgunners 0 false
+AFTER_RELOAD 568 wh_main_emp_inf_handgunners 0 false
+AFTER_RELOAD 563 wh_main_emp_cav_reiksguard 1 false
+AFTER_RELOAD 564 wh_main_emp_art_mortar 0 true
+AFTER_RELOAD 8100 wh_main_emp_art_mortar 4 true ulu_drill ulu_rifling
+AFTER_RELOAD 8116 wh_main_emp_art_mortar 0 true
+CROW_enemy false true
+CROW_target 1072 wh3_main_combi_region_marienburg wh_main_emp_empire false true
+CROW_fell 128 wh3_main_combi_region_altdorf 1072 false
+CROW_result 1072 false
+CROW_result true false
+CROW_target 1073 wh3_main_combi_region_marienburg wh_main_emp_empire false true
+CROW_immortal 1073 true
+CROW_fell 103 wh3_main_combi_region_altdorf 1073 false
+CROW_result 1073 false
+ROR_base 1 1
+ROR_pits 2 2
+CROW_target 1076 wh3_main_combi_region_marienburg wh_main_emp_empire false true
+CROW_immortal 1076 16876 true
+CROW_fell 89 wh3_main_combi_region_altdorf 1076 false
+CROW_survived 16876 true true
+CROW_details 16876 true wh_main_emp_bright_wizard false
+CROW_sack nil -1
+CROW_wounded true 1077 false
+GARDEN_local 546 625 wh3_main_combi_region_ka_sabar wh_main_vmp_mannfred_von_carstein false
+GARDEN_inside wh3_main_combi_region_grunburg true
+GARDEN_recruitIn false
+GARDEN_outside wh3_main_combi_region_altdorf false false
+GARDEN_corpse table
+ROR_real 2
+GARDEN_fighters wh3_main_combi_region_grunburg 555 626 true
+GARDEN_fighters wh3_main_combi_region_grunburg 540 621 false
+GARDEN_start 100 true
+GARDEN_end 100
+GARDEN_where false 555 626 564 631 false 77.734375
+GARDEN_second wh3_main_combi_region_grunburg 541 626
+GARDEN_yield wh3_main_combi_region_grunburg 1875 0
+ROR_new wh3_dlc29_nag_host_of_nagash wh3_main_combi_region_black_pyramid_of_nagash 1 wh3_main_combi_region_black_pyramid_of_nagash 1
+ROR_capacity 1 1 1 6000
+ROR_capacity 2 2 1 56000
+ROR_slots 11 ulu_pits_1 0
+ROR_selected wh3_main_combi_region_black_pyramid_of_nagash 1 56000
+ROR_obtained wh3_dlc29_nag_host_of_nagash 1 wh2_dlc16_skv_mon_hell_pit_abomination_ror_0 8078 54020
+ROR_new wh2_main_skv_clan_mors wh3_main_combi_region_misty_mountain 1 wh3_main_combi_region_kradtommen 1
+ROR_slots 9 ulu_pits_1 10
+ROR_selected wh3_main_combi_region_misty_mountain 1 56000
+ROR_both wh2_main_skv_clan_mors 41 51600 2 8088,8089 2 0
+ROR_owner wh3_main_combi_region_misty_mountain wh3_main_combi_region_misty_mountain false false 10
+FINAL_Skaven 100
+FINAL_pit wh2_main_skv_clan_mors wh3_main_combi_province_blightwater false false MILITARY_FORCE_ACTIVE_STANCE_TYPE_SET_CAMP false 100
+FINAL_pit wh2_main_skv_clan_skryre wh3_main_combi_province_blightwater false true MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT false 100
+FINAL_pit wh_main_dwf_dwarfs wh3_main_combi_province_blightwater true false MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT false 100
+FINAL_pit wh_main_emp_empire wh3_main_combi_province_blightwater false false MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT false 100
+FINAL_pit wh2_main_skv_clan_pestilens wh3_main_combi_province_the_lost_valley false false MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT false 100
+FINAL_immune true
+FINAL_pit wh2_main_skv_clan_mors wh3_main_combi_province_blightwater false false MILITARY_FORCE_ACTIVE_STANCE_TYPE_SET_CAMP false 97.5
+FINAL_pit wh2_main_skv_clan_skryre wh3_main_combi_province_blightwater false true MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT false 97.5
+FINAL_pit wh_main_dwf_dwarfs wh3_main_combi_province_blightwater true false MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT false 98
+FINAL_pit wh_main_emp_empire wh3_main_combi_province_blightwater false false MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT false 97.5
+FINAL_enter2 false 781 380
+FINAL_garrison2 true 95
+FINAL_garrisonAfter2 true 95
+FINAL_checks 1 true 60
+FINAL_retain 2 true wh2_main_skv_clan_mors true
+FINAL_pitClose true 1 0 11
+FINAL_powder true true 12 wh3_main_combi_region_misty_mountain
+FINAL_gar false
+FINAL_afterLoad 2 wh2_main_skv_clan_mors true 2 2 true
+FINAL_powderStores workshop true true true 417 52
+FINAL_closed true
+FINAL_powderStores workshop true false false 417 52
+FINAL_stock_after 1 0 12
+FINAL_port true 100
+FINAL_portSetup wh_main_emp_port_1 100
+FINAL_damage 0
+FINAL_destroyed nil false
+FINAL_immediate 4 caps ulu_caps true
+GARDEN_player wh_main_vmp_schwartzhafen wh3_main_combi_region_castle_drakenhof wh3_main_combi_region_castle_drakenhof false 8 wh_main_sc_vmp_vampire_counts
+GARDEN_cash 6000 500
+GARDEN_top 26000 2500
+GARDEN_crypt crypt false
+GARDEN_sealed true
+GARDEN_enrol 26000 9
+GARDEN_button true hover
+GARDEN_reenabled false
+GARDEN_restore false
+GARDEN_final false raise_disabled false renown_disabled false Raise the Dead [[col:yellow]] <5>[[/col]]
+GARDEN_final_base crypt false
+GARDEN_final_seal true
+GARDEN_final true raise_disabled true renown_disabled false The priests of Morr have sealed the graves in this region.
+GARDEN_final_removed true
+CROW_VISION before wh3_main_cth_the_western_provinces true true
+CROW_VISION before wh3_main_cth_the_northern_provinces true true
+CROW_VISION before wh3_main_ksl_the_ice_court true true
+CROW_VISION before wh3_main_ksl_the_great_orthodoxy true true
+CROW_TEST before enemyHero 1061 wh3_main_combi_region_altdorf 0 enemyLord 0 outside 0 friendly 0 Roost false
+CROW_TEST with enemyHero 1061 wh3_main_combi_region_altdorf -40 enemyLord -40 outside 0 friendly 0 Roost true
+CROW_TEST repeat enemyHero 1061 wh3_main_combi_region_altdorf -40 enemyLord -40 outside 0 friendly 0 Roost true
+CROW_VISION after wh3_main_cth_the_western_provinces true true
+CROW_VISION after wh3_main_cth_the_northern_provinces true true
+CROW_VISION after wh3_main_ksl_the_ice_court true true
+CROW_VISION after wh3_main_ksl_the_great_orthodoxy true true
+CROW_TEST moved enemyHero 1061 wh3_main_combi_region_eilhart 0 enemyLord -40 outside 0 friendly 0 Roost true
+CROW_TEST returned enemyHero 1061 wh3_main_combi_region_altdorf -40 enemyLord -40 outside 0 friendly 0 Roost true
+CROW_TEST sacked enemyHero 1061 wh3_main_combi_region_altdorf 0 enemyLord 0 outside 0 friendly 0 Roost false
+CROW_VISION hidden wh3_main_cth_the_western_provinces false false
+CROW_VISION hidden wh3_main_cth_the_northern_provinces false false
+CROW_VISION hidden wh3_main_ksl_the_ice_court false false
+CROW_VISION hidden wh3_main_ksl_the_great_orthodoxy false false
+CROW_VISION revealed wh3_main_cth_the_western_provinces false false
+CROW_VISION revealed wh3_main_cth_the_northern_provinces false false
+CROW_VISION revealed wh3_main_ksl_the_ice_court false false
+CROW_VISION revealed wh3_main_ksl_the_great_orthodoxy false false
+CROW_VISION later wh3_main_cth_the_western_provinces false false
+CROW_VISION later wh3_main_cth_the_northern_provinces false false
+CROW_VISION later wh3_main_ksl_the_ice_court false false
+CROW_VISION later wh3_main_ksl_the_great_orthodoxy false false
+status 1 garden wh3_main_combi_region_ka_sabar crypt 0 nil nil nil nil 6000 wh_main_vmp_inf_skeleton_warriors_1,wh_main_vmp_inf_skeleton_warriors_1,wh_main_vmp_inf_skeleton_warriors_1,wh_main_vmp_inf_grave_guard_0,wh_main_vmp_inf_grave_guard_0,wh_main_vmp_inf_grave_guard_0,wh_main_vmp_inf_skeleton_warriors_0,wh_main_vmp_inf_skeleton_warriors_0,wh_main_vmp_inf_skeleton_warriors_0,wh_main_vmp_inf_zombie,wh_main_vmp_inf_zombie,wh_main_vmp_inf_zombie,wh_main_vmp_inf_crypt_ghouls,wh_main_vmp_inf_crypt_ghouls,wh_main_vmp_mon_fell_bats,wh_main_vmp_mon_fell_bats
+
+Castle Drakenhof, second reading after closure
+GARDEN_final false raise_disabled false renown_disabled false Raise the Dead [[col:yellow]] <5>[[/col]]

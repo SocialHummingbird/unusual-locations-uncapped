@@ -1,0 +1,111 @@
+"""Binary WH3 records shared by the pack builder and the independent checks."""
+
+from io import BytesIO
+from struct import calcsize, unpack
+
+# WH3 9.0.6 tables. s = UTF-8, o = optional UTF-8, i/q = signed, f = float, ? = bool.
+SCHEMA = {
+    "campaign_effect_scopes": (2, "ssosso"),
+    "effect_bonus_value_attrition_record_junctions": (0, "sss"),
+    "unit_abilities": (17, "s?sosos??so?"),
+    "unit_special_abilities": (74, "sffif?ii?fo???f??f?qoooffooooofoooosffooo????ooo?????oo???f?si?do?ooooo"),
+    "army_special_abilities": (2, "ssq?"),
+    "effect_bonus_value_military_force_ability_junctions": (0, "sss"),
+    "effect_bonus_value_unit_ability_junctions": (0, "sss"),
+    "unit_sets": (2, "s?iio"),
+    "unit_set_to_unit_junctions": (1, "?oooos"),
+    "character_traits": (3, "si?isio?"),
+    "trait_info": (1, "s"),
+    "character_trait_levels": (0, "sisi"),
+    "trait_level_effects": (0, "sssf"),
+    "effect_bonus_value_unit_record_junctions": (0, "sss"),
+    "effect_bonus_value_ids_unit_sets": (0, "sss"),
+    "unit_purchasable_effects_categories": (0, "ss"),
+    "unit_purchasable_effects": (2, "sssso"),
+    "unit_purchasable_effect_sets": (0, "ss?"),
+    "effect_bundles_to_effects_junctions": (3, "sssfs"),
+    "building_chain_availability_sets": (0, "ss"),
+    "building_chain_set_items": (0, "o?so"),
+    "building_chains": (10, "sooo?soio??"),
+    "building_culture_variants": (5, "sooooo?o?o"),
+    "building_effects_junction": (0, "sssfffs"),
+    "building_levels": (3, "ssiiiio??oo?o?fi?io?iioioi?"),
+    "building_set_to_building_junctions": (0, "oos?"),
+    "building_superchains": (0, "s"),
+    "settlement_type_to_building_chains_junctions": (1, "ss?"),
+    "slot_set_items": (2, "qssso"),
+    "armed_citizenry_unit_groups": (0, "s"),
+    "armed_citizenry_units_to_unit_groups_junctions": (0, "qiss"),
+    "building_level_armed_citizenry_junctions": (1, "sqs"),
+    "effects": (0, "soios?"),
+    "effect_bundles": (4, "ssssis???"),
+    "dilemmas": (3, "?ssss?oooo?"),
+    "cdir_events_dilemma_choice_details": (4, "ssoo"),
+    "cdir_events_dilemma_option_junctions": (1, "sqsos"),
+    "cdir_events_dilemma_payloads": (0, "ssqsos"),
+    "campaign_payload_ui_details": (2, "sosi"),
+    "incidents": (7, "?ss?oo?of?"),
+    "cdir_events_incident_option_junctions": (1, "qssos"),
+    "slot_sets": (1, "soso"),
+}
+
+def read(data, fmt):
+    return unpack("<" + fmt, data.read(calcsize("<" + fmt)))[0]
+
+
+def string(data, wide=False):
+    n = read(data, "H")
+    return data.read(n*2 if wide else n).decode("utf-16-le" if wide else "utf-8")
+
+
+REFERENCE = {
+    "faction_set_effect_bundles": (0, "sss"),
+    "plague_effects": (2, "soooo"),
+    "land_units": (54, "isisisssosiiiioisoissssoo?ffoiiisssfoiiiiiiiis????sssoooff??"),
+    "mercenary_pool_to_groups_junctions": (3, "siisooo"),
+    "mercenary_unit_groups": (3, "fsis?fi"),
+    "main_units": (7, "oisi?siiioiiiisiooi?ssi?so?off?s?si??i??of?i?"),
+    "agent_subtypes": (3, "s??oos?i????ooo??so??ioo?"),
+}
+
+
+def read_table(blob, name):
+    data = BytesIO(blob)
+    version, layout = (SCHEMA | REFERENCE)[name]
+    if data.read(4) == b"\xfd\xfe\xfc\xff":
+        string(data, True)
+    else:
+        data.seek(0)
+    if data.read(4) == b"\xfc\xfd\xfe\xff":
+        assert read(data, "I") == version
+    else:
+        assert version == 0
+        data.seek(-4, 1)
+    assert read(data, "?")
+    def field(kind):
+        if kind == "s":
+            return string(data)
+        if kind == "o":
+            return string(data) if read(data, "?") else None
+        return read(data, kind)
+    records = [tuple(field(k) for k in layout) for _ in range(read(data, "I"))]
+    assert data.read() == b"", name
+    return records
+
+
+
+
+SCHEMA.update({
+    **{key: REFERENCE[key] for key in ("main_units", "land_units", "mercenary_unit_groups")},
+    "unit_variants": (5, "ossss"),
+    "mercenary_pool_to_groups_junctions": REFERENCE["mercenary_pool_to_groups_junctions"],
+    "campaign_mercenary_unit_character_level_restrictions": (1, "iso"),
+    "units_to_groupings_military_permissions": (0, "ss"),
+    "projectile_bombardments": (7, "fsisffsoioi??"),
+    "effect_bonus_value_faction_junctions": (0, "sss"),
+})
+REFERENCE.update({
+    "faction_set_items": (1, "oo?soq"),
+    "cultures_subcultures": (6, "ssioooo"),
+    "factions": (6, "sqsssso?sfffffffffffffffffffffsosssfffsssooo?sssos?IIIIIII?ss"),
+})

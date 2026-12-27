@@ -1,0 +1,436 @@
+0085  first tick wh3_dlc29_nag_host_of_nagash
+0086  upgrade wh3_dlc29_nag_host_of_nagash 80 1 [table]
+0087  site exchange exchange 2 nil nil
+0111  other holdings 1
+0112  12 at 99 bell219 12 99
+0113  12 at 100 bell220 12 100
+0114  pre function
+0115  tick 13 bell220 nil
+0117  after 13 wh3_main_combi_region_black_pyramid_of_nagash wh2_main_skv_skaven_qb1 false true nil 0
+0118  wh2_main_skv_grey_seer_ruin 13 wh3_main_combi_region_black_pyramid_of_nagash false
+0119  wh2_main_skv_warlord 13 wh3_main_combi_region_black_pyramid_of_nagash true
+0120  spawn nest wh3_main_combi_region_altdorf nest
+0144  spawn maw wh3_main_combi_region_altdorf maw
+0145  site maw feast 0 nil nil
+0147  wh_main_vmp_mon_dire_wolves 1
+0148  wh3_main_ogr_inf_ironguts_0 2
+0149  wh_main_vmp_mon_fell_bats 1
+0150  wh3_main_ogr_mon_stonehorn_0 1
+0152  wh_dlc04_vmp_veh_claw_of_nagash_0 1 1 1
+0153  wh3_twa08_ogr_mon_stonehorn_0_ror 1 1 1
+0154  maw remaining 1
+0159  closed maw true
+0160  spawn field wh3_main_combi_region_altdorf field
+0161  roll 1 field1 1
+0162  roll 2 field2 2
+0163  roll 3 field3 3
+0164  roll 4 field4 4
+0165  roll 5 field4 4
+0166  escaped nil nil true
+0167  wh_main_vmp_vampire_counts_qb1 true false 1
+0169  wh_main_vmp_master_necromancer 15
+0170  spawn ice wh3_main_combi_region_altdorf ice
+0171  shelter true
+0172  site ice thaw 0 nil nil
+0174  wh_dlc08_nor_mon_war_mammoth_1 1
+0175  wh_main_vmp_mon_fell_bats 1
+0176  wh_main_vmp_mon_dire_wolves 1
+0178  closed ice true
+0179  spawn range wh3_main_combi_region_altdorf range
+0180  pilots true
+0181  site range waaagh 0 nil nil
+0199  first tick wh3_dlc29_nag_host_of_nagash
+0200  upgrade wh3_dlc29_nag_host_of_nagash 80 1
+0201  site exchange exchange 1 nil nil
+0209  closed exchange true
+0210  staged bell wh3_main_combi_region_black_pyramid_of_nagash bell45
+0211  price recheck bell45 6000
+0227  after demolition 2450 nil nil
+0228  staged nest wh3_main_combi_region_black_pyramid_of_nagash nest
+0229  site nest pair 3 hatch ulu_hatch
+0231  wh_main_vmp_mon_fell_bats 1
+0346  closed nest true
+0347  staged tank wh3_main_combi_region_black_pyramid_of_nagash tank
+0349  site tank blockhouse 0 nil nil
+0370  staged market wh3_main_combi_region_black_pyramid_of_nagash market
+0372  site market nil nil nil nil
+0373  wh_dlc04_vmp_veh_claw_of_nagash_0 1 1 1
+0374  ulu_grn_mon_crag_eater 1 1 1
+0375  wh3_twa08_ogr_mon_stonehorn_0_ror 1 1 1
+0376  wh_dlc04_emp_inf_stirlands_revenge_0 3 3 3
+0377  trait true
+0391  site range waaagh 0 nil nil
+0394  wh_main_grn_art_goblin_rock_lobber 1
+0395  wh_main_grn_art_doom_diver_catapult 1
+0398  wh_main_emp_art_helstorm_rocket_battery 1
+0400  wh_main_vmp_mon_fell_bats 1
+0401  wh_main_dwf_art_organ_gun 1
+0403  closed range true
+0404  staged prophet wh3_main_combi_region_black_pyramid_of_nagash prophet
+0406  site prophet nil nil nil nil
+0413  first tick wh_main_emp_empire
+0414  wh_main_emp_empire wh3_main_combi_region_altdorf 6000 1 80
+0415  wh_dlc04_emp_inf_stirlands_revenge_0 1 1 1
+0416  wh2_dlc13_emp_veh_steam_tank_ror_0 1 1 1
+0417  use range wh3_main_combi_region_floating_village
+0418  use nest wh3_main_combi_region_floating_village
+0419  use ice wh3_main_combi_region_zoishenk
+0420  religion wh3_main_combi_region_altdorf false
+0421  selector bell wh3_main_combi_region_altdorf
+0422  selector prophet wh3_main_combi_region_altdorf
+0423  selector nest wh3_main_combi_region_floating_village
+0424  selector tank wh3_main_combi_region_altdorf
+0425  selector ice wh3_main_combi_region_zoishenk
+0426  selector range wh3_main_combi_region_floating_village
+0427  selector saint
+0428  selector field wh3_main_combi_region_altdorf
+0429  selector maw wh3_main_combi_region_altdorf
+0430  selector market wh3_main_combi_region_altdorf
+0443  staged nest wh3_main_combi_region_floating_village nest
+0445  site nest roosted 3 nil nil
+0446  wh2_dlc15_grn_mon_wyvern_waaagh_0 2
+0447  wh_dlc04_emp_inf_stirlands_revenge_0 1 1 1
+0452  selector saint wh3_main_combi_region_altdorf
+0515  staged saint wh3_main_combi_region_altdorf saint
+0517  dedication sigmar nil
+0518  site saint sigmar 0 nil nil
+0521  wh_main_emp_cav_reiksguard 2
+0522  closed saint true
+0523  staged saint wh3_main_combi_region_altdorf saint
+0525  dedication lady nil
+0526  site saint lady 0 nil nil
+0530  wh_main_brt_cav_grail_knights 1
+0531  closed saint true
+0532  staged saint wh3_main_combi_region_altdorf saint
+0534  dedication ulric nil
+0535  site saint ulric 0 nil nil
+0539  wh3_dlc29_emp_cav_knights_of_the_white_wolf 1
+0540  closed saint true
+0541  staged saint wh3_main_combi_region_altdorf saint
+0543  dedication ursun nil
+0544  site saint ursun 0 nil nil
+0547  wh3_main_ksl_cav_war_bear_riders_1 1
+0549  closed saint true
+0550  staged tank wh3_main_combi_region_altdorf tank
+0551  trigger nil
+0553  site tank nil nil nil nil
+0554  wh_dlc04_emp_inf_stirlands_revenge_0 1 1 1
+0555  wh2_dlc13_emp_veh_steam_tank_ror_0 2 2 1
+0556  ulu_grn_mon_crag_eater 1 1 1
+0557  wh3_twa08_ogr_mon_stonehorn_0_ror 1 1 1
+0558  staged market wh3_main_combi_region_altdorf market
+0560  site market quarter 0 nil nil
+0564  wh_dlc04_emp_inf_free_company_militia_0 3
+0565  closed market true
+0566  staged range wh3_main_combi_region_altdorf range
+0568  site range nil nil nil nil
+0569  closed nest true
+0570  staged nest wh3_main_combi_region_altdorf nest
+0571  site nest chick 1 nil nil
+0574  wh2_dlc15_grn_mon_wyvern_waaagh_0 1
+0576  site nest pair 2 nil nil
+0579  wh2_dlc15_grn_mon_wyvern_waaagh_0 2
+0581  site nest pair 3 hatch ulu_hatch
+0584  wh2_dlc15_grn_mon_wyvern_waaagh_0 2
+0587  site nest eyrie 3 nil nil
+0590  wh2_dlc15_grn_mon_wyvern_waaagh_0 2
+0592  closed nest true
+0593  staged prophet wh3_main_combi_region_altdorf prophet
+0594  control -50 frenzy nil 20
+0595  site prophet frenzy 0 nil nil
+0598  wh_dlc04_emp_inf_flagellants_0 8
+0600  control -25 zeal nil 20
+0601  site prophet zeal 0 nil nil
+0604  wh_dlc04_emp_inf_flagellants_0 6
+0606  control 100 prophet nil 20
+0607  site prophet prophet 0 nil nil
+0610  wh_dlc04_emp_inf_flagellants_0 4
+0612  control 99 prophet nil 20
+0613  site prophet prophet 0 nil nil
+0616  wh_dlc04_emp_inf_flagellants_0 4
+0618  control 99 prophet nil 0
+0619  site prophet prophet 0 nil nil
+0622  wh_dlc04_emp_inf_flagellants_0 4
+0624  control 100 prophet ulu_doom 0
+0625  site prophet prophet 0 doom ulu_doom
+0628  wh_dlc04_emp_inf_flagellants_0 4
+0631  site prophet prophet 0 nil nil
+0634  wh_dlc04_emp_inf_flagellants_0 4
+0636  wh_main_chs_chaos_qb1 true nil
+0638  host wh_main_chs_chaos_qb1
+0639  force 948
+0640  owner wh_main_emp_empire
+0641  region wh3_main_combi_region_altdorf
+0642  wh_main_chs_chaos_qb1 true false 1
+0643  general wh_main_chs_lord 30 wh3_main_combi_region_altdorf 517 646 20
+0644  wh_main_chs_inf_chosen_0 6
+0645  wh_main_chs_art_hellcannon 2
+0646  wh_main_chs_inf_chaos_warriors_1 4
+0647  wh_main_chs_cav_chaos_knights_0 4
+0648  wh_main_chs_mon_chaos_spawn 2
+0649  wh_dlc01_chs_cha_chaos_lord_10 1
+0650  wh_dlc01_chs_mon_dragon_ogre_shaggoth 1
+0652  staged range wh3_main_combi_region_grunburg range
+0653  wh_main_emp_veh_steam_tank true
+0655  mortar 1 true
+0656  purchased ulu_goblin
+0657  purchased ulu_rifling
+0658  mortar 2 true
+0659  mortar 3 true
+0661  first tick wh_main_emp_empire
+0662  loaded wh_main_emp_empire 80 1
+0663  site prophet prophet 0 nil nil
+0666  wh_dlc04_emp_inf_flagellants_0 4
+0668  site range waaagh 0 nil nil
+0669  wh_main_emp_art_helstorm_rocket_battery 1
+0670  wh_main_grn_art_goblin_rock_lobber 1
+0671  wh_main_dwf_art_organ_gun 1
+0672  wh_main_grn_art_doom_diver_catapult 1
+0673  wh_dlc04_emp_inf_stirlands_revenge_0 1 1 1
+0674  ulu_grn_mon_crag_eater 1 1 1
+0675  wh3_twa08_ogr_mon_stonehorn_0_ror 1 1 1
+0676  wh2_dlc13_emp_veh_steam_tank_ror_0 2 2 1
+0678  loaded raid 30 20
+0694  after purchase 29700 20
+0695  unit ulu_grn_mon_crag_eater
+0696  wh_dlc04_emp_inf_stirlands_revenge_0 1 1 1
+0697  ulu_grn_mon_crag_eater 0 1 1
+0698  wh3_twa08_ogr_mon_stonehorn_0_ror 1 1 1
+0699  wh2_dlc13_emp_veh_steam_tank_ror_0 2 2 1
+0712  wh_dlc04_emp_inf_flagellants_0 4
+0714  wh_main_emp_cha_warrior_priest_0 1
+0715  hunt nil
+0716  wh_main_chs_chaos_qb1 false true 0
+0718  income with shrine 3642 350
+0719  staged field wh3_main_combi_region_helmgart field
+0720  field 1 field1 1
+0721  field 2 field2 2
+0722  field 3 field3 3
+0723  field 4 field4 4
+0724  field 5 field4 4
+0726  host wh_main_vmp_vampire_counts_qb1
+0727  force 950
+0728  owner wh_main_emp_empire
+0729  region wh3_main_combi_region_helmgart
+0730  wh_main_vmp_vampire_counts_qb1 true false 1
+0731  general wh_main_vmp_master_necromancer 1 wh3_main_combi_region_helmgart 486 613 15
+0732  wh_main_vmp_cha_master_necromancer_0 1
+0733  wh_main_vmp_cav_black_knights_0 2
+0734  wh_main_vmp_inf_zombie 8
+0735  wh_main_vmp_inf_grave_guard_0 4
+0737  point 487 617
+0738  487 617
+0739  vamp 85
+0740  staged ice wh3_main_combi_region_helmgart ice
+0744  after battle true 17 nil true nil
+0745  site ice thaw 0 nil nil
+0747  wh_main_emp_cav_empire_knights 1
+0748  wh_dlc08_nor_mon_war_mammoth_1 1
+0749  trade 350
+0752  trade summary 350
+0755  holdings added 16
+0756  normal search 1 nil
+0758  normal search 2 nil
+0759  normal search 3 nil
+0760  normal search 4 nil
+0761  normal search 5 nil
+0762  turn 6 true nil
+0764  normal search 6 nil
+0765  phase 6
+0767  turn 7
+0769  normal search 7 nil
+0770  normal search 8 nil
+0771  normal search 9 nil
+0772  normal search 10 nil
+0773  10
+0775  normal search 11 11
+0776  occupied wh3_main_combi_region_altdorf mc_ulu_prophet
+0777  occupied wh3_main_combi_region_marienburg mc_ulu_stromfels
+0778  occupied wh3_main_combi_region_helmgart mc_ulu_ice
+0779  occupied wh3_main_combi_region_grunburg mc_ulu_range
+0780  active
+0782  unforced placement 11 11
+0783  site stromfels stromfels 0 nil nil
+0785  wh_main_emp_inf_greatswords 1
+0786  wh_main_emp_inf_handgunners 2
+0810  first tick wh_main_emp_empire
+0811  check saved 11 80 11 true 835 1021381
+0812  wh_dlc04_emp_inf_stirlands_revenge_0 1 1 1
+0813  ulu_grn_mon_crag_eater 0 1 1
+0814  wh3_twa08_ogr_mon_stonehorn_0_ror 1 1 1
+0815  wh2_dlc13_emp_veh_steam_tank_ror_0 2 2 1
+0816  saved range waaagh
+0817  saved ice thaw
+0818  saved prophet order
+0819  saved stromfels stromfels
+0820  wyvern retained ulu_grn_mon_crag_eater 100
+0821  market wh_main_emp_empire
+0822  staged market wh3_main_combi_region_nuln market
+0823  market payment 835 1021381 1021465 84
+0824  closed market true
+0825  owner wh_main_vmp_vampire_counts wh3_main_combi_region_ka_sabar wh_main_sc_vmp_vampire_counts
+0826  owner wh_dlc08_nor_norsca wh3_main_combi_region_troll_fjord wh_dlc08_sc_nor_norsca
+0827  owner wh_main_grn_greenskins wh3_main_combi_region_eagle_eyries wh_main_sc_grn_greenskins
+0828  owner wh3_main_ogr_goldtooth wh3_main_combi_region_great_hall_of_greasus wh3_main_sc_ogr_ogre_kingdoms
+0830  ka_sabar wh_dlc04_vmp_veh_claw_of_nagash_0 1 1 1
+0831  staged field wh3_main_combi_region_ka_sabar field
+0832  necromancer barrow true
+0833  site field barrow 4 nil nil
+0835  wh_main_vmp_inf_zombie 3
+0836  wh_main_vmp_mon_fell_bats 2
+0837  wh_main_vmp_inf_crypt_ghouls 2
+0838  wh_main_vmp_inf_grave_guard_0 4
+0840  ka_sabar wh_dlc04_vmp_veh_claw_of_nagash_0 2 2 1
+0841  closed ice true
+0842  troll_fjord wh_dlc08_nor_mon_war_mammoth_ror_1 1 1 1
+0843  troll_fjord wh_pro04_nor_mon_war_mammoth_ror_0 1 1 1
+0844  staged ice wh3_main_combi_region_troll_fjord ice
+0845  site ice thaw 0 nil nil
+0846  wh_dlc08_nor_inf_marauder_spearman_0 1
+0847  wh_dlc08_nor_inf_marauder_hunters_0 1
+0848  wh_main_nor_cav_marauder_horsemen_0 1
+0849  wh_dlc08_nor_mon_war_mammoth_1 1
+0850  wh_main_nor_inf_chaos_marauders_0 3
+0851  troll_fjord wh_dlc08_nor_mon_war_mammoth_ror_1 1 1 1
+0852  troll_fjord wh_pro04_nor_mon_war_mammoth_ror_0 2 2 1
+0853  staged nest wh3_main_combi_region_eagle_eyries nest
+0854  eagle_eyries ulu_grn_mon_crag_eater 1 1 1
+0855  site nest roosted 0 nil nil
+0856  wh3_main_grn_inf_goblins_sword_shield 1
+0857  wh_main_grn_inf_goblin_archers 2
+0858  wh_main_grn_inf_orc_boyz 2
+0859  wh_main_grn_inf_goblin_spearmen 3
+0860  wh2_dlc15_grn_mon_wyvern_waaagh_0 2
+0861  wh_main_grn_cav_goblin_wolf_riders_0 1
+0862  staged tank wh3_main_combi_region_great_hall_of_greasus tank
+0863  great_hall_of_greasus wh2_dlc13_emp_veh_steam_tank_ror_0 1 1 1
+0865  leader wh3_main_ogr_greasus_goldtooth wh3_main_combi_region_great_hall_of_greasus wh3_main_ogr_goldtooth
+0866  meat false 0
+0867  staged maw wh3_main_combi_region_great_hall_of_greasus maw
+0868  fed 15
+0869  before meal wh3_main_ogr_inf_gnoblars_0 50
+0870  place 2 nil nil 50
+0871  place 4 nil nil 50
+0872  place 6 true nil 50
+0873  place 8 true nil 50
+0874  place 10 true nil 50
+0875  place 0 true true 60.000003814697
+0876  place 2 true true 60.000003814697
+0877  site maw feast 2 nil nil
+0878  wh3_main_ogr_inf_ogres_0 4
+0879  wh3_main_ogr_inf_ironguts_0 2
+0880  wh3_main_ogr_mon_stonehorn_0 1
+0881  wh3_main_ogr_inf_gnoblars_0 3
+0882  wh3_main_ogr_inf_gnoblars_flingers 1
+0884  staged bell wh3_main_combi_region_nuln bell34
+0885  begin bell34
+0886  swing bell154 51
+0887  pooled test false
+0888  state result 11 true 80 11
+0890  after swing bell171 51
+0891  with undercity 3
+0893  before toll bell219 12 99 3
+0895  before wh3_dlc29_skv_clan_scruten
+0896  before wh2_main_skv_clan_mors
+0897  before wh3_main_rogue_minor_cults
+0898  step 1 13 bell219 100
+0900  after takeover wh2_main_skv_skaven_qb1 0 nil
+0901  wh2_main_skv_art_plagueclaw_catapult 2
+0902  wh2_main_skv_cha_grey_seer_ruin_0 1
+0903  wh2_main_skv_inf_clanrats_0 4
+0904  wh2_main_skv_inf_stormvermin_0 6
+0906  retaken wh_main_emp_empire -1 0
+0907  wh_main_emp_empire
+0908  staged tank wh3_main_combi_region_nuln tank
+0909  reuse wh3_main_combi_region_nuln
+0910  closed tank true
+0911  staged market wh3_main_combi_region_kemperbad market
+0912  market test begin 835 1022765
+0914  post discovery 11 11 nil
+0915  active at 12 mc_ulu_market
+0916  active at 12 mc_ulu_ice
+0917  active at 12 mc_ulu_prophet
+0918  active at 12 mc_ulu_stromfels
+0919  active at 12 mc_ulu_field
+0920  active at 12 mc_ulu_range
+0921  active at 12 mc_ulu_maw
+0922  active at 12 mc_ulu_nest
+0924  after discovery 12 11 12
+0925  range owner true rebels
+0926  leader wh3_main_combi_region_helmgart true 20 12
+0928  closed maw true
+0929  staged maw wh3_main_combi_region_helmgart maw
+0930  feast 0 true
+0931  def false wh2_main_sc_def_dark_elves
+0932  charges 487 607 486 613
+0933  enemy squad 1107
+0935  challenge wh2_main_def_naggarond wh3_main_combi_region_helmgart 2
+0937  true
+0940  position false 483 597 487 607 87.20703125 false
+0942  retreated wh3_main_combi_region_helmgart
+0943  return wh3_main_combi_region_helmgart
+0945  first tick wh_main_emp_empire
+0946  site market market 0 pages ulu_pages
+0947  wh_dlc04_emp_inf_free_company_militia_0 3
+0948  market victory 122 122 true 12
+0949  wh_dlc04_emp_inf_stirlands_revenge_0 1 1 1
+0950  ulu_grn_mon_crag_eater 0 1 1
+0951  wh3_twa08_ogr_mon_stonehorn_0_ror 1 1 1
+0952  wh2_dlc13_emp_veh_steam_tank_ror_0 2 2 1
+0954  site market nil nil nil nil
+0955  wh_dlc04_emp_inf_stirlands_revenge_0 4 4 1
+0956  ulu_grn_mon_crag_eater 0 1 1
+0957  wh3_twa08_ogr_mon_stonehorn_0_ror 1 1 1
+0958  wh2_dlc13_emp_veh_steam_tank_ror_0 2 2 1
+0959  convoy on true 87.20703125 122
+0960  start points 34.86328125
+0962  callback movement 12 64.74609375
+0963  callback movement 12 64.74609375
+0964  callback movement 13 94.62890625
+0965  callback movement 14 100
+0966  closed maw true
+0967  staged range wh3_main_combi_region_helmgart range
+0968  attrition test wh_main_emp_cha_karl_franz_0 false 100
+0969  floor2 97.994407653809
+0970  floor4 93.983207702637
+0972  closed prophet true
+0973  real threat wh3_main_combi_region_weismund wh_main_emp_empire
+0974  staged prophet wh3_main_combi_region_weismund prophet
+0975  target wh_main_chs_chaos_qb1
+0977  AI phase 12 wh_main_chs_chaos_qb1 false
+0978  AI false true
+0980  raid wh3_main_combi_region_weismund wh_main_chs_chaos_qb1
+0981  commander 30 wh3_main_combi_region_altdorf 524 650 true 529 681
+0982  pending wh3_main_combi_region_altdorf
+0984  after raid 12 wh_main_chs_chaos_qb1 wh_main_emp_empire false nil
+0986  turn 13 true
+0987  original wh3_main_combi_region_weismund
+0988  527 648 wh3_main_combi_region_altdorf
+0989  527 648 wh3_main_combi_region_altdorf
+0991  target wh3_main_combi_region_weismund 529 681 522 685
+0992  attack wh3_main_combi_region_weismund 522 685 false
+0994  siege false
+0996  turn 14 wh3_main_combi_region_weismund false
+0997  attacker 522 685 wh3_main_combi_region_weismund false
+0999  host true 100 false nil false
+1000  issued 522 685
+1002  blocking false
+1004  redirect 14 522 685 false wh_main_emp_empire
+1005  prior siege false
+1007  normal redirect 15 522 685 false wh_main_emp_empire
+1008  turn 15 wh3_main_combi_region_weismund true
+1009  attacker 526 683 wh3_main_combi_region_weismund true
+1011  loss false wh_main_chs_chaos_qb1 nil nil
+1015  loss at next turn 16 false wh_main_chs_chaos_qb1
+1017  first tick wh_main_emp_empire
+1018  retest 1 310 wh_main_emp_empire
+1019  staged prophet wh3_main_combi_region_weismund prophet
+1020  job wh_main_chs_chaos_qb1 wh3_main_combi_region_weismund true
+1022  phase wh_main_chs_chaos_qb1 1 false wh_main_emp_empire false true
+1023  assault wh3_main_combi_region_weismund true
+1024  counted defenders 12
+1026  ownership 1 false wh_main_chs_chaos_qb1 false true
+1027  ownership 1 true rebels false true
+1028  phase wh_main_emp_empire 2 true rebels false false
+1029  ruin 2 true rebels nil nil nil wh_main_emp_empire
+1030  script 80

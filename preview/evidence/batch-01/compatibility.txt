@@ -1,0 +1,8 @@
+[Ambush Uncapped] startup build=r30 stage=campaign
+Mod [script\campaign\mod\uncapped_ambush.lua] loaded successfully
+Mod [script\campaign\mod\uncapped_ambush_terrain.lua] loaded successfully
+Mod [script\campaign\mod\uncapped_corruption.lua] loaded successfully
+Mod [script\campaign\mod\uncapped_public_order.lua] loaded successfully
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+[Corruption Uncapped] startup.ready build=c4380d33104d
+[Public Order Uncapped] build=f08590fc6f91 round=1 startup stage=ready

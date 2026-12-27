@@ -1,0 +1,448 @@
+0121  first tick wh_main_emp_empire
+0126  near wh3_main_combi_region_eilhart wh_main_emp_empire_separatists
+0127  near wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists
+0128  near wh3_main_combi_region_grunburg wh_main_emp_empire_separatists
+0129  near wh3_main_combi_region_carroburg wh_main_emp_middenland
+0130  near wh3_main_combi_region_kemperbad wh_main_emp_talabecland
+0132  pos wh3_main_combi_region_altdorf 36 1 96000
+0133  SITE 1 wh3_main_combi_region_altdorf pilgrims pilgrims 0 nil nil nil nil 1 96000
+0134  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_dlc07_brt_inf_grail_reliquae_0=1 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_dlc07_brt_inf_battle_pilgrims_0=3 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_swordsmen=3
+0136  POOL company_emp=1/1 market=1/1 tank=1/1
+0137  ELIGIBLE pilgrims true
+0138  ELIGIBLE cauldron true
+0139  ELIGIBLE pit true
+0140  ELIGIBLE residence true
+0141  ELIGIBLE burrow true
+0142  ELIGIBLE refugees true
+0143  ELIGIBLE warshrine true
+0144  CAP wh_main_emp_empire wh3_main_combi_region_altdorf 0
+0146  SITE 1 wh3_main_combi_region_altdorf pilgrims chapel 0 nil nil nil nil 1 95900
+0147  GARRISON wh_main_emp_inf_spearmen_0=4 wh_dlc07_brt_inf_battle_pilgrims_0=3 wh_main_emp_art_mortar=1 wh_main_brt_cav_grail_knights=1 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_swordsmen=3 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_halberdiers=2 wh_dlc07_brt_inf_grail_reliquae_0=1
+0148  SELECTOR pilgrims wh3_main_combi_region_altdorf
+0149  SELECTOR cauldron wh3_main_combi_region_altdorf
+0150  SELECTOR pit wh3_main_combi_region_altdorf
+0151  SELECTOR residence wh3_main_combi_region_altdorf
+0152  SELECTOR burrow wh3_main_combi_region_altdorf
+0153  SELECTOR refugees wh3_main_combi_region_altdorf
+0154  SELECTOR warshrine wh3_main_combi_region_altdorf
+0155  SITE 1 wh3_main_combi_region_altdorf cauldron cauldron 0 nil nil nil nil 1 95900
+0156  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0157  ulu_brew ulu_progress_return=3 wh2_dlc16_effect_attrition_immunity_plague=1 wh2_main_effect_plague_infectivity_mod=-100 wh_main_effect_province_growth_building=-40
+0158  SITE 1 wh3_main_combi_region_altdorf pit pit 0 nil nil nil nil 1 95900
+0159  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_grn_inf_black_orcs=2 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3 wh_main_emp_inf_spearmen_0=4
+0160  ulu_race ulu_progress_champion=0
+0161  SITE 1 wh3_main_combi_region_altdorf residence residence 0 nil nil nil tzeentch 1 95900
+0162  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0163  ulu_dragnet wh_main_effect_agent_action_success_chance_enemy_building=-30
+0164  ulu_cases wh3_main_effect_corruption_tzeentch_buildings_bad=5
+0165  SITE 1 wh3_main_combi_region_altdorf burrow burrow 0 nil nil nil nil 1 95900
+0166  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0167  ulu_passage wh_main_effect_force_all_campaign_movement_range=40 wh_main_effect_force_army_campaign_ambush_defence_success_chance=-40
+0168  SITE 1 wh3_main_combi_region_altdorf refugees refugees 0 nil nil emp nil 1 95900
+0169  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0170  SITE 1 wh3_main_combi_region_altdorf warshrine warshrine 0 nil nil nil nil 1 95900
+0171  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0172  ulu_favours ulu_progress_favour=0 ulu_virulence=25 wh2_main_effect_force_all_campaign_enable_disease_attrition=1
+0205  SITE 1 wh3_main_combi_region_altdorf refugees refugees 0 refugees_emp ulu_refugees_emp emp nil 1 95900
+0208  SITE 1 wh3_main_combi_region_altdorf refugees refugees 0 refugees_emp ulu_refugees_emp emp nil 1 95900
+0209  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0210  POOL company_emp=1/1 market=1/1 tank=1/1
+0212  CLICK ulu_refugees_emp 0
+0213  SITE 1 wh3_main_combi_region_altdorf nil nil nil nil nil nil nil 3 95900
+0214  POOL company_emp=2/2 market=1/1 tank=1/1
+0216  SITE 1 wh3_main_combi_region_altdorf refugees refugees 0 refugees_brt ulu_refugees_brt brt nil 3 95900
+0222  CLICK ulu_refugees_brt 0
+0223  SITE 1 wh3_main_combi_region_altdorf nil nil nil nil nil nil nil 5 95900
+0224  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0225  POOL company_emp=2/2 market=1/1 tank=1/1 company_brt=1/1
+0227  SITE 1 wh3_main_combi_region_altdorf refugees refugees 0 refugees_ksl ulu_refugees_ksl ksl nil 5 95900
+0232  CLICK ulu_refugees_ksl 0
+0233  SITE 1 wh3_main_combi_region_altdorf nil nil nil nil nil nil nil 5 95900
+0234  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0235  POOL company_emp=2/2 market=1/1 tank=1/1 company_brt=1/1 company_ksl=1/1
+0237  SITE 1 wh3_main_combi_region_altdorf refugees refugees 0 refugees_cth ulu_refugees_cth cth nil 5 95900
+0242  CLICK ulu_refugees_cth 0
+0243  SITE 1 wh3_main_combi_region_altdorf nil nil nil nil nil nil nil 5 95900
+0244  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0245  POOL company_emp=2/2 market=1/1 tank=1/1 company_brt=1/1 company_ksl=1/1 company_cth=1/1
+0247  SITE 1 wh3_main_combi_region_altdorf refugees refugees 0 refugees_dwf ulu_refugees_dwf dwf nil 5 95900
+0252  CLICK ulu_refugees_dwf 0
+0253  SITE 1 wh3_main_combi_region_altdorf nil nil nil nil nil nil nil 5 95900
+0254  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0255  POOL company_emp=2/2 market=1/1 tank=1/1 company_brt=1/1 company_ksl=1/1 company_cth=1/1 company_dwf=1/1
+0257  SITE 1 wh3_main_combi_region_altdorf refugees refugees 0 refugees_hef ulu_refugees_hef hef nil 5 95900
+0262  CLICK ulu_refugees_hef 0
+0263  SITE 1 wh3_main_combi_region_altdorf nil nil nil nil nil nil nil 5 95900
+0264  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0265  POOL company_emp=2/2 market=1/1 tank=1/1 company_brt=1/1 company_ksl=1/1 company_cth=1/1 company_dwf=1/1 company_hef=1/1
+0267  SITE 1 wh3_main_combi_region_altdorf refugees refugees 0 refugees_def ulu_refugees_def def nil 5 95900
+0272  CLICK ulu_refugees_def 0
+0273  SITE 1 wh3_main_combi_region_altdorf nil nil nil nil nil nil nil 5 95900
+0274  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0275  POOL company_emp=2/2 market=1/1 tank=1/1 company_brt=1/1 company_ksl=1/1 company_cth=1/1 company_dwf=1/1 company_hef=1/1 company_def=1/1
+0277  SITE 1 wh3_main_combi_region_altdorf refugees refugees 0 refugees_wef ulu_refugees_wef wef nil 5 95900
+0282  CLICK ulu_refugees_wef 0
+0283  SITE 1 wh3_main_combi_region_altdorf nil nil nil nil nil nil nil 5 95900
+0284  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0285  POOL company_emp=2/2 market=1/1 tank=1/1 company_brt=1/1 company_ksl=1/1 company_cth=1/1 company_dwf=1/1 company_hef=1/1 company_def=1/1 company_wef=1/1
+0287  SITE 1 wh3_main_combi_region_altdorf refugees refugees 0 refugees_lzd ulu_refugees_lzd lzd nil 5 95900
+0292  CLICK ulu_refugees_lzd 0
+0293  SITE 1 wh3_main_combi_region_altdorf nil nil nil nil nil nil nil 5 95900
+0294  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0295  POOL company_emp=2/2 market=1/1 tank=1/1 company_brt=1/1 company_ksl=1/1 company_cth=1/1 company_dwf=1/1 company_hef=1/1 company_def=1/1 company_wef=1/1 company_lzd=1/1
+0297  SITE 1 wh3_main_combi_region_altdorf pit pit 0 nil nil nil nil 5 95900
+0298  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_grn_inf_black_orcs=2 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3 wh_main_emp_inf_spearmen_0=4
+0299  ulu_race ulu_progress_champion=0
+0440  HIRE wh_main_emp_empire wh_main_emp_inf_swordsmen province_recruitment 2
+0441  HIRE wh_main_emp_empire wh_main_emp_inf_spearmen_1 province_recruitment 2
+0443  SITE 2 wh3_main_combi_region_altdorf pit pit 2 nil nil nil nil 5 96083
+0444  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_grn_inf_black_orcs=2 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3 wh_main_emp_inf_spearmen_0=4
+0445  ulu_race ulu_progress_champion=2 ulu_progress_due=1
+0446  ARMY 66 wh_main_emp_cha_karl_franz_2@0: wh_main_emp_inf_spearmen_1@2: wh_main_emp_inf_halberdiers@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@2: wh2_dlc13_emp_inf_greatswords_ror_0@0: wh_main_emp_inf_handgunners@0: wh_main_emp_inf_handgunners@0: wh_main_brt_cav_grail_knights@0: wh_main_emp_cav_reiksguard@0: wh_main_emp_art_mortar@0:
+0455  HIRE wh_main_emp_empire wh_main_emp_inf_spearmen_0 province_recruitment 5
+0461  SITE 4 wh3_main_combi_region_altdorf pit pit 0 nil nil nil nil 5 97552
+0462  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_grn_inf_black_orcs=2 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3 wh_main_emp_inf_spearmen_0=4
+0463  ulu_race ulu_progress_champion=0
+0464  POOL company_emp=2/2 market=1/1 tank=1/1 company_brt=1/1 company_ksl=1/1 company_cth=1/1 company_dwf=1/1 company_hef=1/1 company_def=1/1 company_wef=1/1 company_lzd=1/1 pit=1/1
+0465  ARMY 66 wh_main_emp_cha_karl_franz_2@0: wh_main_emp_inf_spearmen_1@2: wh_main_emp_inf_spearmen_0@5:ulu_champion wh_main_emp_inf_halberdiers@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@2: wh2_dlc13_emp_inf_greatswords_ror_0@0: wh_main_emp_inf_handgunners@0: wh_main_emp_inf_handgunners@0: wh_main_brt_cav_grail_knights@0: wh_main_emp_cav_reiksguard@0: wh_main_emp_art_mortar@0:
+0574  HIRE wh_main_emp_empire wh_dlc06_grn_inf_krimson_killerz_0  0
+0575  HIRE wh_main_emp_empire wh_dlc06_dwf_inf_old_grumblers_0  0
+0576  HIRE wh_main_emp_empire wh3_twa10_ksl_inf_armoured_kossars_ror  0
+0577  HIRE wh_main_emp_empire wh_pro04_brt_inf_foot_squires_ror_0  0
+0578  HIRE wh_main_emp_empire wh2_dlc12_lzd_inf_skink_red_crested_ror_0  0
+0579  HIRE wh_main_emp_empire wh_pro04_wef_inf_eternal_guard_ror_0  0
+0580  HIRE wh_main_emp_empire wh2_dlc10_def_inf_the_bolt_fiends_ror_0  0
+0581  HIRE wh_main_emp_empire wh2_dlc10_hef_inf_the_storm_riders_ror_0  0
+0582  POOL company_emp=2/2 market=1/1 tank=1/1 company_brt=0/1 company_ksl=0/1 company_cth=1/1 company_dwf=0/1 company_hef=0/1 company_def=0/1 company_wef=0/1 company_lzd=0/1 pit=0/1
+0583  ARMY 66 wh_main_emp_cha_karl_franz_2@0: wh_dlc06_grn_inf_krimson_killerz_0@0: wh_dlc06_dwf_inf_old_grumblers_0@0: wh2_dlc12_lzd_inf_skink_red_crested_ror_0@0: wh_main_emp_inf_spearmen_1@2: wh_main_emp_inf_spearmen_0@5:ulu_champion wh_pro04_brt_inf_foot_squires_ror_0@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@2: wh3_twa10_ksl_inf_armoured_kossars_ror@0: wh2_dlc13_emp_inf_greatswords_ror_0@0: wh_pro04_wef_inf_eternal_guard_ror_0@0: wh2_dlc10_def_inf_the_bolt_fiends_ror_0@0: wh_main_emp_inf_handgunners@0: wh2_dlc10_hef_inf_the_storm_riders_ror_0@0: wh_main_brt_cav_grail_knights@0: wh_main_emp_cav_reiksguard@0: wh_main_emp_art_mortar@0:
+0587  SITE 4 wh3_main_combi_region_altdorf pit pit 0 nil nil nil nil 5 90027
+0600  HIRE wh_main_emp_empire wh3_twa10_cth_inf_peasant_archers_ror  0
+0601  HIRE wh_main_emp_empire wh_dlc04_emp_inf_sigmars_sons_0 wh3_main_regiments_of_renown_pool 0
+0602  HIRE wh_main_emp_empire wh_dlc04_emp_inf_sigmars_sons_0 wh3_main_regiments_of_renown_pool 0
+0603  SITE 4 wh3_main_combi_region_altdorf pit pit 0 nil nil nil nil 5 88002
+0604  POOL company_emp=0/2 market=1/1 tank=1/1 company_brt=0/1 company_ksl=0/1 company_cth=0/1 company_dwf=0/1 company_hef=0/1 company_def=0/1 company_wef=0/1 company_lzd=0/1 pit=0/1
+0605  ARMY 66 wh_main_emp_cha_karl_franz_2@0: wh_dlc06_grn_inf_krimson_killerz_0@0: wh_dlc06_dwf_inf_old_grumblers_0@0: wh2_dlc12_lzd_inf_skink_red_crested_ror_0@0: wh_main_emp_inf_spearmen_1@2: wh_main_emp_inf_spearmen_0@5:ulu_champion wh_pro04_brt_inf_foot_squires_ror_0@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@2: wh3_twa10_ksl_inf_armoured_kossars_ror@0: wh2_dlc13_emp_inf_greatswords_ror_0@0: wh_pro04_wef_inf_eternal_guard_ror_0@0: wh2_dlc10_def_inf_the_bolt_fiends_ror_0@0: wh_main_emp_inf_handgunners@0: wh2_dlc10_hef_inf_the_storm_riders_ror_0@0: wh_main_brt_cav_grail_knights@0: wh_main_emp_cav_reiksguard@0: wh_main_emp_art_mortar@0:
+0606  ARMY 1104 wh_main_emp_cha_general_3@0: wh_dlc04_emp_inf_sigmars_sons_0@0: wh_dlc04_emp_inf_sigmars_sons_0@0: wh_main_emp_inf_swordsmen@0: wh3_twa10_cth_inf_peasant_archers_ror@0:
+0608  POOL company_emp=0/2 market=1/1 tank=1/1 company_brt=0/1 company_ksl=0/1 company_cth=0/1 company_dwf=0/1 company_hef=0/1 company_def=0/1 company_wef=0/1 company_lzd=0/1 pit=0/1
+0612  SITE 4 wh3_main_combi_region_altdorf refugees refugees 0 refugees_emp ulu_refugees_emp emp nil 5 88002
+0617  CLICK ulu_refugees_emp 1
+0618  SITE 4 wh3_main_combi_region_altdorf refugees charter_emp 0 nil nil emp nil 5 88002
+0619  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_handgunners=2 wh_main_emp_inf_swordsmen=3
+0620  POOL company_emp=0/2 market=1/1 tank=1/1 company_brt=0/1 company_ksl=0/1 company_cth=0/1 company_dwf=0/1 company_hef=0/1 company_def=0/1 company_wef=0/1 company_lzd=0/1 pit=0/1
+0622  SITE 4 wh3_main_combi_region_altdorf refugees refugees 0 refugees_brt ulu_refugees_brt brt nil 5 88002
+0627  CLICK ulu_refugees_brt 1
+0628  SITE 4 wh3_main_combi_region_altdorf refugees charter_brt 0 nil nil brt nil 5 88002
+0629  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_brt_cav_knights_of_the_realm=2 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0630  ulu_charter ulu_horse_pay=-30
+0631  POOL company_emp=0/2 market=1/1 tank=1/1 company_brt=0/1 company_ksl=0/1 company_cth=0/1 company_dwf=0/1 company_hef=0/1 company_def=0/1 company_wef=0/1 company_lzd=0/1 pit=0/1
+0633  SITE 4 wh3_main_combi_region_altdorf refugees refugees 0 refugees_ksl ulu_refugees_ksl ksl nil 5 88002
+0638  CLICK ulu_refugees_ksl 1
+0639  SITE 4 wh3_main_combi_region_altdorf refugees charter_ksl 0 nil nil ksl nil 5 88002
+0640  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh3_main_ksl_inf_armoured_kossars_0=2 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0641  ulu_charter wh_dlc07_effect_attrition_immunity_snow=1 wh_main_effect_force_all_campaign_replenishment_rate=15
+0642  POOL company_emp=0/2 market=1/1 tank=1/1 company_brt=0/1 company_ksl=0/1 company_cth=0/1 company_dwf=0/1 company_hef=0/1 company_def=0/1 company_wef=0/1 company_lzd=0/1 pit=0/1
+0644  SITE 4 wh3_main_combi_region_altdorf refugees refugees 0 refugees_cth ulu_refugees_cth cth nil 5 88002
+0649  CLICK ulu_refugees_cth 1
+0650  SITE 4 wh3_main_combi_region_altdorf refugees charter_cth 0 nil nil cth nil 5 88002
+0651  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh3_main_cth_inf_jade_warriors_0=2 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_swordsmen=3
+0652  POOL company_emp=0/2 market=1/1 tank=1/1 company_brt=0/1 company_ksl=0/1 company_cth=0/1 company_dwf=0/1 company_hef=0/1 company_def=0/1 company_wef=0/1 company_lzd=0/1 pit=0/1
+0654  SITE 4 wh3_main_combi_region_altdorf refugees refugees 0 refugees_dwf ulu_refugees_dwf dwf nil 5 88002
+0659  CLICK ulu_refugees_dwf 1
+0660  SITE 4 wh3_main_combi_region_altdorf refugees charter_dwf 0 nil nil dwf nil 5 88002
+0661  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_dwf_inf_longbeards=2 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3 wh_main_emp_inf_spearmen_0=4
+0662  POOL company_emp=0/2 market=1/1 tank=1/1 company_brt=0/1 company_ksl=0/1 company_cth=0/1 company_dwf=0/1 company_hef=0/1 company_def=0/1 company_wef=0/1 company_lzd=0/1 pit=0/1
+0664  SITE 4 wh3_main_combi_region_altdorf refugees refugees 0 refugees_hef ulu_refugees_hef hef nil 5 88002
+0669  CLICK ulu_refugees_hef 1
+0670  SITE 4 wh3_main_combi_region_altdorf refugees charter_hef 0 nil nil hef nil 5 88002
+0671  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh2_main_hef_inf_lothern_sea_guard_0=2 wh_main_emp_inf_swordsmen=3
+0672  ulu_charter wh3_main_effect_winds_of_magic_pool_cap=30
+0673  POOL company_emp=0/2 market=1/1 tank=1/1 company_brt=0/1 company_ksl=0/1 company_cth=0/1 company_dwf=0/1 company_hef=0/1 company_def=0/1 company_wef=0/1 company_lzd=0/1 pit=0/1
+0675  SITE 4 wh3_main_combi_region_altdorf refugees refugees 0 refugees_def ulu_refugees_def def nil 5 88002
+0680  CLICK ulu_refugees_def 1
+0681  SITE 4 wh3_main_combi_region_altdorf refugees charter_def 0 nil nil def nil 5 88002
+0682  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh2_main_def_inf_darkshards_0=2 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0683  POOL company_emp=0/2 market=1/1 tank=1/1 company_brt=0/1 company_ksl=0/1 company_cth=0/1 company_dwf=0/1 company_hef=0/1 company_def=0/1 company_wef=0/1 company_lzd=0/1 pit=0/1
+0685  SITE 4 wh3_main_combi_region_altdorf refugees refugees 0 refugees_wef ulu_refugees_wef wef nil 5 88002
+0690  CLICK ulu_refugees_wef 1
+0691  SITE 4 wh3_main_combi_region_altdorf refugees charter_wef 0 nil nil wef nil 5 88002
+0692  GARRISON wh_dlc05_wef_inf_eternal_guard_0=2 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_art_mortar=1 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0693  POOL company_emp=0/2 market=1/1 tank=1/1 company_brt=0/1 company_ksl=0/1 company_cth=0/1 company_dwf=0/1 company_hef=0/1 company_def=0/1 company_wef=0/1 company_lzd=0/1 pit=0/1
+0695  SITE 4 wh3_main_combi_region_altdorf refugees refugees 0 refugees_lzd ulu_refugees_lzd lzd nil 5 88002
+0700  CLICK ulu_refugees_lzd 1
+0701  SITE 4 wh3_main_combi_region_altdorf refugees charter_lzd 0 nil nil lzd nil 5 88002
+0702  GARRISON wh2_dlc12_lzd_inf_skink_red_crested_0=2 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_art_mortar=1 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0703  ulu_charter wh3_main_effect_force_army_campaign_attrition_mountain_swamp_immunity=1
+0704  POOL company_emp=0/2 market=1/1 tank=1/1 company_brt=0/1 company_ksl=0/1 company_cth=0/1 company_dwf=0/1 company_hef=0/1 company_def=0/1 company_wef=0/1 company_lzd=0/1 pit=0/1
+0706  SITE 4 wh3_main_combi_region_altdorf cauldron cauldron 0 nil nil nil nil 5 88002
+0711  CLICK ulu_ladle 0
+0712  SITE 4 wh3_main_combi_region_altdorf cauldron hospital 0 nil nil nil nil 5 88002
+0713  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0714  ulu_quarantine wh2_main_effect_plague_infectivity_mod=-100
+0715  ulu_brew wh2_dlc16_effect_attrition_immunity_plague=1 wh2_main_effect_plague_infectivity_mod=-100
+0716  POOL company_emp=0/2 market=1/1 tank=1/1 company_brt=0/1 company_ksl=0/1 company_cth=0/1 company_dwf=0/1 company_hef=0/1 company_def=0/1 company_wef=0/1 company_lzd=0/1 pit=0/1
+0718  CURE 0
+0719  SITE 4 wh3_main_combi_region_altdorf cauldron cauldron 0 ladle ulu_ladle nil nil 5 88002
+0724  CLICK ulu_ladle 1
+0725  SITE 4 wh3_main_combi_region_altdorf cauldron strain 0 nil nil nil nil 5 88002
+0726  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0727  ulu_brew ulu_progress_return=3 ulu_virulence=25 wh2_dlc16_effect_attrition_immunity_plague=1 wh2_main_effect_force_all_campaign_enable_disease_attrition=1 wh2_main_effect_plague_infectivity_mod=-100 wh_main_effect_province_growth_building=-40
+0728  POOL company_emp=0/2 market=1/1 tank=1/1 company_brt=0/1 company_ksl=0/1 company_cth=0/1 company_dwf=0/1 company_hef=0/1 company_def=0/1 company_wef=0/1 company_lzd=0/1 pit=0/1
+0730  HOOK true
+0741  DRAW 74 99 4 4 0
+0742  DRAW 75 99 5 7 3
+0743  DRAW 74 100 5 7 3
+0744  DRAW 75 100 5 7 3
+0745  DRAW 80 0 5 7 3
+0747  DAEMON wh3_main_nur_septic_claw wh3_main_sc_nur_nurgle true true 0
+0748  RETURN true
+0750  DAEMONS 1105 wh3_main_combi_region_altdorf 11 false
+0756  SITE 4 wh3_main_combi_region_altdorf residence residence 0 names ulu_names nil nurgle 5 88002
+0757  INVESTIGATOR 1319 1
+0762  CLICK ulu_names 0
+0763  SITE 4 wh3_main_combi_region_altdorf residence chapter 0 nil nil nil nurgle 5 88002
+0764  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0765  ulu_dragnet wh_main_effect_agent_action_success_chance_enemy_building=-30
+0766  ulu_cases wh3_main_effect_corruption_nurgle_buildings=-8
+0767  POOL company_emp=0/2 market=1/1 tank=1/1 company_brt=0/1 company_ksl=0/1 company_cth=0/1 company_dwf=0/1 company_hef=0/1 company_def=0/1 company_wef=0/1 company_lzd=0/1 pit=0/1
+0769  CHAPTER true 30 true
+0770  AGENT 122 wh_main_emp_karl_franz 36
+0771  AGENT 541 wh_main_emp_lord 0
+0772  AGENT 1319 wh_dlc05_emp_jade_wizard 4
+0773  AGENT 1330 wh_main_emp_lord 33
+0774  AGENT 1337 wh_main_emp_lord 0
+0775  AGENT 1340 wh_main_emp_witch_hunter 1
+0779  SITE 4 wh3_main_combi_region_altdorf residence residence 0 names ulu_names nil chaos 5 88002
+0784  CLICK ulu_names 1
+0785  SITE 4 wh3_main_combi_region_altdorf nil nil nil nil nil nil nil 5 88002
+0786  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0787  POOL company_emp=0/2 market=1/1 tank=1/1 company_brt=0/1 company_ksl=0/1 company_cth=0/1 company_dwf=0/1 company_hef=0/1 company_def=0/1 company_wef=0/1 company_lzd=0/1 pit=0/1
+0793  INQUISITOR true 6 false
+0794  SITE 4 wh3_main_combi_region_altdorf warshrine warshrine 3 voice ulu_voice nil nil 5 88002
+0795  SHATTER 122 75
+0800  CLICK ulu_voice 0
+0801  SITE 4 wh3_main_combi_region_altdorf nil nil nil nil nil nil nil 5 88002
+0802  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0803  POOL company_emp=0/2 market=1/1 tank=1/1 company_brt=0/1 company_ksl=0/1 company_cth=0/1 company_dwf=0/1 company_hef=0/1 company_def=0/1 company_wef=0/1 company_lzd=0/1 pit=0/1
+0809  SHATTERED true 25
+0810  SITE 4 wh3_main_combi_region_altdorf warshrine warshrine 3 voice ulu_voice nil nil 5 88002
+0815  CLICK ulu_voice 1
+0816  SITE 4 wh3_main_combi_region_altdorf warshrine consecrated 3 nil nil nil nil 5 88002
+0817  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh3_dlc20_chs_mon_warshrine=1 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0818  ulu_favours ulu_virulence=25 wh2_main_effect_force_all_campaign_enable_disease_attrition=1
+0819  POOL company_emp=0/2 market=1/1 tank=1/1 company_brt=0/1 company_ksl=0/1 company_cth=0/1 company_dwf=0/1 company_hef=0/1 company_def=0/1 company_wef=0/1 company_lzd=0/1 pit=0/1
+0825  ANSWERED true
+0827  LAND wh_main_emp_empire wh3_main_combi_province_axe_bite_pass
+0828  SLOT wh2_dlc12_slot_set_underempire wh2_main_skv_clan_moulder
+0829  SLOT wh3_main_slot_set_minor_cult_63732147 wh3_main_rogue_minor_cults
+0830  SLOT wh3_main_slot_set_nur_cult wh3_main_nur_septic_claw
+0831  BEFORE 85 true
+0832  PURGED 55
+0833  SLOT wh2_dlc12_slot_set_underempire wh2_main_skv_clan_moulder
+0834  SLOT wh3_main_slot_set_minor_cult_63732147 wh3_main_rogue_minor_cults
+0836  HIDDEN false
+0837  COLLAPSE 40 true
+0838  SITE 4 wh3_main_combi_region_altdorf burrow burrow 0 nil nil nil nil 5 88002
+0839  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0840  ulu_passage wh_main_effect_force_all_campaign_movement_range=40 wh_main_effect_force_army_campaign_ambush_defence_success_chance=-40
+0841  HELMGART 70
+0842  ALTDORF 100
+0844  SITE 4 wh3_main_combi_region_altdorf nil nil nil nil nil nil nil 5 88002
+0845  AMBUSH 1106 wh2_main_skv_skaven_qb3 9 wh2_dlc14_skv_master_assassin wh3_main_combi_region_altdorf 525 636 526 639
+0846  wh2_dlc14_skv_cha_master_assassin_0
+0847  wh2_main_skv_inf_death_runners_0
+0848  wh2_main_skv_inf_death_runners_0
+0849  wh2_main_skv_inf_gutter_runners_0
+0850  wh2_main_skv_inf_gutter_runners_0
+0851  wh2_main_skv_inf_gutter_runners_0
+0852  wh2_main_skv_inf_gutter_runners_0
+0853  wh2_main_skv_inf_gutter_runners_0
+0854  wh2_main_skv_inf_gutter_runners_0
+0862  HUNT true 0 nil 100
+0863  ARMY 66 wh_main_emp_cha_karl_franz_2@0: wh_dlc06_grn_inf_krimson_killerz_0@0: wh_dlc06_dwf_inf_old_grumblers_0@0: wh2_dlc12_lzd_inf_skink_red_crested_ror_0@0: wh_main_emp_inf_spearmen_1@2: wh_main_emp_inf_spearmen_0@5:ulu_champion wh_pro04_brt_inf_foot_squires_ror_0@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@2: wh3_twa10_ksl_inf_armoured_kossars_ror@0: wh2_dlc13_emp_inf_greatswords_ror_0@0: wh_pro04_wef_inf_eternal_guard_ror_0@0: wh2_dlc10_def_inf_the_bolt_fiends_ror_0@0: wh_main_emp_inf_handgunners@0: wh2_dlc10_hef_inf_the_storm_riders_ror_0@0: wh_main_brt_cav_grail_knights@0: wh_main_emp_cav_reiksguard@0: wh_main_emp_art_mortar@0:
+0864  ARMY 1104 wh_main_emp_cha_general_3@0: wh_dlc04_emp_inf_sigmars_sons_0@0: wh_dlc04_emp_inf_sigmars_sons_0@0: wh_main_emp_inf_swordsmen@0: wh3_twa10_cth_inf_peasant_archers_ror@0:
+0867  SITE 4 wh3_main_combi_region_altdorf warshrine warshrine 1 nil nil nil nil 5 89249
+0868  HUNT WON nil true true
+0882  first tick wh_main_emp_empire
+0883  SITE 4 wh3_main_combi_region_altdorf warshrine warshrine 1 nil nil nil nil 5 90489
+0884  AFTERMANUAL true true true
+0885  POOL company_emp=0/2 company_lzd=0/1 company_wef=0/1 company_ksl=0/1 company_brt=0/1 company_dwf=0/1 pit=0/1 company_cth=0/1 market=1/1 company_hef=0/1 company_def=0/1 tank=1/1
+0887  SITE 4 wh3_main_combi_region_altdorf warshrine warshrine 2 nil nil nil nil 5 90489
+0888  AFTERCLEAR nil nil true
+0896  SITE 4 wh3_main_combi_region_altdorf warshrine warshrine 2 nil nil nil nil 5 90489
+0898  SITE 5 wh3_main_combi_region_altdorf warshrine warshrine 2 nil nil nil nil 5 88408
+0899  DAY 5 nil
+0901  first tick wh3_dlc29_nag_host_of_nagash
+0902  UPGRADE twenty 1 87
+0903  SITE 1 wh3_main_combi_region_black_pyramid_of_nagash exchange exchange 1 nil nil nil nil 0 6000
+0904  POOL field=1/1
+0905  ARMY 1 wh3_dlc29_vmp_cha_nagash@0: wh2_dlc09_tmb_inf_tomb_guard_0@0: wh3_dlc29_vmp_inf_spirit_host@0: wh3_dlc29_vmp_inf_spirit_host@0: wh2_dlc09_tmb_inf_skeleton_spearmen_0@0: wh2_dlc09_tmb_inf_skeleton_spearmen_0@0: wh2_dlc11_cst_inf_zombie_gunnery_mob_0@0: wh2_dlc11_cst_inf_zombie_gunnery_mob_0@0: wh_main_vmp_cav_black_knights_0@0: wh3_dlc29_vmp_mon_morghast_harbingers@0: wh2_dlc11_cst_art_mortar@0:
+0907  first tick wh3_dlc29_nag_host_of_nagash
+0908  UPGRADE thirty 1 87
+0909  SITE 1 wh3_main_combi_region_black_pyramid_of_nagash exchange exchange 2 nil nil nil nil 0 6000
+0910  POOL field=1/1
+0911  ARMY 1 wh3_dlc29_vmp_cha_nagash@0: wh2_dlc09_tmb_inf_tomb_guard_0@0: wh3_dlc29_vmp_inf_spirit_host@0: wh3_dlc29_vmp_inf_spirit_host@0: wh2_dlc09_tmb_inf_skeleton_spearmen_0@0: wh2_dlc09_tmb_inf_skeleton_spearmen_0@0: wh2_dlc11_cst_inf_zombie_gunnery_mob_0@0: wh2_dlc11_cst_inf_zombie_gunnery_mob_0@0: wh_main_vmp_cav_black_knights_0@0: wh3_dlc29_vmp_mon_morghast_harbingers@0: wh2_dlc11_cst_art_mortar@0:
+0913  first tick wh_main_emp_empire
+0914  UPGRADE earned 1 87
+0915  SITE 1 wh3_main_combi_region_altdorf prophet order 0 nil nil nil nil 1 33573
+0916  SITE 1 wh3_main_combi_region_helmgart ice thaw 0 nil nil nil nil 0 33573
+0917  SITE 1 wh3_main_combi_region_grunburg range waaagh 0 nil nil nil nil 1 33573
+0918  POOL company_emp=1/1 market=1/1 nest=0/1 maw=1/1 tank=2/2
+0919  ARMY 66 wh_main_emp_cha_karl_franz_0@0: wh_main_emp_inf_halberdiers@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@0: wh2_dlc13_emp_inf_greatswords_ror_0@0: wh_main_emp_inf_handgunners@0: wh_main_emp_inf_handgunners@0: wh_main_emp_cav_reiksguard@0: ulu_grn_mon_crag_eater@0:ulu_goblin wh_main_emp_veh_steam_tank@4: wh_main_emp_veh_steam_tank@3: wh_main_emp_veh_steam_tank@3: wh_main_emp_veh_steam_tank@3: wh_main_emp_veh_steam_tank@4: wh_main_emp_veh_steam_tank@4: wh_main_emp_veh_steam_tank@4: wh_main_emp_veh_steam_tank@4: wh_main_emp_art_mortar@0: wh_main_emp_art_mortar@0: wh_main_emp_art_mortar@0:
+0921  first tick wh_main_emp_empire
+0922  UPGRADE prophet 1 87
+0923  SITE 1 wh3_main_combi_region_grunburg range waaagh 0 nil nil nil nil 1 31000
+0924  SITE 1 wh3_main_combi_region_altdorf prophet prophet 0 nil nil nil nil 1 31000
+0925  HUNT prophet 948 wh_main_emp_empire
+0926  POOL company_emp=1/1 market=1/1 nest=1/1 maw=1/1 tank=2/2
+0927  ARMY 66 wh_main_emp_cha_karl_franz_0@0: wh_main_emp_inf_halberdiers@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@0: wh2_dlc13_emp_inf_greatswords_ror_0@0: wh_main_emp_inf_handgunners@0: wh_main_emp_inf_handgunners@0: wh_main_emp_cav_reiksguard@0: wh_main_emp_veh_steam_tank@0: wh_main_emp_veh_steam_tank@0: wh_main_emp_veh_steam_tank@0: wh_main_emp_veh_steam_tank@0: wh_main_emp_veh_steam_tank@0: wh_main_emp_veh_steam_tank@0: wh_main_emp_veh_steam_tank@0: wh_main_emp_veh_steam_tank@0: wh_main_emp_veh_steam_tank@0: wh_main_emp_art_mortar@0: wh_main_emp_art_mortar@0: wh_main_emp_art_mortar@0:
+0929  first tick wh_main_emp_empire
+0930  UPGRADE won 5 87
+0931  SITE 5 wh3_main_combi_region_altdorf warshrine warshrine 2 nil nil nil nil 5 88408
+0932  POOL company_emp=0/2 company_lzd=0/1 company_wef=0/1 company_ksl=0/1 company_brt=0/1 company_dwf=0/1 pit=0/1 company_cth=0/1 market=1/1 company_hef=0/1 company_def=0/1 tank=1/1
+0933  ARMY 66 wh_main_emp_cha_karl_franz_2@0: wh_dlc06_grn_inf_krimson_killerz_0@0: wh_dlc06_dwf_inf_old_grumblers_0@0: wh2_dlc12_lzd_inf_skink_red_crested_ror_0@0: wh_main_emp_inf_spearmen_1@2: wh_main_emp_inf_spearmen_0@5:ulu_champion wh_pro04_brt_inf_foot_squires_ror_0@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@3: wh3_twa10_ksl_inf_armoured_kossars_ror@0: wh2_dlc13_emp_inf_greatswords_ror_0@0: wh_pro04_wef_inf_eternal_guard_ror_0@0: wh2_dlc10_def_inf_the_bolt_fiends_ror_0@0: wh_main_emp_inf_handgunners@0: wh2_dlc10_hef_inf_the_storm_riders_ror_0@0: wh_main_brt_cav_grail_knights@2: wh_main_emp_cav_reiksguard@1: wh_main_emp_art_mortar@0:
+0934  ARMY 1104 wh_main_emp_cha_general_3@0: wh_dlc04_emp_inf_sigmars_sons_0@0: wh_dlc04_emp_inf_sigmars_sons_0@0: wh_main_emp_inf_swordsmen@0: wh3_twa10_cth_inf_peasant_archers_ror@0:
+0936  first tick wh_main_emp_empire
+0937  UPGRADE pending5 3 87
+0938  SITE 3 wh3_main_combi_region_altdorf pit pit 0 nil nil nil nil 5 96858
+0939  POOL company_emp=2/2 company_lzd=1/1 company_wef=1/1 company_ksl=1/1 company_brt=1/1 company_dwf=1/1 company_cth=1/1 market=1/1 company_hef=1/1 company_def=1/1 tank=1/1 pit=1/1
+0940  ARMY 66 wh_main_emp_cha_karl_franz_2@0: wh_main_emp_inf_spearmen_1@2: wh_main_emp_inf_spearmen_0@5:ulu_champion wh_main_emp_inf_halberdiers@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@2: wh2_dlc13_emp_inf_greatswords_ror_0@0: wh_main_emp_inf_handgunners@0: wh_main_emp_inf_handgunners@0: wh_main_brt_cav_grail_knights@0: wh_main_emp_cav_reiksguard@0: wh_main_emp_art_mortar@0:
+0942  SITE 3 wh3_main_combi_region_altdorf pit pit 0 nil nil nil nil 5 96858
+0943  POOL company_emp=2/2 company_lzd=1/1 company_wef=1/1 company_ksl=1/1 company_brt=1/1 company_dwf=1/1 company_cth=1/1 market=1/1 company_hef=1/1 company_def=1/1 tank=1/1 pit=1/1
+0944  ARMY 66 wh_main_emp_cha_karl_franz_2@0: wh_main_emp_inf_spearmen_1@2: wh_main_emp_inf_spearmen_0@5:ulu_champion wh_main_emp_inf_halberdiers@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@2: wh2_dlc13_emp_inf_greatswords_ror_0@0: wh_main_emp_inf_handgunners@0: wh_main_emp_inf_handgunners@0: wh_main_brt_cav_grail_knights@0: wh_main_emp_cav_reiksguard@0: wh_main_emp_art_mortar@0:
+0945  RETEST 3 true
+0951  EXPOSE RegionInfectionEvent true false wh3_dlc25_nur_random_plague_1
+0952  EXPOSE MilitaryForceInfectionEvent true false wh3_dlc25_nur_random_plague_1
+0954  PLAGUE TOWN wh3_dlc25_nur_random_plague_1 wh3_dlc25_nur_random_plague_1_settlement_negative,wh3_main_plague_present_dummy
+0955  PLAGUE ARMY wh3_dlc25_nur_random_plague_1 wh3_dlc25_nur_random_plague_1_force_negative
+0963  PLAGUE TOWN wh3_dlc25_nur_random_plague_1 wh3_dlc25_nur_random_plague_1_settlement_negative,wh3_main_plague_present_dummy
+0964  PLAGUE ARMY wh3_dlc25_nur_random_plague_1
+0965  SITE 3 wh3_main_combi_region_altdorf cauldron cauldron 0 ladle ulu_ladle nil nil 5 96858
+0970  CLICK ulu_ladle 0
+0971  SITE 3 wh3_main_combi_region_altdorf cauldron hospital 0 nil nil nil nil 5 96858
+0972  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_swordsmen=3
+0973  ulu_quarantine wh2_main_effect_plague_infectivity_mod=-100
+0974  ulu_brew wh2_dlc16_effect_attrition_immunity_plague=1 wh2_main_effect_plague_infectivity_mod=-100
+0975  POOL company_emp=2/2 company_lzd=1/1 company_wef=1/1 company_ksl=1/1 company_brt=1/1 company_dwf=1/1 company_cth=1/1 market=1/1 company_hef=1/1 company_def=1/1 tank=1/1 pit=1/1
+0977  PLAGUE TOWN wh3_dlc25_nur_random_plague_1 wh3_main_plague_present_dummy
+0978  PLAGUE ARMY wh3_dlc25_nur_random_plague_1
+0980  EXPOSE RegionInfectionEvent false true wh3_dlc25_nur_random_plague_1
+0981  EXPOSE RegionInfectionEvent true false wh3_dlc25_nur_random_plague_2
+0982  EXPOSE MilitaryForceInfectionEvent false true wh3_dlc25_nur_random_plague_1
+0983  EXPOSE MilitaryForceInfectionEvent true false wh3_dlc25_nur_random_plague_2
+0984  PLAGUE TOWN wh3_dlc25_nur_random_plague_2 wh3_dlc25_nur_random_plague_2_settlement_negative,wh3_main_plague_present_dummy
+0985  PLAGUE ARMY wh3_dlc25_nur_random_plague_2 wh3_dlc25_nur_random_plague_2_force_negative
+0987  PLAGUE TOWN wh3_dlc25_nur_random_plague_2 wh3_main_plague_present_dummy
+0988  PLAGUE ARMY wh3_dlc25_nur_random_plague_2
+0996  STAGED 3 12
+0998  SEARCH 3 nil
+0999  PRESENT mc_ulu_cauldron wh3_main_combi_region_altdorf
+1002  EXPOSE RegionInfectionEvent false false wh3_dlc25_nur_random_plague_2
+1003  SEARCH 4 nil
+1004  PRESENT mc_ulu_cauldron wh3_main_combi_region_altdorf
+1007  SEARCH 5 nil
+1008  PRESENT mc_ulu_cauldron wh3_main_combi_region_altdorf
+1011  EXPOSE MilitaryForceInfectionEvent false true wh3_dlc25_nur_random_plague_2
+1012  EXPOSE RegionInfectionEvent false true wh3_dlc25_nur_random_plague_2
+1013  SEARCH 6 nil
+1014  PRESENT mc_ulu_cauldron wh3_main_combi_region_altdorf
+1017  EXPOSE RegionInfectionEvent false true wh3_dlc25_nur_random_plague_2
+1018  SEARCH 7 nil
+1019  PRESENT mc_ulu_cauldron wh3_main_combi_region_altdorf
+1022  SEARCH 7 nil
+1023  PRESENT mc_ulu_cauldron wh3_main_combi_region_altdorf
+1026  SEARCH 7 nil
+1027  PRESENT mc_ulu_cauldron wh3_main_combi_region_altdorf
+1030  SEARCH 7 nil
+1031  PRESENT mc_ulu_cauldron wh3_main_combi_region_altdorf
+1035  SEARCH 7 nil
+1036  PRESENT mc_ulu_cauldron wh3_main_combi_region_altdorf
+1039  SEARCH 9 nil
+1040  PRESENT mc_ulu_cauldron wh3_main_combi_region_altdorf
+1043  SEARCH 10 10
+1044  PRESENT mc_ulu_cauldron wh3_main_combi_region_altdorf
+1045  PRESENT mc_ulu_manann wh3_main_combi_region_marienburg
+1047  FIND 10 10 6
+1048  SITE 10 wh3_main_combi_region_marienburg manann manann 0 nil nil nil nil 1 110886
+1049  PLAGUE TOWN none
+1050  PLAGUE ARMY none
+1051  SITE 10 wh3_main_combi_region_altdorf cauldron hospital 0 nil nil nil nil 5 110886
+1052  STAGED 12
+1056  PREVIEW pilgrims 1 380 214
+1057  PREVIEW pilgrims 2 74 74
+1058  PREVIEW cauldron 1 380 214
+1059  PREVIEW cauldron 2 74 74
+1060  PREVIEW pit 1 380 214
+1061  PREVIEW pit 2 74 74
+1062  PREVIEW residence 1 380 214
+1063  PREVIEW residence 2 74 74
+1064  PREVIEW burrow 1 380 214
+1065  PREVIEW burrow 2 74 74
+1066  PREVIEW refugees 1 380 214
+1067  PREVIEW refugees 2 74 74
+1068  PREVIEW warshrine 1 380 214
+1069  PREVIEW warshrine 2 74 74
+1071  PREVIEW pilgrims 1 380 214
+1072  PREVIEW pilgrims 2 74 74
+1073  PREVIEW cauldron 1 380 214
+1074  PREVIEW cauldron 2 74 74
+1075  PREVIEW pit 1 380 214
+1076  PREVIEW pit 2 74 74
+1077  PREVIEW residence 1 380 214
+1078  PREVIEW residence 2 74 74
+1079  PREVIEW burrow 1 380 214
+1080  PREVIEW burrow 2 74 74
+1081  PREVIEW refugees 1 380 214
+1082  PREVIEW refugees 2 74 74
+1083  PREVIEW warshrine 1 380 214
+1084  PREVIEW warshrine 2 74 74
+1086  PLAY wh3_main_combi_region_altdorf 0 6
+1087  SITE 10 wh3_main_combi_region_kemperbad residence residence 0 nil nil nil skaven 1 110886
+1088  GARRISON wh_main_emp_inf_swordsmen=3 wh_main_emp_inf_crossbowmen=1 wh_main_emp_inf_spearmen_0=3
+1089  ulu_cases wh3_main_effect_corruption_skaven_buildings_bad=5 wh_main_effect_agent_action_success_chance_enemy_building=-30
+1090  GUARD false
+1091  SITE 10 wh3_main_combi_region_altdorf pilgrims pilgrims 0 nil nil nil nil 5 110886
+1092  GARRISON wh_main_emp_art_mortar=1 wh_main_emp_inf_halberdiers=2 wh_dlc07_brt_inf_grail_reliquae_0=1 wh_main_emp_inf_spearmen_0=4 wh_main_emp_cav_reiksguard=1 wh_dlc07_brt_inf_battle_pilgrims_0=3 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_swordsmen=3
+1093  ARMY 66 wh_main_emp_cha_karl_franz_2@0: wh_main_emp_inf_spearmen_1@2: wh_main_emp_inf_spearmen_0@5:ulu_champion wh_main_emp_inf_halberdiers@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@2: wh2_dlc13_emp_inf_greatswords_ror_0@0: wh_main_emp_inf_handgunners@0: wh_main_emp_inf_handgunners@0: wh_main_brt_cav_grail_knights@0: wh_main_emp_cav_reiksguard@0: wh_main_emp_art_mortar@0:
+1095  RETEST NURGLE wh3_main_combi_region_dragon_fang_mount 318
+1096  GUARD before false
+1097  GUARD xy 558 643
+1098  GAIN cauldron 418
+1099  SITE 10 wh3_main_combi_region_dragon_fang_mount cauldron cauldron 0 nil nil nil nil 0 110886
+1100  GARRISON wh3_main_nur_mon_plague_toads_0=1 wh3_main_nur_inf_nurglings_0=4 wh3_main_nur_inf_plaguebearers_0=2
+1101  ulu_brew ulu_progress_return=3 wh2_dlc16_effect_attrition_immunity_plague=1 wh2_main_effect_plague_infectivity_mod=-100
+1102  RETEST true
+1103  GAIN strain 618
+1105  GUARD arrived wh3_main_combi_region_kemperbad false
+1106  GUARD refreshed true
+1107  GUARD back wh3_main_combi_region_altdorf false
+1109  SITE 11 wh3_main_combi_region_altdorf pilgrims pilgrims 0 nil nil nil nil 5 112802
+1110  CONFIRM 10
+1112  SITE 12 wh3_main_combi_region_altdorf pilgrims chapel 0 nil nil nil nil 5 114718
+1113  GARRISON wh_main_emp_inf_spearmen_0=4 wh_dlc07_brt_inf_battle_pilgrims_0=3 wh_main_emp_art_mortar=1 wh_main_brt_cav_grail_knights=1 wh_main_emp_inf_crossbowmen=3 wh_main_emp_inf_swordsmen=3 wh_main_emp_cav_reiksguard=1 wh_main_emp_inf_halberdiers=2 wh_dlc07_brt_inf_grail_reliquae_0=1
+1114  RETEST wh3_main_combi_region_altdorf
+1115  RETEST wh_main_emp_empire wh3_main_combi_province_reikland
+1116  ARMY 66 wh_main_emp_cha_karl_franz_2@0: wh_main_emp_inf_spearmen_1@2: wh_main_emp_inf_spearmen_0@5:ulu_champion wh_main_emp_inf_halberdiers@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@2: wh2_dlc13_emp_inf_greatswords_ror_0@0: wh_main_emp_inf_crossbowmen@0: wh_main_emp_inf_handgunners@0: wh_main_emp_inf_handgunners@0: wh_main_brt_cav_grail_knights@0: wh_main_emp_cav_reiksguard@0: wh_main_emp_cav_empire_knights@0: wh_main_emp_art_mortar@0:
+1118  RETEST wh_main_emp_cav_empire_knights ulu_lance
+1119  RETEST wh_main_emp_inf_crossbowmen ulu_venom
+1120  SITE 12 wh3_main_combi_region_grunburg refugees charter_def 0 nil nil def nil 5 114718
+1121  GARRISON wh2_main_def_inf_darkshards_0=2
+1122  RETEST wh_main_emp_inf_handgunners ulu_path
+1123  RETEST wh_main_emp_inf_handgunners ulu_path
+1124  SITE 12 wh3_main_combi_region_grunburg nil nil nil nil nil nil nil 0 114718
+1125  ARMY 66 wh_main_emp_cha_karl_franz_2@0: wh_main_emp_inf_spearmen_1@2: wh_main_emp_inf_spearmen_0@5:ulu_champion wh_main_emp_inf_halberdiers@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@2: wh2_dlc13_emp_inf_greatswords_ror_0@0: wh_main_emp_inf_crossbowmen@0:ulu_venom wh_main_emp_inf_handgunners@0:ulu_path wh_main_emp_inf_handgunners@0:ulu_path wh_main_brt_cav_grail_knights@0: wh_main_emp_cav_reiksguard@0: wh_main_emp_cav_empire_knights@0:ulu_lance wh_main_emp_art_mortar@0:
+1127  RETEST ANSWER true wh3_main_combi_region_kemperbad
+1128  SITE 12 wh3_main_combi_region_kemperbad warshrine consecrated 3 nil nil nil nil 1 114718
+1129  GARRISON wh3_dlc20_chs_mon_warshrine=1 wh_main_emp_inf_swordsmen=3 wh_main_emp_inf_crossbowmen=1 wh_main_emp_inf_spearmen_0=3
+1130  ulu_favours ulu_virulence=25 wh2_main_effect_force_all_campaign_enable_disease_attrition=1
+1131  RETEST wh_main_chs_chaos false
+1132  RETEST enemy 560 644
+1133  RETEST CHAOS 1347 wh3_main_combi_region_kemperbad 3
+1137  SITE 12 wh3_main_combi_region_kemperbad nil nil nil nil nil nil nil 0 114718
+1138  TRANSFER Kem true false
+1139  RETEST wh3_main_combi_region_kemperbad wh3_main_combi_region_kemperbad true
+1151  RETEST 560 644 558 643 true 100
+1153  RETEST true true 122 1347 false
+1155  RETEST retreat 569 648 560 644
+1157  first tick wh_main_emp_empire
+1158  RETEST altar 12 wh3_main_combi_region_kemperbad 12 true
+1159  ARMY 66 wh_main_emp_cha_karl_franz_2@0: wh_main_emp_inf_spearmen_1@2: wh_main_emp_inf_spearmen_0@5:ulu_champion wh_main_emp_inf_halberdiers@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@0: wh_main_emp_inf_swordsmen@2: wh2_dlc13_emp_inf_greatswords_ror_0@0: wh_main_emp_inf_crossbowmen@0:ulu_venom wh_main_emp_inf_handgunners@0:ulu_path wh_main_emp_inf_handgunners@0:ulu_path wh_main_brt_cav_grail_knights@0: wh_main_emp_cav_reiksguard@0: wh_main_emp_cav_empire_knights@0:ulu_lance wh_main_emp_art_mortar@0:

@@ -1,0 +1,197 @@
+{
+  "title": "Unusual Locations Uncapped – Under New Management",
+  "release": "r1",
+  "steam_app_id": 1142710,
+  "supported_game_version": "9.0.6.0",
+  "steam_build_id": "27229048",
+  "published_file_id": "3863775991",
+  "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991",
+  "visibility": "private",
+  "status": "verified_private",
+  "needs_workshop_agreement": false,
+  "owner_verified": true,
+  "pack": "uncapped_unusual_locations.pack",
+  "pack_path": "../dist-preview/uncapped_unusual_locations.pack",
+  "sha256": "5995e69cd87c1a731d6e89dba2ea14598ab80970575e11e451d5bca38e1146f0",
+  "content_bytes": 3684813,
+  "steam_manifest_id": "2557971472300572111",
+  "thumbnail": "uncapped_unusual_locations.png",
+  "thumbnail_sha256": "d9261526759aa7b3cbb2d6d485c6b2c909997ba3a2fc7595bb28c5ac37954afb",
+  "required_key_value_tags": {
+    "game_version": "589824",
+    "PACK_NAME": "uncapped_unusual_locations.pack"
+  },
+  "tags": [
+    "mod",
+    "campaign",
+    "ui"
+  ],
+  "launcher_verification": {
+    "content_manifest": "2557971472300572111",
+    "verified_utc": "2026-12-26T17:45:50.3793784+00:00",
+    "key_value_tags_verified": true
+  },
+  "submit_result": 1,
+  "submitted_utc": "2026-12-26T17:40:16.9018808+00:00",
+  "steam_updated_utc": "2026-12-26T17:40:16+00:00",
+  "steam_verified_utc": "2026-12-26T17:45:49.9645135+00:00",
+  "cover": "r1/cover.png",
+  "cover_sha256": "f47bd6d2fe33062809c6a6799091c4764c282564683cdb746d3a8eff7db1e6ef",
+  "preview_url": "https://images.steamusercontent.com/ugc/11163982193127128063/160EF8B6E4CDD03694594581207372A7904FC541/",
+  "cover_submitted_utc": "2026-12-26T17:45:18.7080437+00:00",
+  "preview": "r1/preview.html",
+  "offline_description": "uncapped_unusual_locations_offline_description.txt",
+  "offline_description_sha256": "0431c6ba59f619a746f797ddf985b37404dc71687668a82a7e9970d7b3bbb62b",
+  "description": "uncapped_unusual_locations_steam_description.txt",
+  "description_sha256": "5cb09d1e817433b672572edcf5230b8a3917195beaa388aee86822b0860271d2",
+  "description_submitted_utc": "2026-12-26T17:40:45.4149032+00:00",
+  "description_verified": true,
+  "change_notes": "uncapped_unusual_locations_change_notes.txt",
+  "change_notes_sha256": "9805be5a52b40a4c9f041c67c0032e94a8425d88832e47b35cea514f21d99704",
+  "screenshots": [
+    {
+      "path": "uncapped_unusual_locations.png",
+      "sha256": "d9261526759aa7b3cbb2d6d485c6b2c909997ba3a2fc7595bb28c5ac37954afb",
+      "uploaded_sha256": "d9261526759aa7b3cbb2d6d485c6b2c909997ba3a2fc7595bb28c5ac37954afb",
+      "preview_url": "https://images.steamusercontent.com/ugc/12649644575310938758/19175D595C998C5B4BA493866669B1DADD0B5A9C/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-01.jpg",
+      "sha256": "89a267c714dd793877c530b1d7a65be2883be837c09be416b94fa876fc0054ff",
+      "uploaded_sha256": "89a267c714dd793877c530b1d7a65be2883be837c09be416b94fa876fc0054ff",
+      "preview_url": "https://images.steamusercontent.com/ugc/12555390617395196491/A7FB7299B2E9B21768EA4497F51DA656F73E1125/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-02.jpg",
+      "sha256": "fb2545c7b230a8ca6a541f1a81b7e3742722d27b2cb050b1d64da0bc3bebcf5b",
+      "uploaded_sha256": "fb2545c7b230a8ca6a541f1a81b7e3742722d27b2cb050b1d64da0bc3bebcf5b",
+      "preview_url": "https://images.steamusercontent.com/ugc/15563086737054320423/7383199A5B78C7FA768B8CA62421BAABC7EC617E/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-03.jpg",
+      "sha256": "89fe9fefbaf22ce3ed3f22913d9d655102cd1e8dab0c4f0d5c8494d0879607f9",
+      "uploaded_sha256": "89fe9fefbaf22ce3ed3f22913d9d655102cd1e8dab0c4f0d5c8494d0879607f9",
+      "preview_url": "https://images.steamusercontent.com/ugc/14755736058775605680/30ED498F0AED24820EA2C564BFA587453EEEEE65/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-04.jpg",
+      "sha256": "074b6107b9183c2f53461b5acb4c0aa8626ca963ae7cec0dc3e250b2ba9269af",
+      "uploaded_sha256": "074b6107b9183c2f53461b5acb4c0aa8626ca963ae7cec0dc3e250b2ba9269af",
+      "preview_url": "https://images.steamusercontent.com/ugc/13521054335051629579/C98185A6EFE99ED0AD5BABABBE509902E61A3E9C/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-05.jpg",
+      "sha256": "c06fbe22018d7d88f004050feadd47ddf5d6797484e0eddae61f526047854258",
+      "uploaded_sha256": "c06fbe22018d7d88f004050feadd47ddf5d6797484e0eddae61f526047854258",
+      "preview_url": "https://images.steamusercontent.com/ugc/9266537888318269095/D3BA8E4BCEBE471BC0E35D0A45C18F1B5063CA58/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-06.jpg",
+      "sha256": "6a69433154557eb9d485f0730abdfc844166b5f3bde0fe5e9071dba6581ddfb8",
+      "uploaded_sha256": "6a69433154557eb9d485f0730abdfc844166b5f3bde0fe5e9071dba6581ddfb8",
+      "preview_url": "https://images.steamusercontent.com/ugc/15218271737064735018/CF14CFDB6870A128606018049FFF3BDB8D834F9D/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-07.jpg",
+      "sha256": "7020820294dbe9524e3a29c543f827f1ad3387ebf7f4b2ba1c125c9f2f8625fe",
+      "uploaded_sha256": "7020820294dbe9524e3a29c543f827f1ad3387ebf7f4b2ba1c125c9f2f8625fe",
+      "preview_url": "https://images.steamusercontent.com/ugc/9233730656805006654/E6E7159D1B9067300E53592B9CC235A6208DC98A/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-08.jpg",
+      "sha256": "304acb94b1bdc24773241cf64b9df1bdef8b455181f5fa6eda370cf6b48fab87",
+      "uploaded_sha256": "304acb94b1bdc24773241cf64b9df1bdef8b455181f5fa6eda370cf6b48fab87",
+      "preview_url": "https://images.steamusercontent.com/ugc/15833071523943194852/5507D1437B24B8F39EBDBD53A638A0A8E9359820/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-09.jpg",
+      "sha256": "5ce8c5afa7335c7b35541d25e88b0d012bca9f25a2e8c046be3af0668e504757",
+      "uploaded_sha256": "5ce8c5afa7335c7b35541d25e88b0d012bca9f25a2e8c046be3af0668e504757",
+      "preview_url": "https://images.steamusercontent.com/ugc/13276967048731954171/03D8B3ACFF7887F23F69ABD2B04F6E3F8AD57258/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-10.jpg",
+      "sha256": "50c8c48bcc12447c01977db651f0f8ff0eaa4fa8cd4c2bc516bf72034d800b18",
+      "uploaded_sha256": "50c8c48bcc12447c01977db651f0f8ff0eaa4fa8cd4c2bc516bf72034d800b18",
+      "preview_url": "https://images.steamusercontent.com/ugc/10537871229581270078/7FF73496DD13A6EE142AD0B7FF20262B34DAD8F6/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-11.jpg",
+      "sha256": "27d7f9c54227b209c915eb6205eee0184485937e4eb8cf4f5cfba6e4fab8f600",
+      "uploaded_sha256": "27d7f9c54227b209c915eb6205eee0184485937e4eb8cf4f5cfba6e4fab8f600",
+      "preview_url": "https://images.steamusercontent.com/ugc/16660538456183591081/254E2FA406702A98CC0A09DF2E6C96B93583A08E/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-12.jpg",
+      "sha256": "003e249f28b1361ad52b44814ddd797a9273056ae62932122c0240a5d12fd069",
+      "uploaded_sha256": "003e249f28b1361ad52b44814ddd797a9273056ae62932122c0240a5d12fd069",
+      "preview_url": "https://images.steamusercontent.com/ugc/12804665666323975528/51E23D695F899D710E5EDB47C7991EA39B7B2F38/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-13.jpg",
+      "sha256": "b0c6d01b7d1ce2ac0d9e88a9095f826b0fb2428e2a23582c1a55aa7ee8e062e3",
+      "uploaded_sha256": "b0c6d01b7d1ce2ac0d9e88a9095f826b0fb2428e2a23582c1a55aa7ee8e062e3",
+      "preview_url": "https://images.steamusercontent.com/ugc/13606974899802182363/DF159DE26875827312C9C6D2699E3978952674A4/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-14.jpg",
+      "sha256": "ac06e9d118f80a037392519ea07bdb93ec727a336c706606f3bac1b813a40cb6",
+      "uploaded_sha256": "ac06e9d118f80a037392519ea07bdb93ec727a336c706606f3bac1b813a40cb6",
+      "preview_url": "https://images.steamusercontent.com/ugc/10682496155996922740/D6F83F9DF7AF100D346B1FD69DD98A73FB10B589/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-15.jpg",
+      "sha256": "67510cead0a01400c85f0d3fbfa77fd8656d14ffc0c8d46756a1276411c63423",
+      "uploaded_sha256": "67510cead0a01400c85f0d3fbfa77fd8656d14ffc0c8d46756a1276411c63423",
+      "preview_url": "https://images.steamusercontent.com/ugc/10630108105268639624/30E573D023519B34F9893E4CBB96AAAD81054AB1/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-16.jpg",
+      "sha256": "b577369d5f4540b58a707e54a4e16e3403b5bfa0af3427a7dc14e9c7e85b5fcf",
+      "uploaded_sha256": "b577369d5f4540b58a707e54a4e16e3403b5bfa0af3427a7dc14e9c7e85b5fcf",
+      "preview_url": "https://images.steamusercontent.com/ugc/12123926722866366732/FB8B30E86ECF7DE37B2E0DACB5A81168F25D95AC/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-17.jpg",
+      "sha256": "cdbcc35f5b6579efec78ab036631a2ec2866aac2fb28271bbf3cf8f4e5279daa",
+      "uploaded_sha256": "cdbcc35f5b6579efec78ab036631a2ec2866aac2fb28271bbf3cf8f4e5279daa",
+      "preview_url": "https://images.steamusercontent.com/ugc/13785703171578892120/2D4256122BD859C32CAAD9FDF306F6991FE04740/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-18.jpg",
+      "sha256": "021075e3e9ebed5632d6f425a04d46711838558e8cf197445f48ba02af3b4959",
+      "uploaded_sha256": "021075e3e9ebed5632d6f425a04d46711838558e8cf197445f48ba02af3b4959",
+      "preview_url": "https://images.steamusercontent.com/ugc/9657418133420186135/A2AC9B155E154502A2277A7BF5D7F08B2ABC62F5/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-19.jpg",
+      "sha256": "058da93f53f1c684ebdb2e6dafd6b3aa5aca097c84744ce4020c4f4546e5f076",
+      "uploaded_sha256": "058da93f53f1c684ebdb2e6dafd6b3aa5aca097c84744ce4020c4f4546e5f076",
+      "preview_url": "https://images.steamusercontent.com/ugc/14102818965013983305/30BBBBD898ADE406EDAF3F8AE9ED9B13BAEDD67B/"
+    },
+    {
+      "path": "r1/gallery/ulu-r1-20.jpg",
+      "sha256": "c373532e416443488e31a42ca86179f9e4d6fd912113f54519c9c31ae44356f9",
+      "uploaded_sha256": "c373532e416443488e31a42ca86179f9e4d6fd912113f54519c9c31ae44356f9",
+      "preview_url": "https://images.steamusercontent.com/ugc/17512032259315882143/F49FC4474A9220716980A562665B2B01A181E6EC/"
+    }
+  ],
+  "gallery_submitted_utc": "2026-12-26T17:40:16.9018808+00:00",
+  "steamworks_gallery_order_verified": true,
+  "inline_screenshots": [
+    "uncapped_unusual_locations.png"
+  ],
+  "inline_images_verified": true,
+  "inline_image_urls": {
+    "uncapped_unusual_locations.png": "https://images.steamusercontent.com/ugc/12649644575310938758/19175D595C998C5B4BA493866669B1DADD0B5A9C/"
+  },
+  "inline_upload_sha256": {
+    "uncapped_unusual_locations.png": "d9261526759aa7b3cbb2d6d485c6b2c909997ba3a2fc7595bb28c5ac37954afb"
+  },
+  "inline_images_verified_utc": "2026-12-26T17:45:33.465885+00:00",
+  "images_verified_utc": "2026-12-26T17:45:33.465885+00:00",
+  "download_sha256": "5995e69cd87c1a731d6e89dba2ea14598ab80970575e11e451d5bca38e1146f0",
+  "download_thumbnail_sha256": "d9261526759aa7b3cbb2d6d485c6b2c909997ba3a2fc7595bb28c5ac37954afb",
+  "download_verified_utc": "2026-12-26T17:45:50.3793784+00:00",
+  "verification_scope": "Steamworks confirmed the publisher, private visibility, tags, description, cover and gallery order. The Steam download matched the expanded pack and launcher PNG. All 86 image requests passed, including the cover, card, gallery originals, thumbnails, slides and enlarged images."
+}

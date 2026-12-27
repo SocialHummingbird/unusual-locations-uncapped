@@ -1,0 +1,81 @@
+dist-preview/uncapped_unusual_locations.pack (10 additions, 1,887,663 bytes)
+PASS  decoded 23 tables and 236 strings, checked vanilla references
+PASS  vanilla still excludes the vacant settlement
+PASS  existing campaign repaired, old story stays completed
+PASS  saving and loading keeps the settlement open
+PASS  normal 8% roll and 15% Counting House roll place it in Marienburg
+PASS  the old type cannot return and its removal incident ran once
+PASS  loading protects the live replacement
+PASS  transfer closes the replacement's events
+PASS  a third type can use the same settlement
+PASS  orphaned STARTED record retired without a reward
+PASS  a surviving Purple Hand hideout is protected
+PASS  a removed hideout reopens independently
+PASS  the pawnbroker keeps its event origin without reserving a site
+PASS  a sale or conquest ends the old story and cleans up the new occupant
+PASS  unknown records and missing regions are left alone
+PASS  live and removed records checked for 50 types
+PASS  AI turns do not run the placement cleanup
+PASS  campaigns without the mechanic are skipped
+PASS  mc_ulu_beacon checks its conditions, survives reload and frees the site
+PASS  mc_ulu_loaf checks its conditions, survives reload and frees the site
+PASS  mc_ulu_exchange checks its conditions, survives reload and frees the site
+PASS  mc_ulu_observatory checks its conditions, survives reload and frees the site
+PASS  mc_ulu_lanterns checks its conditions, survives reload and frees the site
+PASS  mc_ulu_muster checks its conditions, survives reload and frees the site
+PASS  no additional roll before turn five
+PASS  failed normal and bonus rolls leave the settlement alone
+PASS  a bonus attempt uses CA's slot and incident
+PASS  bonus placement blocks both rolls next turn after a reload
+PASS  ordinary placement resumes after the break without a bonus roll
+PASS  a normal placement also keeps the break on reload
+PASS  the extra pass also places vanilla types
+PASS  the placement pause leaves CA's follow-up events running
+PASS  disabled campaign options stay out of the bonus search
+PASS  a mid-sized pool gets the 8% extra roll
+PASS  a failed individual roll still qualifies for a second attempt
+PASS  exhausted pool does not roll for extra attempts
+Reikland, turn 20, free port capital at 0 Control: 28 original + 3 added candidates. Mean turns to first discovery 15.568 -> 10.091.
+Lizardmen, turn 20, free port capital at 0 Control: 16 original + 2 added candidates. Mean turns to first discovery 22.899 -> 10.478.
+Dark Elves, turn 20, free port capital at 0 Control: 12 original + 2 added candidates. Mean turns to first discovery 28.251 -> 12.206.
+Greenskins, turn 20, free port capital at 0 Control: 10 original + 2 added candidates. Mean turns to first discovery 32.703 -> 10.852.
+PASS  owner, map, corruption and recent Ogre battle gates
+PASS  bakery delay 10 and no qualifying cult
+PASS  bakery delay 20 and no qualifying cult
+PASS  free disband
+PASS  empty, one and three wagons with simultaneous resettlement
+PASS  Lantern Road at 49, 50 and two turns of unrest
+PASS  recurrent alignment and one application of the trait
+PASS  pay once beyond T+10, or dismiss on defence
+PASS  shrine waits then tops up both traits
+PASS  scrap chance 2, 5, 5 then stops
+PASS  three unique Coach Heroes, no repeat
+PASS  burnt Coach gives no mobile Heroes
+PASS  investigation priority and one discounted charge
+PASS  failed spread preserves camp, successful spread leaves a single new roll
+PASS  no destination still offers the fight
+PASS  a lost destination cannot consume or damage the source
+PASS  capture cancels a pending Coach reward
+PASS  razing cancels the bakery timer
+PASS  the camp bonus falls off on crossing a province boundary
+PASS  five turns of light and no second lighting choice
+PASS  all allegiances at sea, docked exemption and crossing the sea boundary
+PASS  vanilla still excludes the vacant settlement
+PASS  existing campaign repaired, old story stays completed
+PASS  saving and loading keeps the settlement open
+PASS  normal 8% roll and 15% Counting House roll place it in Marienburg
+PASS  the old type cannot return and its removal incident ran once
+PASS  loading protects the live replacement
+PASS  transfer closes the replacement's events
+PASS  a third type can use the same settlement
+PASS  orphaned STARTED record retired without a reward
+PASS  a surviving Purple Hand hideout is protected
+PASS  a removed hideout reopens independently
+PASS  the pawnbroker keeps its event origin without reserving a site
+PASS  a sale or conquest ends the old story and cleans up the new occupant
+PASS  unknown records and missing regions are left alone
+PASS  live and removed records checked for 40 types
+PASS  AI turns do not run the placement cleanup
+PASS  campaigns without the mechanic are skipped
+69e1c7452f1c18246b6618ca12e0fa6ce360d1a4876d130cf70537c32aca088e  dist/uncapped_unusual_locations.pack
+3b7286ff7864d1f7e371c4d1b6a112e3e93ffa8b9c1fef821297d84143a8c18e  dist-preview/uncapped_unusual_locations.pack
