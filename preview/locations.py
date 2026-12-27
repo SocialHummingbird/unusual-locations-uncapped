@@ -590,3 +590,81 @@ OUTCOMES += (
             units=("wh_main_brt_cav_grail_knights","wh_dlc07_brt_inf_grail_reliquae_0"), story="Even in death he watches the crossing. Every traveller leaves a stone."),
     variant("riddle", 1, "befuddled", name="Cave of Befuddlement", effects=RIDDLE+(("research", 10),), units=HORRORS, story="They have gone back to their cave. The argument can be heard from the town square."),
 )
+
+# Worldwide discoveries. As with the older sites, the removal price in the UI
+# is one quarter of the cost stored in the building record.
+WAGONS = ("wh2_dlc15_grn_veh_snotling_pump_wagon_0",) * 3
+GOR_GUARD = ("wh3_dlc26_bst_inf_khorngors", "wh3_dlc25_bst_inf_pestigors",
+             "wh3_dlc24_bst_inf_tzaangors", "wh3_dlc27_bst_inf_slaangors")
+TRAM = "ulu_emp_veh_last_tram"
+LAPS = "ulu_grn_veh_last_lap"
+WITNESSES = "ulu_bst_inf_witnesses"
+GOAT = "ulu_unslain_goat"
+EFFECTS.update({
+    "supplies": ("wh3_main_effect_building_settlement_initial_supply_points", REGION),
+    "recovery": ("wh_main_effect_character_wound_recovery_time_mod", FACTION),
+    "trinkets": ("wh_main_effect_character_mod_ancillary_drop", FACTION),
+    "build_time": ("wh2_main_effect_building_construction_time_mod_all", PROVINCE),
+})
+LOCATIONS += (
+    Location(63732061, "footprint", "Gork’s Footprint", "A Very Large Boot",
+             "The surveyor has found the missing road. It runs the length of the big toe.",
+             "footprint", 6000, 10, 4, "anywhere", (("growth", -30), ("greenskins", 15)),
+             "One Foot of Gork per battle in this province. Each turn Gork may stamp again (3%) or Mork may flatten the town (1%)."),
+    Location(63732062, "pocket", "A Pocket of Stolen Time", "Borrowed Hours",
+             "The builders finished the hall on Tuesday. Next week they intend to start on the foundations.",
+             "pocket", 4000, 15, 3, "anywhere", (("growth", 100), ("build_time", -50)),
+             "Time runs forwards or backwards. An arriving friendly spellcaster collapses the pocket, gains a spell and is wounded."),
+    Location(63732063, "derby", "Da Great Snotling Derby", "The Short Cut",
+             "The stewards have marked out the course in whitewash. It passes through the bakery twice.",
+             "derby", 4000, 5, 4, "anywhere", (("control", -5), ("income", -10)),
+             "A race damages one building every five turns. Decide the future of the course after three races.", WAGONS),
+    Location(63732064, "glass", "The Black Glass of Ulgu", "The Other Company",
+             "Yesterday the watch saluted its reflection. This morning the reflection was still on parade.",
+             "glass", 8000, 20, 3, "anywhere", (),
+             "End a turn with an army inside the settlement. The glass copies up to three regiments at a time. Watch the reserve."),
+    Location(63732065, "strongbox", "The Insatiable Strongbox", "The Quartermaster’s Pet",
+             "There are two keys. One opens the lock. The other is for prising its jaws apart.",
+             "strongbox", 4000, 10, 3, "anywhere", (("control", -3), ("chaos", 5), ("trinkets", 25)),
+             "Salvage magical items. The box returns a rare item at five, ten and fifteen, then demands an answer."),
+    Location(63732066, "colours", "The Cairn of Lost Colours", "The Last Muster",
+             "No two of these standards flew over the same field. Each has been brought home by the last man of his company.",
+             "colours", 4000, 10, 4, "anywhere", (),
+             "Every field army you lose in battle adds a standard, wherever it fought. Each gives +1 provincial recruit rank, up to +5."),
+    Location(63732067, "sawbones", "The Wandering Ogre Sawbones", "Spare Parts",
+             "The patient asked if he would walk again. The surgeon asked how many legs he would like.",
+             "sawbones", 6000, 15, 4, "anywhere", (("recovery", -2), ("growth", -20)),
+             "Each recovering Lord or Hero has a 50% chance of a permanent operation. The surgeon never operates twice on the same patient.",
+             ("wh3_main_ogr_inf_maneaters_0",) + ("wh3_main_ogr_inf_ogres_0",)*2),
+    Location(63732068, "altar", "The Altar of the Unslain Goat", "A Matter of Precedence",
+             "The intended sacrifice is wearing the high priest’s helmet. The priest and his assistants are dead. Nobody has volunteered to fetch it.",
+             "altar", 8000, 8, 4, "anywhere", (("cleanse", -5),),
+             "The first Lord you send into the settlement acquires a transferable follower. Six victories bring the matter before the general staff."),
+    Location(63732069, "ribs", "The Ribcage of Something Enormous", "Eight Good Reasons",
+             "The town has eight arches and no mason. Lightning struck the first last night. The other seven answered.",
+             "ribs", 12000, 5, 3, "anywhere", (("animals", 8), ("supplies", 2000)),
+             "Eight ribs give the defenders +40 armour and 2,000 supplies. Bring a Lord into the settlement to investigate."),
+    Location(63732070, "chains", "A Tempest in Chains", "The Last Link",
+             "The smith has been paid to replace the chains. He would like to know who is going to hold the other end.",
+             "chains", 8000, 25, 3, "anywhere", (),
+             "At Tempestuous Winds the chains break. A Storm of Magic strikes every army for ten turns and permanently changes the Winds."),
+)
+BY_KEY.update({s.key: s for s in LOCATIONS[-10:]})
+OUTCOMES += (
+    variant("footprint", 1, "tracks", name="Gork’s Footprints", effects=(("greenskins", 15),),
+            story="It was the other foot. The surveyor has asked for a longer chain."),
+    variant("footprint", 2, "footsie", name="Shrine to the Footsie WAAAGH!", effects=(("greenskins", 30),),
+            story="The argument over whose foot was bigger is over. So is most of the town.",
+            units=("wh_main_grn_inf_savage_orcs",)*3),
+    variant("pocket", 1, "rewound", effects=(("growth", -50), ("build_time", 50), ("recovery", -2))),
+    variant("derby", 1, "racing", name="Da Never-Endin’ Derby", effects=(("income", -10),),
+            story="A fourth lap has been announced. The baker has moved."),
+    variant("derby", 2, "circuit", name="A Proper Circuit", story="A stone wall now separates the course from the bakery."),
+    variant("strongbox", 1, "feeding", name="The Ravenous Strongbox", effects=(("control", -3), ("chaos", 15), ("trinkets", 25))),
+    variant("altar", 1, "goatshrine", name="Shrine of the Unslain Goat", units=GOR_GUARD,
+            story="Four rival congregations have agreed on precisely one point. No one is to touch the goat."),
+    variant("ribs", 1, "bones", name="The Bones of the Storm", cost=60000,
+            effects=(("animals", 10),) + tuple((k, 5) for k in ("chaos", "khorne", "nurgle", "slaanesh", "tzeentch")),
+            story="A Dragon Ogre Shaggoth lay here. Every thunderclap sets the bones humming."),
+    variant("chains", 1, "unchained", name="The Broken Chains", story="One end is still bolted to the rock. The other has not been seen since."),
+)

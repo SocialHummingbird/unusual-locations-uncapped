@@ -2,7 +2,7 @@
 
 The False Beacon can bring a good deal of money into Marienburg. It can also make the place rather difficult to govern. If you can spare the Control, keep it. If you’d sooner take your chances on the Counting House, you can have the beacon pulled down and another Unusual Location can turn up there later.
 
-[r2.5 pack](../dist-preview/uncapped_unusual_locations.pack) · [r2.4 pack](../dist-preview/r2.4/uncapped_unusual_locations.pack) · [r2.3 pack](../dist-preview/r2.3/uncapped_unusual_locations.pack) · [r2.2 pack](../dist-preview/r2.2/uncapped_unusual_locations.pack) · [r2.1 pack](../dist-preview/r2.1/uncapped_unusual_locations.pack) · [r2 pack](../dist-preview/r2/uncapped_unusual_locations.pack) · [Original settlement fix](../README.md)
+[r2.6 pack](../dist-preview/uncapped_unusual_locations.pack) · [r2.5 pack](../dist-preview/r2.5/uncapped_unusual_locations.pack) · [r2.4 pack](../dist-preview/r2.4/uncapped_unusual_locations.pack) · [r2.3 pack](../dist-preview/r2.3/uncapped_unusual_locations.pack) · [r2.2 pack](../dist-preview/r2.2/uncapped_unusual_locations.pack) · [r2.1 pack](../dist-preview/r2.1/uncapped_unusual_locations.pack) · [r2 pack](../dist-preview/r2/uncapped_unusual_locations.pack) · [Original settlement fix](../README.md)
 
 These are alternative builds of the same mod. The expanded pack includes the settlement fix. It adds buildings to the campaign database, so try it on a separate save and keep it enabled for that campaign. All builds use the same filename. Choose one and copy it into the game’s `data` directory, then enable it in the mod manager.
 
@@ -20,7 +20,7 @@ Look under **Provides garrison** to see what this building adds. For instance, t
 
 The green −2 next to Corruption at a Pilgrims’ Encampment means +2 Untainted. It reduces every type of corruption. You can see the [three corrected tooltips](evidence/untainted-r2.2/README.md) in the campaign test.
 
-See [all 60 starting buildings in r2.5](../workshop/r2.5/preview.html), [the 47 starting buildings in r2.4](../workshop/r2.4/preview.html), the [r2.4 trait checks](evidence/trait-tooltips-r2.4/README.md) and the [r2.3 event checks](evidence/event-tooltips-r2.3/README.md) for examples of later forms, including a pending decision. The tables below also give away the outcomes.
+See [all 70 buildings and four regiment cards in r2.6](../workshop/r2.6/preview.html), [all 60 starting buildings in r2.5](../workshop/r2.5/preview.html), [the 47 starting buildings in r2.4](../workshop/r2.4/preview.html), the [r2.4 trait checks](evidence/trait-tooltips-r2.4/README.md) and the [r2.3 event checks](evidence/event-tooltips-r2.3/README.md) for examples of later forms, including a pending decision. The tables below also give away the outcomes.
 
 ## Locations 1–10
 
@@ -88,7 +88,7 @@ The [fourth gallery](../art/batch-04/index.html) has all ten paintings and their
 | The Thirteenth Bell | 13 · 5% in an Empire, Bretonnian, Kislevite, Cathayan or Dwarf capital with at least 10 Skaven corruption | Collect 13 gold per point of Skaven corruption and get +13 Winds capacity in the province. Corruption can fall as well as rise. Each toll adds five points. If you hear the thirteenth at 100 corruption, hostile Skaven take the settlement. |
 | The Prophet of Doom | 5 · 8% in an Empire, Bretonnian or Kislevite settlement below −25 Control or recently sacked | Collections cost 25% of local building income. The more miserable the town, the more Flagellants defend it. At 100 Control with every corruption at zero, send them home or face a Chaos army intent on razing the town. Destroy it while holding the settlement to earn a Shrine to Order and +10 relations with factions that favour no corruption. |
 | A Wyvern’s Nest | 15 · 5% in the mountains or Badlands | Victories here or in a neighbouring province hatch eggs. The first two Wyverns guard the town. Each costs 3 Control and 15 growth and supplies 3 Exotic Animals. At the third hatch, train faster flying recruits with +25 charge bonus or add the Crag-Eater to your Regiments of Renown. Both defenders stay. |
-| A Stranded Steam Tank | 25 · 15% after an Empire army has fought here with a Steam Tank | End a turn here with at least two cavalry or chariot units in one army. Tow it out for a slot for the Emperor’s Wrath, or make a blockhouse with a garrison tank, three Steam Cannon shots and +50% ammunition for defenders. Both choices end the 30% income penalty. |
+| A Stranded Steam Tank | 25 · 15% after an Empire army has fought here with a Steam Tank | End a turn here with at least two cavalry or chariot units in one army. Tow it out for The Last Tram to Nuln, or make a blockhouse with a garrison tank, three Steam Cannon shots and +50% ammunition for defenders. Both choices end the 30% income penalty. |
 | The Frozen Mammoth | 20 · 4% in frozen country | The cutters bring in 200 gold, 4 Furs, 2 Tusks and 2 Salt. Artillery on either side of a battle here breaks the ice. You keep snow protection, get a War Mammoth in the garrison and train recruits immune to psychology. Norsca also gets another Soulcrusher slot. |
 | A Doom Diver Proving Ground | 10 · 8% in a minor settlement owned by or bordering Greenskins | All field armies in the province suffer at least 2% attrition. You get two Doom Diver Strikes per battle, three as Greenskins. Garrison artillery here at turn end to flatten the place or join the Long Range Waaagh! |
 | The Relic of Saint Someone | 8 · 5% in an Empire, Bretonnian or Kislevite town with a religious building | The pilgrims bring 200 gold and 5 Control. When an AI army from any of those races visits, dedicate the relic to Sigmar, the Lady, Ulric or Ursun for cavalry and +5 relations with the corresponding faction. Keep a place of worship open. |
@@ -144,9 +144,59 @@ A Giant is just as likely to fall asleep on the road to Skavenblight as he is on
 
 See the [campaign checks and outstanding tests](evidence/batch-06/README.md) and [art gallery](../art/batch-06/index.html). The income percentages apply to building income. The Knight can wait at ten for as long as you like, provided nobody fights in the province. You’ll be paying for the privilege.
 
+## Locations 61–70
+
+All ten can appear in any settled region you own with room for an Unusual Location. They enter the existing search at different times. See the [catalogue](../LOCATIONS.md#all-70-locations) for the exact rolls and effects, the [full tooltip gallery](../workshop/r2.6/preview.html) for the in-game wording and the [playtest notes](evidence/batch-07/README.md) for outstanding issues.
+
+| Location | First turn and chance when checked | What you can do |
+| --- | --- | --- |
+| [Gork’s Footprint](evidence/batch-07/160/61-footprint.webp) | 10 · 4% | Your armies get Foot of Gork. Each turn there’s a 3% chance of another stamp and a 1% chance Mork joins in. Either costs armies here a quarter of their strength. Mork can flatten the whole settlement, leaving a shrine and three units of Savage Orcs. |
+| [A Pocket of Stolen Time](evidence/batch-07/160/62-pocket.webp) | 15 · 3% | Time can change direction each turn. Check the current effects before you start building or stop to replenish. Send a spellcaster into the province to close the pocket. They’ll be wounded, but their army gains Dance of Despair once per battle. |
+| [Da Great Snotling Derby](evidence/batch-07/160/63-derby.webp) | 5 · 4% | Each race damages a building. After the third race, keep racing to get the regiment and clear the Control penalty. A proper circuit ends the damage and doubles the permanent speed and charge bonuses for new cavalry and chariots. |
+| [The Black Glass of Ulgu](evidence/batch-07/160/64-glass.webp) | 20 · 3% | End a turn inside to lend the garrison copies of your three most expensive eligible units. After ten copies the next nineteen go into reserve. The next visiting Lord provides the commander of a hostile army which seeks a Book of Nagash. The host has attacked both a nearby army and a settlement. Long pursuits are still under test. |
+| [The Insatiable Strongbox](evidence/batch-07/160/65-strongbox.webp) | 10 · 3% | Use Salvage in the inventory. You keep the proceeds and earn a rare item every fifth salvage. At fifteen, close it for The Last Key, or accept +15 Undivided corruption for a rare item every three further salvages. |
+| [The Cairn of Lost Colours](evidence/batch-07/160/66-colours.webp) | 10 · 4% | Each field army defeat anywhere gives provincial recruits another rank, up to five. The Cairn also helps defenders and trains garrisoned troops. |
+| [The Wandering Ogre Sawbones](evidence/batch-07/160/67-sawbones.webp) | 15 · 4% | Wounds heal two turns sooner. Each returning character has a 50% chance of one permanent operation. Dragon Skin gives +30 armour and +10% missile resistance at the cost of 30% speed. Spider Eyes improves spotting and ambush defence but costs 5 Control. |
+| [The Altar of the Unslain Goat](evidence/batch-07/160/68-altar.webp) | 8 · 4% | Bring a Lord into town, take the follower and win six battles. Choose between a shrine with four marked Gor defenders and a Legendary Hero. Both routes lead to The Witnesses. |
+| [The Ribcage of Something Enormous](evidence/batch-07/160/69-ribs.webp) | 5 · 3% | Bring a Lord inside. Leave the ribs alone for 2,000 defensive supplies or uncover the Shaggoth. Its eight ribs give new provincial recruits +24 armour. You also get Chain Lightning and all five Chaos corruptions. Removing the exposed bones costs 15,000. |
+| [A Tempest in Chains](evidence/batch-07/160/70-chains.webp) | 25 · 3% | At Tempestuous the chains snap. Get your armies out of the province. The storm takes 5% of full strength per turn for ten turns, even from armies immune to attrition. Afterwards the Winds can rise above Tempestuous but cannot settle below it. |
+
+### An Unfortunate Matter of Seniority
+
+The Goat starts as a Regimental Mascot. The army gets +5 Leadership. The first five victories add +5% movement, +5 melee defence, Immune to Psychology, +10% weapon strength and +10% physical resistance in that order. The sixth makes the Goat a General. The officer carrying it now has a problem.
+
+**Return the Goat** for a shrine, one unit each of Khorngors, Pestigors, Tzaangors and Slaangors, and immediate access to The Witnesses. **Promote the Goat** to clear the altar and put an immortal rank 7 Hero on the campaign map. Embed the General for the army bonuses. It can also Wound, Block Army, Damage Building, Assault Units and Hinder Replenishment.
+
+At rank 20 The Witnesses become available. Spending a point in any one of the bottom five skills locks the other four. Each has four levels.
+
+| Choice | What the Goat gets from the path |
+| --- | --- |
+| The Brass Billy | Frenzy, +50% weapon strength, Flaming Attacks and two Khorngor summons. |
+| The Unwashed | +50% health, Poison Attacks, a higher healing cap, Pestigors and An Unpleasant Aroma. |
+| The Goatchanger | 1,500 Barrier, Magical Attacks, +30 Winds reserve capacity, Tzaangors and two Infernal Gateways. |
+| The Magnificent | +40% speed, +30 melee defence, Devastating Flanker, Slaangors and a way to goad nearby enemies into Rampage. |
+| The Goat Refuses | +10 Untainted, +20 melee attack and +30% weapon strength against Daemons of Chaos, Chaos corruption attrition immunity for the army and The Silence of the Goats. |
+
+Each marked path spreads +5 of its god’s corruption locally. The [equipment screen](evidence/batch-07/states/equipped.webp) shows all five items. The helmet comes with the commission. The bell takes ten victories as a Hero. Win against three armies made up of at least half cavalry for the horseshoes and beat five enemy spellcasters for the grimoire. The medal comes at rank 40. The combat line, appetite and horseshoes all offer ways to increase mass.
+
+### The four regiments
+
+Use the Regiments of Renown panel. All four are in this pack. The costs below are before campaign modifiers. Select a regiment’s name to see it in battle with its stat card.
+
+| Regiment | How to unlock it | Hire / upkeep | In battle |
+| --- | --- | ---: | --- |
+| [The Crag-Eater](evidence/batch-07/battles/ulu-ror-33.png) | Give the Orcs their pick at A Wyvern’s Nest after the third hatch. | 1,300 / 325 | Fly over the enemy to drop rocks twice. Both ordinary Wyverns stay in the garrison. |
+| [The Last Tram to Nuln](evidence/batch-07/battles/ulu-ror-34.png) | Tow out A Stranded Steam Tank. | 2,500 / 625 | Disembark Handgunners once. Boiler Overpressure gives 20 seconds of extra speed, mass and charge bonus, followed by 15 seconds at half speed. |
+| [Da Last Lap Ladz](evidence/batch-07/battles/ulu-ror-63.png) | Maintain the races. | 1,200 / 300 | Three 15-second bursts give double mass and charge bonus and 50% more speed. |
+| [The Witnesses](evidence/batch-07/battles/ulu-ror-68.png) | Return the Goat or raise the Hero to rank 20. | 1,500 / 375 | Keep characters within 40 metres for extra mass, charge bonus and speed. The bodyguard reacts to the real Goat’s presence, injury and death. |
+
+In the [turn 11 replacement test](evidence/batch-07/README.md#replacing-all-four-on-turn-11), Intef hired all four after their original army was destroyed. The panel accepted four even though it displayed a limit of two. I’ve only seen this with the other five Uncapped mods enabled. The exact campaign rank and the limit on duplicate regiments still need checking.
+
+Upgrade a copy of your save. The Crag-Eater retains its existing unit key. An earlier award of The Emperor’s Wrath stays with its faction. Future towing decisions award the Tram. The alternatives at the nest and the tank are still available.
+
 ## Upgrading a save
 
-Keep a separate copy of your r2.4 save before upgrading. Existing counters and decisions use the same save keys. Start with the pack alone and load only one version. The new sites join the unused pool on upgrade.
+Keep a separate copy of your save before upgrading to r2.6. Existing counters and decisions use the same save keys. Start with the pack alone and load only one version. The new sites join the unused pool on upgrade.
 
 The 47-location pack carries forward the sites, hunts, choices and recruitment rights already recorded in your campaign. The seven new searches can only use events recorded since the upgrade. Back up your save and enable one version at a time. The [forty-location build](../dist-preview/batch-04/uncapped_unusual_locations.pack) is archived separately.
 
@@ -161,6 +211,10 @@ The twenty-location pack reads the ten-location save records, including unfinish
 Keep a copy of the old save. Replace the preview pack and load the copy. Surviving locations retain their keys and settlements. Their new counters start at zero and timers start on the upgrade turn. The old version recorded neither earlier battles nor how long a site had stood. The first load refreshes the Second Muster’s garrison. The two builds share a filename and should never be loaded together.
 
 ## How often they appear
+
+The [r2.6 comparison](evidence/batch-07/odds.md) uses the same eligible rolls as r2.5. On turn 20 a Greenskin owner of Marienburg gains nine candidates. Mean wait falls from 12.03 to 10.81 eligible turns. The older types still account for 78.92% of finds. Once the other types run out, the ten new ones alone give a 5.91% chance per eligible turn from turn 25. These are estimates with the map held fixed.
+
+### Earlier releases
 
 From turn 5, the game makes its usual 8% roll. If it places nothing, the mod gives both original and new locations another chance. It skips the turn after a discovery, even if you reload. Demolition doesn’t trigger a roll.
 
@@ -189,7 +243,7 @@ python -B preview/check_preview.py
 python -B tests/check.py
 ```
 
-The build goes to `dist-preview/uncapped_unusual_locations.pack`. Keep the r2, r2.2, r2.3 and r2.4 packs in their version directories under `dist-preview/` for the baseline comparisons. Run `python -B workshop/preview.py` to rebuild the r2.5 gallery from the campaign captures.
+The build goes to `dist-preview/uncapped_unusual_locations.pack`. Keep the r2, r2.2, r2.3, r2.4 and r2.5 packs in their version directories under `dist-preview/` for the baseline comparisons. Run `python -B workshop/preview.py --release r2.6` to rebuild the 75-image offline gallery. The launcher emblem comes first. Each regiment follows its own building.
 
 The checker decodes the packed tables and English text, compares keys and references with the installed database and runs the packaged Lua alongside the game’s original placement, removal, event and save callbacks with simulated campaign interfaces. The original pack is built and tested separately.
 

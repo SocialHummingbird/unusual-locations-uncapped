@@ -1,0 +1,38 @@
+game_startup_mode campaign_load "officer.save";
+mod "uncapped_unusual_locations.pack";
+mod "zz_ulu_paths_trial.pack";
+mod "uncapped_corruption.pack";
+mod "uncapped_public_order.pack";
+mod "uncapped_movement.pack";
+mod "uncapped_recruitment.pack";
+mod "uncapped_ambush.pack";
+0f520a1f505ea99154bd38d675cfd159a12ec6125f8ce18eed8890c0686bd21c  uncapped_ambush.pack
+2e3e14377be0fb0802f10a9472ceadf1ae613e6d0de8f1895d2ee738a82776c3  uncapped_corruption.pack
+e285ba6cf5af1b98d78a900d42efcdae92b1b0febd0ca3691aa2e75fd05d564c  uncapped_movement.pack
+f82529d3bce20bb6e921d93da353766eaea3d584db6b3231b997b6b60b5e8211  uncapped_public_order.pack
+79c7651adf6bf1d07e406a90863e081aff6359e146ae669c204178bd268090ec  uncapped_recruitment.pack
+59f7d934c3227b7582527167d0839df54d90e02c2cc213232d7e237cbc21c8de  uncapped_unusual_locations.pack
+9de18768f8ca02a05c4531f0ebf1d651592e26629e1de4d59145ee98cea01a38  zz_ulu_paths_trial.pack
+READY 1 wh3_dlc29_nag_host_of_nagash wh3_main_combi_region_black_pyramid_of_nagash table: 000000006292CDE8 110 3
+STATE 1 21650 none nil nil nil nil
+FACTION ulu_guns wh3_main_effect_recruitment_cap_ror_units 2
+button_end_turn 1825 942 95 95 4
+
+G 20 true true
+REGIMENT ulu_unslain_goat 0
+REGIMENT ulu_bst_inf_witnesses 0
+REGIMENT ulu_grn_mon_crag_eater 0
+REGIMENT ulu_emp_veh_last_tram 0
+REGIMENT ulu_grn_veh_last_lap 0
+
+
+autoresolve_outcome 713 1195 560 75 7
+
+RECORD_AFTER_WIN 0 0 0
+LOCAL wh3_main_combi_region_black_pyramid_of_nagash 562 273
+
+RECORD 1 0 0 true true nil
+PERSON ulu_unslain_goat
+PERSON wh3_dlc29_nag_nagash
+WINNER true
+ACCEPT

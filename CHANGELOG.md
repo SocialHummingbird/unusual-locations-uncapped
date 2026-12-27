@@ -1,8 +1,18 @@
 # Unusual Locations Uncapped
 
+## r2.6 · The Unslain Goat and ten more Unusual Locations · 27 December 2026
+
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.6) · [Campaign checks](preview/evidence/batch-07/README.md) · [Offline gallery](workshop/r2.6/preview.html)
+
+- Ten more locations can appear anywhere in Immortal Empires. Of the 70 added by the mod, 23 can turn up in any settlement you own with a free slot.
+- After six victories, return the Unslain Goat to the altar or promote it to a Legendary Hero. The Goat has five possible specialisations and five personal items.
+- The Crag-Eater, The Last Tram to Nuln, Da Last Lap Ladz and The Witnesses are available through the Regiments of Renown panel. Each regiment follows its location in the gallery, with its full stat card.
+- Towing a Stranded Steam Tank now unlocks the Tram. You keep any earlier right to The Emperor’s Wrath. The blockhouse remains an option.
+- Keep a separate save before upgrading. In one campaign the recruitment panel displayed a limit of two and allowed four different regiments. The [playtest report](preview/evidence/batch-07/README.md#replacing-all-four-on-turn-11) records that discrepancy and the other outstanding checks.
+
 ## r2.5 · Thirteen more Unusual Locations · 27 December 2026
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.5) · [Campaign checks](preview/evidence/batch-06/README.md) · [Offline gallery](workshop/r2.5/preview.html)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.5) · [Campaign checks](preview/evidence/batch-06/README.md) · [Offline gallery](workshop/r2.5/preview.html) · [Release record](workshop/r2.5/release.json)
 
 - Thirteen places can turn up anywhere in Immortal Empires, bringing the total to 60. You can find them in an existing campaign, whichever race you’re playing.
 - Nine new dilemmas give you 19 choices. You might find it’s worth getting a Giant drunk. You might also think twice about sacking a town with Blackpowder Cellars.

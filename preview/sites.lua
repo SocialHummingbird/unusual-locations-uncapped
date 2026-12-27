@@ -1,6 +1,7 @@
 -- All mutable records use region keys, never live campaign interfaces.
 local slots, catalogue, batch, third = {}, {}, {}, {conditions={}}
 local fourth, fifth, sixth = {}, {}, {}
+local seventh = {}
 local save_key = "ulu_batch_one"
 local function state()
     local data = cm:get_saved_value(save_key)
@@ -92,6 +93,7 @@ local function start(kind, region, marker)
     fourth.sync(s, region)
     fifth.start(s, region)
     sixth.start(s, region)
+    seventh.start(s, region)
     if kind == "crown" or kind == "exchange" then refresh_province(region) end
     return s
 end
@@ -149,6 +151,7 @@ local function forget(s)
     fourth.remove(s)
     fifth.remove(s)
     sixth.remove(s)
+    seventh.remove(s)
     if MINOR_CULT_REGIONS[s.key] == s.marker then MINOR_CULT_REGIONS[s.key] = nil end
     local data = catalogue[s.kind].saved_data
     if data.region_key == s.key then retire(data) end
@@ -164,8 +167,11 @@ local function remove(region)
     local manager = region:foreign_slot_manager_for_faction(owner)
     if manager:is_null_interface() then return false end
     local list = manager:slots()
-    if list:num_items() > 0 and list:item_at(0):has_building() then
-        cm:foreign_slot_instantly_dismantle_building(list:item_at(0))
+    -- Remove the Black Glass reflections before its parent. Removing just
+    -- the foreign manager leaves its extra units in the settlement army.
+    for i=list:num_items()-1,0,-1 do
+        local slot=list:item_at(i)
+        if slot:has_building() then cm:foreign_slot_instantly_dismantle_building(slot) end
     end
     if vacant(region:name()) then return true end
     cm:remove_faction_foreign_slots_from_region(cm:get_faction(owner):command_queue_index(), region:cqi())

@@ -26,7 +26,32 @@ def description(copy):
             yield '<p>' + text + '</p>'
 
 
-CURRENT = "r2.5"
+CURRENT = "r2.6"
+PREVIOUS = "r2.5"
+REGIMENTS = {33: "The Crag-Eater", 34: "The Last Tram to Nuln", 63: "Da Last Lap Ladz", 68: "The Witnesses"}
+
+
+def slides(release, out):
+    """Keep the released gallery frozen. Pair each regiment with its origin."""
+    current = release == CURRENT
+    limit = 70 if current else 60 if release == PREVIOUS else 47
+    captures = HERE.parent / "preview/evidence/batch-07"
+    yield ICON, "Launcher emblem"
+    if current:
+        (out / "gallery").mkdir(exist_ok=True)
+    for n, site in enumerate(LOCATIONS[:limit], 1):
+        assert n == site.id % 100
+        path = f"gallery/ulu-tooltip-{n:02d}.png"
+        if current:
+            src = HERE / PREVIOUS / path
+            if n in (33,34) or n >= 61:
+                src = captures / "140/png" / f"{n:02d}-{site.key}.png"
+            shutil.copyfile(src, out / path)
+        yield path, site.name + " building tooltip"
+        if current and n in REGIMENTS:
+            path = f"gallery/ulu-ror-{n}.png"
+            shutil.copyfile(captures / "battles" / Path(path).name, out / path)
+            yield path, f"{REGIMENTS[n]} · {site.name} (location {n})"
 
 
 def build(release=CURRENT):
@@ -42,12 +67,17 @@ def build(release=CURRENT):
     if release != "r2":
         shutil.copyfile(HERE / "r2/cover.png", out / "cover.png")
     shutil.copyfile(HERE / ICON, out / ICON)
-    sites = LOCATIONS if release == CURRENT else LOCATIONS[:47]
-    gallery = [ICON, *(f'gallery/ulu-tooltip-{site.id % 100:02d}.png' for site in sites)]
-    assert sorted((out / 'gallery').iterdir()) == [out / p for p in gallery[1:]]
+    entries = list(slides(release, out))
+    gallery = [p for p, _ in entries]
+    if release == CURRENT:
+        assert len(set(gallery)) == len(gallery) == 75
+        for number in REGIMENTS:
+            index = gallery.index(f"gallery/ulu-ror-{number}.png")
+            assert gallery[index-1] == f"gallery/ulu-tooltip-{number}.png"
+    assert set((out / 'gallery').iterdir()) == {out / p for p in gallery[1:]}
     thumbs = []
-    for i, path in enumerate(gallery):
-        text = 'Launcher emblem' if i == 0 else escape(f'{LOCATIONS[i-1].name} building tooltip')
+    for i, (path, label) in enumerate(entries):
+        text = escape(label)
         thumbs.append(f'<a href="{path}" aria-current="{str(i == 0).lower()}" aria-label="View image {i+1} of {len(gallery)}">'
                       f'<img src="{path}" alt="{text}"></a>')
     page = (HERE / 'preview.template.html').read_text()
@@ -66,5 +96,5 @@ def build(release=CURRENT):
 
 if __name__ == '__main__':
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--release", choices=("r2", "r2.1", "r2.2", "r2.3", "r2.4", CURRENT), default=CURRENT)
+    parser.add_argument("--release", choices=("r2", "r2.1", "r2.2", "r2.3", "r2.4", PREVIOUS, CURRENT), default=CURRENT)
     build(parser.parse_args().release)

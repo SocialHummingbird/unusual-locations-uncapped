@@ -1,0 +1,42 @@
+game_startup_mode campaign_load "ulu7-return.save";
+mod "uncapped_unusual_locations.pack";
+mod "uncapped_corruption.pack";
+mod "uncapped_public_order.pack";
+mod "uncapped_movement.pack";
+mod "uncapped_recruitment.pack";
+mod "uncapped_ambush.pack";
+0f520a1f505ea99154bd38d675cfd159a12ec6125f8ce18eed8890c0686bd21c  uncapped_ambush.pack
+2e3e14377be0fb0802f10a9472ceadf1ae613e6d0de8f1895d2ee738a82776c3  uncapped_corruption.pack
+e285ba6cf5af1b98d78a900d42efcdae92b1b0febd0ca3691aa2e75fd05d564c  uncapped_movement.pack
+f82529d3bce20bb6e921d93da353766eaea3d584db6b3231b997b6b60b5e8211  uncapped_public_order.pack
+79c7651adf6bf1d07e406a90863e081aff6359e146ae669c204178bd268090ec  uncapped_recruitment.pack
+316fa5fb50b132f1da003e4fefe10ba669c03c298abaf45f8a0214f6afc1c90a  uncapped_unusual_locations.pack
+5f8aeb65149b59e13693b4176e6a4faef1275b2b3095ff22ee4eaf9c27b5f3ef  ulu7-return.save
+Mod [script\campaign\mod\uncapped_ambush.lua] loaded successfully
+Mod [script\campaign\mod\uncapped_ambush_terrain.lua] loaded successfully
+Mod [script\campaign\mod\uncapped_corruption.lua] loaded successfully
+Mod [script\campaign\mod\uncapped_movement.lua] loaded successfully
+Mod [script\campaign\mod\uncapped_public_order.lua] loaded successfully
+Mod [script\campaign\mod\uncapped_recruitment.lua] loaded successfully
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+[Movement Uncapped] turn=7 selection lord=-1 skipped=no selection
+[Movement Uncapped] turn=8 selection lord=-1 skipped=no selection
+[Movement Uncapped] turn=9 selection lord=-1 skipped=no selection
+[Movement Uncapped] turn=10 force=1 position=557,265 stationary=9 last reset=Movement completed
+[Movement Uncapped] turn=10 Preparation force=1 inactive=Normal rule off
+[Movement Uncapped] turn=10 force=1330 position=580,281 stationary=4 last reset=Tracking began
+[Movement Uncapped] turn=10 Preparation force=1330 inactive=Normal rule off
+[Movement Uncapped] turn=10 force=1330 position=571,276 stationary=0 last reset=Movement completed
+[Movement Uncapped] turn=10 Preparation force=1330 inactive=no lights
+[Movement Uncapped] turn=10 selection lord=nil skipped=no selection
+[Movement Uncapped] turn=11 force=1 position=557,265 stationary=9 last reset=Movement completed
+[Movement Uncapped] turn=11 Preparation force=1 inactive=Normal rule off
+[Movement Uncapped] turn=11 selection lord=nil skipped=no selection
+[Movement Uncapped] turn=11 selection lord=1 force=1 stance=Normal stationary=9 lights=3 counter=visible banner=no room portrait=no room
+[Movement Uncapped] turn=11 selection lord=1 force=1 stance=Normal stationary=9 lights=3 counter=visible banner=no room portrait=visible
+[Movement Uncapped] turn=11 selection lord=1 force=1 stance=Normal stationary=9 lights=3 counter=visible banner=not on screen portrait=visible
+[Movement Uncapped] turn=11 selection lord=-1 skipped=no selection
+[Movement Uncapped] turn=11 force=1562 position=577,285 stationary=0 last reset=Tracking began
+[Movement Uncapped] turn=11 Preparation force=1562 inactive=no lights
+[Movement Uncapped] turn=11 selection lord=2181 force=1562 stance=Normal stationary=0 lights=0 counter=visible banner=not on screen portrait=no room
+[Movement Uncapped] turn=11 selection lord=2181 force=1562 stance=Normal stationary=0 lights=0 counter=visible banner=visible portrait=visible

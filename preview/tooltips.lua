@@ -9,7 +9,30 @@ do
     local function value(key, s, r)
         local n, phase = s.count, s.phase
         local deciding = s.pending or s.request
-        if key == "lastnight" then
+        if key == "laps" then
+            return "One building takes 25% damage every five turns. Next race in "..math.max(0,(s.due or s.started+5)-cm:turn_number()).." turns.", "red"
+        elseif key == "decision_derby" and not deciding then
+            return "Races run "..n.."/3. Decide the future of the course after race three."
+        elseif key == "decision_strongbox" and not deciding then
+            return "Items salvaged "..n.."/15. A rare item at 5, 10 and 15, then a dilemma."
+        elseif key == "hungry" then
+            return "Salvage "..(3-(n-15)%3).." more magical items for another rare item."
+        elseif key == "standards" then
+            return "Defeated field armies anywhere add standards. Standards "..n.."/5. Provincial recruit rank +"..n
+        elseif key == "decision_altar" and s.issued and not deciding then
+            return "The Unslain Goat · "..seventh.ranks[n+1]..". Victories "..n.."/6. At six, decide its commission."
+        elseif key == "tempest" then
+            local storm = (state().storms or {})[s.province]
+            local left = storm and math.max(0,storm.until_turn-cm:turn_number()) or 0
+            if left==0 then return "The storm has passed. The Winds cannot fall below Tempestuous." end
+            return "Storm of Magic · "..left.." turns left. All armies suffer 5% attrition each turn, ignoring immunity. The Winds will stay at least Tempestuous.", "red"
+        elseif key == "reflection" then
+            return "Garrison an army at turn end to reflect up to three ordinary units. Copies "..n.."/10. Reserve "..#(s.reserve or {}).."/19."
+        elseif key == "looking" and s.released then
+            return "The mirror army has left to hunt a Book of Nagash."
+        elseif key == "looking" and s.commander then
+            return "The mirror Lord and nineteen regiments will emerge as soon as there is room.", "red"
+        elseif key == "lastnight" then
             local k = s.story or 0
             local line = k < -10 and "Luna told a story. Half the village fled."
                 or k < -5 and "The argument spread to three other taverns."

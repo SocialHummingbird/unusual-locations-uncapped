@@ -29,6 +29,7 @@ local rogue = {name=function() return owner end, is_null_interface=no,
     command_queue_index=function() return 2 end, foreign_slot_managers=function() return {num_items=function() return 0 end} end}
 local region = {name=function() return site end, is_null_interface=no, is_abandoned=no,
     owning_faction=function() return player end, cqi=function() return 3 end}
+function region:garrison_residence() return {armed_citizenry_army=function()return {is_null_interface=yes} end} end
 function region:characters_in_region() return {num_items=function() return 0 end} end
 function region:public_order() return control end
 function region:settlement()
@@ -44,7 +45,7 @@ function region:province()
     return {regions=function() return {num_items=function() return 2 end,
         item_at=function(_, i)
             if i==0 then return region end
-            return {is_abandoned=function() return ruined end, characters_in_region=region.characters_in_region}
+            return {is_abandoned=function() return ruined end, characters_in_region=region.characters_in_region,garrison_residence=region.garrison_residence}
         end} end}
 end
 local ctx = {faction=region.owning_faction, region=function() return region end,
@@ -243,7 +244,7 @@ for _,entry in ipairs(MINOR_CULT_LIST) do
     assert(data.event_triggers == 7 and data.event_cooldown == 3, entry.key)
     tested = tested+1
 end
-check("live and removed records checked for "..tested.." types", tested==(expanded and 100 or 40))
+check("live and removed records checked for "..tested.." types", tested==(expanded and 110 or 40))
 
 boot(true)
 place_old()
@@ -380,6 +381,28 @@ for key,item in pairs(by_key) do if not universal[key] then item.saved_data.stat
 order,rolls="mc_ulu_door",{-8,12,4}
 turn()
 check("with only the thirteen worldwide sites left, the second roll is 12%",live==by_key[order].slot_key)
+local seventh_worldwide = {footprint=10, pocket=15, derby=5, glass=20, strongbox=10, colours=10,
+                           sawbones=15, altar=8, ribs=5, chains=25}
+for _,boundary in ipairs({{5,2},{8,3},{10,6},{15,8},{20,9},{25,10}}) do
+    boot(true)
+    local n=0
+    for slug,first in pairs(seventh_worldwide) do
+        local c=by_key["mc_ulu_"..slug]
+        assert(c.valid_from_turn==first and not c.valid_subcultures)
+        now=first-1
+        assert(not c:is_valid(MINOR_CULT_REGIONS))
+        if first<=boundary[1] then n=n+1 end
+    end
+    check("worldwide openings, turn "..boundary[1].." adds "..boundary[2],n==boundary[2])
+end
+boot(true)
+now=40
+for k,v in pairs(by_key) do
+    if not seventh_worldwide[k:sub(8)] then v.saved_data.status=-1 end
+end
+order,rolls="mc_ulu_derby",{-8,12,4}
+turn()
+check("a depleted pool containing only 61–70 uses 12%", live==by_key[order].slot_key)
 now=20
 
 -- Sample a fixed set of eligible settlements using the installed scripts'
@@ -393,7 +416,7 @@ function player:faction_leader() return {has_trait=no} end
 function region:province_name() return "wh3_main_combi_province_the_wasteland" end
 function region:province()
     return {regions=function() return {num_items=function() return 3 end,
-        item_at=function() return {is_abandoned=no, characters_in_region=region.characters_in_region} end} end}
+        item_at=function() return {is_abandoned=no, characters_in_region=region.characters_in_region,garrison_residence=region.garrison_residence} end} end}
 end
 local function sample(name, faction, subculture, expected)
     function player:name() return faction end
@@ -429,7 +452,7 @@ local function sample(name, faction, subculture, expected)
     print("POOL",name,open,table.concat(rates,","),table.concat(expanded,","))
     local base = 0.08*(1-q0)
     local preview = 1-(1-0.08*(1-q1))*(1-bonus/100*(1-q1))
-    assert(originals>0 and additions==11+(name=="Reikland" and 5 or 2) and preview>base)
+    assert(originals>0 and additions==20+(name=="Reikland" and 5 or 2) and preview>base)
     print(("%s, turn 20, free port capital at 0 Control: %d original + %d added candidates. " ..
         "Mean turns to first discovery %.3f -> %.3f."):format(name, originals, additions, 1/base, 1/preview))
 end

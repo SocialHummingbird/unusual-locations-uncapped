@@ -107,6 +107,7 @@ local function tick(s, region, turn)
     third.tick(s, region, turn)
     fourth.tick(s, region, turn)
     sixth.tick(s, region, turn)
+    seventh.tick(s,region,turn)
     if s.phase == "loaf" and region:public_order() >= 25 then
         offer(s, region, "loaf")
     elseif s.phase == "free" and turn >= s.due then
@@ -140,6 +141,7 @@ local function turn_start(context)
     third.begin(faction, turn)
     fourth.begin(faction, turn)
     sixth.begin(faction)
+    seventh.begin(faction,turn)
     visit(function(s, region)
         if s.phase == "beacon" then afloat(s, region, faction) end
         if s.owner == name then tick(s, region, turn) end
@@ -175,6 +177,7 @@ local function result(context)
     local pb, data = cm:model():pending_battle(), state()
     if not pb:has_been_fought() or data.counted then return end
     data.counted = true
+    seventh.battle(pb)
     local region = pb:region_data():region()
     if region:is_null_interface() then fourth.sea_battle(pb,cm:turn_number()) return end
     local key, turn = region:name(), cm:turn_number()

@@ -44,7 +44,12 @@ def check_main_notices(effects, texts, tables, script):
         "ulu_shattered": ("warshrine", "voice", "Lord"),
         "ulu_answered": ("warshrine", "voice", "Lord"),
     }
-    assert automatic.keys() | choices.keys() == {row[0] for row in tables["character_traits"]}
+    seven = {"ulu_operation_"+str(i) for i in range(1,11)} | {"ulu_commission","ulu_outside","ulu_seniority"}
+    main("pocket","clock_collapse","spellcaster","Outside of Time","wounded")
+    main("sawbones","operation","50%","ten","permanent")
+    main("footprint","stamp","3%","1%","tier-zero")
+    main("chains","break_chains","5%","ten turns","immunity")
+    assert automatic.keys() | choices.keys() | seven == {row[0] for row in tables["character_traits"]}
     for trait, (place, key, *terms) in automatic.items():
         name = texts["character_trait_levels_onscreen_name_" + trait]
         main(place, key, name, "trait", *terms, condition="SkavenCorruption100" if place == "burrow" else "")
@@ -61,7 +66,7 @@ def check_main_notices(effects, texts, tables, script):
     # the campaign script as well so a new one needs a corresponding notice.
     vanilla = set(re.findall(r"\bwh\w+_trait_\w+\b", script.decode()))
     covered = {"wh3_trait_blessing_of_the_lady", "wh2_main_trait_sea_legs", "wh2_main_trait_wins_at_sea",
-               "wh3_trait_assassins_training", "wh3_main_trait_corrupted_tzeentch"}
+               "wh3_trait_assassins_training", "wh3_main_trait_corrupted_tzeentch","wh3_main_trait_wounded"}
     assert vanilla == covered, ("Review main building notices for vanilla traits", vanilla ^ covered)
     main("blackgrave","lady_grave","The Blessing of the Lady","trait","75 Control","5%","20%","Bretonnian")
     main("cellars","fuse","Razing","entire","50%","25%")
@@ -78,10 +83,12 @@ def check_main_notices(effects, texts, tables, script):
 
 def check_tooltips(tables, texts, vanilla, mod):
     items = LOCATIONS + OUTCOMES
-    assert len(LOCATIONS) == 60 and len(OUTCOMES) == 293
+    assert len(LOCATIONS) == 70 and len(OUTCOMES) == 302
     assert sum(x.key.startswith("bell") for x in items) == 221
     levels = {"ulu_" + x.key + "_1": x for x in items}
-    assert set(levels) == {r[0] for r in tables["building_levels"]}
+    copies = {r[0] for r in tables["building_levels"] if r[0].startswith("ulu_reflect_")}
+    assert len(copies)>500
+    assert set(levels) | copies | {"ulu_empty_reflection_1"} == {r[0] for r in tables["building_levels"]}
     icons = {r[1] for r in read_table(vanilla["effects"], "effects")}
     added = {e for e in tables["effects"] if e[0].startswith("ulu_tip_")}
     display = {e[0] for e in added}
@@ -139,8 +146,10 @@ def check_tooltips(tables, texts, vanilla, mod):
     units = {u for counts in rosters.values() for u in counts}
     old=set(read_table(vanilla[PERMISSIONS],PERMISSIONS))
     assert {p for p in tables[PERMISSIONS] if p[1]==GROUP} == {(u,GROUP) for u in units}-old
-    assert len(rosters)==79, len(rosters)
-    assert len({x.art for x in items if x.units})==38
+    assert len(rosters)==85+len(copies), len(rosters)
+    for k in copies:
+        assert rosters[k] == Counter({k[len("ulu_reflect_"):-2]:1})
+    assert len({x.art for x in items if x.units})==42
     assert not any("Additional garrison" in text or "Garrison   " in text for text in texts.values())
     assert b'building_info_garrison_effects' not in mod
     for level, item in levels.items():
@@ -175,7 +184,7 @@ def check_tooltips(tables, texts, vanilla, mod):
                   "barrow","order","keep","launcher","feast","hospital","strain","eyrie","roosted"):
         assert not {EVENT,"flasks","scrap","voice","favours","inquiry","eggs","challenge","prophecy","guard"}.intersection(effects(place)), place
     decisions = {entry[0] for entry in DILEMMAS.values()}
-    assert len(decisions) == 31
+    assert len(decisions) == 35
     special = {"lanterns": {"attack"}, "crown": {"rising", "investigate"}, "dragon": {"challenge"},
                "market": {"convoy"}, "warshrine": {"voice"}, "prophet": {"prophecy"}}
     special_keys = set.union(*special.values())
@@ -204,7 +213,7 @@ def check_tooltips(tables, texts, vanilla, mod):
     assert "10–20" not in texts["incidents_localised_description_ulu_intro_loaf"]
     assert not re.search(r"cult|benefactor|takeover", texts["effects_description_ulu_tip_follow_up"], re.I)
     assert all(("follow_up" in effects(x.key)) == (x.key == "free") for x in items)
-    print("PASS  31 dilemma locations, automatic events, spent triggers, deadlines and retained bakery secrecy")
+    print("PASS  35 dilemma locations, automatic events, spent triggers, deadlines and retained bakery secrecy")
     for level, amount in CORRECTIONS.items():
         reduction = [row for row in rows[level] if row[0] == REDUCTION]
         assert reduction == [(REDUCTION, "foreign_building_to_region_own_seen", -amount, "")], (level, reduction)
@@ -286,8 +295,14 @@ def compare_release(root, tables, scripts, path_in_pack, mod):
 
 def check_existing(root, files, scripts, script, read_text):
     """Keep the frozen release comparisons and check each retained record in this expansion."""
-    release=json.loads((root/"workshop/r2.4/release.json").read_text())
-    archive=root/"dist-preview/r2.4"/release["pack"]
+    archived = retained(root, files, scripts, script, read_text, "r2.4")
+    retained(root, files, scripts, script, read_text, "r2.5")
+    return archived
+
+
+def retained(root, files, scripts, script, read_text, tag):
+    release=json.loads((root/"workshop"/tag/"release.json").read_text())
+    archive=root/"dist-preview"/tag/release["pack"]
     assert sha256(archive.read_bytes()).hexdigest()==release["sha256"]
     old=dict(scripts(archive,3,re.compile(".*")))
     guards = {"ulu_tip_"+x.key+"_guard" for x in LOCATIONS+OUTCOMES if x.units}
@@ -299,13 +314,19 @@ def check_existing(root, files, scripts, script, read_text):
             after=read_text(files[path])
             for k,v in read_text(blob).items():
                 if k.removeprefix("effects_description_") not in guards:
+                    if "ulu_horsesFIRST" in k:
+                        v=v.replace("The Emperor’s Wrath", "The Last Tram to Nuln")
                     assert after.get(k)==v,k
         elif path.startswith("db/"):
             name=path.split("/")[1].removesuffix("_tables")
             before=Counter(row for row in read_table(blob,name) if not guards.intersection(row))
             removed=before-Counter(read_table(files[path],name))
-            assert not removed, (name,list(removed)[:2])
+            if name in ("land_units","unit_variants"):
+                from locations import WYVERN
+                assert all(WYVERN in r for r in removed)
+            else:
+                assert not removed, (name,list(removed)[:2])
         else:
             assert files[path]==blob,path
-    print("PASS  r2.4 retained buildings, garrisons, events, keys, notices and illustrations")
+    print(f"PASS  {tag} retained buildings, garrisons, events, keys, notices and illustrations")
     return old

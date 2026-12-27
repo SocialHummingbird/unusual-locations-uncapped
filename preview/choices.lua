@@ -173,6 +173,7 @@ end
 local function resolve(s, region, event, choice)
     local first, faction = choice == 0, region:owning_faction()
     if sixth.choices[event] then return sixth.choose(s,region,event,choice) end
+    if seventh.choices[event] then return seventh.choose(s,region,event,choice) end
     if fifth.choices[event] or fifth.refugee_choice(event) then return fifth.choose(s,region,event,choice) end
     if fourth.choices[event] then return fourth.choose(s,region,event,choice) end
     if third.choices[event] then return third.choices[event](s, region, first) end

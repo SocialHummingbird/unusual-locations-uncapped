@@ -540,3 +540,52 @@ def travellers(item):
     elif key == "inn":
         yield live("lastnight", "Last night’s story", "public_order")
         yield hint("yarn", "Control changes each turn. Every value from −15 to +15 is equally likely.")
+
+# Keep automatic risks on the main panel, including after a change of form.
+NOTICES.update({
+    "footprint": [
+        benefit("stamp1", "Foot of Gork once per battle for your armies in this province", "army"),
+        danger("stamp", "Each turn, 3% chance of 50% building damage or 1% chance of a tier-zero ruin and the loss of other buildings."),
+        danger("stomp", "Either stamp costs every army in this region 25% strength. The gods stamp only once.")],
+    "glass": [
+        benefit("blackglass", "+20% ambush success, +2 Stealth and +10 Winds reserve capacity for your armies in this province", "army"),
+        live("reflection", "End a turn garrisoned to copy your three most valuable ordinary units. Reflections 0/10. Reserve 0/19."),
+        live("looking", "At 19 reserves the next garrisoned Lord is copied. A hostile army leaves next turn to hunt a Book of Nagash.", colour="red")],
+    "strongbox": [decision("strongbox", "Salvage magical items. Receive a rare item at 5, 10 and 15, then a dilemma.")],
+    "feeding": [live("hungry", "Every three magical items you salvage yield one rare item.")],
+    "colours": [
+        benefit("standfast", "+10 Leadership when defending in this province. Units garrisoned here gain 150 experience each turn.", "experience"),
+        live("standards", "Each field army defeated anywhere adds one standard. Standards 0/5. Each adds +1 recruit rank in this province.")],
+    "sawbones": [
+        benefit("surgeon", "+20% casualty replenishment for your armies in this province", "growth"),
+        danger("operation", "Each Lord or Hero recovering from wounds has a 50% chance of one of ten permanent operations. One operation per patient.")],
+    "altar": [decision("altar", "Your first Lord to enter this settlement takes the Goat. Win six battles with its army for a dilemma.")],
+    "ribs": [decision("ribs", "Bring a Lord into this settlement to investigate the eight ribs and trigger a dilemma.")],
+    "bones": [
+        benefit("ribbed", "Recruits in this province gain +24 armour permanently. All armies here gain three uses of Chain Lightning per battle.", "army"),
+        danger("bones_cost", "Demolition costs 15,000 gold", "treasury")],
+    "chains": [
+        danger("squall", "All armies in this province suffer −40% missile range and −30% flying speed."),
+        benefit("bolt", "Your armies here gain +15 Winds reserve capacity and two Urannon’s Thunderbolts per battle.", "army"),
+        danger("break_chains", "At Tempestuous Winds a Storm of Magic inflicts 5% attrition on all armies here for ten turns, ignoring immunity. The Winds stay at least Tempestuous.")],
+    "unchained": [live("tempest", "The Winds cannot fall below Tempestuous. During the storm all armies suffer 5% attrition per turn, ignoring immunity.", colour="red")],
+})
+for _key in ("tracks", "footsie"):
+    NOTICES[_key] = [benefit("stamp3", "Three uses of Foot of Gork per battle for your armies in this province", "army")]
+for _key in ("altar", "goatshrine"):
+    NOTICES.setdefault(_key, []).insert(0, benefit("helmed", "+10 Leadership for your armies in this province", "army"))
+for _key in ("ribs", "bones"):
+    NOTICES[_key].insert(0, benefit("eight", "+40 armour when defending this settlement", "defence"))
+for _key in ("pocket", "rewound"):
+    NOTICES[_key] = [
+        hint("clock", "Each turn has an equal chance of accelerated or reversed time."),
+        (danger("fasttime", "Accelerated time. +200 unit experience per turn in this region. −20% provincial replenishment.")
+         if _key == "pocket" else benefit("slowtime", "Reversed time. +30% provincial replenishment.", "growth")),
+        danger("clock_collapse", "Your first spellcaster to enter this province gains Outside of Time and one Dance of Despair per battle, but returns critically wounded. The pocket vanishes.")]
+for _key in ("derby", "racing", "circuit"):
+    _speed, _charge = (40, 50) if _key == "circuit" else (20, 25)
+    NOTICES[_key] = [benefit("laps" + str(_speed), f"Cavalry and chariots recruited in this province gain +{_speed}% speed and +{_charge}% charge bonus permanently.", "army")]
+    if _key != "circuit":
+        NOTICES[_key].append(live("laps", "A race damages one building by 25% every five turns.", colour="red"))
+    if _key == "derby":
+        NOTICES[_key].append(decision("derby", "The third race triggers a dilemma."))

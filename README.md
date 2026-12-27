@@ -12,9 +12,9 @@ You can still only have one at a time. Each type keeps its usual campaign limit,
 
 ## Immortal Empires
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [Download r2.5](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.5) · [Offline gallery](<dist-preview/Unusual Locations Uncapped Workshop preview.zip>) · [Changelog](CHANGELOG.md) · [Release record](workshop/uncapped_unusual_locations.json)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [Download r2.6](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.6) · [Offline gallery](<dist-preview/Unusual Locations Uncapped Workshop preview.zip>) · [Changelog](CHANGELOG.md) · [Release record](workshop/uncapped_unusual_locations.json)
 
-There are **60 new Unusual Locations** to discover in Immortal Empires. Thirteen of them can turn up in any settlement you own with a free slot, whichever race you’re playing.
+There are **70 new Unusual Locations** to discover in Immortal Empires. Twenty-three of them can turn up in any settlement you own with a free slot, whichever race you’re playing.
 
 From turn 5 onwards, the game sometimes has a second go if it hasn’t placed a location that turn. The original locations get the extra chances too.
 
@@ -22,13 +22,21 @@ Suppose you pull down the Healer’s Camp and get the False Beacon instead. You�
 
 Hover over a building to see what might happen there. The Black Coach counts the blood flasks you’ve filled and the Gnoblar Scrapheap shows the chance of finishing a Scraplauncher this turn.
 
-The gallery shows all 60 starting tooltips. The [campaign guide](preview/README.md) also gives away the choices you’ll face and how they turn out.
+If you find a Steam Tank stuck in the mud, you can turn it into a blockhouse. Of course, you might have rather more use for a Steam Tank somewhere else.
 
-Keep a separate save and leave the mod enabled for that campaign. Your existing locations, choices and progress carry over from r1, r2, r2.1, r2.2, r2.3 and r2.4. If a new location needs a particular event to happen, the mod can only count what it’s recorded.
+Tow it out and you can hire The Last Tram to Nuln from the Regiments of Renown panel. You’ll still be able to recruit it if you lose the town.
+
+Then there’s the Unslain Goat. Six victories are enough to take it from regimental mascot to General. Whether you want to make a Legendary Hero of it is up to you.
+
+The gallery shows all 70 starting tooltips and the four Regiments of Renown unique to this mod. The [campaign guide](preview/README.md) also gives away the choices you’ll face and how they turn out.
+
+Keep a separate save and leave the mod enabled for that campaign. The mod keeps your existing locations, choices and progress when you upgrade. If you’ve already earned The Emperor’s Wrath, you keep it. If a new location needs a particular event to happen, the mod can only count what it’s recorded.
 
 Subscribe on Steam or copy the pack and its matching PNG from the GitHub release into the game’s `data` folder and enable the mod in the launcher. Use one copy at a time.
 
-Tested in single-player on the Windows build of Warhammer III 9.0.6 under Proton, on its own and alongside Ambush Uncapped, Corruption Uncapped and Public Order Uncapped. Multiplayer and combinations with other mods that change Unusual Locations are untested.
+Tested in single-player on the Windows build of Warhammer III 9.0.6 under Proton, on its own and alongside Ambush Uncapped, Corruption Uncapped, Movement Uncapped, Public Order Uncapped and Recruitment Uncapped. Multiplayer and combinations with other mods that change Unusual Locations are untested.
+
+See the [r2.6 playtest report](preview/evidence/batch-07/README.md) for the campaign checks and outstanding issues, including the army limit shown in the recruitment panel.
 
 ## Settlement fix on its own
 
@@ -45,7 +53,7 @@ The [campaign script](src/script/campaign/mod/uncapped_unusual_locations.lua) ch
 
 ## Building and checking the settlement fix
 
-The [expanded build and test instructions](preview/README.md#building-and-testing) produce the 60-location Workshop pack. The [archived twenty-location pack](dist-preview/r1/uncapped_unusual_locations.pack) matches the first Workshop release.
+The [expanded build and test instructions](preview/README.md#building-and-testing) produce the 70-location Workshop pack. The [archived twenty-location pack](dist-preview/r1/uncapped_unusual_locations.pack) matches the first Workshop release.
 
 Run these commands from this directory with Python 3.14 and Lua 5.1.
 

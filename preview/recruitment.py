@@ -13,6 +13,9 @@ from check import scripts
 
 DEFAULT_DATA = Path.home() / ".local/share/Steam/steamapps/common/Total War WARHAMMER III/data"
 UPGRADES = {
+    "ulu_derby": ("Da Great Snotling Derby", [("wh_main_effect_character_stat_speed", 20), ("wh_main_effect_character_stat_charge_bonus_add", 25)]),
+    "ulu_circuit": ("A Proper Circuit", [("wh_main_effect_character_stat_speed", 40), ("wh_main_effect_character_stat_charge_bonus_add", 50)]),
+    "ulu_bones": ("Eight Ribs", [("wh_main_effect_character_stat_armour", 24)]),
     "ulu_anvil": ("The Anvil That Hammers Itself", [
         ("wh_main_effect_character_stat_armour", 10), ("wh_main_effect_character_stat_weapon_strength", 10)]),
     "ulu_lance": ("A Splinter of the Lance", [
@@ -36,7 +39,8 @@ UPGRADES = {
 
 
 def add_recruitment(tables, loc, folder):
-    pattern = re.compile(r"db/(main_units|land_units|unit_set_to_unit_junctions|"
+    from seventh_records import AUX, records as seventh_records
+    pattern = re.compile(r"db/(" + "|".join(AUX) + r"|main_units|land_units|unit_set_to_unit_junctions|"
                          r"unit_abilities|unit_special_abilities|special_ability_to_special_ability_phase_junctions|"
                          r"special_ability_groups|variants|land_units_to_unit_abilites_junctions|special_ability_groups_to_units_junctions|units_to_groupings_military_permissions|faction_set_effect_bundles|plague_effects|unit_variants|factions|cultures_subcultures|faction_set_items|mercenary_pool_to_groups_junctions|mercenary_unit_groups)_tables/data__")
     data = {pattern.fullmatch(p)[1]: read_table(blob, pattern.fullmatch(p)[1])
@@ -44,6 +48,7 @@ def add_recruitment(tables, loc, folder):
     records(tables, loc, data)
     from sixth_records import defenders
     defenders(tables, loc, data)
+    config = seventh_records(tables, loc, data)
     flyers = {row[4] for row in data["unit_set_to_unit_junctions"] + tables["unit_set_to_unit_junctions"]
               if row[5] == "flying_units" and row[4] and not row[0]}
     # Some ordinary flying units only appear as exclusions from the land set.
@@ -69,6 +74,9 @@ def add_recruitment(tables, loc, folder):
         key = unit[14]
         links = tables["unit_purchasable_effect_sets"]
         links.append((key, "ulu_anvil", False))
+        links.append((key, "ulu_bones", False))
+        if "cavalry" in unit[2] or "chariot" in unit[2] or "chariot" in classes.get(unit[5], ""):
+            links.extend([(key, "ulu_derby", False), (key, "ulu_circuit", False)])
         links.append((key, "ulu_drill", False))
         links.append((key, "ulu_tusk", False))
         if unit[2] in ("melee_cavalry", "missile_cavalry", "monstrous_cavalry"):
@@ -116,4 +124,4 @@ def add_recruitment(tables, loc, folder):
     negative = {k for r in data["plague_effects"] for k in (r[2], r[4]) if k}
     def bundles(keys):
         return {b for b, _, key in data["faction_set_effect_bundles"] if key in keys}
-    return data["main_units"], sorted(bundles(negative) - bundles(positive))
+    return data["main_units"], sorted(bundles(negative) - bundles(positive)), config

@@ -21,6 +21,7 @@ local function register(kind)
 end
 
 local slot_names=dofile('slots.lua')
+local seven
 local function setup()
     turn, roll, cases, gold, delay, values, dialogs, traits, grants, events, forces = 21, false, {}, 20000, 10, {}, {}, {}, {}, {}, {}
     local player={name=function() return "test" end, is_null_interface=no, subculture=function()return "wh_main_sc_emp_empire" end,
@@ -130,7 +131,10 @@ local function setup()
     cm.pending_battle_cache_faction_won_battle=yes
     cm.pending_battle_cache_faction_is_defender=yes
     MINOR_CULT_REGIONS,MINOR_CULT_LIST={},{}
-    dofile("mod.lua")
+    local pack=assert(io.open("mod.lua"))
+    local script=pack:read("*a")
+    pack:close()
+    seven=assert(loadstring(script.."\nreturn seventh","@mod.lua"))()
     for _,fn in ipairs(callbacks) do fn() end
     return world[1]
 end
@@ -1768,6 +1772,285 @@ local function six(t)
     cm.apply_custom_effect_bundle_to_faction=function(_,b)t.study=b end
     cm.trigger_incident=noop
 end
+-- Batch seven. Drive the same compiled closures the pack registers and replace
+-- only game interfaces. The standalone mod exports no testing API.
+do
+    local function prep(t)
+        six(t)
+        lord.is_wounded=no
+        lord.has_military_force=yes
+        lord.rank=function()return 8 end
+        lord.family_member=function()return lord end
+        t.pool={}
+        function t.owner:mercenary_pool()return {mercenary_pool_units=function()return list(t.pool)end}end
+        function cm:add_unit_to_faction_mercenary_pool(_,k,_,n)
+            t.pool[#t.pool+1]={unit_record=function()return {key=function()return k end} end,n=n}
+        end
+        spy.family_member=function()return spy end
+        cm.get_winds_of_magic_in_area_for_region=function()return t.winds or 1 end
+        cm.force_winds_of_magic_change=function(_,_,strength)t.winds=tonumber(strength:sub(-1)) end
+        cm.remove_effect_bundle_from_region=noop
+        cm.add_experience_to_unit=function(_,u,n)u.rank=u.rank+n end
+    end
+    for _,k in ipairs({"footprint","pocket","derby","glass","strongbox","colours","sawbones","altar","ribs","chains"}) do
+        r=place(k,prep)
+        check(k.." created with the owner and province recorded",site(1).kind==k and site(1).province=="province")
+    end
+    -- Give individual patients independent traits, as the game does.
+    local function patient(c)
+        c.conditions={}
+        function c:trait_points(k) return self.conditions[k] or 0 end
+        c.trait_level=c.trait_points
+        function c:is_wounded() return self.hurt or false end
+        function cm:force_add_trait(who,key,_,n)
+            who.conditions[key]=who:trait_points(key)+n
+        end
+    end
+    for op=0,10 do
+        r=place("sawbones",prep)
+        patient(lord)
+        r.owner.character_list=function() return list({lord}) end
+        local rolls=0
+        function cm:random_percent(p) assert(p==50) rolls=rolls+1 return op~=0 end
+        function cm:random_number(n) assert(n==10) return op end
+        seven.recover(r.owner)
+        lord.hurt=true
+        seven.recover(r.owner)
+        seven.recover(r.owner)
+        assert(rolls==0)
+        lord.hurt=false
+        seven.recover(r.owner)
+        seven.recover(r.owner)
+        local key="ulu_operation_"..op
+        assert(rolls==1 and (op==0 and not next(lord.conditions) or lord.conditions[key]==1))
+        if op~=0 then
+            lord.hurt=true
+            seven.recover(r.owner)
+            lord.hurt=false
+            seven.recover(r.owner)
+            assert(rolls==1 and lord.conditions[key]==1)
+        end
+    end
+    check("Sawbones tests one miss and every operation, with no reroll or second operation",true)
+    for _,mode in ipairs({"embedded","solo","higher","tie"}) do
+        r=place("pocket",prep)
+        patient(lord)
+        patient(spy)
+        local present=true
+        lord.is_caster=(mode=="higher" or mode=="tie") and yes or no
+        spy.is_caster=yes
+        spy.rank=function()return mode=="tie" and 8 or 10 end
+        spy.has_military_force=mode=="solo" and no or yes
+        spy.in_settlement=no
+        lord.has_region=function()return present end
+        spy.has_region=lord.has_region
+        forces[1].character_list=function()return list({spy,lord})end
+        r.owner.character_list=function()return list({lord,spy})end
+        local visitor=mode=="solo" and spy or lord
+        local expected=mode=="tie" and lord or spy
+        local calls=0
+        function cm:wound_character(c,n)
+            assert(n==5 and c==expected)
+            c.hurt=true
+            calls=calls+1
+        end
+        seven.arrive(visitor)
+        assert(calls==0 and site(1))
+        present=false
+        seven.arrive(visitor)
+        present=true
+        seven.arrive(visitor)
+        seven.arrive(visitor)
+        assert(calls==1 and not site(1) and expected.conditions.ulu_outside==1)
+        expected.conditions.wh3_main_trait_wounded=1
+        seven.recover(r.owner)
+        assert(expected.conditions.wh3_main_trait_wounded==1)
+        expected.hurt=false
+        seven.recover(r.owner)
+        seven.recover(r.owner)
+        check("Pocket selects "..mode.." caster on entry and tops up the injury once",
+            expected.conditions.wh3_main_trait_wounded==3 and not next(values.ulu_batch_one.outside))
+    end
+    for answer=0,1 do
+        r=place("altar",prep)
+        local altar=site(1)
+        local owner=r.owner
+        patient(lord)
+        patient(spy)
+        lord.inventory,spy.inventory={},{}
+        function lord:has_ancillary(key) return self.inventory[key] end
+        spy.has_ancillary=lord.has_ancillary
+        function cm:force_remove_trait(c,key)c.conditions[key]=nil end
+        function cm:force_add_ancillary(c,key) c.inventory[key]=true end
+        function cm:force_remove_ancillary_from_faction(f,key)
+            assert(f==owner)
+            lord.inventory[key],spy.inventory[key]=nil,nil
+        end
+        seven.issue(altar,r,lord)
+        assert(altar.issued and lord.conditions.ulu_seniority==1)
+        for i=1,6 do
+            values.ulu_batch_one.seven_battle={{owner=altar.owner,carrier=true}}
+            seven.battle()
+            seven.battle()
+            assert(altar.count==i and lord.conditions.ulu_seniority==i+1)
+            assert(#dialogs==(i==6 and 1 or 0))
+        end
+        if answer==1 then
+            local spawned=0
+            cm.find_valid_spawn_location_for_character_from_settlement=function()return -1,-1 end
+            assert(not seven.promote(altar,r,1) and lord.inventory.ulu_mascot)
+            cm.find_valid_spawn_location_for_character_from_settlement=function()return 10,20 end
+            function cm:create_agent(_,kind,key)
+                assert(kind=="champion" and key=="ulu_unslain_goat")
+                spawned=spawned+1
+                spy.character_subtype_key=function()return key end
+                spy.rank=function()return 1 end
+                return spy
+            end
+            function cm:add_agent_experience(c,n)assert(c==spy and n==6)end
+            function cm:set_character_immortality(c,v)assert(c==spy and v)end
+            function cm:change_character_custom_name(c,name)assert(c==spy and name=="The Unslain Goat")end
+            choose(1)
+            assert(spawned==1 and not site(1) and spy.inventory.ulu_goat_helmet)
+            assert(spy.conditions.ulu_commission==1 and #r.pool==0)
+            spy.rank=function()return 20 end
+            owner.home_region=no
+            seven.officer(owner)
+            seven.officer(owner)
+        else
+            choose(0)
+            assert(altar.phase=="goatshrine")
+        end
+        check("Six separate victories and answer "..answer.." use the Goat once and grant one bodyguard",
+            not lord.inventory.ulu_mascot and not lord.conditions.ulu_seniority and #r.pool==1
+            and r.pool[1]:unit_record():key()=="ulu_bst_inf_witnesses")
+    end
+    r=place("glass",prep)
+    for _,key in ipairs({"wh_main_emp_inf_spearmen_0","wh_main_emp_inf_swordsmen","wh_main_emp_inf_spearmen_0",
+                         "wh_main_emp_veh_steam_tank","ulu_emp_veh_last_tram","ulu_unslain_goat"}) do
+        cm:grant_unit_to_character(lord,key)
+    end
+    local s=site(1)
+    for i=1,10 do
+        for n=1,2 do
+            seven.reflect(s,r,lord,i)
+            assert(#s.visible==3 and s.visible[1]=="wh_main_emp_veh_steam_tank")
+            assert(s.count==math.min(10,i*3) and #s.reserve==math.min(19,math.max(0,i*3-10)))
+            assert(not s.commander)
+        end
+    end
+    seven.reflect(s,r,lord,11)
+    check("Glass 10 plus 19 waits for a further visit and takes a rank snapshot",
+          s.commander.rank==8 and s.commander.due==12 and #s.reserve==19)
+    r=place("strongbox",prep)
+    local a={a=3,b=1,c=2}
+    check("Selected duplicates salvage once each",seven.confirm(a,{a=2,c=1},{a=1,b=1,c=1})==3)
+    check("Cancellation, wrong items, extra losses and fusion are ignored",
+        seven.confirm(a,{a=1},a)==0 and seven.confirm(a,{a=1},{a=3,c=2})==0
+        and seven.confirm(a,{a=1},{a=2,c=2})==0 and seven.confirm(a,{a=2},{a=1,b=1,c=2,d=1})==0)
+    s=site(1)
+    seven.salvaged(s,r,4)
+    assert(not r.items)
+    seven.salvaged(s,r,15)
+    check("Three rewards, one choice and four excess items",r.items==3 and #dialogs==1 and s.count==19)
+    choose(1)
+    check("Keeping the Strongbox spends three excess and carries one forward",s.phase=="feeding" and r.items==4)
+    seven.salvaged(s,r,2)
+    assert(r.items==5 and #dialogs==1)
+    for choice=0,1 do
+        r=place("derby",prep)
+        s=site(1)
+        for n=1,15 do
+            seven.tick(s,r,s.started+n)
+            assert(s.count==math.floor(n/5))
+        end
+        assert(r.hp==25 and #dialogs==1)
+        choose(choice)
+        seven.tick(s,r,s.started+20)
+        check("Derby choice "..choice.." decides the fourth race",#dialogs==1 and
+              ((choice==1 and s.phase=="circuit" and r.hp==25) or (choice==0 and s.phase=="racing" and r.hp==0)))
+    end
+    r=place("footprint",prep)
+    s=site(1)
+    seven.stamp(s,r,5)
+    assert(r.hp==100 and s.phase=="footprint")
+    seven.stamp(s,r,4)
+    seven.stamp(s,r,1)
+    check("Mutually exclusive Footprint outcomes only fire once",r.hp==50 and s.phase=="tracks")
+    r=place("chains",prep)
+    s=site(1)
+    local regiment={hp=100,uses_hitpoints_in_campaign=yes,
+        percentage_proportion_of_full_strength=function(u)return u.hp end}
+    local force={unit_list=function()return list({regiment})end,command_queue_index=function()return 356 end}
+    local visitor={military_force=function()return force end}
+    r.winds=3
+    seven.release(s,r,20)
+    assert(s.phase=="chains" and regiment.hp==100)
+    r.winds=4
+    seven.release(s,r,21)
+    assert(s.phase=="unchained")
+    local is_general=cm.char_is_general_with_army
+    cm.char_is_general_with_army=function(_,c)return c==visitor end
+    r.characters_in_region=function()return list({visitor})end
+    for turn=21,30 do
+        r.winds=1
+        seven.storms(turn)
+        seven.storms(turn)
+        assert(math.abs(regiment.hp-(100-5*(turn-20)))<.001 and r.winds==5)
+        if turn==26 then values.ulu_batch_one.sites={} end
+    end
+    seven.storms(31)
+    check("A ten-turn storm survives demolition, applies once a turn and stops on turn eleven",
+        math.abs(regiment.hp-50)<.001 and r.winds==4)
+    r.winds=1
+    seven.storms(32)
+    assert(r.winds==4)
+    r.winds=5
+    seven.storms(33)
+    check("Released Winds floor allows stronger Winds",r.winds==5)
+    cm.char_is_general_with_army=is_general
+
+    r=place("glass",prep)
+    local host={name=function()return "hunter" end,at_war_with=yes}
+    local hunter={is_null_interface=no,has_military_force=yes,military_force=function()return force end,
+        faction=function()return host end,is_besieging=no, logical_position_x=function()return 0 end,
+        logical_position_y=function()return 0 end}
+    local carrier={logical_position_x=function()return 3 end,logical_position_y=function()return 4 end,
+        command_queue_index=function()return 256 end,faction=function()return r.owner end,in_settlement=no}
+    local mf={has_general=yes,is_null_interface=no,general_character=function()return carrier end}
+    local h={leader=8,force=356}
+    values.ulu_batch_one.hunters={hunter=h}
+    cm.get_character_by_cqi=function()return hunter end
+    cm.get_military_force_by_cqi=function(_,key)if key==43 then return mf end end
+    cm.cai_disable_movement_for_character=noop
+    cm.enable_movement_for_character=noop
+    cm.replenish_action_points=noop
+    local orders={}
+    function cm:attack_queued(_,k) orders[#orders+1]=k end
+    function cm:force_attack_of_opportunity(a,b) assert(a==356) orders[#orders+1]=b end
+    function cm:attack_region(_,id) orders[#orders+1]=id end
+    cm.character_can_reach_character=no
+    seven.pursue(host)
+    assert(#orders==0 and not h.target)
+    values.wh2_dlc09_books_of_nagash_1=43
+    seven.pursue(host)
+    seven.pursue(host)
+    assert(#orders==1 and orders[1]=="character_cqi:256")
+    turn=turn+1
+    cm.character_can_reach_character=yes
+    seven.pursue(host)
+    assert(orders[2]==43)
+    turn=turn+1
+    values.wh2_dlc09_books_of_nagash_1="town1"
+    function r:settlement() return carrier end
+    seven.pursue(host)
+    check("Mirror waits, queues one distant order, challenges a reachable force and retargets a settlement",
+        #orders==3 and orders[3]=="town1")
+    h.force=999
+    seven.pursue(host)
+    check("A replacement force never inherits a Book hunt",not values.ulu_batch_one.hunters.hunter)
+end
+
 for _,k in ipairs({"giant","renderers","cellars","waystone","curios","gallows","runaway",
                    "anvil","harpies","door","blackgrail","riddle","inn"}) do
     r=setup() six(r)

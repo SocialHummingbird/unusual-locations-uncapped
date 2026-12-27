@@ -421,7 +421,8 @@ do
         elseif event=="horses" then
             if first then
                 if not close(s) then return false end
-                fourth.award(s)
+                local prior = (state().rights or {})[s.owner]
+                if not (prior and prior.tank) then fourth.award({owner=s.owner,kind="tram"}) end
                 return true
             elseif not transform(s,"blockhouse") then return false end
         elseif event=="artillery" then

@@ -4,9 +4,11 @@ from io import BytesIO
 from pathlib import Path
 import re
 import sys
+import subprocess
 
 from build_preview import OUTPUT, ROOT, SCHEMA, SCRIPT, build, rows
-from locations import LOCATIONS, OUTCOMES, ABOMINATION
+from locations import LOCATIONS, OUTCOMES, ABOMINATION, GOAT, WITNESSES
+from seventh_records import ROSTER, CASTS, POWERS, files as seventh_files
 from check_tooltips import check_tooltips, compare_release, compare_gameplay, check_existing
 from sixth_records import DEFENDERS, ABILITIES, LORES, PERMISSIONS, PHASES, SPELLS, files as defender_files
 
@@ -45,13 +47,20 @@ def check(folder):
         path = "db/" + name + "_tables/uncapped_unusual_locations"
         assert read_table(files.pop(path), name) == entries
         original = read_table(vanilla[name], name)
-        column = {"building_effect_context_expressions": 1, "mercenary_pool_to_groups_junctions": 2, "campaign_mercenary_unit_character_level_restrictions": 1, "mercenary_unit_groups": 1, "land_units": 7, "main_units": 14, "unit_variants": 1, "projectile_bombardments": 1,
+        column = {"effect_bonus_value_battle_context_junctions":2,"land_units_to_battle_personalities_junctions":3, "unit_missile_weapon_junctions":2,
+                  "character_skill_level_details":4,"character_skill_nodes":4, "character_skills":1, "character_skill_node_sets":3,
+                  "campaign_character_art_sets":1,"campaign_character_arts":13,"battlefield_engines":4,
+                  "melee_weapons":2,"special_ability_phases":2,"building_effect_context_expressions": 1, "mercenary_pool_to_groups_junctions": 2, "campaign_mercenary_unit_character_level_restrictions": 1, "mercenary_unit_groups": 1, "land_units": 7, "main_units": 14, "unit_variants": 1, "projectile_bombardments": 1,
                   "effect_bonus_value_faction_junctions": 1, "effect_bonus_value_military_force_ability_junctions": 1, "dilemmas": 1, "incidents": 1, "cdir_events_dilemma_choice_details": 1,
                   "cdir_events_dilemma_option_junctions": 1, "cdir_events_dilemma_payloads": 2,
                   "unit_purchasable_effects_categories": 1, "unit_purchasable_effects": 2,
                   "unit_purchasable_effect_sets": 1, "effect_bonus_value_ids_unit_sets": 1,
                   "effect_bonus_value_attrition_record_junctions": 2, "effect_bonus_value_unit_record_junctions": 1, "unit_set_to_unit_junctions": 5}.get(name, 0)
-        if name in ("unit_set_to_unit_junctions", PERMISSIONS, ABILITIES, LORES, PHASES, SPELLS):
+        if name in ("unit_set_to_unit_junctions", PERMISSIONS, ABILITIES, LORES, PHASES, SPELLS,
+                    "character_skill_nodes_skill_locks","unit_attributes_to_groups_junctions",
+                    "special_ability_phase_attribute_effects","special_ability_to_invalid_target_flags",
+                    "special_ability_to_invalid_usage_flags","ancillaries_included_agent_subtypes"):
+
             assert not set(original).intersection(entries)
         else:
             assert not {r[column] for r in original}.intersection(r[column] for r in entries), name
@@ -62,8 +71,11 @@ def check(folder):
         if name == "settlement_type_to_building_chains_junctions":
             assert {r[1] for r in entries} == {r[1] for r in original if r[0] == "wh3_main_minor_cult_shallya"}
         if name in ("slot_sets", "slot_set_items", "building_levels", "building_chains"):
-            assert len(set(r[0] for r in entries)) == len(LOCATIONS + OUTCOMES) == len(entries)
-    assert [s.id for s in LOCATIONS] == list(range(63732001, 63732061))
+            extra = 3 if name=="slot_set_items" else 0
+            if name=="building_levels":
+                extra = 1 + sum(r[0].startswith("ulu_reflect_") for r in entries)
+            assert len(set(r[0] for r in entries)) == len(LOCATIONS + OUTCOMES)+extra == len(entries)
+    assert [s.id for s in LOCATIONS] == list(range(63732001, 63732071))
     assert [s.key for s in LOCATIONS[:6]] == ["beacon", "loaf", "exchange", "observatory", "lanterns", "muster"]
     for name, index in [("effects", 1), ("campaign_effect_scopes", 2)]:
         available = {r[0] for r in read_table(vanilla[name], name) + tables.get(name, [])}
@@ -95,23 +107,45 @@ def check(folder):
     assert b"getfenv(cm.get_region).ulu5" not in mod
     unit_prices = {r[14]: r[13] for r in read_table(vanilla["main_units"], "main_units")}
     from fourth_records import WYVERN, PRIZES
-    custom = {WYVERN, *DEFENDERS}
+    custom = {*ROSTER, *DEFENDERS, "ulu_goat_echo","ulu_grn_inf_spectators"}
     units = set(unit_prices) | custom
     assert {r[14] for r in tables["main_units"]} == custom
     assert all(r[5]==r[14] for r in tables["main_units"]) and tables["main_units"][0][44]
-    assert {r[0] for r in tables["variants"]} == set(DEFENDERS)
+    assert {r[0] for r in tables["variants"]} == set(DEFENDERS) | {GOAT,GOAT+"_campaign",WITNESSES}
     known = {r[0] for r in read_table(vanilla["unit_abilities"], "unit_abilities")}
     magic = {"ulu_"+spell for _, _, spells in DEFENDERS.values() for spell in spells}
     assert {a for a, enabled_by_effect, *_ in tables["unit_abilities"]
             if not enabled_by_effect and a in magic} == magic
     assert {a for _, a in tables[SPELLS]} == magic
-    assert all(a in known and u in DEFENDERS for a,u,_ in tables[ABILITIES])
+    known.update(r[0] for r in tables["unit_abilities"])
+    assert all(a in known and u in custom for a,u,_ in tables[ABILITIES])
     for key, (title, base, spells) in DEFENDERS.items():
         assert texts["land_units_onscreen_name_"+key] == title and base in unit_prices
         books = {group for group, unit, _ in tables[LORES] if unit == key}
         assert len(books) == int(bool(spells))
         assert {"ulu_"+name for name in spells} == {a for group,a in tables[SPELLS] if group in books}
         assert not magic.intersection(a for a,u,_ in tables[ABILITIES] if u==key)
+    # Each path has four investments. A point on any branch bars all four rivals.
+    assert set(tables["character_skill_nodes_skill_locks"]) == {
+        (f"ulu_goat_skill_5_{a}", f"ulu_goat_node_5_{b}", 1)
+        for a in range(5) for b in range(5) if a != b}
+    limits = {(r[4],r[3]):r[6] for r in tables["character_skill_level_details"]}
+    for col in range(5):
+        for level in range(1,5):
+            assert limits[f"ulu_goat_skill_5_{col}",level] == 19
+    assert ("fighting_culture_daemons","melee_damage_mod_mult","ulu_refusal_damage") in tables["effect_bonus_value_battle_context_junctions"]
+    assert (2,"ulu_exhaust","ulu_power_pressure",True,False,False) in tables[PHASES]
+    assert ("ulu_exhaust",.5,"scalar_speed","mult") in tables["special_ability_phase_stat_effects"]
+    for key, (_, _, _, price, upkeep) in ROSTER.items():
+        entry=next(row for row in tables["main_units"] if row[14]==key)
+        assert entry[13:16] == (price,key,upkeep)
+        if key!=GOAT:
+            assert entry[1]==1 and entry[32] and entry[44], key
+    subprocess.run(["lua5.1", str(ROOT / "tests" / "witnesses.lua")],
+                   input=files["script/battle/mod/ulu_witnesses.lua"], check=True)
+    for name,data in seventh_files():
+        if "/eventpics/" not in name and "/buildings/" not in name:
+            assert files.pop(name)==data
     for name, data in defender_files():
         assert files.pop(name)==data
     assert {r[7] for r in tables["land_units"]} == custom
@@ -157,14 +191,14 @@ def check(folder):
     from air_support import TRAITS, STRIKES
     payloads = {r[20] for r in read_table(vanilla["unit_special_abilities"], "unit_special_abilities")}
     assert {r[20] for r in tables["unit_special_abilities"]} <= payloads | {x[1] for x in tables["projectile_bombardments"]}
-    assert {r[0] for r in tables["army_special_abilities"]} == {"ulu_strike_"+s[0] for s in STRIKES if s[0] != "bird"}
-    assert {r[0] for r in tables["unit_abilities"]} == magic | {"ulu_strike_"+s[0] for s in STRIKES}
-    assert {t[0] for t in tables["trait_info"]} == set(TRAITS) | {"ulu_mad_cap_taste"}
-    assert {r[0]: r[3] for r in tables["unit_special_abilities"] if r[0] not in magic} == {"ulu_strike_"+s[0]: s[4] for s in STRIKES}
+    assert {r[0] for r in tables["army_special_abilities"]} == {"ulu_strike_"+s[0] for s in STRIKES if s[0] != "bird"} | {"ulu_seven_"+s for s in CASTS}
+    assert {r[0] for r in tables["unit_abilities"]} == magic | {"ulu_strike_"+s[0] for s in STRIKES} | {"ulu_seven_"+s for s in CASTS} | {"ulu_power_"+s for s in POWERS}
+    assert {t[0] for t in tables["trait_info"]} == set(TRAITS) | {"ulu_mad_cap_taste","ulu_seniority"}
+    assert {r[0]: r[3] for r in tables["unit_special_abilities"] if r[0].startswith("ulu_strike_")} == {"ulu_strike_"+s[0]: s[4] for s in STRIKES}
     assert {r[0] for r in tables["trait_info"]} == {r[0] for r in tables["character_traits"]}
     assert {r[2] for r in tables["character_trait_levels"]} == {r[0] for r in tables["trait_info"]}
     grants = {r[2] for r in tables["unit_purchasable_effects"]}
-    assert grants == {"ulu_anvil", "ulu_lance", "ulu_champion", "ulu_venom", "ulu_path", "ulu_drill", "ulu_rifling", "ulu_eyrie", "ulu_tusk", "ulu_goblin"}
+    assert grants == {"ulu_anvil", "ulu_lance", "ulu_champion", "ulu_venom", "ulu_path", "ulu_drill", "ulu_rifling", "ulu_eyrie", "ulu_tusk", "ulu_goblin","ulu_derby","ulu_circuit","ulu_bones"}
     links = {(unit, key) for unit, key, _ in tables["unit_purchasable_effect_sets"]}
     assert all(unit in units and key in grants for unit, key in links)
     assert all((unit, "ulu_drill") in links for unit, _ in links)
@@ -173,7 +207,7 @@ def check(folder):
     assert ("wh_main_emp_art_mortar", "ulu_rifling") in links
     assert ("wh_main_emp_inf_swordsmen", "ulu_rifling") not in links
     from locations import COMMUNITIES
-    assert len(COMMUNITIES) == 9 and len(PRIZES) == 17
+    assert len(COMMUNITIES) == 9 and len(PRIZES) == 20
     assert len([name for name in DILEMMAS if name.startswith("refugees_")]) == 9
     assert all(len(DILEMMAS[e]) == 5 for e in ("ladle", "names", "voice"))
     assert ("wh_main_emp_inf_swordsmen", "ulu_champion") in links

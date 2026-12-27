@@ -1,0 +1,356 @@
+PASS  Witnesses ignore the decoy, react to deployment, injury and death once, and stay on their side
+PASS  r2.4 retained buildings, garrisons, events, keys, notices and illustrations
+PASS  r2.5 retained buildings, garrisons, events, keys, notices and illustrations
+PASS  r2.2 gameplay Lua, gameplay tables, art, dilemmas and saves retain the same definitions
+PASS  r2.3 gameplay Lua, gameplay tables, art, dilemmas and saves retain the same definitions
+PASS  Main building rows cover all custom traits and the three vanilla trait sources
+PASS  35 dilemma locations, automatic events, spent triggers, deadlines and retained bakery secrecy
+PASS  Encampment and Chapel reduce local corruption by 2, Lizardmen Quarter by 8
+PASS  372 tooltips, 460 display effects, 27 secondary details, 875 defender types
+PASS  retained r2 SHA-256, unchanged campaign script and only three corrected gameplay rows
+PASS  decoded 91 tables and 5298 strings, checked vanilla references
+PASS  vanilla still excludes the vacant settlement
+PASS  existing campaign repaired, old story stays completed
+PASS  saving and loading keeps the settlement open
+PASS  normal 8% roll and 15% Counting House roll place it in Marienburg
+PASS  the old type cannot return and its removal incident ran once
+PASS  loading protects the live replacement
+PASS  transfer closes the replacement's events
+PASS  a third type can use the same settlement
+PASS  orphaned STARTED record retired without a reward
+PASS  a surviving Purple Hand hideout is protected
+PASS  a removed hideout reopens independently
+PASS  the pawnbroker keeps its event origin without reserving a site
+PASS  a sale or conquest ends the old story and cleans up the new occupant
+PASS  unknown records and missing regions are left alone
+PASS  live and removed records checked for 110 types
+PASS  AI turns do not run the placement cleanup
+PASS  campaigns without the mechanic are skipped
+PASS  mc_ulu_beacon checks its conditions, survives reload and frees the site
+PASS  mc_ulu_loaf checks its conditions, survives reload and frees the site
+PASS  mc_ulu_exchange checks its conditions, survives reload and frees the site
+PASS  mc_ulu_observatory checks its conditions, survives reload and frees the site
+PASS  mc_ulu_lanterns checks its conditions, survives reload and frees the site
+PASS  mc_ulu_muster checks its conditions, survives reload and frees the site
+PASS  no additional roll before turn five
+PASS  failed normal and bonus rolls leave the settlement alone
+PASS  a bonus attempt uses CA's slot and incident
+PASS  bonus placement blocks both rolls next turn after a reload
+PASS  ordinary placement resumes after the break without a bonus roll
+PASS  a normal placement also keeps the break on reload
+PASS  the extra pass also places vanilla types
+PASS  the placement pause leaves CA's follow-up events running
+PASS  disabled campaign options stay out of the bonus search
+PASS  1 eligible, 12% extra roll
+PASS  20 eligible, 12% extra roll
+PASS  21 eligible, 8% extra roll
+PASS  25 eligible, 8% extra roll
+PASS  30 eligible, 8% extra roll
+PASS  31 eligible, 4% extra roll
+PASS  a failed individual roll still qualifies for a second attempt
+PASS  exhausted pool does not roll for extra attempts
+PASS  with only the thirteen worldwide sites left, the second roll is 12%
+PASS  worldwide openings, turn 5 adds 2
+PASS  worldwide openings, turn 8 adds 3
+PASS  worldwide openings, turn 10 adds 6
+PASS  worldwide openings, turn 15 adds 8
+PASS  worldwide openings, turn 20 adds 9
+PASS  worldwide openings, turn 25 adds 10
+PASS  a depleted pool containing only 61–70 uses 12%
+POOL	Reikland	101	10,5,15,5,5,5,5,10,5,5,5,5,5,5,5,5,5,5,4,5,5,5,5,3,5,5,5,5,8,7,8,5,5,4,3,4,3,3,4,4,4,3	5,5,6,5,6,6,4,5,5,6,4
+Reikland, turn 20, free port capital at 0 Control: 28 original + 25 added candidates. Mean turns to first discovery 15.568 -> 9.058.
+POOL	Lizardmen	69	5,5,5,5,5,5,4,5,5,5,5,3,5,5,5,5,8,7,4,3,4,3,3,4,4,4,3	5,5,6,5,6,6,4,5,5,6,4
+Lizardmen, turn 20, free port capital at 0 Control: 16 original + 22 added candidates. Mean turns to first discovery 22.899 -> 10.103.
+POOL	Dark Elves	64	5,5,5,5,4,5,5,5,3,5,5,5,8,7,4,3,4,3,3,4,4,4,3	5,5,6,5,6,6,4,5,5,6,4
+Dark Elves, turn 20, free port capital at 0 Control: 12 original + 22 added candidates. Mean turns to first discovery 28.251 -> 10.537.
+POOL	Greenskins	62	5,5,5,5,4,5,3,5,5,5,8,7,4,3,4,3,3,4,4,4,3	5,5,6,5,6,6,4,5,5,6,4
+Greenskins, turn 20, free port capital at 0 Control: 10 original + 22 added candidates. Mean turns to first discovery 32.703 -> 10.808.
+PASS  owner, map, corruption and recent Ogre battle gates
+PASS  bakery delay 10 and no qualifying cult
+PASS  bakery delay 20 and no qualifying cult
+PASS  free disband
+PASS  empty, one and three wagons with simultaneous resettlement
+PASS  Lantern Road at 49, 50 and two turns of unrest
+PASS  recurrent alignment and one application of the trait
+PASS  a missed alignment at 50 gives Winds alone
+PASS  one alignment roll at zero affects susceptible local Lords on both sides
+PASS  pay once beyond T+10, or dismiss on defence
+PASS  shrine waits then tops up both traits
+PASS  scrap chance 2, 5, 5 then stops
+PASS  three unique Coach Heroes, no repeat
+PASS  burnt Coach gives no mobile Heroes
+PASS  investigation priority and one discounted charge
+PASS  failed spread preserves camp, successful spread leaves a single new roll
+PASS  no destination still offers the fight
+PASS  a lost destination cannot consume or damage the source
+PASS  capture cancels a pending Coach reward
+PASS  razing cancels the bakery timer
+PASS  the camp bonus falls off on crossing a province boundary
+PASS  five turns of light and no second lighting choice
+PASS  all allegiances at sea, docked exemption and crossing the sea boundary
+PASS  ten selectors, first turns, one roll per type, races and nine versus ten turns
+PASS  Pits floor rounds to whole models, preserves higher losses and spares garrisons
+PASS  growers double the army effects and train new casters once
+PASS  surplus on discovery, Squigs remove both magic effects
+PASS  one Crowmen roll for distant targets, immortality and sack
+PASS  the Counts use their own Garden and receive one corpse transaction per turn
+PASS  living Garden stays sealed
+PASS  both Raise Dead buttons follow the selected army and restore the original tooltip
+PASS  the fourth sacrifice cleanses even after the garrison is full
+PASS  only trained guns reset the clock and one endowment is permanent
+PASS  dismissed engineers leave upgrades on completed guns
+PASS  endowment rechecks the treasury
+PASS  a final artillery completion on the deadline cancels the warning
+PASS  one training roll per Lord and turn, permanent even after a successful attack
+PASS  movement at turn start, sea protection follows the fleet and ends on losing port
+PASS  one tithe releases the slot and lifts the toll
+PASS  a penniless traveller may wait for the next turn
+PASS  defeating the specific challenger rewards future recruits once
+PASS  Wardancers ignore nine turns and field battles, depart even on a lost defence
+PASS  cask honours the turn, requirements and occupied slot
+PASS  cairn honours the turn, requirements and occupied slot
+PASS  gyro honours the turn, requirements and occupied slot
+PASS  zoo honours the turn, requirements and occupied slot
+PASS  loft honours the turn, requirements and occupied slot
+PASS  kitchen honours the turn, requirements and occupied slot
+PASS  arrears honours the turn, requirements and occupied slot
+PASS  plaque honours the turn, requirements and occupied slot
+PASS  guardians honours the turn, requirements and occupied slot
+PASS  brood honours the turn, requirements and occupied slot
+PASS  The Last Round at turn nine grants once and frees the town
+PASS  two extra Rangers and a replaceable vacancy
+PASS  only Dwarfs can hire the three Slayers
+PASS  one repair or time-limited reserve, new
+PASS  one repair or time-limited reserve, repair
+PASS  one repair or time-limited reserve, guns
+PASS  one repair or time-limited reserve, full
+PASS  menagerie receipts and breakout at 0
+PASS  menagerie receipts and breakout at -1
+PASS  menagerie receipts and breakout at -50
+PASS  menagerie receipts and breakout at -51
+PASS  siege rolls once, the sack leaves a trained Hero
+PASS  food pauses at two, resumes and never removes hired troops
+PASS  Toll payment and decision once, branch 0
+PASS  Toll payment and decision once, branch 1
+PASS  the last Dwarf's death refunds just the deductions
+PASS  three distinct technologies and one Embassy or waiting army
+PASS  three distinct technologies and one Embassy or waiting army
+PASS  the Scorpion returns after wall repairs and can sally
+PASS  0 broods, no repeat damage
+PASS  1 broods, no repeat damage
+PASS  2 broods, no repeat damage
+PASS  3 broods, no repeat damage
+PASS  one Colossal Squig, with smaller herds still available
+PASS  Dwarf reinforcements, Gyrocopter participation and a dead Slayer
+PASS  contact, race exclusions, live neighbours and trade partners
+PASS  the tracked cairn hunt, third party
+PASS  the tracked zoo hunt, third party
+PASS  the tracked cairn hunt, target lost
+PASS  the tracked zoo hunt, target lost
+PASS  the tracked cairn hunt, wounded
+PASS  the tracked zoo hunt, wounded
+PASS  the tracked cairn hunt, winner
+PASS  the tracked zoo hunt, winner
+PASS  bell first turn, occupied settlement, chance and eligibility boundary
+PASS  prophet first turn, occupied settlement, chance and eligibility boundary
+PASS  nest first turn, occupied settlement, chance and eligibility boundary
+PASS  tank first turn, occupied settlement, chance and eligibility boundary
+PASS  ice first turn, occupied settlement, chance and eligibility boundary
+PASS  range first turn, occupied settlement, chance and eligibility boundary
+PASS  saint first turn, occupied settlement, chance and eligibility boundary
+PASS  field first turn, occupied settlement, chance and eligibility boundary
+PASS  maw first turn, occupied settlement, chance and eligibility boundary
+PASS  market first turn, occupied settlement, chance and eligibility boundary
+PASS  three sequential tolls, no fourth roll at 100
+PASS  falling corruption preserves the tolls and lowers the actual price
+PASS  twelve and 99 waits, twelve and 100 triggers the thirteenth
+PASS  zero silences the Bell and retires the type
+PASS  congregation thresholds, zero corruption, safe departure
+PASS  three victories and two garrison Wyverns, choice 0
+PASS  three victories and two garrison Wyverns, choice 1
+PASS  mixed team, towing and blockhouse 0
+PASS  mixed team, towing and blockhouse 1
+PASS  ice breaks on an artillery defeat, Soulcrusher eligibility false
+PASS  ice breaks on an artillery defeat, Soulcrusher eligibility true
+PASS  shelter, artillery and the doubled damage floor 0
+PASS  shelter, artillery and the doubled damage floor 1
+PASS  one sigmar dedication, benefits cease when the temple goes
+PASS  one lady dedication, benefits cease when the temple goes
+PASS  one ulric dedication, benefits cease when the temple goes
+PASS  one ursun dedication, benefits cease when the temple goes
+PASS  thirty units and half of the combatants killed
+PASS  the graveyard grants one Necromancer and one Claw
+PASS  Maw overflow, two feasts, no resurrection and a single reward
+PASS  market visitor choice 0
+PASS  market visitor choice 1
+PASS  prophet hunt, owner destroyed the target false
+PASS  prophet hunt, owner destroyed the target true
+PASS  field hunt, owner destroyed the target false
+PASS  field hunt, owner destroyed the target true
+PASS  convoy once per turn, capped at full movement against wh3_dlc23_sc_chd_chaos_dwarfs
+PASS  convoy once per turn, capped at full movement against wh2_main_sc_def_dark_elves
+PASS  assault the prophesied town once per turn and raze it after slot removal
+PASS  pilgrims opens once at age nine, excludes invalid owners and expires at ten
+PASS  cauldron opens once at age nine, excludes invalid owners and expires at ten
+PASS  pit opens once at age nine, excludes invalid owners and expires at ten
+PASS  residence opens once at age nine, excludes invalid owners and expires at ten
+PASS  burrow opens once at age nine, excludes invalid owners and expires at ten
+PASS  refugees opens once at age nine, excludes invalid owners and expires at ten
+PASS  warshrine opens once at age nine, excludes invalid owners and expires at ten
+PASS  fixed pilgrim camp, later visit and Bretonnian chapel
+PASS  Cauldron threshold and Infections, choice 0
+PASS  Cauldron threshold and Infections, choice 1
+PASS  Cauldron on discovery
+PASS  two champions, six completions, one regiment and no extra income
+PASS  pit honours other rank bonuses and caps at nine
+PASS  one Witch Hunter investigation, choice 0
+PASS  one Witch Hunter investigation, choice 1
+PASS  Burrow counts original and distant collapse once each, waits on a failed spawn
+PASS  Burrow hunt after slot reuse, owner victory true
+PASS  Burrow hunt after slot reuse, owner victory false
+PASS  wef refugees, frozen origin and housing payments end, choice 0
+PASS  wef refugees, frozen origin and housing payments end, choice 1
+PASS  def refugees, frozen origin and housing payments end, choice 0
+PASS  def refugees, frozen origin and housing payments end, choice 1
+PASS  ksl refugees, frozen origin and housing payments end, choice 0
+PASS  ksl refugees, frozen origin and housing payments end, choice 1
+PASS  emp refugees, frozen origin and housing payments end, choice 0
+PASS  emp refugees, frozen origin and housing payments end, choice 1
+PASS  brt refugees, frozen origin and housing payments end, choice 0
+PASS  brt refugees, frozen origin and housing payments end, choice 1
+PASS  hef refugees, frozen origin and housing payments end, choice 0
+PASS  hef refugees, frozen origin and housing payments end, choice 1
+PASS  dwf refugees, frozen origin and housing payments end, choice 0
+PASS  dwf refugees, frozen origin and housing payments end, choice 1
+PASS  emp refugees, frozen origin and housing payments end, choice 0
+PASS  emp refugees, frozen origin and housing payments end, choice 1
+PASS  lzd refugees, frozen origin and housing payments end, choice 0
+PASS  lzd refugees, frozen origin and housing payments end, choice 1
+PASS  cth refugees, frozen origin and housing payments end, choice 0
+PASS  cth refugees, frozen origin and housing payments end, choice 1
+PASS  Warshrine ignores surviving armies, three Favours and permanent choice 0
+PASS  Warshrine ignores surviving armies, three Favours and permanent choice 1
+PASS  only a Greenskin conquest by the current owner qualifies
+PASS  two actual raze decisions qualify, two voluntary abandonments do not
+PASS  only Nurgle draws 3/12, native list stays intact, hospital restores 1/10
+PASS  Cauldron requires the end of a Nurgle infection
+PASS  a marked Warshrine qualifies only on the defeated Chaos side
+PASS  a field victory leaves the camp, a successful settlement defence consecrates it once
+PASS  protection removes only harmful symptoms
+PASS  separate field losses count to three and losing the site invalidates a pending voice
+PASS  maximum tier offers the charter immediately and a full surplus stays capped
+PASS  a critical assassination qualifies, an ordinary wound does not
+PASS  Witch Hunter target order and five-turn wounds, choice 0
+PASS  Witch Hunter target order and five-turn wounds, choice 1
+PASS  footprint created with the owner and province recorded
+PASS  pocket created with the owner and province recorded
+PASS  derby created with the owner and province recorded
+PASS  glass created with the owner and province recorded
+PASS  strongbox created with the owner and province recorded
+PASS  colours created with the owner and province recorded
+PASS  sawbones created with the owner and province recorded
+PASS  altar created with the owner and province recorded
+PASS  ribs created with the owner and province recorded
+PASS  chains created with the owner and province recorded
+PASS  Sawbones tests one miss and every operation, with no reroll or second operation
+PASS  Pocket selects embedded caster on entry and tops up the injury once
+PASS  Pocket selects solo caster on entry and tops up the injury once
+PASS  Pocket selects higher caster on entry and tops up the injury once
+PASS  Pocket selects tie caster on entry and tops up the injury once
+PASS  Six separate victories and answer 0 use the Goat once and grant one bodyguard
+PASS  Six separate victories and answer 1 use the Goat once and grant one bodyguard
+PASS  Glass 10 plus 19 waits for a further visit and takes a rank snapshot
+PASS  Selected duplicates salvage once each
+PASS  Cancellation, wrong items, extra losses and fusion are ignored
+PASS  Three rewards, one choice and four excess items
+PASS  Keeping the Strongbox spends three excess and carries one forward
+PASS  Derby choice 0 decides the fourth race
+PASS  Derby choice 1 decides the fourth race
+PASS  Mutually exclusive Footprint outcomes only fire once
+PASS  A ten-turn storm survives demolition, applies once a turn and stops on turn eleven
+PASS  Released Winds floor allows stronger Winds
+PASS  Mirror waits, queues one distant order, challenges a reachable force and retargets a settlement
+PASS  A replacement force never inherits a Book hunt
+PASS  giant opens on turn 8, one roll for two towns
+PASS  renderers opens on turn 10, one roll for two towns
+PASS  cellars opens on turn 8, one roll for two towns
+PASS  waystone opens on turn 12, one roll for two towns
+PASS  curios opens on turn 5, one roll for two towns
+PASS  gallows opens on turn 5, one roll for two towns
+PASS  runaway opens on turn 15, one roll for two towns
+PASS  anvil opens on turn 25, one roll for two towns
+PASS  harpies opens on turn 5, one roll for two towns
+PASS  door opens on turn 30, one roll for two towns
+PASS  blackgrail opens on turn 15, one roll for two towns
+PASS  riddle opens on turn 10, one roll for two towns
+PASS  inn opens on turn 5, one roll for two towns
+PASS  Giant at 499 and 500 gold, choice 0
+PASS  Renderers reject an unaffordable payment and settle once, choice 0
+PASS  One corruption delays the Waystone, choice 0
+PASS  Three resources, item timing and market upkeep, choice 0
+PASS  Gallows at +49 and +50
+PASS  Hellcannon cap, upkeep and failed spawn, choice 0
+PASS  Anvil counts eleven local completions once and excludes global recruits, choice 0
+PASS  Only the owner's next technology solves the riddle, choice 0
+PASS  Giant at 499 and 500 gold, choice 1
+PASS  Renderers reject an unaffordable payment and settle once, choice 1
+PASS  One corruption delays the Waystone, choice 1
+PASS  Fissure replaces each draw and clears on demolition
+PASS  Three resources, item timing and market upkeep, choice 1
+PASS  Gallows at +49 and +51
+PASS  Hellcannon cap, upkeep and failed spawn, choice 1
+PASS  Anvil counts eleven local completions once and excludes global recruits, choice 1
+PASS  Only the owner's next technology solves the riddle, choice 1
+PASS  Door visitor and permanent choice 0
+PASS  Door visitor and permanent choice 1
+PASS  Door visitor and permanent choice 2
+PASS  renderers hunt identity and reward, other force
+PASS  renderers hunt identity and reward, survived
+PASS  renderers hunt identity and reward, third party
+PASS  renderers hunt identity and reward, winner
+PASS  blackgrail hunt identity and reward, other force
+PASS  blackgrail hunt identity and reward, survived
+PASS  blackgrail hunt identity and reward, third party
+PASS  blackgrail hunt identity and reward, winner
+PASS  runaway hunt identity and reward, other force
+PASS  runaway hunt identity and reward, survived
+PASS  runaway hunt identity and reward, third party
+PASS  runaway hunt identity and reward, winner
+PASS  First sack consumes powder once
+PASS  Powder hits the replacement building once after downgrading
+PASS  Cellars and later razing after sack
+PASS  Cellars and later razing after raze
+PASS  Cellars and later razing after occupy
+PASS  Roost attrition and six-flock cap
+PASS  Knight resets after a battle and waits for a Lord
+PASS  One inn story per turn, both extremes included
+PASS  Observatory trait warning stays visible either side of the Winds threshold
+PASS  thresholds refresh in place and retain their captions
+PASS  the invasion warning stays active if Control or corruption changes after the prophecy
+PASS  native hover refreshes 0 to 2 flasks, ignores other towns and owners, preserves one pending choice
+PASS  the tooltip leaves the native roster and quantity untouched
+PASS  no synthetic unit rows for absent, partial or full native lists
+PASS  inn hovers show the current result without rerolling
+PASS  the Hellcannon tooltip follows the defensive battle count
+PASS  the peaceful Knight tells the player when a Lord is missing
+PASS  spent camp drops the uprising row in place
+PASS  scrap construction stops at 100 percent without a hover roll
+PASS  same Bell price still reads current tolls and corruption
+PASS  display and regional risk agree on both sides of both Menagerie boundaries
+PASS  new cycle clears the champion warning and first unlock
+PASS  both Cauldron outcomes at 50 for Nurgle and other owners
+PASS  Greenskin brood hiring and owner-specific Doom Diver allowance
+PASS  Lantern Road shows the remaining enemy penalty and removes it on expiry
+PASS  the Wyvern costs are prospective only while a defender can still hatch
+PASS  the stranded convoy names the visiting Lord and hints at a trait
+PASS  the first two Maw events retire, the recurring heal and surplus remain visible
+PASS  third Favour switches from field armies to a visiting Lord
+PASS  Muster counts down, and a successful defence brings the decision forward
+PASS  Workshop timer resets on the last day and clears when the decision is due
+PASS  Akshina field and garrison odds match the actual rolls, success ends the rolls
+PASS  retained bakers show an interval measured from the offer and keep the date secret
+PASS  repeat feasts pause at capacity and restore their trigger when space opens
+PASS  Restless Dead at 4/4 warns only threatened owners, Vampire Counts false
+PASS  only a hostile muster offers a trait, Vampire Counts false
+PASS  Restless Dead at 4/4 warns only threatened owners, Vampire Counts true
+PASS  only a hostile muster offers a trait, Vampire Counts true

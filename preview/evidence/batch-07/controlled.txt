@@ -1,0 +1,47 @@
+BEGIN wh3_dlc29_nag_host_of_nagash 1 wh3_main_combi_region_black_pyramid_of_nagash
+OFFICER 20 true true true
+RELOADED ulu_unslain_goat 0
+RELOADED ulu_bst_inf_witnesses 0
+RELOADED ulu_grn_mon_crag_eater 0
+RELOADED ulu_emp_veh_last_tram 0
+RELOADED ulu_grn_veh_last_lap 0
+SITE wh3_main_combi_region_black_pyramid_of_nagash pocket rewound 0
+POCKET rewound true true 2
+PRESENT true
+SITE wh3_main_combi_region_black_pyramid_of_nagash sawbones sawbones 0
+PATIENT 16869
+NOTWOUNDED nil
+SITE wh3_main_combi_region_black_pyramid_of_nagash colours colours 0
+COLOURS 1 1
+COLOURS 2 2
+COLOURS 3 3
+COLOURS 4 4
+COLOURS 5 5
+COLOURS 6 5
+SITE wh3_main_combi_region_black_pyramid_of_nagash derby derby 0
+RACES 2 16
+SITE wh3_main_combi_region_black_pyramid_of_nagash ribs ribs 0
+BONES bones true true
+SITE wh3_main_combi_region_black_pyramid_of_nagash footprint footprint 0
+GORK footprint 100 50
+GORK footprint 100 50
+GORK tracks 75 0
+GORK tracks 75 0
+SITE wh3_main_combi_region_black_pyramid_of_nagash footprint footprint 0
+MORK footsie wh3_dlc29_special_settlement_pyramid_of_nagash_nag_ruin 0 wh3_dlc29_nag_host_of_nagash 3
+SITE wh3_main_combi_region_black_pyramid_of_nagash chains chains 0
+STORM chains 3
+BURST unchained 5
+TICK 1 45 45 5
+TICK 2 40 40 5
+TICK 3 35 35 5
+TICK 4 30.000001907349 30.000001907349 5
+TICK 5 25 25 5
+TICK 6 20 20 5
+TICK 7 15.000000953674 15.000000953674 5
+TICK 8 10 10 5
+TICK 9 5.8333334922791 5.8333334922791 5
+TICK 10 5.8333334922791 5.8333334922791 5
+TICK 11 5.8333334922791 5.8333334922791 4
+MINIMUM 4
+RESTORED STAGED ARMIES

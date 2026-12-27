@@ -1,7 +1,10 @@
 """Resolve the campaign's faction set and unit references against the installed game."""
-from locations import PATRONS, FERAL, WYVERN, COMMUNITIES
+from locations import TRAM, LAPS, WITNESSES, PATRONS, FERAL, WYVERN, COMMUNITIES
 
 PRIZES = {
+    "tram": (TRAM, "The Last Tram to Nuln"),
+    "derby": (LAPS, "Da Last Lap Ladz"),
+    "altar": (WITNESSES, "The Witnesses"),
     "nest": (WYVERN, "The Crag-Eater"),
     "tank": ("wh2_dlc13_emp_veh_steam_tank_ror_0", "The Emperor’s Wrath"),
     "ice": ("wh_pro04_nor_mon_war_mammoth_ror_0", "Soulcrusher"),

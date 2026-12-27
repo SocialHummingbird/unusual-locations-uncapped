@@ -120,3 +120,42 @@ SCHEMA.update({
     "special_ability_groups": (11, "ssii?iiiso?qo?"),
     "variants": (6, "sooofffo"),
 })
+
+# WH3 9.0.6 hero, unit profiles and special abilities.
+SCHEMA.update({
+    "agent_subtypes": REFERENCE["agent_subtypes"],
+    "ancillaries": (0, "sss???iiioo???siiii?ooiio???s"),
+    "ancillary_info": (0, "s"),
+    "ancillary_to_effects": (0, "sssf"),
+    "ancillary_types": (0, "ss"),
+    "character_skill_node_sets": (0, "o?oso?oo"),
+    "character_skill_node_set_items": (0, "ss?"),
+    "character_skill_nodes": (6, "osoisioii?"),
+    "character_skills": (5, "ssssi???fi"),
+    "character_skill_level_details": (1, "oosisoi"),
+    "character_skill_level_to_effects_junctions": (1, "sssif"),
+    "character_skill_node_links": (3, "sisiiffs"),
+    "character_skill_nodes_skill_locks": (0, "ssi"),
+    "campaign_character_art_sets": (7, "osooo??off"),
+    "campaign_character_arts": (0, "siiosooooooooqiii"),
+    "battle_entities": (39, "ssfffffffffsfffffi??fffsfssfsiif?ffiooffi?o??offis?ffffo??"),
+    "melee_weapons": (25, "iisiifsooifff?oiifo?"),
+    "unit_attributes_to_groups_junctions": (2, "so"),
+    "unit_description_short_texts": (0, "s"),
+    "unit_description_historical_texts": (0, "s"),
+    "special_ability_phases": (44, "fsso??ffffii?ff?iooo???foo?ff?f"),
+    "special_ability_phase_attribute_effects": (1, "sss"),
+    "special_ability_phase_stat_effects": (3, "sfss"),
+})
+REFERENCE.update({"unit_attributes": (5, "s"), "unit_armour_types": (6,"iso")})
+SCHEMA.update({
+    "unit_attributes_groups":(0,"s"),
+    "effect_bonus_value_battle_context_junctions": (0, "sss"),
+    "special_ability_to_invalid_target_flags":(0,"ss"),
+    "special_ability_to_invalid_usage_flags":(0,"ss"),
+    "agent_uniforms":(10,"ssoooo"),
+    "ancillaries_included_agent_subtypes":(0,"ss"),
+    "battlefield_engines":(24,"oosssossooooooooosff"),
+    "land_units_to_battle_personalities_junctions":(2,"ssssi?"),
+    "unit_missile_weapon_junctions":(1,"ssqo"),
+})

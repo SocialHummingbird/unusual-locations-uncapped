@@ -1,0 +1,20 @@
+Before 316fa5fb50b132f1da003e4fefe10ba669c03c298abaf45f8a0214f6afc1c90a
+After  6e2276d5a7333bb2c8b22030c6e1ba53bc9a3601fab195081deb39acbd0ce0cd
+PASS 283 identical files. Only change in script/campaign/mod/uncapped_unusual_locations.lua
+---
++++
+@@ -5194,3 +5194,3 @@
+                 local general=cm:char_is_general_with_army(a)
+-                if not winner or a:rank()>winner:rank() or a:rank()==winner:rank() and
++                if not winner or a:rank()>winner.rank or a:rank()==winner.rank and
+                     ((general and not winner.general) or (general==winner.general and tonumber(id)<tonumber(winner.id))) then
+Before correction, Lua 5.1 reported mod.lua:5195: attempt to call method 'rank' (a number value)
+stack traceback:
+	mod.lua:5195: in function 'caster'
+	mod.lua:5213: in function '?'
+	...W3 Mods/unusual-locations-uncapped/tests/stories.lua:1862: in main chunk
+	[C]: ?
+PASS  Pocket selects embedded caster on entry and tops up the injury once
+PASS  Pocket selects solo caster on entry and tops up the injury once
+PASS  Pocket selects higher caster on entry and tops up the injury once
+PASS  Pocket selects tie caster on entry and tops up the injury once

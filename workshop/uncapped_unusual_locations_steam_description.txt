@@ -6,7 +6,7 @@ As far as the game’s concerned, Marienburg has already had its Unusual Locatio
 
 [h2]Who’s moved in?[/h2]
 
-There are [b]60 new Unusual Locations[/b] to discover in Immortal Empires. Thirteen of them can turn up in any settlement you own with a free slot, whichever race you’re playing.
+There are [b]70 new Unusual Locations[/b] to discover in Immortal Empires. Twenty-three of them can turn up in any settlement you own with a free slot, whichever race you’re playing.
 
 From turn 5 onwards, the game sometimes has a second go if it hasn’t placed a location that turn. The original locations get the extra chances too.
 
@@ -20,13 +20,19 @@ If the Ogres have been fighting in one of your regions, you may find yourself th
 
 Some of the new arrivals will see out the campaign quite happily if you leave them alone. Others will eventually want a word.
 
+If you find a Steam Tank stuck in the mud, you can turn it into a blockhouse. Of course, you might have rather more use for a Steam Tank somewhere else.
+
+Tow it out and you can hire The Last Tram to Nuln from the Regiments of Renown panel. You’ll still be able to recruit it if you lose the town.
+
+Then there’s the Unslain Goat. Six victories are enough to take it from regimental mascot to General. Whether you want to make a Legendary Hero of it is up to you.
+
 [h2]Making room[/h2]
 
 You can still only have one Unusual Location in a settlement at a time. Each type keeps its usual campaign limit. Demolishing one won’t bring it back somewhere else or prompt another search.
 
 If you’re quite fond of the Healer’s Camp, bear in mind that the Counting House might never turn up anyway.
 
-The gallery shows the full building tooltip for each of the 60 new locations. If you’d rather discover them as you go, there are spoilers from the second picture onwards.
+The gallery shows all 70 building tooltips and the four Regiments of Renown unique to this mod. If you’d rather discover them as you go, there are spoilers from the second picture onwards.
 
 [h2]Compatibility[/h2]
 
@@ -36,6 +42,6 @@ Tested in single-player on Warhammer III 9.0.6. Multiplayer and other mods that 
 
 [h2]The Uncapped Collection[/h2]
 
-Unusual Locations Uncapped is part of a series of standalone mods for Warhammer III. It’s been tested alongside [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3841558938]Ambush Uncapped[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3854920447]Corruption Uncapped[/url] and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3855439556]Public Order Uncapped[/url].
+Unusual Locations Uncapped is part of a series of standalone mods for Warhammer III. It’s been tested alongside [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3841558938]Ambush Uncapped[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3854920447]Corruption Uncapped[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3854902002]Movement Uncapped[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3855439556]Public Order Uncapped[/url] and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3856573592]Recruitment Uncapped[/url].
 
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3854847281]Browse the Uncapped Collection[/url]

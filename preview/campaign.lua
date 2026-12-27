@@ -38,17 +38,20 @@ cm:add_post_first_tick_callback(function()
     fourth.listen(listen)
     fifth.listen()
     sixth.listen()
+    seventh.listen()
     listen("FactionTurnEnd", true, function(c)
         batch.finish(c:faction())
         third.finish(c:faction())
         fourth.finish(c:faction())
         fifth.finish(c:faction())
+        seventh.finish(c:faction())
         if c:faction():is_human() then investigate(c) end
     end)
     listen("PendingBattle", true, function()
         state().counted = false
         fifth.pending(cm:model():pending_battle())
         sixth.pending(cm:model():pending_battle())
+        seventh.pending()
         batch.defenders()
         third.pending(cm:model():pending_battle())
         local pb = cm:model():pending_battle()
@@ -60,6 +63,7 @@ cm:add_post_first_tick_callback(function()
     local function arrival(lord)
         if not lord or lord:is_null_interface() then return end
         if state().field_effects then refresh_lord(lord) end
+        seventh.arrive(lord)
         if not lord:has_region() then return end
         local region = lord:region()
         local s = state().sites[region:name()]

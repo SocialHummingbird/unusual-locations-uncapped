@@ -1,0 +1,13 @@
+game_startup_mode campaign "wh3_main_combi" "wh3_dlc29_nag_host_of_nagash";
+mod "uncapped_unusual_locations.pack";
+Local file uncapped_unusual_locations.pack
+6e2276d5a7333bb2c8b22030c6e1ba53bc9a3601fab195081deb39acbd0ce0cd  dist-preview/uncapped_unusual_locations.pack
+MATCH  production bytes and sole mod in private copy
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+a5518b07505c4a4f87634dff995701489b8d26362480ad889586ce1339b00fb2  batch-seven-final.save
+game_startup_mode campaign_load "batch-seven-final.save";
+mod "uncapped_unusual_locations.pack";
+Local file uncapped_unusual_locations.pack
+6e2276d5a7333bb2c8b22030c6e1ba53bc9a3601fab195081deb39acbd0ce0cd  dist-preview/uncapped_unusual_locations.pack
+MATCH  production bytes and sole mod in private copy
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully

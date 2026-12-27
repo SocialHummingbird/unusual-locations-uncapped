@@ -1,0 +1,4 @@
+<15.3s><100ms> 	Loading mod file [script\battle\mod\ulu_witnesses.lua]
+<15.3s><100ms> 	Mod [script\battle\mod\ulu_witnesses.lua] loaded successfully
+13f448715ae01cbb6fa8c7a9763e69aa6c757afd598dff69f214dc65f09b7821  uncapped_unusual_locations.pack
+9de18768f8ca02a05c4531f0ebf1d651592e26629e1de4d59145ee98cea01a38  zz_ulu_paths_trial.pack

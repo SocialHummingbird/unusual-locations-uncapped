@@ -150,7 +150,7 @@ DILEMMAS.update({
               ("Give the Orcs their pick", "Gain one recruitment slot for the Crag-Eater, a Feral Wyvern Regiment of Renown.")),
     "horses": ("tank", "More Horses",
                "‘Just lend me the teams for an hour.’ The commander looks at the mud. ‘Perhaps two.’ The road reopens either way and you keep the horses.",
-               ("Tow it out", "Clear the site and gain one recruitment slot for The Emperor’s Wrath (Steam Tank)."),
+               ("Tow it out", "Clear the site and gain one recruitment slot for The Last Tram to Nuln (Steam Tank)."),
                ("Make a blockhouse", "Keep the bombardments and movement penalty. Gain a garrison Steam Tank and +50% ammunition on defence.")),
     "artillery": ("range", "Artillery War",
                   "A Goblin in a singed leather apron has brought you a range chart. He wants to see which of you can hit the town from furthest away.",
@@ -290,3 +290,35 @@ BUNDLES.update({
     "rift": ("region", "A Magical Fissure"), "threshold": ("region", "The Sealed Threshold"),
     "cellar_shot": ("region", "Blackpowder Cellars"),
 })
+
+DILEMMAS.update({
+    "derby": ("derby", "Once More Round the Bakery",
+              "The winning driver has been found in the flour bin. He would like to go round again.",
+              ("Maintain the races", "Recruit Da Last Lap Ladz once at a time. Remove the Control penalty. A building still takes 25% damage every five turns. Keep training and the three defenders."),
+              ("Establish a proper circuit", "End the damage. Future cavalry and chariots recruited in this province gain +40% speed and +50% charge bonus in total. Keep −5 Control and the defenders.")),
+    "strongbox": ("strongbox", "A Taste for Enchantment",
+                  "Someone left a chain on the lid. It has eaten all the links except the one with the padlock.",
+                  ("Chain it shut", "Receive a unique magical item. Remove the Strongbox and all its effects."),
+                  ("Continue feeding it", "Gain another rare item every three salvages. Chaos Undivided corruption rises to +15 in total. Keep the other effects.")),
+    "altar": ("altar", "An Unfortunate Matter of Seniority",
+              "By the articles of war the newly promoted General now outranks half the army. The other half are standing to attention.",
+              ("Return the Goat", "Keep the shrine. One unit each of Khorngors, Pestigors, Tzaangors and Slaangors joins the garrison. Unlock The Witnesses immediately."),
+              ("Promote the Goat", "Replace the follower with the rank 7 Legendary Hero, the Unslain Goat. Clear the altar. Unlock The Witnesses at Hero rank 20.")),
+    "ribs": ("ribs", "Who Wakes the Mountain?",
+             "The eighth arch ends in a shoulder blade. Your scouts have uncovered the remains of a Dragon Ogre Shaggoth.",
+             ("Leave them intact", "Keep +2,000 defensive supplies, +40 defender armour and 8 Exotic Animals each turn."),
+             ("Unearth the Shaggoth", "Trade the supplies for permanent +24 armour on provincial recruits. Keep +40 defender armour. Produce 10 Exotic Animals. +5 of each Chaos corruption. All armies here gain three Chain Lightnings. Demolition costs 15,000 gold.")),
+})
+INCIDENTS.update({
+    "tracks": ("footprint", "The Other Foot", "Every building took 50% damage. Armies in the region lost a quarter of their strength. Gork has finished walking."),
+    "footsie": ("footprint", "It Was Mork’s!", "The gods have settled their differences on top of the town. Three Savage Orc units guard the shrine."),
+    "collapse": ("pocket", "Outside of Time", "The spellcaster will return critically wounded, with one free Dance of Despair each battle."),
+    "broken": ("chains", "The Last Link Snaps", "For ten turns all armies in this province suffer 5% attrition, even with immunity. The Winds can never fall below Tempestuous again."),
+    "mirror": ("glass", "One More Than a Reflection", "The other army has marched out to hunt the nearest Book of Nagash. Check your baggage."),
+    "mascot": ("altar", "Regimental Mascot", "The Goat has joined the army. Six victories will settle its commission. You may transfer it between Lords."),
+    "witnesses": ("altar", "The General’s Escort", "The Witnesses can now be recruited from the Regiments of Renown panel."),
+})
+for _name in ("footprint", "tracks", "pocket", "rewound", "glass", "colours", "sawbones", "altar", "bones", "chains", "gales", "storm", "study", "watch", "ribguard", "standard", "disaster"):
+    BUNDLES["seven_" + _name] = ("region" if _name in ("standard","disaster") else "force", {
+        "gales": "A Tempest in Chains", "ribguard": "The Ribcage", "disaster": "An Agricultural Disaster",
+        "study":"Accelerated Time", "watch":"The Cairn of Lost Colours", "standard": "Lost Colours", "storm": "Storm of Magic"}.get(_name, _name.title()))

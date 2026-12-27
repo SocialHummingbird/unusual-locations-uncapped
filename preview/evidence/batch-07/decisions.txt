@@ -1,0 +1,121 @@
+SITE wh3_main_combi_region_black_pyramid_of_nagash derby derby 0
+STATE 1 6000 derby 3 ulu_derby derby nil
+START derby 1
+Once More Round the Bakery | Maintain the races | Establish a proper circuit
+STATE 1 6000 circuit 3 nil nil nil
+
+SITE wh3_main_combi_region_black_pyramid_of_nagash derby derby 0
+STATE 1 6000 derby 3 ulu_derby derby nil
+START derby 0
+Once More Round the Bakery | Maintain the races | Establish a proper circuit
+STATE 1 6000 racing 3 nil nil nil
+RIGHT derby true 0
+POOL ulu_grn_veh_last_lap
+SITE wh3_main_combi_region_black_pyramid_of_nagash ribs ribs 0
+STATE 1 6000 ribs 0 ulu_ribs ribs nil
+START ribs 0
+Who Wakes the Mountain? | Leave them intact | Unearth the Shaggoth
+STATE 1 6000 ribs 0 nil nil nil
+RIGHT derby true 0
+POOL ulu_grn_veh_last_lap
+SITE wh3_main_combi_region_black_pyramid_of_nagash ribs ribs 0
+STATE 1 6000 ribs 0 ulu_ribs ribs nil
+START ribs 1
+Who Wakes the Mountain? | Leave them intact | Unearth the Shaggoth
+STATE 1 6000 bones 0 nil nil nil
+RIGHT derby true 0
+POOL ulu_grn_veh_last_lap
+SITE wh3_main_combi_region_black_pyramid_of_nagash nest nest 0
+STATE 1 6000 nest 3 ulu_hatch hatch nil
+ulu_eggs ulu_progress_eggs=0
+START hatch 0
+Still Warm | Keep the eyrie | Give the Orcs their pick
+STATE 1 6000 eyrie 3 nil nil nil
+ulu_eggs ulu_progress_eggs=3
+RIGHT derby true 0
+POOL ulu_grn_veh_last_lap
+SITE wh3_main_combi_region_black_pyramid_of_nagash nest nest 0
+STATE 1 6000 nest 3 ulu_hatch hatch nil
+ulu_eggs ulu_progress_eggs=0
+START hatch 1
+Still Warm | Keep the eyrie | Give the Orcs their pick
+STATE 1 6000 roosted 3 nil nil nil
+ulu_eggs ulu_progress_eggs=3
+RIGHT nest true 0
+RIGHT derby true 0
+POOL ulu_grn_veh_last_lap
+POOL ulu_grn_mon_crag_eater
+SITE wh3_main_combi_region_black_pyramid_of_nagash tank tank 0
+STATE 1 6000 tank 0 ulu_horses horses nil
+ulu_guns ulu_steam_charge=1
+START horses 1
+More Horses | Tow it out | Make a blockhouse
+STATE 1 6000 blockhouse 0 nil nil nil
+ulu_guns ulu_steam_charge=1 wh_main_effect_character_stat_ammunition=50
+RIGHT nest true 0
+RIGHT derby true 0
+POOL ulu_grn_veh_last_lap
+POOL ulu_grn_mon_crag_eater
+SITE wh3_main_combi_region_black_pyramid_of_nagash tank tank 0
+STATE 1 6000 tank 0 ulu_horses horses nil
+ulu_guns ulu_steam_charge=1
+START horses 0
+More Horses | Tow it out | Make a blockhouse
+STATE 1 6000 none nil nil nil nil
+RIGHT tram true 0
+RIGHT derby true 0
+RIGHT nest true 0
+POOL ulu_grn_veh_last_lap
+POOL ulu_grn_mon_crag_eater
+POOL ulu_emp_veh_last_tram
+SITE wh3_main_combi_region_black_pyramid_of_nagash altar altar 0
+STATE 1 6000 altar 6 ulu_altar altar nil
+START altar 1
+An Unfortunate Matter of Seniority | Return the Goat | Promote the Goat
+STATE 1 6000 none nil nil nil nil
+RIGHT tram true 0
+RIGHT derby true 0
+RIGHT nest true 0
+POOL ulu_grn_veh_last_lap
+POOL ulu_grn_mon_crag_eater
+POOL ulu_emp_veh_last_tram
+HERO 1068 7 true 1
+SITE wh3_main_combi_region_black_pyramid_of_nagash altar altar 0
+STATE 1 6000 altar 6 ulu_altar altar nil
+START altar 0
+An Unfortunate Matter of Seniority | Return the Goat | Promote the Goat
+STATE 1 6000 goatshrine 6 nil nil nil
+RIGHT altar true 0
+POOL ulu_bst_inf_witnesses
+SITE wh3_main_combi_region_black_pyramid_of_nagash strongbox strongbox 0
+STATE 1 20150 strongbox 15 ulu_strongbox strongbox nil
+FACTION ulu_guns wh3_main_effect_recruitment_cap_ror_units 2
+START strongbox 0
+A Taste for Enchantment | Chain it shut | Continue feeding it
+STATE 1 20150 none nil nil nil nil
+FACTION ulu_guns wh3_main_effect_recruitment_cap_ror_units 2
+RIGHT tram true 0
+RIGHT derby true 0
+RIGHT nest true 0
+RIGHT altar true 0
+POOL ulu_bst_inf_witnesses
+POOL ulu_grn_mon_crag_eater
+POOL ulu_grn_veh_last_lap
+POOL ulu_emp_veh_last_tram
+HERO 1068 20 true 1
+SITE wh3_main_combi_region_black_pyramid_of_nagash strongbox strongbox 0
+STATE 1 20150 strongbox 15 ulu_strongbox strongbox nil
+FACTION ulu_guns wh3_main_effect_recruitment_cap_ror_units 2
+START strongbox 1
+A Taste for Enchantment | Chain it shut | Continue feeding it
+STATE 1 20150 feeding 15 nil nil nil
+FACTION ulu_guns wh3_main_effect_recruitment_cap_ror_units 2
+RIGHT tram true 0
+RIGHT derby true 0
+RIGHT nest true 0
+RIGHT altar true 0
+POOL ulu_bst_inf_witnesses
+POOL ulu_grn_mon_crag_eater
+POOL ulu_grn_veh_last_lap
+POOL ulu_emp_veh_last_tram
+HERO 1068 20 true 1

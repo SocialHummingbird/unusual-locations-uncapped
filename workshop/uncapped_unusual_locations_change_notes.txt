@@ -1,9 +1,11 @@
-r2.5 · Thirteen more Unusual Locations
+r2.6 · The Unslain Goat and ten more Unusual Locations
 
-A Giant is just as likely to fall asleep on the road to Skavenblight as he is on the road to Altdorf.
+Take a regimental mascot into six victorious battles and you’ll have to decide whether to give the Goat a commission.
 
-All thirteen can turn up in any settlement you own with a free slot, whichever race you’re playing. That brings the total to 60. There are nine more dilemmas, and a few things that’ll happen whether you like it or not.
+All ten new locations can turn up anywhere in Immortal Empires, whichever race you’re playing. That brings the total to 70.
 
-The building tooltip now lists everyone who’ll turn out to defend the settlement under Provides garrison. The list changes as the location does.
+Four Regiments of Renown have their own places in the gallery. You’ll find each unit and its stat card immediately after the building that lets you recruit it.
 
-The Workshop gallery shows all 60 starting tooltips. Spoilers begin with the second picture.
+If you tow out a Stranded Steam Tank, you can now hire The Last Tram to Nuln. If you’ve already earned The Emperor’s Wrath, you keep it.
+
+Keep a separate save before updating. The recruitment panel can show the wrong army limit for the new regiments.

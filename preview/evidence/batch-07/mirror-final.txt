@@ -1,0 +1,53 @@
+HOLDER 1 562 273
+BOOK 1 1
+BOOK 2 932
+BOOK 3 933
+BOOK 4 934
+BOOK 5 935
+BOOK 6 936
+BOOK 7 937
+BOOK 8 938
+BOOK 9 61
+HOST wh2_dlc13_bst_beastmen_invasion true
+HOST wh2_dlc17_bst_beastmen_qb4 true
+HOST wh2_dlc17_bst_beastmen_qb5 true
+SITE wh3_main_combi_region_black_pyramid_of_nagash glass glass 0
+RESERVE 1 3 0 nil
+RESERVE 2 6 0 nil
+RESERVE 3 9 0 nil
+RESERVE 4 10 2 nil
+RESERVE 5 10 5 nil
+RESERVE 6 10 8 nil
+RESERVE 7 10 11 nil
+RESERVE 8 10 14 nil
+RESERVE 9 10 17 nil
+RESERVE 10 10 19 nil
+RESERVE 11 10 19 12
+GENERAL wh3_dlc29_nag_nagash 2
+
+RELEASED true 12
+HUNTER wh2_dlc13_bst_beastmen_invasion nil 1070 wh3_dlc29_nag_nagash 2 570 286 20
+
+CAN REACH false 570 286 nil
+ACCEPT
+
+CHASE wh2_dlc13_bst_beastmen_invasion 1 570 286 1 1 true
+TURN 2 wh3_dlc29_nag_host_of_nagash wh3_main_combi_region_black_pyramid_of_nagash
+RETURN 1318 20 true true false
+HUNT 1070 1 1 562 273 false wh3_dlc29_nag_host_of_nagash
+
+GARRISON NULL_SCRIPT_INTERFACE (00000000E4DBCBC8) 2
+
+CHASE wh2_dlc13_bst_beastmen_invasion 2 562 273 2 wh3_main_combi_region_black_pyramid_of_nagash true
+TURN 3 wh3_dlc29_nag_host_of_nagash wh3_main_combi_region_black_pyramid_of_nagash
+GOAT 1318 20 true true 1 0
+
+SITE wh3_main_combi_region_black_pyramid_of_nagash sawbones sawbones 0
+OPERATING 16869 true
+ACCEPT
+
+TURN 4 wh3_dlc29_nag_host_of_nagash wh3_main_combi_region_black_pyramid_of_nagash
+GOAT 1318 20 true true 1 0
+
+TURN 5 wh3_dlc29_nag_host_of_nagash wh3_main_combi_region_black_pyramid_of_nagash
+GOAT 1318 20 true true 1 0

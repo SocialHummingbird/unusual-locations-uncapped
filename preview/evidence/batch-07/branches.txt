@@ -1,0 +1,45 @@
+unwashed branch 1 from seven.save
+SELECTED 20 true
+
+OFFICER 30 wh3_dlc29_nag_host_of_nagash wh3_main_combi_region_black_pyramid_of_nagash 1
+DEDICATION 0 false
+DEDICATION 1 true
+DEDICATION 2 false
+DEDICATION 3 false
+DEDICATION 4 false
+
+6528acdcd4782861230fc1cb90ab740c85bddd7ffe06b0b7dee8ed0ae5005dce  goat-unwashed.save
+changer branch 2 from seven.save
+SELECTED 20 true
+
+OFFICER 35 wh3_dlc29_nag_host_of_nagash wh3_main_combi_region_black_pyramid_of_nagash 1
+DEDICATION 0 false
+DEDICATION 1 false
+DEDICATION 2 true
+DEDICATION 3 false
+DEDICATION 4 false
+
+97ac783f4a6148f448ee6ea0585b5f93925a89608219894041a7e22cef5f714f  goat-changer.save
+magnificent branch 3 from seven.save
+SELECTED 20 true
+
+OFFICER 50 wh3_dlc29_nag_host_of_nagash wh3_main_combi_region_black_pyramid_of_nagash 1
+DEDICATION 0 false
+DEDICATION 1 false
+DEDICATION 2 false
+DEDICATION 3 true
+DEDICATION 4 false
+
+62e2cea41e99490ec3afd6628ac0f146cf2f620b24ed2f5a6cd90ff8372647e6  goat-magnificent.save
+brass branch 0 from seven.save
+SELECTED 20 true
+
+OFFICER 40 wh3_dlc29_nag_host_of_nagash wh3_main_combi_region_black_pyramid_of_nagash 1
+DEDICATION 0 true
+DEDICATION 1 false
+DEDICATION 2 false
+DEDICATION 3 false
+DEDICATION 4 false
+
+a83853477158e497cc3962e94df58c55ba738ec1204370391983a8b8f06135b9  goat-brass.save
+Refusal path and all five items in hero.txt

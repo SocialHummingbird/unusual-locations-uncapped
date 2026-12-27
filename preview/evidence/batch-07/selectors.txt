@@ -1,0 +1,11 @@
+DISCOVERY 1 wh3_dlc29_nag_host_of_nagash wh3_main_combi_region_black_pyramid_of_nagash 110
+SELECTOR footprint 10 4 nil wh3_main_combi_region_black_pyramid_of_nagash nil
+SELECTOR pocket 15 3 nil wh3_main_combi_region_black_pyramid_of_nagash nil
+SELECTOR derby 5 4 nil wh3_main_combi_region_black_pyramid_of_nagash nil
+SELECTOR glass 20 3 nil wh3_main_combi_region_black_pyramid_of_nagash nil
+SELECTOR strongbox 10 3 nil wh3_main_combi_region_black_pyramid_of_nagash nil
+SELECTOR colours 10 4 nil wh3_main_combi_region_black_pyramid_of_nagash nil
+SELECTOR sawbones 15 4 nil wh3_main_combi_region_black_pyramid_of_nagash nil
+SELECTOR altar 8 4 nil wh3_main_combi_region_black_pyramid_of_nagash nil
+SELECTOR ribs 5 3 nil wh3_main_combi_region_black_pyramid_of_nagash nil
+SELECTOR chains 25 3 nil wh3_main_combi_region_black_pyramid_of_nagash nil

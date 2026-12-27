@@ -1,0 +1,19 @@
+game_startup_mode campaign "wh3_main_combi" "wh_main_emp_empire";
+mod "uncapped_unusual_locations.pack";
+Local file uncapped_unusual_locations.pack
+316fa5fb50b132f1da003e4fefe10ba669c03c298abaf45f8a0214f6afc1c90a  dist-preview/uncapped_unusual_locations.pack
+MATCH  production bytes and sole mod in private copy
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+First quicksave had no output during the introductory event. Dismissed event and retried.
+41e824a2c7d7ce6229a5bbcdb0ce798048c54e4ed84aec59ebd68c17b443252b  batch-seven-clean.save
+game_startup_mode campaign_load "batch-seven-clean.save";
+mod "uncapped_unusual_locations.pack";
+Local file uncapped_unusual_locations.pack
+316fa5fb50b132f1da003e4fefe10ba669c03c298abaf45f8a0214f6afc1c90a  dist-preview/uncapped_unusual_locations.pack
+MATCH  production bytes and sole mod in private copy
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+a90fdff64d4b624b85d718d4cefb8282660fd5b34e3cd14f248a44d92ead1d0e  Host of Nagash_Auto-save.11030741251.save
+1550ad639859a7f94a0293fa9e03f965b625ee57dcde6a2e1c8cd6da4dc293f6  Host of Nagash_Auto-save.21030741251.save
+eb0a4f27122dc7e45c8263ade2d1f805985ee35ff56c59cb5638f91de8834d68  Host of Nagash_Auto-save.31030741251.save
+846805e6a0e8bfab114cbeefe31d61efe8a475c7c3e3394abfd8340a5ebfb7dd  Host of Nagash_Auto-save.41030741251.save
+0d7659ce2307b0a0fef5f4c83d82cf40e43099c5cc89386d3f58640d0b07f074  Host of Nagash_Auto-save.51030741251.save

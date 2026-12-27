@@ -1,0 +1,23 @@
+OFFICER 20 1068
+LEVEL 20 1068
+EQUIPMENT helmet true false
+EQUIPMENT bell false false
+EQUIPMENT shoes false false
+EQUIPMENT book false false
+EQUIPMENT medal false false
+DEDICATION 0 false
+DEDICATION 1 false
+DEDICATION 2 false
+DEDICATION 3 false
+DEDICATION 4 true
+LEVEL 40 1068
+EQUIPMENT helmet true false
+EQUIPMENT bell true false
+EQUIPMENT shoes true false
+EQUIPMENT book true false
+EQUIPMENT medal true false
+DEDICATION 0 false
+DEDICATION 1 false
+DEDICATION 2 false
+DEDICATION 3 false
+DEDICATION 4 true
