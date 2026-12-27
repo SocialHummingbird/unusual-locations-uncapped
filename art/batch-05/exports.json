@@ -1,0 +1,184 @@
+[
+  {
+    "site": 41,
+    "name": "A Pilgrims’ Encampment",
+    "source": "masters/paintings/pilgrims.png",
+    "source_sha256": "9332f802329f99c82fc0e819ee321ed069e7396d7fed33ad6e2ccc493673c4bb",
+    "path": "ui/eventpics/all/ulu_pilgrims.png",
+    "sha256": "5d177b941c52c79605973fc1e90d09c54f06e20918ca8170d4be5f30e864e168",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 41,
+    "name": "A Pilgrims’ Encampment",
+    "source": "masters/stamps/pilgrims.png",
+    "source_sha256": "e0641030438cd889dca39da268970b8adb173747478b3c865f4cfb43e1739cf5",
+    "path": "ui/buildings/icons/ulu_pilgrims.png",
+    "sha256": "99e9d648c5e6058688cfd4e11703469b07182de51c29058231f6f183e8decfba",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 42,
+    "name": "An Abandoned Plague Cauldron",
+    "source": "masters/paintings/cauldron.png",
+    "source_sha256": "dafa1ea239cd80b3d760dd0837332ff7827bba1e3c8b09384970cb69a6858401",
+    "path": "ui/eventpics/all/ulu_cauldron.png",
+    "sha256": "eebb92b621da66d4fba9b1e6668f25f37c3e23e014dc5ab942f3df0e3ac5956d",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 42,
+    "name": "An Abandoned Plague Cauldron",
+    "source": "masters/stamps/cauldron.png",
+    "source_sha256": "6ad9c6648ec2830076caf57223b44426d45ce086fba71905b643a7adc088dfd0",
+    "path": "ui/buildings/icons/ulu_cauldron.png",
+    "sha256": "5d28b860eecb42ecf4a77985a7dc4dfa76fe347aaa6d28ede65873a3198a3806",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 43,
+    "name": "A Greenskin Fightin’ Pit",
+    "source": "masters/paintings/pit.png",
+    "source_sha256": "3786813e3d40dc76cedc0e6eb74afa0f9cffd793a8852ecab50bd4a0229e0284",
+    "path": "ui/eventpics/all/ulu_pit.png",
+    "sha256": "1bcdad187fbf4376af240e68256f22cf82397f4fabff5e01c57bc147e857eb1d",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 43,
+    "name": "A Greenskin Fightin’ Pit",
+    "source": "masters/stamps/pit.png",
+    "source_sha256": "d64ca4612600d0ca7f05cbbee126e4bdc155853d20f7d91d3d63af694d88fed2",
+    "path": "ui/buildings/icons/ulu_pit.png",
+    "sha256": "569f93e15a28e2a9fab7072cdcac45ed5de8771c57e14f4e5262edd7cf502a07",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 44,
+    "name": "A Burnt-out Witch Hunter’s Residence",
+    "source": "masters/paintings/residence.png",
+    "source_sha256": "745ad418d6849d806972b87402f7fdd6946d6a4d00c9e274aaaee0bfad8c5a00",
+    "path": "ui/eventpics/all/ulu_residence.png",
+    "sha256": "11e8cb0f9cb15ce4712e255f74424c480522543fb22fc01eb83ba656130767c7",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 44,
+    "name": "A Burnt-out Witch Hunter’s Residence",
+    "source": "masters/stamps/residence.png",
+    "source_sha256": "0428c21d00eebe09b385554c13397f0f4099b3e06aa3d5d6bc11e914bd151e19",
+    "path": "ui/buildings/icons/ulu_residence.png",
+    "sha256": "151ddb04a39bc53dd12b9815e52a1164429ae565bffca6a3c351752065dbf6e2",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 45,
+    "name": "A Skaven Burrow Collapse",
+    "source": "masters/paintings/burrow.png",
+    "source_sha256": "3d155be2f8c67de33bb5086178351c9c422a032cc7f4018a381baa5a6e3dcc7e",
+    "path": "ui/eventpics/all/ulu_burrow.png",
+    "sha256": "9420caee12b1833a29d3fd53f0be0ee109cfb1075ffd7a469ade53d74c5c5c7d",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 45,
+    "name": "A Skaven Burrow Collapse",
+    "source": "masters/stamps/burrow.png",
+    "source_sha256": "89f274cab16e8a8fe125d057f8df43c8aa70e013a94c385d7b7f4fc7a83231d5",
+    "path": "ui/buildings/icons/ulu_burrow.png",
+    "sha256": "7cff87680c1cde02e23a8abc5aeb445fbfe86aab667748f3005b0140e81d1aa3",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 46,
+    "name": "A Refugee Quarter",
+    "source": "masters/paintings/refugees.png",
+    "source_sha256": "494ce986828f647e7334ad36e9e323d10ebc712e0822dc30e04747cd7a4ab5a7",
+    "path": "ui/eventpics/all/ulu_refugees.png",
+    "sha256": "73677c10e8081c68e7f9a75eaece8a0336c5785e9b22f6e1cb6cce067fddcd46",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 46,
+    "name": "A Refugee Quarter",
+    "source": "masters/stamps/refugees.png",
+    "source_sha256": "e57342fe6b94cce1059cc51e8618ec0652a02ea93b8fc5760e8f090239787a37",
+    "path": "ui/buildings/icons/ulu_refugees.png",
+    "sha256": "9eabc3cf1c59314653feaac5764c9184d52b97124dd9eb9bcd7add4cbd53a4a7",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 47,
+    "name": "A Deserted Chaos Warshrine",
+    "source": "masters/paintings/warshrine.png",
+    "source_sha256": "f4435e4139d7e219ef356dd3a7d785418ef8a0c1d22b245538a9ee38b30d530c",
+    "path": "ui/eventpics/all/ulu_warshrine.png",
+    "sha256": "0b2615fef2bcafb1d00d0d61343895a713350fe5717b2ac1fcea8de6c939901e",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 47,
+    "name": "A Deserted Chaos Warshrine",
+    "source": "masters/stamps/warshrine.png",
+    "source_sha256": "e1010ad53817430eca26fe1456c8f64ed6f6f4c57ec12e56e3da1e500ce82624",
+    "path": "ui/buildings/icons/ulu_warshrine.png",
+    "sha256": "fbd3d40ae56525cac3f32119c334158eb9e3dbb9b30134f1eecc4b3b08c19015",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  }
+]

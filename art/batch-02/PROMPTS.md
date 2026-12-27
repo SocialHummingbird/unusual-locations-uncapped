@@ -1,111 +1,123 @@
-# Original artwork for locations 11–20
+# Unusual Locations Uncapped · Campaign artwork
 
-Each image uses one shared direction, a blank line and the corresponding brief below. The built-in ImageGen tool produced the original paintings on opaque backgrounds and the stamps on transparent backgrounds.
+Original illustrations made for this mod with the built-in OpenAI image generation tool. Each design has its own prompt and master. The export record lists the framing, sizes and checksums. The building emblems use the original transparency as a mask for dark ink.
 
-## Paintings
+## 11 · Clan Moulder Breeding Pits · 380 × 214
 
-A single original 16:9 landscape illustration, edge to edge, for a dark fantasy grand strategy game mod. An atmospheric story vignette painted directly on darkened old vellum. Render in the hand of a grim, early Northern Renaissance military chronicler: economical broken dark umber ink drawing, broad scumbled tempera washes, dry-brush highlights, rich mottling and subtle grain of a timeworn fresco visible through the pigments. Loose painterly strokes, weathered faces, strong simplified silhouettes, lost edges melting into smoky ochre mist. A restrained low-chroma palette of parchment buff, burnt sienna, faded slate-grey and soot, with one evocative spot of colour. Dappled light picks out the key gesture. Corners gently darken into raw umber. Readable as a small 380 by 214 pixel campaign event. One clear, memorable action with just a few bold masses. Keep all important motifs in the central 75 percent of height. Authentic, strange, lived-in late medieval Old World rather than sleek high fantasy. No modern objects, photorealism, vector outlines, 3D game render, exaggerated digital lighting, ornate frame, page edges, gutters, captions, writing, letters, interface, signature or watermark. This is only an artwork. Wide horizontal composition.
+`masters/paintings/moulder_pits.png`
 
-## Stamps
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A Packmaster braces both feet against a grille. One stitched paw is peeling it open. Hunched wiry ratman drover with whip at left, colossal grey rat ogre behind bars on the right, savage red eyes and exposed stitches, damp undercity lit with acidic green warpstone. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-Create ONE small illustrated settlement icon for a medieval strategy game. An old-world monochrome building stamp. A single black cut-ink woodblock impression on a genuinely transparent background. One deliberately bold BLACK SILHOUETTE with a few wide, sharp TRANSPARENT CUTOUTS that define the shape. Slightly uneven, tapered gouged edges of a medieval engraver's block. Mostly flat solid black masses, very economical, no hatching and no fiddly detail. Designed to read immediately when printed only 58 pixels tall. NO WHITE INK. Use transparent pixels for ALL unprinted areas both inside and outside the motif. Thick, broad shapes, no isolated thin lines. The silhouette should be visually centred on a square transparent canvas with 10 percent clear margins around it, completely uncropped. A tiny unframed ink stamp, no surrounding circle, shield, medallion, badge, tile, UI, border, background, shadow or ground line. No text, letters, runes or watermark. No greys, colour, gradients, glow, relief, lighting, bevels, paper texture or 3D modelling. Flat print only.
+## 11 · Clan Moulder Breeding Pits · 74 × 74
 
-## 11. moulder pits
+`masters/stamps/moulder_pits.png`
 
-[Painting](masters/paintings/moulder_pits.png)
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Claw through bent bars. For the building called Clan Moulder Breeding Pits in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-Deep beneath a city a hunchbacked rat drover pulls a heavy iron chain as a towering half rat half ogre wedges its huge claw and snarling face through broken timber bars. Pitted brass braces, chains and a single sickly green lamp light the fur and incisors, a hint of further cages behind.
+## 12 · Mad Cap Mushroom Caverns · 380 × 214
 
-[Stamp](masters/stamps/moulder_pits.png)
+`masters/paintings/mushroom_caverns.png`
 
-A snarling rat head in profile, massive curved incisors and a neck collar with two broken heavy chain links.
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A Night Goblin tips red caps into a wizard's waiting hat in a cold underground glow. Sneaky green goblin in a tall black pointed hood beside suspicious old wizard, reds against cave blue-green shadows. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-## 12. mushroom caverns
+## 12 · Mad Cap Mushroom Caverns · 74 × 74
 
-[Painting](masters/paintings/mushroom_caverns.png)
+`masters/stamps/mushroom_caverns.png`
 
-In a dark mine, a grinning tiny green goblin in a very tall pointed black hood cuts a huge scarlet spotted toadstool. Light from a hanging lantern falls across the caps. A single toothy, round, two-legged scarlet cave beast is just visible chewing the timber props.
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Spotted caps under a hood. For the building called Mad Cap Mushroom Caverns in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-[Stamp](masters/stamps/mushroom_caverns.png)
+## 13 · The Moon Empress’s Roost · 380 × 214
 
-A cluster of three swollen fly agaric toadstools growing from a jagged stone, with bold cut-out spots.
+`masters/paintings/moon_roost.png`
 
-## 13. moon roost
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A tiled Cathayan roof at moonrise. One Onyx Crowman lifts a foot as the watch passes. Two sinister humanoid corvid assassins on the sweeping curved roofs of a medieval Cathayan city, below are faint red Chinese lanterns. Moonlit midnight teal and mist. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-[Painting](masters/paintings/moon_roost.png)
+## 13 · The Moon Empress’s Roost · 74 × 74
 
-Two great avian black-winged sentinels with raven beaks, tarnished armour and long curved blades perch like eaves statues over a crowded old Chinese city at dusk, watching a distant traveller. A pale full moon through fog, warm vermilion lanterns beneath upturned tiled roofs.
+`masters/stamps/moon_roost.png`
 
-[Stamp](masters/stamps/moon_roost.png)
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Wing on a swept eave. For the building called The Moon Empress’s Roost in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-A single raven perched on the ridge of a small upturned tiled pagoda roof against a rising crescent moon.
+## 14 · A Garden of Morr · 380 × 214
 
-## 14. morr garden
+`masters/paintings/morr_garden.png`
 
-[Painting](masters/paintings/morr_garden.png)
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. Between black roses and headstones, a priest closes a register on a visitor's reaching fingers. Gaunt funerary priest in a black cowl at an arched gate with a shadowy visitor, ebony rose, slate lilac graveyard, raven. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-An armoured knight in black plate with raven plumes holds a long polearm before a massive arched cemetery gate. A black rose bush snakes across stone tombs, and a hunched priest tends candles under an overcast sky. One raven flies through pale grey mist.
+## 14 · A Garden of Morr · 74 × 74
 
-[Stamp](masters/stamps/morr_garden.png)
+`masters/stamps/morr_garden.png`
 
-Tall steep pointed arched cemetery gate with heavy portcullis and one perched raven.
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Rose on a grave arch. For the building called A Garden of Morr in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-## 15. sotek pit
+## 15 · A Cult of Sotek Sacrificial Pit · 380 × 214
 
-[Painting](masters/paintings/sotek_pit.png)
+`masters/paintings/sotek_pit.png`
 
-Amid jungle ruins, a small muscular turquoise lizard warrior with a brilliant red fin crest and gold collar holds an obsidian blade aloft on a stepped serpent altar. Chained rat captives cower by the smoking pit below, carved fangs jut from the stone.
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A red-crested Skink tests an obsidian blade. Rat tails vanish up the sunlit steps. Small turquoise lizard humanoid with a red fin crest and carved gold collar, huge stepped jungle pyramid, skaven-like hunched ratfolk captives barely hinted at, jade, red, pale tropical sun. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-[Stamp](masters/stamps/sotek_pit.png)
+## 15 · A Cult of Sotek Sacrificial Pit · 74 × 74
 
-Stepped pyramid surmounted by a thick upright rearing serpent with open fanged jaws.
+`masters/stamps/sotek_pit.png`
 
-## 16. engineers workshop
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Serpent around a blade. For the building called A Cult of Sotek Sacrificial Pit in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-[Painting](masters/paintings/engineers_workshop.png)
+## 16 · A Dwarfen Engineers’ Workshop · 380 × 214
 
-A stocky dwarf with a massive plaited copper beard and brass goggles takes careful measurements at the muzzle of a huge engraved bronze cannon in a stone foundry. Another tiny apprentice turns a wheel. Sparks from a bellows, amber forge glows.
+`masters/paintings/engineers_workshop.png`
 
-[Stamp](masters/stamps/engineers_workshop.png)
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A Dwarf measures a smoking cannon bore with callipers. His apprentice has taken cover. Stout short red-bearded Dwarf in dirty leather with brass goggles, side view of huge prototype cannon, small hidden apprentice, steel blue foundry with hot iron sparks. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-A squat cannon pointing up on a chunky spoked wheel, a large cogwheel rising behind.
+## 16 · A Dwarfen Engineers’ Workshop · 74 × 74
 
-## 17. akshina house
+`masters/stamps/engineers_workshop.png`
 
-[Painting](masters/paintings/akshina_house.png)
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Callipers round a muzzle. For the building called A Dwarfen Engineers’ Workshop in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-Snow falls across the timbered gable of a tall northern onion-domed tavern. In a dark upper window a spy in a heavy fur hat and dark hood draws back a shutter, watching an unsuspecting pair of red-coated soldiers beneath. Cold winter blue, warm candle in the spy’s hands.
+## 17 · An Akshina Safe House · 380 × 214
 
-[Stamp](masters/stamps/akshina_house.png)
+`masters/paintings/akshina_house.png`
 
-A steep wooden roof topped by a single northern onion dome. A great eye cut out in the dark gable.
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A snowy street seen through a slit in a shutter, the watchers reflected in a polished cup. Interior of a rustic Kislev inn, fur hat and red fabric, pair of watchful hooded men glimpsed in the reflection, onion domes far outside, pale slate snow. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-## 18. manann temple
+## 17 · An Akshina Safe House · 74 × 74
 
-[Painting](masters/paintings/manann_temple.png)
+`masters/stamps/akshina_house.png`
 
-Sailors in woollen caps, backs turned, raise offerings at the foot of a colossal weathered stone statue of a bearded sea god carrying a trident. White sea spray crashes over the harbour wall, sailboats in grey green storm clouds behind.
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Eye between shutters. For the building called An Akshina Safe House in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-[Stamp](masters/stamps/manann_temple.png)
+## 18 · A Temple of Manann · 380 × 214
 
-A tall central three-pronged sea trident rising out of two large curling waves.
+`masters/paintings/manann_temple.png`
 
-## 19. dragon challenge
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. Sea captains wade up submerged temple steps, holding silver above the incoming tide. Towering trident-bearing stone statue of a bearded sea deity cropped off at the shoulders. Stormy salt spray, turquoise water and white foam. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-[Painting](masters/paintings/dragon_challenge.png)
+## 18 · A Temple of Manann · 74 × 74
 
-A sinister knight in ornate dark crimson gothic plate with winged dragon helm sits astride a heavily barded black horse, lowered lance barring the road at a narrow stone bridge. A discarded steel gauntlet and leather purse in foreground, distant misty mountain keep.
+`masters/stamps/manann_temple.png`
 
-[Stamp](masters/stamps/dragon_challenge.png)
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Trident and coin. For the building called A Temple of Manann in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-A massive armoured gauntlet clenched around a down-pointing sword with dragon wing shaped crossguard.
+## 19 · A Blood Dragon’s Challenge · 380 × 214
 
-## 20. wardancers
+`masters/paintings/dragon_challenge.png`
 
-[Painting](masters/paintings/wardancers.png)
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A scarlet rider waits at a ford. Half a dozen purses weigh down his outstretched gauntlet. Tall sinister red-armoured vampire cavalier with stylised bat-winged helm in profile, pale mist rising above the water, purse straps hanging over the gauntlet. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-In an autumn forest clearing two lithe elven war dancers in full russet and moss-green leather tunics, blue warpaint and floating bright russet hair leap in opposing arcs. Twin curved blades flash in a shaft of sunlight. Great tree trunks, falling golden leaves, distant watching silhouettes.
+## 19 · A Blood Dragon’s Challenge · 74 × 74
 
-[Stamp](masters/stamps/wardancers.png)
+`masters/stamps/dragon_challenge.png`
 
-A fierce pointed theatrical mask with swept leaf-shaped crest and a crossed pair of curved leaf blades behind.
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Winged helm and purse. For the building called A Blood Dragon’s Challenge in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
+
+## 20 · A Troupe of Wardancers · 380 × 214
+
+`masters/paintings/wardancers.png`
+
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A Shadowdancer turns in a shaft of green light, trailing a strip of the audience's regimental colours. Athletic adult wood elf performers wearing weathered leather armour and war paint, copper hair in mid leap, curved knives and a torn blue and white flag, mossy forest glade. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
+
+## 20 · A Troupe of Wardancers · 74 × 74
+
+`masters/stamps/wardancers.png`
+
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Curved blades and ribbon. For the building called A Troupe of Wardancers in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.

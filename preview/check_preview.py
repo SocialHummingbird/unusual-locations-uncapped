@@ -9,6 +9,7 @@ import subprocess
 from build_preview import OUTPUT, ROOT, SCHEMA, SCRIPT, build, rows
 from locations import LOCATIONS, OUTCOMES, ABOMINATION, GOAT, WITNESSES
 from seventh_records import ROSTER, CASTS, POWERS, files as seventh_files
+from check_art import check_art
 from check_tooltips import check_tooltips, compare_release, compare_gameplay, check_existing
 from sixth_records import DEFENDERS, ABILITIES, LORES, PERMISSIONS, PHASES, SPELLS, files as defender_files
 
@@ -34,7 +35,10 @@ def read_text(blob):
 def check(folder):
     assert OUTPUT.read_bytes() == build(folder), "Rebuild with python -B preview/build_preview.py first"
     files = dict(scripts(OUTPUT, 3, re.compile(".*")))
-    archived = check_existing(ROOT, files, scripts, SCRIPT, read_text)
+    # The art checker compares every non-art byte to r2.6. Run the older
+    # comparisons on those identical records and their original illustrations.
+    previous = check_art(ROOT, files, scripts)
+    archived = check_existing(ROOT, previous, scripts, SCRIPT, read_text)
     for version in ("r2.2", "r2.3"):
         compare_gameplay(ROOT, archived, scripts, SCRIPT, read_text, version)
     mod = files.pop(SCRIPT)

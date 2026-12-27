@@ -1,11 +1,9 @@
-r2.6 · The Unslain Goat and ten more Unusual Locations
+r2.7 · New artwork for all 70 Unusual Locations
 
-Take a regimental mascot into six victorious battles and you’ll have to decide whether to give the Goat a commission.
+There’s a pony staring down the barrel of the Stranded Steam Tank. The commander is still refusing to leave.
 
-All ten new locations can turn up anywhere in Immortal Empires, whichever race you’re playing. That brings the total to 70.
+Every location has a new discovery painting and building icon. The four Regiments of Renown, the Black Grail Knight, Judy, Luna and the Unslain Goat have new unit cards. The Goat has also sat for a portrait.
 
-Four Regiments of Renown have their own places in the gallery. You’ll find each unit and its stat card immediately after the building that lets you recruit it.
+The gallery pairs each discovery with its full building tooltip. The four regiments still follow the buildings where you can find them.
 
-If you tow out a Stranded Steam Tank, you can now hire The Last Tram to Nuln. If you’ve already earned The Emperor’s Wrath, you keep it.
-
-Keep a separate save before updating. The recruitment panel can show the wrong army limit for the new regiments.
+Campaign rules and save data are unchanged.

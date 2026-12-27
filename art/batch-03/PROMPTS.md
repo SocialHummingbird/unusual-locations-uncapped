@@ -1,112 +1,123 @@
-# Original artwork for locations 21–30
+# Unusual Locations Uncapped · Campaign artwork
 
-Built-in ImageGen. Each prompt combines the shared direction for the asset with the corresponding brief, separated by a blank line.
+Original illustrations made for this mod with the built-in OpenAI image generation tool. Each design has its own prompt and master. The export record lists the framing, sizes and checksums. The building emblems use the original transparency as a mask for dark ink.
 
-## Paintings
+## 21 · A Forgotten Cask of Bugman’s XXXXXX · 380 × 214
 
-A single original 16:9 landscape illustration, edge to edge, for a dark fantasy grand strategy game mod. An atmospheric story vignette painted directly on darkened old vellum. Render in the hand of a grim, early Northern Renaissance military chronicler: economical broken dark umber ink drawing, broad scumbled tempera washes, dry-brush highlights, rich mottling and subtle grain of a timeworn fresco visible through the pigments. Loose painterly strokes, weathered faces, strong simplified silhouettes, lost edges melting into smoky ochre mist. A restrained low-chroma palette of parchment buff, burnt sienna, faded slate-grey and soot, with one evocative spot of colour. Dappled light picks out the key gesture. Corners gently darken into raw umber. Readable as a small 380 by 214 pixel campaign event. One clear, memorable action with just a few bold masses. Keep all important motifs in the central 75 percent of height. Authentic, strange, lived-in late medieval Old World rather than sleek high fantasy. No modern objects, photorealism, vector outlines, 3D game render, exaggerated digital lighting, ornate frame, page edges, gutters, captions, writing, letters, interface, signature or watermark. This is only an artwork. Wide horizontal composition.
+`masters/paintings/bugmans_cask.png`
 
-## Stamps
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A lantern catches the brewer's mark behind loose bricks. A Ranger peers over each shoulder. Great oak barrel with an intricate bearded face stamped on the end, two short, broad, bearded Dwarfs carrying crossbows, pools of dark blue shadow and tawny orange lantern light. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-Create ONE small illustrated settlement icon for a medieval strategy game. An old-world monochrome building stamp. A single black cut-ink woodblock impression on a genuinely transparent background. One deliberately bold BLACK SILHOUETTE with a few wide, sharp TRANSPARENT CUTOUTS that define the shape. Slightly uneven, tapered gouged edges of a medieval engraver's block. Mostly flat solid black masses, very economical, no hatching and no fiddly detail. Designed to read immediately when printed only 58 pixels tall. NO WHITE INK. Use transparent pixels for ALL unprinted areas both inside and outside the motif. Thick, broad shapes, no isolated thin lines. The silhouette should be visually centred on a square transparent canvas with 10 percent clear margins around it, completely uncropped. A tiny unframed ink stamp, no surrounding circle, shield, medallion, badge, tile, UI, border, background, shadow or ground line. No text, letters, runes or watermark. No greys, colour, gradients, glow, relief, lighting, bevels, paper texture or 3D modelling. Flat print only.
+## 21 · A Forgotten Cask of Bugman’s XXXXXX · 74 × 74
 
-## 21. bugmans cask
+`masters/stamps/bugmans_cask.png`
 
-[Painting](masters/paintings/bugmans_cask.png)
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Bearded cask end. For the building called A Forgotten Cask of Bugman’s XXXXXX in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-In a candlelit stone cellar, a weathered innkeeper has pried apart a wall and holds up a lantern, illuminating an extraordinary oak ale cask with heavy bronze hoops and a carved bearded face. Two hooded Dwarf rangers with long braids lean in with comical reverence. Rubble and dusty brick, amber light.
+## 22 · A Slayer’s Last Stand · 380 × 214
 
-[Stamp](masters/stamps/bugmans_cask.png)
+`masters/paintings/slayer_cairn.png`
 
-An upright squat oak beer cask with heavy hoops and a single overflowing foamy tankard in front of it.
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. Ox ropes strain against a fallen Ghorgon. A hand still grips an axe beneath its immense hoof. Cold mountains, massive fallen four-armed ox-headed monster foreshortened in background, last defiant hand of a dwarf in foreground and a tuft of flame red mohawk. Blue-grey rain and moss. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-## 22. slayer cairn
+## 22 · A Slayer’s Last Stand · 74 × 74
 
-[Painting](masters/paintings/slayer_cairn.png)
+`masters/stamps/slayer_cairn.png`
 
-On a wind-scoured rocky ridge three stocky, muscular dwarfen warriors with bright russet mohawks and long braided beards bow their axes before a rough cairn. An enormous horned bovine skull lies beyond the cairn, a broken axe is stuck in its crown. Stormy grey sky. Solemn remembrance.
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Slayer axe under a hoof. For the building called A Slayer’s Last Stand in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-[Stamp](masters/stamps/slayer_cairn.png)
+## 23 · A Stranded Dwarfen Gyrocopter · 380 × 214
 
-A double-bladed axe embedded upright in a small rough cairn of three stacked rocks.
+`masters/paintings/stranded_gyro.png`
 
-## 23. stranded gyro
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A pilot reaches down from a shattered belfry for a spanner. His rotor has replaced the weathercock. Riveted bronze dwarven one-seater helicopter rammed into the roof of an old bell tower. Short broad Dwarf with orange beard, pilot goggles, half-person shouting down to villagers. Blue sky clay roof. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-[Painting](masters/paintings/stranded_gyro.png)
+## 23 · A Stranded Dwarfen Gyrocopter · 74 × 74
 
-A wondrous stubby dwarfen brass flying machine lies askew in a village belfry, its broken horizontal twin wooden rotor wedged across two red tiled roofs. One goggled dwarf pilot with a long beard waves a spanner at a tiny smith below. Copper rivets and a smoking chimney against cloudy sky.
+`masters/stamps/stranded_gyro.png`
 
-[Stamp](masters/stamps/stranded_gyro.png)
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Rotor on a bell tower. For the building called A Stranded Dwarfen Gyrocopter in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-A stubby riveted steam flying machine in side view, single broad top rotor, short tail, chin cannon and two short landing skids.
+## 24 · The Abandoned Menagerie · 380 × 214
 
-## 24. menagerie
+`masters/paintings/menagerie.png`
 
-[Painting](masters/paintings/menagerie.png)
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A Manticore prises a cage door apart. Paying customers lean closer over the rail. Massive caged leonine bat-winged manticore looms over crowd of gawking medieval citizens with feathers on hats. Red carnival tent in distant background, ominous dusk. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-Inside a deserted exotic beast fair at dusk, a single horned lion with bat wings and a scorpion tail pushes its head through bent iron cage bars. A fallen ring of keys and overturned stool in the foreground. A glimpse of reptilian eyes in the neighbouring dark cage. Torn crimson awning.
+## 24 · The Abandoned Menagerie · 74 × 74
 
-[Stamp](masters/stamps/menagerie.png)
+`masters/stamps/menagerie.png`
 
-A roaring horned lion head wedged between four sturdy bent cage bars.
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Horned muzzle in a cage. For the building called The Abandoned Menagerie in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-## 25. pigeon loft
+## 25 · The Pigeon Loft · 380 × 214
 
-[Painting](masters/paintings/pigeon_loft.png)
+`masters/paintings/pigeon_loft.png`
 
-Close up of a plump grey homing pigeon with an iridescent green neck launching from a gloved hand, a round iron bomb with a tiny smoking fuse strapped under its belly. Behind, a moustached imperial engineer in a flamboyant feathered cap looks deeply concerned at the bird turning back towards his crooked dovecote.
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. An engineer ducks as his pigeon returns through the hatch with a smoking charge. One round grey pigeon with a lit black round bomb tied underneath, swooping into a wooden pigeon loft. Startled scarlet feathered hat and drooping handlebar moustache. Pale afternoon light. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-[Stamp](masters/stamps/pigeon_loft.png)
+## 25 · The Pigeon Loft · 74 × 74
 
-A plump flying pigeon in side view with raised wings carrying one round black bomb with a little fuse beneath its belly.
+`masters/stamps/pigeon_loft.png`
 
-## 26. halfling kitchen
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Pigeon carrying a bomb. For the building called The Pigeon Loft in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-[Painting](masters/paintings/halfling_kitchen.png)
+## 26 · The Halfling’s Kitchen · 380 × 214
 
-A tiny rosy cheeked barefoot adult halfling innkeeper on a stool carves an enormous roast joint on a spit. A great hulking hungry bald ogre in a dented bellyplate and another behind him peer eagerly through the low timber doorway clutching wooden bowls. Cosy red firelight, copper pans, steam.
+`masters/paintings/halfling_kitchen.png`
 
-[Stamp](masters/stamps/halfling_kitchen.png)
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A Halfling on a stool inspects the same tiny splinter presented by three hungry Ogres. Short stout adult halfling cook on a stool, three immense gluttonous ogres in rags and iron gutplates, foreshortened giant finger, warm garlic and copper-lit bustling kitchen. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-A thick roast ham with bone on a spit over a low fire with two simple upright supports.
+## 26 · The Halfling’s Kitchen · 74 × 74
 
-## 27. dwarf toll
+`masters/stamps/halfling_kitchen.png`
 
-[Painting](masters/paintings/dwarf_toll.png)
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Ladle and bandaged thumb. For the building called The Halfling’s Kitchen in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-Two short bearded dwarf tollkeepers in heavy mail block a narrow stone bridge with a lowered timber pole. One squints at an absurdly long curling parchment invoice trailing down the steps, the other holds out a gauntleted palm to a weary merchant on the right. Cold river mist, red wax seal. No visible writing.
+## 27 · The Unpaid Toll · 380 × 214
 
-[Stamp](masters/stamps/dwarf_toll.png)
+`masters/paintings/dwarf_toll.png`
 
-A solid stone bridge with a single deep arch and a chunky striped toll barrier rising diagonally from its gatepost.
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A Dwarf lets a curling invoice unroll over the bridge and down towards the river. Stout fiercely serious bearded dwarven tax inspector on a stone toll bridge unfurling a long white scroll, red wax seal, windy blue grey morning. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-## 28. misplaced plaque
+## 27 · The Unpaid Toll · 74 × 74
 
-[Painting](masters/paintings/misplaced_plaque.png)
+`masters/stamps/dwarf_toll.png`
 
-In a tropical port bazaar two small turquoise crested skinks with gold ear ornaments throw up their clawed hands at the sight of an elaborate square gold plaque used as a tavern table. A startled human merchant lifts his beer jug. Geometric stepped sun relief catches a shaft of light, palm fronds and shadow.
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Scroll over a bridge. For the building called The Unpaid Toll in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-[Stamp](masters/stamps/misplaced_plaque.png)
+## 28 · A Misplaced Plaque of the Old Ones · 380 × 214
 
-A thick square stone tablet tilted a little in perspective, with a single bold stepped sun relief cut out in the centre.
+`masters/paintings/misplaced_plaque.png`
 
-## 29. sleeping guardians
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A furious Skink lifts a gravy boat off a sacred golden glyph as the merchant reaches for his lunch. Small skink people, turquoise reptile faces, feather-like scarlet crests, scratched gold geometric glyphs, annoyed Lizardmen diplomats and bewildered spice merchant in late medieval dress. Jungle port. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-[Painting](masters/paintings/sleeping_guardians.png)
+## 28 · A Misplaced Plaque of the Old Ones · 74 × 74
 
-Two colossal sandstone jackal-headed warrior statues in ancient Egyptian armour emerge from the sunbaked ramparts of a desert city, their eyes just beginning to glow turquoise. One grips a huge curved khopesh, the other an immense bow. Tiny torch-bearing human guards look up, slanting sand gusts at sunset.
+`masters/stamps/misplaced_plaque.png`
 
-[Stamp](masters/stamps/sleeping_guardians.png)
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Glyph beneath a spoon. For the building called A Misplaced Plaque of the Old Ones in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-An imposing ancient Egyptian jackal headed guardian bust with two tall ears, striped headdress and broad collar in profile.
+## 29 · The Sleeping Guardians · 380 × 214
 
-## 30. squig infestation
+`masters/paintings/sleeping_guardians.png`
 
-[Painting](masters/paintings/squig_infestation.png)
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A mason on a scaffold meets the stone gaze of an Ushabti turned inwards over the town. Huge living sandstone jackal-headed warrior carved into an ancient desert bastion looms over one tiny frightened human mason, high ochre palace cool violet shadows. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-In a ruined cattle shed a fat scarlet leathery ball-shaped beast with just two powerful hind feet and a giant toothy grin bursts up through the broken floorboards. Two smaller red beasts peer out of holes, a startled cow bolts behind the fence. Flying hay, cartoonishly ferocious but grimly painted.
+## 29 · The Sleeping Guardians · 74 × 74
 
-[Stamp](masters/stamps/squig_infestation.png)
+`masters/stamps/sleeping_guardians.png`
 
-A squat round monster in profile on two oversized clawed feet. Enormous open mouth cut out with just four large jagged triangular teeth. No arms or tail.
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Jackal head above merlons. For the building called The Sleeping Guardians in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
+## 30 · A Squig Infestation · 380 × 214
+
+`masters/paintings/squig_infestation.png`
+
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. The farmer whistles at a gap in the floor. A huge red grin answers through the boards. An enormous rotund crimson cave beast, nothing but a gaping mouth with crooked ivory fangs and two small feet. Straw on broken boards, scared rustic farmer in a green cap. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
+
+## 30 · A Squig Infestation · 74 × 74
+
+`masters/stamps/squig_infestation.png`
+
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Teeth splitting a plank. For the building called A Squig Infestation in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.

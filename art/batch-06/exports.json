@@ -1,0 +1,379 @@
+[
+  {
+    "site": 48,
+    "name": "The Sleeping Giant",
+    "source": "masters/paintings/giant.png",
+    "source_sha256": "d851f9e29994b6822a5b7a7887d20f82ab9915c7abc344715f174ba4c209f7ce",
+    "path": "ui/eventpics/all/ulu_giant.png",
+    "sha256": "81a391f39676334ebabd98945424b3c328e2c823d50a3245824f539cc1da3614",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 48,
+    "name": "The Sleeping Giant",
+    "source": "masters/stamps/giant.png",
+    "source_sha256": "93d13d47cfbe580bd174b3845eece36f631c16d2a8ba222e5ed0a38d0c68c8f2",
+    "path": "ui/buildings/icons/ulu_giant.png",
+    "sha256": "ef0007a5c6fa084636ad3bdd3d69ad4141d088636b5e6fb5ffb3aed28ff54a1e",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 49,
+    "name": "The Troll-Fat Renderers",
+    "source": "masters/paintings/renderers.png",
+    "source_sha256": "973f5eddcc35a4c15279e1c535f7128adae5ba1f38f68bfc04232cc6f6471cff",
+    "path": "ui/eventpics/all/ulu_renderers.png",
+    "sha256": "3d8db5be2ba68380c7b0b44062057e4d0c9a62b83b2854082b2156f3b8ac1803",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 49,
+    "name": "The Troll-Fat Renderers",
+    "source": "masters/stamps/renderers.png",
+    "source_sha256": "529f595f9d7916c1c451d17ea58bc06518f99aca2d653a392d493395cfe51b2c",
+    "path": "ui/buildings/icons/ulu_renderers.png",
+    "sha256": "30e3fa589152b7f62b99e0b5505963744e860db55d4335ed8363913d79323782",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 50,
+    "name": "Blackpowder Cellars",
+    "source": "masters/paintings/cellars.png",
+    "source_sha256": "724953d35da481ce94df1ebda0860a206a84d7b5341e1e606272200967c6dbb3",
+    "path": "ui/eventpics/all/ulu_cellars.png",
+    "sha256": "cca8a2b4726f24406b8425ef802216449d2d3a5e4a5867c5c52491e2645c403b",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 50,
+    "name": "Blackpowder Cellars",
+    "source": "masters/stamps/cellars.png",
+    "source_sha256": "24c719c0b22866300ab9712e9362a14917168f4e16a349e66e417b3cb4b84bd0",
+    "path": "ui/buildings/icons/ulu_cellars.png",
+    "sha256": "6681056a515a6644aea02a7fec47a3f1b28db16b067e06f1a85ff61481bd6533",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 51,
+    "name": "A Cracked Waystone",
+    "source": "masters/paintings/waystone.png",
+    "source_sha256": "caf9b912bf19bd3141bf5fea0efa339d5cc4533659f50a68fd9d8c1a0d6b05f8",
+    "path": "ui/eventpics/all/ulu_waystone.png",
+    "sha256": "07a751814753310a604f98b5b2548f4fda6848efc5611a769810debfffd98dba",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 51,
+    "name": "A Cracked Waystone",
+    "source": "masters/stamps/waystone.png",
+    "source_sha256": "99fd454561e987af063a60b42409a274851bdbfd7a16c9ae5eb5882a946ac860",
+    "path": "ui/buildings/icons/ulu_waystone.png",
+    "sha256": "76b49ae2178ead73f4df4e2166a1a19cba169645b640383745a7054c00148412",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 52,
+    "name": "The Gnoblar Curiosity Market",
+    "source": "masters/paintings/curios.png",
+    "source_sha256": "bb8bddbd274d0a27ec55c4065a08dffd923db477be6db5e9fced3b54d01d151a",
+    "path": "ui/eventpics/all/ulu_curios.png",
+    "sha256": "2d047a2ccac18608a2e6c4627794e411179ab6c2c6ec518161dff876299ebff1",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 52,
+    "name": "The Gnoblar Curiosity Market",
+    "source": "masters/stamps/curios.png",
+    "source_sha256": "a09b7f87e7e2134ea21a70a827e710b705e48c397776fed0fd27026de97c2a1e",
+    "path": "ui/buildings/icons/ulu_curios.png",
+    "sha256": "033f5b8a3fa366033636bedef653e8f740bba58836effde2a82fd704c31d0ff1",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 53,
+    "name": "The Gallows Tree",
+    "source": "masters/paintings/gallows.png",
+    "source_sha256": "b59aa4e1d282bd8d4fad0e2d2a938697af388763fa8319795abfdd5bbd00fa3d",
+    "path": "ui/eventpics/all/ulu_gallows.png",
+    "sha256": "c12ca978fd477b13121f075c00c27eba2e332948e7b74ae942e28645cc174814",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 53,
+    "name": "The Gallows Tree",
+    "source": "masters/stamps/gallows.png",
+    "source_sha256": "4a3b3d91bb6ed416b341cce7be0cfbc7f39713ce9ef0c198adc701584bc0caff",
+    "path": "ui/buildings/icons/ulu_gallows.png",
+    "sha256": "eb543a1a7e8cc6419ccc5b35665bd3a4b3dc1f8db751bf79b4cdc3d8b7702682",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 54,
+    "name": "A Runaway Hellcannon",
+    "source": "masters/paintings/runaway.png",
+    "source_sha256": "98e7fb2ff85c2e5e100239c1a90fdc78ea6341c2f130f2dd70e19e9fdfd7d0e8",
+    "path": "ui/eventpics/all/ulu_runaway.png",
+    "sha256": "48ebd8157f42250ff937859b421e514bc4899032f947bd02928ce416d93d2a36",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 54,
+    "name": "A Runaway Hellcannon",
+    "source": "masters/stamps/runaway.png",
+    "source_sha256": "5899abb9f1d9fdeac5a5e52973d919582e430bb825145cd3e75a2b7bab1f76cf",
+    "path": "ui/buildings/icons/ulu_runaway.png",
+    "sha256": "4f1d3130b1331df371eb4691054f7947784091cef46262aabe51e849851b27d9",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 55,
+    "name": "The Anvil That Hammers Itself",
+    "source": "masters/paintings/anvil.png",
+    "source_sha256": "04c4adc0ca3f2b5c16c4bf1d8825ee1c35e8ec83a63e3c8588ecc06db664c311",
+    "path": "ui/eventpics/all/ulu_anvil.png",
+    "sha256": "dc380fb5d0c3a9468db93c238708afd8b17d53709a571e412bc404a018d8c8cc",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 55,
+    "name": "The Anvil That Hammers Itself",
+    "source": "masters/stamps/anvil.png",
+    "source_sha256": "6ece02e50656faab9917042b2c0065de64a11183a67008d87c2e381a85ec5727",
+    "path": "ui/buildings/icons/ulu_anvil.png",
+    "sha256": "3074211f86d2602676e9403a94cf5c77d0f2a258dd3984edaf5582e9f7d9833c",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 56,
+    "name": "The Harpy Roost",
+    "source": "masters/paintings/harpies.png",
+    "source_sha256": "69527844124797f6d4a61010cde7720845a1a8b6461698c3255dd8848bf74d54",
+    "path": "ui/eventpics/all/ulu_harpies.png",
+    "sha256": "63dad3261d052b5d1df4904a878d5d7106cd45719bcef4695b3151c60623e3fd",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 56,
+    "name": "The Harpy Roost",
+    "source": "masters/stamps/harpies.png",
+    "source_sha256": "f6738ee25ff18814db2cab65bbeb938a33d77dce8c897a362665a6482fb9535a",
+    "path": "ui/buildings/icons/ulu_harpies.png",
+    "sha256": "c2277df97f442cae5a1bd749236d6b8978e2c55aca750f15da673e18c521bcef",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 57,
+    "name": "Door Without a Wall",
+    "source": "masters/paintings/door.png",
+    "source_sha256": "a484cd06dda72ce878d9e99e76034236f82171866e9deb6d078ed4c04985dc05",
+    "path": "ui/eventpics/all/ulu_door.png",
+    "sha256": "169b31c20e756b5787c580bc59e0317cb46c697c4011bf4161c29a57c5069cf2",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 57,
+    "name": "Door Without a Wall",
+    "source": "masters/stamps/door.png",
+    "source_sha256": "5b88e8adc94cd7c7ba9ff74c5ed9a155b6707c5fb91726d5b7c631448b79a59d",
+    "path": "ui/buildings/icons/ulu_door.png",
+    "sha256": "4a8e50e883c6ae22ad31030bdc3d313f9f991db98e6e9cedfcb299cd1b7b97f4",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 58,
+    "name": "The Black Grail Knight",
+    "source": "masters/paintings/blackgrail.png",
+    "source_sha256": "dee7e525fb8a2098d743e803f222eda4a26a16d17736363f0528d5f712d205f4",
+    "path": "ui/eventpics/all/ulu_blackgrail.png",
+    "sha256": "d7780c555a2a040d94ea84fd6f376ef84b50983214f92ab166c88d545cab3a45",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 58,
+    "name": "The Black Grail Knight",
+    "source": "masters/stamps/blackgrail.png",
+    "source_sha256": "4029fc0e9672b7d0394c0eea76a0fa92565efdc128be912d83ffcefbd32d12a6",
+    "path": "ui/buildings/icons/ulu_blackgrail.png",
+    "sha256": "4edbfe502accc22d9d7ce2a6377f6f2229fc34800b0f6bd07920a005602473b0",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 59,
+    "name": "A Bickering of Horrors",
+    "source": "masters/paintings/riddle.png",
+    "source_sha256": "2e39ce0a2e264521a72010373e97a29bd1fc03096f15e4375770c1b79cbfcd22",
+    "path": "ui/eventpics/all/ulu_riddle.png",
+    "sha256": "78b5a95bb11ebe40b8aa46134999219a3b75283c740d2a10acb8205fa1f29274",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 59,
+    "name": "A Bickering of Horrors",
+    "source": "masters/stamps/riddle.png",
+    "source_sha256": "b47776d4332f6270491227fefcad1488f70c792a834b297bad0fcf70de29a46f",
+    "path": "ui/buildings/icons/ulu_riddle.png",
+    "sha256": "5080dd7e2796f3d5c6c9206255cdb087b43f8c5add6e87e55e54e5821243f87c",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 60,
+    "name": "The Storyteller and the Daemon",
+    "source": "masters/paintings/inn.png",
+    "source_sha256": "c8cc619e2bfcb9d00ba6f32e3875895a2770211df545b453172c1dbd3c691c80",
+    "path": "ui/eventpics/all/ulu_inn.png",
+    "sha256": "644c5206e3a2b833ebb57965c989ab646dbb93873d1f43b4d89bc7094b71c8d3",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 60,
+    "name": "The Storyteller and the Daemon",
+    "source": "masters/stamps/inn.png",
+    "source_sha256": "ca081a2e32d664c1d455b800be4cb5d0e7db641cccb163f2460797454a34838d",
+    "path": "ui/buildings/icons/ulu_inn.png",
+    "sha256": "1da80f9585c3bf6d225a60b532fc807b2633ff94582686c2abdb6e82f3e00120",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 58,
+    "name": "The Black Grail Knight",
+    "source": "masters/cards/knight.png",
+    "source_sha256": "e31a31ed26a5df0639ba035955009041815acc9bfac8b644f826f6f6829f7719",
+    "path": "ui/units/icons/ulu_black_grail_knight.png",
+    "sha256": "5c09105382d9fe2e33cf4d4ca3df950766ab33ece0f14204ad12214b08b76ed4",
+    "pixels": [
+      60,
+      130
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 60,
+    "name": "Judy",
+    "source": "masters/cards/judy.png",
+    "source_sha256": "4f5f93e9e234ff93153e5f8ec2c9c1cb4cf0ec8827f484533b536c3644edd3be",
+    "path": "ui/units/icons/ulu_judy.png",
+    "sha256": "cedc1d8d729fffed9053b9db679889051f9ca7d4a459cb970b1d39317b9823d3",
+    "pixels": [
+      60,
+      130
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 60,
+    "name": "Luna",
+    "source": "masters/cards/luna.png",
+    "source_sha256": "6b1e7593eccdb3f2694205bbd5ffa3ad861be824ade6771aa10e5f8627817780",
+    "path": "ui/units/icons/ulu_luna.png",
+    "sha256": "3aa4b9c379263942f6d6aebc77e20fd7d3069d20699c272ffead1ba622046148",
+    "pixels": [
+      60,
+      130
+    ],
+    "crop": "cover, centre"
+  }
+]

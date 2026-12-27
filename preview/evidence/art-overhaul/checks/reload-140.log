@@ -1,0 +1,30 @@
+first tick wh3_dlc29_nag_host_of_nagash
+TURN 1
+wh3_dlc29_nag_nagash 1 1 false
+wh3_dlc29_tmb_tomb_herald 2 1 false
+wh3_dlc29_vmp_master_necromancer_undeath 1067 0 false
+ulu_unslain_goat 1068 20 false
+wh3_dlc29_vmp_cha_nagash
+ulu_bst_inf_witnesses
+wh2_dlc09_tmb_inf_tomb_guard_0
+wh3_dlc29_vmp_inf_spirit_host
+wh3_dlc29_vmp_inf_spirit_host
+wh2_dlc09_tmb_inf_skeleton_spearmen_0
+wh2_dlc09_tmb_inf_skeleton_spearmen_0
+wh2_dlc11_cst_inf_zombie_gunnery_mob_0
+wh2_dlc11_cst_inf_zombie_gunnery_mob_0
+wh_main_vmp_cav_black_knights_0
+ulu_grn_mon_crag_eater
+wh3_dlc29_vmp_mon_morghast_harbingers
+ulu_emp_veh_last_tram
+ulu_grn_veh_last_lap
+wh2_dlc11_cst_art_mortar
+STATE 1 20150 none nil nil nil nil
+FACTION ulu_guns wh3_main_effect_recruitment_cap_ror_units 2
+ok
+false 570 286
+ok
+embedded false 570 286
+ok
+embedded true 581 276 77.05078125
+ok

@@ -1,0 +1,42 @@
+SITE wh3_main_combi_region_black_pyramid_of_nagash derby derby 0
+STATE 1 6000 derby 3 ulu_derby derby nil
+START derby 0
+Once More Round the Bakery | Maintain the races | Establish a proper circuit
+STATE 1 6000 racing 3 nil nil nil
+RIGHT derby true 0
+POOL ulu_grn_veh_last_lap
+SITE wh3_main_combi_region_black_pyramid_of_nagash nest nest 0
+STATE 1 6000 nest 3 ulu_hatch hatch nil
+ulu_eggs ulu_progress_eggs=0
+START hatch 1
+Still Warm | Keep the eyrie | Give the Orcs their pick
+STATE 1 6000 roosted 3 nil nil nil
+ulu_eggs ulu_progress_eggs=3
+RIGHT nest true 0
+RIGHT derby true 0
+POOL ulu_grn_veh_last_lap
+POOL ulu_grn_mon_crag_eater
+SITE wh3_main_combi_region_black_pyramid_of_nagash tank tank 0
+STATE 1 6000 tank 0 ulu_horses horses nil
+ulu_guns ulu_steam_charge=1
+START horses 0
+More Horses | Tow it out | Make a blockhouse
+STATE 1 6000 none nil nil nil nil
+RIGHT tram true 0
+RIGHT derby true 0
+RIGHT nest true 0
+POOL ulu_grn_veh_last_lap
+POOL ulu_grn_mon_crag_eater
+POOL ulu_emp_veh_last_tram
+SITE wh3_main_combi_region_black_pyramid_of_nagash altar altar 0
+STATE 1 6000 altar 6 ulu_altar altar nil
+START altar 1
+An Unfortunate Matter of Seniority | Return the Goat | Promote the Goat
+STATE 1 6000 none nil nil nil nil
+RIGHT tram true 0
+RIGHT derby true 0
+RIGHT nest true 0
+POOL ulu_grn_veh_last_lap
+POOL ulu_grn_mon_crag_eater
+POOL ulu_emp_veh_last_tram
+HERO 1068 7 true 1

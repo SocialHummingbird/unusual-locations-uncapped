@@ -1,0 +1,262 @@
+[
+  {
+    "site": 31,
+    "name": "The Thirteenth Bell",
+    "source": "masters/paintings/thirteenth_bell.png",
+    "source_sha256": "a2b50f8bdd63502626ee90f0b1b2c17d46a743c604ac932563912b8905009197",
+    "path": "ui/eventpics/all/ulu_thirteenth_bell.png",
+    "sha256": "5d367e510e0b1c0843e3097a87af3f2cc5a02f83f7000e61ebf131379263aa88",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 31,
+    "name": "The Thirteenth Bell",
+    "source": "masters/stamps/thirteenth_bell.png",
+    "source_sha256": "292ec1723e325c0866f8984a07b86a2554d882ad1c5992de065928b5a471e069",
+    "path": "ui/buildings/icons/ulu_thirteenth_bell.png",
+    "sha256": "fc6be8d568cb0138dc640fc196fba698ee4d2af8539f7e7a63b9ac27944453b7",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 32,
+    "name": "The Prophet of Doom",
+    "source": "masters/paintings/prophet_of_doom.png",
+    "source_sha256": "6891c7b5cb8c53cbf27fbc5f92cb70e7f72ef5328f2e13187826313f7631fefc",
+    "path": "ui/eventpics/all/ulu_prophet_of_doom.png",
+    "sha256": "c32d234a95184c0f29c48b0f85f04a7ff53a323e9ae9c6318bfe1ee1e6c895bf",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 32,
+    "name": "The Prophet of Doom",
+    "source": "masters/stamps/prophet_of_doom.png",
+    "source_sha256": "9fc6b5df0e848d8b4f316f087a6d4c5e7819a249e6e38dd552b8bfb36f141284",
+    "path": "ui/buildings/icons/ulu_prophet_of_doom.png",
+    "sha256": "4737acafe04b3ad154779e9349d073dc0860764b44d8daa10bc8c21380f21e5d",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 33,
+    "name": "A Wyvern’s Nest",
+    "source": "masters/paintings/wyvern_nest.png",
+    "source_sha256": "c3d68e272ad800e44891c52622e3d3d9a9f655917418ffe6b14e71b9dc2c0e07",
+    "path": "ui/eventpics/all/ulu_wyvern_nest.png",
+    "sha256": "cde0e0a93b4419fb022ee93e35bc99ab426a5f3b65d180c58f34956f1b9d2ffd",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 33,
+    "name": "A Wyvern’s Nest",
+    "source": "masters/stamps/wyvern_nest.png",
+    "source_sha256": "4f4a8fb77afa371d10fc9b7a044b242fbf9cace902293bd10aaf191123e2d6a6",
+    "path": "ui/buildings/icons/ulu_wyvern_nest.png",
+    "sha256": "92de51c5455d9930df2991347357b7d19e117d9bc628d82048b7e29d99332a8c",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 34,
+    "name": "A Stranded Steam Tank",
+    "source": "masters/paintings/stranded_tank.png",
+    "source_sha256": "ebf973374e378fe6c0fadbecce66ec9ff99482fe0501331108d3bfe068cf479b",
+    "path": "ui/eventpics/all/ulu_stranded_tank.png",
+    "sha256": "028e7a8b854044b9632c19d65d7c00651aba49649fc2755e95968b9fbc9c701c",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 34,
+    "name": "A Stranded Steam Tank",
+    "source": "masters/stamps/stranded_tank.png",
+    "source_sha256": "1efda868bbbd256554479d30bbd387be72be4a44105c7d638b46e290e53384a0",
+    "path": "ui/buildings/icons/ulu_stranded_tank.png",
+    "sha256": "75302dc42a030412ae93afbf4466779da6e7e278d05b036d6f62b64cc1880d62",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 35,
+    "name": "The Frozen Mammoth",
+    "source": "masters/paintings/frozen_mammoth.png",
+    "source_sha256": "78be0c18ddab4e0d404bbf7f0e689369e951159851bda2ec447623e80f649c4e",
+    "path": "ui/eventpics/all/ulu_frozen_mammoth.png",
+    "sha256": "fa0700aec4a2ae116951952928b64c27259bc592e97e2cb02064205b64f2da40",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 35,
+    "name": "The Frozen Mammoth",
+    "source": "masters/stamps/frozen_mammoth.png",
+    "source_sha256": "9a65d083f65acff2b6d755c73b8f19fab9a6a1bb89274abdf82e198216332c80",
+    "path": "ui/buildings/icons/ulu_frozen_mammoth.png",
+    "sha256": "ce3c0a299bedbc91f87817d844164b7889091ce57af433e5fe8c0562a5272b15",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 36,
+    "name": "A Doom Diver Proving Ground",
+    "source": "masters/paintings/doom_divers.png",
+    "source_sha256": "0383026e502be963456ad9ed612c310d92797f43039d3c02748c1a14e835782e",
+    "path": "ui/eventpics/all/ulu_doom_divers.png",
+    "sha256": "dc19e027349b296c180c6ed4d5aed5131317f53d57d2943ad7b3f7b6294e2645",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 36,
+    "name": "A Doom Diver Proving Ground",
+    "source": "masters/stamps/doom_divers.png",
+    "source_sha256": "ce47c3f5cb6a9ea650146f4567f1f92204592adb131408fda0565bc0847e3802",
+    "path": "ui/buildings/icons/ulu_doom_divers.png",
+    "sha256": "ca740c03d919f19a0c90bd1b29e79f479418d3280fff6f54759292d3747a2674",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 37,
+    "name": "The Relic of Saint Someone",
+    "source": "masters/paintings/saint_someone.png",
+    "source_sha256": "716e4651362e6b9573de201dbd92b6888e9f55b7c8bbea3cce771eebb1935d9a",
+    "path": "ui/eventpics/all/ulu_saint_someone.png",
+    "sha256": "219dbac43e8aff7589e5a25f88b5fabe6ec211e7fa83251d1663bc380cc7ac88",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 37,
+    "name": "The Relic of Saint Someone",
+    "source": "masters/stamps/saint_someone.png",
+    "source_sha256": "8bde769ecc231c5b5f72198955f2c0f55600ba11672bc27913a8486cb16d043c",
+    "path": "ui/buildings/icons/ulu_saint_someone.png",
+    "sha256": "e284579f6d33fb49d88f83258043aa5701eb889ba7e79607d022aa72f555a96a",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 38,
+    "name": "A Field of the Restless Dead",
+    "source": "masters/paintings/restless_field.png",
+    "source_sha256": "3f445ce68002c2eb11845738e87282efeafd7240eded2e1ee066d1428e9176d2",
+    "path": "ui/eventpics/all/ulu_restless_field.png",
+    "sha256": "bc74acf2b3f01f2ce388412079999ae53539f7246ebd6536af51561906b69ebe",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 38,
+    "name": "A Field of the Restless Dead",
+    "source": "masters/stamps/restless_field.png",
+    "source_sha256": "2465e6b997ad00b633bf8ab16436b89fc1cc86b04881160e307b7ae8456f3c3d",
+    "path": "ui/buildings/icons/ulu_restless_field.png",
+    "sha256": "de8c727ff1391f0a9ed0d6e366b497f9f96568f90844629a297117e12fb2c79a",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 39,
+    "name": "A Shrine to the Great Maw",
+    "source": "masters/paintings/maw_shrine.png",
+    "source_sha256": "7d882862440cbe0e2dac6fd32d2adfe85edf8452359582509a14fa1e3d700d3a",
+    "path": "ui/eventpics/all/ulu_maw_shrine.png",
+    "sha256": "ccb20da73dd4a524d0f311b54fa0e7c1665d8356822ad2e8239928f0e16baa1e",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 39,
+    "name": "A Shrine to the Great Maw",
+    "source": "masters/stamps/maw_shrine.png",
+    "source_sha256": "8796fff464f3a9c1e60a7bee92d62c25507fe3c029ed1c044d857b8bf31261ab",
+    "path": "ui/buildings/icons/ulu_maw_shrine.png",
+    "sha256": "f15c37be322200e3e919626e402be9893b5c5662604e96a71fe8ec5b57552444",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 40,
+    "name": "A Deserted Slave Market",
+    "source": "masters/paintings/slave_market.png",
+    "source_sha256": "76a27f1330cfb7dc23a73f3a0fe85cb8cbec19cef2fe0032eb5d1e7a1362db8d",
+    "path": "ui/eventpics/all/ulu_slave_market.png",
+    "sha256": "f8f73da260aad52db06b7debe8947bc0711e995f2b3b1521006bb8a4db2e75c8",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 40,
+    "name": "A Deserted Slave Market",
+    "source": "masters/stamps/slave_market.png",
+    "source_sha256": "1b85693bb79e3433e872d13447bca90c4eec6153332d99ab2f074f76596d8b9a",
+    "path": "ui/buildings/icons/ulu_slave_market.png",
+    "sha256": "12af17ed9aa66d3c41b3a25a156195ab9fedfb00ca5009afe4cabb124c686aec",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  }
+]

@@ -1,0 +1,6 @@
+Loading mod file [script\battle\mod\ulu_witnesses.lua]
+Mod [script\battle\mod\ulu_witnesses.lua] loaded successfully
+aa0efd1bbd4ab72927a9d42c4fd38248d2cc9472941a4e4934aabf3d44dbd14f  ulu-ror-33.png
+889fba57765157349e3223fa10a892a27ce77844c7e5401702073f8192b7e209  ulu-ror-34.png
+ad481dd0ac17527a74c3800c5c493b4aa96b73ba5677e2eeb6f115799fa9c4eb  ulu-ror-63.png
+5e0e035efae59107b0fd70079f2b5f86ccb9c3695efd1efa9baff8995aa18ea1  ulu-ror-68.png

@@ -1,82 +1,87 @@
-# Original artwork for locations 41–47
+# Unusual Locations Uncapped · Campaign artwork
 
-Built-in ImageGen. Each prompt combines the shared direction for the asset with the corresponding brief, separated by a blank line.
+Original illustrations made for this mod with the built-in OpenAI image generation tool. Each design has its own prompt and master. The export record lists the framing, sizes and checksums. The building emblems use the original transparency as a mask for dark ink.
 
-## Paintings
+## 41 · A Pilgrims’ Encampment · 380 × 214
 
-A single original 16:9 landscape illustration, edge to edge, for a dark fantasy grand strategy game mod. An atmospheric story vignette painted directly on darkened old vellum. Render in the hand of a grim, early Northern Renaissance military chronicler: economical broken dark umber ink drawing, broad scumbled tempera washes, dry-brush highlights, rich mottling and subtle grain of a timeworn fresco visible through the pigments. Loose painterly strokes, weathered faces, strong simplified silhouettes, lost edges melting into smoky ochre mist. A restrained low-chroma palette of parchment buff, burnt sienna, faded slate-grey and soot, with one evocative spot of colour. Dappled light picks out the key gesture. Corners gently darken into raw umber. Readable as a small 380 by 214 pixel campaign event. One clear, memorable action with just a few bold masses. Keep all important motifs in the central 75 percent of height. Authentic, strange, lived-in late medieval Old World rather than sleek high fantasy. No modern objects, photorealism, vector outlines, 3D game render, exaggerated digital lighting, ornate frame, page edges, gutters, captions, writing, letters, interface, signature or watermark. This is only an artwork. Wide horizontal composition.
+`masters/paintings/pilgrims.png`
 
-## Stamps
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A Battle Pilgrim lifts a tiny lance splinter above a sea of heads and faded Bretonnian pennants. Gaunt but enthusiastic pilgrimage procession in dirt and patched tabards, small splinter on a cushion. French medieval peasant clothing, blue and cream flags with fleur-de-lis, morning mist. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-Create ONE small illustrated settlement icon for a medieval strategy game. An old-world monochrome building stamp. A single black cut-ink woodblock impression on a genuinely transparent background. One deliberately bold BLACK SILHOUETTE with a few wide, sharp TRANSPARENT CUTOUTS that define the shape. Slightly uneven, tapered gouged edges of a medieval engraver's block. Mostly flat solid black masses, very economical, no hatching and no fiddly detail. Designed to read immediately when printed only 58 pixels tall. NO WHITE INK. Use transparent pixels for ALL unprinted areas both inside and outside the motif. Thick, broad shapes, no isolated thin lines. The silhouette should be visually centred on a square transparent canvas with 10 percent clear margins around it, completely uncropped. A tiny unframed ink stamp, no surrounding circle, shield, medallion, badge, tile, UI, border, background, shadow or ground line. No text, letters, runes or watermark. No greys, colour, gradients, glow, relief, lighting, bevels, paper texture or 3D modelling. Flat print only.
+## 41 · A Pilgrims’ Encampment · 74 × 74
 
-## 41. pilgrims
+`masters/stamps/pilgrims.png`
 
-[Painting](masters/paintings/pilgrims.png)
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Broken lance and fleur-de-lis. For the building called A Pilgrims’ Encampment in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-On a misty valley road beneath castle turrets a ragged band of barefoot pilgrims have made a camp of lean-tos. The central object is a splintered lance in a battered gilt chalice on a litter under a tattered azure pennant embroidered with a gold fleur-de-lys. A weathered pilgrim holds up a candle to it.
+## 42 · An Abandoned Plague Cauldron · 380 × 214
 
-[Stamp](masters/stamps/pilgrims.png)
+`masters/paintings/cauldron.png`
 
-A chalice with a broken lance diagonally behind and a tiny hanging cloth.
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A ladle turns in a flyblown cauldron. A hunched shadow stretches across an otherwise empty lane. Pitted iron cauldron overflowing with pestilential pus, green clouds of plague, flies and three ring motif on the pot, empty sinister street in twilight, acid yellow. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-## 42. cauldron
+## 42 · An Abandoned Plague Cauldron · 74 × 74
 
-[Painting](masters/paintings/cauldron.png)
+`masters/stamps/cauldron.png`
 
-In the hushed remains of a medieval plague village among leaning timber dwellings, an enormous abandoned corroded three-legged iron cauldron boils over with bile green foam. Three pitted circles on its belly, a long wooden ladle leans against the lip. Fat flies in the sunbeam. No people.
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Bubbling pot and crooked ladle. For the building called An Abandoned Plague Cauldron in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-[Stamp](masters/stamps/cauldron.png)
+## 43 · A Greenskin Fightin’ Pit · 380 × 214
 
-A round three-legged pot overflowing with bubbly foam, ladle sticking out.
+`masters/paintings/pit.png`
 
-## 43. pit
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. Two Black Orcs collide in a timber ring. A drill instructor gravely scratches a tally on the rail. Two burly muscular green orc warriors in battered black plate with boar teeth, training in furious melee. Sawdust and chipped red paint. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-[Painting](masters/paintings/pit.png)
+## 43 · A Greenskin Fightin’ Pit · 74 × 74
 
-An arena of stakes, planks and tusks beneath the ramparts of a captured orc fort. Two massive tusked green orc pit fighters in chunky patched black iron armour clash with crude chipped cleavers in the dust. Tiny betting spectators atop the scarlet-stained palisade.
+`masters/stamps/pit.png`
 
-[Stamp](masters/stamps/pit.png)
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Crossed cleavers in a ring. For the building called A Greenskin Fightin’ Pit in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-Two crossed chipped heavy orc cleavers above three sharpened palisade stakes.
+## 44 · A Burnt-out Witch Hunter’s Residence · 380 × 214
 
-## 44. residence
+`masters/paintings/residence.png`
 
-[Painting](masters/paintings/residence.png)
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A clerk prises a register free of charred boards. A buckled hat lies in the ash. Interior of a gothic residence after a fire. The witch hunter's broad black hat with buckle beside a matchlock pistol in ashes. Sooty twilight and slant of dusty light. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-View into a half-burnt medieval magistrate's house. A blackened timber hangs over a broad-brimmed tall black conical witch hunter's hat with a square brass buckle and a single flintlock pistol on a charred writing desk. A shaft of moonlight hits the hat. Wind blows scorched pages and vermilion embers through a jagged gap.
+## 44 · A Burnt-out Witch Hunter’s Residence · 74 × 74
 
-[Stamp](masters/stamps/residence.png)
+`masters/stamps/residence.png`
 
-A tall crooked wide-brimmed witch hunter hat with buckle and a flame leaping from the crown.
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Witch Hunter's hat on a book. For the building called A Burnt-out Witch Hunter’s Residence in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-## 45. burrow
+## 45 · A Skaven Burrow Collapse · 380 × 214
 
-[Painting](masters/paintings/burrow.png)
+`masters/paintings/burrow.png`
 
-A medieval cobblestone market street has caved in over a timber-braced tunnel. A frightened tiny lamplighter at its rim looks down on a giant crooked rat skull wedged in the broken timbers. Rats and emerald dust stream from a black opening, crooked roofs lean over.
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A flour-covered apprentice peers into a collapsed bakery floor. A surveyor waves up from far below. Furrow of rat tunnels with rough timber struts and glowing green crystal, sack of flour spilling down into it. Point of view from under a pastry shop. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-[Stamp](masters/stamps/burrow.png)
+## 45 · A Skaven Burrow Collapse · 74 × 74
 
-A rat skull with long incisors in the mouth of a broken tunnel arch.
+`masters/stamps/burrow.png`
 
-## 46. refugees
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Splintered beams and a rat tail. For the building called A Skaven Burrow Collapse in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-[Painting](masters/paintings/refugees.png)
+## 46 · A Refugee Quarter · 380 × 214
 
-A jumble of cloth awnings, painted carts and patched tents huddle under a walled medieval city's gate at sunset. A weary refugee family carrying an iron kettle, a bundle of carpentry tools and a rolled scarlet quilt make their way up a busy lane. Distant smoke rises from two hamlets.
+`masters/paintings/refugees.png`
 
-[Stamp](masters/stamps/refugees.png)
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A family adds its last house key to hundreds hanging under the gate. Fires stain the horizon. Crumbling gate hung with scores of keys beneath a morning sky of pink and ashes, anxious adult townsfolk carrying bundled possessions, ravaged medieval farmlands. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-A laden wooden handcart with one large spoked wheel under a pitched canvas awning.
+## 46 · A Refugee Quarter · 74 × 74
 
-## 47. warshrine
+`masters/stamps/refugees.png`
 
-[Painting](masters/paintings/warshrine.png)
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Keys beneath an arch. For the building called A Refugee Quarter in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-On a bleak empty battlefield, a gigantic abandoned wheeled altar of black iron, skulls, bronze spikes and heavy chains surmounted by an eight-spoked wheel of arrows is silhouetted against a streak of bruised crimson cloud. Sooty incense still burns in side braziers. No living figure.
+## 47 · A Deserted Chaos Warshrine · 380 × 214
 
-[Stamp](masters/stamps/warshrine.png)
+`masters/paintings/warshrine.png`
 
-A spiked sacrificial altar on one chunky wheel, crowned with a ring of eight outward arrows.
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. Empty carrying poles rest on dead ground. A petitioner bends close to a whispering iron grille. An iron altar built to be carried on poles, spikes of eight-pointed chaos symbol and chains, a robed figure, ragged crimson and black against ashen grey. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
+## 47 · A Deserted Chaos Warshrine · 74 × 74
+
+`masters/stamps/warshrine.png`
+
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Eight-pointed star on poles. For the building called A Deserted Chaos Warshrine in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.

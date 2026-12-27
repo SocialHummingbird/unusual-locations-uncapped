@@ -1,0 +1,9 @@
+r2.7 · New artwork for all 70 Unusual Locations
+
+There’s a pony staring down the barrel of the Stranded Steam Tank. The commander is still refusing to leave.
+
+Every location has a new discovery painting and building icon. The four Regiments of Renown, the Black Grail Knight, Judy, Luna and the Unslain Goat have new unit cards. The Goat has also sat for a portrait.
+
+The gallery pairs each discovery with its full building tooltip. The four regiments still follow the buildings where you can find them.
+
+Campaign rules and save data are unchanged.

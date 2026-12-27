@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unusual Locations Uncapped · r2.6 and r2.7</title>
+<style>
+body{max-width:1100px;margin:2em auto;padding:0 16px;background:#10161a;color:#efe5ce;font:16px/1.55 system-ui,sans-serif}
+a{color:#edc989}header{display:flex;align-items:center;gap:16px;flex-wrap:wrap}h2{margin-right:auto;font-size:1.15rem}
+section{padding:14px 0 30px;border-top:1px solid #645843}figure{display:flex;margin:0;align-items:center;gap:18px;flex-wrap:wrap}
+figcaption{font-size:.95rem;color:#cebfa4;min-width:10em;flex:1}img{display:block;max-width:100%;height:auto}
+.icon{background:#e4d4b6}select{padding:.5rem;max-width:100%}p{max-width:75ch}
+</style><h1>Unusual Locations Uncapped</h1>
+<p>Each pair shows r2.6 on the left and r2.7 on the right. Select the new drawing to see its master. The campaign links open the discovery, tooltip and card captures. Some show rewards.</p>
+<label>Jump to <select onchange="location.hash=this.value"><option value="">Choose a location</option>
+<option value="site-1">01 · The False Beacon</option>
+<option value="site-2">02 · The Last Loaf</option>
+<option value="site-3">03 · The Carrion Exchange</option>
+<option value="site-4">04 · The Crooked Observatory</option>
+<option value="site-5">05 · The Lantern Road</option>
+<option value="site-6">06 · The Second Muster</option>
+<option value="site-7">07 · Shrine of Stromfels</option>
+<option value="site-8">08 · A Gnoblar Scrapheap</option>
+<option value="site-9">09 · The Black Coach</option>
+<option value="site-10">10 · Red Crown Encampment</option>
+<option value="site-11">11 · Clan Moulder Breeding Pits</option>
+<option value="site-12">12 · Mad Cap Mushroom Caverns</option>
+<option value="site-13">13 · The Moon Empress’s Roost</option>
+<option value="site-14">14 · A Garden of Morr</option>
+<option value="site-15">15 · A Cult of Sotek Sacrificial Pit</option>
+<option value="site-16">16 · A Dwarfen Engineers’ Workshop</option>
+<option value="site-17">17 · An Akshina Safe House</option>
+<option value="site-18">18 · A Temple of Manann</option>
+<option value="site-19">19 · A Blood Dragon’s Challenge</option>
+<option value="site-20">20 · A Troupe of Wardancers</option>
+<option value="site-21">21 · A Forgotten Cask of Bugman’s XXXXXX</option>
+<option value="site-22">22 · A Slayer’s Last Stand</option>
+<option value="site-23">23 · A Stranded Dwarfen Gyrocopter</option>
+<option value="site-24">24 · The Abandoned Menagerie</option>
+<option value="site-25">25 · The Pigeon Loft</option>
+<option value="site-26">26 · The Halfling’s Kitchen</option>
+<option value="site-27">27 · The Unpaid Toll</option>
+<option value="site-28">28 · A Misplaced Plaque of the Old Ones</option>
+<option value="site-29">29 · The Sleeping Guardians</option>
+<option value="site-30">30 · A Squig Infestation</option>
+<option value="site-31">31 · The Thirteenth Bell</option>
+<option value="site-32">32 · The Prophet of Doom</option>
+<option value="site-33">33 · A Wyvern’s Nest</option>
+<option value="site-34">34 · A Stranded Steam Tank</option>
+<option value="site-35">35 · The Frozen Mammoth</option>
+<option value="site-36">36 · A Doom Diver Proving Ground</option>
+<option value="site-37">37 · The Relic of Saint Someone</option>
+<option value="site-38">38 · A Field of the Restless Dead</option>
+<option value="site-39">39 · A Shrine to the Great Maw</option>
+<option value="site-40">40 · A Deserted Slave Market</option>
+<option value="site-41">41 · A Pilgrims’ Encampment</option>
+<option value="site-42">42 · An Abandoned Plague Cauldron</option>
+<option value="site-43">43 · A Greenskin Fightin’ Pit</option>
+<option value="site-44">44 · A Burnt-out Witch Hunter’s Residence</option>
+<option value="site-45">45 · A Skaven Burrow Collapse</option>
+<option value="site-46">46 · A Refugee Quarter</option>
+<option value="site-47">47 · A Deserted Chaos Warshrine</option>
+<option value="site-48">48 · The Sleeping Giant</option>
+<option value="site-49">49 · The Troll-Fat Renderers</option>
+<option value="site-50">50 · Blackpowder Cellars</option>
+<option value="site-51">51 · A Cracked Waystone</option>
+<option value="site-52">52 · The Gnoblar Curiosity Market</option>
+<option value="site-53">53 · The Gallows Tree</option>
+<option value="site-54">54 · A Runaway Hellcannon</option>
+<option value="site-55">55 · The Anvil That Hammers Itself</option>
+<option value="site-56">56 · The Harpy Roost</option>
+<option value="site-57">57 · Door Without a Wall</option>
+<option value="site-58">58 · The Black Grail Knight</option>
+<option value="site-59">59 · A Bickering of Horrors</option>
+<option value="site-60">60 · The Storyteller and the Daemon</option>
+<option value="site-61">61 · Gork’s Footprint</option>
+<option value="site-62">62 · A Pocket of Stolen Time</option>
+<option value="site-63">63 · Da Great Snotling Derby</option>
+<option value="site-64">64 · The Black Glass of Ulgu</option>
+<option value="site-65">65 · The Insatiable Strongbox</option>
+<option value="site-66">66 · The Cairn of Lost Colours</option>
+<option value="site-67">67 · The Wandering Ogre Sawbones</option>
+<option value="site-68">68 · The Altar of the Unslain Goat</option>
+<option value="site-69">69 · The Ribcage of Something Enormous</option>
+<option value="site-70">70 · A Tempest in Chains</option>
+</select></label>
+<section id="site-1"><header><h2>01 · The False Beacon</h2>
+<a href="160/events/01-beacon.png">Discovery</a>
+<a href="160/png/01-beacon.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-01.png">Gallery</a>
+</header>
+<figure><a href="before/01-painting-ulu_false_beacon.png"><img  src="before/01-painting-ulu_false_beacon.png" alt="r2.6 The False Beacon"></a><a href="../../../art/batch-01/masters/paintings/false_beacon.png"><img  src="../../../art/batch-01/ui/eventpics/all/ulu_false_beacon.png" alt="r2.7 The False Beacon"></a><figcaption>Painting · 380 × 214<br>The False Beacon<br><a href="160/events/01-beacon.png">In game</a></figcaption></figure>
+<figure><a href="before/01-woodcut-ulu_false_beacon.png"><img class="icon" src="before/01-woodcut-ulu_false_beacon.png" alt="r2.6 The False Beacon"></a><a href="../../../art/batch-01/masters/stamps/false_beacon.png"><img class="icon" src="../../../art/batch-01/ui/buildings/icons/ulu_false_beacon.png" alt="r2.7 The False Beacon"></a><figcaption>Woodcut · 74 × 74<br>The False Beacon<br><a href="160/png/01-beacon.png">In game</a></figcaption></figure>
+</section>
+<section id="site-2"><header><h2>02 · The Last Loaf</h2>
+<a href="160/events/02-loaf.png">Discovery</a>
+<a href="160/png/02-loaf.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-02.png">Gallery</a>
+</header>
+<figure><a href="before/02-painting-ulu_last_loaf.png"><img  src="before/02-painting-ulu_last_loaf.png" alt="r2.6 The Last Loaf"></a><a href="../../../art/batch-01/masters/paintings/last_loaf.png"><img  src="../../../art/batch-01/ui/eventpics/all/ulu_last_loaf.png" alt="r2.7 The Last Loaf"></a><figcaption>Painting · 380 × 214<br>The Last Loaf<br><a href="160/events/02-loaf.png">In game</a></figcaption></figure>
+<figure><a href="before/02-woodcut-ulu_last_loaf.png"><img class="icon" src="before/02-woodcut-ulu_last_loaf.png" alt="r2.6 The Last Loaf"></a><a href="../../../art/batch-01/masters/stamps/last_loaf.png"><img class="icon" src="../../../art/batch-01/ui/buildings/icons/ulu_last_loaf.png" alt="r2.7 The Last Loaf"></a><figcaption>Woodcut · 74 × 74<br>The Last Loaf<br><a href="160/png/02-loaf.png">In game</a></figcaption></figure>
+</section>
+<section id="site-3"><header><h2>03 · The Carrion Exchange</h2>
+<a href="160/events/03-exchange.png">Discovery</a>
+<a href="160/png/03-exchange.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-03.png">Gallery</a>
+</header>
+<figure><a href="before/03-painting-ulu_carrion_exchange.png"><img  src="before/03-painting-ulu_carrion_exchange.png" alt="r2.6 The Carrion Exchange"></a><a href="../../../art/batch-01/masters/paintings/carrion_exchange.png"><img  src="../../../art/batch-01/ui/eventpics/all/ulu_carrion_exchange.png" alt="r2.7 The Carrion Exchange"></a><figcaption>Painting · 380 × 214<br>The Carrion Exchange<br><a href="160/events/03-exchange.png">In game</a></figcaption></figure>
+<figure><a href="before/03-woodcut-ulu_carrion_exchange.png"><img class="icon" src="before/03-woodcut-ulu_carrion_exchange.png" alt="r2.6 The Carrion Exchange"></a><a href="../../../art/batch-01/masters/stamps/carrion_exchange.png"><img class="icon" src="../../../art/batch-01/ui/buildings/icons/ulu_carrion_exchange.png" alt="r2.7 The Carrion Exchange"></a><figcaption>Woodcut · 74 × 74<br>The Carrion Exchange<br><a href="160/png/03-exchange.png">In game</a></figcaption></figure>
+</section>
+<section id="site-4"><header><h2>04 · The Crooked Observatory</h2>
+<a href="160/events/04-observatory.png">Discovery</a>
+<a href="160/png/04-observatory.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-04.png">Gallery</a>
+</header>
+<figure><a href="before/04-painting-ulu_crooked_observatory.png"><img  src="before/04-painting-ulu_crooked_observatory.png" alt="r2.6 The Crooked Observatory"></a><a href="../../../art/batch-01/masters/paintings/crooked_observatory.png"><img  src="../../../art/batch-01/ui/eventpics/all/ulu_crooked_observatory.png" alt="r2.7 The Crooked Observatory"></a><figcaption>Painting · 380 × 214<br>The Crooked Observatory<br><a href="160/events/04-observatory.png">In game</a></figcaption></figure>
+<figure><a href="before/04-woodcut-ulu_crooked_observatory.png"><img class="icon" src="before/04-woodcut-ulu_crooked_observatory.png" alt="r2.6 The Crooked Observatory"></a><a href="../../../art/batch-01/masters/stamps/crooked_observatory.png"><img class="icon" src="../../../art/batch-01/ui/buildings/icons/ulu_crooked_observatory.png" alt="r2.7 The Crooked Observatory"></a><figcaption>Woodcut · 74 × 74<br>The Crooked Observatory<br><a href="160/png/04-observatory.png">In game</a></figcaption></figure>
+</section>
+<section id="site-5"><header><h2>05 · The Lantern Road</h2>
+<a href="160/events/05-lanterns.png">Discovery</a>
+<a href="160/png/05-lanterns.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-05.png">Gallery</a>
+</header>
+<figure><a href="before/05-painting-ulu_lantern_road.png"><img  src="before/05-painting-ulu_lantern_road.png" alt="r2.6 The Lantern Road"></a><a href="../../../art/batch-01/masters/paintings/lantern_road.png"><img  src="../../../art/batch-01/ui/eventpics/all/ulu_lantern_road.png" alt="r2.7 The Lantern Road"></a><figcaption>Painting · 380 × 214<br>The Lantern Road<br><a href="160/events/05-lanterns.png">In game</a></figcaption></figure>
+<figure><a href="before/05-woodcut-ulu_lantern_road.png"><img class="icon" src="before/05-woodcut-ulu_lantern_road.png" alt="r2.6 The Lantern Road"></a><a href="../../../art/batch-01/masters/stamps/lantern_road.png"><img class="icon" src="../../../art/batch-01/ui/buildings/icons/ulu_lantern_road.png" alt="r2.7 The Lantern Road"></a><figcaption>Woodcut · 74 × 74<br>The Lantern Road<br><a href="160/png/05-lanterns.png">In game</a></figcaption></figure>
+</section>
+<section id="site-6"><header><h2>06 · The Second Muster</h2>
+<a href="160/events/06-muster.png">Discovery</a>
+<a href="160/png/06-muster.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-06.png">Gallery</a>
+</header>
+<figure><a href="before/06-painting-ulu_second_muster.png"><img  src="before/06-painting-ulu_second_muster.png" alt="r2.6 The Second Muster"></a><a href="../../../art/batch-01/masters/paintings/second_muster.png"><img  src="../../../art/batch-01/ui/eventpics/all/ulu_second_muster.png" alt="r2.7 The Second Muster"></a><figcaption>Painting · 380 × 214<br>The Second Muster<br><a href="160/events/06-muster.png">In game</a></figcaption></figure>
+<figure><a href="before/06-woodcut-ulu_second_muster.png"><img class="icon" src="before/06-woodcut-ulu_second_muster.png" alt="r2.6 The Second Muster"></a><a href="../../../art/batch-01/masters/stamps/second_muster.png"><img class="icon" src="../../../art/batch-01/ui/buildings/icons/ulu_second_muster.png" alt="r2.7 The Second Muster"></a><figcaption>Woodcut · 74 × 74<br>The Second Muster<br><a href="160/png/06-muster.png">In game</a></figcaption></figure>
+</section>
+<section id="site-7"><header><h2>07 · Shrine of Stromfels</h2>
+<a href="160/events/07-stromfels.png">Discovery</a>
+<a href="160/png/07-stromfels.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-07.png">Gallery</a>
+</header>
+<figure><a href="before/07-painting-ulu_shrine_of_stromfels.png"><img  src="before/07-painting-ulu_shrine_of_stromfels.png" alt="r2.6 Shrine of Stromfels"></a><a href="../../../art/batch-01/masters/paintings/shrine_of_stromfels.png"><img  src="../../../art/batch-01/ui/eventpics/all/ulu_shrine_of_stromfels.png" alt="r2.7 Shrine of Stromfels"></a><figcaption>Painting · 380 × 214<br>Shrine of Stromfels<br><a href="160/events/07-stromfels.png">In game</a></figcaption></figure>
+<figure><a href="before/07-woodcut-ulu_shrine_of_stromfels.png"><img class="icon" src="before/07-woodcut-ulu_shrine_of_stromfels.png" alt="r2.6 Shrine of Stromfels"></a><a href="../../../art/batch-01/masters/stamps/shrine_of_stromfels.png"><img class="icon" src="../../../art/batch-01/ui/buildings/icons/ulu_shrine_of_stromfels.png" alt="r2.7 Shrine of Stromfels"></a><figcaption>Woodcut · 74 × 74<br>Shrine of Stromfels<br><a href="160/png/07-stromfels.png">In game</a></figcaption></figure>
+</section>
+<section id="site-8"><header><h2>08 · A Gnoblar Scrapheap</h2>
+<a href="160/events/08-scrap.png">Discovery</a>
+<a href="160/png/08-scrap.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-08.png">Gallery</a>
+</header>
+<figure><a href="before/08-painting-ulu_gnoblar_scrapheap.png"><img  src="before/08-painting-ulu_gnoblar_scrapheap.png" alt="r2.6 A Gnoblar Scrapheap"></a><a href="../../../art/batch-01/masters/paintings/gnoblar_scrapheap.png"><img  src="../../../art/batch-01/ui/eventpics/all/ulu_gnoblar_scrapheap.png" alt="r2.7 A Gnoblar Scrapheap"></a><figcaption>Painting · 380 × 214<br>A Gnoblar Scrapheap<br><a href="160/events/08-scrap.png">In game</a></figcaption></figure>
+<figure><a href="before/08-woodcut-ulu_gnoblar_scrapheap.png"><img class="icon" src="before/08-woodcut-ulu_gnoblar_scrapheap.png" alt="r2.6 A Gnoblar Scrapheap"></a><a href="../../../art/batch-01/masters/stamps/gnoblar_scrapheap.png"><img class="icon" src="../../../art/batch-01/ui/buildings/icons/ulu_gnoblar_scrapheap.png" alt="r2.7 A Gnoblar Scrapheap"></a><figcaption>Woodcut · 74 × 74<br>A Gnoblar Scrapheap<br><a href="160/png/08-scrap.png">In game</a></figcaption></figure>
+</section>
+<section id="site-9"><header><h2>09 · The Black Coach</h2>
+<a href="160/events/09-coach.png">Discovery</a>
+<a href="160/png/09-coach.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-09.png">Gallery</a>
+</header>
+<figure><a href="before/09-painting-ulu_black_coach.png"><img  src="before/09-painting-ulu_black_coach.png" alt="r2.6 The Black Coach"></a><a href="../../../art/batch-01/masters/paintings/black_coach.png"><img  src="../../../art/batch-01/ui/eventpics/all/ulu_black_coach.png" alt="r2.7 The Black Coach"></a><figcaption>Painting · 380 × 214<br>The Black Coach<br><a href="160/events/09-coach.png">In game</a></figcaption></figure>
+<figure><a href="before/09-woodcut-ulu_black_coach.png"><img class="icon" src="before/09-woodcut-ulu_black_coach.png" alt="r2.6 The Black Coach"></a><a href="../../../art/batch-01/masters/stamps/black_coach.png"><img class="icon" src="../../../art/batch-01/ui/buildings/icons/ulu_black_coach.png" alt="r2.7 The Black Coach"></a><figcaption>Woodcut · 74 × 74<br>The Black Coach<br><a href="160/png/09-coach.png">In game</a></figcaption></figure>
+</section>
+<section id="site-10"><header><h2>10 · Red Crown Encampment</h2>
+<a href="160/events/10-crown.png">Discovery</a>
+<a href="160/png/10-crown.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-10.png">Gallery</a>
+</header>
+<figure><a href="before/10-painting-ulu_red_crown_encampment.png"><img  src="before/10-painting-ulu_red_crown_encampment.png" alt="r2.6 Red Crown Encampment"></a><a href="../../../art/batch-01/masters/paintings/red_crown_encampment.png"><img  src="../../../art/batch-01/ui/eventpics/all/ulu_red_crown_encampment.png" alt="r2.7 Red Crown Encampment"></a><figcaption>Painting · 380 × 214<br>Red Crown Encampment<br><a href="160/events/10-crown.png">In game</a></figcaption></figure>
+<figure><a href="before/10-woodcut-ulu_red_crown_encampment.png"><img class="icon" src="before/10-woodcut-ulu_red_crown_encampment.png" alt="r2.6 Red Crown Encampment"></a><a href="../../../art/batch-01/masters/stamps/red_crown_encampment.png"><img class="icon" src="../../../art/batch-01/ui/buildings/icons/ulu_red_crown_encampment.png" alt="r2.7 Red Crown Encampment"></a><figcaption>Woodcut · 74 × 74<br>Red Crown Encampment<br><a href="160/png/10-crown.png">In game</a></figcaption></figure>
+</section>
+<section id="site-11"><header><h2>11 · Clan Moulder Breeding Pits</h2>
+<a href="160/events/11-pits.png">Discovery</a>
+<a href="160/png/11-pits.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-11.png">Gallery</a>
+</header>
+<figure><a href="before/11-painting-ulu_moulder_pits.png"><img  src="before/11-painting-ulu_moulder_pits.png" alt="r2.6 Clan Moulder Breeding Pits"></a><a href="../../../art/batch-02/masters/paintings/moulder_pits.png"><img  src="../../../art/batch-02/ui/eventpics/all/ulu_moulder_pits.png" alt="r2.7 Clan Moulder Breeding Pits"></a><figcaption>Painting · 380 × 214<br>Clan Moulder Breeding Pits<br><a href="160/events/11-pits.png">In game</a></figcaption></figure>
+<figure><a href="before/11-woodcut-ulu_moulder_pits.png"><img class="icon" src="before/11-woodcut-ulu_moulder_pits.png" alt="r2.6 Clan Moulder Breeding Pits"></a><a href="../../../art/batch-02/masters/stamps/moulder_pits.png"><img class="icon" src="../../../art/batch-02/ui/buildings/icons/ulu_moulder_pits.png" alt="r2.7 Clan Moulder Breeding Pits"></a><figcaption>Woodcut · 74 × 74<br>Clan Moulder Breeding Pits<br><a href="160/png/11-pits.png">In game</a></figcaption></figure>
+</section>
+<section id="site-12"><header><h2>12 · Mad Cap Mushroom Caverns</h2>
+<a href="160/events/12-caps.png">Discovery</a>
+<a href="160/png/12-caps.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-12.png">Gallery</a>
+</header>
+<figure><a href="before/12-painting-ulu_mushroom_caverns.png"><img  src="before/12-painting-ulu_mushroom_caverns.png" alt="r2.6 Mad Cap Mushroom Caverns"></a><a href="../../../art/batch-02/masters/paintings/mushroom_caverns.png"><img  src="../../../art/batch-02/ui/eventpics/all/ulu_mushroom_caverns.png" alt="r2.7 Mad Cap Mushroom Caverns"></a><figcaption>Painting · 380 × 214<br>Mad Cap Mushroom Caverns<br><a href="160/events/12-caps.png">In game</a></figcaption></figure>
+<figure><a href="before/12-woodcut-ulu_mushroom_caverns.png"><img class="icon" src="before/12-woodcut-ulu_mushroom_caverns.png" alt="r2.6 Mad Cap Mushroom Caverns"></a><a href="../../../art/batch-02/masters/stamps/mushroom_caverns.png"><img class="icon" src="../../../art/batch-02/ui/buildings/icons/ulu_mushroom_caverns.png" alt="r2.7 Mad Cap Mushroom Caverns"></a><figcaption>Woodcut · 74 × 74<br>Mad Cap Mushroom Caverns<br><a href="160/png/12-caps.png">In game</a></figcaption></figure>
+</section>
+<section id="site-13"><header><h2>13 · The Moon Empress’s Roost</h2>
+<a href="160/events/13-roost.png">Discovery</a>
+<a href="160/png/13-roost.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-13.png">Gallery</a>
+</header>
+<figure><a href="before/13-painting-ulu_moon_roost.png"><img  src="before/13-painting-ulu_moon_roost.png" alt="r2.6 The Moon Empress’s Roost"></a><a href="../../../art/batch-02/masters/paintings/moon_roost.png"><img  src="../../../art/batch-02/ui/eventpics/all/ulu_moon_roost.png" alt="r2.7 The Moon Empress’s Roost"></a><figcaption>Painting · 380 × 214<br>The Moon Empress’s Roost<br><a href="160/events/13-roost.png">In game</a></figcaption></figure>
+<figure><a href="before/13-woodcut-ulu_moon_roost.png"><img class="icon" src="before/13-woodcut-ulu_moon_roost.png" alt="r2.6 The Moon Empress’s Roost"></a><a href="../../../art/batch-02/masters/stamps/moon_roost.png"><img class="icon" src="../../../art/batch-02/ui/buildings/icons/ulu_moon_roost.png" alt="r2.7 The Moon Empress’s Roost"></a><figcaption>Woodcut · 74 × 74<br>The Moon Empress’s Roost<br><a href="160/png/13-roost.png">In game</a></figcaption></figure>
+</section>
+<section id="site-14"><header><h2>14 · A Garden of Morr</h2>
+<a href="160/events/14-garden.png">Discovery</a>
+<a href="160/png/14-garden.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-14.png">Gallery</a>
+</header>
+<figure><a href="before/14-painting-ulu_morr_garden.png"><img  src="before/14-painting-ulu_morr_garden.png" alt="r2.6 A Garden of Morr"></a><a href="../../../art/batch-02/masters/paintings/morr_garden.png"><img  src="../../../art/batch-02/ui/eventpics/all/ulu_morr_garden.png" alt="r2.7 A Garden of Morr"></a><figcaption>Painting · 380 × 214<br>A Garden of Morr<br><a href="160/events/14-garden.png">In game</a></figcaption></figure>
+<figure><a href="before/14-woodcut-ulu_morr_garden.png"><img class="icon" src="before/14-woodcut-ulu_morr_garden.png" alt="r2.6 A Garden of Morr"></a><a href="../../../art/batch-02/masters/stamps/morr_garden.png"><img class="icon" src="../../../art/batch-02/ui/buildings/icons/ulu_morr_garden.png" alt="r2.7 A Garden of Morr"></a><figcaption>Woodcut · 74 × 74<br>A Garden of Morr<br><a href="160/png/14-garden.png">In game</a></figcaption></figure>
+</section>
+<section id="site-15"><header><h2>15 · A Cult of Sotek Sacrificial Pit</h2>
+<a href="160/events/15-sotek.png">Discovery</a>
+<a href="160/png/15-sotek.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-15.png">Gallery</a>
+</header>
+<figure><a href="before/15-painting-ulu_sotek_pit.png"><img  src="before/15-painting-ulu_sotek_pit.png" alt="r2.6 A Cult of Sotek Sacrificial Pit"></a><a href="../../../art/batch-02/masters/paintings/sotek_pit.png"><img  src="../../../art/batch-02/ui/eventpics/all/ulu_sotek_pit.png" alt="r2.7 A Cult of Sotek Sacrificial Pit"></a><figcaption>Painting · 380 × 214<br>A Cult of Sotek Sacrificial Pit<br><a href="160/events/15-sotek.png">In game</a></figcaption></figure>
+<figure><a href="before/15-woodcut-ulu_sotek_pit.png"><img class="icon" src="before/15-woodcut-ulu_sotek_pit.png" alt="r2.6 A Cult of Sotek Sacrificial Pit"></a><a href="../../../art/batch-02/masters/stamps/sotek_pit.png"><img class="icon" src="../../../art/batch-02/ui/buildings/icons/ulu_sotek_pit.png" alt="r2.7 A Cult of Sotek Sacrificial Pit"></a><figcaption>Woodcut · 74 × 74<br>A Cult of Sotek Sacrificial Pit<br><a href="160/png/15-sotek.png">In game</a></figcaption></figure>
+</section>
+<section id="site-16"><header><h2>16 · A Dwarfen Engineers’ Workshop</h2>
+<a href="160/events/16-workshop.png">Discovery</a>
+<a href="160/png/16-workshop.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-16.png">Gallery</a>
+</header>
+<figure><a href="before/16-painting-ulu_engineers_workshop.png"><img  src="before/16-painting-ulu_engineers_workshop.png" alt="r2.6 A Dwarfen Engineers’ Workshop"></a><a href="../../../art/batch-02/masters/paintings/engineers_workshop.png"><img  src="../../../art/batch-02/ui/eventpics/all/ulu_engineers_workshop.png" alt="r2.7 A Dwarfen Engineers’ Workshop"></a><figcaption>Painting · 380 × 214<br>A Dwarfen Engineers’ Workshop<br><a href="160/events/16-workshop.png">In game</a></figcaption></figure>
+<figure><a href="before/16-woodcut-ulu_engineers_workshop.png"><img class="icon" src="before/16-woodcut-ulu_engineers_workshop.png" alt="r2.6 A Dwarfen Engineers’ Workshop"></a><a href="../../../art/batch-02/masters/stamps/engineers_workshop.png"><img class="icon" src="../../../art/batch-02/ui/buildings/icons/ulu_engineers_workshop.png" alt="r2.7 A Dwarfen Engineers’ Workshop"></a><figcaption>Woodcut · 74 × 74<br>A Dwarfen Engineers’ Workshop<br><a href="160/png/16-workshop.png">In game</a></figcaption></figure>
+</section>
+<section id="site-17"><header><h2>17 · An Akshina Safe House</h2>
+<a href="160/events/17-akshina.png">Discovery</a>
+<a href="160/png/17-akshina.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-17.png">Gallery</a>
+</header>
+<figure><a href="before/17-painting-ulu_akshina_house.png"><img  src="before/17-painting-ulu_akshina_house.png" alt="r2.6 An Akshina Safe House"></a><a href="../../../art/batch-02/masters/paintings/akshina_house.png"><img  src="../../../art/batch-02/ui/eventpics/all/ulu_akshina_house.png" alt="r2.7 An Akshina Safe House"></a><figcaption>Painting · 380 × 214<br>An Akshina Safe House<br><a href="160/events/17-akshina.png">In game</a></figcaption></figure>
+<figure><a href="before/17-woodcut-ulu_akshina_house.png"><img class="icon" src="before/17-woodcut-ulu_akshina_house.png" alt="r2.6 An Akshina Safe House"></a><a href="../../../art/batch-02/masters/stamps/akshina_house.png"><img class="icon" src="../../../art/batch-02/ui/buildings/icons/ulu_akshina_house.png" alt="r2.7 An Akshina Safe House"></a><figcaption>Woodcut · 74 × 74<br>An Akshina Safe House<br><a href="160/png/17-akshina.png">In game</a></figcaption></figure>
+</section>
+<section id="site-18"><header><h2>18 · A Temple of Manann</h2>
+<a href="160/events/18-manann.png">Discovery</a>
+<a href="160/png/18-manann.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-18.png">Gallery</a>
+</header>
+<figure><a href="before/18-painting-ulu_manann_temple.png"><img  src="before/18-painting-ulu_manann_temple.png" alt="r2.6 A Temple of Manann"></a><a href="../../../art/batch-02/masters/paintings/manann_temple.png"><img  src="../../../art/batch-02/ui/eventpics/all/ulu_manann_temple.png" alt="r2.7 A Temple of Manann"></a><figcaption>Painting · 380 × 214<br>A Temple of Manann<br><a href="160/events/18-manann.png">In game</a></figcaption></figure>
+<figure><a href="before/18-woodcut-ulu_manann_temple.png"><img class="icon" src="before/18-woodcut-ulu_manann_temple.png" alt="r2.6 A Temple of Manann"></a><a href="../../../art/batch-02/masters/stamps/manann_temple.png"><img class="icon" src="../../../art/batch-02/ui/buildings/icons/ulu_manann_temple.png" alt="r2.7 A Temple of Manann"></a><figcaption>Woodcut · 74 × 74<br>A Temple of Manann<br><a href="160/png/18-manann.png">In game</a></figcaption></figure>
+</section>
+<section id="site-19"><header><h2>19 · A Blood Dragon’s Challenge</h2>
+<a href="160/events/19-dragon.png">Discovery</a>
+<a href="160/png/19-dragon.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-19.png">Gallery</a>
+</header>
+<figure><a href="before/19-painting-ulu_dragon_challenge.png"><img  src="before/19-painting-ulu_dragon_challenge.png" alt="r2.6 A Blood Dragon’s Challenge"></a><a href="../../../art/batch-02/masters/paintings/dragon_challenge.png"><img  src="../../../art/batch-02/ui/eventpics/all/ulu_dragon_challenge.png" alt="r2.7 A Blood Dragon’s Challenge"></a><figcaption>Painting · 380 × 214<br>A Blood Dragon’s Challenge<br><a href="160/events/19-dragon.png">In game</a></figcaption></figure>
+<figure><a href="before/19-woodcut-ulu_dragon_challenge.png"><img class="icon" src="before/19-woodcut-ulu_dragon_challenge.png" alt="r2.6 A Blood Dragon’s Challenge"></a><a href="../../../art/batch-02/masters/stamps/dragon_challenge.png"><img class="icon" src="../../../art/batch-02/ui/buildings/icons/ulu_dragon_challenge.png" alt="r2.7 A Blood Dragon’s Challenge"></a><figcaption>Woodcut · 74 × 74<br>A Blood Dragon’s Challenge<br><a href="160/png/19-dragon.png">In game</a></figcaption></figure>
+</section>
+<section id="site-20"><header><h2>20 · A Troupe of Wardancers</h2>
+<a href="160/events/20-dancers.png">Discovery</a>
+<a href="160/png/20-dancers.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-20.png">Gallery</a>
+</header>
+<figure><a href="before/20-painting-ulu_wardancers.png"><img  src="before/20-painting-ulu_wardancers.png" alt="r2.6 A Troupe of Wardancers"></a><a href="../../../art/batch-02/masters/paintings/wardancers.png"><img  src="../../../art/batch-02/ui/eventpics/all/ulu_wardancers.png" alt="r2.7 A Troupe of Wardancers"></a><figcaption>Painting · 380 × 214<br>A Troupe of Wardancers<br><a href="160/events/20-dancers.png">In game</a></figcaption></figure>
+<figure><a href="before/20-woodcut-ulu_wardancers.png"><img class="icon" src="before/20-woodcut-ulu_wardancers.png" alt="r2.6 A Troupe of Wardancers"></a><a href="../../../art/batch-02/masters/stamps/wardancers.png"><img class="icon" src="../../../art/batch-02/ui/buildings/icons/ulu_wardancers.png" alt="r2.7 A Troupe of Wardancers"></a><figcaption>Woodcut · 74 × 74<br>A Troupe of Wardancers<br><a href="160/png/20-dancers.png">In game</a></figcaption></figure>
+</section>
+<section id="site-21"><header><h2>21 · A Forgotten Cask of Bugman’s XXXXXX</h2>
+<a href="160/events/21-cask.png">Discovery</a>
+<a href="160/png/21-cask.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-21.png">Gallery</a>
+</header>
+<figure><a href="before/21-painting-ulu_bugmans_cask.png"><img  src="before/21-painting-ulu_bugmans_cask.png" alt="r2.6 A Forgotten Cask of Bugman’s XXXXXX"></a><a href="../../../art/batch-03/masters/paintings/bugmans_cask.png"><img  src="../../../art/batch-03/ui/eventpics/all/ulu_bugmans_cask.png" alt="r2.7 A Forgotten Cask of Bugman’s XXXXXX"></a><figcaption>Painting · 380 × 214<br>A Forgotten Cask of Bugman’s XXXXXX<br><a href="160/events/21-cask.png">In game</a></figcaption></figure>
+<figure><a href="before/21-woodcut-ulu_bugmans_cask.png"><img class="icon" src="before/21-woodcut-ulu_bugmans_cask.png" alt="r2.6 A Forgotten Cask of Bugman’s XXXXXX"></a><a href="../../../art/batch-03/masters/stamps/bugmans_cask.png"><img class="icon" src="../../../art/batch-03/ui/buildings/icons/ulu_bugmans_cask.png" alt="r2.7 A Forgotten Cask of Bugman’s XXXXXX"></a><figcaption>Woodcut · 74 × 74<br>A Forgotten Cask of Bugman’s XXXXXX<br><a href="160/png/21-cask.png">In game</a></figcaption></figure>
+</section>
+<section id="site-22"><header><h2>22 · A Slayer’s Last Stand</h2>
+<a href="160/events/22-cairn.png">Discovery</a>
+<a href="160/png/22-cairn.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-22.png">Gallery</a>
+</header>
+<figure><a href="before/22-painting-ulu_slayer_cairn.png"><img  src="before/22-painting-ulu_slayer_cairn.png" alt="r2.6 A Slayer’s Last Stand"></a><a href="../../../art/batch-03/masters/paintings/slayer_cairn.png"><img  src="../../../art/batch-03/ui/eventpics/all/ulu_slayer_cairn.png" alt="r2.7 A Slayer’s Last Stand"></a><figcaption>Painting · 380 × 214<br>A Slayer’s Last Stand<br><a href="160/events/22-cairn.png">In game</a></figcaption></figure>
+<figure><a href="before/22-woodcut-ulu_slayer_cairn.png"><img class="icon" src="before/22-woodcut-ulu_slayer_cairn.png" alt="r2.6 A Slayer’s Last Stand"></a><a href="../../../art/batch-03/masters/stamps/slayer_cairn.png"><img class="icon" src="../../../art/batch-03/ui/buildings/icons/ulu_slayer_cairn.png" alt="r2.7 A Slayer’s Last Stand"></a><figcaption>Woodcut · 74 × 74<br>A Slayer’s Last Stand<br><a href="160/png/22-cairn.png">In game</a></figcaption></figure>
+</section>
+<section id="site-23"><header><h2>23 · A Stranded Dwarfen Gyrocopter</h2>
+<a href="160/events/23-gyro.png">Discovery</a>
+<a href="160/png/23-gyro.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-23.png">Gallery</a>
+</header>
+<figure><a href="before/23-painting-ulu_stranded_gyro.png"><img  src="before/23-painting-ulu_stranded_gyro.png" alt="r2.6 A Stranded Dwarfen Gyrocopter"></a><a href="../../../art/batch-03/masters/paintings/stranded_gyro.png"><img  src="../../../art/batch-03/ui/eventpics/all/ulu_stranded_gyro.png" alt="r2.7 A Stranded Dwarfen Gyrocopter"></a><figcaption>Painting · 380 × 214<br>A Stranded Dwarfen Gyrocopter<br><a href="160/events/23-gyro.png">In game</a></figcaption></figure>
+<figure><a href="before/23-woodcut-ulu_stranded_gyro.png"><img class="icon" src="before/23-woodcut-ulu_stranded_gyro.png" alt="r2.6 A Stranded Dwarfen Gyrocopter"></a><a href="../../../art/batch-03/masters/stamps/stranded_gyro.png"><img class="icon" src="../../../art/batch-03/ui/buildings/icons/ulu_stranded_gyro.png" alt="r2.7 A Stranded Dwarfen Gyrocopter"></a><figcaption>Woodcut · 74 × 74<br>A Stranded Dwarfen Gyrocopter<br><a href="160/png/23-gyro.png">In game</a></figcaption></figure>
+</section>
+<section id="site-24"><header><h2>24 · The Abandoned Menagerie</h2>
+<a href="160/events/24-zoo.png">Discovery</a>
+<a href="160/png/24-zoo.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-24.png">Gallery</a>
+</header>
+<figure><a href="before/24-painting-ulu_menagerie.png"><img  src="before/24-painting-ulu_menagerie.png" alt="r2.6 The Abandoned Menagerie"></a><a href="../../../art/batch-03/masters/paintings/menagerie.png"><img  src="../../../art/batch-03/ui/eventpics/all/ulu_menagerie.png" alt="r2.7 The Abandoned Menagerie"></a><figcaption>Painting · 380 × 214<br>The Abandoned Menagerie<br><a href="160/events/24-zoo.png">In game</a></figcaption></figure>
+<figure><a href="before/24-woodcut-ulu_menagerie.png"><img class="icon" src="before/24-woodcut-ulu_menagerie.png" alt="r2.6 The Abandoned Menagerie"></a><a href="../../../art/batch-03/masters/stamps/menagerie.png"><img class="icon" src="../../../art/batch-03/ui/buildings/icons/ulu_menagerie.png" alt="r2.7 The Abandoned Menagerie"></a><figcaption>Woodcut · 74 × 74<br>The Abandoned Menagerie<br><a href="160/png/24-zoo.png">In game</a></figcaption></figure>
+</section>
+<section id="site-25"><header><h2>25 · The Pigeon Loft</h2>
+<a href="160/events/25-loft.png">Discovery</a>
+<a href="160/png/25-loft.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-25.png">Gallery</a>
+</header>
+<figure><a href="before/25-painting-ulu_pigeon_loft.png"><img  src="before/25-painting-ulu_pigeon_loft.png" alt="r2.6 The Pigeon Loft"></a><a href="../../../art/batch-03/masters/paintings/pigeon_loft.png"><img  src="../../../art/batch-03/ui/eventpics/all/ulu_pigeon_loft.png" alt="r2.7 The Pigeon Loft"></a><figcaption>Painting · 380 × 214<br>The Pigeon Loft<br><a href="160/events/25-loft.png">In game</a></figcaption></figure>
+<figure><a href="before/25-woodcut-ulu_pigeon_loft.png"><img class="icon" src="before/25-woodcut-ulu_pigeon_loft.png" alt="r2.6 The Pigeon Loft"></a><a href="../../../art/batch-03/masters/stamps/pigeon_loft.png"><img class="icon" src="../../../art/batch-03/ui/buildings/icons/ulu_pigeon_loft.png" alt="r2.7 The Pigeon Loft"></a><figcaption>Woodcut · 74 × 74<br>The Pigeon Loft<br><a href="160/png/25-loft.png">In game</a></figcaption></figure>
+</section>
+<section id="site-26"><header><h2>26 · The Halfling’s Kitchen</h2>
+<a href="160/events/26-kitchen.png">Discovery</a>
+<a href="160/png/26-kitchen.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-26.png">Gallery</a>
+</header>
+<figure><a href="before/26-painting-ulu_halfling_kitchen.png"><img  src="before/26-painting-ulu_halfling_kitchen.png" alt="r2.6 The Halfling’s Kitchen"></a><a href="../../../art/batch-03/masters/paintings/halfling_kitchen.png"><img  src="../../../art/batch-03/ui/eventpics/all/ulu_halfling_kitchen.png" alt="r2.7 The Halfling’s Kitchen"></a><figcaption>Painting · 380 × 214<br>The Halfling’s Kitchen<br><a href="160/events/26-kitchen.png">In game</a></figcaption></figure>
+<figure><a href="before/26-woodcut-ulu_halfling_kitchen.png"><img class="icon" src="before/26-woodcut-ulu_halfling_kitchen.png" alt="r2.6 The Halfling’s Kitchen"></a><a href="../../../art/batch-03/masters/stamps/halfling_kitchen.png"><img class="icon" src="../../../art/batch-03/ui/buildings/icons/ulu_halfling_kitchen.png" alt="r2.7 The Halfling’s Kitchen"></a><figcaption>Woodcut · 74 × 74<br>The Halfling’s Kitchen<br><a href="160/png/26-kitchen.png">In game</a></figcaption></figure>
+</section>
+<section id="site-27"><header><h2>27 · The Unpaid Toll</h2>
+<a href="160/events/27-arrears.png">Discovery</a>
+<a href="160/png/27-arrears.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-27.png">Gallery</a>
+</header>
+<figure><a href="before/27-painting-ulu_dwarf_toll.png"><img  src="before/27-painting-ulu_dwarf_toll.png" alt="r2.6 The Unpaid Toll"></a><a href="../../../art/batch-03/masters/paintings/dwarf_toll.png"><img  src="../../../art/batch-03/ui/eventpics/all/ulu_dwarf_toll.png" alt="r2.7 The Unpaid Toll"></a><figcaption>Painting · 380 × 214<br>The Unpaid Toll<br><a href="160/events/27-arrears.png">In game</a></figcaption></figure>
+<figure><a href="before/27-woodcut-ulu_dwarf_toll.png"><img class="icon" src="before/27-woodcut-ulu_dwarf_toll.png" alt="r2.6 The Unpaid Toll"></a><a href="../../../art/batch-03/masters/stamps/dwarf_toll.png"><img class="icon" src="../../../art/batch-03/ui/buildings/icons/ulu_dwarf_toll.png" alt="r2.7 The Unpaid Toll"></a><figcaption>Woodcut · 74 × 74<br>The Unpaid Toll<br><a href="160/png/27-arrears.png">In game</a></figcaption></figure>
+</section>
+<section id="site-28"><header><h2>28 · A Misplaced Plaque of the Old Ones</h2>
+<a href="160/events/28-plaque.png">Discovery</a>
+<a href="160/png/28-plaque.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-28.png">Gallery</a>
+</header>
+<figure><a href="before/28-painting-ulu_misplaced_plaque.png"><img  src="before/28-painting-ulu_misplaced_plaque.png" alt="r2.6 A Misplaced Plaque of the Old Ones"></a><a href="../../../art/batch-03/masters/paintings/misplaced_plaque.png"><img  src="../../../art/batch-03/ui/eventpics/all/ulu_misplaced_plaque.png" alt="r2.7 A Misplaced Plaque of the Old Ones"></a><figcaption>Painting · 380 × 214<br>A Misplaced Plaque of the Old Ones<br><a href="160/events/28-plaque.png">In game</a></figcaption></figure>
+<figure><a href="before/28-woodcut-ulu_misplaced_plaque.png"><img class="icon" src="before/28-woodcut-ulu_misplaced_plaque.png" alt="r2.6 A Misplaced Plaque of the Old Ones"></a><a href="../../../art/batch-03/masters/stamps/misplaced_plaque.png"><img class="icon" src="../../../art/batch-03/ui/buildings/icons/ulu_misplaced_plaque.png" alt="r2.7 A Misplaced Plaque of the Old Ones"></a><figcaption>Woodcut · 74 × 74<br>A Misplaced Plaque of the Old Ones<br><a href="160/png/28-plaque.png">In game</a></figcaption></figure>
+</section>
+<section id="site-29"><header><h2>29 · The Sleeping Guardians</h2>
+<a href="160/events/29-guardians.png">Discovery</a>
+<a href="160/png/29-guardians.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-29.png">Gallery</a>
+</header>
+<figure><a href="before/29-painting-ulu_sleeping_guardians.png"><img  src="before/29-painting-ulu_sleeping_guardians.png" alt="r2.6 The Sleeping Guardians"></a><a href="../../../art/batch-03/masters/paintings/sleeping_guardians.png"><img  src="../../../art/batch-03/ui/eventpics/all/ulu_sleeping_guardians.png" alt="r2.7 The Sleeping Guardians"></a><figcaption>Painting · 380 × 214<br>The Sleeping Guardians<br><a href="160/events/29-guardians.png">In game</a></figcaption></figure>
+<figure><a href="before/29-woodcut-ulu_sleeping_guardians.png"><img class="icon" src="before/29-woodcut-ulu_sleeping_guardians.png" alt="r2.6 The Sleeping Guardians"></a><a href="../../../art/batch-03/masters/stamps/sleeping_guardians.png"><img class="icon" src="../../../art/batch-03/ui/buildings/icons/ulu_sleeping_guardians.png" alt="r2.7 The Sleeping Guardians"></a><figcaption>Woodcut · 74 × 74<br>The Sleeping Guardians<br><a href="160/png/29-guardians.png">In game</a></figcaption></figure>
+</section>
+<section id="site-30"><header><h2>30 · A Squig Infestation</h2>
+<a href="160/events/30-brood.png">Discovery</a>
+<a href="160/png/30-brood.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-30.png">Gallery</a>
+</header>
+<figure><a href="before/30-painting-ulu_squig_infestation.png"><img  src="before/30-painting-ulu_squig_infestation.png" alt="r2.6 A Squig Infestation"></a><a href="../../../art/batch-03/masters/paintings/squig_infestation.png"><img  src="../../../art/batch-03/ui/eventpics/all/ulu_squig_infestation.png" alt="r2.7 A Squig Infestation"></a><figcaption>Painting · 380 × 214<br>A Squig Infestation<br><a href="160/events/30-brood.png">In game</a></figcaption></figure>
+<figure><a href="before/30-woodcut-ulu_squig_infestation.png"><img class="icon" src="before/30-woodcut-ulu_squig_infestation.png" alt="r2.6 A Squig Infestation"></a><a href="../../../art/batch-03/masters/stamps/squig_infestation.png"><img class="icon" src="../../../art/batch-03/ui/buildings/icons/ulu_squig_infestation.png" alt="r2.7 A Squig Infestation"></a><figcaption>Woodcut · 74 × 74<br>A Squig Infestation<br><a href="160/png/30-brood.png">In game</a></figcaption></figure>
+</section>
+<section id="site-31"><header><h2>31 · The Thirteenth Bell</h2>
+<a href="160/events/31-bell.png">Discovery</a>
+<a href="160/png/31-bell.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-31.png">Gallery</a>
+</header>
+<figure><a href="before/31-painting-ulu_thirteenth_bell.png"><img  src="before/31-painting-ulu_thirteenth_bell.png" alt="r2.6 The Thirteenth Bell"></a><a href="../../../art/batch-04/masters/paintings/thirteenth_bell.png"><img  src="../../../art/batch-04/ui/eventpics/all/ulu_thirteenth_bell.png" alt="r2.7 The Thirteenth Bell"></a><figcaption>Painting · 380 × 214<br>The Thirteenth Bell<br><a href="160/events/31-bell.png">In game</a></figcaption></figure>
+<figure><a href="before/31-woodcut-ulu_thirteenth_bell.png"><img class="icon" src="before/31-woodcut-ulu_thirteenth_bell.png" alt="r2.6 The Thirteenth Bell"></a><a href="../../../art/batch-04/masters/stamps/thirteenth_bell.png"><img class="icon" src="../../../art/batch-04/ui/buildings/icons/ulu_thirteenth_bell.png" alt="r2.7 The Thirteenth Bell"></a><figcaption>Woodcut · 74 × 74<br>The Thirteenth Bell<br><a href="160/png/31-bell.png">In game</a></figcaption></figure>
+</section>
+<section id="site-32"><header><h2>32 · The Prophet of Doom</h2>
+<a href="160/events/32-prophet.png">Discovery</a>
+<a href="160/png/32-prophet.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-32.png">Gallery</a>
+</header>
+<figure><a href="before/32-painting-ulu_prophet_of_doom.png"><img  src="before/32-painting-ulu_prophet_of_doom.png" alt="r2.6 The Prophet of Doom"></a><a href="../../../art/batch-04/masters/paintings/prophet_of_doom.png"><img  src="../../../art/batch-04/ui/eventpics/all/ulu_prophet_of_doom.png" alt="r2.7 The Prophet of Doom"></a><figcaption>Painting · 380 × 214<br>The Prophet of Doom<br><a href="160/events/32-prophet.png">In game</a></figcaption></figure>
+<figure><a href="before/32-woodcut-ulu_prophet_of_doom.png"><img class="icon" src="before/32-woodcut-ulu_prophet_of_doom.png" alt="r2.6 The Prophet of Doom"></a><a href="../../../art/batch-04/masters/stamps/prophet_of_doom.png"><img class="icon" src="../../../art/batch-04/ui/buildings/icons/ulu_prophet_of_doom.png" alt="r2.7 The Prophet of Doom"></a><figcaption>Woodcut · 74 × 74<br>The Prophet of Doom<br><a href="160/png/32-prophet.png">In game</a></figcaption></figure>
+</section>
+<section id="site-33"><header><h2>33 · A Wyvern’s Nest</h2>
+<a href="160/events/33-nest.png">Discovery</a>
+<a href="160/png/33-nest.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-33.png">Gallery</a>
+</header>
+<figure><a href="before/33-painting-ulu_wyvern_nest.png"><img  src="before/33-painting-ulu_wyvern_nest.png" alt="r2.6 A Wyvern’s Nest"></a><a href="../../../art/batch-04/masters/paintings/wyvern_nest.png"><img  src="../../../art/batch-04/ui/eventpics/all/ulu_wyvern_nest.png" alt="r2.7 A Wyvern’s Nest"></a><figcaption>Painting · 380 × 214<br>A Wyvern’s Nest<br><a href="160/events/33-nest.png">In game</a></figcaption></figure>
+<figure><a href="before/33-woodcut-ulu_wyvern_nest.png"><img class="icon" src="before/33-woodcut-ulu_wyvern_nest.png" alt="r2.6 A Wyvern’s Nest"></a><a href="../../../art/batch-04/masters/stamps/wyvern_nest.png"><img class="icon" src="../../../art/batch-04/ui/buildings/icons/ulu_wyvern_nest.png" alt="r2.7 A Wyvern’s Nest"></a><figcaption>Woodcut · 74 × 74<br>A Wyvern’s Nest<br><a href="160/png/33-nest.png">In game</a></figcaption></figure>
+<figure><a href="before/33-card-ulu_grn_mon_crag_eater.png"><img  src="before/33-card-ulu_grn_mon_crag_eater.png" alt="r2.6 The Crag-Eater"></a><a href="../../../art/batch-07/masters/cards/crag.png"><img  src="../../../art/batch-07/ui/units/icons/ulu_grn_mon_crag_eater.png" alt="r2.7 The Crag-Eater"></a><figcaption>Card · 60 × 130<br>The Crag-Eater<br><a href="battles/ulu-ror-33.png">In game</a></figcaption></figure>
+</section>
+<section id="site-34"><header><h2>34 · A Stranded Steam Tank</h2>
+<a href="160/events/34-tank.png">Discovery</a>
+<a href="160/png/34-tank.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-34.png">Gallery</a>
+</header>
+<figure><a href="before/34-painting-ulu_stranded_tank.png"><img  src="before/34-painting-ulu_stranded_tank.png" alt="r2.6 A Stranded Steam Tank"></a><a href="../../../art/batch-04/masters/paintings/stranded_tank.png"><img  src="../../../art/batch-04/ui/eventpics/all/ulu_stranded_tank.png" alt="r2.7 A Stranded Steam Tank"></a><figcaption>Painting · 380 × 214<br>A Stranded Steam Tank<br><a href="160/events/34-tank.png">In game</a></figcaption></figure>
+<figure><a href="before/34-woodcut-ulu_stranded_tank.png"><img class="icon" src="before/34-woodcut-ulu_stranded_tank.png" alt="r2.6 A Stranded Steam Tank"></a><a href="../../../art/batch-04/masters/stamps/stranded_tank.png"><img class="icon" src="../../../art/batch-04/ui/buildings/icons/ulu_stranded_tank.png" alt="r2.7 A Stranded Steam Tank"></a><figcaption>Woodcut · 74 × 74<br>A Stranded Steam Tank<br><a href="160/png/34-tank.png">In game</a></figcaption></figure>
+<figure><a href="before/34-card-ulu_emp_veh_last_tram.png"><img  src="before/34-card-ulu_emp_veh_last_tram.png" alt="r2.6 The Last Tram to Nuln"></a><a href="../../../art/batch-07/masters/cards/tram.png"><img  src="../../../art/batch-07/ui/units/icons/ulu_emp_veh_last_tram.png" alt="r2.7 The Last Tram to Nuln"></a><figcaption>Card · 60 × 130<br>The Last Tram to Nuln<br><a href="battles/ulu-ror-34.png">In game</a></figcaption></figure>
+</section>
+<section id="site-35"><header><h2>35 · The Frozen Mammoth</h2>
+<a href="160/events/35-ice.png">Discovery</a>
+<a href="160/png/35-ice.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-35.png">Gallery</a>
+</header>
+<figure><a href="before/35-painting-ulu_frozen_mammoth.png"><img  src="before/35-painting-ulu_frozen_mammoth.png" alt="r2.6 The Frozen Mammoth"></a><a href="../../../art/batch-04/masters/paintings/frozen_mammoth.png"><img  src="../../../art/batch-04/ui/eventpics/all/ulu_frozen_mammoth.png" alt="r2.7 The Frozen Mammoth"></a><figcaption>Painting · 380 × 214<br>The Frozen Mammoth<br><a href="160/events/35-ice.png">In game</a></figcaption></figure>
+<figure><a href="before/35-woodcut-ulu_frozen_mammoth.png"><img class="icon" src="before/35-woodcut-ulu_frozen_mammoth.png" alt="r2.6 The Frozen Mammoth"></a><a href="../../../art/batch-04/masters/stamps/frozen_mammoth.png"><img class="icon" src="../../../art/batch-04/ui/buildings/icons/ulu_frozen_mammoth.png" alt="r2.7 The Frozen Mammoth"></a><figcaption>Woodcut · 74 × 74<br>The Frozen Mammoth<br><a href="160/png/35-ice.png">In game</a></figcaption></figure>
+</section>
+<section id="site-36"><header><h2>36 · A Doom Diver Proving Ground</h2>
+<a href="160/events/36-range.png">Discovery</a>
+<a href="160/png/36-range.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-36.png">Gallery</a>
+</header>
+<figure><a href="before/36-painting-ulu_doom_divers.png"><img  src="before/36-painting-ulu_doom_divers.png" alt="r2.6 A Doom Diver Proving Ground"></a><a href="../../../art/batch-04/masters/paintings/doom_divers.png"><img  src="../../../art/batch-04/ui/eventpics/all/ulu_doom_divers.png" alt="r2.7 A Doom Diver Proving Ground"></a><figcaption>Painting · 380 × 214<br>A Doom Diver Proving Ground<br><a href="160/events/36-range.png">In game</a></figcaption></figure>
+<figure><a href="before/36-woodcut-ulu_doom_divers.png"><img class="icon" src="before/36-woodcut-ulu_doom_divers.png" alt="r2.6 A Doom Diver Proving Ground"></a><a href="../../../art/batch-04/masters/stamps/doom_divers.png"><img class="icon" src="../../../art/batch-04/ui/buildings/icons/ulu_doom_divers.png" alt="r2.7 A Doom Diver Proving Ground"></a><figcaption>Woodcut · 74 × 74<br>A Doom Diver Proving Ground<br><a href="160/png/36-range.png">In game</a></figcaption></figure>
+</section>
+<section id="site-37"><header><h2>37 · The Relic of Saint Someone</h2>
+<a href="160/events/37-saint.png">Discovery</a>
+<a href="160/png/37-saint.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-37.png">Gallery</a>
+</header>
+<figure><a href="before/37-painting-ulu_saint_someone.png"><img  src="before/37-painting-ulu_saint_someone.png" alt="r2.6 The Relic of Saint Someone"></a><a href="../../../art/batch-04/masters/paintings/saint_someone.png"><img  src="../../../art/batch-04/ui/eventpics/all/ulu_saint_someone.png" alt="r2.7 The Relic of Saint Someone"></a><figcaption>Painting · 380 × 214<br>The Relic of Saint Someone<br><a href="160/events/37-saint.png">In game</a></figcaption></figure>
+<figure><a href="before/37-woodcut-ulu_saint_someone.png"><img class="icon" src="before/37-woodcut-ulu_saint_someone.png" alt="r2.6 The Relic of Saint Someone"></a><a href="../../../art/batch-04/masters/stamps/saint_someone.png"><img class="icon" src="../../../art/batch-04/ui/buildings/icons/ulu_saint_someone.png" alt="r2.7 The Relic of Saint Someone"></a><figcaption>Woodcut · 74 × 74<br>The Relic of Saint Someone<br><a href="160/png/37-saint.png">In game</a></figcaption></figure>
+</section>
+<section id="site-38"><header><h2>38 · A Field of the Restless Dead</h2>
+<a href="160/events/38-field.png">Discovery</a>
+<a href="160/png/38-field.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-38.png">Gallery</a>
+</header>
+<figure><a href="before/38-painting-ulu_restless_field.png"><img  src="before/38-painting-ulu_restless_field.png" alt="r2.6 A Field of the Restless Dead"></a><a href="../../../art/batch-04/masters/paintings/restless_field.png"><img  src="../../../art/batch-04/ui/eventpics/all/ulu_restless_field.png" alt="r2.7 A Field of the Restless Dead"></a><figcaption>Painting · 380 × 214<br>A Field of the Restless Dead<br><a href="160/events/38-field.png">In game</a></figcaption></figure>
+<figure><a href="before/38-woodcut-ulu_restless_field.png"><img class="icon" src="before/38-woodcut-ulu_restless_field.png" alt="r2.6 A Field of the Restless Dead"></a><a href="../../../art/batch-04/masters/stamps/restless_field.png"><img class="icon" src="../../../art/batch-04/ui/buildings/icons/ulu_restless_field.png" alt="r2.7 A Field of the Restless Dead"></a><figcaption>Woodcut · 74 × 74<br>A Field of the Restless Dead<br><a href="160/png/38-field.png">In game</a></figcaption></figure>
+</section>
+<section id="site-39"><header><h2>39 · A Shrine to the Great Maw</h2>
+<a href="160/events/39-maw.png">Discovery</a>
+<a href="160/png/39-maw.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-39.png">Gallery</a>
+</header>
+<figure><a href="before/39-painting-ulu_maw_shrine.png"><img  src="before/39-painting-ulu_maw_shrine.png" alt="r2.6 A Shrine to the Great Maw"></a><a href="../../../art/batch-04/masters/paintings/maw_shrine.png"><img  src="../../../art/batch-04/ui/eventpics/all/ulu_maw_shrine.png" alt="r2.7 A Shrine to the Great Maw"></a><figcaption>Painting · 380 × 214<br>A Shrine to the Great Maw<br><a href="160/events/39-maw.png">In game</a></figcaption></figure>
+<figure><a href="before/39-woodcut-ulu_maw_shrine.png"><img class="icon" src="before/39-woodcut-ulu_maw_shrine.png" alt="r2.6 A Shrine to the Great Maw"></a><a href="../../../art/batch-04/masters/stamps/maw_shrine.png"><img class="icon" src="../../../art/batch-04/ui/buildings/icons/ulu_maw_shrine.png" alt="r2.7 A Shrine to the Great Maw"></a><figcaption>Woodcut · 74 × 74<br>A Shrine to the Great Maw<br><a href="160/png/39-maw.png">In game</a></figcaption></figure>
+</section>
+<section id="site-40"><header><h2>40 · A Deserted Slave Market</h2>
+<a href="160/events/40-market.png">Discovery</a>
+<a href="160/png/40-market.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-40.png">Gallery</a>
+</header>
+<figure><a href="before/40-painting-ulu_slave_market.png"><img  src="before/40-painting-ulu_slave_market.png" alt="r2.6 A Deserted Slave Market"></a><a href="../../../art/batch-04/masters/paintings/slave_market.png"><img  src="../../../art/batch-04/ui/eventpics/all/ulu_slave_market.png" alt="r2.7 A Deserted Slave Market"></a><figcaption>Painting · 380 × 214<br>A Deserted Slave Market<br><a href="160/events/40-market.png">In game</a></figcaption></figure>
+<figure><a href="before/40-woodcut-ulu_slave_market.png"><img class="icon" src="before/40-woodcut-ulu_slave_market.png" alt="r2.6 A Deserted Slave Market"></a><a href="../../../art/batch-04/masters/stamps/slave_market.png"><img class="icon" src="../../../art/batch-04/ui/buildings/icons/ulu_slave_market.png" alt="r2.7 A Deserted Slave Market"></a><figcaption>Woodcut · 74 × 74<br>A Deserted Slave Market<br><a href="160/png/40-market.png">In game</a></figcaption></figure>
+</section>
+<section id="site-41"><header><h2>41 · A Pilgrims’ Encampment</h2>
+<a href="160/events/41-pilgrims.png">Discovery</a>
+<a href="160/png/41-pilgrims.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-41.png">Gallery</a>
+</header>
+<figure><a href="before/41-painting-ulu_pilgrims.png"><img  src="before/41-painting-ulu_pilgrims.png" alt="r2.6 A Pilgrims’ Encampment"></a><a href="../../../art/batch-05/masters/paintings/pilgrims.png"><img  src="../../../art/batch-05/ui/eventpics/all/ulu_pilgrims.png" alt="r2.7 A Pilgrims’ Encampment"></a><figcaption>Painting · 380 × 214<br>A Pilgrims’ Encampment<br><a href="160/events/41-pilgrims.png">In game</a></figcaption></figure>
+<figure><a href="before/41-woodcut-ulu_pilgrims.png"><img class="icon" src="before/41-woodcut-ulu_pilgrims.png" alt="r2.6 A Pilgrims’ Encampment"></a><a href="../../../art/batch-05/masters/stamps/pilgrims.png"><img class="icon" src="../../../art/batch-05/ui/buildings/icons/ulu_pilgrims.png" alt="r2.7 A Pilgrims’ Encampment"></a><figcaption>Woodcut · 74 × 74<br>A Pilgrims’ Encampment<br><a href="160/png/41-pilgrims.png">In game</a></figcaption></figure>
+</section>
+<section id="site-42"><header><h2>42 · An Abandoned Plague Cauldron</h2>
+<a href="160/events/42-cauldron.png">Discovery</a>
+<a href="160/png/42-cauldron.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-42.png">Gallery</a>
+</header>
+<figure><a href="before/42-painting-ulu_cauldron.png"><img  src="before/42-painting-ulu_cauldron.png" alt="r2.6 An Abandoned Plague Cauldron"></a><a href="../../../art/batch-05/masters/paintings/cauldron.png"><img  src="../../../art/batch-05/ui/eventpics/all/ulu_cauldron.png" alt="r2.7 An Abandoned Plague Cauldron"></a><figcaption>Painting · 380 × 214<br>An Abandoned Plague Cauldron<br><a href="160/events/42-cauldron.png">In game</a></figcaption></figure>
+<figure><a href="before/42-woodcut-ulu_cauldron.png"><img class="icon" src="before/42-woodcut-ulu_cauldron.png" alt="r2.6 An Abandoned Plague Cauldron"></a><a href="../../../art/batch-05/masters/stamps/cauldron.png"><img class="icon" src="../../../art/batch-05/ui/buildings/icons/ulu_cauldron.png" alt="r2.7 An Abandoned Plague Cauldron"></a><figcaption>Woodcut · 74 × 74<br>An Abandoned Plague Cauldron<br><a href="160/png/42-cauldron.png">In game</a></figcaption></figure>
+</section>
+<section id="site-43"><header><h2>43 · A Greenskin Fightin’ Pit</h2>
+<a href="160/events/43-pit.png">Discovery</a>
+<a href="160/png/43-pit.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-43.png">Gallery</a>
+</header>
+<figure><a href="before/43-painting-ulu_pit.png"><img  src="before/43-painting-ulu_pit.png" alt="r2.6 A Greenskin Fightin’ Pit"></a><a href="../../../art/batch-05/masters/paintings/pit.png"><img  src="../../../art/batch-05/ui/eventpics/all/ulu_pit.png" alt="r2.7 A Greenskin Fightin’ Pit"></a><figcaption>Painting · 380 × 214<br>A Greenskin Fightin’ Pit<br><a href="160/events/43-pit.png">In game</a></figcaption></figure>
+<figure><a href="before/43-woodcut-ulu_pit.png"><img class="icon" src="before/43-woodcut-ulu_pit.png" alt="r2.6 A Greenskin Fightin’ Pit"></a><a href="../../../art/batch-05/masters/stamps/pit.png"><img class="icon" src="../../../art/batch-05/ui/buildings/icons/ulu_pit.png" alt="r2.7 A Greenskin Fightin’ Pit"></a><figcaption>Woodcut · 74 × 74<br>A Greenskin Fightin’ Pit<br><a href="160/png/43-pit.png">In game</a></figcaption></figure>
+</section>
+<section id="site-44"><header><h2>44 · A Burnt-out Witch Hunter’s Residence</h2>
+<a href="160/events/44-residence.png">Discovery</a>
+<a href="160/png/44-residence.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-44.png">Gallery</a>
+</header>
+<figure><a href="before/44-painting-ulu_residence.png"><img  src="before/44-painting-ulu_residence.png" alt="r2.6 A Burnt-out Witch Hunter’s Residence"></a><a href="../../../art/batch-05/masters/paintings/residence.png"><img  src="../../../art/batch-05/ui/eventpics/all/ulu_residence.png" alt="r2.7 A Burnt-out Witch Hunter’s Residence"></a><figcaption>Painting · 380 × 214<br>A Burnt-out Witch Hunter’s Residence<br><a href="160/events/44-residence.png">In game</a></figcaption></figure>
+<figure><a href="before/44-woodcut-ulu_residence.png"><img class="icon" src="before/44-woodcut-ulu_residence.png" alt="r2.6 A Burnt-out Witch Hunter’s Residence"></a><a href="../../../art/batch-05/masters/stamps/residence.png"><img class="icon" src="../../../art/batch-05/ui/buildings/icons/ulu_residence.png" alt="r2.7 A Burnt-out Witch Hunter’s Residence"></a><figcaption>Woodcut · 74 × 74<br>A Burnt-out Witch Hunter’s Residence<br><a href="160/png/44-residence.png">In game</a></figcaption></figure>
+</section>
+<section id="site-45"><header><h2>45 · A Skaven Burrow Collapse</h2>
+<a href="160/events/45-burrow.png">Discovery</a>
+<a href="160/png/45-burrow.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-45.png">Gallery</a>
+</header>
+<figure><a href="before/45-painting-ulu_burrow.png"><img  src="before/45-painting-ulu_burrow.png" alt="r2.6 A Skaven Burrow Collapse"></a><a href="../../../art/batch-05/masters/paintings/burrow.png"><img  src="../../../art/batch-05/ui/eventpics/all/ulu_burrow.png" alt="r2.7 A Skaven Burrow Collapse"></a><figcaption>Painting · 380 × 214<br>A Skaven Burrow Collapse<br><a href="160/events/45-burrow.png">In game</a></figcaption></figure>
+<figure><a href="before/45-woodcut-ulu_burrow.png"><img class="icon" src="before/45-woodcut-ulu_burrow.png" alt="r2.6 A Skaven Burrow Collapse"></a><a href="../../../art/batch-05/masters/stamps/burrow.png"><img class="icon" src="../../../art/batch-05/ui/buildings/icons/ulu_burrow.png" alt="r2.7 A Skaven Burrow Collapse"></a><figcaption>Woodcut · 74 × 74<br>A Skaven Burrow Collapse<br><a href="160/png/45-burrow.png">In game</a></figcaption></figure>
+</section>
+<section id="site-46"><header><h2>46 · A Refugee Quarter</h2>
+<a href="160/events/46-refugees.png">Discovery</a>
+<a href="160/png/46-refugees.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-46.png">Gallery</a>
+</header>
+<figure><a href="before/46-painting-ulu_refugees.png"><img  src="before/46-painting-ulu_refugees.png" alt="r2.6 A Refugee Quarter"></a><a href="../../../art/batch-05/masters/paintings/refugees.png"><img  src="../../../art/batch-05/ui/eventpics/all/ulu_refugees.png" alt="r2.7 A Refugee Quarter"></a><figcaption>Painting · 380 × 214<br>A Refugee Quarter<br><a href="160/events/46-refugees.png">In game</a></figcaption></figure>
+<figure><a href="before/46-woodcut-ulu_refugees.png"><img class="icon" src="before/46-woodcut-ulu_refugees.png" alt="r2.6 A Refugee Quarter"></a><a href="../../../art/batch-05/masters/stamps/refugees.png"><img class="icon" src="../../../art/batch-05/ui/buildings/icons/ulu_refugees.png" alt="r2.7 A Refugee Quarter"></a><figcaption>Woodcut · 74 × 74<br>A Refugee Quarter<br><a href="160/png/46-refugees.png">In game</a></figcaption></figure>
+</section>
+<section id="site-47"><header><h2>47 · A Deserted Chaos Warshrine</h2>
+<a href="160/events/47-warshrine.png">Discovery</a>
+<a href="160/png/47-warshrine.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-47.png">Gallery</a>
+</header>
+<figure><a href="before/47-painting-ulu_warshrine.png"><img  src="before/47-painting-ulu_warshrine.png" alt="r2.6 A Deserted Chaos Warshrine"></a><a href="../../../art/batch-05/masters/paintings/warshrine.png"><img  src="../../../art/batch-05/ui/eventpics/all/ulu_warshrine.png" alt="r2.7 A Deserted Chaos Warshrine"></a><figcaption>Painting · 380 × 214<br>A Deserted Chaos Warshrine<br><a href="160/events/47-warshrine.png">In game</a></figcaption></figure>
+<figure><a href="before/47-woodcut-ulu_warshrine.png"><img class="icon" src="before/47-woodcut-ulu_warshrine.png" alt="r2.6 A Deserted Chaos Warshrine"></a><a href="../../../art/batch-05/masters/stamps/warshrine.png"><img class="icon" src="../../../art/batch-05/ui/buildings/icons/ulu_warshrine.png" alt="r2.7 A Deserted Chaos Warshrine"></a><figcaption>Woodcut · 74 × 74<br>A Deserted Chaos Warshrine<br><a href="160/png/47-warshrine.png">In game</a></figcaption></figure>
+</section>
+<section id="site-48"><header><h2>48 · The Sleeping Giant</h2>
+<a href="160/events/48-giant.png">Discovery</a>
+<a href="160/png/48-giant.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-48.png">Gallery</a>
+</header>
+<figure><a href="before/48-painting-ulu_giant.png"><img  src="before/48-painting-ulu_giant.png" alt="r2.6 The Sleeping Giant"></a><a href="../../../art/batch-06/masters/paintings/giant.png"><img  src="../../../art/batch-06/ui/eventpics/all/ulu_giant.png" alt="r2.7 The Sleeping Giant"></a><figcaption>Painting · 380 × 214<br>The Sleeping Giant<br><a href="160/events/48-giant.png">In game</a></figcaption></figure>
+<figure><a href="before/48-woodcut-ulu_giant.png"><img class="icon" src="before/48-woodcut-ulu_giant.png" alt="r2.6 The Sleeping Giant"></a><a href="../../../art/batch-06/masters/stamps/giant.png"><img class="icon" src="../../../art/batch-06/ui/buildings/icons/ulu_giant.png" alt="r2.7 The Sleeping Giant"></a><figcaption>Woodcut · 74 × 74<br>The Sleeping Giant<br><a href="160/png/48-giant.png">In game</a></figcaption></figure>
+</section>
+<section id="site-49"><header><h2>49 · The Troll-Fat Renderers</h2>
+<a href="160/events/49-renderers.png">Discovery</a>
+<a href="160/png/49-renderers.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-49.png">Gallery</a>
+</header>
+<figure><a href="before/49-painting-ulu_renderers.png"><img  src="before/49-painting-ulu_renderers.png" alt="r2.6 The Troll-Fat Renderers"></a><a href="../../../art/batch-06/masters/paintings/renderers.png"><img  src="../../../art/batch-06/ui/eventpics/all/ulu_renderers.png" alt="r2.7 The Troll-Fat Renderers"></a><figcaption>Painting · 380 × 214<br>The Troll-Fat Renderers<br><a href="160/events/49-renderers.png">In game</a></figcaption></figure>
+<figure><a href="before/49-woodcut-ulu_renderers.png"><img class="icon" src="before/49-woodcut-ulu_renderers.png" alt="r2.6 The Troll-Fat Renderers"></a><a href="../../../art/batch-06/masters/stamps/renderers.png"><img class="icon" src="../../../art/batch-06/ui/buildings/icons/ulu_renderers.png" alt="r2.7 The Troll-Fat Renderers"></a><figcaption>Woodcut · 74 × 74<br>The Troll-Fat Renderers<br><a href="160/png/49-renderers.png">In game</a></figcaption></figure>
+</section>
+<section id="site-50"><header><h2>50 · Blackpowder Cellars</h2>
+<a href="160/events/50-cellars.png">Discovery</a>
+<a href="160/png/50-cellars.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-50.png">Gallery</a>
+</header>
+<figure><a href="before/50-painting-ulu_cellars.png"><img  src="before/50-painting-ulu_cellars.png" alt="r2.6 Blackpowder Cellars"></a><a href="../../../art/batch-06/masters/paintings/cellars.png"><img  src="../../../art/batch-06/ui/eventpics/all/ulu_cellars.png" alt="r2.7 Blackpowder Cellars"></a><figcaption>Painting · 380 × 214<br>Blackpowder Cellars<br><a href="160/events/50-cellars.png">In game</a></figcaption></figure>
+<figure><a href="before/50-woodcut-ulu_cellars.png"><img class="icon" src="before/50-woodcut-ulu_cellars.png" alt="r2.6 Blackpowder Cellars"></a><a href="../../../art/batch-06/masters/stamps/cellars.png"><img class="icon" src="../../../art/batch-06/ui/buildings/icons/ulu_cellars.png" alt="r2.7 Blackpowder Cellars"></a><figcaption>Woodcut · 74 × 74<br>Blackpowder Cellars<br><a href="160/png/50-cellars.png">In game</a></figcaption></figure>
+</section>
+<section id="site-51"><header><h2>51 · A Cracked Waystone</h2>
+<a href="160/events/51-waystone.png">Discovery</a>
+<a href="160/png/51-waystone.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-51.png">Gallery</a>
+</header>
+<figure><a href="before/51-painting-ulu_waystone.png"><img  src="before/51-painting-ulu_waystone.png" alt="r2.6 A Cracked Waystone"></a><a href="../../../art/batch-06/masters/paintings/waystone.png"><img  src="../../../art/batch-06/ui/eventpics/all/ulu_waystone.png" alt="r2.7 A Cracked Waystone"></a><figcaption>Painting · 380 × 214<br>A Cracked Waystone<br><a href="160/events/51-waystone.png">In game</a></figcaption></figure>
+<figure><a href="before/51-woodcut-ulu_waystone.png"><img class="icon" src="before/51-woodcut-ulu_waystone.png" alt="r2.6 A Cracked Waystone"></a><a href="../../../art/batch-06/masters/stamps/waystone.png"><img class="icon" src="../../../art/batch-06/ui/buildings/icons/ulu_waystone.png" alt="r2.7 A Cracked Waystone"></a><figcaption>Woodcut · 74 × 74<br>A Cracked Waystone<br><a href="160/png/51-waystone.png">In game</a></figcaption></figure>
+</section>
+<section id="site-52"><header><h2>52 · The Gnoblar Curiosity Market</h2>
+<a href="160/events/52-curios.png">Discovery</a>
+<a href="160/png/52-curios.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-52.png">Gallery</a>
+</header>
+<figure><a href="before/52-painting-ulu_curios.png"><img  src="before/52-painting-ulu_curios.png" alt="r2.6 The Gnoblar Curiosity Market"></a><a href="../../../art/batch-06/masters/paintings/curios.png"><img  src="../../../art/batch-06/ui/eventpics/all/ulu_curios.png" alt="r2.7 The Gnoblar Curiosity Market"></a><figcaption>Painting · 380 × 214<br>The Gnoblar Curiosity Market<br><a href="160/events/52-curios.png">In game</a></figcaption></figure>
+<figure><a href="before/52-woodcut-ulu_curios.png"><img class="icon" src="before/52-woodcut-ulu_curios.png" alt="r2.6 The Gnoblar Curiosity Market"></a><a href="../../../art/batch-06/masters/stamps/curios.png"><img class="icon" src="../../../art/batch-06/ui/buildings/icons/ulu_curios.png" alt="r2.7 The Gnoblar Curiosity Market"></a><figcaption>Woodcut · 74 × 74<br>The Gnoblar Curiosity Market<br><a href="160/png/52-curios.png">In game</a></figcaption></figure>
+</section>
+<section id="site-53"><header><h2>53 · The Gallows Tree</h2>
+<a href="160/events/53-gallows.png">Discovery</a>
+<a href="160/png/53-gallows.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-53.png">Gallery</a>
+</header>
+<figure><a href="before/53-painting-ulu_gallows.png"><img  src="before/53-painting-ulu_gallows.png" alt="r2.6 The Gallows Tree"></a><a href="../../../art/batch-06/masters/paintings/gallows.png"><img  src="../../../art/batch-06/ui/eventpics/all/ulu_gallows.png" alt="r2.7 The Gallows Tree"></a><figcaption>Painting · 380 × 214<br>The Gallows Tree<br><a href="160/events/53-gallows.png">In game</a></figcaption></figure>
+<figure><a href="before/53-woodcut-ulu_gallows.png"><img class="icon" src="before/53-woodcut-ulu_gallows.png" alt="r2.6 The Gallows Tree"></a><a href="../../../art/batch-06/masters/stamps/gallows.png"><img class="icon" src="../../../art/batch-06/ui/buildings/icons/ulu_gallows.png" alt="r2.7 The Gallows Tree"></a><figcaption>Woodcut · 74 × 74<br>The Gallows Tree<br><a href="160/png/53-gallows.png">In game</a></figcaption></figure>
+</section>
+<section id="site-54"><header><h2>54 · A Runaway Hellcannon</h2>
+<a href="160/events/54-runaway.png">Discovery</a>
+<a href="160/png/54-runaway.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-54.png">Gallery</a>
+</header>
+<figure><a href="before/54-painting-ulu_runaway.png"><img  src="before/54-painting-ulu_runaway.png" alt="r2.6 A Runaway Hellcannon"></a><a href="../../../art/batch-06/masters/paintings/runaway.png"><img  src="../../../art/batch-06/ui/eventpics/all/ulu_runaway.png" alt="r2.7 A Runaway Hellcannon"></a><figcaption>Painting · 380 × 214<br>A Runaway Hellcannon<br><a href="160/events/54-runaway.png">In game</a></figcaption></figure>
+<figure><a href="before/54-woodcut-ulu_runaway.png"><img class="icon" src="before/54-woodcut-ulu_runaway.png" alt="r2.6 A Runaway Hellcannon"></a><a href="../../../art/batch-06/masters/stamps/runaway.png"><img class="icon" src="../../../art/batch-06/ui/buildings/icons/ulu_runaway.png" alt="r2.7 A Runaway Hellcannon"></a><figcaption>Woodcut · 74 × 74<br>A Runaway Hellcannon<br><a href="160/png/54-runaway.png">In game</a></figcaption></figure>
+</section>
+<section id="site-55"><header><h2>55 · The Anvil That Hammers Itself</h2>
+<a href="160/events/55-anvil.png">Discovery</a>
+<a href="160/png/55-anvil.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-55.png">Gallery</a>
+</header>
+<figure><a href="before/55-painting-ulu_anvil.png"><img  src="before/55-painting-ulu_anvil.png" alt="r2.6 The Anvil That Hammers Itself"></a><a href="../../../art/batch-06/masters/paintings/anvil.png"><img  src="../../../art/batch-06/ui/eventpics/all/ulu_anvil.png" alt="r2.7 The Anvil That Hammers Itself"></a><figcaption>Painting · 380 × 214<br>The Anvil That Hammers Itself<br><a href="160/events/55-anvil.png">In game</a></figcaption></figure>
+<figure><a href="before/55-woodcut-ulu_anvil.png"><img class="icon" src="before/55-woodcut-ulu_anvil.png" alt="r2.6 The Anvil That Hammers Itself"></a><a href="../../../art/batch-06/masters/stamps/anvil.png"><img class="icon" src="../../../art/batch-06/ui/buildings/icons/ulu_anvil.png" alt="r2.7 The Anvil That Hammers Itself"></a><figcaption>Woodcut · 74 × 74<br>The Anvil That Hammers Itself<br><a href="160/png/55-anvil.png">In game</a></figcaption></figure>
+</section>
+<section id="site-56"><header><h2>56 · The Harpy Roost</h2>
+<a href="160/events/56-harpies.png">Discovery</a>
+<a href="160/png/56-harpies.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-56.png">Gallery</a>
+</header>
+<figure><a href="before/56-painting-ulu_harpies.png"><img  src="before/56-painting-ulu_harpies.png" alt="r2.6 The Harpy Roost"></a><a href="../../../art/batch-06/masters/paintings/harpies.png"><img  src="../../../art/batch-06/ui/eventpics/all/ulu_harpies.png" alt="r2.7 The Harpy Roost"></a><figcaption>Painting · 380 × 214<br>The Harpy Roost<br><a href="160/events/56-harpies.png">In game</a></figcaption></figure>
+<figure><a href="before/56-woodcut-ulu_harpies.png"><img class="icon" src="before/56-woodcut-ulu_harpies.png" alt="r2.6 The Harpy Roost"></a><a href="../../../art/batch-06/masters/stamps/harpies.png"><img class="icon" src="../../../art/batch-06/ui/buildings/icons/ulu_harpies.png" alt="r2.7 The Harpy Roost"></a><figcaption>Woodcut · 74 × 74<br>The Harpy Roost<br><a href="160/png/56-harpies.png">In game</a></figcaption></figure>
+</section>
+<section id="site-57"><header><h2>57 · Door Without a Wall</h2>
+<a href="160/events/57-door.png">Discovery</a>
+<a href="160/png/57-door.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-57.png">Gallery</a>
+</header>
+<figure><a href="before/57-painting-ulu_door.png"><img  src="before/57-painting-ulu_door.png" alt="r2.6 Door Without a Wall"></a><a href="../../../art/batch-06/masters/paintings/door.png"><img  src="../../../art/batch-06/ui/eventpics/all/ulu_door.png" alt="r2.7 Door Without a Wall"></a><figcaption>Painting · 380 × 214<br>Door Without a Wall<br><a href="160/events/57-door.png">In game</a></figcaption></figure>
+<figure><a href="before/57-woodcut-ulu_door.png"><img class="icon" src="before/57-woodcut-ulu_door.png" alt="r2.6 Door Without a Wall"></a><a href="../../../art/batch-06/masters/stamps/door.png"><img class="icon" src="../../../art/batch-06/ui/buildings/icons/ulu_door.png" alt="r2.7 Door Without a Wall"></a><figcaption>Woodcut · 74 × 74<br>Door Without a Wall<br><a href="160/png/57-door.png">In game</a></figcaption></figure>
+</section>
+<section id="site-58"><header><h2>58 · The Black Grail Knight</h2>
+<a href="160/events/58-blackgrail.png">Discovery</a>
+<a href="160/png/58-blackgrail.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-58.png">Gallery</a>
+</header>
+<figure><a href="before/58-painting-ulu_blackgrail.png"><img  src="before/58-painting-ulu_blackgrail.png" alt="r2.6 The Black Grail Knight"></a><a href="../../../art/batch-06/masters/paintings/blackgrail.png"><img  src="../../../art/batch-06/ui/eventpics/all/ulu_blackgrail.png" alt="r2.7 The Black Grail Knight"></a><figcaption>Painting · 380 × 214<br>The Black Grail Knight<br><a href="160/events/58-blackgrail.png">In game</a></figcaption></figure>
+<figure><a href="before/58-woodcut-ulu_blackgrail.png"><img class="icon" src="before/58-woodcut-ulu_blackgrail.png" alt="r2.6 The Black Grail Knight"></a><a href="../../../art/batch-06/masters/stamps/blackgrail.png"><img class="icon" src="../../../art/batch-06/ui/buildings/icons/ulu_blackgrail.png" alt="r2.7 The Black Grail Knight"></a><figcaption>Woodcut · 74 × 74<br>The Black Grail Knight<br><a href="160/png/58-blackgrail.png">In game</a></figcaption></figure>
+<figure><a href="before/58-card-ulu_black_grail_knight.png"><img  src="before/58-card-ulu_black_grail_knight.png" alt="r2.6 The Black Grail Knight"></a><a href="../../../art/batch-06/masters/cards/knight.png"><img  src="../../../art/batch-06/ui/units/icons/ulu_black_grail_knight.png" alt="r2.7 The Black Grail Knight"></a><figcaption>Card · 60 × 130<br>The Black Grail Knight<br><a href="cards/58-blackgrail.png">In game</a></figcaption></figure>
+</section>
+<section id="site-59"><header><h2>59 · A Bickering of Horrors</h2>
+<a href="160/events/59-riddle.png">Discovery</a>
+<a href="160/png/59-riddle.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-59.png">Gallery</a>
+</header>
+<figure><a href="before/59-painting-ulu_riddle.png"><img  src="before/59-painting-ulu_riddle.png" alt="r2.6 A Bickering of Horrors"></a><a href="../../../art/batch-06/masters/paintings/riddle.png"><img  src="../../../art/batch-06/ui/eventpics/all/ulu_riddle.png" alt="r2.7 A Bickering of Horrors"></a><figcaption>Painting · 380 × 214<br>A Bickering of Horrors<br><a href="160/events/59-riddle.png">In game</a></figcaption></figure>
+<figure><a href="before/59-woodcut-ulu_riddle.png"><img class="icon" src="before/59-woodcut-ulu_riddle.png" alt="r2.6 A Bickering of Horrors"></a><a href="../../../art/batch-06/masters/stamps/riddle.png"><img class="icon" src="../../../art/batch-06/ui/buildings/icons/ulu_riddle.png" alt="r2.7 A Bickering of Horrors"></a><figcaption>Woodcut · 74 × 74<br>A Bickering of Horrors<br><a href="160/png/59-riddle.png">In game</a></figcaption></figure>
+</section>
+<section id="site-60"><header><h2>60 · The Storyteller and the Daemon</h2>
+<a href="160/events/60-inn.png">Discovery</a>
+<a href="160/png/60-inn.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-60.png">Gallery</a>
+</header>
+<figure><a href="before/60-painting-ulu_inn.png"><img  src="before/60-painting-ulu_inn.png" alt="r2.6 The Storyteller and the Daemon"></a><a href="../../../art/batch-06/masters/paintings/inn.png"><img  src="../../../art/batch-06/ui/eventpics/all/ulu_inn.png" alt="r2.7 The Storyteller and the Daemon"></a><figcaption>Painting · 380 × 214<br>The Storyteller and the Daemon<br><a href="160/events/60-inn.png">In game</a></figcaption></figure>
+<figure><a href="before/60-woodcut-ulu_inn.png"><img class="icon" src="before/60-woodcut-ulu_inn.png" alt="r2.6 The Storyteller and the Daemon"></a><a href="../../../art/batch-06/masters/stamps/inn.png"><img class="icon" src="../../../art/batch-06/ui/buildings/icons/ulu_inn.png" alt="r2.7 The Storyteller and the Daemon"></a><figcaption>Woodcut · 74 × 74<br>The Storyteller and the Daemon<br><a href="160/png/60-inn.png">In game</a></figcaption></figure>
+<figure><a href="before/60-card-ulu_judy.png"><img  src="before/60-card-ulu_judy.png" alt="r2.6 Judy"></a><a href="../../../art/batch-06/masters/cards/judy.png"><img  src="../../../art/batch-06/ui/units/icons/ulu_judy.png" alt="r2.7 Judy"></a><figcaption>Card · 60 × 130<br>Judy<br><a href="cards/60-inn.png">In game</a></figcaption></figure>
+<figure><a href="before/60-card-ulu_luna.png"><img  src="before/60-card-ulu_luna.png" alt="r2.6 Luna"></a><a href="../../../art/batch-06/masters/cards/luna.png"><img  src="../../../art/batch-06/ui/units/icons/ulu_luna.png" alt="r2.7 Luna"></a><figcaption>Card · 60 × 130<br>Luna<br><a href="cards/60-inn.png">In game</a></figcaption></figure>
+</section>
+<section id="site-61"><header><h2>61 · Gork’s Footprint</h2>
+<a href="160/events/61-footprint.png">Discovery</a>
+<a href="160/png/61-footprint.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-61.png">Gallery</a>
+</header>
+<figure><a href="before/61-painting-ulu_footprint.png"><img  src="before/61-painting-ulu_footprint.png" alt="r2.6 Gork’s Footprint"></a><a href="../../../art/batch-07/masters/paintings/footprint.png"><img  src="../../../art/batch-07/ui/eventpics/all/ulu_footprint.png" alt="r2.7 Gork’s Footprint"></a><figcaption>Painting · 380 × 214<br>Gork’s Footprint<br><a href="160/events/61-footprint.png">In game</a></figcaption></figure>
+<figure><a href="before/61-woodcut-ulu_footprint.png"><img class="icon" src="before/61-woodcut-ulu_footprint.png" alt="r2.6 Gork’s Footprint"></a><a href="../../../art/batch-07/masters/stamps/footprint.png"><img class="icon" src="../../../art/batch-07/ui/buildings/icons/ulu_footprint.png" alt="r2.7 Gork’s Footprint"></a><figcaption>Woodcut · 74 × 74<br>Gork’s Footprint<br><a href="160/png/61-footprint.png">In game</a></figcaption></figure>
+</section>
+<section id="site-62"><header><h2>62 · A Pocket of Stolen Time</h2>
+<a href="160/events/62-pocket.png">Discovery</a>
+<a href="160/png/62-pocket.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-62.png">Gallery</a>
+</header>
+<figure><a href="before/62-painting-ulu_pocket.png"><img  src="before/62-painting-ulu_pocket.png" alt="r2.6 A Pocket of Stolen Time"></a><a href="../../../art/batch-07/masters/paintings/pocket.png"><img  src="../../../art/batch-07/ui/eventpics/all/ulu_pocket.png" alt="r2.7 A Pocket of Stolen Time"></a><figcaption>Painting · 380 × 214<br>A Pocket of Stolen Time<br><a href="160/events/62-pocket.png">In game</a></figcaption></figure>
+<figure><a href="before/62-woodcut-ulu_pocket.png"><img class="icon" src="before/62-woodcut-ulu_pocket.png" alt="r2.6 A Pocket of Stolen Time"></a><a href="../../../art/batch-07/masters/stamps/pocket.png"><img class="icon" src="../../../art/batch-07/ui/buildings/icons/ulu_pocket.png" alt="r2.7 A Pocket of Stolen Time"></a><figcaption>Woodcut · 74 × 74<br>A Pocket of Stolen Time<br><a href="160/png/62-pocket.png">In game</a></figcaption></figure>
+</section>
+<section id="site-63"><header><h2>63 · Da Great Snotling Derby</h2>
+<a href="160/events/63-derby.png">Discovery</a>
+<a href="160/png/63-derby.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-63.png">Gallery</a>
+</header>
+<figure><a href="before/63-painting-ulu_derby.png"><img  src="before/63-painting-ulu_derby.png" alt="r2.6 Da Great Snotling Derby"></a><a href="../../../art/batch-07/masters/paintings/derby.png"><img  src="../../../art/batch-07/ui/eventpics/all/ulu_derby.png" alt="r2.7 Da Great Snotling Derby"></a><figcaption>Painting · 380 × 214<br>Da Great Snotling Derby<br><a href="160/events/63-derby.png">In game</a></figcaption></figure>
+<figure><a href="before/63-woodcut-ulu_derby.png"><img class="icon" src="before/63-woodcut-ulu_derby.png" alt="r2.6 Da Great Snotling Derby"></a><a href="../../../art/batch-07/masters/stamps/derby.png"><img class="icon" src="../../../art/batch-07/ui/buildings/icons/ulu_derby.png" alt="r2.7 Da Great Snotling Derby"></a><figcaption>Woodcut · 74 × 74<br>Da Great Snotling Derby<br><a href="160/png/63-derby.png">In game</a></figcaption></figure>
+<figure><a href="before/63-card-ulu_grn_veh_last_lap.png"><img  src="before/63-card-ulu_grn_veh_last_lap.png" alt="r2.6 Da Last Lap Ladz"></a><a href="../../../art/batch-07/masters/cards/lap.png"><img  src="../../../art/batch-07/ui/units/icons/ulu_grn_veh_last_lap.png" alt="r2.7 Da Last Lap Ladz"></a><figcaption>Card · 60 × 130<br>Da Last Lap Ladz<br><a href="battles/ulu-ror-63.png">In game</a></figcaption></figure>
+</section>
+<section id="site-64"><header><h2>64 · The Black Glass of Ulgu</h2>
+<a href="160/events/64-glass.png">Discovery</a>
+<a href="160/png/64-glass.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-64.png">Gallery</a>
+</header>
+<figure><a href="before/64-painting-ulu_glass.png"><img  src="before/64-painting-ulu_glass.png" alt="r2.6 The Black Glass of Ulgu"></a><a href="../../../art/batch-07/masters/paintings/glass.png"><img  src="../../../art/batch-07/ui/eventpics/all/ulu_glass.png" alt="r2.7 The Black Glass of Ulgu"></a><figcaption>Painting · 380 × 214<br>The Black Glass of Ulgu<br><a href="160/events/64-glass.png">In game</a></figcaption></figure>
+<figure><a href="before/64-woodcut-ulu_glass.png"><img class="icon" src="before/64-woodcut-ulu_glass.png" alt="r2.6 The Black Glass of Ulgu"></a><a href="../../../art/batch-07/masters/stamps/glass.png"><img class="icon" src="../../../art/batch-07/ui/buildings/icons/ulu_glass.png" alt="r2.7 The Black Glass of Ulgu"></a><figcaption>Woodcut · 74 × 74<br>The Black Glass of Ulgu<br><a href="160/png/64-glass.png">In game</a></figcaption></figure>
+</section>
+<section id="site-65"><header><h2>65 · The Insatiable Strongbox</h2>
+<a href="160/events/65-strongbox.png">Discovery</a>
+<a href="160/png/65-strongbox.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-65.png">Gallery</a>
+</header>
+<figure><a href="before/65-painting-ulu_strongbox.png"><img  src="before/65-painting-ulu_strongbox.png" alt="r2.6 The Insatiable Strongbox"></a><a href="../../../art/batch-07/masters/paintings/strongbox.png"><img  src="../../../art/batch-07/ui/eventpics/all/ulu_strongbox.png" alt="r2.7 The Insatiable Strongbox"></a><figcaption>Painting · 380 × 214<br>The Insatiable Strongbox<br><a href="160/events/65-strongbox.png">In game</a></figcaption></figure>
+<figure><a href="before/65-woodcut-ulu_strongbox.png"><img class="icon" src="before/65-woodcut-ulu_strongbox.png" alt="r2.6 The Insatiable Strongbox"></a><a href="../../../art/batch-07/masters/stamps/strongbox.png"><img class="icon" src="../../../art/batch-07/ui/buildings/icons/ulu_strongbox.png" alt="r2.7 The Insatiable Strongbox"></a><figcaption>Woodcut · 74 × 74<br>The Insatiable Strongbox<br><a href="160/png/65-strongbox.png">In game</a></figcaption></figure>
+</section>
+<section id="site-66"><header><h2>66 · The Cairn of Lost Colours</h2>
+<a href="160/events/66-colours.png">Discovery</a>
+<a href="160/png/66-colours.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-66.png">Gallery</a>
+</header>
+<figure><a href="before/66-painting-ulu_colours.png"><img  src="before/66-painting-ulu_colours.png" alt="r2.6 The Cairn of Lost Colours"></a><a href="../../../art/batch-07/masters/paintings/colours.png"><img  src="../../../art/batch-07/ui/eventpics/all/ulu_colours.png" alt="r2.7 The Cairn of Lost Colours"></a><figcaption>Painting · 380 × 214<br>The Cairn of Lost Colours<br><a href="160/events/66-colours.png">In game</a></figcaption></figure>
+<figure><a href="before/66-woodcut-ulu_colours.png"><img class="icon" src="before/66-woodcut-ulu_colours.png" alt="r2.6 The Cairn of Lost Colours"></a><a href="../../../art/batch-07/masters/stamps/colours.png"><img class="icon" src="../../../art/batch-07/ui/buildings/icons/ulu_colours.png" alt="r2.7 The Cairn of Lost Colours"></a><figcaption>Woodcut · 74 × 74<br>The Cairn of Lost Colours<br><a href="160/png/66-colours.png">In game</a></figcaption></figure>
+</section>
+<section id="site-67"><header><h2>67 · The Wandering Ogre Sawbones</h2>
+<a href="160/events/67-sawbones.png">Discovery</a>
+<a href="160/png/67-sawbones.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-67.png">Gallery</a>
+</header>
+<figure><a href="before/67-painting-ulu_sawbones.png"><img  src="before/67-painting-ulu_sawbones.png" alt="r2.6 The Wandering Ogre Sawbones"></a><a href="../../../art/batch-07/masters/paintings/sawbones.png"><img  src="../../../art/batch-07/ui/eventpics/all/ulu_sawbones.png" alt="r2.7 The Wandering Ogre Sawbones"></a><figcaption>Painting · 380 × 214<br>The Wandering Ogre Sawbones<br><a href="160/events/67-sawbones.png">In game</a></figcaption></figure>
+<figure><a href="before/67-woodcut-ulu_sawbones.png"><img class="icon" src="before/67-woodcut-ulu_sawbones.png" alt="r2.6 The Wandering Ogre Sawbones"></a><a href="../../../art/batch-07/masters/stamps/sawbones.png"><img class="icon" src="../../../art/batch-07/ui/buildings/icons/ulu_sawbones.png" alt="r2.7 The Wandering Ogre Sawbones"></a><figcaption>Woodcut · 74 × 74<br>The Wandering Ogre Sawbones<br><a href="160/png/67-sawbones.png">In game</a></figcaption></figure>
+</section>
+<section id="site-68"><header><h2>68 · The Altar of the Unslain Goat</h2>
+<a href="160/events/68-altar.png">Discovery</a>
+<a href="160/png/68-altar.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-68.png">Gallery</a>
+</header>
+<figure><a href="before/68-painting-ulu_altar.png"><img  src="before/68-painting-ulu_altar.png" alt="r2.6 The Altar of the Unslain Goat"></a><a href="../../../art/batch-07/masters/paintings/altar.png"><img  src="../../../art/batch-07/ui/eventpics/all/ulu_altar.png" alt="r2.7 The Altar of the Unslain Goat"></a><figcaption>Painting · 380 × 214<br>The Altar of the Unslain Goat<br><a href="160/events/68-altar.png">In game</a></figcaption></figure>
+<figure><a href="before/68-woodcut-ulu_altar.png"><img class="icon" src="before/68-woodcut-ulu_altar.png" alt="r2.6 The Altar of the Unslain Goat"></a><a href="../../../art/batch-07/masters/stamps/altar.png"><img class="icon" src="../../../art/batch-07/ui/buildings/icons/ulu_altar.png" alt="r2.7 The Altar of the Unslain Goat"></a><figcaption>Woodcut · 74 × 74<br>The Altar of the Unslain Goat<br><a href="160/png/68-altar.png">In game</a></figcaption></figure>
+<figure><a href="before/68-card-ulu_unslain_goat.png"><img  src="before/68-card-ulu_unslain_goat.png" alt="r2.6 The Unslain Goat"></a><a href="../../../art/batch-07/masters/cards/goat.png"><img  src="../../../art/batch-07/ui/units/icons/ulu_unslain_goat.png" alt="r2.7 The Unslain Goat"></a><figcaption>Card · 60 × 130<br>The Unslain Goat<br><a href="cards/68-altar.png">In game</a></figcaption></figure>
+<figure><a href="before/68-card-ulu_bst_inf_witnesses.png"><img  src="before/68-card-ulu_bst_inf_witnesses.png" alt="r2.6 The Witnesses"></a><a href="../../../art/batch-07/masters/cards/witness.png"><img  src="../../../art/batch-07/ui/units/icons/ulu_bst_inf_witnesses.png" alt="r2.7 The Witnesses"></a><figcaption>Card · 60 × 130<br>The Witnesses<br><a href="battles/ulu-ror-68.png">In game</a></figcaption></figure>
+<figure><a href="before/68-portrait-ulu_unslain_goat.png"><img  src="before/68-portrait-ulu_unslain_goat.png" alt="r2.6 The Unslain Goat · Portrait"></a><a href="../../../art/batch-07/masters/portraits/goat.png"><img  src="../../../art/batch-07/ui/campaign%20ui/agents/ulu_unslain_goat.png" alt="r2.7 The Unslain Goat · Portrait"></a><figcaption>Portrait · 128 × 128<br>The Unslain Goat · Portrait<br><a href="states/portrait-140.webp">In game</a></figcaption></figure>
+</section>
+<section id="site-69"><header><h2>69 · The Ribcage of Something Enormous</h2>
+<a href="160/events/69-ribs.png">Discovery</a>
+<a href="160/png/69-ribs.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-69.png">Gallery</a>
+</header>
+<figure><a href="before/69-painting-ulu_ribs.png"><img  src="before/69-painting-ulu_ribs.png" alt="r2.6 The Ribcage of Something Enormous"></a><a href="../../../art/batch-07/masters/paintings/ribs.png"><img  src="../../../art/batch-07/ui/eventpics/all/ulu_ribs.png" alt="r2.7 The Ribcage of Something Enormous"></a><figcaption>Painting · 380 × 214<br>The Ribcage of Something Enormous<br><a href="160/events/69-ribs.png">In game</a></figcaption></figure>
+<figure><a href="before/69-woodcut-ulu_ribs.png"><img class="icon" src="before/69-woodcut-ulu_ribs.png" alt="r2.6 The Ribcage of Something Enormous"></a><a href="../../../art/batch-07/masters/stamps/ribs.png"><img class="icon" src="../../../art/batch-07/ui/buildings/icons/ulu_ribs.png" alt="r2.7 The Ribcage of Something Enormous"></a><figcaption>Woodcut · 74 × 74<br>The Ribcage of Something Enormous<br><a href="160/png/69-ribs.png">In game</a></figcaption></figure>
+</section>
+<section id="site-70"><header><h2>70 · A Tempest in Chains</h2>
+<a href="160/events/70-chains.png">Discovery</a>
+<a href="160/png/70-chains.png">Tooltip</a>
+<a href="../../../workshop/r2.7/gallery/ulu-r27-site-70.png">Gallery</a>
+</header>
+<figure><a href="before/70-painting-ulu_chains.png"><img  src="before/70-painting-ulu_chains.png" alt="r2.6 A Tempest in Chains"></a><a href="../../../art/batch-07/masters/paintings/chains.png"><img  src="../../../art/batch-07/ui/eventpics/all/ulu_chains.png" alt="r2.7 A Tempest in Chains"></a><figcaption>Painting · 380 × 214<br>A Tempest in Chains<br><a href="160/events/70-chains.png">In game</a></figcaption></figure>
+<figure><a href="before/70-woodcut-ulu_chains.png"><img class="icon" src="before/70-woodcut-ulu_chains.png" alt="r2.6 A Tempest in Chains"></a><a href="../../../art/batch-07/masters/stamps/chains.png"><img class="icon" src="../../../art/batch-07/ui/buildings/icons/ulu_chains.png" alt="r2.7 A Tempest in Chains"></a><figcaption>Woodcut · 74 × 74<br>A Tempest in Chains<br><a href="160/png/70-chains.png">In game</a></figcaption></figure>
+</section>
+</html>

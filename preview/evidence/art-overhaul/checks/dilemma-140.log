@@ -1,0 +1,6 @@
+SITE wh3_main_combi_region_black_pyramid_of_nagash altar altar 0
+STATE 1 6000 altar 6 ulu_altar altar nil
+START altar 1
+An Unfortunate Matter of Seniority | Return the Goat | Promote the Goat
+STATE 1 6000 none nil nil nil nil
+HERO 1085 7 true 1

@@ -1,112 +1,123 @@
-# Original artwork for locations 31–40
+# Unusual Locations Uncapped · Campaign artwork
 
-Built-in ImageGen. Each prompt combines the shared direction for the asset with the corresponding brief, separated by a blank line.
+Original illustrations made for this mod with the built-in OpenAI image generation tool. Each design has its own prompt and master. The export record lists the framing, sizes and checksums. The building emblems use the original transparency as a mask for dark ink.
 
-## Paintings
+## 31 · The Thirteenth Bell · 380 × 214
 
-A single original 16:9 landscape illustration, edge to edge, for a dark fantasy grand strategy game mod. An atmospheric story vignette painted directly on darkened old vellum. Render in the hand of a grim, early Northern Renaissance military chronicler: economical broken dark umber ink drawing, broad scumbled tempera washes, dry-brush highlights, rich mottling and subtle grain of a timeworn fresco visible through the pigments. Loose painterly strokes, weathered faces, strong simplified silhouettes, lost edges melting into smoky ochre mist. A restrained low-chroma palette of parchment buff, burnt sienna, faded slate-grey and soot, with one evocative spot of colour. Dappled light picks out the key gesture. Corners gently darken into raw umber. Readable as a small 380 by 214 pixel campaign event. One clear, memorable action with just a few bold masses. Keep all important motifs in the central 75 percent of height. Authentic, strange, lived-in late medieval Old World rather than sleek high fantasy. No modern objects, photorealism, vector outlines, 3D game render, exaggerated digital lighting, ornate frame, page edges, gutters, captions, writing, letters, interface, signature or watermark. This is only an artwork. Wide horizontal composition.
+`masters/paintings/thirteenth_bell.png`
 
-## Stamps
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. The bell swings above a terrified ringer clutching both ends of the severed rope. Low angle Gothic bell tower, swinging green-bronze bell, crack of green lightning, hunched bellringer. Indigos and sickly green. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-Create ONE small illustrated settlement icon for a medieval strategy game. An old-world monochrome building stamp. A single black cut-ink woodblock impression on a genuinely transparent background. One deliberately bold BLACK SILHOUETTE with a few wide, sharp TRANSPARENT CUTOUTS that define the shape. Slightly uneven, tapered gouged edges of a medieval engraver's block. Mostly flat solid black masses, very economical, no hatching and no fiddly detail. Designed to read immediately when printed only 58 pixels tall. NO WHITE INK. Use transparent pixels for ALL unprinted areas both inside and outside the motif. Thick, broad shapes, no isolated thin lines. The silhouette should be visually centred on a square transparent canvas with 10 percent clear margins around it, completely uncropped. A tiny unframed ink stamp, no surrounding circle, shield, medallion, badge, tile, UI, border, background, shadow or ground line. No text, letters, runes or watermark. No greys, colour, gradients, glow, relief, lighting, bevels, paper texture or 3D modelling. Flat print only.
+## 31 · The Thirteenth Bell · 74 × 74
 
-## 31. thirteenth bell
+`masters/stamps/thirteenth_bell.png`
 
-[Painting](masters/paintings/thirteenth_bell.png)
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Bell and parted rope. For the building called The Thirteenth Bell in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-Looking up through steep roofs of a medieval city at a great cracked bronze bell swinging unsupported in an open gothic belfry under a sickly green lightning storm. Frayed bell rope hanging loose in foreground beside a frightened watchman's lantern. Rats flee the roofs.
+## 32 · The Prophet of Doom · 380 × 214
 
-[Stamp](masters/stamps/thirteenth_bell.png)
+`masters/paintings/prophet_of_doom.png`
 
-A cracked swinging bell with visible clapper and a curling rat tail.
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A ragged prophet points to a blood-red sky. A pickpocket quietly puts a purse back. Bald ragged doomsayer standing on barrel with a spiked ball on chain, blood red ominous dusk, crowd in old European half timbered street. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-## 32. prophet of doom
+## 32 · The Prophet of Doom · 74 × 74
 
-[Painting](masters/paintings/prophet_of_doom.png)
+`masters/stamps/prophet_of_doom.png`
 
-On a barrel in a crooked market square, a wiry bald bearded wild-eyed preacher in rags lifts a flail to warn of the dark comet over the steeples. Several similarly ragged penitents kneel with candles. Fierce vermilion sky.
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Raised flail and comet. For the building called The Prophet of Doom in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-[Stamp](masters/stamps/prophet_of_doom.png)
+## 33 · A Wyvern’s Nest · 380 × 214
 
-A flaming comet with two tails above a squat chapel spire.
+`masters/paintings/wyvern_nest.png`
 
-## 33. wyvern nest
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. Three intact eggs steam in a cliff nest. An Orc hand hovers over the nearest shell. Cliff edge in dusty golden badlands, three olive speckled intact giant eggs, chipped Orc skull, one looming thick green hand enters frame, dark distant peak. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-[Painting](masters/paintings/wyvern_nest.png)
+## 33 · A Wyvern’s Nest · 74 × 74
 
-Clifftop view over a jagged sunlit badlands gorge. In a great stick nest lie exactly three mottled olive leathery eggs, one cracking open to show a small tusked wyvern snout. A crushed iron orc helmet wedged in the sticks. Hawk-like shadow across the rock.
+`masters/stamps/wyvern_nest.png`
 
-[Stamp](masters/stamps/wyvern_nest.png)
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Three eggs in hooked twigs. For the building called A Wyvern’s Nest in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-A young horned wyvern head emerging from a cracked egg, silhouette in profile.
+## 34 · A Stranded Steam Tank · 380 × 214
 
-## 34. stranded tank
+`masters/paintings/stranded_tank.png`
 
-[Painting](masters/paintings/stranded_tank.png)
+Use case: illustration-story. Create a single original landscape 16:9 discovery illustration for a dark fantasy strategy game. Mud-level viewpoint on a rutted road. A shaggy little pack pony in a wood and rope harness, partly cropped at the left edge, is nose to muzzle with the short cannon barrel of a BOILER-DRIVEN WAR TANK sunk deep in the mud on the right. The squat riveted black iron plate steam tank is like a Renaissance boiler on big IRON RIMMED WOODEN SPOKED WHEELS, brass-edged cannon, tall smoking funnel behind the tiny open turret. The indignant human commander in a broad red slashed cap with feather and puffed striped sleeves leans out, waving traffic round. A cool pale powder-blue sky and faint silhouetted queuing carts. Classic historical military art crossed with blackly funny 1990s tabletop dark fantasy army-book illustration. A hand-painted gouache and ink vignette, strong lively drawn contours, matte diffuse overcast daylight, deliberate broad opaque strokes and broken painted edges fading into unpainted pale washes at the sides. Restrained slate blue, red cloth and accents of brass. Clear action, readable masses when reduced to 380x214. No modern tank, no tracks, no labels or lettering, no frame, no cinematic glow, no CGI or poster gloss, no brown filter.
 
-A squat medieval iron-plated steam tank with round riveted turret, thick iron chimney and short brass cannon points skyward, enormous studded front wheels deeply sunk in a muddy road. Small engineer in feathered red cap angrily waving down at a farmer on a carthorse. Misty hedges.
+## 34 · A Stranded Steam Tank · 74 × 74
 
-[Stamp](masters/stamps/stranded_tank.png)
+`masters/stamps/stranded_tank.png`
 
-A squat armoured tank in side view with an outsized studded wheel, short cannon and a smoking chimney.
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Funnel and gun above mud. For the building called A Stranded Steam Tank in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-## 35. frozen mammoth
+## 35 · The Frozen Mammoth · 380 × 214
 
-[Painting](masters/paintings/frozen_mammoth.png)
+`masters/paintings/frozen_mammoth.png`
 
-Two small fur-clad hunters with picks and a torch discover a colossal shaggy sleeping woolly mammoth encased behind a wall of fractured ancient blue ice, the great coiling tusks and closed eye visible through the ice, snow dancing in the twilight.
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A torch reveals a Norscan howdah and the curve of an enormous tusk through blue ice. Very large prehistoric shaggy mammoth, hide and bone war tower, curving tusks beneath glacial ice, woollen clad northmen lit by a tiny warm fire, turquoise blue shadows. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-[Stamp](masters/stamps/frozen_mammoth.png)
+## 35 · The Frozen Mammoth · 74 × 74
 
-A shaggy mammoth head with two great curled tusks emerging from jagged ice.
+`masters/stamps/frozen_mammoth.png`
 
-## 36. doom divers
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Tusk in cracked ice. For the building called The Frozen Mammoth in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-[Painting](masters/paintings/doom_divers.png)
+## 36 · A Doom Diver Proving Ground · 380 × 214
 
-On a bare windy hillock, mischievous green goblin artillerymen pull back a great wooden slingshot. One grinning small goblin wearing a pointed steel helmet and crude red canvas bat wings is poised in its sling. A distant hillside bears a crude painted target, scraps of wreckage everywhere.
+`masters/paintings/doom_divers.png`
 
-[Stamp](masters/stamps/doom_divers.png)
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A winged Goblin waits in a taut sling while two spotters point towards opposite hills. Small lunatic green goblin in leather bat wings and pointed helmet sits between the two forks of a colossal wooden slingshot, dry rocky badlands. Red and black pennant. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-A forked timber slingshot firing a little spiked helmet with bat wings.
+## 36 · A Doom Diver Proving Ground · 74 × 74
 
-## 37. saint someone
+`masters/stamps/doom_divers.png`
 
-[Painting](masters/paintings/saint_someone.png)
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Winged Goblin in a sling. For the building called A Doom Diver Proving Ground in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-By candlelight in a dark timbered chapel, a gold reliquary shaped like a raised left hand with small red jewels stands on embroidered velvet. Three argumentative elderly clerics with different hats peer at it from either side. Pillars lost in smoke.
+## 37 · The Relic of Saint Someone · 380 × 214
 
-[Stamp](masters/stamps/saint_someone.png)
+`masters/paintings/saint_someone.png`
 
-A raised open left hand reliquary on a tiered plinth with three short rays.
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. Three rival clergy crowd a reliquary, each solemnly exhibiting a saint's left hand. Three furiously arguing rival priests with elaborately different gothic fantasy vestments, three gilded reliquaries with upright left hands, dark ecclesiastical interior, burgundy and ivory. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-## 38. restless field
+## 37 · The Relic of Saint Someone · 74 × 74
 
-[Painting](masters/paintings/restless_field.png)
+`masters/stamps/saint_someone.png`
 
-On a mist-covered battlefield at last light a gauntleted skeletal hand pushes through the furrows to grasp a broken rusty sword. Four decaying shields and tilted halberds dimly visible in the background. A distant candle held by a hooded witness. Ominous cold blue dusk.
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Upright hand in a reliquary. For the building called The Relic of Saint Someone in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-[Stamp](masters/stamps/restless_field.png)
+## 38 · A Field of the Restless Dead · 380 × 214
 
-A skeletal gauntlet rising from the soil clutching an upright broken sword.
+`masters/paintings/restless_field.png`
 
-## 39. maw shrine
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A roll-call lantern catches a single mailed hand raised above the mist. Thick cold bluish evening fog, dead battlefield with broken spears. One lantern at a roll call, contrast the warm parchment list with the dark iron hand. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-[Painting](masters/paintings/maw_shrine.png)
+## 38 · A Field of the Restless Dead · 74 × 74
 
-A huge crude circular pit lined with enormous blackened inward-pointing stone teeth gapes in a windblown steppe. Heavyset ogre cooks in stained aprons haul a slab of roasted meat towards the hungry pit. Banks of coals and bone stakes. Burnt orange firelight.
+`masters/stamps/restless_field.png`
 
-[Stamp](masters/stamps/maw_shrine.png)
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Hand rising through grass. For the building called A Field of the Restless Dead in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
-A round gaping black pit with broad jagged teeth and a bone disappearing into it.
+## 39 · A Shrine to the Great Maw · 380 × 214
 
-## 40. slave market
+`masters/paintings/maw_shrine.png`
 
-[Painting](masters/paintings/slave_market.png)
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. An Ogre cook sets the last place at a table that curves round an enormous stone gullet. Immense fanged sinkhole in a crag, grotesquely hulking pot-bellied ogre laying out a place setting, butcher's apron and iron gutplate, windswept pale steppes. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
 
-An abandoned slave auction yard in a black stone harbour town, a heavy pair of broken iron shackles and a weathered bound ledger with blank cover on a rough wooden auction block in the foreground. Wind stirs ragged purple awnings above empty cages. A pale streak of dawn on the sea.
+## 39 · A Shrine to the Great Maw · 74 × 74
 
-[Stamp](masters/stamps/slave_market.png)
+`masters/stamps/maw_shrine.png`
 
-A pair of open heavy iron shackles with a broken link between them.
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Toothed pit and fork. For the building called A Shrine to the Great Maw in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
 
+## 40 · A Deserted Slave Market · 380 × 214
+
+`masters/paintings/slave_market.png`
+
+Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. A torn ledger flaps against empty manacles. Purple awnings recede into the salt haze. Bleak abandoned seaside slave market of dark elves, wicked metal fetters, windblown ripped contracts with no readable letters in foreground, dark violet and salty light. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
+
+## 40 · A Deserted Slave Market · 74 × 74
+
+`masters/stamps/slave_market.png`
+
+Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Broken shackle on a ledger. For the building called A Deserted Slave Market in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.

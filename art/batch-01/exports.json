@@ -1,0 +1,262 @@
+[
+  {
+    "site": 1,
+    "name": "The False Beacon",
+    "source": "masters/paintings/false_beacon.png",
+    "source_sha256": "2c49fa1a0921e84aac6db952c0503ce18b990ecdaf0a25d71347b492777bd9be",
+    "path": "ui/eventpics/all/ulu_false_beacon.png",
+    "sha256": "3d50aacc7817f23fb0145e9980b15ba98593dc315f0d402e8868030487d218a2",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 1,
+    "name": "The False Beacon",
+    "source": "masters/stamps/false_beacon.png",
+    "source_sha256": "6ab4ee8ea6b1e489d7c8ec21b6ae363f1d9ade20d134cde834e00e27a9c424a9",
+    "path": "ui/buildings/icons/ulu_false_beacon.png",
+    "sha256": "da5e88ad077ebb0a0bc4d741b23170e9a53761111455e07dce8c29ff71ff1ff6",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 2,
+    "name": "The Last Loaf",
+    "source": "masters/paintings/last_loaf.png",
+    "source_sha256": "6b5a2a11fd465418010cc05f8d2a41fd2f2fd4d4efe810ca2982813fa581e573",
+    "path": "ui/eventpics/all/ulu_last_loaf.png",
+    "sha256": "866c61a32182cfa2fa364d5b9a7ab83a47ed79e15d15f97c9e5d95ac3ca81606",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 2,
+    "name": "The Last Loaf",
+    "source": "masters/stamps/last_loaf.png",
+    "source_sha256": "c227aac1f3325e87f894fe86db373a4c1440f33100f64667d8a579a29126e36e",
+    "path": "ui/buildings/icons/ulu_last_loaf.png",
+    "sha256": "02222a33f2c9c221b9a4408382d3a7677d39523eb87b69a8bc34837b13f821d0",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 3,
+    "name": "The Carrion Exchange",
+    "source": "masters/paintings/carrion_exchange.png",
+    "source_sha256": "4c6231f7d6a0295dcdc4e3681a487a3f8012656f38e0fd417ee7e557be39d55e",
+    "path": "ui/eventpics/all/ulu_carrion_exchange.png",
+    "sha256": "4f84ffbe75831cd5fc52624e6850c75272ed24767bde44fd5d9bf9b09244b551",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 3,
+    "name": "The Carrion Exchange",
+    "source": "masters/stamps/carrion_exchange.png",
+    "source_sha256": "8c9bcd4ae6a27c0537873e81be955587d88f3bfa31899c597319621a7a6fc4ad",
+    "path": "ui/buildings/icons/ulu_carrion_exchange.png",
+    "sha256": "1f4f3d0d28bad3e6ae5546f01998167376487632169146dc4b40edb2ecd316a9",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 4,
+    "name": "The Crooked Observatory",
+    "source": "masters/paintings/crooked_observatory.png",
+    "source_sha256": "5476837e28c8df1d796b6d467c5561a8e71f094539ce1a8cf4781264fdd3f863",
+    "path": "ui/eventpics/all/ulu_crooked_observatory.png",
+    "sha256": "12865ec73f4d71a2ee53754769028cf17a7fab1ca77832c24c11bfb977f35648",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 4,
+    "name": "The Crooked Observatory",
+    "source": "masters/stamps/crooked_observatory.png",
+    "source_sha256": "dc4de7aeaea3746cc4956afc9e877581b152c1015564b662208be443da940280",
+    "path": "ui/buildings/icons/ulu_crooked_observatory.png",
+    "sha256": "e44965c4bb494de47f6b205013f116e7d8c5446e57aa523a34abf889f51788d2",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 5,
+    "name": "The Lantern Road",
+    "source": "masters/paintings/lantern_road.png",
+    "source_sha256": "ceee868d5ffd8d0b62d4bdd5a50acf4da2b13bc605c3375004c83995436b702c",
+    "path": "ui/eventpics/all/ulu_lantern_road.png",
+    "sha256": "6b302af5aa8d897cfd456fee5e68ade9108de17f46b9f8633af8aabb08a5ff5e",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 5,
+    "name": "The Lantern Road",
+    "source": "masters/stamps/lantern_road.png",
+    "source_sha256": "ad4d9bf9132f94c5f1a71f44f60c749c9eaff6e0b7c08beedcdf91b9267e5713",
+    "path": "ui/buildings/icons/ulu_lantern_road.png",
+    "sha256": "0a4d62d91158cdb33e621af3bf2b2b5e2ff2cedbee76d6feb2a4ada11733723c",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 6,
+    "name": "The Second Muster",
+    "source": "masters/paintings/second_muster.png",
+    "source_sha256": "6dfa19c247d055be513adab777d190840dad670f60b77b8b8ff156f6498df3be",
+    "path": "ui/eventpics/all/ulu_second_muster.png",
+    "sha256": "1691478c6b1a24dd9ed3116a8d41be408d9bc5d13ce183a5ef6dca1dda26a66f",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 6,
+    "name": "The Second Muster",
+    "source": "masters/stamps/second_muster.png",
+    "source_sha256": "6a1c44ba94846354791cdd76259994dee4e18c7adfa7688763bc9b763973c287",
+    "path": "ui/buildings/icons/ulu_second_muster.png",
+    "sha256": "c3c9da6a060da62f9cf26537866411bbbb2bd479fb42dab1e8853197dc793eaf",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 7,
+    "name": "Shrine of Stromfels",
+    "source": "masters/paintings/shrine_of_stromfels.png",
+    "source_sha256": "ae99ee30b73f4ca261202fffef7e66bb2c9f68fecaa124145bd5430c5b6ce2aa",
+    "path": "ui/eventpics/all/ulu_shrine_of_stromfels.png",
+    "sha256": "5936bef4015d5395401286cb5be094dd11b4222f1a54db68faea0fd715bb8a06",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 7,
+    "name": "Shrine of Stromfels",
+    "source": "masters/stamps/shrine_of_stromfels.png",
+    "source_sha256": "185212161a12b17f55c95292bd992681c138090b75adf3aa9cc691831804e6b3",
+    "path": "ui/buildings/icons/ulu_shrine_of_stromfels.png",
+    "sha256": "49be9efe498d9f5043ef1a2cb54f867c8d8cc8dc10270295863b5920c1add27c",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 8,
+    "name": "A Gnoblar Scrapheap",
+    "source": "masters/paintings/gnoblar_scrapheap.png",
+    "source_sha256": "c02b2c44e063501841bff7283992ebd27ddd78a7630ff16a1289988252daafba",
+    "path": "ui/eventpics/all/ulu_gnoblar_scrapheap.png",
+    "sha256": "6c02a80a67ca645399ee955ea0bda4bef5a438d1d34318d6573aa0120a676f8e",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 8,
+    "name": "A Gnoblar Scrapheap",
+    "source": "masters/stamps/gnoblar_scrapheap.png",
+    "source_sha256": "07ff5a2eae0c6268a0c18f229b79fb7784e1ef0674629a34533adad608e18e0c",
+    "path": "ui/buildings/icons/ulu_gnoblar_scrapheap.png",
+    "sha256": "b1ea2a159d14e3677c64130c24fc3144927187f6dbe6dc7e3d8df63efd2674fe",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 9,
+    "name": "The Black Coach",
+    "source": "masters/paintings/black_coach.png",
+    "source_sha256": "51ec6bad609e64b734ac93a2e05d37d10d10ce41494c4f299b38172eb25b832f",
+    "path": "ui/eventpics/all/ulu_black_coach.png",
+    "sha256": "341f28f7f6f1200c319b4f095d4c469730b9043ea193ccc18b58451283609b93",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 9,
+    "name": "The Black Coach",
+    "source": "masters/stamps/black_coach.png",
+    "source_sha256": "f894e0c285cb604892db52eb7b5151d465da5b1d3fea781f5e2914a76fd741cd",
+    "path": "ui/buildings/icons/ulu_black_coach.png",
+    "sha256": "ad53d3e1b56337fe2ff8100ec5e9ae225a5e0d6b8debce18623825dc1137ee5f",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 10,
+    "name": "Red Crown Encampment",
+    "source": "masters/paintings/red_crown_encampment.png",
+    "source_sha256": "3d29ddcc2faaf060ad179320cbb2d3eaddb08961a7cca41d67821bcdfa43e809",
+    "path": "ui/eventpics/all/ulu_red_crown_encampment.png",
+    "sha256": "376bd7d85a51b06e6338ed03bc0b38aa1ba658fa7f7162ec8b86c35dbdbbbc10",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 10,
+    "name": "Red Crown Encampment",
+    "source": "masters/stamps/red_crown_encampment.png",
+    "source_sha256": "f6e81172b4f699e091dc63e4e6d3a1156f698a03cd7cf0f623d110b1a8423f39",
+    "path": "ui/buildings/icons/ulu_red_crown_encampment.png",
+    "sha256": "abe230780e269270b25297448845a5368fd9071e3e3b51e011e7131e67f88c10",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  }
+]

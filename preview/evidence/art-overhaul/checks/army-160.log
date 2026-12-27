@@ -1,0 +1,29 @@
+embedded false 570 286
+POOL ulu_grn_veh_last_lap
+POOL ulu_grn_mon_crag_eater
+POOL ulu_emp_veh_last_tram
+POOL ulu_bst_inf_witnesses
+ok
+button_mercenary_recruit_renown 1021 1055 55 55 9
+wh3_dlc29_vmp_cha_nagash
+ulu_bst_inf_witnesses
+wh2_dlc09_tmb_inf_tomb_guard_0
+wh3_dlc29_vmp_inf_spirit_host
+wh3_dlc29_vmp_inf_spirit_host
+wh2_dlc09_tmb_inf_skeleton_spearmen_0
+wh2_dlc09_tmb_inf_skeleton_spearmen_0
+wh2_dlc11_cst_inf_zombie_gunnery_mob_0
+wh2_dlc11_cst_inf_zombie_gunnery_mob_0
+wh_main_vmp_cav_black_knights_0
+ulu_grn_mon_crag_eater
+wh3_dlc29_vmp_mon_morghast_harbingers
+ulu_emp_veh_last_tram
+ulu_grn_veh_last_lap
+wh2_dlc11_cst_art_mortar
+ok
+embedded true 581 276 77.05078125
+ok
+SITE wh3_main_combi_region_black_pyramid_of_nagash inn inn 0
+STATE 1 6150 inn 0 nil nil 0
+ulu_lastnight wh_main_effect_public_order_base=0
+ok

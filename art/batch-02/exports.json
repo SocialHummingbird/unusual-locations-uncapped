@@ -1,0 +1,262 @@
+[
+  {
+    "site": 11,
+    "name": "Clan Moulder Breeding Pits",
+    "source": "masters/paintings/moulder_pits.png",
+    "source_sha256": "fb6c03ae1671dbac1f37f9a4b37b3e7743add46d77f4a5ea0be7dafd09392283",
+    "path": "ui/eventpics/all/ulu_moulder_pits.png",
+    "sha256": "40027fe1bd8996a4cd8b0e9c9e01c3582f759bd579ae96eb109a951074ef1290",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 11,
+    "name": "Clan Moulder Breeding Pits",
+    "source": "masters/stamps/moulder_pits.png",
+    "source_sha256": "c9aab264ce0dc0e35e0d72c2c1bb2e9d4f396b2dd189ee6c251f10d24777caa1",
+    "path": "ui/buildings/icons/ulu_moulder_pits.png",
+    "sha256": "6ecd6a531cb1e6f6239585f4c35b3b1b5563abd2ec1a65de1e9bcb27d44ae9c8",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 12,
+    "name": "Mad Cap Mushroom Caverns",
+    "source": "masters/paintings/mushroom_caverns.png",
+    "source_sha256": "7c342b41bab7c69fdcddb2514501eb86267a71a35e7d5566e92847bf6297690e",
+    "path": "ui/eventpics/all/ulu_mushroom_caverns.png",
+    "sha256": "a1b7cee1e05ff3b6e5f7cc56daa6b1b45e92e0cfdcb1d2229c57f2c39aa32178",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 12,
+    "name": "Mad Cap Mushroom Caverns",
+    "source": "masters/stamps/mushroom_caverns.png",
+    "source_sha256": "9ba35b0e8ce1d80ef6df53185f9a34cfffe8a168fe89240da9ef59c6dfb64524",
+    "path": "ui/buildings/icons/ulu_mushroom_caverns.png",
+    "sha256": "c861cff386abb0cb24abf984f580a683d4fbc3e9bab55367695449eb37a850f0",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 13,
+    "name": "The Moon Empress’s Roost",
+    "source": "masters/paintings/moon_roost.png",
+    "source_sha256": "af7e9fe2edc8cf9fd9a09406bec0982a8772279b5b43c89ad03b473ebaabe486",
+    "path": "ui/eventpics/all/ulu_moon_roost.png",
+    "sha256": "64a386155a2279ee904b41a661b172f9553f6ab093d1767a6fd07722ccf1783a",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 13,
+    "name": "The Moon Empress’s Roost",
+    "source": "masters/stamps/moon_roost.png",
+    "source_sha256": "1e214338991812e8dd34a4c0c077c410e56fb8fb5eafe50eb822517c9846057d",
+    "path": "ui/buildings/icons/ulu_moon_roost.png",
+    "sha256": "1497ed5e6e1311e3b83af841f695f9f41f9bffa389911040f12944c4a7292bcb",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 14,
+    "name": "A Garden of Morr",
+    "source": "masters/paintings/morr_garden.png",
+    "source_sha256": "5a2ad5ca09738da0e7cb70aee192323e43a1d1b2e828807d56cbad8d2afdd128",
+    "path": "ui/eventpics/all/ulu_morr_garden.png",
+    "sha256": "57840e466ebb3a5910031578656a7443395e83951620d0aa0a455e8684a0aba7",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 14,
+    "name": "A Garden of Morr",
+    "source": "masters/stamps/morr_garden.png",
+    "source_sha256": "666c81e03d2bc822afe497d07e1011a146096121eec98a28f9e16809de782876",
+    "path": "ui/buildings/icons/ulu_morr_garden.png",
+    "sha256": "31c7fa9d12ece36852c8cef2df16ca0151848b0e37c1c6f111b4a62bfbb3b45b",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 15,
+    "name": "A Cult of Sotek Sacrificial Pit",
+    "source": "masters/paintings/sotek_pit.png",
+    "source_sha256": "6b156630f51dbd779bfa49fb1ea974802a940f00fa5c4e347b20c9434b8c7491",
+    "path": "ui/eventpics/all/ulu_sotek_pit.png",
+    "sha256": "b8f0b06c9e2bc21f78763209e1c7a535e69c8c8ee9e8e5d3594e579dc5f75e79",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 15,
+    "name": "A Cult of Sotek Sacrificial Pit",
+    "source": "masters/stamps/sotek_pit.png",
+    "source_sha256": "9486887e76e40ef56ece2deaec9eff0c269a114787e5f57f91326f951aa59a67",
+    "path": "ui/buildings/icons/ulu_sotek_pit.png",
+    "sha256": "77ba3ac8edd581b2216940838a7bc6d8212537ecb0cfd2b92c4490a8836f7a9c",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 16,
+    "name": "A Dwarfen Engineers’ Workshop",
+    "source": "masters/paintings/engineers_workshop.png",
+    "source_sha256": "8ebf83954b9db50de40e8ab152cae621de0869dc199908c6b8ab9d7a3fc9b4e1",
+    "path": "ui/eventpics/all/ulu_engineers_workshop.png",
+    "sha256": "66fe7b97cf9cfc4c57002a4d37233556133fae7f7a87bbf62349156bd8b334d2",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 16,
+    "name": "A Dwarfen Engineers’ Workshop",
+    "source": "masters/stamps/engineers_workshop.png",
+    "source_sha256": "db195aaacbde8c78a3760a16048747a52460af2dddb9da674b4cab4f3ffd2a23",
+    "path": "ui/buildings/icons/ulu_engineers_workshop.png",
+    "sha256": "0bec2041d7008ae305d6ce33350b0a0d578f21610cabff885b8510d71d069976",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 17,
+    "name": "An Akshina Safe House",
+    "source": "masters/paintings/akshina_house.png",
+    "source_sha256": "cf75b25bcf42ae8f55797eebe7b146ebf32e0429d819845c3bcab7a03b86dc01",
+    "path": "ui/eventpics/all/ulu_akshina_house.png",
+    "sha256": "9dff0d8572440f955a8f4a0cda7046c9ebf6b4a96f977eb72d0961570b3fca7f",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 17,
+    "name": "An Akshina Safe House",
+    "source": "masters/stamps/akshina_house.png",
+    "source_sha256": "64a7f2e2aba73b177a29bab3d42cb54545dffc8b797654598cf2fb8bcf23ff5f",
+    "path": "ui/buildings/icons/ulu_akshina_house.png",
+    "sha256": "0c7f610e55b1ae3528da69990c53e1d1f678bdd90406acb3b5dd3ce53d43d84e",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 18,
+    "name": "A Temple of Manann",
+    "source": "masters/paintings/manann_temple.png",
+    "source_sha256": "ddeef358fbfc088e76bb8505470490ab667b4d848a7ee4b11d17465a791f2809",
+    "path": "ui/eventpics/all/ulu_manann_temple.png",
+    "sha256": "d970e612047ef0abfcda101136f1118bf8c3f049c91cb18fd8da5c7fe90f02f9",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 18,
+    "name": "A Temple of Manann",
+    "source": "masters/stamps/manann_temple.png",
+    "source_sha256": "c6175bef8805ab5718690f2146194e42312b5de560e93996a1574df67c507fc0",
+    "path": "ui/buildings/icons/ulu_manann_temple.png",
+    "sha256": "d6e842879752dc44c7a2f471bb0cc71b93d7ce47f8ef5997dceb34166eb9177a",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 19,
+    "name": "A Blood Dragon’s Challenge",
+    "source": "masters/paintings/dragon_challenge.png",
+    "source_sha256": "82d3d4fe777772a863be8c53c91cfcc0181fedf90b50eda0f83a982edde1fde5",
+    "path": "ui/eventpics/all/ulu_dragon_challenge.png",
+    "sha256": "d19bc1cef322766b00bdac4db1e478505041ef12e948a50a48e1b7dc79b09032",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 19,
+    "name": "A Blood Dragon’s Challenge",
+    "source": "masters/stamps/dragon_challenge.png",
+    "source_sha256": "ea263abb3c90661c926d7e3ec56366a26424757ce3164da6a3391bbd225f8d69",
+    "path": "ui/buildings/icons/ulu_dragon_challenge.png",
+    "sha256": "187e9529dcc3055f4daad0645bcc4b597a5399fda7c6ae7732dcdb432aad7db6",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 20,
+    "name": "A Troupe of Wardancers",
+    "source": "masters/paintings/wardancers.png",
+    "source_sha256": "086701bc28b0a70522f648b5dc7891426a5760985b8361777dbfba98010a1068",
+    "path": "ui/eventpics/all/ulu_wardancers.png",
+    "sha256": "2c1627a9c24f0a2d8ae0580f48e65fb4f8d796c9ba9e51ccb03345cf87157a47",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 20,
+    "name": "A Troupe of Wardancers",
+    "source": "masters/stamps/wardancers.png",
+    "source_sha256": "da094a720f5c3bd32946351833b7715a145a203e1801b5275e8a905c7837a2cb",
+    "path": "ui/buildings/icons/ulu_wardancers.png",
+    "sha256": "1b5813d46521bd74a273b1579e7293e91ae850cb50e291b394e075bad85c7423",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  }
+]

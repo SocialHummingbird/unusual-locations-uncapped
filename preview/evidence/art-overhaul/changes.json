@@ -1,0 +1,1502 @@
+[
+  {
+    "site": 1,
+    "design": "The False Beacon",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_false_beacon.png",
+    "master": "../../../art/batch-01/masters/paintings/false_beacon.png",
+    "old_sha256": "4ac7a3287ab31a783452910013e980dc31effb69e5a6e7361d6f66e6d0086bc5",
+    "sha256": "3d50aacc7817f23fb0145e9980b15ba98593dc315f0d402e8868030487d218a2",
+    "screenshot": "160/events/01-beacon.png"
+  },
+  {
+    "site": 1,
+    "design": "The False Beacon",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_false_beacon.png",
+    "master": "../../../art/batch-01/masters/stamps/false_beacon.png",
+    "old_sha256": "a5a8aaf4cd466650d74e898230dfc7fb085a197e39e459410acedf90d7f6d0f1",
+    "sha256": "da5e88ad077ebb0a0bc4d741b23170e9a53761111455e07dce8c29ff71ff1ff6",
+    "screenshot": "160/png/01-beacon.png"
+  },
+  {
+    "site": 2,
+    "design": "The Last Loaf",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_last_loaf.png",
+    "master": "../../../art/batch-01/masters/paintings/last_loaf.png",
+    "old_sha256": "78633106f78f81ed4ad91995d33f4ffb1049e56b4707dd333170bffd6c6a05d3",
+    "sha256": "866c61a32182cfa2fa364d5b9a7ab83a47ed79e15d15f97c9e5d95ac3ca81606",
+    "screenshot": "160/events/02-loaf.png"
+  },
+  {
+    "site": 2,
+    "design": "The Last Loaf",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_last_loaf.png",
+    "master": "../../../art/batch-01/masters/stamps/last_loaf.png",
+    "old_sha256": "d9ad1796e6ef5da9bff2c064af835acdc515895a1e03d75a7548a0a64ccf2d90",
+    "sha256": "02222a33f2c9c221b9a4408382d3a7677d39523eb87b69a8bc34837b13f821d0",
+    "screenshot": "160/png/02-loaf.png"
+  },
+  {
+    "site": 3,
+    "design": "The Carrion Exchange",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_carrion_exchange.png",
+    "master": "../../../art/batch-01/masters/paintings/carrion_exchange.png",
+    "old_sha256": "070654c42ae66918a5cb91c0243d7e8cee5c506c48e774c0d56c3ed9f6e060fe",
+    "sha256": "4f84ffbe75831cd5fc52624e6850c75272ed24767bde44fd5d9bf9b09244b551",
+    "screenshot": "160/events/03-exchange.png"
+  },
+  {
+    "site": 3,
+    "design": "The Carrion Exchange",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_carrion_exchange.png",
+    "master": "../../../art/batch-01/masters/stamps/carrion_exchange.png",
+    "old_sha256": "5a1f12c100f2ba7688cada8810458bd9431a0c2d746b174edfd7429cda457b06",
+    "sha256": "1f4f3d0d28bad3e6ae5546f01998167376487632169146dc4b40edb2ecd316a9",
+    "screenshot": "160/png/03-exchange.png"
+  },
+  {
+    "site": 4,
+    "design": "The Crooked Observatory",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_crooked_observatory.png",
+    "master": "../../../art/batch-01/masters/paintings/crooked_observatory.png",
+    "old_sha256": "02c480a793f066b0412b0f2cbc81c0df969600ce5ddc23ac4e8d6244d991ef22",
+    "sha256": "12865ec73f4d71a2ee53754769028cf17a7fab1ca77832c24c11bfb977f35648",
+    "screenshot": "160/events/04-observatory.png"
+  },
+  {
+    "site": 4,
+    "design": "The Crooked Observatory",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_crooked_observatory.png",
+    "master": "../../../art/batch-01/masters/stamps/crooked_observatory.png",
+    "old_sha256": "10475fe91478b8b2a2b2e208a2ecb0b7d00897725f0680b72440508a1d5cc17f",
+    "sha256": "e44965c4bb494de47f6b205013f116e7d8c5446e57aa523a34abf889f51788d2",
+    "screenshot": "160/png/04-observatory.png"
+  },
+  {
+    "site": 5,
+    "design": "The Lantern Road",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_lantern_road.png",
+    "master": "../../../art/batch-01/masters/paintings/lantern_road.png",
+    "old_sha256": "cdcd60d7e25926dbec5b2ed734a983207feb7ebb8133cc7f2c8f7e8bcf114e3e",
+    "sha256": "6b302af5aa8d897cfd456fee5e68ade9108de17f46b9f8633af8aabb08a5ff5e",
+    "screenshot": "160/events/05-lanterns.png"
+  },
+  {
+    "site": 5,
+    "design": "The Lantern Road",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_lantern_road.png",
+    "master": "../../../art/batch-01/masters/stamps/lantern_road.png",
+    "old_sha256": "d50528849b87ff400125240e0afef997ee4704d9d20c6632cd389713f2db08b2",
+    "sha256": "0a4d62d91158cdb33e621af3bf2b2b5e2ff2cedbee76d6feb2a4ada11733723c",
+    "screenshot": "160/png/05-lanterns.png"
+  },
+  {
+    "site": 6,
+    "design": "The Second Muster",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_second_muster.png",
+    "master": "../../../art/batch-01/masters/paintings/second_muster.png",
+    "old_sha256": "d8ede2eb2be20fc80005e8b16c5a263032a1c3b8146655a4f6eee488f874a50b",
+    "sha256": "1691478c6b1a24dd9ed3116a8d41be408d9bc5d13ce183a5ef6dca1dda26a66f",
+    "screenshot": "160/events/06-muster.png"
+  },
+  {
+    "site": 6,
+    "design": "The Second Muster",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_second_muster.png",
+    "master": "../../../art/batch-01/masters/stamps/second_muster.png",
+    "old_sha256": "a912f8aafcf93fbda791f77163a270b12a2f2284412e89148bacb95a53158098",
+    "sha256": "c3c9da6a060da62f9cf26537866411bbbb2bd479fb42dab1e8853197dc793eaf",
+    "screenshot": "160/png/06-muster.png"
+  },
+  {
+    "site": 7,
+    "design": "Shrine of Stromfels",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_shrine_of_stromfels.png",
+    "master": "../../../art/batch-01/masters/paintings/shrine_of_stromfels.png",
+    "old_sha256": "359114c6da021cfa63d5ab0a81a539033c0bfce15bdcdf837fb2d8344c65eaed",
+    "sha256": "5936bef4015d5395401286cb5be094dd11b4222f1a54db68faea0fd715bb8a06",
+    "screenshot": "160/events/07-stromfels.png"
+  },
+  {
+    "site": 7,
+    "design": "Shrine of Stromfels",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_shrine_of_stromfels.png",
+    "master": "../../../art/batch-01/masters/stamps/shrine_of_stromfels.png",
+    "old_sha256": "2e92ffabea1eb07a3fa4d797b3f012bf751a7c1919e5af0688c3b3cae73ad1f3",
+    "sha256": "49be9efe498d9f5043ef1a2cb54f867c8d8cc8dc10270295863b5920c1add27c",
+    "screenshot": "160/png/07-stromfels.png"
+  },
+  {
+    "site": 8,
+    "design": "A Gnoblar Scrapheap",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_gnoblar_scrapheap.png",
+    "master": "../../../art/batch-01/masters/paintings/gnoblar_scrapheap.png",
+    "old_sha256": "25319b4a9b1c71e01d2fe239b833c69efdc24e273ce3d77dfb3d35e6f449b7ad",
+    "sha256": "6c02a80a67ca645399ee955ea0bda4bef5a438d1d34318d6573aa0120a676f8e",
+    "screenshot": "160/events/08-scrap.png"
+  },
+  {
+    "site": 8,
+    "design": "A Gnoblar Scrapheap",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_gnoblar_scrapheap.png",
+    "master": "../../../art/batch-01/masters/stamps/gnoblar_scrapheap.png",
+    "old_sha256": "6b88231a3794fef386acdca4c8a17424de49c6e1cb78a359d80aab2c6242611e",
+    "sha256": "b1ea2a159d14e3677c64130c24fc3144927187f6dbe6dc7e3d8df63efd2674fe",
+    "screenshot": "160/png/08-scrap.png"
+  },
+  {
+    "site": 9,
+    "design": "The Black Coach",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_black_coach.png",
+    "master": "../../../art/batch-01/masters/paintings/black_coach.png",
+    "old_sha256": "708fcea399c2e914d8a28674aa5a2d6d72e70aa32004dc75c35c92cb1ab9879d",
+    "sha256": "341f28f7f6f1200c319b4f095d4c469730b9043ea193ccc18b58451283609b93",
+    "screenshot": "160/events/09-coach.png"
+  },
+  {
+    "site": 9,
+    "design": "The Black Coach",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_black_coach.png",
+    "master": "../../../art/batch-01/masters/stamps/black_coach.png",
+    "old_sha256": "bd4c55344fc81e5fcdb5bbd4f3f90da5f58b45c78cc0d2e952ecee779e8d9acb",
+    "sha256": "ad53d3e1b56337fe2ff8100ec5e9ae225a5e0d6b8debce18623825dc1137ee5f",
+    "screenshot": "160/png/09-coach.png"
+  },
+  {
+    "site": 10,
+    "design": "Red Crown Encampment",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_red_crown_encampment.png",
+    "master": "../../../art/batch-01/masters/paintings/red_crown_encampment.png",
+    "old_sha256": "a9675373e5e62543dcd0f99aa198b939c9a8a5d51dc772a9d0241eecb90fc742",
+    "sha256": "376bd7d85a51b06e6338ed03bc0b38aa1ba658fa7f7162ec8b86c35dbdbbbc10",
+    "screenshot": "160/events/10-crown.png"
+  },
+  {
+    "site": 10,
+    "design": "Red Crown Encampment",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_red_crown_encampment.png",
+    "master": "../../../art/batch-01/masters/stamps/red_crown_encampment.png",
+    "old_sha256": "a3c11595490ff75e65244b1eb3ff82b6c3f832f93733c02e040f52cb65bb759a",
+    "sha256": "abe230780e269270b25297448845a5368fd9071e3e3b51e011e7131e67f88c10",
+    "screenshot": "160/png/10-crown.png"
+  },
+  {
+    "site": 11,
+    "design": "Clan Moulder Breeding Pits",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_moulder_pits.png",
+    "master": "../../../art/batch-02/masters/paintings/moulder_pits.png",
+    "old_sha256": "c8ce8ea4cb4689b278143be747338337196077870f6759f96d4cd31d084bfaf8",
+    "sha256": "40027fe1bd8996a4cd8b0e9c9e01c3582f759bd579ae96eb109a951074ef1290",
+    "screenshot": "160/events/11-pits.png"
+  },
+  {
+    "site": 11,
+    "design": "Clan Moulder Breeding Pits",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_moulder_pits.png",
+    "master": "../../../art/batch-02/masters/stamps/moulder_pits.png",
+    "old_sha256": "d08b5bb139090125d880dba68911c911fe49bde816e0daa93199c44194b13e4d",
+    "sha256": "6ecd6a531cb1e6f6239585f4c35b3b1b5563abd2ec1a65de1e9bcb27d44ae9c8",
+    "screenshot": "160/png/11-pits.png"
+  },
+  {
+    "site": 12,
+    "design": "Mad Cap Mushroom Caverns",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_mushroom_caverns.png",
+    "master": "../../../art/batch-02/masters/paintings/mushroom_caverns.png",
+    "old_sha256": "77f8c54abe84bbcdcf9602860847cd5d910630789e45aa57b1ff06d32930f96a",
+    "sha256": "a1b7cee1e05ff3b6e5f7cc56daa6b1b45e92e0cfdcb1d2229c57f2c39aa32178",
+    "screenshot": "160/events/12-caps.png"
+  },
+  {
+    "site": 12,
+    "design": "Mad Cap Mushroom Caverns",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_mushroom_caverns.png",
+    "master": "../../../art/batch-02/masters/stamps/mushroom_caverns.png",
+    "old_sha256": "aa602cffd71d2a7784b0c8df1fd64ab762b5550e207e466e30731fee5bf3863f",
+    "sha256": "c861cff386abb0cb24abf984f580a683d4fbc3e9bab55367695449eb37a850f0",
+    "screenshot": "160/png/12-caps.png"
+  },
+  {
+    "site": 13,
+    "design": "The Moon Empress’s Roost",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_moon_roost.png",
+    "master": "../../../art/batch-02/masters/paintings/moon_roost.png",
+    "old_sha256": "8895588c6c997bd3ae272d57619b0561b0a3af6579aecbebe13863caa8e5e342",
+    "sha256": "64a386155a2279ee904b41a661b172f9553f6ab093d1767a6fd07722ccf1783a",
+    "screenshot": "160/events/13-roost.png"
+  },
+  {
+    "site": 13,
+    "design": "The Moon Empress’s Roost",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_moon_roost.png",
+    "master": "../../../art/batch-02/masters/stamps/moon_roost.png",
+    "old_sha256": "fb7ac7deff97dfc5382fded0c98a4aa8f9244df67933e5ededfcfbc493396b87",
+    "sha256": "1497ed5e6e1311e3b83af841f695f9f41f9bffa389911040f12944c4a7292bcb",
+    "screenshot": "160/png/13-roost.png"
+  },
+  {
+    "site": 14,
+    "design": "A Garden of Morr",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_morr_garden.png",
+    "master": "../../../art/batch-02/masters/paintings/morr_garden.png",
+    "old_sha256": "1ded65f4efb18f0e9455b5f75858ef319257848ac13553eca210f47b43e51473",
+    "sha256": "57840e466ebb3a5910031578656a7443395e83951620d0aa0a455e8684a0aba7",
+    "screenshot": "160/events/14-garden.png"
+  },
+  {
+    "site": 14,
+    "design": "A Garden of Morr",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_morr_garden.png",
+    "master": "../../../art/batch-02/masters/stamps/morr_garden.png",
+    "old_sha256": "b1232a813008d3cf7f2c002c2d8696a7227bbfd6f327b3d02193ead62325259a",
+    "sha256": "31c7fa9d12ece36852c8cef2df16ca0151848b0e37c1c6f111b4a62bfbb3b45b",
+    "screenshot": "160/png/14-garden.png"
+  },
+  {
+    "site": 15,
+    "design": "A Cult of Sotek Sacrificial Pit",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_sotek_pit.png",
+    "master": "../../../art/batch-02/masters/paintings/sotek_pit.png",
+    "old_sha256": "3e6d8d86ef633c408572c0282f564689c1283bff52daf08197881c3f50048a76",
+    "sha256": "b8f0b06c9e2bc21f78763209e1c7a535e69c8c8ee9e8e5d3594e579dc5f75e79",
+    "screenshot": "160/events/15-sotek.png"
+  },
+  {
+    "site": 15,
+    "design": "A Cult of Sotek Sacrificial Pit",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_sotek_pit.png",
+    "master": "../../../art/batch-02/masters/stamps/sotek_pit.png",
+    "old_sha256": "71a5bbbc0cf7af34130d64090fd9e71ca52b8264616b2e5c12651c70ad877632",
+    "sha256": "77ba3ac8edd581b2216940838a7bc6d8212537ecb0cfd2b92c4490a8836f7a9c",
+    "screenshot": "160/png/15-sotek.png"
+  },
+  {
+    "site": 16,
+    "design": "A Dwarfen Engineers’ Workshop",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_engineers_workshop.png",
+    "master": "../../../art/batch-02/masters/paintings/engineers_workshop.png",
+    "old_sha256": "f2877983faa413c890b742274cfd29097de7b0b3817896d3afe2fd22c2befe0d",
+    "sha256": "66fe7b97cf9cfc4c57002a4d37233556133fae7f7a87bbf62349156bd8b334d2",
+    "screenshot": "160/events/16-workshop.png"
+  },
+  {
+    "site": 16,
+    "design": "A Dwarfen Engineers’ Workshop",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_engineers_workshop.png",
+    "master": "../../../art/batch-02/masters/stamps/engineers_workshop.png",
+    "old_sha256": "5a941990e9af8061eb7e41a8de2a955aeec00c67b8deaf2e3d553ce8ac7e2b03",
+    "sha256": "0bec2041d7008ae305d6ce33350b0a0d578f21610cabff885b8510d71d069976",
+    "screenshot": "160/png/16-workshop.png"
+  },
+  {
+    "site": 17,
+    "design": "An Akshina Safe House",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_akshina_house.png",
+    "master": "../../../art/batch-02/masters/paintings/akshina_house.png",
+    "old_sha256": "a5647b579fe88d4262a79acbaf966657ca1a9bec3e89c7b10a7bb9d2f708db4f",
+    "sha256": "9dff0d8572440f955a8f4a0cda7046c9ebf6b4a96f977eb72d0961570b3fca7f",
+    "screenshot": "160/events/17-akshina.png"
+  },
+  {
+    "site": 17,
+    "design": "An Akshina Safe House",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_akshina_house.png",
+    "master": "../../../art/batch-02/masters/stamps/akshina_house.png",
+    "old_sha256": "dbc90bb034e72624903c92befac718f0ec0fc31281c27c1fc3f213700763e1e7",
+    "sha256": "0c7f610e55b1ae3528da69990c53e1d1f678bdd90406acb3b5dd3ce53d43d84e",
+    "screenshot": "160/png/17-akshina.png"
+  },
+  {
+    "site": 18,
+    "design": "A Temple of Manann",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_manann_temple.png",
+    "master": "../../../art/batch-02/masters/paintings/manann_temple.png",
+    "old_sha256": "75effdc1aaa389120e65a9bba98e15c0121aa5c7c4a0e2d4c37c60d390689cef",
+    "sha256": "d970e612047ef0abfcda101136f1118bf8c3f049c91cb18fd8da5c7fe90f02f9",
+    "screenshot": "160/events/18-manann.png"
+  },
+  {
+    "site": 18,
+    "design": "A Temple of Manann",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_manann_temple.png",
+    "master": "../../../art/batch-02/masters/stamps/manann_temple.png",
+    "old_sha256": "cf747bcc975ee893d85abcbfa2ef75cf32c4512d269706967aa524d5c40ed64c",
+    "sha256": "d6e842879752dc44c7a2f471bb0cc71b93d7ce47f8ef5997dceb34166eb9177a",
+    "screenshot": "160/png/18-manann.png"
+  },
+  {
+    "site": 19,
+    "design": "A Blood Dragon’s Challenge",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_dragon_challenge.png",
+    "master": "../../../art/batch-02/masters/paintings/dragon_challenge.png",
+    "old_sha256": "fa7df879065bc0d0d756a09120d3a3a3225a07cdd0ab7ba9a6b90c50bbc84941",
+    "sha256": "d19bc1cef322766b00bdac4db1e478505041ef12e948a50a48e1b7dc79b09032",
+    "screenshot": "160/events/19-dragon.png"
+  },
+  {
+    "site": 19,
+    "design": "A Blood Dragon’s Challenge",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_dragon_challenge.png",
+    "master": "../../../art/batch-02/masters/stamps/dragon_challenge.png",
+    "old_sha256": "2f8595af85b290c74455de43c60ec756c93c222274a2f876f38ef0836916d728",
+    "sha256": "187e9529dcc3055f4daad0645bcc4b597a5399fda7c6ae7732dcdb432aad7db6",
+    "screenshot": "160/png/19-dragon.png"
+  },
+  {
+    "site": 20,
+    "design": "A Troupe of Wardancers",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_wardancers.png",
+    "master": "../../../art/batch-02/masters/paintings/wardancers.png",
+    "old_sha256": "a405c19d87abd8c5b200506484a708adffd9a03ecba460e28186a9c686dc24d3",
+    "sha256": "2c1627a9c24f0a2d8ae0580f48e65fb4f8d796c9ba9e51ccb03345cf87157a47",
+    "screenshot": "160/events/20-dancers.png"
+  },
+  {
+    "site": 20,
+    "design": "A Troupe of Wardancers",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_wardancers.png",
+    "master": "../../../art/batch-02/masters/stamps/wardancers.png",
+    "old_sha256": "1de5ece3cf97c309cd2389a454bef70b5e0d98887e76ed9bf1e6adea434d692f",
+    "sha256": "1b5813d46521bd74a273b1579e7293e91ae850cb50e291b394e075bad85c7423",
+    "screenshot": "160/png/20-dancers.png"
+  },
+  {
+    "site": 21,
+    "design": "A Forgotten Cask of Bugman’s XXXXXX",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_bugmans_cask.png",
+    "master": "../../../art/batch-03/masters/paintings/bugmans_cask.png",
+    "old_sha256": "4300e3d3aa289c54cec62d9a018ce2591100379d19b970c1a9d209e2b141b87c",
+    "sha256": "07e16219bd4d9bd6eefcef0cfdc3adc24f61c1c99eeb9e553548023d1e37bf10",
+    "screenshot": "160/events/21-cask.png"
+  },
+  {
+    "site": 21,
+    "design": "A Forgotten Cask of Bugman’s XXXXXX",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_bugmans_cask.png",
+    "master": "../../../art/batch-03/masters/stamps/bugmans_cask.png",
+    "old_sha256": "ff3b5c3e0bbe9e7d373b805b73c8bb37cd19af3c8d14600fc6ac1ee2beab8be3",
+    "sha256": "faf446e5b02d799c321cfc3cf75793e304c45e5d312381192c34ee03efa38d92",
+    "screenshot": "160/png/21-cask.png"
+  },
+  {
+    "site": 22,
+    "design": "A Slayer’s Last Stand",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_slayer_cairn.png",
+    "master": "../../../art/batch-03/masters/paintings/slayer_cairn.png",
+    "old_sha256": "5030276217e5e3253ad2d4cd5cc10991bfaa5727d3fba7fd25faa5d0b6f202d9",
+    "sha256": "5e214d6c9d236063e0cf97442e1c2fe9517f4ad8cbe34a60cd0d421ca32b30e6",
+    "screenshot": "160/events/22-cairn.png"
+  },
+  {
+    "site": 22,
+    "design": "A Slayer’s Last Stand",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_slayer_cairn.png",
+    "master": "../../../art/batch-03/masters/stamps/slayer_cairn.png",
+    "old_sha256": "01020f942343b4a4ad9450acae9b7f3ff649bf479b9eedcba64ff2823961c6ca",
+    "sha256": "0d46706ce59d9982b595b3db9e1429f71c2e64465041a007a589b1f254a5e653",
+    "screenshot": "160/png/22-cairn.png"
+  },
+  {
+    "site": 23,
+    "design": "A Stranded Dwarfen Gyrocopter",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_stranded_gyro.png",
+    "master": "../../../art/batch-03/masters/paintings/stranded_gyro.png",
+    "old_sha256": "6093c66f0ce22a5e058d713b6e395d4af50044225b261772dac59ed92b6fd723",
+    "sha256": "147a297883c666f0d83397a84abee00524f7e90f34224098ef5dea15bdfcf329",
+    "screenshot": "160/events/23-gyro.png"
+  },
+  {
+    "site": 23,
+    "design": "A Stranded Dwarfen Gyrocopter",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_stranded_gyro.png",
+    "master": "../../../art/batch-03/masters/stamps/stranded_gyro.png",
+    "old_sha256": "7ff421a7d1287a150dcc9aed54754b1bf849db4eb23a91515b7dc6e20f65ad29",
+    "sha256": "e40fc5cd380a85521a6a86110a0cfabb7e92c039398cbb067753ae70447ae3b8",
+    "screenshot": "160/png/23-gyro.png"
+  },
+  {
+    "site": 24,
+    "design": "The Abandoned Menagerie",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_menagerie.png",
+    "master": "../../../art/batch-03/masters/paintings/menagerie.png",
+    "old_sha256": "f57d38e47845dde730d812cf894c9c188a954bdfe863fdee70a0596c3aed182a",
+    "sha256": "30b0f821c33b4fbe590e3881d8809a8b4afad53b3bc33ab08be86c1075fa53ea",
+    "screenshot": "160/events/24-zoo.png"
+  },
+  {
+    "site": 24,
+    "design": "The Abandoned Menagerie",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_menagerie.png",
+    "master": "../../../art/batch-03/masters/stamps/menagerie.png",
+    "old_sha256": "cef156509b89c2b9b20a0fb03d5f42f7d45dcb52b6d4bfa3a6d5fb67f0f69fc3",
+    "sha256": "3937bd66f1da3f7bd6bd6d20886d89b7d588addfd2da822359586f5c79d1f5dd",
+    "screenshot": "160/png/24-zoo.png"
+  },
+  {
+    "site": 25,
+    "design": "The Pigeon Loft",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_pigeon_loft.png",
+    "master": "../../../art/batch-03/masters/paintings/pigeon_loft.png",
+    "old_sha256": "61617b812874fbef51ed0c7877e9c875b307c70e2786fa4aa1648d07c60a827e",
+    "sha256": "f12568f9c0cc1c48a6dbd4df3b6248d7cd75fc2b1b211af90121a4d26b0fedce",
+    "screenshot": "160/events/25-loft.png"
+  },
+  {
+    "site": 25,
+    "design": "The Pigeon Loft",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_pigeon_loft.png",
+    "master": "../../../art/batch-03/masters/stamps/pigeon_loft.png",
+    "old_sha256": "d328174cef1726a1f18d29a0d0959d0f2c719925b83993bce7a730989a2fd27e",
+    "sha256": "72fdeb1d77bd1e41d3d730f8b5ffabc9ea0d38a9d7ffc0fa7a3350f58efb0189",
+    "screenshot": "160/png/25-loft.png"
+  },
+  {
+    "site": 26,
+    "design": "The Halfling’s Kitchen",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_halfling_kitchen.png",
+    "master": "../../../art/batch-03/masters/paintings/halfling_kitchen.png",
+    "old_sha256": "db86f99af1be2bfe5aaf0fe2967a24a44e7d8339a4716007af9c0fb8effae2f4",
+    "sha256": "031b8e37db604ca18219264bbaf7d7a502c57b62eda18c9d3c44886ebbcacf73",
+    "screenshot": "160/events/26-kitchen.png"
+  },
+  {
+    "site": 26,
+    "design": "The Halfling’s Kitchen",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_halfling_kitchen.png",
+    "master": "../../../art/batch-03/masters/stamps/halfling_kitchen.png",
+    "old_sha256": "ceb3e4810d1a09e8b9efdea87257e808c833af1d02759c500e4c29f244108c54",
+    "sha256": "550b0aa72fd79ffeea41fcb26eb378cd6322d9e46bfd664d61ba295548d30e58",
+    "screenshot": "160/png/26-kitchen.png"
+  },
+  {
+    "site": 27,
+    "design": "The Unpaid Toll",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_dwarf_toll.png",
+    "master": "../../../art/batch-03/masters/paintings/dwarf_toll.png",
+    "old_sha256": "a2e6ced8d60936f82a845439bf690f8e2bdfbb52363958c51096e784708515ad",
+    "sha256": "b4bf29c1787cb633778af1385a8fedaace63fc3136c46b06cae83d18af5a198b",
+    "screenshot": "160/events/27-arrears.png"
+  },
+  {
+    "site": 27,
+    "design": "The Unpaid Toll",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_dwarf_toll.png",
+    "master": "../../../art/batch-03/masters/stamps/dwarf_toll.png",
+    "old_sha256": "81c5bf5cd30e719df1b6e33d0934a683778bafe2040ff6811d823f9f5a4f01a9",
+    "sha256": "eccd5b696ceda6590c8fb2464e0bbf2e3452cf0656d9591a76e5f378a5144ffb",
+    "screenshot": "160/png/27-arrears.png"
+  },
+  {
+    "site": 28,
+    "design": "A Misplaced Plaque of the Old Ones",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_misplaced_plaque.png",
+    "master": "../../../art/batch-03/masters/paintings/misplaced_plaque.png",
+    "old_sha256": "11169204e720380007f6e2ed6bd75fa540e0551a0fe8a293be7a222ad51252d1",
+    "sha256": "4a0c6f6705265845c750c7196768e245f908cd678ef557df84298f7e90b25020",
+    "screenshot": "160/events/28-plaque.png"
+  },
+  {
+    "site": 28,
+    "design": "A Misplaced Plaque of the Old Ones",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_misplaced_plaque.png",
+    "master": "../../../art/batch-03/masters/stamps/misplaced_plaque.png",
+    "old_sha256": "3fe2dc8b84a23cb828e3a27589d61795fef0723c63e23c1b2f77fcc89c29688b",
+    "sha256": "f1ff03254bfa3f78919067af407bc082e4a97c1fec665881d8a2d3f680432217",
+    "screenshot": "160/png/28-plaque.png"
+  },
+  {
+    "site": 29,
+    "design": "The Sleeping Guardians",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_sleeping_guardians.png",
+    "master": "../../../art/batch-03/masters/paintings/sleeping_guardians.png",
+    "old_sha256": "53360a3e1feea5a90b6b71a23f8927d8ce302520837bdd8b035d9403e01cf342",
+    "sha256": "0df12970b202d5eaca4e338477084044dc90461ffdae6f283b84e0922f45e2ea",
+    "screenshot": "160/events/29-guardians.png"
+  },
+  {
+    "site": 29,
+    "design": "The Sleeping Guardians",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_sleeping_guardians.png",
+    "master": "../../../art/batch-03/masters/stamps/sleeping_guardians.png",
+    "old_sha256": "79c6cb254328dccf163de4e3c9b9f47405510f068606bc34aa8848fa3b04d11b",
+    "sha256": "b57ba7fcb94f472f34fed1f4c203d768c906b51d21cdb591bce7df6edfa162ca",
+    "screenshot": "160/png/29-guardians.png"
+  },
+  {
+    "site": 30,
+    "design": "A Squig Infestation",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_squig_infestation.png",
+    "master": "../../../art/batch-03/masters/paintings/squig_infestation.png",
+    "old_sha256": "872b158794ce12cbe0fe3ca14831ef3b8ea31c2f41aec6327923542a76b06bf7",
+    "sha256": "f6ce2a484293ede08f64963111645c67e2116aac5414e08671712a7561e03142",
+    "screenshot": "160/events/30-brood.png"
+  },
+  {
+    "site": 30,
+    "design": "A Squig Infestation",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_squig_infestation.png",
+    "master": "../../../art/batch-03/masters/stamps/squig_infestation.png",
+    "old_sha256": "4626a77a357aebfc99e790f9a702d27f94ddb2dbddb611b66ad1ab88547bcc9b",
+    "sha256": "fe0e3ed8cbd5d17a2a07d82f0b79f68a4a805a7f26b3bed9dfd24d32965ef11b",
+    "screenshot": "160/png/30-brood.png"
+  },
+  {
+    "site": 31,
+    "design": "The Thirteenth Bell",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_thirteenth_bell.png",
+    "master": "../../../art/batch-04/masters/paintings/thirteenth_bell.png",
+    "old_sha256": "7b1b426f73ce48017e8c1d1e50b1c47570407adb0c0b19825f35849aa3283b07",
+    "sha256": "5d367e510e0b1c0843e3097a87af3f2cc5a02f83f7000e61ebf131379263aa88",
+    "screenshot": "160/events/31-bell.png"
+  },
+  {
+    "site": 31,
+    "design": "The Thirteenth Bell",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_thirteenth_bell.png",
+    "master": "../../../art/batch-04/masters/stamps/thirteenth_bell.png",
+    "old_sha256": "126efac194ecceb91452a913336a3e7692866788d81132c90337839d20e73d2b",
+    "sha256": "fc6be8d568cb0138dc640fc196fba698ee4d2af8539f7e7a63b9ac27944453b7",
+    "screenshot": "160/png/31-bell.png"
+  },
+  {
+    "site": 32,
+    "design": "The Prophet of Doom",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_prophet_of_doom.png",
+    "master": "../../../art/batch-04/masters/paintings/prophet_of_doom.png",
+    "old_sha256": "c3ff7c890d8652123033b77ac38327fa5c34cd6f5a22891e583d19af7d0d820a",
+    "sha256": "c32d234a95184c0f29c48b0f85f04a7ff53a323e9ae9c6318bfe1ee1e6c895bf",
+    "screenshot": "160/events/32-prophet.png"
+  },
+  {
+    "site": 32,
+    "design": "The Prophet of Doom",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_prophet_of_doom.png",
+    "master": "../../../art/batch-04/masters/stamps/prophet_of_doom.png",
+    "old_sha256": "835e067d96603f6dc9ff5e17836c5b52cb8fca51dbb487d7d86c5b1d152f3147",
+    "sha256": "4737acafe04b3ad154779e9349d073dc0860764b44d8daa10bc8c21380f21e5d",
+    "screenshot": "160/png/32-prophet.png"
+  },
+  {
+    "site": 33,
+    "design": "A Wyvern’s Nest",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_wyvern_nest.png",
+    "master": "../../../art/batch-04/masters/paintings/wyvern_nest.png",
+    "old_sha256": "ea8e493ce4e2c191a783e64a4847152ca84d63fde380b9c7a1691dba5624d7e6",
+    "sha256": "cde0e0a93b4419fb022ee93e35bc99ab426a5f3b65d180c58f34956f1b9d2ffd",
+    "screenshot": "160/events/33-nest.png"
+  },
+  {
+    "site": 33,
+    "design": "A Wyvern’s Nest",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_wyvern_nest.png",
+    "master": "../../../art/batch-04/masters/stamps/wyvern_nest.png",
+    "old_sha256": "d3698142fc48c81e5a6ed8cce290765d9e035d5ab44ef5c3291b853352cb39b1",
+    "sha256": "92de51c5455d9930df2991347357b7d19e117d9bc628d82048b7e29d99332a8c",
+    "screenshot": "160/png/33-nest.png"
+  },
+  {
+    "site": 33,
+    "design": "The Crag-Eater",
+    "type": "Card",
+    "packed": "ui/units/icons/ulu_grn_mon_crag_eater.png",
+    "master": "../../../art/batch-07/masters/cards/crag.png",
+    "old_sha256": "00a4ef809e02faf9fcf51133dc18f9b4e600938850096967541569e241d14bf3",
+    "sha256": "8ee43673f3b6baba31d9d45e2448c1170c38c0278a48189ca42834e751971ec1",
+    "screenshot": "battles/ulu-ror-33.png"
+  },
+  {
+    "site": 34,
+    "design": "A Stranded Steam Tank",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_stranded_tank.png",
+    "master": "../../../art/batch-04/masters/paintings/stranded_tank.png",
+    "old_sha256": "fff452707b9debac6a5607b739048511294e247d8441cb95cddaac32b1c65d3d",
+    "sha256": "028e7a8b854044b9632c19d65d7c00651aba49649fc2755e95968b9fbc9c701c",
+    "screenshot": "160/events/34-tank.png"
+  },
+  {
+    "site": 34,
+    "design": "A Stranded Steam Tank",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_stranded_tank.png",
+    "master": "../../../art/batch-04/masters/stamps/stranded_tank.png",
+    "old_sha256": "94f3ab87db27e582c44fb36ddce25b68b5ffdba4f18dca863f4577bdc64da12d",
+    "sha256": "75302dc42a030412ae93afbf4466779da6e7e278d05b036d6f62b64cc1880d62",
+    "screenshot": "160/png/34-tank.png"
+  },
+  {
+    "site": 34,
+    "design": "The Last Tram to Nuln",
+    "type": "Card",
+    "packed": "ui/units/icons/ulu_emp_veh_last_tram.png",
+    "master": "../../../art/batch-07/masters/cards/tram.png",
+    "old_sha256": "768ce160e5ce0821438a6ba407d8667e3b5560c6c325d4cb0a614331603ab915",
+    "sha256": "aa998c598643b359a916b6f204b2e41790c537482c341087165f309e8752f5b5",
+    "screenshot": "battles/ulu-ror-34.png"
+  },
+  {
+    "site": 35,
+    "design": "The Frozen Mammoth",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_frozen_mammoth.png",
+    "master": "../../../art/batch-04/masters/paintings/frozen_mammoth.png",
+    "old_sha256": "15b9aee164205f92f212423eb65f4401adbd67a5c00ec0511e2cb9cf03c1bbba",
+    "sha256": "fa0700aec4a2ae116951952928b64c27259bc592e97e2cb02064205b64f2da40",
+    "screenshot": "160/events/35-ice.png"
+  },
+  {
+    "site": 35,
+    "design": "The Frozen Mammoth",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_frozen_mammoth.png",
+    "master": "../../../art/batch-04/masters/stamps/frozen_mammoth.png",
+    "old_sha256": "986030dc4f87e861383aa6cd4f0eb380112c3a1831b9f6d9578c2ee2c546a4e5",
+    "sha256": "ce3c0a299bedbc91f87817d844164b7889091ce57af433e5fe8c0562a5272b15",
+    "screenshot": "160/png/35-ice.png"
+  },
+  {
+    "site": 36,
+    "design": "A Doom Diver Proving Ground",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_doom_divers.png",
+    "master": "../../../art/batch-04/masters/paintings/doom_divers.png",
+    "old_sha256": "b39520013a929509ddd37771e2cad1a28068dfa4d40922c36c24b14a124ed7a0",
+    "sha256": "dc19e027349b296c180c6ed4d5aed5131317f53d57d2943ad7b3f7b6294e2645",
+    "screenshot": "160/events/36-range.png"
+  },
+  {
+    "site": 36,
+    "design": "A Doom Diver Proving Ground",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_doom_divers.png",
+    "master": "../../../art/batch-04/masters/stamps/doom_divers.png",
+    "old_sha256": "05ac2c1bcd8d574180fcc22a6aae319733fee5d665cb833942c8f23f8bac2155",
+    "sha256": "ca740c03d919f19a0c90bd1b29e79f479418d3280fff6f54759292d3747a2674",
+    "screenshot": "160/png/36-range.png"
+  },
+  {
+    "site": 37,
+    "design": "The Relic of Saint Someone",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_saint_someone.png",
+    "master": "../../../art/batch-04/masters/paintings/saint_someone.png",
+    "old_sha256": "cd288115f4b1f6f460a9af7303906a6807954e3f2f926702b2fb572e5dd554e9",
+    "sha256": "219dbac43e8aff7589e5a25f88b5fabe6ec211e7fa83251d1663bc380cc7ac88",
+    "screenshot": "160/events/37-saint.png"
+  },
+  {
+    "site": 37,
+    "design": "The Relic of Saint Someone",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_saint_someone.png",
+    "master": "../../../art/batch-04/masters/stamps/saint_someone.png",
+    "old_sha256": "fd397197f3bef0d63a99343c7223619adc5b05db3cd97f5301a472dc5084ac82",
+    "sha256": "e284579f6d33fb49d88f83258043aa5701eb889ba7e79607d022aa72f555a96a",
+    "screenshot": "160/png/37-saint.png"
+  },
+  {
+    "site": 38,
+    "design": "A Field of the Restless Dead",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_restless_field.png",
+    "master": "../../../art/batch-04/masters/paintings/restless_field.png",
+    "old_sha256": "44ea9f69546886b5d5affb921cef9320386f01f6753064c67b04c8e11bbe563a",
+    "sha256": "bc74acf2b3f01f2ce388412079999ae53539f7246ebd6536af51561906b69ebe",
+    "screenshot": "160/events/38-field.png"
+  },
+  {
+    "site": 38,
+    "design": "A Field of the Restless Dead",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_restless_field.png",
+    "master": "../../../art/batch-04/masters/stamps/restless_field.png",
+    "old_sha256": "51a841f57f8ddca09a00d3b5777da7a5bb0329cd8282525b35e72d76af63d1d4",
+    "sha256": "de8c727ff1391f0a9ed0d6e366b497f9f96568f90844629a297117e12fb2c79a",
+    "screenshot": "160/png/38-field.png"
+  },
+  {
+    "site": 39,
+    "design": "A Shrine to the Great Maw",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_maw_shrine.png",
+    "master": "../../../art/batch-04/masters/paintings/maw_shrine.png",
+    "old_sha256": "37c6fe8ed1c5f7e36c25bdb1b89d8f6a58c7771eacb8f35c608964eed26bbe84",
+    "sha256": "ccb20da73dd4a524d0f311b54fa0e7c1665d8356822ad2e8239928f0e16baa1e",
+    "screenshot": "160/events/39-maw.png"
+  },
+  {
+    "site": 39,
+    "design": "A Shrine to the Great Maw",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_maw_shrine.png",
+    "master": "../../../art/batch-04/masters/stamps/maw_shrine.png",
+    "old_sha256": "0813f500f3b0b103d36c3c5ec66a5ac0bb7640152f0a9905437b87d32a4aa6f3",
+    "sha256": "f15c37be322200e3e919626e402be9893b5c5662604e96a71fe8ec5b57552444",
+    "screenshot": "160/png/39-maw.png"
+  },
+  {
+    "site": 40,
+    "design": "A Deserted Slave Market",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_slave_market.png",
+    "master": "../../../art/batch-04/masters/paintings/slave_market.png",
+    "old_sha256": "d7c246165cc478c24eb3c47ea6b7516dc2c9a85fa178d68b0131f782920290ea",
+    "sha256": "f8f73da260aad52db06b7debe8947bc0711e995f2b3b1521006bb8a4db2e75c8",
+    "screenshot": "160/events/40-market.png"
+  },
+  {
+    "site": 40,
+    "design": "A Deserted Slave Market",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_slave_market.png",
+    "master": "../../../art/batch-04/masters/stamps/slave_market.png",
+    "old_sha256": "c0c4a9bfbafeeed3d1fa0e68f4f5e30ae3f1729bff843cc15745d593b9f7bfc4",
+    "sha256": "12af17ed9aa66d3c41b3a25a156195ab9fedfb00ca5009afe4cabb124c686aec",
+    "screenshot": "160/png/40-market.png"
+  },
+  {
+    "site": 41,
+    "design": "A Pilgrims’ Encampment",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_pilgrims.png",
+    "master": "../../../art/batch-05/masters/paintings/pilgrims.png",
+    "old_sha256": "f9839779059f4d09ca46a99d404e2f57ef8373e895b128603722d00c29f7b437",
+    "sha256": "5d177b941c52c79605973fc1e90d09c54f06e20918ca8170d4be5f30e864e168",
+    "screenshot": "160/events/41-pilgrims.png"
+  },
+  {
+    "site": 41,
+    "design": "A Pilgrims’ Encampment",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_pilgrims.png",
+    "master": "../../../art/batch-05/masters/stamps/pilgrims.png",
+    "old_sha256": "115d3cc4b14a31c6046070ae0fe5d3b4119a62a5a95a3066426ea48a9f00c750",
+    "sha256": "99e9d648c5e6058688cfd4e11703469b07182de51c29058231f6f183e8decfba",
+    "screenshot": "160/png/41-pilgrims.png"
+  },
+  {
+    "site": 42,
+    "design": "An Abandoned Plague Cauldron",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_cauldron.png",
+    "master": "../../../art/batch-05/masters/paintings/cauldron.png",
+    "old_sha256": "f6b0af7b9f725787355b720ff57333c3a2901ffc0ca183588ec17a5932f2631d",
+    "sha256": "eebb92b621da66d4fba9b1e6668f25f37c3e23e014dc5ab942f3df0e3ac5956d",
+    "screenshot": "160/events/42-cauldron.png"
+  },
+  {
+    "site": 42,
+    "design": "An Abandoned Plague Cauldron",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_cauldron.png",
+    "master": "../../../art/batch-05/masters/stamps/cauldron.png",
+    "old_sha256": "d0e35506d6736b29fcfcc055e9d512bf82e012bdbcde94a2e6960273aecc4b18",
+    "sha256": "5d28b860eecb42ecf4a77985a7dc4dfa76fe347aaa6d28ede65873a3198a3806",
+    "screenshot": "160/png/42-cauldron.png"
+  },
+  {
+    "site": 43,
+    "design": "A Greenskin Fightin’ Pit",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_pit.png",
+    "master": "../../../art/batch-05/masters/paintings/pit.png",
+    "old_sha256": "d87ae1e387144c0e679f6af17c01cbcc486a8e3d2aa8dacb48182f2bb087027b",
+    "sha256": "1bcdad187fbf4376af240e68256f22cf82397f4fabff5e01c57bc147e857eb1d",
+    "screenshot": "160/events/43-pit.png"
+  },
+  {
+    "site": 43,
+    "design": "A Greenskin Fightin’ Pit",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_pit.png",
+    "master": "../../../art/batch-05/masters/stamps/pit.png",
+    "old_sha256": "b0abe2b636bf28646a1118fce4a4c6f720679e728c4a72d9b567a7b75e43a082",
+    "sha256": "569f93e15a28e2a9fab7072cdcac45ed5de8771c57e14f4e5262edd7cf502a07",
+    "screenshot": "160/png/43-pit.png"
+  },
+  {
+    "site": 44,
+    "design": "A Burnt-out Witch Hunter’s Residence",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_residence.png",
+    "master": "../../../art/batch-05/masters/paintings/residence.png",
+    "old_sha256": "50267d8fd1f2637fae85665d2f0d38627780bc6f56903c98c50b1bb9d951bc84",
+    "sha256": "11e8cb0f9cb15ce4712e255f74424c480522543fb22fc01eb83ba656130767c7",
+    "screenshot": "160/events/44-residence.png"
+  },
+  {
+    "site": 44,
+    "design": "A Burnt-out Witch Hunter’s Residence",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_residence.png",
+    "master": "../../../art/batch-05/masters/stamps/residence.png",
+    "old_sha256": "e9f28337f3b0288968fc2fd04d2ed14cd649de514b958f51e65e40690234623a",
+    "sha256": "151ddb04a39bc53dd12b9815e52a1164429ae565bffca6a3c351752065dbf6e2",
+    "screenshot": "160/png/44-residence.png"
+  },
+  {
+    "site": 45,
+    "design": "A Skaven Burrow Collapse",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_burrow.png",
+    "master": "../../../art/batch-05/masters/paintings/burrow.png",
+    "old_sha256": "6af924d8e170d2053f6c3abfe2661309114cc13dc8154778e2288e06142d3965",
+    "sha256": "9420caee12b1833a29d3fd53f0be0ee109cfb1075ffd7a469ade53d74c5c5c7d",
+    "screenshot": "160/events/45-burrow.png"
+  },
+  {
+    "site": 45,
+    "design": "A Skaven Burrow Collapse",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_burrow.png",
+    "master": "../../../art/batch-05/masters/stamps/burrow.png",
+    "old_sha256": "baae25a3959172ab7e8c06812aa82c7118eaa209bd15e3b3d46a4eab368aa313",
+    "sha256": "7cff87680c1cde02e23a8abc5aeb445fbfe86aab667748f3005b0140e81d1aa3",
+    "screenshot": "160/png/45-burrow.png"
+  },
+  {
+    "site": 46,
+    "design": "A Refugee Quarter",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_refugees.png",
+    "master": "../../../art/batch-05/masters/paintings/refugees.png",
+    "old_sha256": "35867b3fbd54399fbfde1d4a7677e075162bc529f8604e32d7e3e30ab52f4c26",
+    "sha256": "73677c10e8081c68e7f9a75eaece8a0336c5785e9b22f6e1cb6cce067fddcd46",
+    "screenshot": "160/events/46-refugees.png"
+  },
+  {
+    "site": 46,
+    "design": "A Refugee Quarter",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_refugees.png",
+    "master": "../../../art/batch-05/masters/stamps/refugees.png",
+    "old_sha256": "e79c84f6b5933d2237c4d29e7a67541880ebb868cc760e61f8d8b73ba37c00e9",
+    "sha256": "9eabc3cf1c59314653feaac5764c9184d52b97124dd9eb9bcd7add4cbd53a4a7",
+    "screenshot": "160/png/46-refugees.png"
+  },
+  {
+    "site": 47,
+    "design": "A Deserted Chaos Warshrine",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_warshrine.png",
+    "master": "../../../art/batch-05/masters/paintings/warshrine.png",
+    "old_sha256": "8a338a0e1955521584aeb649290e9a4cdc6c3d64a1a061b1190f54d248b29e8d",
+    "sha256": "0b2615fef2bcafb1d00d0d61343895a713350fe5717b2ac1fcea8de6c939901e",
+    "screenshot": "160/events/47-warshrine.png"
+  },
+  {
+    "site": 47,
+    "design": "A Deserted Chaos Warshrine",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_warshrine.png",
+    "master": "../../../art/batch-05/masters/stamps/warshrine.png",
+    "old_sha256": "35763cef502e65f8e39278e2cbed245b0819d1e624d5caca8fd62daae2b2578a",
+    "sha256": "fbd3d40ae56525cac3f32119c334158eb9e3dbb9b30134f1eecc4b3b08c19015",
+    "screenshot": "160/png/47-warshrine.png"
+  },
+  {
+    "site": 48,
+    "design": "The Sleeping Giant",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_giant.png",
+    "master": "../../../art/batch-06/masters/paintings/giant.png",
+    "old_sha256": "2f96db717eef31fbe7b6c32e018517b6f40195bc79ea1daa94bf6a4565f3b750",
+    "sha256": "81a391f39676334ebabd98945424b3c328e2c823d50a3245824f539cc1da3614",
+    "screenshot": "160/events/48-giant.png"
+  },
+  {
+    "site": 48,
+    "design": "The Sleeping Giant",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_giant.png",
+    "master": "../../../art/batch-06/masters/stamps/giant.png",
+    "old_sha256": "5756f8db6d5ecb94fc01fb5d9bf7723de354bbe6c6f3e3e91093af47d9fe24c7",
+    "sha256": "ef0007a5c6fa084636ad3bdd3d69ad4141d088636b5e6fb5ffb3aed28ff54a1e",
+    "screenshot": "160/png/48-giant.png"
+  },
+  {
+    "site": 49,
+    "design": "The Troll-Fat Renderers",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_renderers.png",
+    "master": "../../../art/batch-06/masters/paintings/renderers.png",
+    "old_sha256": "5fb874d1af8c2ad657c95c128ef7e0a70dc85f6b79fa90fd9ca62f734e6c852f",
+    "sha256": "3d8db5be2ba68380c7b0b44062057e4d0c9a62b83b2854082b2156f3b8ac1803",
+    "screenshot": "160/events/49-renderers.png"
+  },
+  {
+    "site": 49,
+    "design": "The Troll-Fat Renderers",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_renderers.png",
+    "master": "../../../art/batch-06/masters/stamps/renderers.png",
+    "old_sha256": "53651713bc973c7ace1d5bc3a079ab99318283227daabe9101ed6d084b269e6e",
+    "sha256": "30e3fa589152b7f62b99e0b5505963744e860db55d4335ed8363913d79323782",
+    "screenshot": "160/png/49-renderers.png"
+  },
+  {
+    "site": 50,
+    "design": "Blackpowder Cellars",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_cellars.png",
+    "master": "../../../art/batch-06/masters/paintings/cellars.png",
+    "old_sha256": "960008e19d0bbe091b74446b89830c6dbb0a1d61777d6e3347ff57ce4ae4ae67",
+    "sha256": "cca8a2b4726f24406b8425ef802216449d2d3a5e4a5867c5c52491e2645c403b",
+    "screenshot": "160/events/50-cellars.png"
+  },
+  {
+    "site": 50,
+    "design": "Blackpowder Cellars",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_cellars.png",
+    "master": "../../../art/batch-06/masters/stamps/cellars.png",
+    "old_sha256": "282fe94e664081c1419fd1c259a474011a79895bb2a8488b72801ccde2d4c705",
+    "sha256": "6681056a515a6644aea02a7fec47a3f1b28db16b067e06f1a85ff61481bd6533",
+    "screenshot": "160/png/50-cellars.png"
+  },
+  {
+    "site": 51,
+    "design": "A Cracked Waystone",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_waystone.png",
+    "master": "../../../art/batch-06/masters/paintings/waystone.png",
+    "old_sha256": "a2623ef0f1e771df8f6d610ac4af21fad46060db996d671f7eea60b11df341e8",
+    "sha256": "07a751814753310a604f98b5b2548f4fda6848efc5611a769810debfffd98dba",
+    "screenshot": "160/events/51-waystone.png"
+  },
+  {
+    "site": 51,
+    "design": "A Cracked Waystone",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_waystone.png",
+    "master": "../../../art/batch-06/masters/stamps/waystone.png",
+    "old_sha256": "44b17177e6db76e2278d860090ca203b926a5067e6f0da08f7d441429bca9d0b",
+    "sha256": "76b49ae2178ead73f4df4e2166a1a19cba169645b640383745a7054c00148412",
+    "screenshot": "160/png/51-waystone.png"
+  },
+  {
+    "site": 52,
+    "design": "The Gnoblar Curiosity Market",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_curios.png",
+    "master": "../../../art/batch-06/masters/paintings/curios.png",
+    "old_sha256": "e63362179cd5e13575ee0665fa1c09578c2872693ab16640780e43ee57db484b",
+    "sha256": "2d047a2ccac18608a2e6c4627794e411179ab6c2c6ec518161dff876299ebff1",
+    "screenshot": "160/events/52-curios.png"
+  },
+  {
+    "site": 52,
+    "design": "The Gnoblar Curiosity Market",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_curios.png",
+    "master": "../../../art/batch-06/masters/stamps/curios.png",
+    "old_sha256": "d9e469e42dc228ad9eba152b6594930ac54ecc366ebf55e5c000d7174df5723c",
+    "sha256": "033f5b8a3fa366033636bedef653e8f740bba58836effde2a82fd704c31d0ff1",
+    "screenshot": "160/png/52-curios.png"
+  },
+  {
+    "site": 53,
+    "design": "The Gallows Tree",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_gallows.png",
+    "master": "../../../art/batch-06/masters/paintings/gallows.png",
+    "old_sha256": "75ce9308c2c46a2f02312835e11fc40dceaa46f531c4b70d653bea128a9b73b2",
+    "sha256": "c12ca978fd477b13121f075c00c27eba2e332948e7b74ae942e28645cc174814",
+    "screenshot": "160/events/53-gallows.png"
+  },
+  {
+    "site": 53,
+    "design": "The Gallows Tree",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_gallows.png",
+    "master": "../../../art/batch-06/masters/stamps/gallows.png",
+    "old_sha256": "1360af2ae077e85e6e1d5f9af5fd5cded917a98ee53b7a901b6f15ca523d38ff",
+    "sha256": "eb543a1a7e8cc6419ccc5b35665bd3a4b3dc1f8db751bf79b4cdc3d8b7702682",
+    "screenshot": "160/png/53-gallows.png"
+  },
+  {
+    "site": 54,
+    "design": "A Runaway Hellcannon",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_runaway.png",
+    "master": "../../../art/batch-06/masters/paintings/runaway.png",
+    "old_sha256": "b24c70a6af093a4f5336af4d9d43dff5e3f9e3adf8849fbbe3fcfe8598b2d4f0",
+    "sha256": "48ebd8157f42250ff937859b421e514bc4899032f947bd02928ce416d93d2a36",
+    "screenshot": "160/events/54-runaway.png"
+  },
+  {
+    "site": 54,
+    "design": "A Runaway Hellcannon",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_runaway.png",
+    "master": "../../../art/batch-06/masters/stamps/runaway.png",
+    "old_sha256": "c5ff1ee3184eb6b3241dc176a81881d21ab707bd95589dc160f72c453af76939",
+    "sha256": "4f1d3130b1331df371eb4691054f7947784091cef46262aabe51e849851b27d9",
+    "screenshot": "160/png/54-runaway.png"
+  },
+  {
+    "site": 55,
+    "design": "The Anvil That Hammers Itself",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_anvil.png",
+    "master": "../../../art/batch-06/masters/paintings/anvil.png",
+    "old_sha256": "c0da3a199bcde32768987f3b574cbe3e7df9b105ba3fef59106e05e24e0e4aa8",
+    "sha256": "dc380fb5d0c3a9468db93c238708afd8b17d53709a571e412bc404a018d8c8cc",
+    "screenshot": "160/events/55-anvil.png"
+  },
+  {
+    "site": 55,
+    "design": "The Anvil That Hammers Itself",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_anvil.png",
+    "master": "../../../art/batch-06/masters/stamps/anvil.png",
+    "old_sha256": "56dc512a32077623db5e424fb566b03237b058a1d8362e2632d53d4458c9241f",
+    "sha256": "3074211f86d2602676e9403a94cf5c77d0f2a258dd3984edaf5582e9f7d9833c",
+    "screenshot": "160/png/55-anvil.png"
+  },
+  {
+    "site": 56,
+    "design": "The Harpy Roost",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_harpies.png",
+    "master": "../../../art/batch-06/masters/paintings/harpies.png",
+    "old_sha256": "e3f1fa2a15ec789ffed75871dca0e66559275cf3fbc64d2da7bc2fae15a02560",
+    "sha256": "63dad3261d052b5d1df4904a878d5d7106cd45719bcef4695b3151c60623e3fd",
+    "screenshot": "160/events/56-harpies.png"
+  },
+  {
+    "site": 56,
+    "design": "The Harpy Roost",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_harpies.png",
+    "master": "../../../art/batch-06/masters/stamps/harpies.png",
+    "old_sha256": "57263049326ee0fc774d27dfd1704fcabe1128d1df5a670024ba16464e897066",
+    "sha256": "c2277df97f442cae5a1bd749236d6b8978e2c55aca750f15da673e18c521bcef",
+    "screenshot": "160/png/56-harpies.png"
+  },
+  {
+    "site": 57,
+    "design": "Door Without a Wall",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_door.png",
+    "master": "../../../art/batch-06/masters/paintings/door.png",
+    "old_sha256": "d5014a3b4c2bc33387d52ac8fd78ba36bf04c36f8ad9c2b194a789c193c46904",
+    "sha256": "169b31c20e756b5787c580bc59e0317cb46c697c4011bf4161c29a57c5069cf2",
+    "screenshot": "160/events/57-door.png"
+  },
+  {
+    "site": 57,
+    "design": "Door Without a Wall",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_door.png",
+    "master": "../../../art/batch-06/masters/stamps/door.png",
+    "old_sha256": "536663a071f2636fa516a23ba7e3ecacf93cc778db463f29c3faecab21d482df",
+    "sha256": "4a8e50e883c6ae22ad31030bdc3d313f9f991db98e6e9cedfcb299cd1b7b97f4",
+    "screenshot": "160/png/57-door.png"
+  },
+  {
+    "site": 58,
+    "design": "The Black Grail Knight",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_blackgrail.png",
+    "master": "../../../art/batch-06/masters/paintings/blackgrail.png",
+    "old_sha256": "3abb854808f2a4ed4fd1b0e3b33f0f5845b18bc2c891748983ec2cc4af8e28eb",
+    "sha256": "d7780c555a2a040d94ea84fd6f376ef84b50983214f92ab166c88d545cab3a45",
+    "screenshot": "160/events/58-blackgrail.png"
+  },
+  {
+    "site": 58,
+    "design": "The Black Grail Knight",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_blackgrail.png",
+    "master": "../../../art/batch-06/masters/stamps/blackgrail.png",
+    "old_sha256": "8ca54c009632ec239c4ff6228a22b1e89b496e863b7ee566fa852745ac8822ee",
+    "sha256": "4edbfe502accc22d9d7ce2a6377f6f2229fc34800b0f6bd07920a005602473b0",
+    "screenshot": "160/png/58-blackgrail.png"
+  },
+  {
+    "site": 58,
+    "design": "The Black Grail Knight",
+    "type": "Card",
+    "packed": "ui/units/icons/ulu_black_grail_knight.png",
+    "master": "../../../art/batch-06/masters/cards/knight.png",
+    "old_sha256": "37d2fc758c54c39faec52aa5c50e5804058cb26deff59dead9e5f710ed05cbf6",
+    "sha256": "5c09105382d9fe2e33cf4d4ca3df950766ab33ece0f14204ad12214b08b76ed4",
+    "screenshot": "cards/58-blackgrail.png"
+  },
+  {
+    "site": 59,
+    "design": "A Bickering of Horrors",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_riddle.png",
+    "master": "../../../art/batch-06/masters/paintings/riddle.png",
+    "old_sha256": "d73db95595dd55f97ed7ff9525a3161cf7349438de6fdfd36543b20156297ce4",
+    "sha256": "78b5a95bb11ebe40b8aa46134999219a3b75283c740d2a10acb8205fa1f29274",
+    "screenshot": "160/events/59-riddle.png"
+  },
+  {
+    "site": 59,
+    "design": "A Bickering of Horrors",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_riddle.png",
+    "master": "../../../art/batch-06/masters/stamps/riddle.png",
+    "old_sha256": "9386a7e697f09aec3015517972d24cb04ef3de09bfd1cd28ef3e30ae3d5d1c38",
+    "sha256": "5080dd7e2796f3d5c6c9206255cdb087b43f8c5add6e87e55e54e5821243f87c",
+    "screenshot": "160/png/59-riddle.png"
+  },
+  {
+    "site": 60,
+    "design": "The Storyteller and the Daemon",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_inn.png",
+    "master": "../../../art/batch-06/masters/paintings/inn.png",
+    "old_sha256": "2909f0bb746a8d87c402de8d4bf0f7b9ff64adcfb1526e79110ffa9b80852e60",
+    "sha256": "644c5206e3a2b833ebb57965c989ab646dbb93873d1f43b4d89bc7094b71c8d3",
+    "screenshot": "160/events/60-inn.png"
+  },
+  {
+    "site": 60,
+    "design": "The Storyteller and the Daemon",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_inn.png",
+    "master": "../../../art/batch-06/masters/stamps/inn.png",
+    "old_sha256": "ffb2aaf7a9e3265c10379d6871fbbdbb6cb623eb54c3e49e400121ee57028266",
+    "sha256": "1da80f9585c3bf6d225a60b532fc807b2633ff94582686c2abdb6e82f3e00120",
+    "screenshot": "160/png/60-inn.png"
+  },
+  {
+    "site": 60,
+    "design": "Judy",
+    "type": "Card",
+    "packed": "ui/units/icons/ulu_judy.png",
+    "master": "../../../art/batch-06/masters/cards/judy.png",
+    "old_sha256": "e517336aceef1de828d83bf858b5d2f3e18096bd820da30d6ad7dc3720579320",
+    "sha256": "cedc1d8d729fffed9053b9db679889051f9ca7d4a459cb970b1d39317b9823d3",
+    "screenshot": "cards/60-inn.png"
+  },
+  {
+    "site": 60,
+    "design": "Luna",
+    "type": "Card",
+    "packed": "ui/units/icons/ulu_luna.png",
+    "master": "../../../art/batch-06/masters/cards/luna.png",
+    "old_sha256": "98b0720676cbd6fea05568d534e3a62a65471b5a81bc35993fb95d31d9b985b0",
+    "sha256": "3aa4b9c379263942f6d6aebc77e20fd7d3069d20699c272ffead1ba622046148",
+    "screenshot": "cards/60-inn.png"
+  },
+  {
+    "site": 61,
+    "design": "Gork’s Footprint",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_footprint.png",
+    "master": "../../../art/batch-07/masters/paintings/footprint.png",
+    "old_sha256": "6dd262787adf4b79bb9d60b7a5da3a41d8f4160730b390b5a58c21b95dd5b864",
+    "sha256": "7a6c6bea5e0ed71a2d35cb8bcf7613c61875886788a5fdac9d9d3147d8667adf",
+    "screenshot": "160/events/61-footprint.png"
+  },
+  {
+    "site": 61,
+    "design": "Gork’s Footprint",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_footprint.png",
+    "master": "../../../art/batch-07/masters/stamps/footprint.png",
+    "old_sha256": "151d18a57d80db523a5d3139e62ae601e903e5bd2970bb90d77cbee967eda631",
+    "sha256": "920b0630c75c4aebac16f3f08fddfe1b1bf6cd0052cb4929243adb8b2d521e1c",
+    "screenshot": "160/png/61-footprint.png"
+  },
+  {
+    "site": 62,
+    "design": "A Pocket of Stolen Time",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_pocket.png",
+    "master": "../../../art/batch-07/masters/paintings/pocket.png",
+    "old_sha256": "cbff6ec5316ee386e2d2ccafb11e64468029bc3a2d4c3890ddfd082fec481a2d",
+    "sha256": "8017c0b7e6b1a3919e9352557c7393dfa021ffcbf2d69edf2c1bbecb435f51b3",
+    "screenshot": "160/events/62-pocket.png"
+  },
+  {
+    "site": 62,
+    "design": "A Pocket of Stolen Time",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_pocket.png",
+    "master": "../../../art/batch-07/masters/stamps/pocket.png",
+    "old_sha256": "a7106effeee1d670857f1ccd9f2b2aeff091662387882925842218e5ec6f2cf1",
+    "sha256": "6107e49efc7e563c0d6155d43866c3e80e73b54746260268e6a981010f1b2f26",
+    "screenshot": "160/png/62-pocket.png"
+  },
+  {
+    "site": 63,
+    "design": "Da Great Snotling Derby",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_derby.png",
+    "master": "../../../art/batch-07/masters/paintings/derby.png",
+    "old_sha256": "9d8d2c53b3f4f299b32ec982e75e97d69af20e13a97c34d5a49e5421d1d1e16e",
+    "sha256": "249fa20f58497eb72fbaf31fcda6343eaf0b55fd3a6e9b4198e8a16e5aa3512a",
+    "screenshot": "160/events/63-derby.png"
+  },
+  {
+    "site": 63,
+    "design": "Da Great Snotling Derby",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_derby.png",
+    "master": "../../../art/batch-07/masters/stamps/derby.png",
+    "old_sha256": "b5f3dea3ba09c2ad98618c2ef421e58e4c37ad71b17c4d73871a5491f28c8ca7",
+    "sha256": "db4076896f0a36373031f6a02d851cfa7a40ca69fdb05323cf9554da72e0df52",
+    "screenshot": "160/png/63-derby.png"
+  },
+  {
+    "site": 63,
+    "design": "Da Last Lap Ladz",
+    "type": "Card",
+    "packed": "ui/units/icons/ulu_grn_veh_last_lap.png",
+    "master": "../../../art/batch-07/masters/cards/lap.png",
+    "old_sha256": "f86e49453acc48e180a6a2f97746f4c2c5b521a34201526b7dce3d2abebc1cd7",
+    "sha256": "92a9e889c977f578239ef90ac96ebc34b1c0ec7bdda24c256865801f36ad7a95",
+    "screenshot": "battles/ulu-ror-63.png"
+  },
+  {
+    "site": 64,
+    "design": "The Black Glass of Ulgu",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_glass.png",
+    "master": "../../../art/batch-07/masters/paintings/glass.png",
+    "old_sha256": "87d3ca3f43a8acad5032dd4c232a7bd88a2a58bcc6eca6ded36c5673071ead74",
+    "sha256": "9a0893853e872eeb22b6f87fafb87d32e3ebe4f65e47dc4db06b986ec6b06614",
+    "screenshot": "160/events/64-glass.png"
+  },
+  {
+    "site": 64,
+    "design": "The Black Glass of Ulgu",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_glass.png",
+    "master": "../../../art/batch-07/masters/stamps/glass.png",
+    "old_sha256": "e08c6d825cefa34819ebb3026dccad121e2af54bd3f97a26b8a0554c7acf9518",
+    "sha256": "42fd73cc480ffcbf2fc8c0bdadc473bdd5e6921e984bfd8f1b57ce837e5a5242",
+    "screenshot": "160/png/64-glass.png"
+  },
+  {
+    "site": 65,
+    "design": "The Insatiable Strongbox",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_strongbox.png",
+    "master": "../../../art/batch-07/masters/paintings/strongbox.png",
+    "old_sha256": "fa4cc5ec1e1239728c19ed0bb3837161fda7a4588129ed483a4e0f0f76fa7c26",
+    "sha256": "6d0dd6d7d7df1d2baec1dab9c770f3375c549a37f7b87cc1746c30e723466d6e",
+    "screenshot": "160/events/65-strongbox.png"
+  },
+  {
+    "site": 65,
+    "design": "The Insatiable Strongbox",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_strongbox.png",
+    "master": "../../../art/batch-07/masters/stamps/strongbox.png",
+    "old_sha256": "2bb4384cad77266d445ddc0d19049787eb95ff492db03b4a2500da86178f2bc9",
+    "sha256": "a219fe4e158b5c25a3c1869e2db139292dee663ebacc6bae33b80d7a8eadfa04",
+    "screenshot": "160/png/65-strongbox.png"
+  },
+  {
+    "site": 66,
+    "design": "The Cairn of Lost Colours",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_colours.png",
+    "master": "../../../art/batch-07/masters/paintings/colours.png",
+    "old_sha256": "cae544f48752956bf06dbbf9fece4b1668f7dd9bf11af9143dfd2959716be8d7",
+    "sha256": "2decc1ae732b301525bdae3eb07543cc1a43d6783b8fe11048e0e751a5a1bb94",
+    "screenshot": "160/events/66-colours.png"
+  },
+  {
+    "site": 66,
+    "design": "The Cairn of Lost Colours",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_colours.png",
+    "master": "../../../art/batch-07/masters/stamps/colours.png",
+    "old_sha256": "e112e361f203a800207a189a0435bf7bdf9614bd220a2b66c4fd9c56c50c033b",
+    "sha256": "40a6ad75ca9f5329ca19ebbf797b2bb2a5f252650ead4a33515ec5eb4e9319f5",
+    "screenshot": "160/png/66-colours.png"
+  },
+  {
+    "site": 67,
+    "design": "The Wandering Ogre Sawbones",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_sawbones.png",
+    "master": "../../../art/batch-07/masters/paintings/sawbones.png",
+    "old_sha256": "c8d027dfc8d20c83a7d54b87a0439c7e8e9417a4a80a776269932a16ced0157c",
+    "sha256": "276d33e28fc7235c7e0f69d0fd4ccfbd7c73963750434eef320a9f1783787841",
+    "screenshot": "160/events/67-sawbones.png"
+  },
+  {
+    "site": 67,
+    "design": "The Wandering Ogre Sawbones",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_sawbones.png",
+    "master": "../../../art/batch-07/masters/stamps/sawbones.png",
+    "old_sha256": "5ee0d39d0b0a676b8742c4c008b68b6e0f1148320f8276c420394734a8a5dcbe",
+    "sha256": "f557b50030f398073b9c9ed08df85ccd02c9ce616dc4d5af478923817a8cdb68",
+    "screenshot": "160/png/67-sawbones.png"
+  },
+  {
+    "site": 68,
+    "design": "The Altar of the Unslain Goat",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_altar.png",
+    "master": "../../../art/batch-07/masters/paintings/altar.png",
+    "old_sha256": "2dd184cd2534bebd511be9d0ef8b4679b30a59e477ecaa0b41d117556738a9e9",
+    "sha256": "c875f54e51ca43a65f34f25c63a6c138942d317697ec61a7cb1354a0ffc06c3b",
+    "screenshot": "160/events/68-altar.png"
+  },
+  {
+    "site": 68,
+    "design": "The Altar of the Unslain Goat",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_altar.png",
+    "master": "../../../art/batch-07/masters/stamps/altar.png",
+    "old_sha256": "1073520ecc7661bf77ba53d6aefc7bc07cf24c99c31bc7bb99065330b00fd391",
+    "sha256": "72c8b65d7235ac1c88bd920993697b046c5a00f5b01b22e5588da1087f5e7270",
+    "screenshot": "160/png/68-altar.png"
+  },
+  {
+    "site": 68,
+    "design": "The Unslain Goat",
+    "type": "Card",
+    "packed": "ui/units/icons/ulu_unslain_goat.png",
+    "master": "../../../art/batch-07/masters/cards/goat.png",
+    "old_sha256": "c9cd5a398a277d42d8bf48e43e1da458ab720d82c080184f64c35d13efae8d42",
+    "sha256": "3a76a8f3a9536b40f820108424686c798d687a38de0996b0b662d7c78306ae84",
+    "screenshot": "cards/68-altar.png"
+  },
+  {
+    "site": 68,
+    "design": "The Witnesses",
+    "type": "Card",
+    "packed": "ui/units/icons/ulu_bst_inf_witnesses.png",
+    "master": "../../../art/batch-07/masters/cards/witness.png",
+    "old_sha256": "57868981d871ed815774f8bea094531a7547a4d0721f5c5907fd8b2eb242672b",
+    "sha256": "d880f5419c7ad5d4d100c29ef1df0dc14762eda7eb0168eac849a45d3bc7c577",
+    "screenshot": "battles/ulu-ror-68.png"
+  },
+  {
+    "site": 68,
+    "design": "The Unslain Goat · Portrait",
+    "type": "Portrait",
+    "packed": "ui/campaign ui/agents/ulu_unslain_goat.png",
+    "master": "../../../art/batch-07/masters/portraits/goat.png",
+    "old_sha256": "e08baf5be161ad17e6eb5a1cf2b82c35b0271e5ece75a76541049be23e439575",
+    "sha256": "08703580e62d7a9d32fcc13ccff0e59a81bb80f13976de2c8c3c263c7c9c6928",
+    "screenshot": "states/portrait-140.webp"
+  },
+  {
+    "site": 68,
+    "design": "The Unslain Goat · Portrait",
+    "type": "Portrait",
+    "packed": "ui/portraits/portholes/no_culture/ulu_unslain_goat_0.png",
+    "master": "../../../art/batch-07/masters/portraits/goat.png",
+    "old_sha256": "e08baf5be161ad17e6eb5a1cf2b82c35b0271e5ece75a76541049be23e439575",
+    "sha256": "08703580e62d7a9d32fcc13ccff0e59a81bb80f13976de2c8c3c263c7c9c6928",
+    "screenshot": "states/portrait-140.webp"
+  },
+  {
+    "site": 69,
+    "design": "The Ribcage of Something Enormous",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_ribs.png",
+    "master": "../../../art/batch-07/masters/paintings/ribs.png",
+    "old_sha256": "22899b1d2f54fbee17467d13c3d2d771201bfdebb9f6eec12d605db485346e6b",
+    "sha256": "2a573f506e5595cd132db6d13ba4c69673e1b4e5b210e8ee41829b083c7a5c00",
+    "screenshot": "160/events/69-ribs.png"
+  },
+  {
+    "site": 69,
+    "design": "The Ribcage of Something Enormous",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_ribs.png",
+    "master": "../../../art/batch-07/masters/stamps/ribs.png",
+    "old_sha256": "21a258738ce015dac7f7bcb631b1e552e066b115cdb20f1ec3c41184fbb42b31",
+    "sha256": "ad2a005c9935473d46ae134ae757707cca4a8ba05318acd628353054218bfd29",
+    "screenshot": "160/png/69-ribs.png"
+  },
+  {
+    "site": 70,
+    "design": "A Tempest in Chains",
+    "type": "Painting",
+    "packed": "ui/eventpics/all/ulu_chains.png",
+    "master": "../../../art/batch-07/masters/paintings/chains.png",
+    "old_sha256": "ecf40861f362d356125d0e39b8df582a35204254e5ba0d6df662ceb0dea19510",
+    "sha256": "51f66cda3c88c115575a7e7027e5be180338279070a99de86580a643c515e5a7",
+    "screenshot": "160/events/70-chains.png"
+  },
+  {
+    "site": 70,
+    "design": "A Tempest in Chains",
+    "type": "Woodcut",
+    "packed": "ui/buildings/icons/ulu_chains.png",
+    "master": "../../../art/batch-07/masters/stamps/chains.png",
+    "old_sha256": "df0c29d171f5da6ad552f2c2ea974f26789d5d27d3f20b8c8e511057dd93c188",
+    "sha256": "970ccbcebe0b2e84e0520ac65c7f0caca1d07fea751c928b7c6871576b28cd9d",
+    "screenshot": "160/png/70-chains.png"
+  }
+]

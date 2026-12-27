@@ -1,5 +1,13 @@
 # Unusual Locations Uncapped
 
+## r2.7 · New artwork for all 70 Unusual Locations · 27 December 2026
+
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.7) · [Campaign checks](preview/evidence/art-overhaul/README.md) · [Offline gallery](workshop/r2.7/preview.html) · [Artwork](art/README.md)
+
+- Every discovery has a new painting and a matching woodcut in the settlement panel. You can see both together in the gallery.
+- The four Regiments of Renown, the Black Grail Knight, Judy, Luna and the Unslain Goat have new unit cards. The Goat has also sat for a portrait.
+- The campaign rules, models and save data are unchanged.
+
 ## r2.6 · The Unslain Goat and ten more Unusual Locations · 27 December 2026
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.6) · [Campaign checks](preview/evidence/batch-07/README.md) · [Offline gallery](workshop/r2.6/preview.html)

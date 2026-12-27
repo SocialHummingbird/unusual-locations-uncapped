@@ -1,0 +1,9 @@
+porthole_3d false; # porthole_3d <bool>, If true, portholes in UI use 3d models. Otherwise use 2d images. #
+ui_scale 1.4;
+ok
+magic_effect_porthole 0 971 228 228 9
+porthole_mask 0 966 242 258 7
+porthole_top 0 994 59 70 7
+units_panel 754 984 668 270 1
+main_units_panel 754 974 1278 934 2
+ok

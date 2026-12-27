@@ -1,0 +1,30 @@
+2026-12-27T22:14:27Z
+game_startup_mode campaign_load "art-recruits.save";
+mod "uncapped_unusual_locations.pack";
+6e2276d5a7333bb2c8b22030c6e1ba53bc9a3601fab195081deb39acbd0ce0cd  dist-preview/r2.6/uncapped_unusual_locations.pack
+porthole_3d false
+ui_scale 1.6
+1e0674c7f876a07ea388f8b911bb69f9221ab617bb7fb22d9341767fc37c1e10  art-r26.save
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+2026-12-27T22:15:43Z
+game_startup_mode campaign_load "art-r26.save";
+mod "uncapped_unusual_locations.pack";
+3cac4a2813be244ffc2969018c6b82dc151315993eeab116e9f02bcd2ddb10ce  dist-preview/uncapped_unusual_locations.pack
+porthole_3d false
+ui_scale 1.6
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+2026-12-27T22:16:42Z
+game_startup_mode campaign "wh3_main_combi" "wh3_dlc29_nag_host_of_nagash";
+mod "uncapped_unusual_locations.pack";
+3cac4a2813be244ffc2969018c6b82dc151315993eeab116e9f02bcd2ddb10ce  dist-preview/uncapped_unusual_locations.pack
+porthole_3d true
+ui_scale 1.6
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+d0a55107c8ce37985cd4bfa635119b252b1aee3265744ea0a63445273c3070b5  art-clean.save
+2026-12-27T22:18:44Z
+game_startup_mode campaign_load "art-clean.save";
+mod "uncapped_unusual_locations.pack";
+3cac4a2813be244ffc2969018c6b82dc151315993eeab116e9f02bcd2ddb10ce  dist-preview/uncapped_unusual_locations.pack
+porthole_3d true
+ui_scale 1.6
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully

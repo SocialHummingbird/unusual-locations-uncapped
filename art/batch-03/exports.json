@@ -1,0 +1,262 @@
+[
+  {
+    "site": 21,
+    "name": "A Forgotten Cask of Bugman’s XXXXXX",
+    "source": "masters/paintings/bugmans_cask.png",
+    "source_sha256": "ed6a72b107229cc7576429cc1e58488b5fea985c79059163a31bc431e93a674b",
+    "path": "ui/eventpics/all/ulu_bugmans_cask.png",
+    "sha256": "07e16219bd4d9bd6eefcef0cfdc3adc24f61c1c99eeb9e553548023d1e37bf10",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 21,
+    "name": "A Forgotten Cask of Bugman’s XXXXXX",
+    "source": "masters/stamps/bugmans_cask.png",
+    "source_sha256": "7c454a50226642c2a3b039ec3145ad018c1dea43b3048f8760a03448513cf054",
+    "path": "ui/buildings/icons/ulu_bugmans_cask.png",
+    "sha256": "faf446e5b02d799c321cfc3cf75793e304c45e5d312381192c34ee03efa38d92",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 22,
+    "name": "A Slayer’s Last Stand",
+    "source": "masters/paintings/slayer_cairn.png",
+    "source_sha256": "f9a86d2a7fcea6bb7b07b7282d0d21b5140c5d93ecb2a05083fe877d902912ee",
+    "path": "ui/eventpics/all/ulu_slayer_cairn.png",
+    "sha256": "5e214d6c9d236063e0cf97442e1c2fe9517f4ad8cbe34a60cd0d421ca32b30e6",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 22,
+    "name": "A Slayer’s Last Stand",
+    "source": "masters/stamps/slayer_cairn.png",
+    "source_sha256": "5a1b418310aa6b19da5a36ee09ffb90fb433e113f8d49a10db86d10e36ca8c07",
+    "path": "ui/buildings/icons/ulu_slayer_cairn.png",
+    "sha256": "0d46706ce59d9982b595b3db9e1429f71c2e64465041a007a589b1f254a5e653",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 23,
+    "name": "A Stranded Dwarfen Gyrocopter",
+    "source": "masters/paintings/stranded_gyro.png",
+    "source_sha256": "8dcba02da2b3885ab003b2f2ea9748d29c8360926b4d7f485f2907d60eb00f53",
+    "path": "ui/eventpics/all/ulu_stranded_gyro.png",
+    "sha256": "147a297883c666f0d83397a84abee00524f7e90f34224098ef5dea15bdfcf329",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 23,
+    "name": "A Stranded Dwarfen Gyrocopter",
+    "source": "masters/stamps/stranded_gyro.png",
+    "source_sha256": "f8a10cd6360728f2ac472d11e6195f7d8b7f882a5879dfef7fcfd74a486f6d01",
+    "path": "ui/buildings/icons/ulu_stranded_gyro.png",
+    "sha256": "e40fc5cd380a85521a6a86110a0cfabb7e92c039398cbb067753ae70447ae3b8",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 24,
+    "name": "The Abandoned Menagerie",
+    "source": "masters/paintings/menagerie.png",
+    "source_sha256": "b87095f831b3f2a871138495fa1953c44cc98deec68aba03d6cae602f1aba39c",
+    "path": "ui/eventpics/all/ulu_menagerie.png",
+    "sha256": "30b0f821c33b4fbe590e3881d8809a8b4afad53b3bc33ab08be86c1075fa53ea",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 24,
+    "name": "The Abandoned Menagerie",
+    "source": "masters/stamps/menagerie.png",
+    "source_sha256": "54065165ebbdaf1c128146b53d41e9a5cbd4183ec967fd86acd8b82ac95cd3c8",
+    "path": "ui/buildings/icons/ulu_menagerie.png",
+    "sha256": "3937bd66f1da3f7bd6bd6d20886d89b7d588addfd2da822359586f5c79d1f5dd",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 25,
+    "name": "The Pigeon Loft",
+    "source": "masters/paintings/pigeon_loft.png",
+    "source_sha256": "059920ed3d62ab271f7fa655cb8da22c157326e3fd51f999e92fcb29c5be19ab",
+    "path": "ui/eventpics/all/ulu_pigeon_loft.png",
+    "sha256": "f12568f9c0cc1c48a6dbd4df3b6248d7cd75fc2b1b211af90121a4d26b0fedce",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 25,
+    "name": "The Pigeon Loft",
+    "source": "masters/stamps/pigeon_loft.png",
+    "source_sha256": "e33d7429d4a9ae097b3a085c96fcba1f4e46b4bdceb4b26d64d9032bd180a35b",
+    "path": "ui/buildings/icons/ulu_pigeon_loft.png",
+    "sha256": "72fdeb1d77bd1e41d3d730f8b5ffabc9ea0d38a9d7ffc0fa7a3350f58efb0189",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 26,
+    "name": "The Halfling’s Kitchen",
+    "source": "masters/paintings/halfling_kitchen.png",
+    "source_sha256": "f8b220751eed5f8ff69270c3d7e7666421222a8aee886415ab04ded2cd38f427",
+    "path": "ui/eventpics/all/ulu_halfling_kitchen.png",
+    "sha256": "031b8e37db604ca18219264bbaf7d7a502c57b62eda18c9d3c44886ebbcacf73",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 26,
+    "name": "The Halfling’s Kitchen",
+    "source": "masters/stamps/halfling_kitchen.png",
+    "source_sha256": "667db6199e205defcef922e7e02db5b4cc1b6f03e3368fb62ab660a33d907b21",
+    "path": "ui/buildings/icons/ulu_halfling_kitchen.png",
+    "sha256": "550b0aa72fd79ffeea41fcb26eb378cd6322d9e46bfd664d61ba295548d30e58",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 27,
+    "name": "The Unpaid Toll",
+    "source": "masters/paintings/dwarf_toll.png",
+    "source_sha256": "6eeadb675f0732389203c3b7cbc1a2defc59ea31c129ae40ba78c76c0c687131",
+    "path": "ui/eventpics/all/ulu_dwarf_toll.png",
+    "sha256": "b4bf29c1787cb633778af1385a8fedaace63fc3136c46b06cae83d18af5a198b",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 27,
+    "name": "The Unpaid Toll",
+    "source": "masters/stamps/dwarf_toll.png",
+    "source_sha256": "c68e4f84ea6a630ac7aea34f5b46a0565f6a6b9fb6f0bee44ad8cf01a984673e",
+    "path": "ui/buildings/icons/ulu_dwarf_toll.png",
+    "sha256": "eccd5b696ceda6590c8fb2464e0bbf2e3452cf0656d9591a76e5f378a5144ffb",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 28,
+    "name": "A Misplaced Plaque of the Old Ones",
+    "source": "masters/paintings/misplaced_plaque.png",
+    "source_sha256": "3700b7ca25f4c0c55f1a86ebccaccf9dfd3a947f32cd7b5ca859b729c0e7023d",
+    "path": "ui/eventpics/all/ulu_misplaced_plaque.png",
+    "sha256": "4a0c6f6705265845c750c7196768e245f908cd678ef557df84298f7e90b25020",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 28,
+    "name": "A Misplaced Plaque of the Old Ones",
+    "source": "masters/stamps/misplaced_plaque.png",
+    "source_sha256": "d729f0fdd1e5b189388b2032530560f4eeebd26b6dc5ebb7e5abacfe2ca7f62c",
+    "path": "ui/buildings/icons/ulu_misplaced_plaque.png",
+    "sha256": "f1ff03254bfa3f78919067af407bc082e4a97c1fec665881d8a2d3f680432217",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 29,
+    "name": "The Sleeping Guardians",
+    "source": "masters/paintings/sleeping_guardians.png",
+    "source_sha256": "ee27360d8f4e0db81400b73aa1036aaf1afbbe5d1145bf72a5710c88b3ad18d5",
+    "path": "ui/eventpics/all/ulu_sleeping_guardians.png",
+    "sha256": "0df12970b202d5eaca4e338477084044dc90461ffdae6f283b84e0922f45e2ea",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 29,
+    "name": "The Sleeping Guardians",
+    "source": "masters/stamps/sleeping_guardians.png",
+    "source_sha256": "f60e20349f3a23f43a24f8c7ed87fc874d200ae09117be613b5a6e35ea187ab3",
+    "path": "ui/buildings/icons/ulu_sleeping_guardians.png",
+    "sha256": "b57ba7fcb94f472f34fed1f4c203d768c906b51d21cdb591bce7df6edfa162ca",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 30,
+    "name": "A Squig Infestation",
+    "source": "masters/paintings/squig_infestation.png",
+    "source_sha256": "4900594888fd1cd089efeeaa979c99e0e8ba329e22aa8e3f5e5f0b090e47443f",
+    "path": "ui/eventpics/all/ulu_squig_infestation.png",
+    "sha256": "f6ce2a484293ede08f64963111645c67e2116aac5414e08671712a7561e03142",
+    "pixels": [
+      380,
+      214
+    ],
+    "crop": "cover, centre"
+  },
+  {
+    "site": 30,
+    "name": "A Squig Infestation",
+    "source": "masters/stamps/squig_infestation.png",
+    "source_sha256": "0936045eba1ecc61fba113ebbed4df7aeb86d88bb82f21b15059759d22bedc8d",
+    "path": "ui/buildings/icons/ulu_squig_infestation.png",
+    "sha256": "fe0e3ed8cbd5d17a2a07d82f0b79f68a4a805a7f26b3bed9dfd24d32965ef11b",
+    "pixels": [
+      74,
+      74
+    ],
+    "crop": "transparent trim, fit 66x66, centre"
+  }
+]

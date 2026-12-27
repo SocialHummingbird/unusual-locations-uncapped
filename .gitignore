@@ -1,4 +1,10 @@
 /dist/
-/dist-preview/
+/dist-preview/*
+!/dist-preview/Unusual Locations Uncapped - Art *.zip
+!/dist-preview/r2.6/
+/dist-preview/r2.6/*
+!/dist-preview/r2.6/uncapped_unusual_locations.pack
+!/dist-preview/r2.6/Unusual Locations Uncapped Workshop preview.zip
+!/dist-preview/r2.6/Unusual Locations Uncapped - RoR screenshots.zip
 __pycache__/
 *.py[cod]
