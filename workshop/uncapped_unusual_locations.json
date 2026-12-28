@@ -515,7 +515,7 @@
   "download_sha256": "d07ad7b720549f3e3bfa3b0f13bd2ccff1e5919c5d346c14674d502bae8af13b",
   "download_thumbnail_sha256": "cc64df1fc5e23a7738ebf3dac8d031d914e13ad060a2d41d42d8aeffe9e9006d",
   "download_verified_utc": "2026-12-28T08:09:40.4655744+00:00",
-  "verification_scope": "Steamworks and the public Steam API confirmed the public item, launcher tags, content manifest and collection membership. The subscribed pack and launcher thumbnail match the release. The original cover, description and first slide are unchanged. The signed-out page shows the same 75 slides in order, with four new location panels and four new battle screenshots. All 76 originals matched the uploaded files. All 228 display files loaded.",
+  "verification_scope": "Steamworks and the public Steam API confirmed the public item, launcher tags, content manifest and collection membership. The subscribed pack and launcher thumbnail match the release. The original cover, description and first slide are unchanged. The signed-out page shows the same 75 slides in order, with four new location panels and four new battle screenshots. All 76 originals matched the uploaded files. All 228 display files loaded. The public GitHub downloads matched the subscribed Steam pack and launcher thumbnail byte for byte. Both the offline gallery and the regiment screenshot archive matched the local files.",
   "steam_published_utc": "2026-12-27T09:24:20.569887+00:00",
   "public_page_verified": true,
   "public_details_api_verified": true,
@@ -556,5 +556,6 @@
       72,
       73
     ]
-  }
+  },
+  "github_verified_utc": "2026-12-28T08:14:40.865063+00:00"
 }
