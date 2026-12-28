@@ -1,0 +1,9 @@
+All tool argument lists, inputs and returned PNGs verified locally
+30 requests with two attached originals each, 27 distinct vanilla PNGs
+Rejected text only
+Rejected target only
+Rejected wrong family
+Rejected altered input
+Rejected unrecorded edit
+Two identical exports and builds. 15 replacements, 1 Hero card alias, 269 unchanged files.
+Pilot SHA-256 d07ad7b720549f3e3bfa3b0f13bd2ccff1e5919c5d346c14674d502bae8af13b

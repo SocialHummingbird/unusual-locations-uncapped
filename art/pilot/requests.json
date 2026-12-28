@@ -1,0 +1,1768 @@
+{
+  "baseline": "6bc0a8af03f7a1e108ab8dfa76fb532b92106e72",
+  "order": [
+    "e01-02",
+    "i01-02",
+    "e34-03",
+    "i34-02",
+    "tram-03",
+    "e60-02",
+    "i60-02",
+    "judy-02",
+    "luna-02",
+    "e68-02",
+    "i68-01",
+    "goat-02",
+    "witness-02",
+    "portrait-02"
+  ],
+  "attempts": [
+    {
+      "key": "e01",
+      "id": "e01-01",
+      "roles": [
+        "Repaint target, The False Beacon. Keep its timber, basket, flame and approaching sailing vessel as the subject only. Completely replace the r2.7 illustrative style and remove the man.",
+        "Direct vanilla Sea Attrition reference for the broken foam, broad diagonal spray, scraps of dark hull and tiny rusty orange light emerging through ingrained ochre dust.",
+        "Direct vanilla Reef Attrition reference for the pale thinning sails, low cold grey-green water, lost edges, haze and mottled worn surface. Match this media treatment closely."
+      ],
+      "parent": null,
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone wide campaign event illustration, 16:9 landscape format for the user's Unusual Locations mod.\nImage 1 — Repaint target, The False Beacon. Keep its timber, basket, flame and approaching sailing vessel as the subject only. Completely replace the r2.7 illustrative style and remove the man.\nImage 2 — Direct vanilla Sea Attrition reference for the broken foam, broad diagonal spray, scraps of dark hull and tiny rusty orange light emerging through ingrained ochre dust.\nImage 3 — Direct vanilla Reef Attrition reference for the pale thinning sails, low cold grey-green water, lost edges, haze and mottled worn surface. Match this media treatment closely.\nPaint a new coastal scene in the very faded, scuffed, low-contrast earth and ash pigments of images 2 and 3. In the foreground at the right third a squat iron cresset on a leaning, diagonally braced wooden post on rocks above a vicious black reef. A small bright ragged orange flame streams to the left from inside the basket. It is the only fire. On the separate headland at far left, against lighter mist, show the recognisable matching silhouette of a second, smaller empty beacon with a COLD UNLIT open iron basket. In the middle distance between the two headlands one old square-rigged sailing ship, sails pale, still intact and afloat, bearing down on the wrong light. A diagonal row of nearly submerged dark teeth breaking white water links the danger to the lit beacon. Keep both baskets visible well inside the frame at 380 by 214. Only a handful of sure dark strokes. Let the ground colour eat away the edges of the shapes and show through the water, clouds and sails like a rubbed and scraped fresco, loose and suggestive even on the foreground timber. Resist a heroic oil painting, sky gradients, blue storm clouds, brilliant whites, crisp outlines or uniform digital noise. No people, no lighthouses, no wreck, no page edges.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "r27/ui/eventpics/all/ulu_false_beacon.png",
+          "vanilla/ui/eventpics/all/attrition_sea.png",
+          "vanilla/ui/eventpics/all/wh2_reef_attrition.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:03:35.862356+00:00",
+      "inputs": [
+        {
+          "file": "r27/ui/eventpics/all/ulu_false_beacon.png",
+          "role": "r27",
+          "pack": "uncapped_unusual_locations.pack",
+          "internal": "ui/eventpics/all/ulu_false_beacon.png",
+          "sha256": "3d50aacc7817f23fb0145e9980b15ba98593dc315f0d402e8868030487d218a2"
+        },
+        {
+          "file": "vanilla/ui/eventpics/all/attrition_sea.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/all/attrition_sea.png",
+          "sha256": "525a997fbbc5382dcf8e2afd8dc8992438d1f4e99f33b01e292bd61ec734250a"
+        },
+        {
+          "file": "vanilla/ui/eventpics/all/wh2_reef_attrition.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/all/wh2_reef_attrition.png",
+          "sha256": "acbc6414ad6365d8d75db3c1934c0860b97b7ad8778a43bda2cea5c4938fbc0b"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/eventpics/all/ulu_false_beacon.png",
+      "received": "2026-12-28T07:04:07.223116+00:00",
+      "generation": "exec-4748ec67-1d60-4469-848d-ac366ea48b7c.png",
+      "sha256": "3dc726b0db529f1b8d88c1dddf6cb82f51633ca60dbb828d04323f832a25dc72",
+      "pixels": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "decision": "The ship and the two baskets read, but the reef blurs into the grey water and the flame trails into the clouds.",
+      "selected": false
+    },
+    {
+      "key": "e01",
+      "id": "e01-02",
+      "roles": [
+        "Edit target, our first False Beacon study. Preserve the arrangement of the two braced baskets, ship, flame blowing left and hazardous diagonal reef. Exactly one flame.",
+        "Original vanilla Sea Attrition, direct visual reference for the large broken darks, streaks of weathered pale colour, powdery chipped edges and black dry scratches.",
+        "Original vanilla Reef Attrition, direct reference for the grey-green hue of the water and the contrast of deep sepia and raw paper, especially on the vessel."
+      ],
+      "parent": "e01-01",
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone wide campaign event illustration, 16:9 landscape format for the user's Unusual Locations mod.\nImage 1 — Edit target, our first False Beacon study. Preserve the arrangement of the two braced baskets, ship, flame blowing left and hazardous diagonal reef. Exactly one flame.\nImage 2 — Original vanilla Sea Attrition, direct visual reference for the large broken darks, streaks of weathered pale colour, powdery chipped edges and black dry scratches.\nImage 3 — Original vanilla Reef Attrition, direct reference for the grey-green hue of the water and the contrast of deep sepia and raw paper, especially on the vessel.\nCorrect the surface and value pattern of the first study so this would live beside the other two campaign incident pictures. In image 1 the sea is too soft, steady, grey and photographic. Break the curling crests of two larger waves into wide pale angular scrapes of exposed ground, especially against the dark teeth of the reef. Give the water a subdued, slightly lighter grey-green patch. Add the deep rubbed umber-black shadow notes of images 2 and 3 to the nearest angular rocks, ironwork and lower part of the ship. Keep the ghosted sails lighter and some spars almost lost. Scrape a few oblique lines across old patches of mottled pigment. Restrict the strongest warm accent to the short flame visibly burning IN the iron basket at right with ONE lively windblown tip beyond the rim. Shorten its long smoky trail. Keep the smaller basket at far left cold and empty. No additional objects, no oil impasto, no uniform tan photo filter, no smooth cinematic lighting, no white paper margins.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "attempts/e01-01/image.png",
+          "vanilla/ui/eventpics/all/attrition_sea.png",
+          "vanilla/ui/eventpics/all/wh2_reef_attrition.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:05:11.621962+00:00",
+      "inputs": [
+        {
+          "file": "attempts/e01-01/image.png",
+          "role": "draft",
+          "parent": "e01-01",
+          "sha256": "3dc726b0db529f1b8d88c1dddf6cb82f51633ca60dbb828d04323f832a25dc72"
+        },
+        {
+          "file": "vanilla/ui/eventpics/all/attrition_sea.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/all/attrition_sea.png",
+          "sha256": "525a997fbbc5382dcf8e2afd8dc8992438d1f4e99f33b01e292bd61ec734250a"
+        },
+        {
+          "file": "vanilla/ui/eventpics/all/wh2_reef_attrition.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/all/wh2_reef_attrition.png",
+          "sha256": "acbc6414ad6365d8d75db3c1934c0860b97b7ad8778a43bda2cea5c4938fbc0b"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/eventpics/all/ulu_false_beacon.png",
+      "received": "2026-12-28T07:06:02.420298+00:00",
+      "generation": "exec-88324156-bfcd-4f25-9b37-ce48c9b3aafb.png",
+      "sha256": "b8057cb52fdb4e3526fd700ea5d12da64dbc12e6acf0c97b84a7b4f1e51537e4",
+      "pixels": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "decision": "The shortened flame lights one basket. The other stays cold across the channel. Broken foam separates the reef from the dark ship.",
+      "selected": true
+    },
+    {
+      "key": "e34",
+      "id": "e34-01",
+      "roles": [
+        "Edit target, the stranded Steam Tank. Preserve the nose-to-gun encounter, sinking mud, and stubborn Empire commander, redraw the vehicle and replace this bright illustrative rendering.",
+        "Direct vanilla Imperial Supplies event. Match the stolid horse anatomy, the weight of a carriage, the narrow range of dusty colour and silhouettes fading into town houses.",
+        "Direct vanilla Economy Down incident. Observe the weight and scale of the iron wheel, riveted machinery in earth, broad chisel strokes, raw parchment and soot. Borrow the treatment only."
+      ],
+      "parent": null,
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone wide campaign event illustration, 16:9 landscape format for the user's Unusual Locations mod.\nImage 1 — Edit target, the stranded Steam Tank. Preserve the nose-to-gun encounter, sinking mud, and stubborn Empire commander, redraw the vehicle and replace this bright illustrative rendering.\nImage 2 — Direct vanilla Imperial Supplies event. Match the stolid horse anatomy, the weight of a carriage, the narrow range of dusty colour and silhouettes fading into town houses.\nImage 3 — Direct vanilla Economy Down incident. Observe the weight and scale of the iron wheel, riveted machinery in earth, broad chisel strokes, raw parchment and soot. Borrow the treatment only.\nA sober Imperial road incident in the same worn pigment and sharp fragments of sepia ink as images 2 and 3. At the left a shaggy, patient little brown pack pony with a weathered saddlebag sniffs the open muzzle of a big brass cannon. The muzzle is on the prow of a stranded Empire STEAM TANK at right, buried so deep in the mud that the gun is at the pony's nose height. Show that tiny gap between noses in clear silhouette against a dim ochre sky. Low sloping steel armoured prow with gilt trim and a little worn griffon, blunt hull cannon fixed low, massive half-buried iron wheels, the crewman in a small riveted round cupola above, and a single chimney behind. The hunched commander in a faded plumed cap is still in his hatch. All else is lost in streaks of wet earth and sooty cart traffic. No locomotive, modern tank, bright comic faces, blue sky or crisp leaf edges. Let ochre and greys from the rough scratched ground show through the shadows. A few near-black and muted vermilion accents. Blocky areas of light and near abstract broken marks in the lower corners, atmospheric town silhouettes, thick flat triangular mud smears. Keep it clear at 380 × 214.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "r27/ui/eventpics/all/ulu_stranded_tank.png",
+          "vanilla/ui/eventpics/all/imperial_supplies.png",
+          "vanilla/ui/eventpics/chd/economy_down.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:05:42.120411+00:00",
+      "inputs": [
+        {
+          "file": "r27/ui/eventpics/all/ulu_stranded_tank.png",
+          "role": "r27",
+          "pack": "uncapped_unusual_locations.pack",
+          "internal": "ui/eventpics/all/ulu_stranded_tank.png",
+          "sha256": "028e7a8b854044b9632c19d65d7c00651aba49649fc2755e95968b9fbc9c701c"
+        },
+        {
+          "file": "vanilla/ui/eventpics/all/imperial_supplies.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/all/imperial_supplies.png",
+          "sha256": "a200cada2a292e829e393771e1541ca80feb77374b013502fc837268fcc7b4b2"
+        },
+        {
+          "file": "vanilla/ui/eventpics/chd/economy_down.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/chd/economy_down.png",
+          "sha256": "514e8b6924c4b13a6fb6a040e54755ba8fb9875c6ba694990ff5b15f64ded37a"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/eventpics/all/ulu_stranded_tank.png",
+      "received": "2026-12-28T07:06:30.519232+00:00",
+      "generation": "exec-b28c4419-8b8c-4069-ad9a-8ca0e75bffa1.png",
+      "sha256": "3e3f16017d275fc1c69b048388dd3297d68e2dbf7e54bd22bcbfb8d01a48f577",
+      "pixels": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "decision": "The officer looms over the vehicle and there is no separate upper gun.",
+      "selected": false
+    },
+    {
+      "key": "e34",
+      "id": "e34-02",
+      "roles": [
+        "Edit target, The Stranded Steam Tank study. Keep the pony sniffing the gun at left, the tank stuck to its axle at right. The current crewman is far too large and it is too brightly illustrated.",
+        "Direct visual reference, Imperial Supplies event. Give the figures its restrained scale, solemn proportions, sooty broken edges and muted cool greys against scattered chips of worn ochre paint.",
+        "Direct visual reference, Economy Down incident. Follow its large, scuffed, angular areas of light, distressed sepia surface and deep ink strokes that disintegrate into the soil near the bottom edge."
+      ],
+      "parent": "e34-01",
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone wide campaign event illustration, 16:9 landscape format for the user's Unusual Locations mod.\nImage 1 — Edit target, The Stranded Steam Tank study. Keep the pony sniffing the gun at left, the tank stuck to its axle at right. The current crewman is far too large and it is too brightly illustrated.\nImage 2 — Direct visual reference, Imperial Supplies event. Give the figures its restrained scale, solemn proportions, sooty broken edges and muted cool greys against scattered chips of worn ochre paint.\nImage 3 — Direct visual reference, Economy Down incident. Follow its large, scuffed, angular areas of light, distressed sepia surface and deep ink strokes that disintegrate into the soil near the bottom edge.\nCorrect the first study to live between these two small campaign incidents. Make the armoured tank look enormous with a very small, half-visible Imperial officer leaning from his cupola, shoulders just above the rim, glancing down resignedly at the pony. Reduce the size of the commander by HALF with natural human proportions, arms tucked inside hatch and no theatrical gestures. A little dark feather and iron cap. No red shirt. Run a very slim second barrel out of the upper turret above the thick main gun. Keep the cannon-to-nose distance, one small gap of light. Deepen the mud up to the wheel hub. Break up and FADE the rest of the drawing forcefully into a worn ground: distant street is just a few dissolving angled roofs, no parade. Lose the lower part of the legs and wheels in an almost abstract pale dragged smear. Restrict the colour to broken cold ash grey, soot, dark oxides, a hint of brass at the gun. Drag pigment off parts of the tank itself. Resist cartoon detail, theatrical expression, slick rendering, smooth outlines and thick oil daubs. The broken grain should pass through everything like the two original pictures.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "attempts/e34-01/image.png",
+          "vanilla/ui/eventpics/all/imperial_supplies.png",
+          "vanilla/ui/eventpics/chd/economy_down.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:06:55.099186+00:00",
+      "inputs": [
+        {
+          "file": "attempts/e34-01/image.png",
+          "role": "draft",
+          "parent": "e34-01",
+          "sha256": "3e3f16017d275fc1c69b048388dd3297d68e2dbf7e54bd22bcbfb8d01a48f577"
+        },
+        {
+          "file": "vanilla/ui/eventpics/all/imperial_supplies.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/all/imperial_supplies.png",
+          "sha256": "a200cada2a292e829e393771e1541ca80feb77374b013502fc837268fcc7b4b2"
+        },
+        {
+          "file": "vanilla/ui/eventpics/chd/economy_down.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/chd/economy_down.png",
+          "sha256": "514e8b6924c4b13a6fb6a040e54755ba8fb9875c6ba694990ff5b15f64ded37a"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/eventpics/all/ulu_stranded_tank.png",
+      "received": "2026-12-28T07:07:43.700569+00:00",
+      "generation": "exec-9d5ad07f-b394-4f5c-8e06-3ba36d5808dd.png",
+      "sha256": "518d22e821842c0f1574f6c4d59027b9c3c61268ae6ae02fe1f001c0d2a92690",
+      "pixels": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "decision": "The officer is back in scale. The pony and the muzzle still blend into the same grey patch.",
+      "selected": false
+    },
+    {
+      "key": "e34",
+      "id": "e34-03",
+      "roles": [
+        "Current mod study to repaint. Keep every physical aspect, the ponylike build, both guns, officer scale and the mudline. Adjust colour and broken value handling only.",
+        "Direct vanilla Empire event pictorial reference. Use a few selected golden glints against much darker ink and exposed grey splashes like the horse harness and under the wagon.",
+        "Direct vanilla industrial art. Especially study the severe, nearly black graphic edge on the iron wheel, near-flat ochre chips of light and unfinished architecture."
+      ],
+      "parent": "e34-02",
+      "support": [],
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone wide campaign event illustration, 16:9 landscape format for the user's Unusual Locations mod.\nImage 1 — Current mod study to repaint. Keep every physical aspect, the ponylike build, both guns, officer scale and the mudline. Adjust colour and broken value handling only.\nImage 2 — Direct vanilla Empire event pictorial reference. Use a few selected golden glints against much darker ink and exposed grey splashes like the horse harness and under the wagon.\nImage 3 — Direct vanilla industrial art. Especially study the severe, nearly black graphic edge on the iron wheel, near-flat ochre chips of light and unfinished architecture.\nFinish matching this one image to the two official incident references by reworking its muted, slightly too smooth tonality into bolder marks. Retain the composition precisely. Pick out ONLY the upper edge of the huge wheel, muzzle rim and the little flake of worn gilt on the tank with a few irregular angular patches of golden bronze. Concentrate deep blackish-brown in the chimney, the gun opening and the recess INSIDE the wheel. The spokes are cut with a few light, angular ochre bristle marks. The light on the pony's muzzle and brown straps, against a pale patch of ochre haze, makes its tiny pose easy to read. Vary the density of tiny scattered ink marks and scuff the surface of the sky. Let everything else, especially lower corners, dissolve into the worn grey-tan ground of the supplied images. Avoid a neat, uniformly grey finish. Legible dark, pale and middle shapes in three colours like that old worn sepia pigment on hide. A serious, slightly absurd military incident. No new objects, no change to the scale of the officer, no different weaponry.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "attempts/e34-02/image.png",
+          "vanilla/ui/eventpics/all/imperial_supplies.png",
+          "vanilla/ui/eventpics/chd/economy_down.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:19:08.436492+00:00",
+      "inputs": [
+        {
+          "file": "attempts/e34-02/image.png",
+          "role": "draft",
+          "parent": "e34-02",
+          "sha256": "518d22e821842c0f1574f6c4d59027b9c3c61268ae6ae02fe1f001c0d2a92690"
+        },
+        {
+          "file": "vanilla/ui/eventpics/all/imperial_supplies.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/all/imperial_supplies.png",
+          "sha256": "a200cada2a292e829e393771e1541ca80feb77374b013502fc837268fcc7b4b2"
+        },
+        {
+          "file": "vanilla/ui/eventpics/chd/economy_down.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/chd/economy_down.png",
+          "sha256": "514e8b6924c4b13a6fb6a040e54755ba8fb9875c6ba694990ff5b15f64ded37a"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/eventpics/all/ulu_stranded_tank.png",
+      "received": "2026-12-28T07:19:52.790789+00:00",
+      "generation": "exec-c16d17ab-8be0-4ed2-bdfe-eace0ff0d659.png",
+      "sha256": "55a8cb66817f96f280717a040112912967959e928600e49085c0c10e4e7bdb62",
+      "pixels": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "decision": "The short line of brass separates muzzle and pony. The black wheel and weathered plates have the weight of the machinery in the two events.",
+      "selected": true
+    },
+    {
+      "key": "e60",
+      "id": "e60-01",
+      "roles": [
+        "Mod inn scene to recompose. Keep Judy on the left exchanging stories over ale with Luna on the right but lose the colourful crowd and brightly staged costume scene.",
+        "Direct vanilla Elector Politics event image. Follow the table-height camera, big mass of dark shoulder against the light, simplified modelling of the faces and nearly transparent walls under the broken umber pigment.",
+        "Direct vanilla Celebration incident. Study the silhouettes of the drinking vessels, slender non-human fingers and pale dry pigment bleeding into the old wall."
+      ],
+      "parent": null,
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone wide campaign event illustration, 16:9 landscape format for the user's Unusual Locations mod.\nImage 1 — Mod inn scene to recompose. Keep Judy on the left exchanging stories over ale with Luna on the right but lose the colourful crowd and brightly staged costume scene.\nImage 2 — Direct vanilla Elector Politics event image. Follow the table-height camera, big mass of dark shoulder against the light, simplified modelling of the faces and nearly transparent walls under the broken umber pigment.\nImage 3 — Direct vanilla Celebration incident. Study the silhouettes of the drinking vessels, slender non-human fingers and pale dry pigment bleeding into the old wall.\nPaint an original small campaign incident as a rubbed and mottled old wall painting like images 2 and 3. At a low table in an obscure Empire inn only TWO adult regulars, relaxed and quietly sharing a joke. The left foreground is Judy's dark, turned three-quarter back, chestnut hair, small star on her brass circlet, dark blue high collar and the profile of one smiling cheek. Seated to the right facing Judy is Luna, unmistakably a female Slaaneshi daemon with a gaunt bone-pale face, pointed ear, high swept indigo crest, a slightly toothy knowing smile, and high necked dark plate armour. One large curved dark chitin pincer gently traps the handle of her pewter tankard on the table beside Judy's. Reveal the claw clearly between cup and sleeve. Faces in profile, attention on each other, no-one looking out. A single patch of chalky hearth light on the table and across Luna’s face picks out the story. A bare, smoky brown wall with a couple of dark timbers fades out. No crowd, wine glasses, beauty posing, pandemonium or bright spell effects. Clothed to the neck. Muted earthen umber, cream, black, faint dusky blue wash. Very rubbed angular strokes and exposed ground even across faces, deep charcoal shadow shapes, spare and uneven, ragged missing patches like the vanilla examples. Let 380x214 be enough to understand the scene.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "r27/ui/eventpics/all/ulu_inn.png",
+          "vanilla/ui/eventpics/all/elector_politics.png",
+          "vanilla/ui/eventpics/vmp/celebration.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:10:32.093272+00:00",
+      "inputs": [
+        {
+          "file": "r27/ui/eventpics/all/ulu_inn.png",
+          "role": "r27",
+          "pack": "uncapped_unusual_locations.pack",
+          "internal": "ui/eventpics/all/ulu_inn.png",
+          "sha256": "644c5206e3a2b833ebb57965c989ab646dbb93873d1f43b4d89bc7094b71c8d3"
+        },
+        {
+          "file": "vanilla/ui/eventpics/all/elector_politics.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/all/elector_politics.png",
+          "sha256": "10ce0ceecb7b384dc50cf743658385f03c2be3b3bc836421170a859779bcdf35"
+        },
+        {
+          "file": "vanilla/ui/eventpics/vmp/celebration.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/vmp/celebration.png",
+          "sha256": "35762854065936ebe967e9cd4ab430ffa5cffaafa0ac9dd1ee4354bb22f801ee"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/eventpics/all/ulu_inn.png",
+      "received": "2026-12-28T07:11:23.430875+00:00",
+      "generation": "exec-4a7a8fef-1472-4093-85b7-a3cfd75a48c6.png",
+      "sha256": "863245abe732d6ce211510753eaaf1a8f82c26d3411d5c7509acfc1614a26700",
+      "pixels": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "decision": "The claw on the mug works. Luna still has an almost human profile.",
+      "selected": false
+    },
+    {
+      "key": "e60",
+      "id": "e60-02",
+      "roles": [
+        "Edit target, our wide campaign inn picture. Preserve Judy, the intimacy of the joke, table and both tankards and the pincer curling around the right handle.",
+        "DIRECT vanilla event reference, Elector Politics. Match the scale and grain, dark edges lost in almost raw ground, with asymmetrical plaster light and inky gestures.",
+        "DIRECT vanilla event reference, Celebration. Use for irregular pale scuffing across sleeves and pewter. Take the surface and colours exclusively from images 2 and 3.",
+        "Identity only, mod character Luna from our new card. Apply the shape of her head, bone ridges, swept-up crest, eye sockets and grin to the daemon at the right of image 1. Do not import the purple lighting or card style."
+      ],
+      "parent": "e60-01",
+      "support": [
+        "luna-02"
+      ],
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone wide campaign event illustration, 16:9 landscape format for the user's Unusual Locations mod.\nImage 1 — Edit target, our wide campaign inn picture. Preserve Judy, the intimacy of the joke, table and both tankards and the pincer curling around the right handle.\nImage 2 — DIRECT vanilla event reference, Elector Politics. Match the scale and grain, dark edges lost in almost raw ground, with asymmetrical plaster light and inky gestures.\nImage 3 — DIRECT vanilla event reference, Celebration. Use for irregular pale scuffing across sleeves and pewter. Take the surface and colours exclusively from images 2 and 3.\nImage 4 — Identity only, mod character Luna from our new card. Apply the shape of her head, bone ridges, swept-up crest, eye sockets and grin to the daemon at the right of image 1. Do not import the purple lighting or card style.\nReturn one WIDE tavern discovery incident 16:9. Make Luna recognisably the same daemon as in the card by giving her the same skull-like small nose with twin slits, bony brow, tall narrow upswept crest and slim pointed ear. A toothy smile of real delight directed at her human friend. She is sharing a quiet joke. Pull back slightly so her whole crest and both shoulders fit inside the composition. Keep Judy's circlet and dark hair. Keep the high collars and the already excellent framing of the pewter cup embraced in the crescent pincer. Keep their gesture and costumes. Age the whole with bigger patches of pale scuffed paint and dark rubbed grain, a few scratches through the plaster and sleeves, a little more warm ivory light on the wall behind the faces. Ochre, walnut and ashy ground colours, as faintly tinted as the two actual event pictures. A horizontal incident panel with precisely two friends seated, no expansion into a unit portrait or split view.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "attempts/e60-01/image.png",
+          "vanilla/ui/eventpics/all/elector_politics.png",
+          "vanilla/ui/eventpics/vmp/celebration.png",
+          "attempts/luna-02/image.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:11:57.045323+00:00",
+      "inputs": [
+        {
+          "file": "attempts/e60-01/image.png",
+          "role": "draft",
+          "parent": "e60-01",
+          "sha256": "863245abe732d6ce211510753eaaf1a8f82c26d3411d5c7509acfc1614a26700"
+        },
+        {
+          "file": "vanilla/ui/eventpics/all/elector_politics.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/all/elector_politics.png",
+          "sha256": "10ce0ceecb7b384dc50cf743658385f03c2be3b3bc836421170a859779bcdf35"
+        },
+        {
+          "file": "vanilla/ui/eventpics/vmp/celebration.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/vmp/celebration.png",
+          "sha256": "35762854065936ebe967e9cd4ab430ffa5cffaafa0ac9dd1ee4354bb22f801ee"
+        },
+        {
+          "file": "attempts/luna-02/image.png",
+          "role": "identity",
+          "parent": "luna-02",
+          "sha256": "d1ed04f177d4c299da7453cc7a177dbf6cdb11a66009850d412a91fc35d02c66"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/eventpics/all/ulu_inn.png",
+      "received": "2026-12-28T07:12:46.037642+00:00",
+      "generation": "exec-1d930272-2e6a-49a2-8799-f2f0276d9e95.png",
+      "sha256": "28c9ac3706b569e0538d3c20496f7c8d582c2dc840e52e8248c518fa6c425a3e",
+      "pixels": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "decision": "The crest, brow and grin match the garrison card. The hand and tankard remain separate in the hearth light. This scene retains particularly clear facial edges.",
+      "selected": true
+    },
+    {
+      "key": "e68",
+      "id": "e68-01",
+      "roles": [
+        "Mod Altar of the Unslain Goat to repaint. Keep the little creature eating an altar cloth. Recompose it in an empty misty clearing in the style of the next TWO originals.",
+        "Direct Beastmen event reference, Celebration. See how silhouettes of horned observers and torn cloth dissolve into scrubbed patches of light, warm soot and earth. Use its dry marks and cast of light.",
+        "Direct Beastmen event reference, Full Moon. This is the main visual language: a small clear creature under a worn chalky moon, ragged shapes vanishing, lost edges, huge quiet grey ochre fields and almost illegible horizon.",
+        "Identity only, our Hero card, for the ordinary ivory goat's long beard, backward-curving horns and oversized round steel helmet with rolled brass rim and a little crimson plume. Do NOT borrow the card's palette or framing."
+      ],
+      "parent": null,
+      "support": [
+        "goat-02"
+      ],
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone wide campaign event illustration, 16:9 landscape format for the user's Unusual Locations mod.\nImage 1 — Mod Altar of the Unslain Goat to repaint. Keep the little creature eating an altar cloth. Recompose it in an empty misty clearing in the style of the next TWO originals.\nImage 2 — Direct Beastmen event reference, Celebration. See how silhouettes of horned observers and torn cloth dissolve into scrubbed patches of light, warm soot and earth. Use its dry marks and cast of light.\nImage 3 — Direct Beastmen event reference, Full Moon. This is the main visual language: a small clear creature under a worn chalky moon, ragged shapes vanishing, lost edges, huge quiet grey ochre fields and almost illegible horizon.\nImage 4 — Identity only, our Hero card, for the ordinary ivory goat's long beard, backward-curving horns and oversized round steel helmet with rolled brass rim and a little crimson plume. Do NOT borrow the card's palette or framing.\nOne wide, spare Warhammer campaign event painting like images 2 and 3, NOT a rendered character. At dawn after a Beastmen rite under a waning chalky moon an ordinary pale farm goat with all four feet planted on the ground chews a corner of a frayed once-crimson altar cloth. The cloth draws a loose diagonal back to a rough flat altar slab at right. The goat is seen in profile, slightly left of centre, head to the right, helmet tilted low with a tiny bent red plume and curved horns. Its whole body takes up just a THIRD of the width, large enough to read clearly. A knocked-over chalice and a discarded crooked stave lie among the stones. On the far left in the fog TWO distant horned onlookers keep very far away, visible only as upright black fragments of silhouettes. No one dares approach it. No gore, no bodies. Half the image is empty smoky air. Paint with the same very thin, broken brown-black pigment on rubbed pale grey-umber ground as the supplied Beastmen events: figures and stones dissolving, scratched field of old pigment across every shape, uneven outer shadows. Most detail survives only on the helm and the torn cloth. No visible sky gradient, no cinematic rim light or tidy outlined figures, no gothic stone arches or decorative frames. Keep the absurdity entirely deadpan.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "r27/ui/eventpics/all/ulu_altar.png",
+          "vanilla/ui/eventpics/bst/celebration.png",
+          "vanilla/ui/eventpics/bst/full_moon_loop.png",
+          "attempts/goat-02/image.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:15:47.685442+00:00",
+      "inputs": [
+        {
+          "file": "r27/ui/eventpics/all/ulu_altar.png",
+          "role": "r27",
+          "pack": "uncapped_unusual_locations.pack",
+          "internal": "ui/eventpics/all/ulu_altar.png",
+          "sha256": "c875f54e51ca43a65f34f25c63a6c138942d317697ec61a7cb1354a0ffc06c3b"
+        },
+        {
+          "file": "vanilla/ui/eventpics/bst/celebration.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/bst/celebration.png",
+          "sha256": "03867eb3dc3ff5ea026baa1f13fa30f89ae55ac42c48f3b6f8207b8c26965cef"
+        },
+        {
+          "file": "vanilla/ui/eventpics/bst/full_moon_loop.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/bst/full_moon_loop.png",
+          "sha256": "15bc2ee3d20dd685b2811a18de55a4e80aacad3ccd783f99f15f3d97d057ca39"
+        },
+        {
+          "file": "attempts/goat-02/image.png",
+          "role": "identity",
+          "parent": "goat-02",
+          "sha256": "1e1ed2e7d17f06830ab22967f391ba6ce72f0526f12a8ebe5a6e042740421726"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/eventpics/all/ulu_altar.png",
+      "received": "2026-12-28T07:16:18.863461+00:00",
+      "generation": "exec-a0745818-e7c5-47f8-8ca7-cfa592b0895b.png",
+      "sha256": "dcd728a6d719cdd46ccc6ffb19ee88a5cec0d7602ec57f81ba8c230e5cd07458",
+      "pixels": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "decision": "The distant figures disappear at game size. The second horn is hidden and the whole scene is a similar value.",
+      "selected": false
+    },
+    {
+      "key": "e68",
+      "id": "e68-02",
+      "roles": [
+        "Our Altar study. Preserve the left to right gesture of the small animal tugging the frayed cloth, the toppled chalice, spent candles, dropped crook and moon. Make the near silhouettes as dark as the references.",
+        "Direct original Celebration incident for the way large deep black-brown silhouettes unexpectedly intrude from the edges and go ragged in the centre.",
+        "Direct Beastmen Full Moon incident for rubbed out grey and green spaces, white in the moon, old criss-cross abrasions and irregular deep shadows.",
+        "Identity only. The same blue steel brass-bound brim, little bent plume, white beard, two horns and eye from the Goat card."
+      ],
+      "parent": "e68-01",
+      "support": [
+        "goat-02"
+      ],
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone wide campaign event illustration, 16:9 landscape format for the user's Unusual Locations mod.\nImage 1 — Our Altar study. Preserve the left to right gesture of the small animal tugging the frayed cloth, the toppled chalice, spent candles, dropped crook and moon. Make the near silhouettes as dark as the references.\nImage 2 — Direct original Celebration incident for the way large deep black-brown silhouettes unexpectedly intrude from the edges and go ragged in the centre.\nImage 3 — Direct Beastmen Full Moon incident for rubbed out grey and green spaces, white in the moon, old criss-cross abrasions and irregular deep shadows.\nImage 4 — Identity only. The same blue steel brass-bound brim, little bent plume, white beard, two horns and eye from the Goat card.\nOne targeted correction to the low contrast of image 1. Frame the extreme left edge with one near-black, broken silhouette of a single observer's shaggy shoulder and long hooked horn seen from behind, just close enough to see them holding back, a small diagonal spear in sketchy silhouette near the left border. Keep the remaining two far-off watchers very faint. Echo that darkness with a little almost black brown ink on the near underside of the altar slab, the bottom of the red rag and part of the fallen crook. The small creature and the absurd slack line to the altar remain the only focus. Give the two horns of the goat just enough offset to tell them apart. Leave the pale ground visible through shoulders, fur and the slab, more mottled, scratchy, sparse, worn. The dark strokes should feel like fast, bold, imperfect silhouettes. Dark rust brown, worn chalk and a hint of grey-green in the mist like the original vanilla Beastmen pictures. Keep this a LANDSCAPE incident, no central action closeup, no text.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "attempts/e68-01/image.png",
+          "vanilla/ui/eventpics/bst/celebration.png",
+          "vanilla/ui/eventpics/bst/full_moon_loop.png",
+          "attempts/goat-02/image.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:17:00.518421+00:00",
+      "inputs": [
+        {
+          "file": "attempts/e68-01/image.png",
+          "role": "draft",
+          "parent": "e68-01",
+          "sha256": "dcd728a6d719cdd46ccc6ffb19ee88a5cec0d7602ec57f81ba8c230e5cd07458"
+        },
+        {
+          "file": "vanilla/ui/eventpics/bst/celebration.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/bst/celebration.png",
+          "sha256": "03867eb3dc3ff5ea026baa1f13fa30f89ae55ac42c48f3b6f8207b8c26965cef"
+        },
+        {
+          "file": "vanilla/ui/eventpics/bst/full_moon_loop.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/bst/full_moon_loop.png",
+          "sha256": "15bc2ee3d20dd685b2811a18de55a4e80aacad3ccd783f99f15f3d97d057ca39"
+        },
+        {
+          "file": "attempts/goat-02/image.png",
+          "role": "identity",
+          "parent": "goat-02",
+          "sha256": "1e1ed2e7d17f06830ab22967f391ba6ce72f0526f12a8ebe5a6e042740421726"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/eventpics/all/ulu_altar.png",
+      "received": "2026-12-28T07:17:57.490940+00:00",
+      "generation": "exec-c199083c-099b-4100-a3e7-3217689b5c4d.png",
+      "sha256": "afc11a183e71a5babea363089df11f9376dd20b969d0f5e9c9738dc711d4a822",
+      "pixels": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "decision": "The observer frames the goat. Both horns, the plume and the torn cloth are visible at event size.",
+      "selected": true
+    },
+    {
+      "key": "e68",
+      "id": "e68-03",
+      "roles": [
+        "Edit target, our goat scene. Keep entire composition, subject and mood. The finish is currently much too distinct and polished.",
+        "Vanilla incident 1 for sparse dark drawing with pigment rubbed almost completely away from the interiors. Look how arms are reduced to near-black contours.",
+        "Vanilla incident 2 is the most important style guide. Observe the faded surface; how the pale mist eats away contour, and how the fragmentary figures seem scarcely formed of ink.",
+        "Identity only, helmet and animal from the mod Hero. Ignore the card's definition and finish."
+      ],
+      "parent": "e68-02",
+      "support": [
+        "goat-02"
+      ],
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone wide campaign event illustration, 16:9 landscape format for the user's Unusual Locations mod.\nImage 1 — Edit target, our goat scene. Keep entire composition, subject and mood. The finish is currently much too distinct and polished.\nImage 2 — Vanilla incident 1 for sparse dark drawing with pigment rubbed almost completely away from the interiors. Look how arms are reduced to near-black contours.\nImage 3 — Vanilla incident 2 is the most important style guide. Observe the faded surface; how the pale mist eats away contour, and how the fragmentary figures seem scarcely formed of ink.\nImage 4 — Identity only, helmet and animal from the mod Hero. Ignore the card's definition and finish.\nOnly change how image one is drawn. The current dark oil painting is far too solid for a small Beastmen campaign incident. Start from the very light, cool and quite empty smoked plaster ground of the two direct vanilla event images. Drag a few bleached, streaky translucent washes freely through the whole drawn scene. Use a sparse scratchy umber pen for only the key contours of the Goat's legs and helmet. Use a wide staggered smear of dark diluted ink to suggest the foreground observer's shoulder and the stone slab at the far right. Allow many edges to break apart and vanish into the background as if printed on an old stretched hide. Ghost the dark altar edge and the lower edge of the foreground silhouette. The darks should be concentrated in a few chips of black pigment. Keep the quiet highlight on the eye, sharply angled horns behind the little metal helmet, tuft of old red plume, and the clearly legible connection between the animal's mouth and the frayed dusty red cloth it is chewing. No extra objects. Restrained, unfinished, uneven, let the pigments of the ground show through, a very close match for both supplied aged incident images when seen at 380×214.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "attempts/e68-02/image.png",
+          "vanilla/ui/eventpics/bst/celebration.png",
+          "vanilla/ui/eventpics/bst/full_moon_loop.png",
+          "attempts/goat-02/image.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:18:53.603950+00:00",
+      "inputs": [
+        {
+          "file": "attempts/e68-02/image.png",
+          "role": "draft",
+          "parent": "e68-02",
+          "sha256": "afc11a183e71a5babea363089df11f9376dd20b969d0f5e9c9738dc711d4a822"
+        },
+        {
+          "file": "vanilla/ui/eventpics/bst/celebration.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/bst/celebration.png",
+          "sha256": "03867eb3dc3ff5ea026baa1f13fa30f89ae55ac42c48f3b6f8207b8c26965cef"
+        },
+        {
+          "file": "vanilla/ui/eventpics/bst/full_moon_loop.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/bst/full_moon_loop.png",
+          "sha256": "15bc2ee3d20dd685b2811a18de55a4e80aacad3ccd783f99f15f3d97d057ca39"
+        },
+        {
+          "file": "attempts/goat-02/image.png",
+          "role": "identity",
+          "parent": "goat-02",
+          "sha256": "1e1ed2e7d17f06830ab22967f391ba6ce72f0526f12a8ebe5a6e042740421726"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/eventpics/all/ulu_altar.png",
+      "received": "2026-12-28T07:19:18.681096+00:00",
+      "generation": "exec-9f56af93-9bba-4e90-a2c4-b10df25a70e7.png",
+      "sha256": "34863826622c87870f68ad2b63528925c2f72bee82095c376f6340bf062f5a06",
+      "pixels": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "decision": "The rubbed surface is closer to the palest parts of Full Moon, but the goat loses its legs and the chalice all but disappears.",
+      "selected": false
+    },
+    {
+      "key": "goat",
+      "id": "goat-01",
+      "roles": [
+        "Edit target, the mod's Unslain Goat. Keep this very ordinary, healthy little ivory billy goat with its ill-fitting bronze temple helmet slipping low over one eye. Change to a close-up Hero card.",
+        "Direct vanilla quadruped Hero reference. Observe how the animal heads project from the right to nearly fill the frame, sharply side-lit against near black. Framing and light ONLY. Do not use dog anatomy, extra heads or spikes.",
+        "Direct vanilla regiment reference for pale fur picked out against a dark field, the direction of the fur and the graphic economy of iron details. No canine features."
+      ],
+      "parent": null,
+      "support": [],
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone narrow full-bleed illustrated army card, vertical 60:130 proportions for the user's Unusual Locations mod.\nImage 1 — Edit target, the mod's Unslain Goat. Keep this very ordinary, healthy little ivory billy goat with its ill-fitting bronze temple helmet slipping low over one eye. Change to a close-up Hero card.\nImage 2 — Direct vanilla quadruped Hero reference. Observe how the animal heads project from the right to nearly fill the frame, sharply side-lit against near black. Framing and light ONLY. Do not use dog anatomy, extra heads or spikes.\nImage 3 — Direct vanilla regiment reference for pale fur picked out against a dark field, the direction of the fur and the graphic economy of iron details. No canine features.\nMake a new distinctive narrow 6:13 fantasy Hero card portrait cropped close on ONE ordinary ivory farm goat, head turned three quarters to our LEFT, looking past us with a yellow amber eye with a horizontal black pupil and a supremely unimpressed expression. Only one head, folded ear on either side, two symmetrical backward-swept ridged brown GOAT horns and a long wiry white beard. A stolen, battered green-patinated bronze priest's helm, conical top subtly peaked with a raised rib down the front, split at one rim, comically too big and sitting skew between the horns and low over one brow. No face mask. Keep goat muzzle clearly visible and beard lit against a very dark background. Dawn side light catches the eye, brass rivets and the fur. Shadow falls in cold near-black shapes. Background very simple moody desaturated burnt-red and deep smoky umber. Head, horns, helmet and beard fill this entire tall card, no feet, no human anatomy, no other creatures, no costume on its body. Hard sculpted planes and vigorous game-art shadows like the two native cards. The eye should hold even at 60x130. Avoid storybook, wild demonic monster, cuddly pet photograph, caricature, upright or anthropomorphic goat, multiple heads, background props.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "r27/ui/units/icons/ulu_unslain_goat.png",
+          "vanilla/ui/portraits/units/no_culture/dae_karanak_0.png",
+          "vanilla/ui/units/icons/wh3_dlc29_emp_inf_white_wolfdog_ror.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:12:32.292959+00:00",
+      "inputs": [
+        {
+          "file": "r27/ui/units/icons/ulu_unslain_goat.png",
+          "role": "r27",
+          "pack": "uncapped_unusual_locations.pack",
+          "internal": "ui/units/icons/ulu_unslain_goat.png",
+          "sha256": "3a76a8f3a9536b40f820108424686c798d687a38de0996b0b662d7c78306ae84"
+        },
+        {
+          "file": "vanilla/ui/portraits/units/no_culture/dae_karanak_0.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/portraits/units/no_culture/dae_karanak_0.png",
+          "sha256": "cc98bff3850b830fa96e8d9f8f02fb01aa83eaea16c76bce2f40ec641fb09454"
+        },
+        {
+          "file": "vanilla/ui/units/icons/wh3_dlc29_emp_inf_white_wolfdog_ror.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/units/icons/wh3_dlc29_emp_inf_white_wolfdog_ror.png",
+          "sha256": "72fe79545f8ce857e821954d5181dc4092f07221484bdc45bbfcfb1218a6fe43"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/units/icons/ulu_unslain_goat.png",
+      "received": "2026-12-28T07:12:53.424724+00:00",
+      "generation": "exec-0c79468c-3da0-4a5f-b0a9-be11e3e5ecf7.png",
+      "sha256": "d8efa04b5779e3d40fb3a5a759a7416a8762efff6f1caa29ecb51536d6874515",
+      "pixels": [
+        852,
+        1846
+      ],
+      "mode": "RGB",
+      "decision": "The old bronze peak disagrees with the steel dome, brass edge and red plume on the battle model.",
+      "selected": false
+    },
+    {
+      "key": "goat",
+      "id": "goat-02",
+      "roles": [
+        "Our first goat card draft. Keep its ordinary, very unimpressed billy goat and the awkward slipping angle, but correct the helmet to the actual mod model and the face scale for a game card.",
+        "Direct quadruped Hero card reference for how much of the animal is visible against dark space, angled hard glints on worn metal and forceful deep shadow in the fur. Ignore its anatomy and multiple heads.",
+        "Direct vanilla wolfdog for the cold, irregular lit tufts of white hair against a dark mass. Use its naturalistic texture only. Keep the anatomy of a goat."
+      ],
+      "parent": "goat-01",
+      "support": [],
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone narrow full-bleed illustrated army card, vertical 60:130 proportions for the user's Unusual Locations mod.\nImage 1 — Our first goat card draft. Keep its ordinary, very unimpressed billy goat and the awkward slipping angle, but correct the helmet to the actual mod model and the face scale for a game card.\nImage 2 — Direct quadruped Hero card reference for how much of the animal is visible against dark space, angled hard glints on worn metal and forceful deep shadow in the fur. Ignore its anatomy and multiple heads.\nImage 3 — Direct vanilla wolfdog for the cold, irregular lit tufts of white hair against a dark mass. Use its naturalistic texture only. Keep the anatomy of a goat.\nCorrect the helmet. Completely replace the pointed bronze cap with a LOW ROUNDED DOME of beaten dark blue steel. A thick rolled, slightly dented brass rim tilted down over one eye, one small round brass stud at the centre of the brow, and a short RED HORSEHAIR PLUME swept back from a little brass socket, like the actual game model. No peak or crest in the metal. Angle the two pale tan ridged goat horns BEHIND the helmet, clearly separated and curving backwards. One leather chin strap visible below the ear. Pull the camera back far enough to see all of the dome, plume and horns with a little space between the nose and left edge, eye just above mid-height. Make the eye a real goat's HORIZONTAL SLIT pupil in a dull amber iris. A straight, slightly elongated real goat muzzle, short cream hair on the face, long ivory beard, zero interest in the proceedings. Give a cold white side light and deep shadow to the right cheek, bristling angular tufts, battered steel glints. Reduce the softness of the painting. The details must read like a rendered game animal against a near-black smoky rust background, like the actual game cards. Strong shapes, no warm storybook or heroic anthropomorphic look.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "attempts/goat-01/image.png",
+          "vanilla/ui/portraits/units/no_culture/dae_karanak_0.png",
+          "vanilla/ui/units/icons/wh3_dlc29_emp_inf_white_wolfdog_ror.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:14:08.582885+00:00",
+      "inputs": [
+        {
+          "file": "attempts/goat-01/image.png",
+          "role": "draft",
+          "parent": "goat-01",
+          "sha256": "d8efa04b5779e3d40fb3a5a759a7416a8762efff6f1caa29ecb51536d6874515"
+        },
+        {
+          "file": "vanilla/ui/portraits/units/no_culture/dae_karanak_0.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/portraits/units/no_culture/dae_karanak_0.png",
+          "sha256": "cc98bff3850b830fa96e8d9f8f02fb01aa83eaea16c76bce2f40ec641fb09454"
+        },
+        {
+          "file": "vanilla/ui/units/icons/wh3_dlc29_emp_inf_white_wolfdog_ror.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/units/icons/wh3_dlc29_emp_inf_white_wolfdog_ror.png",
+          "sha256": "72fe79545f8ce857e821954d5181dc4092f07221484bdc45bbfcfb1218a6fe43"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/units/icons/ulu_unslain_goat.png",
+      "received": "2026-12-28T07:14:34.402180+00:00",
+      "generation": "exec-4dd58aff-744a-4eac-9be0-493a22b4ac9d.png",
+      "sha256": "1e1ed2e7d17f06830ab22967f391ba6ce72f0526f12a8ebe5a6e042740421726",
+      "pixels": [
+        852,
+        1846
+      ],
+      "mode": "RGB",
+      "decision": "The metal rim sits over a single visible eye. The plume, ivory beard and chin strap read against dark smoke. Only the framing and fur treatment come from the two animal cards.",
+      "selected": true
+    },
+    {
+      "key": "i01",
+      "id": "i01-01",
+      "roles": [
+        "Repaint target from the mod. Reimagine this beacon as a simple single-ink location stamp. Remove any backdrop or figure.",
+        "Vanilla Grail Knight Grave building icon. Use its ragged tapering ground strokes and varied widths of opaque black ink at this tiny scale.",
+        "Vanilla Cathayan Caravan building icon. Follow its broken open timber, black masses interrupted by clean negative spaces and legible silhouette at 74 pixels."
+      ],
+      "parent": null,
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone square transparent building icon for the user's Unusual Locations mod.\nImage 1 — Repaint target from the mod. Reimagine this beacon as a simple single-ink location stamp. Remove any backdrop or figure.\nImage 2 — Vanilla Grail Knight Grave building icon. Use its ragged tapering ground strokes and varied widths of opaque black ink at this tiny scale.\nImage 3 — Vanilla Cathayan Caravan building icon. Follow its broken open timber, black masses interrupted by clean negative spaces and legible silhouette at 74 pixels.\nDraw a fresh, bold small-scale pen-and-cut-ink pictogram on true transparency. The entire scene is one rough vertical wooden post, one clearly visible diagonal brace slanting up from low left to the post, rope lashings, and one flaring open iron basket on its top. Three short windblown black flame tongues sweep to the LEFT from the coals in the basket. Leave transparent slits between the tongues. Let light through three thick crooked iron bars. Anchor the post in a few cracked rocks with short irregular ground strokes. Unequal, broken woodcut edges, a few short cuts on the shadow side as in both references. Strong chunky black areas, a few open spaces. At tiny size the bar cage, swept fire and brace form one immediately recognisable silhouette. No shading other than black ink, no grey wash or colour, no white ink, no silhouette disc or square, no ribbon, no landscape or people. Render black ink on transparent RGBA with transparent areas inside and out, centred with narrow safe margin around the whole.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "r27/ui/buildings/icons/ulu_false_beacon.png",
+          "vanilla/ui/buildings/icons/minor_cult_grail_knight_grave.png",
+          "vanilla/ui/buildings/icons/minor_cult_cathayan_caravan.png"
+        ],
+        "transparent_background": true
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:04:08.106508+00:00",
+      "inputs": [
+        {
+          "file": "r27/ui/buildings/icons/ulu_false_beacon.png",
+          "role": "r27",
+          "pack": "uncapped_unusual_locations.pack",
+          "internal": "ui/buildings/icons/ulu_false_beacon.png",
+          "sha256": "da5e88ad077ebb0a0bc4d741b23170e9a53761111455e07dce8c29ff71ff1ff6"
+        },
+        {
+          "file": "vanilla/ui/buildings/icons/minor_cult_grail_knight_grave.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/minor_cult_grail_knight_grave.png",
+          "sha256": "b9d316abb710e6e1bbad156aabe1a5d705bfd56b1a72893adba10a0792403c3c"
+        },
+        {
+          "file": "vanilla/ui/buildings/icons/minor_cult_cathayan_caravan.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/minor_cult_cathayan_caravan.png",
+          "sha256": "2a360a106802c9ef154e7f806b14a46143ce72710ec6136f6c060a8861628be1"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/buildings/icons/ulu_false_beacon.png",
+      "received": "2026-12-28T07:04:49.364901+00:00",
+      "generation": "exec-7da3ec9d-d817-4bb4-b530-a531ff68ddba.png",
+      "sha256": "78da07b36ac51a4328967dab6237bbae9a6464e50c2db7e8f4c72454b41deb02",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "decision": "The brace reads, but the foot is too narrow and even compared with the Grave.",
+      "selected": false
+    },
+    {
+      "key": "i01",
+      "id": "i01-02",
+      "roles": [
+        "Transparent mod beacon icon to adjust. Preserve wind to the left, post with lashings and supporting beam, separate bars and legible fire at 74 pixels.",
+        "Direct vanilla Grave icon. Use the width, irregular flecked ground of stones, nicks in the silhouette, and mixed pen pressure under the tree.",
+        "Direct vanilla Caravan icon. Use the open air inside the structure and the low broken shadow indicating the ground."
+      ],
+      "parent": "i01-01",
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone square transparent building icon for the user's Unusual Locations mod.\nImage 1 — Transparent mod beacon icon to adjust. Preserve wind to the left, post with lashings and supporting beam, separate bars and legible fire at 74 pixels.\nImage 2 — Direct vanilla Grave icon. Use the width, irregular flecked ground of stones, nicks in the silhouette, and mixed pen pressure under the tree.\nImage 3 — Direct vanilla Caravan icon. Use the open air inside the structure and the low broken shadow indicating the ground.\nRefine the weight of this one ink mark. Give the beacon a broader footing. Spread a few rough angular reef rocks with deep triangular white-space cuts, choppy grass-like broken pen strokes and ragged shadow marks left and right at the foot of the braced post, reaching 85 per cent of the icon width. Slightly shorten the lower post if necessary so the cresset has ample space on top. Keep the silhouette of the flame small with rough flicks of uneven length. Let a few little black spits break away. Use the dry scratched edges of reference 2. Keep the strong scale, three transparent spaces inside the basket and clear timber brace of the original. All ink must be black and all gaps transparent including the gaps inside. One compact isolated silhouette. No wash, white fill, border, vignette, scenery or ground line crossing the frame.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "attempts/i01-01/image.png",
+          "vanilla/ui/buildings/icons/minor_cult_grail_knight_grave.png",
+          "vanilla/ui/buildings/icons/minor_cult_cathayan_caravan.png"
+        ],
+        "transparent_background": true
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:05:22.238372+00:00",
+      "inputs": [
+        {
+          "file": "attempts/i01-01/image.png",
+          "role": "draft",
+          "parent": "i01-01",
+          "sha256": "78da07b36ac51a4328967dab6237bbae9a6464e50c2db7e8f4c72454b41deb02"
+        },
+        {
+          "file": "vanilla/ui/buildings/icons/minor_cult_grail_knight_grave.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/minor_cult_grail_knight_grave.png",
+          "sha256": "b9d316abb710e6e1bbad156aabe1a5d705bfd56b1a72893adba10a0792403c3c"
+        },
+        {
+          "file": "vanilla/ui/buildings/icons/minor_cult_cathayan_caravan.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/minor_cult_cathayan_caravan.png",
+          "sha256": "2a360a106802c9ef154e7f806b14a46143ce72710ec6136f6c060a8861628be1"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/buildings/icons/ulu_false_beacon.png",
+      "received": "2026-12-28T07:06:16.272335+00:00",
+      "generation": "exec-5db29197-44fb-43c2-b634-928fe3288a2d.png",
+      "sha256": "ee42776c6fe21c9ec34ce2946bd8ff4c1ac73fb250c3c5941139e8f8c0abc6b5",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "decision": "The rocks now spread below the post. The lashings and open bars survive reduction.",
+      "selected": true
+    },
+    {
+      "key": "i34",
+      "id": "i34-01",
+      "roles": [
+        "Mod building icon as edit target. Redraw the stuck Empire steam tank with its hull cannon and chimney clear above deep mud.",
+        "Vanilla Cathayan Caravan location icon, for the weight of the wheels, open spaces, tiny angular supports and chipped dark undershadow.",
+        "Vanilla War Machine Graveyard icon. Use the diagonal of the sinking machinery, coarse dry ink and irregular fragments for the footing, ignore the red tint."
+      ],
+      "parent": null,
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone square transparent building icon for the user's Unusual Locations mod.\nImage 1 — Mod building icon as edit target. Redraw the stuck Empire steam tank with its hull cannon and chimney clear above deep mud.\nImage 2 — Vanilla Cathayan Caravan location icon, for the weight of the wheels, open spaces, tiny angular supports and chipped dark undershadow.\nImage 3 — Vanilla War Machine Graveyard icon. Use the diagonal of the sinking machinery, coarse dry ink and irregular fragments for the footing, ignore the red tint.\nDesign an original one-colour illustrated location mark for a 74px square building slot. Slightly canted side view of an Empire steam tank bogged in mud. A chunky low iron prow pointing LEFT with a short projecting cannon muzzle with one ring, heavy half buried spoked wheel, small bevel-sided turret and a tall flared chimney at right with a curl of black steam streaming over to the right. Tip the whole vehicle down towards the gun in front. The wheel sinks halfway below a wide ragged mud line with a few scattered splashes. Use asymmetrical, hacked pen marks, flat black blocks and short chisel-cut gaps for plate seams and wet earth. The one half wheel, smoking funnel and stubby forward cannon must read immediately in silhouette. Keep a clear gap between the barrel and the mud. Sparse, dark, medieval, no tracks, no modern tank, no train, no people, no horse. Make a single isolated black stamp in genuine transparency with transparent cuts. No grey, white or coloured paper, no outer shape, no badge. Centre it, fill most of the square, small safety margin.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "r27/ui/buildings/icons/ulu_stranded_tank.png",
+          "vanilla/ui/buildings/icons/minor_cult_cathayan_caravan.png",
+          "vanilla/ui/buildings/icons/wh3_dlc23_special_warmachine_graveyard.png"
+        ],
+        "transparent_background": true
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:06:31.825285+00:00",
+      "inputs": [
+        {
+          "file": "r27/ui/buildings/icons/ulu_stranded_tank.png",
+          "role": "r27",
+          "pack": "uncapped_unusual_locations.pack",
+          "internal": "ui/buildings/icons/ulu_stranded_tank.png",
+          "sha256": "75302dc42a030412ae93afbf4466779da6e7e278d05b036d6f62b64cc1880d62"
+        },
+        {
+          "file": "vanilla/ui/buildings/icons/minor_cult_cathayan_caravan.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/minor_cult_cathayan_caravan.png",
+          "sha256": "2a360a106802c9ef154e7f806b14a46143ce72710ec6136f6c060a8861628be1"
+        },
+        {
+          "file": "vanilla/ui/buildings/icons/wh3_dlc23_special_warmachine_graveyard.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/wh3_dlc23_special_warmachine_graveyard.png",
+          "sha256": "780ed65741797da535268055f576f0613c1b45deae2c4649d554c716e99c99ec"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/buildings/icons/ulu_stranded_tank.png",
+      "received": "2026-12-28T07:07:19.600681+00:00",
+      "generation": "exec-e24315bc-c9ec-440b-af0f-e654bf49c7fe.png",
+      "sha256": "9d5c835ab568d04251c060f42ecdcb0203859c9eef1cb9163ddefed2c9feba21",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "decision": "The plates and rivets turn into a dark mass over the wheel.",
+      "selected": false
+    },
+    {
+      "key": "i34",
+      "id": "i34-02",
+      "roles": [
+        "Edit target, our bogged Steam Tank. Keep this silhouette and the diagonal nose-down angle, but thin the heavy black that ran together at 74 pixels.",
+        "Direct reference, vanilla Cathayan Caravan. Look at the broad white spaces between each spoke and open space underneath the body and the thin outlines between dark areas.",
+        "Direct reference, vanilla War Machine Graveyard. Look at the isolated debris, simple light holes and air between the wheel spokes. Ignore its red tint."
+      ],
+      "parent": "i34-01",
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone square transparent building icon for the user's Unusual Locations mod.\nImage 1 — Edit target, our bogged Steam Tank. Keep this silhouette and the diagonal nose-down angle, but thin the heavy black that ran together at 74 pixels.\nImage 2 — Direct reference, vanilla Cathayan Caravan. Look at the broad white spaces between each spoke and open space underneath the body and the thin outlines between dark areas.\nImage 3 — Direct reference, vanilla War Machine Graveyard. Look at the isolated debris, simple light holes and air between the wheel spokes. Ignore its red tint.\nCut a little more air into the ink mark. Keep a clear, bold black iron shape with a cannon poking left, chipped crown chimney smoking to the right and just one half-buried wheel. Open up the empty gaps in that wheel, cut one broad light into the armoured side, replace tiny rivets with one group of confident little slashes. Ensure a band of open space beneath the short black cannon. Break the heavy ground into a few thin irregular strokes of pen and splashes of mud. Keep the slightly wonky, scratchy carved quality of the two references at 74 pixels, simple broad marks, transparent holes, instantly legible silhouette. True transparent background, only black ink, no grey or white fill. Keep the entire image within the square. No embellishments.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "attempts/i34-01/image.png",
+          "vanilla/ui/buildings/icons/minor_cult_cathayan_caravan.png",
+          "vanilla/ui/buildings/icons/wh3_dlc23_special_warmachine_graveyard.png"
+        ],
+        "transparent_background": true
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:07:37.853484+00:00",
+      "inputs": [
+        {
+          "file": "attempts/i34-01/image.png",
+          "role": "draft",
+          "parent": "i34-01",
+          "sha256": "9d5c835ab568d04251c060f42ecdcb0203859c9eef1cb9163ddefed2c9feba21"
+        },
+        {
+          "file": "vanilla/ui/buildings/icons/minor_cult_cathayan_caravan.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/minor_cult_cathayan_caravan.png",
+          "sha256": "2a360a106802c9ef154e7f806b14a46143ce72710ec6136f6c060a8861628be1"
+        },
+        {
+          "file": "vanilla/ui/buildings/icons/wh3_dlc23_special_warmachine_graveyard.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/wh3_dlc23_special_warmachine_graveyard.png",
+          "sha256": "780ed65741797da535268055f576f0613c1b45deae2c4649d554c716e99c99ec"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/buildings/icons/ulu_stranded_tank.png",
+      "received": "2026-12-28T07:08:25.625335+00:00",
+      "generation": "exec-c5a27f57-d50b-4796-b279-525a35ed671d.png",
+      "sha256": "be2aebba64f6a61bd985dff46a22322af0a11cd0a558ab5367db112f427320b4",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "decision": "Light comes through the wheel. The buried axle, forward gun and tilted chimney read separately.",
+      "selected": true
+    },
+    {
+      "key": "i60",
+      "id": "i60-01",
+      "roles": [
+        "Edit target, the mod's inn building icon. Distil this to one visual joke, two tankards and one claw.",
+        "Direct visual reference, vanilla Peg Street Pawnbroker. Match the chipped plank ends and roughly inked black sign with its emblem carved away in open space.",
+        "Direct visual reference, vanilla Red Moon Inn. Observe the opposed pair of tankards, the bold handles and generous clear holes. Ignore the heraldic shield and the coloured tint."
+      ],
+      "parent": null,
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone square transparent building icon for the user's Unusual Locations mod.\nImage 1 — Edit target, the mod's inn building icon. Distil this to one visual joke, two tankards and one claw.\nImage 2 — Direct visual reference, vanilla Peg Street Pawnbroker. Match the chipped plank ends and roughly inked black sign with its emblem carved away in open space.\nImage 3 — Direct visual reference, vanilla Red Moon Inn. Observe the opposed pair of tankards, the bold handles and generous clear holes. Ignore the heraldic shield and the coloured tint.\nDesign one legible, roughly cut black-ink medieval inn sign for a 74 by 74 building slot. Hang a broad, slightly crooked rough-edged plank sign from two short iron loops below a little beam on top. Carve the silhouettes of two foaming ale tankards toasting, leaning towards each other inside the black plank in NEGATIVE space, the handles pointing outwards. On the right a dark two-pronged crescent daemon claw curls around the outer handle of one tankard and grips it. Make the cups big and the pincer simple. An asymmetrical, hacked woodcut with two short split marks in the wood, open loops, compact hanging silhouette. All the areas cut out of the sign, including inside the mugs, show completely through it. Just black ink and transparent RGBA. Keep it free of fine detailing or noise, text, initials, letters, heraldic crosses, separate floating decorations, people, outer roundel, halo or background.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "r27/ui/buildings/icons/ulu_inn.png",
+          "vanilla/ui/buildings/icons/minor_cult_peg_street_pawnbroker.png",
+          "vanilla/ui/buildings/icons/empire_red_moon_inn.png"
+        ],
+        "transparent_background": true
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:10:55.084694+00:00",
+      "inputs": [
+        {
+          "file": "r27/ui/buildings/icons/ulu_inn.png",
+          "role": "r27",
+          "pack": "uncapped_unusual_locations.pack",
+          "internal": "ui/buildings/icons/ulu_inn.png",
+          "sha256": "1da80f9585c3bf6d225a60b532fc807b2633ff94582686c2abdb6e82f3e00120"
+        },
+        {
+          "file": "vanilla/ui/buildings/icons/minor_cult_peg_street_pawnbroker.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/minor_cult_peg_street_pawnbroker.png",
+          "sha256": "6d5ecf945e500e97f0c77509f21c30e453814077d6c047d365bbee385583159c"
+        },
+        {
+          "file": "vanilla/ui/buildings/icons/empire_red_moon_inn.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/empire_red_moon_inn.png",
+          "sha256": "5de5d32be241bfb7440a8a9378be4b05d27d21eb6cc9f946d2dbeb22f58b3971"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/buildings/icons/ulu_inn.png",
+      "received": "2026-12-28T07:11:40.827235+00:00",
+      "generation": "exec-ce4eeb4b-1237-4816-84d8-7f5774038fb7.png",
+      "sha256": "8a7654d0397ab3da7a4ed36846d2b795fa11f80fafcfa9a7e17abeae301bd024",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "decision": "The rim and foam merge. The claw reads as an extra handle.",
+      "selected": false
+    },
+    {
+      "key": "i60",
+      "id": "i60-02",
+      "roles": [
+        "Draft sign to refine. Retain the hanging beam with its loops above two tankards. Make the claw distinct from the handle on the right.",
+        "Original vanilla Peg Street icon. Use the broken tips of thin dry brush marks, streaks of lighter wood and raw negative space.",
+        "Original vanilla inn icon. Study the broad light unbroken tankard shapes with thin handles and small flat tops."
+      ],
+      "parent": "i60-01",
+      "support": [],
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone square transparent building icon for the user's Unusual Locations mod.\nImage 1 — Draft sign to refine. Retain the hanging beam with its loops above two tankards. Make the claw distinct from the handle on the right.\nImage 2 — Original vanilla Peg Street icon. Use the broken tips of thin dry brush marks, streaks of lighter wood and raw negative space.\nImage 3 — Original vanilla inn icon. Study the broad light unbroken tankard shapes with thin handles and small flat tops.\nMake the sign less heavy in two ways. Simplify the tankards into two large, almost solid TRANSPARENT cutouts in black wood. Cut only one fine stave on each. Remove the cartoon bubbles of foam so the mugs touch sharply at their top edges. Put one large hooked, pointed pincer about the same height as a mug at the right. The crescent claw must enter from the right hand side of the board and catch the rim and base of the right mug, separated from the little loop of the handle. Use the original Peg Street brushwork, with the board's bottom edge splitting into irregular slim parallel slivers of dry ink and a couple of cracks cutting across the planks. Make the beam and post above a little thinner and shorter. A flat medieval black stamp suitable for a 74 pixel slot. Intact silhouette all inside a square, no straight clean enclosing box or shield. Black pigment or complete transparency only, no white fill.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "attempts/i60-01/image.png",
+          "vanilla/ui/buildings/icons/minor_cult_peg_street_pawnbroker.png",
+          "vanilla/ui/buildings/icons/empire_red_moon_inn.png"
+        ],
+        "transparent_background": true
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:12:18.459996+00:00",
+      "inputs": [
+        {
+          "file": "attempts/i60-01/image.png",
+          "role": "draft",
+          "parent": "i60-01",
+          "sha256": "8a7654d0397ab3da7a4ed36846d2b795fa11f80fafcfa9a7e17abeae301bd024"
+        },
+        {
+          "file": "vanilla/ui/buildings/icons/minor_cult_peg_street_pawnbroker.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/minor_cult_peg_street_pawnbroker.png",
+          "sha256": "6d5ecf945e500e97f0c77509f21c30e453814077d6c047d365bbee385583159c"
+        },
+        {
+          "file": "vanilla/ui/buildings/icons/empire_red_moon_inn.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/empire_red_moon_inn.png",
+          "sha256": "5de5d32be241bfb7440a8a9378be4b05d27d21eb6cc9f946d2dbeb22f58b3971"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/buildings/icons/ulu_inn.png",
+      "received": "2026-12-28T07:13:10.255206+00:00",
+      "generation": "exec-8de0c7f3-a93b-4da0-a8a8-172a3c522b4b.png",
+      "sha256": "7f18c64807e8096b32f8e8fc25177f42c5c01a574cb155254e13738bc45527b7",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "decision": "Two open tankards and the hooked pincer survive the reduction. The little loops are still visible.",
+      "selected": true
+    },
+    {
+      "key": "i68",
+      "id": "i68-01",
+      "roles": [
+        "Edit target, the mod altar icon. Redraw the idea of a priest's helmet stuck between two goat horns, use the new helmet shape.",
+        "Vanilla Sacred Scythe building icon. Look at the twin hooked shapes, tapering cut outline, sparse hatching, compact almost symmetrical arrangement and openings between each horn and the centre.",
+        "Vanilla Norscan binding building icon. Borrow a single crescent cut of light on a curving horn and the dry irregular black edges. Take no backing panel or coloured ink.",
+        "For subject identity only, this is our mod goat's new helmet. Reduce the round steel bowl, rivet, rolled brass rim, plume and two unbranched horns to simple marks."
+      ],
+      "parent": null,
+      "support": [
+        "goat-02"
+      ],
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone square transparent building icon for the user's Unusual Locations mod.\nImage 1 — Edit target, the mod altar icon. Redraw the idea of a priest's helmet stuck between two goat horns, use the new helmet shape.\nImage 2 — Vanilla Sacred Scythe building icon. Look at the twin hooked shapes, tapering cut outline, sparse hatching, compact almost symmetrical arrangement and openings between each horn and the centre.\nImage 3 — Vanilla Norscan binding building icon. Borrow a single crescent cut of light on a curving horn and the dry irregular black edges. Take no backing panel or coloured ink.\nImage 4 — For subject identity only, this is our mod goat's new helmet. Reduce the round steel bowl, rivet, rolled brass rim, plume and two unbranched horns to simple marks.\nOne small black ink building-slot stamp of a heavy ROUND open-faced helmet wedged crookedly between two outward curling, ridged billy-goat horns. Front view with the low dome and rolled brass brim sloping slightly down on one side. A single little crooked feather plume swept to the left from a button in the crown. Cut a broad light crescent across the steel, a dot for the stud. Two bold symmetrical horn shapes to either side with clear space between each tip and the dome. Each horn tapers to a point with two to four irregular broken slashes in the curve. Slightly battered, a few short scratches and patches of dry ink, no finicky details. Just the helmet, horns, stub of plume and two short hanging straps. No head, face, eyes, beard, skull, body, lettering, badge, shield, crossed weapons or framing. Actual transparent holes in every open shape. One isolated black ink drawing on true transparent background. It should almost fill a 74-pixel square and still have breathing room.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "r27/ui/buildings/icons/ulu_altar.png",
+          "vanilla/ui/buildings/icons/minor_cult_sacred_scythe.png",
+          "vanilla/ui/buildings/icons/wh3_dlc27_nor_trap_culture_dae_binding_nur.png",
+          "attempts/goat-02/image.png"
+        ],
+        "transparent_background": true
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:15:31.280151+00:00",
+      "inputs": [
+        {
+          "file": "r27/ui/buildings/icons/ulu_altar.png",
+          "role": "r27",
+          "pack": "uncapped_unusual_locations.pack",
+          "internal": "ui/buildings/icons/ulu_altar.png",
+          "sha256": "72c8b65d7235ac1c88bd920993697b046c5a00f5b01b22e5588da1087f5e7270"
+        },
+        {
+          "file": "vanilla/ui/buildings/icons/minor_cult_sacred_scythe.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/minor_cult_sacred_scythe.png",
+          "sha256": "202b5d01931bd3684533b47da51fbcd668896251e096e5e884a25d0c967076ec"
+        },
+        {
+          "file": "vanilla/ui/buildings/icons/wh3_dlc27_nor_trap_culture_dae_binding_nur.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/wh3_dlc27_nor_trap_culture_dae_binding_nur.png",
+          "sha256": "361ae218cbdf4ebb7fb3d199223ed952573ef1321ca2864d61f672594909f8e2"
+        },
+        {
+          "file": "attempts/goat-02/image.png",
+          "role": "identity",
+          "parent": "goat-02",
+          "sha256": "1e1ed2e7d17f06830ab22967f391ba6ce72f0526f12a8ebe5a6e042740421726"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/buildings/icons/ulu_altar.png",
+      "received": "2026-12-28T07:16:17.180094+00:00",
+      "generation": "exec-d0802297-7b2d-4ffb-916c-4e4b0fe4f4a2.png",
+      "sha256": "336717e6058c7dd3dedd6da9faf66f6a566e2a9a3f2e599829de95e1d0f0168d",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "decision": "The plume, rolled rim and hanging straps sit clearly between two hooked silhouettes. The shape is simple enough for one open ink stamp.",
+      "selected": true
+    },
+    {
+      "key": "judy",
+      "id": "judy-01",
+      "roles": [
+        "Edit target, the mod's Judy. Change the former distant full-length illustration to a face-led Hero card, keep her long dark hair, human identity, dark blue Lore of Heavens costume.",
+        "Direct reference, the Damsel head used by Judy's battle model. Use the head size, naturalistic broad face planes, headband, close shoulders, game-engine light and daylight behind.",
+        "Direct reference, Celestial Wizard. Use the side light on the face, deep shadows, high blue collar, meteorological notes and the glint of gold, no beard or male features."
+      ],
+      "parent": null,
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone narrow full-bleed illustrated army card, vertical 60:130 proportions for the user's Unusual Locations mod.\nImage 1 — Edit target, the mod's Judy. Change the former distant full-length illustration to a face-led Hero card, keep her long dark hair, human identity, dark blue Lore of Heavens costume.\nImage 2 — Direct reference, the Damsel head used by Judy's battle model. Use the head size, naturalistic broad face planes, headband, close shoulders, game-engine light and daylight behind.\nImage 3 — Direct reference, Celestial Wizard. Use the side light on the face, deep shadows, high blue collar, meteorological notes and the glint of gold, no beard or male features.\nReframe the female storyteller and wizard as an original 3D-rendered character thumbnail belonging in the very same game roster as the last two images. Adult human woman in her late thirties, broad high cheekbones, slightly lined eyes looking just to the RIGHT, intelligent and a little weary, the most restrained wry half-smile. Three-quarter head turned just right of the viewer. Dark brown hair tucked behind the ears with a slim tarnished gold circlet bearing a single small star, dark navy padded collar with worn brass trim, one brass and enamel star clasp. Cool low bank of distant mountains under a dim storm-blue sky with one faint fork of lightning in the sky. Side-lit brow and cheekbone in warm daylight, blue-grey shadow side. Match the scale of the Damsel in reference 2: top quarter is sky, head and hair take almost the whole width, eyes at 42%, chin roughly at 64%, dark shoulders crop through the sides, bottom edge at upper chest. Slightly angular modelled planes, painted game textures and strong, simple high contrast. At 60 × 130 the face and glint on the brow come first. Avoid airbrushed beauty, glamour, romantic illustration, oil paint, action poses, flowing fabric, glowing eyes and busy magic. No other figure, hands or full body. One narrow vertical close-up.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "r27/ui/units/icons/ulu_judy.png",
+          "vanilla/ui/portraits/units/no_culture/brt_damsel_campaign_02_0.png",
+          "vanilla/ui/portraits/units/no_culture/emp_wizard_heavens_0.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:08:24.606128+00:00",
+      "inputs": [
+        {
+          "file": "r27/ui/units/icons/ulu_judy.png",
+          "role": "r27",
+          "pack": "uncapped_unusual_locations.pack",
+          "internal": "ui/units/icons/ulu_judy.png",
+          "sha256": "cedc1d8d729fffed9053b9db679889051f9ca7d4a459cb970b1d39317b9823d3"
+        },
+        {
+          "file": "vanilla/ui/portraits/units/no_culture/brt_damsel_campaign_02_0.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/portraits/units/no_culture/brt_damsel_campaign_02_0.png",
+          "sha256": "be4996b35bf80aaa4dfea4ef683bb83a81f1a058705eacd4695f5da29f3bfdc2"
+        },
+        {
+          "file": "vanilla/ui/portraits/units/no_culture/emp_wizard_heavens_0.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/portraits/units/no_culture/emp_wizard_heavens_0.png",
+          "sha256": "3f0453728b1867784b4163eb0e54e6481934e713ab70f11727be66fc043f566c"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/units/icons/ulu_judy.png",
+      "received": "2026-12-28T07:08:46.461030+00:00",
+      "generation": "exec-f969896c-7997-4201-9d0b-996af9225080.png",
+      "sha256": "577e41306652bfc94969cefa7fd528f425e778bcff97766855858a1a640fe9fe",
+      "pixels": [
+        852,
+        1846
+      ],
+      "mode": "RGB",
+      "decision": "Her face fills the frame too tightly for the Damsel crop.",
+      "selected": false
+    },
+    {
+      "key": "judy",
+      "id": "judy-02",
+      "roles": [
+        "The mod's Judy card study to adjust. Keep her distinctive adult face, rightward glance, half-smile, storm and blue robe with star clasp. Show a little more shoulder.",
+        "The original Damsel head. This is the primary reference for framing and game lighting. Observe the top margin, relatively small head and far shoulder and neck.",
+        "The original Heavens wizard. Use the directional, slightly hard light on his brow and collar, solid dark cheek shadow and muted sky."
+      ],
+      "parent": "judy-01",
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone narrow full-bleed illustrated army card, vertical 60:130 proportions for the user's Unusual Locations mod.\nImage 1 — The mod's Judy card study to adjust. Keep her distinctive adult face, rightward glance, half-smile, storm and blue robe with star clasp. Show a little more shoulder.\nImage 2 — The original Damsel head. This is the primary reference for framing and game lighting. Observe the top margin, relatively small head and far shoulder and neck.\nImage 3 — The original Heavens wizard. Use the directional, slightly hard light on his brow and collar, solid dark cheek shadow and muted sky.\nOne very narrow 6:13 portrait of Judy. Pull the viewing distance back a little so the top of the dark hair is a quarter of the way down this tall frame, her eyes 43% from the top, her chin at 61%, her head inside the frame with sky visible on both sides, and we can see her entire dark gold-trimmed collar and the tops of both shoulders. Still an intimate head-and-shoulders character card, bottom edge at the chest. Keep the wry expression and her broad adult face and star circlet. Give the slightly angular cheek and temples the hard directional daylight of the two actual game characters. Aim for the look of a lit, painted-texture 3D game character model with restrained contrast on the skin, deep blue in the shadow of her high padded collar and gilt clasp. Very simple background, muted blue-grey mountain horizon and one faint bolt, without the dramatic oil-like hair sheen. No hands, torso-length portrait, or glamour lighting.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "attempts/judy-01/image.png",
+          "vanilla/ui/portraits/units/no_culture/brt_damsel_campaign_02_0.png",
+          "vanilla/ui/portraits/units/no_culture/emp_wizard_heavens_0.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:09:46.474936+00:00",
+      "inputs": [
+        {
+          "file": "attempts/judy-01/image.png",
+          "role": "draft",
+          "parent": "judy-01",
+          "sha256": "577e41306652bfc94969cefa7fd528f425e778bcff97766855858a1a640fe9fe"
+        },
+        {
+          "file": "vanilla/ui/portraits/units/no_culture/brt_damsel_campaign_02_0.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/portraits/units/no_culture/brt_damsel_campaign_02_0.png",
+          "sha256": "be4996b35bf80aaa4dfea4ef683bb83a81f1a058705eacd4695f5da29f3bfdc2"
+        },
+        {
+          "file": "vanilla/ui/portraits/units/no_culture/emp_wizard_heavens_0.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/portraits/units/no_culture/emp_wizard_heavens_0.png",
+          "sha256": "3f0453728b1867784b4163eb0e54e6481934e713ab70f11727be66fc043f566c"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/units/icons/ulu_judy.png",
+      "received": "2026-12-28T07:10:21.204843+00:00",
+      "generation": "exec-b6e0a33d-cad9-4495-98b1-9cf603762463.png",
+      "sha256": "4a641c84a3cf89b39edd3057fb0a5c008d3f1165017dc7e27742ebb5e5a1959a",
+      "pixels": [
+        852,
+        1846
+      ],
+      "mode": "RGB",
+      "decision": "The cheek, circlet and cut of the collar match the scale of the neighbouring characters. Her glance points towards Luna.",
+      "selected": true
+    },
+    {
+      "key": "luna",
+      "id": "luna-01",
+      "roles": [
+        "Repaint the mod card for Luna. Keep the violet daemon identity and sense of a wry raconteur. Change the full-body pose and lavender surroundings to a tightly framed garrison Hero.",
+        "Direct visual reference, the vanilla Alluress head used by Luna's model. Match the high crest, eyes, relief of the face, light on the jaw and the way the head fills the frame.",
+        "Direct visual reference, the exalted daemonette. Use its sickle-like pincer silhouette, purple rim light and deep shadows."
+      ],
+      "parent": null,
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone narrow full-bleed illustrated army card, vertical 60:130 proportions for the user's Unusual Locations mod.\nImage 1 — Repaint the mod card for Luna. Keep the violet daemon identity and sense of a wry raconteur. Change the full-body pose and lavender surroundings to a tightly framed garrison Hero.\nImage 2 — Direct visual reference, the vanilla Alluress head used by Luna's model. Match the high crest, eyes, relief of the face, light on the jaw and the way the head fills the frame.\nImage 3 — Direct visual reference, the exalted daemonette. Use its sickle-like pincer silhouette, purple rim light and deep shadows.\nCreate a new very narrow fantasy Hero unit portrait for an adult female daemon, for the same character row as image 2. CLOSE bust: her face is as big in frame as that reference's, nearly full width, head turned three-quarters slightly towards the LEFT, with an amused, razor-toothed knowing grin and long blade ears. Pale ice-lilac, strongly faceted cheeks, black-socketed predatory eyes with a little burning green-yellow glint, swept high and slightly back indigo-violet crest with one narrow golden fillet. One curved dark chitin pincer is raised beside the cheek on the left as if considering a story. The face stays absolutely clear of the claw. A high armoured gorget with tiny hints of gold, fully covered shoulders and upper torso in overlapping plum-black plates. No bare torso. Very dark purple cloud with a hard violet rim, pale light from one side striking her brow, cheek and the edge of the pincer. Use bold angular painted texture and the distinctive highlights of original game-rendered 3D Hero cards, very strong dark-light graphic design. Narrow 60 by 130 crop, top of crest near the top, eyes 39%, bottom fifth falls into black armour. No full body, human prettiness, beauty retouching, glossy anime or painterly parchment.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "r27/ui/units/icons/ulu_luna.png",
+          "vanilla/ui/portraits/units/no_culture/dae_daemonette_alluress_campaign_05_0.png",
+          "vanilla/ui/units/icons/wh3_main_sla_inf_daemonette_1.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:09:12.553583+00:00",
+      "inputs": [
+        {
+          "file": "r27/ui/units/icons/ulu_luna.png",
+          "role": "r27",
+          "pack": "uncapped_unusual_locations.pack",
+          "internal": "ui/units/icons/ulu_luna.png",
+          "sha256": "3aa4b9c379263942f6d6aebc77e20fd7d3069d20699c272ffead1ba622046148"
+        },
+        {
+          "file": "vanilla/ui/portraits/units/no_culture/dae_daemonette_alluress_campaign_05_0.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/portraits/units/no_culture/dae_daemonette_alluress_campaign_05_0.png",
+          "sha256": "9f316028f9337d086c68f2b5ea37ff365d53879163bad8177862c8bc7ee0549e"
+        },
+        {
+          "file": "vanilla/ui/units/icons/wh3_main_sla_inf_daemonette_1.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/units/icons/wh3_main_sla_inf_daemonette_1.png",
+          "sha256": "ad9bd6941e39090f23018e6f4d171190146ad81e703000fbb6895eda7dcd1d67"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/units/icons/ulu_luna.png",
+      "received": "2026-12-28T07:09:35.441505+00:00",
+      "generation": "exec-6206b6ae-4bbe-47ce-a684-92569babf3bc.png",
+      "sha256": "c56a5e7afac87db1a29ecf5601609003de9a2d36a62b02235be9da2a90140582",
+      "pixels": [
+        852,
+        1846
+      ],
+      "mode": "RGB",
+      "decision": "The face is too human and the crop cuts off the crest.",
+      "selected": false
+    },
+    {
+      "key": "luna",
+      "id": "luna-02",
+      "roles": [
+        "Mod card to repaint. Keep the leftward look, high indigo crest with gilt fillet, dark plated high collar and curved left-hand pincer. The face is too smooth, too large and far too human.",
+        "The original Alluress card for modelled game anatomy, SIZE of head relative to collar, tiny eyes in large black sockets, distorted bone, texture and chalk-white highlights.",
+        "The original exalted daemonette for hard violet-white rim light against deep shadows, sickle shape of the pincer and upper armour."
+      ],
+      "parent": "luna-01",
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone narrow full-bleed illustrated army card, vertical 60:130 proportions for the user's Unusual Locations mod.\nImage 1 — Mod card to repaint. Keep the leftward look, high indigo crest with gilt fillet, dark plated high collar and curved left-hand pincer. The face is too smooth, too large and far too human.\nImage 2 — The original Alluress card for modelled game anatomy, SIZE of head relative to collar, tiny eyes in large black sockets, distorted bone, texture and chalk-white highlights.\nImage 3 — The original exalted daemonette for hard violet-white rim light against deep shadows, sickle shape of the pincer and upper armour.\nCorrect the head in this vertical character card. Pull back a third so we see the full crest within frame to its tip, and the tops of both shoulders. Leave clear dark violet space beyond the ears. The chin sits at 57%, eyes at 40%. Make the adult female daemon look like a creature from the same game as the second image: an otherworldly gaunt skeletal wedge face with a prominent sharp widow’s peak ending in a tiny stud, bony spurs, a small pair of nostril slits on a flattened nasal bridge, a broad crammed row of irregular needle teeth, small yellow points in hollow black eyes. Maintain one corner of the mouth rising slightly. Model the whole as a textured 3D game character in hard white and purple light with pitted milk-white skin in chips of highlight, blue mohawk catching sharp cold glints. Let the violet-black armoured shoulders with little brass studs descend into deep shadow in the bottom quarter. Keep her entirely armoured up to the chin. A small cruel claw along the left. Avoid swept eyeliner, glamour, illustrated smooth hair, soft doll looks or big eyes. The final head should feel feral, with the absolute clarity of a low-resolution rendered game portrait.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "attempts/luna-01/image.png",
+          "vanilla/ui/portraits/units/no_culture/dae_daemonette_alluress_campaign_05_0.png",
+          "vanilla/ui/units/icons/wh3_main_sla_inf_daemonette_1.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:10:17.748996+00:00",
+      "inputs": [
+        {
+          "file": "attempts/luna-01/image.png",
+          "role": "draft",
+          "parent": "luna-01",
+          "sha256": "c56a5e7afac87db1a29ecf5601609003de9a2d36a62b02235be9da2a90140582"
+        },
+        {
+          "file": "vanilla/ui/portraits/units/no_culture/dae_daemonette_alluress_campaign_05_0.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/portraits/units/no_culture/dae_daemonette_alluress_campaign_05_0.png",
+          "sha256": "9f316028f9337d086c68f2b5ea37ff365d53879163bad8177862c8bc7ee0549e"
+        },
+        {
+          "file": "vanilla/ui/units/icons/wh3_main_sla_inf_daemonette_1.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/units/icons/wh3_main_sla_inf_daemonette_1.png",
+          "sha256": "ad9bd6941e39090f23018e6f4d171190146ad81e703000fbb6895eda7dcd1d67"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/units/icons/ulu_luna.png",
+      "received": "2026-12-28T07:10:57.493398+00:00",
+      "generation": "exec-ec44ecd5-b880-4dc2-8460-7dca02dc8198.png",
+      "sha256": "d1ed04f177d4c299da7453cc7a177dbf6cdb11a66009850d412a91fc35d02c66",
+      "pixels": [
+        852,
+        1846
+      ],
+      "mode": "RGB",
+      "decision": "The whole crest fits. Hollow sockets, projecting brow and claw distinguish the daemon at a glance.",
+      "selected": true
+    },
+    {
+      "key": "portrait",
+      "id": "portrait-01",
+      "roles": [
+        "Edit target, the mod's old square Goat campaign portrait. Keep one ordinary ivory goat, but replace the old helmet and soft illustrated style, recompose in this same square format.",
+        "Direct vanilla 2D porthole visual reference. Study the close, strongly modelled 3D-rendered light on helmet, muzzle and horn ridges. Preserve the feeling of the mass framed by a round viewport.",
+        "Direct vanilla 2D porthole reference for the cut of hard cool daylight on pale fur, legible silhouette and compressed shoulder stance. Use no shaman anatomy.",
+        "Identity reference ONLY, our new mod card. Carry over the blue-steel hemispherical helmet, thin rolled brass brim, small center stud, red tuft, chin strap, two backward curved horns, eye and unimpressed temperament. Compose a new angle."
+      ],
+      "parent": null,
+      "support": [
+        "goat-02"
+      ],
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone square campaign portrait for a circular porthole for the user's Unusual Locations mod.\nImage 1 — Edit target, the mod's old square Goat campaign portrait. Keep one ordinary ivory goat, but replace the old helmet and soft illustrated style, recompose in this same square format.\nImage 2 — Direct vanilla 2D porthole visual reference. Study the close, strongly modelled 3D-rendered light on helmet, muzzle and horn ridges. Preserve the feeling of the mass framed by a round viewport.\nImage 3 — Direct vanilla 2D porthole reference for the cut of hard cool daylight on pale fur, legible silhouette and compressed shoulder stance. Use no shaman anatomy.\nImage 4 — Identity reference ONLY, our new mod card. Carry over the blue-steel hemispherical helmet, thin rolled brass brim, small center stud, red tuft, chin strap, two backward curved horns, eye and unimpressed temperament. Compose a new angle.\nReturn ONE SQUARE original 2D campaign porthole portrait to be shown inside a circular mask in the game. Repose the goat almost face on, with a slight turn to the viewer's RIGHT and head level, a subtle cock of the head. A real, non-humanoid, dun-white billy goat. An ordinary horizontal amber pupil beneath the crooked helmet brim. This time show BOTH horns curling back in balance, both ears and a short red horsehair plume swept slightly left. Blue steel helmet with brass edging is sitting too low over one eyebrow. Blunt soft dark nose, wiry narrow beard down into white neck. Keep head, both eyes, helmet and most of the horns INSIDE the central 80 per cent diameter. Plume tip at 8% down, eyes at 46%, muzzle at 68%, shoulder corners dark. Reflected warm light from one side, deep incised shadows, cool charcoal blue-black plain background right to all corners. Use the hard highlights and angular fur clumps of a lit textured game model like images 2 and 3. Preserve square composition with a full opaque background, the actual mask is added by the game. No drawn circle, halo, spikes, other creatures or heroic human body.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "r27/ui/campaign ui/agents/ulu_unslain_goat.png",
+          "vanilla/ui/portraits/portholes/no_culture/bst_beastlords_campaign_02_0.png",
+          "vanilla/ui/portraits/portholes/no_culture/bst_bray_shaman_campaign_04_0.png",
+          "attempts/goat-02/image.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:15:16.586271+00:00",
+      "inputs": [
+        {
+          "file": "r27/ui/campaign ui/agents/ulu_unslain_goat.png",
+          "role": "r27",
+          "pack": "uncapped_unusual_locations.pack",
+          "internal": "ui/campaign ui/agents/ulu_unslain_goat.png",
+          "sha256": "08703580e62d7a9d32fcc13ccff0e59a81bb80f13976de2c8c3c263c7c9c6928"
+        },
+        {
+          "file": "vanilla/ui/portraits/portholes/no_culture/bst_beastlords_campaign_02_0.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/portraits/portholes/no_culture/bst_beastlords_campaign_02_0.png",
+          "sha256": "aab6160979a132b7156763a3fca04291f5066df75c985fbd3ad8eb08b1985d1c"
+        },
+        {
+          "file": "vanilla/ui/portraits/portholes/no_culture/bst_bray_shaman_campaign_04_0.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/portraits/portholes/no_culture/bst_bray_shaman_campaign_04_0.png",
+          "sha256": "dc04de8ed93aeb9d107eaa5deb95db6ec3458045c6ec24908cc0f39560045ea5"
+        },
+        {
+          "file": "attempts/goat-02/image.png",
+          "role": "identity",
+          "parent": "goat-02",
+          "sha256": "1e1ed2e7d17f06830ab22967f391ba6ce72f0526f12a8ebe5a6e042740421726"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/campaign ui/agents/ulu_unslain_goat.png",
+      "received": "2026-12-28T07:15:46.692516+00:00",
+      "generation": "exec-258896d9-7c10-4b8e-9494-5b2094a9292b.png",
+      "sha256": "f4e09023c955bb709271b0295643a58f760d6f61622a454face9e048265837cc",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "decision": "The horns and plume reach too far into the corners for the circular mask.",
+      "selected": false
+    },
+    {
+      "key": "portrait",
+      "id": "portrait-02",
+      "roles": [
+        "Our new square pilot portrait to correct, same goat and crooked helmet, but reduce the scale of the head and change the surface to a lit 3D porthole.",
+        "Direct vanilla campaign portrait. Use the severe angular 3D light, horn ridges and dark side, cold stone highlights and the head size relative to the open shoulders.",
+        "Direct vanilla campaign portrait. Study the very crisp and coarse, almost cut-out fur clumps on a textured game model and bright bone detail.",
+        "Identity only, our Unslain Goat card for blue-steel dome, brass, tilted brim and small red plume."
+      ],
+      "parent": "portrait-01",
+      "support": [
+        "goat-02"
+      ],
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone square campaign portrait for a circular porthole for the user's Unusual Locations mod.\nImage 1 — Our new square pilot portrait to correct, same goat and crooked helmet, but reduce the scale of the head and change the surface to a lit 3D porthole.\nImage 2 — Direct vanilla campaign portrait. Use the severe angular 3D light, horn ridges and dark side, cold stone highlights and the head size relative to the open shoulders.\nImage 3 — Direct vanilla campaign portrait. Study the very crisp and coarse, almost cut-out fur clumps on a textured game model and bright bone detail.\nImage 4 — Identity only, our Unslain Goat card for blue-steel dome, brass, tilted brim and small red plume.\nAdjust this SQUARE campaign portrait for an actual circular viewing hole. Reduce the size of the head to about 82% of what it is now so both horns and the plume fit cleanly and there is a little empty dark air ABOVE them. Turn his face a little further to the left and replace the soft oil-paint strokes with angular planes and high-contrast short coarse fur tufts that look like a 3D in-engine character, worn metal with hard-wearing highlights like references 2 and 3. Keep the perfectly ordinary billy goat, slightly elongated muzzle, restrained annoyance, long rectangular amber eyes and white beard. No smile. Keep the blue steel, brass bands, single rivet, scarlet plume tipped back and plain dark background. Reserve strong warm-white light on the left of the face and dark cast shadow on the right, glints on the helmet brim. Belt strap under chin. The ears, plume and horns should all have headroom well within a circular safe area. Do not actually draw a circle or a border. One animal bust only, no scenery, square opaque image.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "attempts/portrait-01/image.png",
+          "vanilla/ui/portraits/portholes/no_culture/bst_beastlords_campaign_02_0.png",
+          "vanilla/ui/portraits/portholes/no_culture/bst_bray_shaman_campaign_04_0.png",
+          "attempts/goat-02/image.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:16:29.026377+00:00",
+      "inputs": [
+        {
+          "file": "attempts/portrait-01/image.png",
+          "role": "draft",
+          "parent": "portrait-01",
+          "sha256": "f4e09023c955bb709271b0295643a58f760d6f61622a454face9e048265837cc"
+        },
+        {
+          "file": "vanilla/ui/portraits/portholes/no_culture/bst_beastlords_campaign_02_0.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/portraits/portholes/no_culture/bst_beastlords_campaign_02_0.png",
+          "sha256": "aab6160979a132b7156763a3fca04291f5066df75c985fbd3ad8eb08b1985d1c"
+        },
+        {
+          "file": "vanilla/ui/portraits/portholes/no_culture/bst_bray_shaman_campaign_04_0.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/portraits/portholes/no_culture/bst_bray_shaman_campaign_04_0.png",
+          "sha256": "dc04de8ed93aeb9d107eaa5deb95db6ec3458045c6ec24908cc0f39560045ea5"
+        },
+        {
+          "file": "attempts/goat-02/image.png",
+          "role": "identity",
+          "parent": "goat-02",
+          "sha256": "1e1ed2e7d17f06830ab22967f391ba6ce72f0526f12a8ebe5a6e042740421726"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/campaign ui/agents/ulu_unslain_goat.png",
+      "received": "2026-12-28T07:17:01.325355+00:00",
+      "generation": "exec-e5918303-c1e3-4030-abaa-c7e463ba2a3b.png",
+      "sha256": "881657c7b9b7e5eb964688547c3f6c888552ab6a214297f7b54bb3a8a7fee43d",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "decision": "The smaller head leaves both horns, the plume, eye and rim within the middle of the porthole. The square export retains the opaque dark backing used by the mod.",
+      "selected": true
+    },
+    {
+      "key": "tram",
+      "id": "tram-01",
+      "roles": [
+        "Edit the user's Last Tram to Nuln card. Keep the identity of the iron and brass Empire steam tank, a dark red crew detail and chimney, and replace the pale wide vista completely.",
+        "Direct reference for painting and cropping a Steam Tank into a very narrow army card. Observe the looming low viewpoint, curved metal highlights, atmospheric smoke and deep black at the bottom.",
+        "Direct reference for a Regiment of Renown card. Observe the saturated background against sharp gilt edges, pools of shadow and exaggerated perspective. Design an independent livery and view."
+      ],
+      "parent": null,
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone narrow full-bleed illustrated army card, vertical 60:130 proportions for the user's Unusual Locations mod.\nImage 1 — Edit the user's Last Tram to Nuln card. Keep the identity of the iron and brass Empire steam tank, a dark red crew detail and chimney, and replace the pale wide vista completely.\nImage 2 — Direct reference for painting and cropping a Steam Tank into a very narrow army card. Observe the looming low viewpoint, curved metal highlights, atmospheric smoke and deep black at the bottom.\nImage 3 — Direct reference for a Regiment of Renown card. Observe the saturated background against sharp gilt edges, pools of shadow and exaggerated perspective. Design an independent livery and view.\nAn original, very tall full-bleed Warhammer fantasy regiment illustration in the same set as references 2 and 3. Bring the blackened steel wedge prow almost against us from below, turned LEFT in three quarter view and charging forward. Near edge cropped. The massive fixed cannon with its polished brass lip projects out to the upper left from the front of the armoured hull. A much slimmer second steam gun aims upward from the small riveted turret. A helmeted engineer in the hatch, faded red scarf streaming right. Single crown-tipped smokestack, dirty swirling smoke. Faint Nuln red and black enamel panels, hot sharp gold trim and an embossed gold wing on one flank. A forceful warm muzzle flash reflected on the armour, deep cool teal storm sky and black exhaust in only the top fifth. Follow the crisp brush accents and exaggerated dark/light masses of the tiny references. Crop in decisively: the tank fills the entire width from one third down and its massive lower steel apron dominates the centre. Ground in near-black silhouette across the bottom 18% so rank badges can sit there. Keep the gun and crew in the central 80% width. Very vertical aspect, 6:13. Full colour. No cards drawn into the artwork, no paper texture, no UI or lettering.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "r27/ui/units/icons/ulu_emp_veh_last_tram.png",
+          "vanilla/ui/units/icons/wh_main_emp_steamtank.png",
+          "vanilla/ui/units/icons/wh2_dlc13_emp_steam_tank_ror.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:07:10.656364+00:00",
+      "inputs": [
+        {
+          "file": "r27/ui/units/icons/ulu_emp_veh_last_tram.png",
+          "role": "r27",
+          "pack": "uncapped_unusual_locations.pack",
+          "internal": "ui/units/icons/ulu_emp_veh_last_tram.png",
+          "sha256": "aa998c598643b359a916b6f204b2e41790c537482c341087165f309e8752f5b5"
+        },
+        {
+          "file": "vanilla/ui/units/icons/wh_main_emp_steamtank.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/units/icons/wh_main_emp_steamtank.png",
+          "sha256": "19922acfffd0788af934c04fcec32141cf0fab3d7629bf2d1dd2fc7f471a7310"
+        },
+        {
+          "file": "vanilla/ui/units/icons/wh2_dlc13_emp_steam_tank_ror.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/units/icons/wh2_dlc13_emp_steam_tank_ror.png",
+          "sha256": "f93afb29a1f69371371b157a1fce1d39b820082760ebafa7aa65eef317638289"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/units/icons/ulu_emp_veh_last_tram.png",
+      "received": "2026-12-28T07:07:35.417094+00:00",
+      "generation": "exec-c3517091-e13b-4299-8c00-ffea9bae0b4f.png",
+      "sha256": "fc0e505449a64101bfba64081c16a20847734833157684f85b1da5720ea185be",
+      "pixels": [
+        852,
+        1846
+      ],
+      "mode": "RGB",
+      "decision": "The small cannon looks hand-held. It should be fixed to the turret.",
+      "selected": false
+    },
+    {
+      "key": "tram",
+      "id": "tram-02",
+      "roles": [
+        "Mod card study to correct. Keep the same great hull gun, red scarf, crowned chimney, black steel, gold trim, teal sky and low angled view.",
+        "Vanilla Steam Tank. Examine where its SMALLER top steam gun emerges directly from a fixed mounting in the front of the turret below the commander's raised shoulders.",
+        "Vanilla regiment steam tank, for the light air above the two sharply defined gun silhouettes and dark lip of the armour at the base."
+      ],
+      "parent": "tram-01",
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone narrow full-bleed illustrated army card, vertical 60:130 proportions for the user's Unusual Locations mod.\nImage 1 — Mod card study to correct. Keep the same great hull gun, red scarf, crowned chimney, black steel, gold trim, teal sky and low angled view.\nImage 2 — Vanilla Steam Tank. Examine where its SMALLER top steam gun emerges directly from a fixed mounting in the front of the turret below the commander's raised shoulders.\nImage 3 — Vanilla regiment steam tank, for the light air above the two sharply defined gun silhouettes and dark lip of the armour at the base.\nOne construction correction on image 1: detach the upper small gun from the crewman. The narrower barrel must be mounted LOWER DOWN THROUGH THE VERTICAL FRONT FACE OF THE RIVETED CUPOLA, with a clearly visible heavy brass ring bolted to the turret wall. Aim this upper gun diagonally up-left, fully visible against the sky, roughly parallel to the existing large cannon. The small gun's breech must clearly enter the turret below its gold rim with a distinct gap to the man's folded arms. Both his hands stay safely inside the hatch, his shoulders above the rim. Keep the existing large lower firing cannon in place. Leave space between the two barrels. Keep all other features and camera position. Use the light, hard, painted sky reflections of reference 2 immediately behind the little barrel so this metal silhouette reads strongly at 60 × 130. Preserve the deep bottom shadow. Two gun barrels total. No handheld gun or other props.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "attempts/tram-01/image.png",
+          "vanilla/ui/units/icons/wh_main_emp_steamtank.png",
+          "vanilla/ui/units/icons/wh2_dlc13_emp_steam_tank_ror.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:08:09.150794+00:00",
+      "inputs": [
+        {
+          "file": "attempts/tram-01/image.png",
+          "role": "draft",
+          "parent": "tram-01",
+          "sha256": "fc0e505449a64101bfba64081c16a20847734833157684f85b1da5720ea185be"
+        },
+        {
+          "file": "vanilla/ui/units/icons/wh_main_emp_steamtank.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/units/icons/wh_main_emp_steamtank.png",
+          "sha256": "19922acfffd0788af934c04fcec32141cf0fab3d7629bf2d1dd2fc7f471a7310"
+        },
+        {
+          "file": "vanilla/ui/units/icons/wh2_dlc13_emp_steam_tank_ror.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/units/icons/wh2_dlc13_emp_steam_tank_ror.png",
+          "sha256": "f93afb29a1f69371371b157a1fce1d39b820082760ebafa7aa65eef317638289"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/units/icons/ulu_emp_veh_last_tram.png",
+      "received": "2026-12-28T07:08:51.010342+00:00",
+      "generation": "exec-65cdcd36-987f-48d1-943c-43442bcaa9b6.png",
+      "sha256": "b357c492672a97f745b62291f377777e7fa6e9cd97ecd3268c5592ba5eb97a7e",
+      "pixels": [
+        852,
+        1846
+      ],
+      "mode": "RGB",
+      "decision": "The turret mount is right, but the frame cuts into the big gun and the bottom of the prow.",
+      "selected": false
+    },
+    {
+      "key": "tram",
+      "id": "tram-03",
+      "roles": [
+        "Edit target, current Last Tram card. Preserve the unique black, red and gilt livery, crowned stack, red scarf, low viewpoint and two guns fixed in distinct brass mounts. Pull back the camera.",
+        "Direct vanilla Steam Tank reference for relative size in the frame, readable silhouette of the entire apron and the opening of sky between the muzzles.",
+        "Direct reference for a named regiment's strong painted metal, lower silhouettes under the hull and bright opening in the smoke. Keep the custom livery from image 1."
+      ],
+      "parent": "tram-02",
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone narrow full-bleed illustrated army card, vertical 60:130 proportions for the user's Unusual Locations mod.\nImage 1 — Edit target, current Last Tram card. Preserve the unique black, red and gilt livery, crowned stack, red scarf, low viewpoint and two guns fixed in distinct brass mounts. Pull back the camera.\nImage 2 — Direct vanilla Steam Tank reference for relative size in the frame, readable silhouette of the entire apron and the opening of sky between the muzzles.\nImage 3 — Direct reference for a named regiment's strong painted metal, lower silhouettes under the hull and bright opening in the smoke. Keep the custom livery from image 1.\nChange the framing of this illustration. Step back so the vehicle is about THREE QUARTERS its present size inside the same tall 6:13 portrait. See the full wedge-shaped apron with a slim slice of ground below it. Let only the back of the machine run off the right edge. Bring the opening of the big gun from the extreme left to about a quarter of the way across, more than two fifths DOWN the picture, with visible warm muzzle flash to its left. Keep the second, narrower gun connected to its existing bolted mounting a little above the great hull gun. Pale lit blue-green opening in the smoke behind both silhouettes and a low distant troop line. Save the darkest values for the narrow strip of rubble and long shadow below the machine. Let the steel catch a few more cold, hard highlights like the vanilla examples and leave rough brushwork visible. The heroic iron shape must still fill the card horizontally, no distant landscape. At 60x130 the officer, cannon, wing and base should now be visible. Keep the iron and crimson livery, brass trim and single crested smokestack.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "attempts/tram-02/image.png",
+          "vanilla/ui/units/icons/wh_main_emp_steamtank.png",
+          "vanilla/ui/units/icons/wh2_dlc13_emp_steam_tank_ror.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:09:24.945433+00:00",
+      "inputs": [
+        {
+          "file": "attempts/tram-02/image.png",
+          "role": "draft",
+          "parent": "tram-02",
+          "sha256": "b357c492672a97f745b62291f377777e7fa6e9cd97ecd3268c5592ba5eb97a7e"
+        },
+        {
+          "file": "vanilla/ui/units/icons/wh_main_emp_steamtank.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/units/icons/wh_main_emp_steamtank.png",
+          "sha256": "19922acfffd0788af934c04fcec32141cf0fab3d7629bf2d1dd2fc7f471a7310"
+        },
+        {
+          "file": "vanilla/ui/units/icons/wh2_dlc13_emp_steam_tank_ror.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/units/icons/wh2_dlc13_emp_steam_tank_ror.png",
+          "sha256": "f93afb29a1f69371371b157a1fce1d39b820082760ebafa7aa65eef317638289"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/units/icons/ulu_emp_veh_last_tram.png",
+      "received": "2026-12-28T07:09:50.462470+00:00",
+      "generation": "exec-cb7769f7-2669-4c6d-9549-a2fcc873b47d.png",
+      "sha256": "416f3aa65c0dbe4ec38c2d49192b05bacbab649d98f59ef24dbff67b03f58101",
+      "pixels": [
+        852,
+        1846
+      ],
+      "mode": "RGB",
+      "decision": "Both barrels clear the silhouette. The gilt apron, red scarf and dark space below it remain visible at card size.",
+      "selected": true
+    },
+    {
+      "key": "witness",
+      "id": "witness-01",
+      "roles": [
+        "The mod's Witnesses regiment card to repaint. Retain a hunched dark-furred Bestigor, worn iron, a single great axe and the little bronze altar bell. Replace the pale distant picture.",
+        "Direct vanilla Bestigor Herd for the huge, muscular forward hunch, the side view of the elongated dark muzzle, battered plate and shape of the axe shaft crossing the frame.",
+        "Direct vanilla Bestigor Regiment of Renown for deep bronze glints, isolated luminous background, barely described herd in shadow and dark foreground. Use a different stance and colour."
+      ],
+      "parent": null,
+      "support": [],
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone narrow full-bleed illustrated army card, vertical 60:130 proportions for the user's Unusual Locations mod.\nImage 1 — The mod's Witnesses regiment card to repaint. Retain a hunched dark-furred Bestigor, worn iron, a single great axe and the little bronze altar bell. Replace the pale distant picture.\nImage 2 — Direct vanilla Bestigor Herd for the huge, muscular forward hunch, the side view of the elongated dark muzzle, battered plate and shape of the axe shaft crossing the frame.\nImage 3 — Direct vanilla Bestigor Regiment of Renown for deep bronze glints, isolated luminous background, barely described herd in shadow and dark foreground. Use a different stance and colour.\nOne original tall, narrow 6:13 regiment card showing a black-furred goat-headed Beastman in battered near-black iron and brass plate about to stride LEFT over a splintered altar stone. Crooked face seen in three-quarter profile casting a wary sidelong look BACK over his high shoulder. Two massive pale ochre curved and ridged ram horns crown a dark long-snouted goat head. Keep the horns and chin in clear silhouette. Two strong clawed hands at different heights grip ONE huge chipped two-handed axe across his chest. Rough heavy shaft slopes up towards the right where the notched cutting edge shows in the top corner. A small bright bronze temple bell hanging on a red thong beneath his forward wrist is the only story detail. Looming armoured shoulder and big forearm foreshortened towards us. A bent leg, split hoof and a strip of deep shadow at the base. Identity and graphic proportions from references 2 and 3: brutal, exaggerated martial forms, dark masses with broken golden rim light, individual short sharp accents of colour against a flat glowing sulphurous sunset fading upwards into dirty scarlet smoke with a few crows. Keep the bestigor in the front occupying 80% height, horns in the upper quarter, weapon readable across the centre, other shapes indistinct. Dynamic low point of view. Deep shadows across bottom sixth. Hard painted steel, dark hair, no paper, no full scene, no weapons besides the one great axe, no shield, no written runes.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "r27/ui/units/icons/ulu_bst_inf_witnesses.png",
+          "vanilla/ui/units/icons/wh_dlc03_bst_bestigor_herd.png",
+          "vanilla/ui/units/icons/wh_pro04_bst_ror_bestigor_herd.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:13:27.158505+00:00",
+      "inputs": [
+        {
+          "file": "r27/ui/units/icons/ulu_bst_inf_witnesses.png",
+          "role": "r27",
+          "pack": "uncapped_unusual_locations.pack",
+          "internal": "ui/units/icons/ulu_bst_inf_witnesses.png",
+          "sha256": "d880f5419c7ad5d4d100c29ef1df0dc14762eda7eb0168eac849a45d3bc7c577"
+        },
+        {
+          "file": "vanilla/ui/units/icons/wh_dlc03_bst_bestigor_herd.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/units/icons/wh_dlc03_bst_bestigor_herd.png",
+          "sha256": "b2e5eedee3918fda7bcebb0596671e1fb757032326dd7b210f91dcf4f4578c2a"
+        },
+        {
+          "file": "vanilla/ui/units/icons/wh_pro04_bst_ror_bestigor_herd.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/units/icons/wh_pro04_bst_ror_bestigor_herd.png",
+          "sha256": "df672f6190039c8b71021b40531c7b1a938ae714814874fe0a1fe964065d28d7"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/units/icons/ulu_bst_inf_witnesses.png",
+      "received": "2026-12-28T07:13:52.916911+00:00",
+      "generation": "exec-f1ac3677-143b-40e3-bc45-0a0ace4d0179.png",
+      "sha256": "6a610d262232cc303e621aaaac66ebdac89c24f40d511081cec69ee2d2eca57e",
+      "pixels": [
+        852,
+        1846
+      ],
+      "mode": "RGB",
+      "decision": "The warrior lacks the plate cuirass and face guard visible in the battle capture.",
+      "selected": false
+    },
+    {
+      "key": "witness",
+      "id": "witness-02",
+      "roles": [
+        "Our first Witnesses card to refine. Preserve the bell on his raised wrist, horns, hunched forward stride, grip on a single axe and deep red sky.",
+        "Direct vanilla Bestigor card, observe the heavy overlapping groin plates and cuirass, clenched claw, humped silhouette, worn iron on face and greaves.",
+        "Direct vanilla elite version of the same infantry. Study the cold, sharp reflections on the armour, lower third crowded with suggestions of a supporting herd, and breathing space above the horns."
+      ],
+      "parent": "witness-01",
+      "support": [],
+      "args": {
+        "prompt": "Use case: style-transfer. Make one original standalone narrow full-bleed illustrated army card, vertical 60:130 proportions for the user's Unusual Locations mod.\nImage 1 — Our first Witnesses card to refine. Preserve the bell on his raised wrist, horns, hunched forward stride, grip on a single axe and deep red sky.\nImage 2 — Direct vanilla Bestigor card, observe the heavy overlapping groin plates and cuirass, clenched claw, humped silhouette, worn iron on face and greaves.\nImage 3 — Direct vanilla elite version of the same infantry. Study the cold, sharp reflections on the armour, lower third crowded with suggestions of a supporting herd, and breathing space above the horns.\nThis Bestigor needs the heavier iron armour of his regiment in the mod. Put him in a battered dull silver plate cuirass, spiked overlapping pauldrons, hanging rectangular hip plates with bronze rims and heavy uneven shin plates. Give him the beaten open-faced steel cap with narrow nasal strip worn low between the sweeping horns of a Bestigor, leaving the long black muzzle visible. His hands grip a single two-handed axe, over the upper arm a flash of pale scratched metal. Pick out the small bell on its red wrist thong. Give his plated shoulders real silver-white glints like images 2 and 3, reserve darks for the silhouette, and pull back just enough to see the whole cloven hoof planted on the cracked altar, the top of the axe blade, a few crows and a little more ochre-red sky above. More sketchy ochre shapes of a horned herd in the middle distance behind him. Strong graphic tall crop, in the original red and brass palette, 60 x 130. Keep him larger than life and in motion. No extra limbs, no more weapons or bell.\nReturn just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.",
+        "referenced_image_paths": [
+          "attempts/witness-01/image.png",
+          "vanilla/ui/units/icons/wh_dlc03_bst_bestigor_herd.png",
+          "vanilla/ui/units/icons/wh_pro04_bst_ror_bestigor_herd.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T07:14:34.124471+00:00",
+      "inputs": [
+        {
+          "file": "attempts/witness-01/image.png",
+          "role": "draft",
+          "parent": "witness-01",
+          "sha256": "6a610d262232cc303e621aaaac66ebdac89c24f40d511081cec69ee2d2eca57e"
+        },
+        {
+          "file": "vanilla/ui/units/icons/wh_dlc03_bst_bestigor_herd.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/units/icons/wh_dlc03_bst_bestigor_herd.png",
+          "sha256": "b2e5eedee3918fda7bcebb0596671e1fb757032326dd7b210f91dcf4f4578c2a"
+        },
+        {
+          "file": "vanilla/ui/units/icons/wh_pro04_bst_ror_bestigor_herd.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/units/icons/wh_pro04_bst_ror_bestigor_herd.png",
+          "sha256": "df672f6190039c8b71021b40531c7b1a938ae714814874fe0a1fe964065d28d7"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/units/icons/ulu_bst_inf_witnesses.png",
+      "received": "2026-12-28T07:15:16.051969+00:00",
+      "generation": "exec-c5f3b11f-319a-4eae-97eb-5dd519829965.png",
+      "sha256": "641dd9af5e8636df4c2320e523e94baa09b5cc058c76709b0dcc53663863f958",
+      "pixels": [
+        852,
+        1846
+      ],
+      "mode": "RGB",
+      "decision": "Helmet and shoulder plates catch the light. The haft crosses the torso and the bell sits clear of the wrist.",
+      "selected": true
+    }
+  ]
+}

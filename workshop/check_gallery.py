@@ -12,7 +12,8 @@ from PIL import Image
 from preview import (
     ARCHIVE,
     CAPTURES,
-    CHARACTERS,
+    REVISED,
+    panels,
     CURRENT,
     HERE,
     ICON,
@@ -39,9 +40,9 @@ def check():
     dist = HERE.parent / "dist-preview"
     order = [ICON]
     for number in range(1, 71):
-        order.append(f"gallery/ulu-r27-site-{number:02}.png")
+        order.append(f"gallery/ulu-r28-site-{number:02}.png")
         if number in REGIMENTS:
-            order.append(f"gallery/ulu-r27-ror-{number}.png")
+            order.append(f"gallery/ulu-r28-ror-{number}.png")
     assert len(order) == 75
     with (
         ZipFile(dist / ARCHIVE) as gallery,
@@ -57,11 +58,18 @@ def check():
         assert digest(gallery.read("cover.png")) == old["cover_sha256"]
         assert digest(gallery.read(ICON)) == old["thumbnail_sha256"]
         assert len({digest(gallery.read(name)) for name in order}) == 75
-        previous = {item["sha256"] for item in old["screenshots"][1:]}
-        for path in order[1:]:
+        previous = old["screenshots"]
+        assert len(previous) == 75
+        modified = []
+        for i, path in enumerate(order[1:], 1):
             data = gallery.read(path)
-            assert data == (out / path).read_bytes() and digest(data) not in previous
+            assert data == (out / path).read_bytes()
             number = int(Path(path).stem.split("-")[-1])
+            # Each battle HUD also shows the other regiments and embedded Hero.
+            differs = digest(data) != previous[i]["sha256"]
+            assert differs == (number in REVISED or "ror-" in path), path
+            if differs:
+                modified.append(i + 1)
             frame = Image.open(BytesIO(data)).convert("RGB")
             if "ror-" in path:
                 original = f"ulu-ror-{number}.png"
@@ -73,12 +81,7 @@ def check():
                 )
             else:
                 site = LOCATIONS[number - 1]
-                stem = f"{number:02}-{site.key}.png"
-                tooltip = CAPTURES / "160/png" / stem
-                painting = CAPTURES / "160/events" / stem
-                left = [painting]
-                if number in CHARACTERS:
-                    left.append(CAPTURES / "cards" / stem)
+                left, tooltip = panels(site)
                 sizes = []
                 for p in left:
                     with Image.open(p) as panel:
@@ -98,8 +101,9 @@ def check():
                     contains(frame, source, 6 + (width - w) // 2, y + 6)
                     y += h + 12
             print("PASS", path, frame.size)
+    assert modified == [2, 35, 36, 37, 63, 67, 72, 73]
     print(
-        "75 slides. Launcher first, 70 new discovery and tooltip pairs, three character panels, four original battle captures. Cover and description preserved."
+        "75 slides. Launcher first, 70 discovery and tooltip pairs, three character panels and four battle captures. Eight slides updated. Cover and description preserved."
     )
 
 

@@ -20,14 +20,27 @@ def openrgb(path):
         return np.asarray(im.convert("RGB"))
 
 
-def alpha(site):
-    with Image.open(
-        repo / site.art_folder / "ui/buildings/icons" / (site.icon + ".png")
-    ) as im:
+def alpha(path):
+    with Image.open(path) as im:
         return np.asarray(im)[:, :, 3]
 
 
-def check(scale, part):
+def slot(frame, scale):
+    # The tooltip crop can move a few pixels. Locate the cyan selection border
+    # independently of the artwork, so the same check works on both captures.
+    corner = frame[-155:, :108]
+    border = (corner[:, :, 0] < 110) & (corner[:, :, 1] > 205) & (corner[:, :, 2] > 205)
+    x = np.flatnonzero(border.sum(axis=0) > 60)
+    y = np.flatnonzero(border.sum(axis=1) > 60)
+    edge = {140: 91, 160: 99}[scale]
+    assert len(x) == len(y) == 2
+    assert all(abs(axis[1] - axis[0] - edge) <= 1 for axis in (x, y))
+    return x.mean(), len(frame) - len(corner) + y.mean(), {140: 75, 160: 83}[scale]
+
+
+def check(scale, part, *, evidence=root, pilot=None, sites=()):
+    """With a pilot, compare its captures against both the review and release artwork."""
+    assert bool(pilot) == bool(sites)
     y, x = (
         np.mgrid[0.0625:0.9375:47j, 0.0625:0.9375:91j]
         if part == "events"
@@ -45,32 +58,35 @@ def check(scale, part):
     reference = []
     observed = []
     stems = []
+    targets = []
+    directory = "ui/eventpics/all" if part == "events" else "ui/buildings/icons"
     for i, s in enumerate(LOCATIONS, 1):
         stem = f"{i:02}-{s.key}"
-        p = root / str(scale) / part / (stem + ".png")
-        assert p.is_file(), p
         stems.append(stem)
+        path = Path(directory) / (s.icon + ".png")
+        # Only replaced r2.7 images have a separate archive copy.
+        archived = root / "released" / Path(s.art_folder).name / path
+        baseline = archived if archived.is_file() else repo / s.art_folder / path
+        reference.append(sample((openrgb if part == "events" else alpha)(baseline)))
+        if pilot:
+            if i not in sites:
+                continue
+            stems.append(stem + "-pilot")
+            reference.append(sample((openrgb if part == "events" else alpha)(pilot / path)))
+        targets.append(len(reference) - 1)
+        p = evidence / str(scale) / part / (stem + ".png")
+        assert p.is_file(), p
         b = openrgb(p)
         if part == "events":
-            reference.append(
-                sample(
-                    openrgb(
-                        repo / s.art_folder / "ui/eventpics/all" / (s.icon + ".png")
-                    )
-                )
-            )
             observed.append(sample(b))
         else:
-            reference.append(sample(alpha(s)))
-            x0, y0, dim = (
-                (52, len(b) - 92, 83) if scale == 160 else (52.5, len(b) - 80, 75)
-            )
+            x0, y0, dim = slot(b, scale)
             observed.append(
                 255
                 - b[np.int32(y0 + (y - 0.5) * dim), np.int32(x0 + (x - 0.5) * dim), 0]
             )
     correlations = norms(observed) @ norms(reference).T
-    for i, row in enumerate(correlations):
+    for i, row in zip(targets, correlations, strict=True):
         print(
             "PASS"
             if np.argmax(row) == i and row[i] > (0.68 if part == "events" else 0.52)
@@ -82,11 +98,12 @@ def check(scale, part):
             "second",
             f"{sorted(row)[-2]:.4f}",
         )
-    print("Total", len(stems), "minimum", f"{min(correlations.diagonal()):.4f}")
+    minimum = min(correlations[np.arange(len(targets)), targets])
+    print("Total", len(targets), "candidates", len(stems), "minimum", f"{minimum:.4f}")
 
-    assert len(stems) == 70
-    assert (correlations.argmax(axis=1) == np.arange(len(stems))).all()
-    assert min(correlations.diagonal()) > (0.68 if part == "events" else 0.52)
+    assert len(stems) == 70 + len(sites)
+    assert (correlations.argmax(axis=1) == targets).all()
+    assert minimum > (0.68 if part == "events" else 0.52)
 
 
 if __name__ == "__main__":

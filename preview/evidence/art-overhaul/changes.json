@@ -4,7 +4,7 @@
     "design": "The False Beacon",
     "type": "Painting",
     "packed": "ui/eventpics/all/ulu_false_beacon.png",
-    "master": "../../../art/batch-01/masters/paintings/false_beacon.png",
+    "master": "released/batch-01/masters/paintings/false_beacon.png",
     "old_sha256": "4ac7a3287ab31a783452910013e980dc31effb69e5a6e7361d6f66e6d0086bc5",
     "sha256": "3d50aacc7817f23fb0145e9980b15ba98593dc315f0d402e8868030487d218a2",
     "screenshot": "160/events/01-beacon.png"
@@ -14,7 +14,7 @@
     "design": "The False Beacon",
     "type": "Woodcut",
     "packed": "ui/buildings/icons/ulu_false_beacon.png",
-    "master": "../../../art/batch-01/masters/stamps/false_beacon.png",
+    "master": "released/batch-01/masters/stamps/false_beacon.png",
     "old_sha256": "a5a8aaf4cd466650d74e898230dfc7fb085a197e39e459410acedf90d7f6d0f1",
     "sha256": "da5e88ad077ebb0a0bc4d741b23170e9a53761111455e07dce8c29ff71ff1ff6",
     "screenshot": "160/png/01-beacon.png"
@@ -674,7 +674,7 @@
     "design": "A Stranded Steam Tank",
     "type": "Painting",
     "packed": "ui/eventpics/all/ulu_stranded_tank.png",
-    "master": "../../../art/batch-04/masters/paintings/stranded_tank.png",
+    "master": "released/batch-04/masters/paintings/stranded_tank.png",
     "old_sha256": "fff452707b9debac6a5607b739048511294e247d8441cb95cddaac32b1c65d3d",
     "sha256": "028e7a8b854044b9632c19d65d7c00651aba49649fc2755e95968b9fbc9c701c",
     "screenshot": "160/events/34-tank.png"
@@ -684,7 +684,7 @@
     "design": "A Stranded Steam Tank",
     "type": "Woodcut",
     "packed": "ui/buildings/icons/ulu_stranded_tank.png",
-    "master": "../../../art/batch-04/masters/stamps/stranded_tank.png",
+    "master": "released/batch-04/masters/stamps/stranded_tank.png",
     "old_sha256": "94f3ab87db27e582c44fb36ddce25b68b5ffdba4f18dca863f4577bdc64da12d",
     "sha256": "75302dc42a030412ae93afbf4466779da6e7e278d05b036d6f62b64cc1880d62",
     "screenshot": "160/png/34-tank.png"
@@ -694,7 +694,7 @@
     "design": "The Last Tram to Nuln",
     "type": "Card",
     "packed": "ui/units/icons/ulu_emp_veh_last_tram.png",
-    "master": "../../../art/batch-07/masters/cards/tram.png",
+    "master": "released/batch-07/masters/cards/tram.png",
     "old_sha256": "768ce160e5ce0821438a6ba407d8667e3b5560c6c325d4cb0a614331603ab915",
     "sha256": "aa998c598643b359a916b6f204b2e41790c537482c341087165f309e8752f5b5",
     "screenshot": "battles/ulu-ror-34.png"
@@ -1214,7 +1214,7 @@
     "design": "The Storyteller and the Daemon",
     "type": "Painting",
     "packed": "ui/eventpics/all/ulu_inn.png",
-    "master": "../../../art/batch-06/masters/paintings/inn.png",
+    "master": "released/batch-06/masters/paintings/inn.png",
     "old_sha256": "2909f0bb746a8d87c402de8d4bf0f7b9ff64adcfb1526e79110ffa9b80852e60",
     "sha256": "644c5206e3a2b833ebb57965c989ab646dbb93873d1f43b4d89bc7094b71c8d3",
     "screenshot": "160/events/60-inn.png"
@@ -1224,7 +1224,7 @@
     "design": "The Storyteller and the Daemon",
     "type": "Woodcut",
     "packed": "ui/buildings/icons/ulu_inn.png",
-    "master": "../../../art/batch-06/masters/stamps/inn.png",
+    "master": "released/batch-06/masters/stamps/inn.png",
     "old_sha256": "ffb2aaf7a9e3265c10379d6871fbbdbb6cb623eb54c3e49e400121ee57028266",
     "sha256": "1da80f9585c3bf6d225a60b532fc807b2633ff94582686c2abdb6e82f3e00120",
     "screenshot": "160/png/60-inn.png"
@@ -1234,7 +1234,7 @@
     "design": "Judy",
     "type": "Card",
     "packed": "ui/units/icons/ulu_judy.png",
-    "master": "../../../art/batch-06/masters/cards/judy.png",
+    "master": "released/batch-06/masters/cards/judy.png",
     "old_sha256": "e517336aceef1de828d83bf858b5d2f3e18096bd820da30d6ad7dc3720579320",
     "sha256": "cedc1d8d729fffed9053b9db679889051f9ca7d4a459cb970b1d39317b9823d3",
     "screenshot": "cards/60-inn.png"
@@ -1244,7 +1244,7 @@
     "design": "Luna",
     "type": "Card",
     "packed": "ui/units/icons/ulu_luna.png",
-    "master": "../../../art/batch-06/masters/cards/luna.png",
+    "master": "released/batch-06/masters/cards/luna.png",
     "old_sha256": "98b0720676cbd6fea05568d534e3a62a65471b5a81bc35993fb95d31d9b985b0",
     "sha256": "3aa4b9c379263942f6d6aebc77e20fd7d3069d20699c272ffead1ba622046148",
     "screenshot": "cards/60-inn.png"
@@ -1404,7 +1404,7 @@
     "design": "The Altar of the Unslain Goat",
     "type": "Painting",
     "packed": "ui/eventpics/all/ulu_altar.png",
-    "master": "../../../art/batch-07/masters/paintings/altar.png",
+    "master": "released/batch-07/masters/paintings/altar.png",
     "old_sha256": "2dd184cd2534bebd511be9d0ef8b4679b30a59e477ecaa0b41d117556738a9e9",
     "sha256": "c875f54e51ca43a65f34f25c63a6c138942d317697ec61a7cb1354a0ffc06c3b",
     "screenshot": "160/events/68-altar.png"
@@ -1414,7 +1414,7 @@
     "design": "The Altar of the Unslain Goat",
     "type": "Woodcut",
     "packed": "ui/buildings/icons/ulu_altar.png",
-    "master": "../../../art/batch-07/masters/stamps/altar.png",
+    "master": "released/batch-07/masters/stamps/altar.png",
     "old_sha256": "1073520ecc7661bf77ba53d6aefc7bc07cf24c99c31bc7bb99065330b00fd391",
     "sha256": "72c8b65d7235ac1c88bd920993697b046c5a00f5b01b22e5588da1087f5e7270",
     "screenshot": "160/png/68-altar.png"
@@ -1424,7 +1424,7 @@
     "design": "The Unslain Goat",
     "type": "Card",
     "packed": "ui/units/icons/ulu_unslain_goat.png",
-    "master": "../../../art/batch-07/masters/cards/goat.png",
+    "master": "released/batch-07/masters/cards/goat.png",
     "old_sha256": "c9cd5a398a277d42d8bf48e43e1da458ab720d82c080184f64c35d13efae8d42",
     "sha256": "3a76a8f3a9536b40f820108424686c798d687a38de0996b0b662d7c78306ae84",
     "screenshot": "cards/68-altar.png"
@@ -1434,7 +1434,7 @@
     "design": "The Witnesses",
     "type": "Card",
     "packed": "ui/units/icons/ulu_bst_inf_witnesses.png",
-    "master": "../../../art/batch-07/masters/cards/witness.png",
+    "master": "released/batch-07/masters/cards/witness.png",
     "old_sha256": "57868981d871ed815774f8bea094531a7547a4d0721f5c5907fd8b2eb242672b",
     "sha256": "d880f5419c7ad5d4d100c29ef1df0dc14762eda7eb0168eac849a45d3bc7c577",
     "screenshot": "battles/ulu-ror-68.png"
@@ -1444,7 +1444,7 @@
     "design": "The Unslain Goat · Portrait",
     "type": "Portrait",
     "packed": "ui/campaign ui/agents/ulu_unslain_goat.png",
-    "master": "../../../art/batch-07/masters/portraits/goat.png",
+    "master": "released/batch-07/masters/portraits/goat.png",
     "old_sha256": "e08baf5be161ad17e6eb5a1cf2b82c35b0271e5ece75a76541049be23e439575",
     "sha256": "08703580e62d7a9d32fcc13ccff0e59a81bb80f13976de2c8c3c263c7c9c6928",
     "screenshot": "states/portrait-140.webp"
@@ -1454,7 +1454,7 @@
     "design": "The Unslain Goat · Portrait",
     "type": "Portrait",
     "packed": "ui/portraits/portholes/no_culture/ulu_unslain_goat_0.png",
-    "master": "../../../art/batch-07/masters/portraits/goat.png",
+    "master": "released/batch-07/masters/portraits/goat.png",
     "old_sha256": "e08baf5be161ad17e6eb5a1cf2b82c35b0271e5ece75a76541049be23e439575",
     "sha256": "08703580e62d7a9d32fcc13ccff0e59a81bb80f13976de2c8c3c263c7c9c6928",
     "screenshot": "states/portrait-140.webp"

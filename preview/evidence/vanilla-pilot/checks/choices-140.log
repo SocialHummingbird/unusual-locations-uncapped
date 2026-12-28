@@ -1,0 +1,14 @@
+SITE wh3_main_combi_region_black_pyramid_of_nagash tank tank 0
+STATE 1 14400 tank 0 ulu_horses horses nil
+ulu_guns ulu_steam_charge=1
+
+START horses 1
+More Horses | Tow it out | Make a blockhouse
+STATE 1 14400 blockhouse 0 nil nil nil
+ulu_guns ulu_steam_charge=1 wh_main_effect_character_stat_ammunition=50
+SITE wh3_main_combi_region_black_pyramid_of_nagash altar altar 0
+STATE 1 14400 altar 0 ulu_altar altar nil
+
+START altar 0
+An Unfortunate Matter of Seniority | Return the Goat | Promote the Goat
+STATE 1 14400 altar 0 nil altar nil

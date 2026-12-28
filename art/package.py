@@ -153,6 +153,8 @@ def export(work):
     )
     if w == 128:
         row["also_packed_as"] = PORTRAIT
+    if work.path == f"ui/units/icons/{GOAT}.png":
+        row["also_packed_as"] = f"ui/portraits/units/no_culture/{GOAT}_0.png"
     return row
 
 

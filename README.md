@@ -12,7 +12,7 @@ You can still only have one at a time. Each type keeps its usual campaign limit,
 
 ## Immortal Empires
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [Download r2.7](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.7) · [Offline gallery](<dist-preview/Unusual Locations Uncapped Workshop preview.zip>) · [Changelog](CHANGELOG.md) · [Release record](workshop/uncapped_unusual_locations.json)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [Download r2.8](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.8) · [Offline gallery](<dist-preview/Unusual Locations Uncapped Workshop preview.zip>) · [Changelog](CHANGELOG.md) · [Release record](workshop/uncapped_unusual_locations.json)
 
 There are **70 new Unusual Locations** to discover in Immortal Empires. Twenty-three of them can turn up in any settlement you own with a free slot, whichever race you’re playing.
 
@@ -36,7 +36,7 @@ Subscribe on Steam or copy the pack and its matching PNG from the GitHub release
 
 Tested in single-player on the Windows build of Warhammer III 9.0.6 under Proton, on its own and alongside Ambush Uncapped, Corruption Uncapped, Movement Uncapped, Public Order Uncapped and Recruitment Uncapped. Multiplayer and combinations with other mods that change Unusual Locations are untested.
 
-See the [r2.7 artwork checks](preview/evidence/art-overhaul/README.md) for the illustrated gallery and the [r2.6 playtest report](preview/evidence/batch-07/README.md) for the campaign checks and outstanding issues, including the army limit shown in the recruitment panel.
+See the [r2.8 artwork checks](preview/evidence/vanilla-pilot/README.md) for the updated illustrations and the Goat’s campaign card and the [r2.6 playtest report](preview/evidence/batch-07/README.md) for the campaign checks and outstanding issues, including the army limit shown in the recruitment panel.
 
 ## Settlement fix on its own
 

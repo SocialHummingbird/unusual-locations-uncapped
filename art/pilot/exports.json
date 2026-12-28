@@ -1,0 +1,284 @@
+{
+  "baseline_sha256": "3cac4a2813be244ffc2969018c6b82dc151315993eeab116e9f02bcd2ddb10ce",
+  "pack_sha256": "d07ad7b720549f3e3bfa3b0f13bd2ccff1e5919c5d346c14674d502bae8af13b",
+  "exports": [
+    {
+      "site": 1,
+      "name": "The False Beacon",
+      "source": "masters/e01.png",
+      "source_sha256": "b8057cb52fdb4e3526fd700ea5d12da64dbc12e6acf0c97b84a7b4f1e51537e4",
+      "path": "ui/eventpics/all/ulu_false_beacon.png",
+      "sha256": "777bd1840400f0c8751aab302d77ccccf4210eb7c69189fb20826cf45851eda1",
+      "pixels": [
+        380,
+        214
+      ],
+      "crop": "cover, centre",
+      "attempt": "e01-02",
+      "comparison": "review.html#e01",
+      "evidence": [
+        "140/events/01-beacon-screen.webp",
+        "160/events/01-beacon-screen.webp"
+      ]
+    },
+    {
+      "site": 1,
+      "name": "The False Beacon",
+      "source": "masters/i01.png",
+      "source_sha256": "ee42776c6fe21c9ec34ce2946bd8ff4c1ac73fb250c3c5941139e8f8c0abc6b5",
+      "path": "ui/buildings/icons/ulu_false_beacon.png",
+      "sha256": "4d63aa7b82b76533e6e258b723782a1c34c8fd2754cf205829970f210b5307c7",
+      "pixels": [
+        74,
+        74
+      ],
+      "crop": "transparent trim, fit 66x66, centre",
+      "attempt": "i01-02",
+      "comparison": "review.html#i01",
+      "evidence": [
+        "140/png/01-beacon.png",
+        "160/png/01-beacon.png"
+      ]
+    },
+    {
+      "site": 34,
+      "name": "A Stranded Steam Tank",
+      "source": "masters/e34.png",
+      "source_sha256": "55a8cb66817f96f280717a040112912967959e928600e49085c0c10e4e7bdb62",
+      "path": "ui/eventpics/all/ulu_stranded_tank.png",
+      "sha256": "c6a44d7065228b7218e4eb53bd713153330da932df13e05fe6ab0e9ac0dc9263",
+      "pixels": [
+        380,
+        214
+      ],
+      "crop": "cover, centre",
+      "attempt": "e34-03",
+      "comparison": "review.html#e34",
+      "evidence": [
+        "140/events/34-tank-screen.webp",
+        "160/events/34-tank-screen.webp"
+      ]
+    },
+    {
+      "site": 34,
+      "name": "A Stranded Steam Tank",
+      "source": "masters/i34.png",
+      "source_sha256": "be2aebba64f6a61bd985dff46a22322af0a11cd0a558ab5367db112f427320b4",
+      "path": "ui/buildings/icons/ulu_stranded_tank.png",
+      "sha256": "89fb3f0e105324f8b47bda2276280da4c426046fe56a056b6c771b406ea9e3a9",
+      "pixels": [
+        74,
+        74
+      ],
+      "crop": "transparent trim, fit 66x66, centre",
+      "attempt": "i34-02",
+      "comparison": "review.html#i34",
+      "evidence": [
+        "140/png/34-tank.png",
+        "160/png/34-tank.png"
+      ]
+    },
+    {
+      "site": 34,
+      "name": "The Last Tram to Nuln",
+      "source": "masters/tram.png",
+      "source_sha256": "416f3aa65c0dbe4ec38c2d49192b05bacbab649d98f59ef24dbff67b03f58101",
+      "path": "ui/units/icons/ulu_emp_veh_last_tram.png",
+      "sha256": "c8d6388c80e5992bb3f49486ee3a94cc13a8a12cd9d7985988e770d68da491b9",
+      "pixels": [
+        60,
+        130
+      ],
+      "crop": "cover, centre",
+      "attempt": "tram-03",
+      "comparison": "review.html#tram",
+      "evidence": [
+        "cards/recruitment-140.png",
+        "cards/roster-140.png",
+        "cards/recruitment-160.png",
+        "cards/roster-160.png",
+        "battles/ulu-ror-34.png"
+      ]
+    },
+    {
+      "site": 60,
+      "name": "The Storyteller and the Daemon",
+      "source": "masters/e60.png",
+      "source_sha256": "28c9ac3706b569e0538d3c20496f7c8d582c2dc840e52e8248c518fa6c425a3e",
+      "path": "ui/eventpics/all/ulu_inn.png",
+      "sha256": "3c39c0f2fcd1d4ac0a832b3d7fde2e16e758cb345a0fe3a4db657c61fa4c7397",
+      "pixels": [
+        380,
+        214
+      ],
+      "crop": "cover, centre",
+      "attempt": "e60-02",
+      "comparison": "review.html#e60",
+      "evidence": [
+        "140/events/60-inn-screen.webp",
+        "160/events/60-inn-screen.webp"
+      ]
+    },
+    {
+      "site": 60,
+      "name": "The Storyteller and the Daemon",
+      "source": "masters/i60.png",
+      "source_sha256": "7f18c64807e8096b32f8e8fc25177f42c5c01a574cb155254e13738bc45527b7",
+      "path": "ui/buildings/icons/ulu_inn.png",
+      "sha256": "1df7fa4578270ba203a2a082bcd435e7e9c8b36a615f82e587dbdd22f9a25a9a",
+      "pixels": [
+        74,
+        74
+      ],
+      "crop": "transparent trim, fit 66x66, centre",
+      "attempt": "i60-02",
+      "comparison": "review.html#i60",
+      "evidence": [
+        "140/png/60-inn.png",
+        "160/png/60-inn.png"
+      ]
+    },
+    {
+      "site": 60,
+      "name": "Judy",
+      "source": "masters/judy.png",
+      "source_sha256": "4a641c84a3cf89b39edd3057fb0a5c008d3f1165017dc7e27742ebb5e5a1959a",
+      "path": "ui/units/icons/ulu_judy.png",
+      "sha256": "3808f6451c773cc1d4816474ebcaab82b942bf1df2528e886da52b0f4e7a7d12",
+      "pixels": [
+        60,
+        130
+      ],
+      "crop": "cover, centre",
+      "attempt": "judy-02",
+      "comparison": "review.html#judy",
+      "evidence": [
+        "140/garrison/60-inn.png",
+        "160/garrison/60-inn.png"
+      ]
+    },
+    {
+      "site": 60,
+      "name": "Luna",
+      "source": "masters/luna.png",
+      "source_sha256": "d1ed04f177d4c299da7453cc7a177dbf6cdb11a66009850d412a91fc35d02c66",
+      "path": "ui/units/icons/ulu_luna.png",
+      "sha256": "8f28cc84ed95123454cbe61d261f615c85ff7752e853bc1cb7456ec9b827f5d2",
+      "pixels": [
+        60,
+        130
+      ],
+      "crop": "cover, centre",
+      "attempt": "luna-02",
+      "comparison": "review.html#luna",
+      "evidence": [
+        "140/garrison/60-inn.png",
+        "160/garrison/60-inn.png"
+      ]
+    },
+    {
+      "site": 68,
+      "name": "The Altar of the Unslain Goat",
+      "source": "masters/e68.png",
+      "source_sha256": "afc11a183e71a5babea363089df11f9376dd20b969d0f5e9c9738dc711d4a822",
+      "path": "ui/eventpics/all/ulu_altar.png",
+      "sha256": "4c1e1bf2fab6cb6a06803bad91d580e49b089abfeb3a5cd3c16e1cafd60e273d",
+      "pixels": [
+        380,
+        214
+      ],
+      "crop": "cover, centre",
+      "attempt": "e68-02",
+      "comparison": "review.html#e68",
+      "evidence": [
+        "140/events/68-altar-screen.webp",
+        "160/events/68-altar-screen.webp"
+      ]
+    },
+    {
+      "site": 68,
+      "name": "The Altar of the Unslain Goat",
+      "source": "masters/i68.png",
+      "source_sha256": "336717e6058c7dd3dedd6da9faf66f6a566e2a9a3f2e599829de95e1d0f0168d",
+      "path": "ui/buildings/icons/ulu_altar.png",
+      "sha256": "fe9b3c53b1779d9ae9311e1643a94b054a9712bfa39aaf5a909045fa2050aafc",
+      "pixels": [
+        74,
+        74
+      ],
+      "crop": "transparent trim, fit 66x66, centre",
+      "attempt": "i68-01",
+      "comparison": "review.html#i68",
+      "evidence": [
+        "140/png/68-altar.png",
+        "160/png/68-altar.png"
+      ]
+    },
+    {
+      "site": 68,
+      "name": "The Unslain Goat",
+      "source": "masters/goat.png",
+      "source_sha256": "1e1ed2e7d17f06830ab22967f391ba6ce72f0526f12a8ebe5a6e042740421726",
+      "path": "ui/units/icons/ulu_unslain_goat.png",
+      "sha256": "d1bf48ea4262c52ff2d07e4b4177cdb9fc7c150c569659667f38916bf77a9c9f",
+      "pixels": [
+        60,
+        130
+      ],
+      "crop": "cover, centre",
+      "attempt": "goat-02",
+      "comparison": "review.html#goat",
+      "evidence": [
+        "cards/goat-140.png",
+        "cards/roster-140.png",
+        "cards/goat-160.png",
+        "cards/roster-160.png",
+        "battles/goat.png"
+      ],
+      "also_packed_as": "ui/portraits/units/no_culture/ulu_unslain_goat_0.png"
+    },
+    {
+      "site": 68,
+      "name": "The Witnesses",
+      "source": "masters/witness.png",
+      "source_sha256": "641dd9af5e8636df4c2320e523e94baa09b5cc058c76709b0dcc53663863f958",
+      "path": "ui/units/icons/ulu_bst_inf_witnesses.png",
+      "sha256": "8b8a1508ab62f45dd425a54ccc164a5041464b3d6a20d0bcc41bc6d7c0325391",
+      "pixels": [
+        60,
+        130
+      ],
+      "crop": "cover, centre",
+      "attempt": "witness-02",
+      "comparison": "review.html#witness",
+      "evidence": [
+        "cards/recruitment-140.png",
+        "cards/roster-140.png",
+        "cards/recruitment-160.png",
+        "cards/roster-160.png",
+        "battles/ulu-ror-68.png"
+      ]
+    },
+    {
+      "site": 68,
+      "name": "The Unslain Goat · Portrait",
+      "source": "masters/portrait.png",
+      "source_sha256": "881657c7b9b7e5eb964688547c3f6c888552ab6a214297f7b54bb3a8a7fee43d",
+      "path": "ui/campaign ui/agents/ulu_unslain_goat.png",
+      "sha256": "467d886bb95d0cd917b665101e23fbd7d761ff618bfada672ebff7cc16e35db0",
+      "pixels": [
+        128,
+        128
+      ],
+      "crop": "cover, centre",
+      "also_packed_as": "ui/portraits/portholes/no_culture/ulu_unslain_goat_0.png",
+      "attempt": "portrait-02",
+      "comparison": "review.html#portrait",
+      "evidence": [
+        "cards/portrait-140.png",
+        "cards/portrait-160.png",
+        "battles/goat.png"
+      ]
+    }
+  ]
+}

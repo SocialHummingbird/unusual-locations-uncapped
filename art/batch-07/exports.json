@@ -185,9 +185,9 @@
     "site": 68,
     "name": "The Altar of the Unslain Goat",
     "source": "masters/paintings/altar.png",
-    "source_sha256": "a1a7822f58d39a6639d6ea950a3674369b495c3dbe3e4b570dbee69b1b892955",
+    "source_sha256": "afc11a183e71a5babea363089df11f9376dd20b969d0f5e9c9738dc711d4a822",
     "path": "ui/eventpics/all/ulu_altar.png",
-    "sha256": "c875f54e51ca43a65f34f25c63a6c138942d317697ec61a7cb1354a0ffc06c3b",
+    "sha256": "4c1e1bf2fab6cb6a06803bad91d580e49b089abfeb3a5cd3c16e1cafd60e273d",
     "pixels": [
       380,
       214
@@ -198,9 +198,9 @@
     "site": 68,
     "name": "The Altar of the Unslain Goat",
     "source": "masters/stamps/altar.png",
-    "source_sha256": "81652c6928385c533a6a80bfe2396d350c6c2619c1e0561bb469a47234601aad",
+    "source_sha256": "336717e6058c7dd3dedd6da9faf66f6a566e2a9a3f2e599829de95e1d0f0168d",
     "path": "ui/buildings/icons/ulu_altar.png",
-    "sha256": "72c8b65d7235ac1c88bd920993697b046c5a00f5b01b22e5588da1087f5e7270",
+    "sha256": "fe9b3c53b1779d9ae9311e1643a94b054a9712bfa39aaf5a909045fa2050aafc",
     "pixels": [
       74,
       74
@@ -276,9 +276,9 @@
     "site": 34,
     "name": "The Last Tram to Nuln",
     "source": "masters/cards/tram.png",
-    "source_sha256": "e5f1fbc80cc2c3941f8bc844677710059e21b735ff8d2eff0a61fd450c1d9a87",
+    "source_sha256": "416f3aa65c0dbe4ec38c2d49192b05bacbab649d98f59ef24dbff67b03f58101",
     "path": "ui/units/icons/ulu_emp_veh_last_tram.png",
-    "sha256": "aa998c598643b359a916b6f204b2e41790c537482c341087165f309e8752f5b5",
+    "sha256": "c8d6388c80e5992bb3f49486ee3a94cc13a8a12cd9d7985988e770d68da491b9",
     "pixels": [
       60,
       130
@@ -302,22 +302,23 @@
     "site": 68,
     "name": "The Unslain Goat",
     "source": "masters/cards/goat.png",
-    "source_sha256": "7981d01de083c7e4c612afd1c9a11e8e0e045cfc8e0596d12aba27a32bb4387a",
+    "source_sha256": "1e1ed2e7d17f06830ab22967f391ba6ce72f0526f12a8ebe5a6e042740421726",
     "path": "ui/units/icons/ulu_unslain_goat.png",
-    "sha256": "3a76a8f3a9536b40f820108424686c798d687a38de0996b0b662d7c78306ae84",
+    "sha256": "d1bf48ea4262c52ff2d07e4b4177cdb9fc7c150c569659667f38916bf77a9c9f",
     "pixels": [
       60,
       130
     ],
-    "crop": "cover, centre"
+    "crop": "cover, centre",
+    "also_packed_as": "ui/portraits/units/no_culture/ulu_unslain_goat_0.png"
   },
   {
     "site": 68,
     "name": "The Witnesses",
     "source": "masters/cards/witness.png",
-    "source_sha256": "471123990f181cbb8c27cd2d49b9713ac2350136bb8941255e56bc5db4505361",
+    "source_sha256": "641dd9af5e8636df4c2320e523e94baa09b5cc058c76709b0dcc53663863f958",
     "path": "ui/units/icons/ulu_bst_inf_witnesses.png",
-    "sha256": "d880f5419c7ad5d4d100c29ef1df0dc14762eda7eb0168eac849a45d3bc7c577",
+    "sha256": "8b8a1508ab62f45dd425a54ccc164a5041464b3d6a20d0bcc41bc6d7c0325391",
     "pixels": [
       60,
       130
@@ -328,9 +329,9 @@
     "site": 68,
     "name": "The Unslain Goat · Portrait",
     "source": "masters/portraits/goat.png",
-    "source_sha256": "e332f9e1515ff3d2bcf84c672a1195fbbb10b5c1fff5027223526514a4010e41",
+    "source_sha256": "881657c7b9b7e5eb964688547c3f6c888552ab6a214297f7b54bb3a8a7fee43d",
     "path": "ui/campaign ui/agents/ulu_unslain_goat.png",
-    "sha256": "08703580e62d7a9d32fcc13ccff0e59a81bb80f13976de2c8c3c263c7c9c6928",
+    "sha256": "467d886bb95d0cd917b665101e23fbd7d761ff618bfada672ebff7cc16e35db0",
     "pixels": [
       128,
       128

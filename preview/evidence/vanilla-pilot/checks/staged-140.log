@@ -1,0 +1,20 @@
+SITE wh3_main_combi_region_black_pyramid_of_nagash altar altar 0
+GOAT 1071 570 286
+POOL ulu_emp_veh_last_tram
+POOL ulu_bst_inf_witnesses
+ok
+EMBEDDED true
+units_panel 754 984 748 270 1
+main_units_panel 714 974 1278 934 2
+button_mercenary_recruit_renown 1117 1163 55 55 9
+ok
+ulu_bst_inf_witnesses_mercenary 762 557 87 184 13
+ulu_emp_veh_last_tram_mercenary 843 557 87 184 13
+mercenary_recruitment_pool_list 747 530 678 333 6
+ok
+HIRED ulu_unslain_goat
+HIRED ulu_bst_inf_witnesses
+HIRED ulu_emp_veh_last_tram
+units_panel 754 984 868 270 1
+main_units_panel 654 974 1278 934 2
+ok

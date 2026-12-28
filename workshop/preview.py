@@ -27,22 +27,29 @@ def description(copy):
             yield '<p>' + text + '</p>'
 
 
-CURRENT = "r2.7"
-PREVIOUS = "r2.6"
-CAPTURES = HERE.parent / "preview/evidence/art-overhaul"
+CURRENT = "r2.8"
+PREVIOUS = "r2.7"
+CAPTURES = HERE.parent / "preview/evidence/vanilla-pilot"
+REVISED = {1, 34, 60, 68}
+EARLIER = HERE.parent / "preview/evidence/art-overhaul"
 REGIMENTS = {33: "The Crag-Eater", 34: "The Last Tram to Nuln", 63: "Da Last Lap Ladz", 68: "The Witnesses"}
 CHARACTERS = {58: "The Black Grail Knight", 60: "Judy and Luna", 68: "The Unslain Goat"}
 
 
-def location_slide(site, target):
-    """Pair native crops with a visible gutter. Never paint over native UI."""
+def panels(site):
     n = site.id % 100
     stem = f"{n:02d}-{site.key}.png"
-    capture = CAPTURES / "160"
+    folder = CAPTURES if n in REVISED else EARLIER
+    capture = folder / "160"
     left = [capture / "events" / stem]
     if n in CHARACTERS:
-        left.append(CAPTURES / "cards" / stem)
-    right = capture / "png" / stem
+        left.append(capture / "garrison" / stem if n == 60 else folder / "cards" / stem)
+    return left, capture / "png" / stem
+
+
+def location_slide(site, target):
+    """Pair native crops with a visible gutter. Never paint over native UI."""
+    left, right = panels(site)
     subprocess.run([
         "magick", "-background", "#0a1015", "-gravity", "center",
         "(", *left, "-bordercolor", "#0a1015", "-border", "6x6", "-append", ")",
@@ -54,22 +61,25 @@ def location_slide(site, target):
 def slides(release, out):
     """Keep the released gallery frozen. Pair each regiment with its origin."""
     current = release == CURRENT
-    limit = 70 if release in (CURRENT, PREVIOUS) else 60 if release == "r2.5" else 47
+    limit = 70 if release in (CURRENT, PREVIOUS, "r2.6") else 60 if release == "r2.5" else 47
+    paired = release in (CURRENT, PREVIOUS)
+    prefix = "ulu-" + release.replace(".", "")
     yield ICON, "Launcher emblem"
     if current:
         (out / "gallery").mkdir(exist_ok=True)
     for n, site in enumerate(LOCATIONS[:limit], 1):
         assert n == site.id % 100
-        path = f"gallery/ulu-r27-site-{n:02d}.png" if current else f"gallery/ulu-tooltip-{n:02d}.png"
+        path = f"gallery/{prefix}-site-{n:02d}.png" if paired else f"gallery/ulu-tooltip-{n:02d}.png"
         label = site.name + " building tooltip"
         if current:
             location_slide(site, out / path)
+        if paired:
             label = site.name + " · Discovery and building tooltip"
             if n in CHARACTERS:
                 label += " · " + CHARACTERS[n]
         yield path, label
         if limit == 70 and n in REGIMENTS:
-            path = f"gallery/ulu-r27-ror-{n}.png" if current else f"gallery/ulu-ror-{n}.png"
+            path = f"gallery/{prefix}-ror-{n}.png" if paired else f"gallery/ulu-ror-{n}.png"
             if current:
                 shutil.copyfile(CAPTURES / "battles" / f"ulu-ror-{n}.png", out / path)
             yield path, f"{REGIMENTS[n]} · {site.name} (location {n})"
@@ -115,8 +125,8 @@ def build(release=CURRENT):
     if release == CURRENT:
         assert len(set(gallery)) == len(gallery) == 75
         for number in REGIMENTS:
-            index = gallery.index(f"gallery/ulu-r27-ror-{number}.png")
-            assert gallery[index-1] == f"gallery/ulu-r27-site-{number:02d}.png"
+            index = gallery.index(f"gallery/ulu-r28-ror-{number}.png")
+            assert gallery[index-1] == f"gallery/ulu-r28-site-{number:02d}.png"
     assert set((out / 'gallery').iterdir()) == {out / p for p in gallery[1:]}
     thumbs = []
     for i, (path, label) in enumerate(entries):
@@ -141,5 +151,5 @@ def build(release=CURRENT):
 
 if __name__ == '__main__':
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--release", choices=("r2", "r2.1", "r2.2", "r2.3", "r2.4", "r2.5", PREVIOUS, CURRENT), default=CURRENT)
+    parser.add_argument("--release", choices=("r2", "r2.1", "r2.2", "r2.3", "r2.4", "r2.5", "r2.6", PREVIOUS, CURRENT), default=CURRENT)
     build(parser.parse_args().release)

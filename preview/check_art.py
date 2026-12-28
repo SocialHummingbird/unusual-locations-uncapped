@@ -1,4 +1,4 @@
-"""Reconcile the 149 new designs with the frozen r2.6 pack and the seven export ledgers."""
+"""Reconcile the 149 designs with the frozen r2.6 and r2.7 packs and the seven export ledgers."""
 
 import json
 import re
@@ -56,14 +56,29 @@ def check_art(root, files, scripts):
     pack = root / "dist-preview/r2.6" / record["pack"]
     assert record["sha256"] == sha256(pack.read_bytes()).hexdigest() == RELEASE
     old = dict(scripts(pack, 3, re.compile(".*")))
-    assert old.keys() == files.keys(), "The pack index has changed"
+    unit = f"ui/units/icons/{GOAT}.png"
+    hero = f"ui/portraits/units/no_culture/{GOAT}_0.png"
+    assert files.keys() == old.keys() | {hero}, "The pack index has changed"
+    assert files[hero] == files[unit] and hero not in old
     paths = dict(expected())
     port = f"ui/portraits/portholes/no_culture/{GOAT}_0.png"
     agent = f"ui/campaign ui/agents/{GOAT}.png"
-    changed = {k for k in files if files[k] != old[k]}
+    changed = {k for k in old if files[k] != old[k]}
     allowed = set(paths) | {port}
     assert len(paths) == 149 and changed == allowed, sorted(changed ^ allowed)
     assert files[port] == files[agent]
+    # Keep the four approved sites separate from the 135 unmodified designs.
+    r27 = root / "dist-preview/r2.7" / record["pack"]
+    pilot = json.loads((root / "art/pilot/exports.json").read_text())
+    assert sha256(r27.read_bytes()).hexdigest() == pilot["baseline_sha256"]
+    before = dict(scripts(r27, 3, re.compile(".*")))
+    assert before.keys() == old.keys()
+    selected = {r["path"]: r for r in pilot["exports"]}
+    assert len(selected) == 14
+    assert selected.keys() == {k for k, v in paths.items() if v[0] in (1, 34, 60, 68)}
+    assert {k for k in before if files[k] != before[k]} == selected.keys() | {port}
+    assert all(sha256(files[k]).hexdigest() == r["sha256"] for k, r in selected.items())
+    copies = {agent: port, unit: hero}
     ledgers = {}
     masters = set()
     for n in range(1, 8):
@@ -87,7 +102,9 @@ def check_art(root, files, scripts):
                     folder,
                     *row["pixels"],
                 ), key
-                assert row.get("also_packed_as") == (port if key == agent else None)
+                assert row.get("also_packed_as") == copies.get(key)
+                if key in selected:
+                    assert row["source_sha256"] == selected[key]["source_sha256"]
                 master = batch / row["source"]
                 assert row["source_sha256"] == sha256(master.read_bytes()).hexdigest()
                 assert row["source_sha256"] not in masters, master
@@ -114,6 +131,6 @@ def check_art(root, files, scripts):
     with ThreadPoolExecutor(max_workers=6) as pool:
         assert len(set(pool.map(check_one, paths))) == 149
     print(
-        f"PASS  70 paintings, 70 woodcuts, 8 cards, 1 portrait twice. 150 PNG replacements, {len(files) - 150} unchanged payloads. Seven source archives verified."
+        f"PASS  70 paintings, 70 woodcuts, 8 cards, 1 portrait twice. 15 replacements since r2.7, one additional Hero card path and {len(before) - 15} unchanged payloads. Seven source archives verified."
     )
     return old

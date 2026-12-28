@@ -150,13 +150,32 @@ Use case: stylized-concept. One black-ink game building emblem, square, TRANSPAR
 
 `masters/paintings/inn.png`
 
-Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. Judy pours another round for Luna. Behind them a Witch Hunter pinches the bridge of his nose. A curly dark-haired adult human female wizard in indigo robes with star embroidery drinks with an adult lilac-skinned daemon woman with swept-back violet hair, small horns and claw hand, fully dressed in purple scale armour. Friendly raucous tavern. Firelight, purple and amber. A departing black-hatted man by the door. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
+r2.8 · e60-02 · Direct references from game build 27229048
+
+`ui/eventpics/all/elector_politics.png` · `ui/eventpics/vmp/celebration.png`
+
+Use case: style-transfer. Make one original standalone wide campaign event illustration, 16:9 landscape format for the user's Unusual Locations mod.
+Image 1 — Edit target, our wide campaign inn picture. Preserve Judy, the intimacy of the joke, table and both tankards and the pincer curling around the right handle.
+Image 2 — DIRECT vanilla event reference, Elector Politics. Match the scale and grain, dark edges lost in almost raw ground, with asymmetrical plaster light and inky gestures.
+Image 3 — DIRECT vanilla event reference, Celebration. Use for irregular pale scuffing across sleeves and pewter. Take the surface and colours exclusively from images 2 and 3.
+Image 4 — Identity only, mod character Luna from our new card. Apply the shape of her head, bone ridges, swept-up crest, eye sockets and grin to the daemon at the right of image 1. Do not import the purple lighting or card style.
+Return one WIDE tavern discovery incident 16:9. Make Luna recognisably the same daemon as in the card by giving her the same skull-like small nose with twin slits, bony brow, tall narrow upswept crest and slim pointed ear. A toothy smile of real delight directed at her human friend. She is sharing a quiet joke. Pull back slightly so her whole crest and both shoulders fit inside the composition. Keep Judy's circlet and dark hair. Keep the high collars and the already excellent framing of the pewter cup embraced in the crescent pincer. Keep their gesture and costumes. Age the whole with bigger patches of pale scuffed paint and dark rubbed grain, a few scratches through the plaster and sleeves, a little more warm ivory light on the wall behind the faces. Ochre, walnut and ashy ground colours, as faintly tinted as the two actual event pictures. A horizontal incident panel with precisely two friends seated, no expansion into a unit portrait or split view.
+Return just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.
 
 ## 60 · The Storyteller and the Daemon · 74 × 74
 
 `masters/stamps/inn.png`
 
-Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Two tankards, one in a claw. For the building called The Storyteller and the Daemon in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
+r2.8 · i60-02 · Direct references from game build 27229048
+
+`ui/buildings/icons/minor_cult_peg_street_pawnbroker.png` · `ui/buildings/icons/empire_red_moon_inn.png`
+
+Use case: style-transfer. Make one original standalone square transparent building icon for the user's Unusual Locations mod.
+Image 1 — Draft sign to refine. Retain the hanging beam with its loops above two tankards. Make the claw distinct from the handle on the right.
+Image 2 — Original vanilla Peg Street icon. Use the broken tips of thin dry brush marks, streaks of lighter wood and raw negative space.
+Image 3 — Original vanilla inn icon. Study the broad light unbroken tankard shapes with thin handles and small flat tops.
+Make the sign less heavy in two ways. Simplify the tankards into two large, almost solid TRANSPARENT cutouts in black wood. Cut only one fine stave on each. Remove the cartoon bubbles of foam so the mugs touch sharply at their top edges. Put one large hooked, pointed pincer about the same height as a mug at the right. The crescent claw must enter from the right hand side of the board and catch the rim and base of the right mug, separated from the little loop of the handle. Use the original Peg Street brushwork, with the board's bottom edge splitting into irregular slim parallel slivers of dry ink and a couple of cracks cutting across the planks. Make the beam and post above a little thinner and shorter. A flat medieval black stamp suitable for a 74 pixel slot. Intact silhouette all inside a square, no straight clean enclosing box or shield. Black pigment or complete transparency only, no white fill.
+Return just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.
 
 ## 58 · The Black Grail Knight · 60 × 130
 
@@ -168,10 +187,28 @@ Use case: stylized-concept. A single vertical full-bleed illustration in a very 
 
 `masters/cards/judy.png`
 
-Use case: stylized-concept. A single vertical full-bleed illustration in a very tall narrow 6:13 aspect ratio. Specifically for a 60-by-130 pixel strategy army roster. Judy, a stern and slightly weary mature human female battle wizard of the Heavens. Loose dark brown curly hair, indigo blue medieval robes with star embroidery and a leather belt, billowing sleeves caught in the wind. Three-quarter profile looking right, a fork of blue-white lightning raised in one outstretched hand. Full figure, standing in the wind against a pale grey blue storm sky. No drinking or inn. Traditional hand painted dark-fantasy military illustration, visibly painted in matte gouache, rough decisive ink strokes and angular planes of colour. Natural diffuse light. Readable action and sharply defined silhouette against a much simpler, paler atmospheric background. Pull back enough to fit the whole subject in the middle two thirds of the frame WIDTH, with clear air above and visible ground below. Small-scale legibility. No text, border, crests overlay, framing, UI, lettering, numbers, cards, rim lighting, VFX, metallic gloss, CGI or gold halo.
+r2.8 · judy-02 · Direct references from game build 27229048
+
+`ui/portraits/units/no_culture/brt_damsel_campaign_02_0.png` · `ui/portraits/units/no_culture/emp_wizard_heavens_0.png`
+
+Use case: style-transfer. Make one original standalone narrow full-bleed illustrated army card, vertical 60:130 proportions for the user's Unusual Locations mod.
+Image 1 — The mod's Judy card study to adjust. Keep her distinctive adult face, rightward glance, half-smile, storm and blue robe with star clasp. Show a little more shoulder.
+Image 2 — The original Damsel head. This is the primary reference for framing and game lighting. Observe the top margin, relatively small head and far shoulder and neck.
+Image 3 — The original Heavens wizard. Use the directional, slightly hard light on his brow and collar, solid dark cheek shadow and muted sky.
+One very narrow 6:13 portrait of Judy. Pull the viewing distance back a little so the top of the dark hair is a quarter of the way down this tall frame, her eyes 43% from the top, her chin at 61%, her head inside the frame with sky visible on both sides, and we can see her entire dark gold-trimmed collar and the tops of both shoulders. Still an intimate head-and-shoulders character card, bottom edge at the chest. Keep the wry expression and her broad adult face and star circlet. Give the slightly angular cheek and temples the hard directional daylight of the two actual game characters. Aim for the look of a lit, painted-texture 3D game character model with restrained contrast on the skin, deep blue in the shadow of her high padded collar and gilt clasp. Very simple background, muted blue-grey mountain horizon and one faint bolt, without the dramatic oil-like hair sheen. No hands, torso-length portrait, or glamour lighting.
+Return just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.
 
 ## 60 · Luna · 60 × 130
 
 `masters/cards/luna.png`
 
-Use case: stylized-concept. A single vertical full-bleed illustration in a very tall narrow 6:13 aspect ratio. Specifically for a 60-by-130 pixel strategy army roster. Luna, a sinister elegant adult female daemon warrior. Pale lilac skin, swept-back violet hair, horned head and a knowing smile. One long crescent-shaped crab claw as an arm held clearly in front, fully dressed in black-violet overlapping scale breastplate and flowing dark purple long battle skirt. Lithe advancing stride, full body against pale pink violet mist on rocky ground. No nudity, no sexualisation, no inn. Traditional hand painted dark-fantasy military illustration, visibly painted in matte gouache, rough decisive ink strokes and angular planes of colour. Natural diffuse light. Readable action and sharply defined silhouette against a much simpler, paler atmospheric background. Pull back enough to fit the whole subject in the middle two thirds of the frame WIDTH, with clear air above and visible ground below. Small-scale legibility. No text, border, crests overlay, framing, UI, lettering, numbers, cards, rim lighting, VFX, metallic gloss, CGI or gold halo.
+r2.8 · luna-02 · Direct references from game build 27229048
+
+`ui/portraits/units/no_culture/dae_daemonette_alluress_campaign_05_0.png` · `ui/units/icons/wh3_main_sla_inf_daemonette_1.png`
+
+Use case: style-transfer. Make one original standalone narrow full-bleed illustrated army card, vertical 60:130 proportions for the user's Unusual Locations mod.
+Image 1 — Mod card to repaint. Keep the leftward look, high indigo crest with gilt fillet, dark plated high collar and curved left-hand pincer. The face is too smooth, too large and far too human.
+Image 2 — The original Alluress card for modelled game anatomy, SIZE of head relative to collar, tiny eyes in large black sockets, distorted bone, texture and chalk-white highlights.
+Image 3 — The original exalted daemonette for hard violet-white rim light against deep shadows, sickle shape of the pincer and upper armour.
+Correct the head in this vertical character card. Pull back a third so we see the full crest within frame to its tip, and the tops of both shoulders. Leave clear dark violet space beyond the ears. The chin sits at 57%, eyes at 40%. Make the adult female daemon look like a creature from the same game as the second image: an otherworldly gaunt skeletal wedge face with a prominent sharp widow’s peak ending in a tiny stud, bony spurs, a small pair of nostril slits on a flattened nasal bridge, a broad crammed row of irregular needle teeth, small yellow points in hollow black eyes. Maintain one corner of the mouth rising slightly. Model the whole as a textured 3D game character in hard white and purple light with pitted milk-white skin in chips of highlight, blue mohawk catching sharp cold glints. Let the violet-black armoured shoulders with little brass studs descend into deep shadow in the bottom quarter. Keep her entirely armoured up to the chin. A small cruel claw along the left. Avoid swept eyeliner, glamour, illustrated smooth hair, soft doll looks or big eyes. The final head should feel feral, with the absolute clarity of a low-resolution rendered game portrait.
+Return just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.

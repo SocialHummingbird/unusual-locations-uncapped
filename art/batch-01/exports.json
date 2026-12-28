@@ -3,9 +3,9 @@
     "site": 1,
     "name": "The False Beacon",
     "source": "masters/paintings/false_beacon.png",
-    "source_sha256": "2c49fa1a0921e84aac6db952c0503ce18b990ecdaf0a25d71347b492777bd9be",
+    "source_sha256": "b8057cb52fdb4e3526fd700ea5d12da64dbc12e6acf0c97b84a7b4f1e51537e4",
     "path": "ui/eventpics/all/ulu_false_beacon.png",
-    "sha256": "3d50aacc7817f23fb0145e9980b15ba98593dc315f0d402e8868030487d218a2",
+    "sha256": "777bd1840400f0c8751aab302d77ccccf4210eb7c69189fb20826cf45851eda1",
     "pixels": [
       380,
       214
@@ -16,9 +16,9 @@
     "site": 1,
     "name": "The False Beacon",
     "source": "masters/stamps/false_beacon.png",
-    "source_sha256": "6ab4ee8ea6b1e489d7c8ec21b6ae363f1d9ade20d134cde834e00e27a9c424a9",
+    "source_sha256": "ee42776c6fe21c9ec34ce2946bd8ff4c1ac73fb250c3c5941139e8f8c0abc6b5",
     "path": "ui/buildings/icons/ulu_false_beacon.png",
-    "sha256": "da5e88ad077ebb0a0bc4d741b23170e9a53761111455e07dce8c29ff71ff1ff6",
+    "sha256": "4d63aa7b82b76533e6e258b723782a1c34c8fd2754cf205829970f210b5307c7",
     "pixels": [
       74,
       74

@@ -33,7 +33,14 @@ def build():
     entries = defaultdict(list)
     for ledger in sorted(repo.glob("art/batch-*/exports.json")):
         for row in json.loads(ledger.read_text()):
-            entries[row["site"]].append((row, ledger.parent))
+            folder = ledger.parent
+            archived = output / "released" / folder.name
+            if (archived / row["path"]).is_file():
+                folder = archived
+                row["sha256"] = sha256((folder / row["path"]).read_bytes()).hexdigest()
+                if row["pixels"] == [60, 130]:
+                    row.pop("also_packed_as", None)
+            entries[row["site"]].append((row, folder))
     page = [
         """<!doctype html>
 <html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

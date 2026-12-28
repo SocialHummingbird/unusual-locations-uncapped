@@ -315,9 +315,9 @@
     "site": 60,
     "name": "The Storyteller and the Daemon",
     "source": "masters/paintings/inn.png",
-    "source_sha256": "c8cc619e2bfcb9d00ba6f32e3875895a2770211df545b453172c1dbd3c691c80",
+    "source_sha256": "28c9ac3706b569e0538d3c20496f7c8d582c2dc840e52e8248c518fa6c425a3e",
     "path": "ui/eventpics/all/ulu_inn.png",
-    "sha256": "644c5206e3a2b833ebb57965c989ab646dbb93873d1f43b4d89bc7094b71c8d3",
+    "sha256": "3c39c0f2fcd1d4ac0a832b3d7fde2e16e758cb345a0fe3a4db657c61fa4c7397",
     "pixels": [
       380,
       214
@@ -328,9 +328,9 @@
     "site": 60,
     "name": "The Storyteller and the Daemon",
     "source": "masters/stamps/inn.png",
-    "source_sha256": "ca081a2e32d664c1d455b800be4cb5d0e7db641cccb163f2460797454a34838d",
+    "source_sha256": "7f18c64807e8096b32f8e8fc25177f42c5c01a574cb155254e13738bc45527b7",
     "path": "ui/buildings/icons/ulu_inn.png",
-    "sha256": "1da80f9585c3bf6d225a60b532fc807b2633ff94582686c2abdb6e82f3e00120",
+    "sha256": "1df7fa4578270ba203a2a082bcd435e7e9c8b36a615f82e587dbdd22f9a25a9a",
     "pixels": [
       74,
       74
@@ -354,9 +354,9 @@
     "site": 60,
     "name": "Judy",
     "source": "masters/cards/judy.png",
-    "source_sha256": "4f5f93e9e234ff93153e5f8ec2c9c1cb4cf0ec8827f484533b536c3644edd3be",
+    "source_sha256": "4a641c84a3cf89b39edd3057fb0a5c008d3f1165017dc7e27742ebb5e5a1959a",
     "path": "ui/units/icons/ulu_judy.png",
-    "sha256": "cedc1d8d729fffed9053b9db679889051f9ca7d4a459cb970b1d39317b9823d3",
+    "sha256": "3808f6451c773cc1d4816474ebcaab82b942bf1df2528e886da52b0f4e7a7d12",
     "pixels": [
       60,
       130
@@ -367,9 +367,9 @@
     "site": 60,
     "name": "Luna",
     "source": "masters/cards/luna.png",
-    "source_sha256": "6b1e7593eccdb3f2694205bbd5ffa3ad861be824ade6771aa10e5f8627817780",
+    "source_sha256": "d1ed04f177d4c299da7453cc7a177dbf6cdb11a66009850d412a91fc35d02c66",
     "path": "ui/units/icons/ulu_luna.png",
-    "sha256": "3aa4b9c379263942f6d6aebc77e20fd7d3069d20699c272ffead1ba622046148",
+    "sha256": "8f28cc84ed95123454cbe61d261f615c85ff7752e853bc1cb7456ec9b827f5d2",
     "pixels": [
       60,
       130

@@ -1,9 +1,7 @@
-r2.7 · New artwork for all 70 Unusual Locations
+r2.8 · Four new sets of illustrations
 
-There’s a pony staring down the barrel of the Stranded Steam Tank. The commander is still refusing to leave.
+The False Beacon, A Stranded Steam Tank, The Storyteller and the Daemon and The Altar of the Unslain Goat have new discovery paintings and building icons.
 
-Every location has a new discovery painting and building icon. The four Regiments of Renown, the Black Grail Knight, Judy, Luna and the Unslain Goat have new unit cards. The Goat has also sat for a portrait.
-
-The gallery pairs each discovery with its full building tooltip. The four regiments still follow the buildings where you can find them.
+Judy, Luna, the Unslain Goat, the Last Tram to Nuln and the Witnesses have new unit cards. The Goat also has a new portrait and should no longer appear in your army as a Goblin.
 
 Campaign rules and save data are unchanged.

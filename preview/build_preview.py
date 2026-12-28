@@ -197,6 +197,11 @@ def build(folder=DEFAULT_DATA):
                                for name in ("sites.lua", "coasts.lua", "batch2.lua", "third_sites.lua", "fourth_sites.lua", "fifth_sites.lua", "tooltips.lua", "expansion.lua", "armies.lua", "choices.lua", "batch3.lua", "muster.lua", "batch4.lua", "batch5.lua", "batch6.lua", "batch7.lua", "goat.lua", "glass.lua", "turns.lua", "campaign.lua"))
     assert extra.count("    -- CATALOGUE") == 1
     files[SCRIPT] = (base + "\n" + extra.replace("    -- CATALOGUE", calls)).encode()
+    return encode_pack(files)
+
+
+def encode_pack(files):
+    """Use the same deterministic file order for release builds and art comparisons."""
     index, payload = bytearray(), bytearray()
     for name, content in sorted(files.items()):
         index.extend(pack("<IB", len(content), 0) + name.replace("/", "\\").encode("ascii") + b"\0")

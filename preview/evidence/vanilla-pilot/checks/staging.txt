@@ -1,0 +1,7 @@
+140% and 160% staged build matched by SHA-256
+b5c3559d257257b630bfb10c61581e8018894a88432011ca8b8c1ec5929bc207  trial.pack
+
+All 284 other payloads matched the standalone pilot, including every PNG.
+Only script/campaign/mod/uncapped_unusual_locations.lua differed, with a staging hook appended.
+The campaign probe was loaded separately for the staged checks.
+The clean run used only the standalone pilot, without either hook.

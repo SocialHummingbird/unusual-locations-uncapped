@@ -1,0 +1,31 @@
+2026-12-28T07:41:14+00:00
+game_startup_mode campaign_load "hired.save";
+mod "uncapped_unusual_locations.pack";
+3cac4a2813be244ffc2969018c6b82dc151315993eeab116e9f02bcd2ddb10ce  uncapped_unusual_locations.pack
+porthole_3d false
+ui_scale 1.4
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+6cdf42381ba3394ec86ef55c2901b1c13080dfbcd78073b1fa0ece464394ea5e  campaign-r27.save
+6cdf42381ba3394ec86ef55c2901b1c13080dfbcd78073b1fa0ece464394ea5e  upgrade-copy.save
+2026-12-28T07:42:48+00:00
+game_startup_mode campaign_load "upgrade-copy.save";
+mod "uncapped_unusual_locations.pack";
+d07ad7b720549f3e3bfa3b0f13bd2ccff1e5919c5d346c14674d502bae8af13b  uncapped_unusual_locations.pack
+porthole_3d false
+ui_scale 1.4
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+2026-12-28T07:45:13+00:00
+game_startup_mode campaign "wh3_main_combi" "wh3_dlc29_nag_host_of_nagash";
+mod "uncapped_unusual_locations.pack";
+d07ad7b720549f3e3bfa3b0f13bd2ccff1e5919c5d346c14674d502bae8af13b  uncapped_unusual_locations.pack
+porthole_3d false
+ui_scale 1.6
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+ade1f383b542a66afd4e1e041e08f1a6c2fcca1f0f3b65e05844d9a0f2894afa  fresh-pilot.save
+2026-12-28T07:47:21+00:00
+game_startup_mode campaign_load "fresh-pilot.save";
+mod "uncapped_unusual_locations.pack";
+d07ad7b720549f3e3bfa3b0f13bd2ccff1e5919c5d346c14674d502bae8af13b  uncapped_unusual_locations.pack
+porthole_3d false
+ui_scale 1.6
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully

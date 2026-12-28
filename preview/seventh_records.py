@@ -304,6 +304,8 @@ def files():
         return pack("<H",len(text))+text.encode()
     portrait=f"ui/portraits/portholes/no_culture/{GOAT}_0.png"
     yield portrait,(art/"ui/campaign ui/agents"/(GOAT+".png")).read_bytes()
+    # The campaign Hero row uses the portrait variant, including when embedded.
+    yield f"ui/portraits/units/no_culture/{GOAT}_0.png",(art/"ui/units/icons"/(GOAT+".png")).read_bytes()
     record=pack("<II",4,1)+label(GOAT)+pack("<5fHB5fHI",9.,1.6,0.,0.,30.,0,1,14.,.8,0.,0.,30.,0,1)
     record+=label(GOAT+"_campaign")+label(portrait)+bytes(6)
     for purpose in ("portholes","units"):

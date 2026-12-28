@@ -90,13 +90,33 @@ Use case: stylized-concept. One black-ink game building emblem, square, TRANSPAR
 
 `masters/paintings/altar.png`
 
-Use case: illustration-story. Single original wide landscape 16:9 dark-fantasy campaign event illustration. At eye level, the Goat chews the altar cloth beneath a crooked priestly helmet. The surviving onlookers keep their distance. The small ordinary ivory farm billy goat has two curved brown horns and a battered peaked bronze open-faced priest's helmet perched askew between its horns, long white beard and a horizontal stare. Deep red ripped altar cloth in its mouth, dropped ritual dagger, robed figures near the very edges in shadow in a roofless sinister ruined shrine to dark powers. Cloudy grey daylight, dark crimson against cold moss green stone. No halo. Historic military illustration meets a blackly funny 1990s fantasy wargaming army book. Sincere painterly realism, exaggerated lived-in details. Hand painted vignette in gouache and ink. Strong drawn contours, natural light, atmospheric background in loosely blocked washes, selective sharp detail at the focal point. Broad confident brushwork, a few broken edges that bleed out into pale parchment towards the sides. Clear story at 380x214. No lettering, logos, captions, borders, UI, glossy rendering, heroic rim lighting or uniform brown filter.
+r2.8 · e68-02 · Direct references from game build 27229048
+
+`ui/eventpics/bst/celebration.png` · `ui/eventpics/bst/full_moon_loop.png`
+
+Use case: style-transfer. Make one original standalone wide campaign event illustration, 16:9 landscape format for the user's Unusual Locations mod.
+Image 1 — Our Altar study. Preserve the left to right gesture of the small animal tugging the frayed cloth, the toppled chalice, spent candles, dropped crook and moon. Make the near silhouettes as dark as the references.
+Image 2 — Direct original Celebration incident for the way large deep black-brown silhouettes unexpectedly intrude from the edges and go ragged in the centre.
+Image 3 — Direct Beastmen Full Moon incident for rubbed out grey and green spaces, white in the moon, old criss-cross abrasions and irregular deep shadows.
+Image 4 — Identity only. The same blue steel brass-bound brim, little bent plume, white beard, two horns and eye from the Goat card.
+One targeted correction to the low contrast of image 1. Frame the extreme left edge with one near-black, broken silhouette of a single observer's shaggy shoulder and long hooked horn seen from behind, just close enough to see them holding back, a small diagonal spear in sketchy silhouette near the left border. Keep the remaining two far-off watchers very faint. Echo that darkness with a little almost black brown ink on the near underside of the altar slab, the bottom of the red rag and part of the fallen crook. The small creature and the absurd slack line to the altar remain the only focus. Give the two horns of the goat just enough offset to tell them apart. Leave the pale ground visible through shoulders, fur and the slab, more mottled, scratchy, sparse, worn. The dark strokes should feel like fast, bold, imperfect silhouettes. Dark rust brown, worn chalk and a hint of grey-green in the mist like the original vanilla Beastmen pictures. Keep this a LANDSCAPE incident, no central action closeup, no text.
+Return just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.
 
 ## 68 · The Altar of the Unslain Goat · 74 × 74
 
 `masters/stamps/altar.png`
 
-Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Helmet wedged between horns. For the building called The Altar of the Unslain Goat in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
+r2.8 · i68-01 · Direct references from game build 27229048
+
+`ui/buildings/icons/minor_cult_sacred_scythe.png` · `ui/buildings/icons/wh3_dlc27_nor_trap_culture_dae_binding_nur.png`
+
+Use case: style-transfer. Make one original standalone square transparent building icon for the user's Unusual Locations mod.
+Image 1 — Edit target, the mod altar icon. Redraw the idea of a priest's helmet stuck between two goat horns, use the new helmet shape.
+Image 2 — Vanilla Sacred Scythe building icon. Look at the twin hooked shapes, tapering cut outline, sparse hatching, compact almost symmetrical arrangement and openings between each horn and the centre.
+Image 3 — Vanilla Norscan binding building icon. Borrow a single crescent cut of light on a curving horn and the dry irregular black edges. Take no backing panel or coloured ink.
+Image 4 — For subject identity only, this is our mod goat's new helmet. Reduce the round steel bowl, rivet, rolled brass rim, plume and two unbranched horns to simple marks.
+One small black ink building-slot stamp of a heavy ROUND open-faced helmet wedged crookedly between two outward curling, ridged billy-goat horns. Front view with the low dome and rolled brass brim sloping slightly down on one side. A single little crooked feather plume swept to the left from a button in the crown. Cut a broad light crescent across the steel, a dot for the stud. Two bold symmetrical horn shapes to either side with clear space between each tip and the dome. Each horn tapers to a point with two to four irregular broken slashes in the curve. Slightly battered, a few short scratches and patches of dry ink, no finicky details. Just the helmet, horns, stub of plume and two short hanging straps. No head, face, eyes, beard, skull, body, lettering, badge, shield, crossed weapons or framing. Actual transparent holes in every open shape. One isolated black ink drawing on true transparent background. It should almost fill a 74-pixel square and still have breathing room.
+Return just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.
 
 ## 69 · The Ribcage of Something Enormous · 380 × 214
 
@@ -132,7 +152,16 @@ Use case: stylized-concept. A single vertical full-bleed illustration in a very 
 
 `masters/cards/tram.png`
 
-Use case: stylized-concept. A single vertical full-bleed illustration in a very tall narrow 6:13 aspect ratio. Specifically for a 60-by-130 pixel strategy army roster. A squat riveted steel STEAM TANK like a Renaissance armoured boiler in full three-quarter side view, long brass cannon pointed on a diagonal towards upper left clearly visible against a powder blue smoke sky, tall smoking single stack, huge iron clad spoked wooden wheels, a tiny human handgunner in a red-white slashed shirt clings to the side. Blackened iron and red plates, broken brass trims. Mud and smoke kicked up. No tracks or modern machinery. Traditional hand painted dark-fantasy military illustration, visibly painted in matte gouache, rough decisive ink strokes and angular planes of colour. Natural diffuse light. Readable action and sharply defined silhouette against a much simpler, paler atmospheric background. Pull back enough to fit the whole subject in the middle two thirds of the frame WIDTH, with clear air above and visible ground below. Small-scale legibility. No text, border, crests overlay, framing, UI, lettering, numbers, cards, rim lighting, VFX, metallic gloss, CGI or gold halo.
+r2.8 · tram-03 · Direct references from game build 27229048
+
+`ui/units/icons/wh_main_emp_steamtank.png` · `ui/units/icons/wh2_dlc13_emp_steam_tank_ror.png`
+
+Use case: style-transfer. Make one original standalone narrow full-bleed illustrated army card, vertical 60:130 proportions for the user's Unusual Locations mod.
+Image 1 — Edit target, current Last Tram card. Preserve the unique black, red and gilt livery, crowned stack, red scarf, low viewpoint and two guns fixed in distinct brass mounts. Pull back the camera.
+Image 2 — Direct vanilla Steam Tank reference for relative size in the frame, readable silhouette of the entire apron and the opening of sky between the muzzles.
+Image 3 — Direct reference for a named regiment's strong painted metal, lower silhouettes under the hull and bright opening in the smoke. Keep the custom livery from image 1.
+Change the framing of this illustration. Step back so the vehicle is about THREE QUARTERS its present size inside the same tall 6:13 portrait. See the full wedge-shaped apron with a slim slice of ground below it. Let only the back of the machine run off the right edge. Bring the opening of the big gun from the extreme left to about a quarter of the way across, more than two fifths DOWN the picture, with visible warm muzzle flash to its left. Keep the second, narrower gun connected to its existing bolted mounting a little above the great hull gun. Pale lit blue-green opening in the smoke behind both silhouettes and a low distant troop line. Save the darkest values for the narrow strip of rubble and long shadow below the machine. Let the steel catch a few more cold, hard highlights like the vanilla examples and leave rough brushwork visible. The heroic iron shape must still fill the card horizontally, no distant landscape. At 60x130 the officer, cannon, wing and base should now be visible. Keep the iron and crimson livery, brass trim and single crested smokestack.
+Return just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.
 
 ## 63 · Da Last Lap Ladz · 60 × 130
 
@@ -144,16 +173,44 @@ Use case: stylized-concept. A single vertical full-bleed illustration in a very 
 
 `masters/cards/goat.png`
 
-Use case: stylized-concept. A single vertical full-bleed illustration in a very tall narrow 6:13 aspect ratio. Specifically for a 60-by-130 pixel strategy army roster. A sternly unimpressed ordinary little white billy goat with brown curved horns and a battered peaked bronze open-faced helmet balanced askew between them. Long beard and a horizontal stare. Full body in side profile looking left. Its front hoof is planted on a discarded battered blue shield on the ground. Only the blurry legs of a few soldiers rushing past with ragged standards in the mid-distance, dusty blue-grey smoke and a little faded crimson. No human body, no medals. Traditional hand painted dark-fantasy military illustration, visibly painted in matte gouache, rough decisive ink strokes and angular planes of colour. Natural diffuse light. Readable action and sharply defined silhouette against a much simpler, paler atmospheric background. Pull back enough to fit the whole subject in the middle two thirds of the frame WIDTH, with clear air above and visible ground below. Small-scale legibility. No text, border, crests overlay, framing, UI, lettering, numbers, cards, rim lighting, VFX, metallic gloss, CGI or gold halo.
+r2.8 · goat-02 · Direct references from game build 27229048
+
+`ui/portraits/units/no_culture/dae_karanak_0.png` · `ui/units/icons/wh3_dlc29_emp_inf_white_wolfdog_ror.png`
+
+Use case: style-transfer. Make one original standalone narrow full-bleed illustrated army card, vertical 60:130 proportions for the user's Unusual Locations mod.
+Image 1 — Our first goat card draft. Keep its ordinary, very unimpressed billy goat and the awkward slipping angle, but correct the helmet to the actual mod model and the face scale for a game card.
+Image 2 — Direct quadruped Hero card reference for how much of the animal is visible against dark space, angled hard glints on worn metal and forceful deep shadow in the fur. Ignore its anatomy and multiple heads.
+Image 3 — Direct vanilla wolfdog for the cold, irregular lit tufts of white hair against a dark mass. Use its naturalistic texture only. Keep the anatomy of a goat.
+Correct the helmet. Completely replace the pointed bronze cap with a LOW ROUNDED DOME of beaten dark blue steel. A thick rolled, slightly dented brass rim tilted down over one eye, one small round brass stud at the centre of the brow, and a short RED HORSEHAIR PLUME swept back from a little brass socket, like the actual game model. No peak or crest in the metal. Angle the two pale tan ridged goat horns BEHIND the helmet, clearly separated and curving backwards. One leather chin strap visible below the ear. Pull the camera back far enough to see all of the dome, plume and horns with a little space between the nose and left edge, eye just above mid-height. Make the eye a real goat's HORIZONTAL SLIT pupil in a dull amber iris. A straight, slightly elongated real goat muzzle, short cream hair on the face, long ivory beard, zero interest in the proceedings. Give a cold white side light and deep shadow to the right cheek, bristling angular tufts, battered steel glints. Reduce the softness of the painting. The details must read like a rendered game animal against a near-black smoky rust background, like the actual game cards. Strong shapes, no warm storybook or heroic anthropomorphic look.
+Return just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.
 
 ## 68 · The Witnesses · 60 × 130
 
 `masters/cards/witness.png`
 
-Use case: stylized-concept. A single vertical full-bleed illustration in a very tall narrow 6:13 aspect ratio. Specifically for a 60-by-130 pixel strategy army roster. A massive hunched goat-headed beastman infantryman in profile taking a stride leftwards. Long black muzzle, backward sweeping pale ram horns, black fur, rough dark iron plates and red rag. A huge crude two-handed axe angled diagonally, a dull bronze sacrificial cowbell hanging from its haft. Cloven hooves, one shadowy horned follower behind. Sickly pale green mist and a muddy dead forest floor. Traditional hand painted dark-fantasy military illustration, visibly painted in matte gouache, rough decisive ink strokes and angular planes of colour. Natural diffuse light. Readable action and sharply defined silhouette against a much simpler, paler atmospheric background. Pull back enough to fit the whole subject in the middle two thirds of the frame WIDTH, with clear air above and visible ground below. Small-scale legibility. No text, border, crests overlay, framing, UI, lettering, numbers, cards, rim lighting, VFX, metallic gloss, CGI or gold halo.
+r2.8 · witness-02 · Direct references from game build 27229048
+
+`ui/units/icons/wh_dlc03_bst_bestigor_herd.png` · `ui/units/icons/wh_pro04_bst_ror_bestigor_herd.png`
+
+Use case: style-transfer. Make one original standalone narrow full-bleed illustrated army card, vertical 60:130 proportions for the user's Unusual Locations mod.
+Image 1 — Our first Witnesses card to refine. Preserve the bell on his raised wrist, horns, hunched forward stride, grip on a single axe and deep red sky.
+Image 2 — Direct vanilla Bestigor card, observe the heavy overlapping groin plates and cuirass, clenched claw, humped silhouette, worn iron on face and greaves.
+Image 3 — Direct vanilla elite version of the same infantry. Study the cold, sharp reflections on the armour, lower third crowded with suggestions of a supporting herd, and breathing space above the horns.
+This Bestigor needs the heavier iron armour of his regiment in the mod. Put him in a battered dull silver plate cuirass, spiked overlapping pauldrons, hanging rectangular hip plates with bronze rims and heavy uneven shin plates. Give him the beaten open-faced steel cap with narrow nasal strip worn low between the sweeping horns of a Bestigor, leaving the long black muzzle visible. His hands grip a single two-handed axe, over the upper arm a flash of pale scratched metal. Pick out the small bell on its red wrist thong. Give his plated shoulders real silver-white glints like images 2 and 3, reserve darks for the silhouette, and pull back just enough to see the whole cloven hoof planted on the cracked altar, the top of the axe blade, a few crows and a little more ochre-red sky above. More sketchy ochre shapes of a horned herd in the middle distance behind him. Strong graphic tall crop, in the original red and brass palette, 60 x 130. Keep him larger than life and in motion. No extra limbs, no more weapons or bell.
+Return just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.
 
 ## 68 · The Unslain Goat · Portrait · 128 × 128
 
 `masters/portraits/goat.png`
 
-Use case: stylized-concept. Square 1:1 campaign agent portrait of a perfectly ordinary and deeply unimpressed little white billy goat with a long beard and two brown curved horns. Wears a battered peaked bronze open-faced helmet perched askew between its horns. Side-three-quarter pose looking left, visible horizontal amber eye, expressive ear. Head and neck, muted blue-grey smoke and a distant ragged scarlet military banner out of focus. Keep head, horns and helmet fully within inner circular safe area. A traditional dark fantasy army book painted portrait with visible broad angular gouache strokes and selective ink detail. Matte weathered surfaces, diffuse daylight, distinct silhouette. No human, no crest overlay, no border or circle, no text or watermark.
+r2.8 · portrait-02 · Direct references from game build 27229048
+
+`ui/portraits/portholes/no_culture/bst_beastlords_campaign_02_0.png` · `ui/portraits/portholes/no_culture/bst_bray_shaman_campaign_04_0.png`
+
+Use case: style-transfer. Make one original standalone square campaign portrait for a circular porthole for the user's Unusual Locations mod.
+Image 1 — Our new square pilot portrait to correct, same goat and crooked helmet, but reduce the scale of the head and change the surface to a lit 3D porthole.
+Image 2 — Direct vanilla campaign portrait. Use the severe angular 3D light, horn ridges and dark side, cold stone highlights and the head size relative to the open shoulders.
+Image 3 — Direct vanilla campaign portrait. Study the very crisp and coarse, almost cut-out fur clumps on a textured game model and bright bone detail.
+Image 4 — Identity only, our Unslain Goat card for blue-steel dome, brass, tilted brim and small red plume.
+Adjust this SQUARE campaign portrait for an actual circular viewing hole. Reduce the size of the head to about 82% of what it is now so both horns and the plume fit cleanly and there is a little empty dark air ABOVE them. Turn his face a little further to the left and replace the soft oil-paint strokes with angular planes and high-contrast short coarse fur tufts that look like a 3D in-engine character, worn metal with hard-wearing highlights like references 2 and 3. Keep the perfectly ordinary billy goat, slightly elongated muzzle, restrained annoyance, long rectangular amber eyes and white beard. No smile. Keep the blue steel, brass bands, single rivet, scarlet plume tipped back and plain dark background. Reserve strong warm-white light on the left of the face and dark cast shadow on the right, glints on the helmet brim. Belt strap under chin. The ears, plume and horns should all have headroom well within a circular safe area. Do not actually draw a circle or a border. One animal bust only, no scenery, square opaque image.
+Return just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.

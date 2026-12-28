@@ -42,13 +42,31 @@ Use case: stylized-concept. One black-ink game building emblem, square, TRANSPAR
 
 `masters/paintings/stranded_tank.png`
 
-Use case: illustration-story. Create a single original landscape 16:9 discovery illustration for a dark fantasy strategy game. Mud-level viewpoint on a rutted road. A shaggy little pack pony in a wood and rope harness, partly cropped at the left edge, is nose to muzzle with the short cannon barrel of a BOILER-DRIVEN WAR TANK sunk deep in the mud on the right. The squat riveted black iron plate steam tank is like a Renaissance boiler on big IRON RIMMED WOODEN SPOKED WHEELS, brass-edged cannon, tall smoking funnel behind the tiny open turret. The indignant human commander in a broad red slashed cap with feather and puffed striped sleeves leans out, waving traffic round. A cool pale powder-blue sky and faint silhouetted queuing carts. Classic historical military art crossed with blackly funny 1990s tabletop dark fantasy army-book illustration. A hand-painted gouache and ink vignette, strong lively drawn contours, matte diffuse overcast daylight, deliberate broad opaque strokes and broken painted edges fading into unpainted pale washes at the sides. Restrained slate blue, red cloth and accents of brass. Clear action, readable masses when reduced to 380x214. No modern tank, no tracks, no labels or lettering, no frame, no cinematic glow, no CGI or poster gloss, no brown filter.
+r2.8 · e34-03 · Direct references from game build 27229048
+
+`ui/eventpics/all/imperial_supplies.png` · `ui/eventpics/chd/economy_down.png`
+
+Use case: style-transfer. Make one original standalone wide campaign event illustration, 16:9 landscape format for the user's Unusual Locations mod.
+Image 1 — Current mod study to repaint. Keep every physical aspect, the ponylike build, both guns, officer scale and the mudline. Adjust colour and broken value handling only.
+Image 2 — Direct vanilla Empire event pictorial reference. Use a few selected golden glints against much darker ink and exposed grey splashes like the horse harness and under the wagon.
+Image 3 — Direct vanilla industrial art. Especially study the severe, nearly black graphic edge on the iron wheel, near-flat ochre chips of light and unfinished architecture.
+Finish matching this one image to the two official incident references by reworking its muted, slightly too smooth tonality into bolder marks. Retain the composition precisely. Pick out ONLY the upper edge of the huge wheel, muzzle rim and the little flake of worn gilt on the tank with a few irregular angular patches of golden bronze. Concentrate deep blackish-brown in the chimney, the gun opening and the recess INSIDE the wheel. The spokes are cut with a few light, angular ochre bristle marks. The light on the pony's muzzle and brown straps, against a pale patch of ochre haze, makes its tiny pose easy to read. Vary the density of tiny scattered ink marks and scuff the surface of the sky. Let everything else, especially lower corners, dissolve into the worn grey-tan ground of the supplied images. Avoid a neat, uniformly grey finish. Legible dark, pale and middle shapes in three colours like that old worn sepia pigment on hide. A serious, slightly absurd military incident. No new objects, no change to the scale of the officer, no different weaponry.
+Return just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.
 
 ## 34 · A Stranded Steam Tank · 74 × 74
 
 `masters/stamps/stranded_tank.png`
 
-Use case: stylized-concept. One black-ink game building emblem, square, TRANSPARENT background. Subject: Funnel and gun above mud. For the building called A Stranded Steam Tank in a late medieval dark fantasy world. Draw ONLY that object, hand-carved as a bold tiny black heraldic woodcut stamp for a medieval army register. One dark near-solid asymmetrical silhouette, with 3 to 6 strong open negative cut lines for recognition. Thick rough calligraphic chipped edges. Simplify radically and prioritise the unique profile, must read at 50 pixels. Pure solid black ink, leave all highlights as TRANSPARENT cutouts. Isolated floating in centre with 8 percent margin. No glyphs, words, characters or numerals, no letters, no frame, shield surround, paper, white background, shadow, scenery, ground, gradients, grey or 3D.
+r2.8 · i34-02 · Direct references from game build 27229048
+
+`ui/buildings/icons/minor_cult_cathayan_caravan.png` · `ui/buildings/icons/wh3_dlc23_special_warmachine_graveyard.png`
+
+Use case: style-transfer. Make one original standalone square transparent building icon for the user's Unusual Locations mod.
+Image 1 — Edit target, our bogged Steam Tank. Keep this silhouette and the diagonal nose-down angle, but thin the heavy black that ran together at 74 pixels.
+Image 2 — Direct reference, vanilla Cathayan Caravan. Look at the broad white spaces between each spoke and open space underneath the body and the thin outlines between dark areas.
+Image 3 — Direct reference, vanilla War Machine Graveyard. Look at the isolated debris, simple light holes and air between the wheel spokes. Ignore its red tint.
+Cut a little more air into the ink mark. Keep a clear, bold black iron shape with a cannon poking left, chipped crown chimney smoking to the right and just one half-buried wheel. Open up the empty gaps in that wheel, cut one broad light into the armoured side, replace tiny rivets with one group of confident little slashes. Ensure a band of open space beneath the short black cannon. Break the heavy ground into a few thin irregular strokes of pen and splashes of mud. Keep the slightly wonky, scratchy carved quality of the two references at 74 pixels, simple broad marks, transparent holes, instantly legible silhouette. True transparent background, only black ink, no grey or white fill. Keep the entire image within the square. No embellishments.
+Return just this one image edge to edge. No captions, typography, border, game UI, watermarks, panels or comparison sheet. Use the two originals to guide the technique. Do not copy any existing artwork or its composition.
 
 ## 35 · The Frozen Mammoth · 380 × 214
 

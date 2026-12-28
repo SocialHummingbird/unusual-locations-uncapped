@@ -1,5 +1,13 @@
 # Unusual Locations Uncapped
 
+## r2.8 · Four new sets of illustrations · 28 December 2026
+
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.8) · [In-game checks](preview/evidence/vanilla-pilot/README.md) · [Offline gallery](workshop/r2.8/preview.html) · [Artwork](art/README.md)
+
+- The False Beacon, A Stranded Steam Tank, The Storyteller and the Daemon and The Altar of the Unslain Goat have new discovery paintings and building icons.
+- Judy, Luna, the Unslain Goat, the Last Tram to Nuln and the Witnesses have new unit cards. The Goat also has a new portrait and no longer appears as a Goblin in the campaign army panel.
+- All four regiment screenshots now show the updated army cards. Campaign rules, models and save data are unchanged.
+
 ## r2.7 · New artwork for all 70 Unusual Locations · 27 December 2026
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.7) · [Campaign checks](preview/evidence/art-overhaul/README.md) · [Offline gallery](workshop/r2.7/preview.html) · [Artwork](art/README.md)

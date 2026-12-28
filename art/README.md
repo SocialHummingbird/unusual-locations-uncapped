@@ -1,10 +1,10 @@
 # Unusual Locations Uncapped · Campaign illustrations
 
-[Location briefs](LOCATION-BRIEFS.md) · [Card briefs](../GOAL-ART-OVERHAUL.md#all-eight-cards) · [In-game comparisons](../preview/evidence/art-overhaul/README.md) · [Workshop gallery](../workshop/r2.7/preview.html)
+[Location briefs](LOCATION-BRIEFS.md) · [Card briefs](../GOAL-ART-OVERHAUL.md#all-eight-cards) · [r2.8 campaign checks](../preview/evidence/vanilla-pilot/README.md) · [r2.7 comparisons](../preview/evidence/art-overhaul/README.md) · [Workshop gallery](../workshop/r2.8/preview.html)
 
-Each location has a discovery painting and a small black woodcut for its building slot. Select a picture in a batch index to see its full-size master. The eight cards have their own portrait compositions. The Unslain Goat also has a separate square portrait. Its two campaign paths bring the total to 150 packed PNGs from 149 originals.
+Each location has a discovery painting and a small black woodcut for its building slot. Select a picture in a batch index to see its full-size master. The eight cards have their own portrait compositions. The Unslain Goat also has a separate square portrait. The Goat’s portrait and unit card each appear at two game paths, bringing the total to 151 packed PNGs from 149 originals.
 
-The originals were made for this mod with the built-in OpenAI image generation tool. The prompts below are the final prompts used for each design. The installed game supplied the reference sizes and the screenshots. All campaign illustrations, woodcuts and cards were composed independently.
+The originals were made for this mod with the built-in OpenAI image generation tool. The prompts below are the final prompts used for each design. For the [14 designs updated in r2.8](pilot/README.md), each generation used two vanilla images from the installed game as direct visual references. Only the original mod artwork is packed.
 
 | Locations | Designs | Final prompts | Master and export checksums | Source archive |
 | --- | ---: | --- | --- | --- |

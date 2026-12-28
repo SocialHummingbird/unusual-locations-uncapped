@@ -1,0 +1,2 @@
+14 centre panels and 28 reference images at native size.
+Verified local links, both switches, image decoding and layout at five widths.
