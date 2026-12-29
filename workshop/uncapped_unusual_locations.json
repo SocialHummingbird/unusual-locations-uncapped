@@ -529,7 +529,7 @@
   "download_sha256": "02d516ddc193b70078864706375a108d57788236089e167a0067a50676362881",
   "download_thumbnail_sha256": "cc64df1fc5e23a7738ebf3dac8d031d914e13ad060a2d41d42d8aeffe9e9006d",
   "download_verified_utc": "2026-12-29T11:13:46.5969834+00:00",
-  "verification_scope": "Steamworks and the public Steam API confirmed the public item, launcher tags, content manifest and collection membership. The subscribed pack and launcher thumbnail match the release. The cover and first slide are unchanged. The description identifies six regiments and explains recruitment after demolition. The signed-out Workshop page shows 77 slides in the same order at all three display sizes. All 78 originals matched the uploaded files and all 234 display files loaded.",
+  "verification_scope": "Steamworks and the public Steam API confirmed the public item, launcher tags, content manifest and collection membership. The subscribed pack and launcher thumbnail match the release. The cover and first slide are unchanged. The description identifies six regiments and explains recruitment after demolition. The signed-out Workshop page shows 77 slides in the same order at all three display sizes. All 78 originals matched the uploaded files and all 234 display files loaded. The public change notes matched the submitted text. Public GitHub downloads matched the subscribed Steam pack and launcher thumbnail byte for byte. Both the offline gallery and the six-regiment screenshot archive matched the local files.",
   "steam_published_utc": "2026-12-27T09:24:20.569887+00:00",
   "public_page_verified": true,
   "public_details_api_verified": true,
@@ -630,5 +630,6 @@
       76,
       77
     ]
-  }
+  },
+  "github_verified_utc": "2026-12-29T11:16:53.039376+00:00"
 }
