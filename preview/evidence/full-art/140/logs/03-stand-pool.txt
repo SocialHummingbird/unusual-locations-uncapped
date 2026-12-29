@@ -1,0 +1,39 @@
+dy_name 1200 366 283 28 Otter von Sowterhoffen
+dy_name 1339 515 139 30 Altdorf
+dy_name 1408 276 231 30 Basic Armour
+dy_name 1408 346 231 30 Dragon Tooth
+dy_name 1408 416 231 30 None
+dy_name 1408 486 231 30 None
+general_ancillaries_equipped 1378 602 320 480
+CcoCampaignAncillary57 1408 638 260 50
+dy_name 1408 638 231 50 Road Warden
+dy_name 1408 708 243 50 None
+dy_name 1408 778 243 50 None
+dy_name 1408 848 243 50 None
+dy_name 1408 918 243 50 None
+dy_name 1408 988 243 50 None
+general_ancillaries_panel 1715 352 294 418
+CcoCampaignAncillary168 1715 360 294 50
+dy_name 1749 360 231 50 The Quartermaster’s Ledger
+CcoCampaignAncillary166 1715 420 294 50
+dy_name 1749 420 231 50 The Butcher’s Colours
+CcoCampaignAncillary167 1715 480 294 50
+dy_name 1749 480 231 50 The Marksman’s Pennant
+CcoCampaignAncillary165 1715 540 294 50
+dy_name 1749 540 231 50 The Standard of the Last Stand
+edict_tooltip 1357 233 392 357
+dy_heading_textbox_copy_0 1357 237 392 35 The Standard of the Last Stand (Uncommon)
+dy_description_textbox_copy_2 1357 273 392 168 The standard was found standing upright amongst the corpses of an entire regiment. Judging by the number of dead horses surrounding it, they sold their lives dearly. [[col:yellow]]This magic item or ancillary can only be equipped by the following: Lord[[/col]]
+dy_textbox_copy_3 1357 441 392 25 Left-click or drag to equip
+CcoCampaignAncillary56 1715 600 294 50
+dy_name 1749 600 231 50 Camp Follower
+CcoCampaignAncillary58 1715 660 294 50
+dy_name 1749 660 231 50 Camp Follower
+CcoCampaignAncillary57 1715 720 294 50
+dy_name 1749 720 231 50 Road Warden
+HELD ulu_quartermasters_ledger true false
+HELD ulu_last_stand true false
+HELD ulu_butchers_colours true false
+HELD ulu_marksman true false
+
+CROP 790x654+1585+263

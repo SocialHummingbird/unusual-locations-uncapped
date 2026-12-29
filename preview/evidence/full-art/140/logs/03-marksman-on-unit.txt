@@ -1,0 +1,70 @@
+ulu_last_stand 139 694 46 45 inactive
+ulu_butchers_colours 183 694 46 45 inactive
+ulu_marksman 227 694 46 45 inactive
+ulu_strike_diver 405 952 40 47 player
+unit_0 11 792 50 120 active
+unit_1 61 792 50 120 active
+unit_2 111 792 50 120 active
+unit_3 161 792 50 120 active
+unit_4 211 792 50 120 active
+unit_5 261 792 50 120 active
+unit_6 311 792 50 120 active
+unit_7 11 912 50 120 active
+unit_8 61 912 50 120 active
+unit_9 111 912 50 120 active
+unit_10 161 912 50 120 active
+unit_11 211 912 50 120 active
+unit_12 261 912 50 120 active
+unit_13 311 912 50 120 active
+unit_14 11 1032 50 120 active
+unit_15 61 1032 50 120 active
+unit_16 111 1032 50 120 active
+unit_17 161 1032 50 120 active
+unit_18 211 1032 50 120 active
+unit_0 11 1206 50 120 active
+unit_1 61 1206 50 120 active
+unit_2 111 1206 50 120 active
+unit_3 161 1206 50 120 active
+unit_4 211 1206 50 120 active
+unit_5 261 1206 50 120 active
+unit_6 311 1206 50 120 active
+unit_7 11 1326 50 120 active
+unit_8 61 1326 50 120 active
+unit_9 111 1326 50 120 active
+unit_10 161 1326 50 120 active
+unit_11 211 1326 50 120 active
+unit_12 261 1326 50 120 active
+unit_13 311 1326 50 120 active
+unit_14 11 1446 50 120 active
+unit_15 61 1446 50 120 active
+unit_16 111 1446 50 120 active
+unit_0 1780 695 50 120 active
+unit_1 1830 695 50 120 active
+ancillary_banners 11 649 384 97 NewState
+ancillary_banners_background 11 649 384 97 default
+ancillary_banner_item 331 864 28 28 active
+ancillary_banner_item 31 984 28 28 active
+ancillary_banner_item 231 984 28 28 active
+ancillaries_and_dishes_holder 11 649 482 189 NewState
+ID 122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+SLOT 1 569 wh_main_emp_cha_karl_franz_0 0
+SLOT 2 9382 ulu_luna 0
+SLOT 3 9383 ulu_unslain_goat 0
+SLOT 4 9380 ulu_black_grail_knight 0
+SLOT 5 9381 ulu_judy 0
+SLOT 6 9379 ulu_bst_inf_witnesses 0
+SLOT 7 567 wh_main_emp_inf_halberdiers 0
+SLOT 8 9236 wh_main_emp_inf_swordsmen 0
+SLOT 9 9239 wh_main_emp_inf_swordsmen 0
+SLOT 10 561 wh2_dlc13_emp_inf_greatswords_ror_0 0
+SLOT 11 8098 ulu_emp_inf_keepers_of_the_pyre 0
+SLOT 12 562 wh_main_emp_inf_handgunners 0
+SLOT 13 568 wh_main_emp_inf_handgunners 0
+SLOT 14 563 wh_main_emp_cav_reiksguard 0
+SLOT 15 9237 wh_main_emp_cav_empire_knights 2
+SLOT 16 9376 ulu_grn_mon_crag_eater 0
+SLOT 17 9377 ulu_emp_veh_last_tram 0
+SLOT 18 9378 ulu_grn_veh_last_lap 0
+SLOT 19 9238 wh_main_emp_art_mortar 0
+
+CROP 2560x1440+0+0

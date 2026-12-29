@@ -13,6 +13,8 @@ from locations import (EFFECTS, LOCATIONS, OUTCOMES, BY_KEY, ATTRITION, ALIGNMEN
                        INVESTIGATION_COST, PAIRS, RECENT)
 from tooltips import add_tooltips, discovery, flavour
 from events import DILEMMAS, INCIDENTS, BUNDLES
+import exchange
+import ledger
 
 OUTPUT = ROOT / "dist-preview" / "uncapped_unusual_locations.pack"
 HERE = Path(__file__).resolve().parent
@@ -40,6 +42,8 @@ def rows(folder=DEFAULT_DATA):
     scripts = []
     roster, symptoms, config = add_recruitment(tables, loc, folder)
     scripts.append(config)
+    scripts.append(exchange.add_standards(tables, loc))
+    ledger.add(tables, loc)
     scripts.append("    sixth.guards = {" + ",".join(x.key+"=true" for x in LOCATIONS+OUTCOMES if x.units) + "}")
     scripts.append("    fifth.symptoms = {" + ",".join('["'+key+'"]=true' for key in symptoms) + "}")
     air_support(tables, loc)
@@ -54,8 +58,6 @@ def rows(folder=DEFAULT_DATA):
         '    fourth.order = {' + ','.join('"'+k+'"' for k in PRIZES) + '}',
     ])
     scripts.append("    fifth.set_origins()")
-    guns = {u for u,k,_ in tables["unit_purchasable_effect_sets"] if k == "ulu_goblin"}
-    scripts.append("    fourth.artillery = {" + ",".join('["'+u+'"]=true' for u in sorted(guns)) + "}")
     scripts.append("    fourth.models = {" + ",".join(f'["{r[14]}"]={r[6]}'
                    for r in roster if r[6]>1) + "}")
     for item in LOCATIONS + OUTCOMES:
@@ -102,7 +104,7 @@ def rows(folder=DEFAULT_DATA):
         tables["effect_bundles"].append((key, "", name, scope, 1, "books_of_nagash.png", False, False, True))
         loc["effect_bundles_localised_title_" + key] = name
         loc["effect_bundles_localised_description_" + key] = name
-    for what, phrase in [("wagons", "Wagons filled"), ("flasks", "Blood flasks filled"), ("chance", "Scraplauncher construction")]:
+    for what, phrase in [("wagons", "Wagons filled"), ("flasks", "Blood flasks filled"), ("chance", "Chance to finish the contraption")]:
         key = "ulu_progress_" + what
         tables["effects"].append((key, "growth.png", 1, "growth.png", "campaign", True))
         loc["effects_description_" + key] = phrase + (r" %n% per turn" if what == "chance" else r" %n of 3")
@@ -182,7 +184,9 @@ def build(folder=DEFAULT_DATA):
     from sixth_records import files as defender_files
     files.update(defender_files())
     from seventh_records import files as seventh_files
-    files.update(seventh_files())
+    files.update(seventh_files(folder))
+    files.update(exchange.images())
+    files[ledger.ICON] = (ledger.ART / ledger.ICON).read_bytes()
     base = (ROOT / "src" / SCRIPT).read_text(encoding="utf-8")
     for item in LOCATIONS:
         for subdir in ("buildings/icons", "eventpics/all"):
@@ -194,7 +198,7 @@ def build(folder=DEFAULT_DATA):
                f"local field_chance, town_chance = {TRAINING[0]}, {TRAINING[1]}\n"
                f'local prize_unit = "{ABOMINATION}"\n')
     extra = config + "\n".join((HERE / name).read_text(encoding="utf-8")
-                               for name in ("sites.lua", "coasts.lua", "batch2.lua", "third_sites.lua", "fourth_sites.lua", "fifth_sites.lua", "tooltips.lua", "expansion.lua", "armies.lua", "choices.lua", "batch3.lua", "muster.lua", "batch4.lua", "batch5.lua", "batch6.lua", "batch7.lua", "goat.lua", "glass.lua", "turns.lua", "campaign.lua"))
+                               for name in ("sites.lua", "coasts.lua", "batch2.lua", "training.lua", "third_sites.lua", "fourth_sites.lua", "fifth_sites.lua", "tooltips.lua", "expansion.lua", "armies.lua", "choices.lua", "batch3.lua", "muster.lua", "batch4.lua", "batch5.lua", "batch6.lua", "batch7.lua", "goat.lua", "glass.lua", "turns.lua", "campaign.lua"))
     assert extra.count("    -- CATALOGUE") == 1
     files[SCRIPT] = (base + "\n" + extra.replace("    -- CATALOGUE", calls)).encode()
     return encode_pack(files)

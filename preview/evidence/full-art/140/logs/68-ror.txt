@@ -1,0 +1,25 @@
+HOVER 110,48,46,90,43,45,56,-,-,-,-,-,- 8 617
+unit_information -2 363 293 601 NewState
+tx_unit-type -2 369 290 30 default The Witnesses
+mercenary_display 747 530 680 482 NewState
+ulu_bst_inf_witnesses_mercenary 762 557 87 184 hover
+ulu_grn_mon_crag_eater_mercenary 843 557 87 184 active
+ulu_emp_veh_last_tram_mercenary 924 557 87 184 active
+ulu_grn_veh_last_lap_mercenary 1005 557 87 184 active
+ulu_emp_inf_keepers_of_the_pyre_mercenary 1086 557 87 184 inactive
+ulu_strike_diver 708 976 40 47 NewState
+tooltip_default 832 659 411 88 NewState The Witnesses Left-click to add this unit to the queue, right-click for further information.
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 64428
+RIGHT tram false 0 true
+RIGHT derby false 0 true
+RIGHT nest false 0 true
+RIGHT coach false 0 true
+RIGHT altar false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+POOL tram ulu_emp_veh_last_tram
+POOL derby ulu_grn_veh_last_lap
+POOL altar ulu_bst_inf_witnesses
+UNIT 122 8098 ulu_emp_inf_keepers_of_the_pyre  0 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 0
+
+CROP 2560x1440+0+0

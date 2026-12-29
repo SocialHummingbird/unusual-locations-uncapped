@@ -18,7 +18,9 @@ local function bless(s, region)
         if missing > 0 then cm:force_add_trait(cm:char_lookup_str(lord), pair[1], true, missing) end
     end
     if lord:trait_level(legs) == 1 and lord:trait_level(wins) == 3 and close(s) then
-        incident(region, "stromfels")
+        -- FirstTargetName in the blessing must resolve to the recipient alone.
+        cm:trigger_incident_with_targets(lord:faction():command_queue_index(),
+            "ulu_stromfels", 0, 0, lord:command_queue_index(), 0, 0, 0)
     end
 end
 

@@ -1,0 +1,41 @@
+[
+  {
+    "site": 3,
+    "name": "The Standard of the Last Stand",
+    "source": "masters/standards/last_stand.png",
+    "source_sha256": "39a20c17d0ec525268894d6cc933fa970233d135581b6cd2a4f356b35e604305",
+    "path": "ui/campaign ui/ancillaries/ulu_last_stand.png",
+    "sha256": "3e72ff7559807870d2a8eb53f6db879beec0d7d190f9db984418adcd39784208",
+    "pixels": [
+      59,
+      59
+    ],
+    "crop": "transparent roundel, cover, centre"
+  },
+  {
+    "site": 3,
+    "name": "The Butcher’s Colours",
+    "source": "masters/standards/butchers_colours.png",
+    "source_sha256": "8954a6e7803071fb2949b48f17485db7d846d8115b322837d7cea72365707e5a",
+    "path": "ui/campaign ui/ancillaries/ulu_butchers_colours.png",
+    "sha256": "23979e72411bed501e51ce1865351678c30f9f86c0448707b6366d9f8753a948",
+    "pixels": [
+      59,
+      59
+    ],
+    "crop": "transparent roundel, cover, centre"
+  },
+  {
+    "site": 3,
+    "name": "The Marksman’s Pennant",
+    "source": "masters/standards/marksman.png",
+    "source_sha256": "2dfcda00116d007b137668cadec1910ef9de71435f5db684b284c1d1a737dcb2",
+    "path": "ui/campaign ui/ancillaries/ulu_marksman.png",
+    "sha256": "aad71bad4b4f2a0a7ea8abdecc5184f3cf425a76c5bb0f76ed6863dc99cb7979",
+    "pixels": [
+      59,
+      59
+    ],
+    "crop": "transparent roundel, cover, centre"
+  }
+]

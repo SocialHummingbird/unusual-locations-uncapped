@@ -1,0 +1,50 @@
+ITEM events 802 545 435 133 none
+ITEM event_layouts 802 545 380 1284 none
+ITEM dilemma_active 802 545 1080 651 NewState
+ITEM dilemma 452 237 1080 651 NewState
+ITEM background 462 237 1292 1138 NewState
+ITEM main_holder 692 237 1447 702 NewState
+ITEM title_holder 692 237 1060 249 NewState
+ITEM panel_smoke_t 462 245 1060 216 default
+ITEM panel_title 642 212 700 59 NewState
+ITEM button_txt 782 216 420 51 active One Cap Too Many
+ITEM pic_holder 722 277 540 216 NewState
+ITEM dy_event_picture 802 276 380 214 NewState
+ITEM dy_movie_frame 802 276 380 214 NewState
+ITEM pic_frame 801 275 382 216 NewState
+ITEM spacer 692 488 600 12 default
+ITEM details_holder 742 500 810 227 NewState
+ITEM dy_details_text 742 506 500 180 MainState
+ITEM dy_description 742 539 500 103 MainState The growers have packed the caverns with mushrooms. Something is eating its way up through the beds. The Goblins swear they can keep it down if they’re allowed to stay. Your population surplus is safe either way.
+ITEM stroke_wh3 742 501 500 180 default
+ITEM dilemma_list 472 672 1040 217 NewState
+ITEM CcoCdirEventsDilemmaChoiceDetailRecordulu_capsFIRST 492 687 500 186 wh3
+ITEM choice_button 542 697 400 51 active
+ITEM button_txt 579 697 325 51 active Keep the growers
+ITEM payload_list 542 738 400 130 NewState
+ITEM CcoCampaignPayloadInfoEntry3564629248 542 738 418 130 default [[col:green]]+40 Winds capacity, +40% chance of stronger Winds, +40% miscast chance and −10 Control in total. The garrison gains both kinds of Fanatics and a Night Goblin Shaman. New spellcasters here permanently gain +10 reserves and +5% miscast chance.[[/col]]
+ITEM CcoCdirEventsDilemmaChoiceDetailRecordulu_capsSECOND 992 687 500 130 wh3
+ITEM choice_button 1042 697 400 51 active
+ITEM button_txt 1079 697 325 51 active Flush them out
+ITEM payload_list 1042 738 400 74 NewState
+ITEM CcoCampaignPayloadInfoEntry3502395280 1042 738 418 74 default [[col:green]]A Nasty Cave of Squigs replaces the growers and their magic. Five Squig Herds join the garrison. −5 Control and −30 growth.[[/col]]
+
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire caps caps caps ulu_caps 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 11
+
+CROP 1416x894+572+263
+
+CHOICE 2
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire caps squigs nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 11
+CURRENT nil nil nil 0 nil nil

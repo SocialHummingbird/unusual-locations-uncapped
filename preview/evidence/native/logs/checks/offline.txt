@@ -1,0 +1,7 @@
+PASS 65 save files, sizes and SHA-256.
+Gunnery plot 1489 drawing elements
+PASS 12 pages at 1440, 900 and 380 CSS pixels in offline Chromium. All 2278 local links and media references resolve to 1205 non-empty files.
+PASS No page overflow, page exceptions, external requests or failed loads.
+PASS All twelve locations at 1730, 1366, 900 and 393 CSS pixels. Art comparisons, display sizes, zoom, arrow keys, scale changes and image decoding.
+Images checked, mismatches, mismatched files, load errors, failed files
+Checks 580 0 [] 0 []

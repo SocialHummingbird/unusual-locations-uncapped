@@ -1,0 +1,58 @@
+ICON 717 1037 73 64
+PANEL 791 620 400 511
+TEXT dy_title 791 621 400 46 Red Crown Encampment 0
+TEXT dy_secondary_title 791 659 400 32 The Red Crown 0
+TEXT description_window 791 691 400 95 A pair of antlers hangs over the gate. Every morning the sentries swear it was smaller the night before. 0
+FX effects_list 791 786 404 318
+FX building_info_garrison_effects 787 1047 350 57
+FX effect_icon 797 1047 24 24
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+building_information 791 620 400 511
+ building_info_holder 791 620 400 511
+  building_information_holder 791 620 400 511
+   smoke_holder 791 620 400 221
+    panel_smoke_t 797 625 390 216
+   dy_title 791 621 400 46 Red Crown Encampment
+    hbar 801 653 380 14
+   dy_secondary_title 791 659 400 32 The Red Crown
+   description_window 791 691 400 95 A pair of antlers hangs over the gate. Every morning the sentries swear it was smaller the night before.
+   effects_list 791 786 404 318
+    building_info_generic_entry0 791 786 400 53 [[col:green]][[col:green]]Ambush success +10% for all armies in this province, including enemies[[/col]][[/col]]
+    building_info_generic_entry1 791 839 400 53 [[col:red]]This location will be extremely costly to remove[[/col]]
+    building_info_generic_entry2 791 892 400 53 [[col:green]][[col:green]]Stealth +1 for all armies in this province, including enemies[[/col]][[/col]]
+    building_info_generic_entry3 791 945 400 53 [[col:green]][[col:yellow]]2% chance each turn of an uprising. A dilemma lets you decide how to respond.[[/col]][[/col]]
+    building_info_generic_entry4 791 998 400 53 [[col:green]][[col:yellow]]End a turn here with a Hero outside an army to investigate. A dilemma follows next turn.[[/col]][[/col]]
+    building_info_garrison_effects 787 1047 350 57
+     title_parent 787 1047 388 24
+      tx_enables 825 1047 350 24 Provides garrison:
+      effect_icon 797 1047 24 24
+     entry_parent 787 1071 350 33
+      unit_1 787 1071 360 40
+       unit_name 839 1071 308 33 Ungor Herd
+       unit_cat_frame 811 1075 26 26
+        unit_category_icon 813 1077 22 22
+       garrison_size 797 1078 20 20 2
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 945 1120 91 3
+      in_progress_comp 945 1120 91 3
+ROW dy_title Red Crown Encampment
+ROW unit_name Ungor Herd
+ROW garrison_size 2
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+UNITS wh_main_emp_cha_wizard_fire_0,wh_dlc03_bst_inf_ungor_herd_1,wh_dlc03_bst_inf_ungor_herd_1,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire crown crown nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 580x624+832+718

@@ -1,0 +1,1589 @@
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 2 wh3_main_combi_region_altdorf 64428 trial
+served 560
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 518 646
+SITE workshop workshop 0 nil
+SITE pit pit 2 nil
+SITE pilgrims chapel 0 nil
+SITE range waaagh 0 nil
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 819 1055
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 325 87 184 hover
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+uncapped_recruitment_reserve 519 512 36 36 active
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 325 87 184 hover
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+ok
+HOVER 30,34,39,67,30,14,28,-,-,-,-,-,- 8 510
+ok
+INFO off
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 325 87 184 hover
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+ok
+HOVER 35,34,39,67,30,14,28,-,-,-,-,-,- 8 510
+ok
+INFO 913 69 430 124 A Greenskin Fightin’ Pit Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 2/3
+ok
+CLEARED pit true
+CLEARED workshop true
+CLEARED waaagh true
+CLEARED chapel true
+SITE wh3_main_combi_region_altdorf pit pit 0
+PHASE pit pit wh3_main_combi_region_altdorf
+SITE wh3_main_combi_region_grunburg ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_grunburg
+SITE wh3_main_combi_region_eilhart anvil anvil 0
+PHASE anvil smiths wh3_main_combi_region_eilhart
+SITE wh3_main_combi_region_ubersreik dragon dragon 0
+PHASE dragon keep wh3_main_combi_region_ubersreik
+SITE ribs bones 0 nil
+SITE pit pit 0 nil
+SITE dragon keep 0 nil
+SITE anvil smiths 0 nil
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 325 87 184 active
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 hover
+ok
+HOVER 35,34,39,67,30,14,28,-,-,-,-,-,- 8 510
+ok
+INFO 1493 221 430 254 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24 / A Greenskin Fightin’ Pit / Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 0/3
+ok
+wh_main_emp_inf_greatswords_recruitable 829 325 87 184 active
+wh_main_emp_inf_greatswords_recruitable 829 606 87 184 active
+ok
+HOVER 100,34,37,82,28,18,35,-,-,-,-,-,- 8 510
+ok
+INFO 1493 221 430 254 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24 / A Greenskin Fightin’ Pit / Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 0/3
+ok
+wh_main_emp_inf_spearmen_1_recruitable 1072 325 87 184 active
+wh_main_emp_inf_spearmen_1_recruitable 1072 606 87 184 active
+ok
+HOVER 35,21,49,67,30,4,25,-,-,-,-,-,- 8 510
+ok
+INFO 1493 221 430 254 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24 / A Greenskin Fightin’ Pit / Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 0/3
+ok
+wh_main_emp_inf_spearmen_0_recruitable 1153 325 87 184 active
+wh_main_emp_inf_spearmen_0_recruitable 1153 606 87 184 active
+ok
+HOVER 35,21,41,67,30,4,25,-,-,-,-,-,- 8 510
+ok
+INFO 1493 221 430 254 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24 / A Greenskin Fightin’ Pit / Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 0/3
+ok
+wh2_dlc13_emp_inf_huntsmen_0_recruitable 1234 325 87 184 active
+wh2_dlc13_emp_inf_huntsmen_0_recruitable 1234 606 87 184 active
+ok
+HOVER 30,17,23,62,36,4,24,18.939393997192,22,160,-,-,- 8 510
+ok
+INFO 1493 221 430 180 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24
+ok
+wh_main_emp_inf_crossbowmen_recruitable 1315 325 87 184 active
+wh_main_emp_inf_crossbowmen_recruitable 1315 606 87 184 active
+ok
+HOVER 25,15,23,57,33,4,24,19.230770111084,22,160,-,-,- 8 510
+ok
+INFO 1493 221 430 180 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24
+ok
+wh2_dlc13_emp_inf_archers_0_recruitable 1396 325 87 184 active
+wh2_dlc13_emp_inf_archers_0_recruitable 1396 606 87 184 active
+ok
+HOVER 25,15,23,57,33,4,24,19.791667938232,20,130,-,-,- 8 510
+ok
+INFO 1493 221 430 180 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24
+ok
+wh_main_emp_inf_halberdiers_recruitable 910 325 87 184 active
+wh_main_emp_inf_halberdiers_recruitable 910 606 87 184 active
+ok
+HOVER 35,28,49,77,30,8,28,-,-,-,-,-,- 8 510
+ok
+INFO 1493 221 430 254 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24 / A Greenskin Fightin’ Pit / Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 0/3
+ok
+wh_main_emp_inf_greatswords_recruitable 829 325 87 184 active
+wh_main_emp_inf_greatswords_recruitable 829 606 87 184 active
+ok
+HOVER 95,34,37,82,28,18,35,-,-,-,-,-,- 8 510
+ok
+INFO off
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 325 87 184 active
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+ok
+HOVER 35,34,39,67,30,14,28,-,-,-,-,-,- 8 510
+ok
+INFO 1493 221 430 254 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24 / A Greenskin Fightin’ Pit / Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 0/3
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 325 87 184 active
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 hover
+CLICK swordsmen_recruitable$ 2 wh_main_emp_inf_swordsmen_recruitable hover 991 606
+ok
+QUEUE 2 1 0 64015
+QueuedLandUnit 0 1532 914 60 130 queued
+INFO off
+CLICK queuedlandunit 1 QueuedLandUnit 0 queued 1532 914
+ok
+QUEUE 2 0 0 64428
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 325 87 184 active
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+ok
+HOVER 35,34,39,67,30,14,28,-,-,-,-,-,- 8 510
+ok
+INFO 1493 221 430 254 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24 / A Greenskin Fightin’ Pit / Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 0/3
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 325 87 184 active
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 hover
+CLICK swordsmen_recruitable$ 2 wh_main_emp_inf_swordsmen_recruitable hover 991 606
+ok
+QUEUE 2 1 0 64053
+QueuedLandUnit 0 1532 914 60 130 queued
+INFO off
+CLICK queuedlandunit 1 QueuedLandUnit 0 queued 1532 914
+ok
+QUEUE 2 0 0 64428
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 819 1055
+CLEARED pit true
+CLEARED bones true
+CLEARED smiths true
+CLEARED keep true
+SITE wh3_main_combi_region_altdorf pit pit 0
+PHASE pit pit wh3_main_combi_region_altdorf
+SITE wh3_main_combi_region_grunburg workshop workshop 0
+PHASE workshop workshop wh3_main_combi_region_grunburg
+SITE wh3_main_combi_region_eilhart range range 0
+PHASE range waaagh wh3_main_combi_region_eilhart
+SITE wh3_main_combi_region_ubersreik pilgrims pilgrims 0
+PHASE pilgrims chapel wh3_main_combi_region_ubersreik
+SITE workshop workshop 0 nil
+SITE pit pit 2 nil
+SITE pilgrims chapel 0 nil
+SITE range waaagh 0 nil
+TEST-REGION ulu_kit wh_main_effect_force_army_campaign_recruitment_points 14 true
+ok
+ok
+CLICK ^button_create_army$ 1 button_create_army active 1023 1055
+ok
+button_create_army 1023 1055 55 55 selected
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1062 16864 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1329 16988 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1330 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_dwarfen_tuition/ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+CITY 527 648 352.05358886719 500.23892211914
+C 122 518 646 346.0412902832 498.31048583984 false
+C 541 487 603 325.33224487305 465.52688598633 true
+C 1062 548 623 366.08227539063 480.56878662109 true
+C 1063 505 614 337.35684204102 474.01205444336 true
+C 1064 482 639 321.99206542969 492.91082763672 true
+C 1327 524 648 350.04946899414 499.8532409668 false
+C 1329 527 648 352.05358886719 500.23892211914 true
+C 1330 524 650 350.04946899414 501.39599609375 false
+ok
+ACCEPT
+ok
+ACCEPT
+ok
+ACCEPT
+ok
+ACCEPT
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1062 16864 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1329 16988 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1330 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_dwarfen_tuition/ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+CITY 527 648 352.05358886719 500.23892211914
+C 122 518 646 346.0412902832 498.31048583984 false
+C 541 487 603 325.33224487305 465.52688598633 true
+C 1062 548 623 366.08227539063 480.56878662109 true
+C 1063 505 614 337.35684204102 474.01205444336 true
+C 1064 482 639 321.99206542969 492.91082763672 true
+C 1327 524 648 350.04946899414 499.8532409668 false
+C 1329 527 648 352.05358886719 500.23892211914 true
+C 1330 524 650 350.04946899414 501.39599609375 false
+ok
+ok
+LEARN 1330 3527 dwarfen_tuition true 1
+CLICK ^button_recruitment$ 1 button_recruitment active 819 1055
+ok
+uncapped_recruitment_reserve 519 506 36 36 active
+wh_main_emp_art_mortar_recruitable 2368 606 87 184 active
+wh_main_emp_cav_empire_knights_recruitable 1639 606 87 184 active
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+ok
+CLICK ^uncapped_recruitment_reserve$ 1 uncapped_recruitment_reserve active 519 506
+ok
+CLICK ^uncapped_recruitment_reserve$ 1 uncapped_recruitment_reserve active 519 506
+ok
+uncapped_recruitment_stat_cost_value 515 567 69 23 active [[col:red]]+8%[[/col]]
+uncapped_recruitment_stat_melee_value 584 567 63 23 active [[col:green]]+2%[[/col]]
+uncapped_recruitment_stat_defence_value 647 567 63 23 active [[col:green]]+2%[[/col]]
+uncapped_recruitment_stat_leadership_value 710 567 63 23 inactive —
+uncapped_recruitment_stat_damage_value 515 594 69 23 active [[col:green]]+2%[[/col]]
+uncapped_recruitment_stat_missile_value 584 594 63 23 active [[col:green]]+2%[[/col]]
+uncapped_recruitment_stat_reload_value 647 594 63 23 active [[col:green]]−1%[[/col]]
+uncapped_recruitment_stat_charge_value 710 594 63 23 inactive —
+uncapped_recruitment_reset_caption 558 506 170 36 Label [[img:ui/skins/default/uncapped_recruitment_open.png]][[/img]] 26   [[img:ui/skins/default/uncapped_
+uncapped_recruitment_slot_1 908 581 17 17 Band
+uncapped_recruitment_slot_2 925 581 17 17 Band
+uncapped_recruitment_slot_3 942 581 17 17 Band
+uncapped_recruitment_slot_4 959 581 17 17 Band
+uncapped_recruitment_slot_5 976 581 17 17 Band
+uncapped_recruitment_slot_6 993 581 17 17 Band
+uncapped_recruitment_slot_7 1010 581 17 17 Band
+uncapped_recruitment_slot_8 1027 581 17 17 Band
+uncapped_recruitment_slot_9 1044 581 17 17 Band
+uncapped_recruitment_slot_10 1061 581 17 17 Band
+uncapped_recruitment_slot_11 1078 581 17 17 Band
+uncapped_recruitment_slot_12 1095 581 17 17 Band
+uncapped_recruitment_slot_13 1112 581 17 17 Band
+uncapped_recruitment_slot_14 1129 581 17 17 Band
+uncapped_recruitment_slot_15 1146 581 17 17 Band
+uncapped_recruitment_slot_16 1163 581 17 17 Band
+uncapped_recruitment_slot_17 1180 581 17 17 Band
+uncapped_recruitment_slot_18 1197 581 17 17 Band
+uncapped_recruitment_slot_19 1214 581 17 17 Band
+uncapped_recruitment_slot_20 1231 581 17 17 Band
+uncapped_recruitment_slot_21 1248 581 17 17 Band
+uncapped_recruitment_slot_22 1265 581 17 17 Band
+uncapped_recruitment_slot_23 1282 581 17 17 Band
+uncapped_recruitment_slot_24 1299 581 17 17 Band
+uncapped_recruitment_slot_25 1316 581 17 17 Band
+uncapped_recruitment_slot_26 1333 581 17 17 Band
+uncapped_recruitment_slot_27 1373 581 17 17 Band
+uncapped_recruitment_slot_28 1390 581 17 17 Band
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+ok
+HOVER 30,32,32,60,30,14,28,-,-,-,-,-,- 8 510
+ok
+INFO 913 265 430 124 A Greenskin Fightin’ Pit Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 2/3
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 991 606
+ok
+QUEUE 2 1 0 63423
+ok
+wh_main_emp_art_mortar_recruitable 2368 606 87 184 active
+CLICK mortar_recruitable$ 1 wh_main_emp_art_mortar_recruitable active 2368 606
+ok
+QUEUE 2 2 0 62721
+ok
+wh_main_emp_cav_empire_knights_recruitable 1639 606 87 184 active
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable active 1639 606
+ok
+QUEUE 2 3 0 61803
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 991 606
+ok
+QUEUE 2 4 0 61398
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 991 606
+ok
+QUEUE 2 5 0 60993
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 991 606
+ok
+QUEUE 2 6 0 60588
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 991 606
+ok
+QUEUE 2 7 0 60183
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 991 606
+ok
+QUEUE 2 8 0 59778
+ok
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_altdorf
+pit started 2
+pit phase pit
+pit kind pit
+pit count 2
+pit owner wh_main_emp_empire
+QUEUE 2 8 0 59778
+QueuedLandUnit 0 732 914 60 130 queued
+QueuedLandUnit 1 792 914 60 130 queued
+QueuedLandUnit 2 852 914 60 130 queued
+QueuedLandUnit 3 912 914 60 130 queued
+QueuedLandUnit 4 972 914 60 130 queued
+QueuedLandUnit 5 1032 914 60 130 queued
+QueuedLandUnit 6 1092 914 60 130 queued
+QueuedLandUnit 7 1152 914 60 130 queued
+ok
+wh_main_emp_art_mortar_recruitable 2368 606 87 184 active
+wh_main_emp_cav_empire_knights_recruitable 1639 606 87 184 active
+QUEUE 2 8 0 59778
+ok
+wh_main_emp_cav_empire_knights_recruitable 1307 606 87 184 active
+wh_main_emp_art_mortar_recruitable 2036 606 87 184 active
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_altdorf
+pit started 2
+pit phase pit
+pit kind pit
+pit count 2
+pit owner wh_main_emp_empire
+ok
+wh_main_emp_cav_empire_knights_recruitable 1307 606 87 184 active
+ok
+HOVER 110,26,30,70,78,62,30,-,-,-,-,-,- 8 510
+ok
+INFO 913 302 430 87 Grail Chapel Charge bonus: +30%
+ok
+wh_main_emp_art_mortar_recruitable 1348 606 87 184 active
+ok
+HOVER 20,12,7,54,20,5,24,155.19897460938,26,418,-,-,- 8 510
+ok
+INFO 913 246 430 143 Local training Long Range Waaagh! / Ammunition: +20% / A Dwarfen Engineers’ Workshop / Recruit rank: +4
+ok
+PRIZE pit wh_dlc06_grn_inf_krimson_killerz_0 nil nil nil
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_altdorf
+pit started 2
+pit phase pit
+pit kind pit
+pit count 2
+pit owner wh_main_emp_empire
+ok
+CLEARED workshop true
+CLEARED waaagh true
+CLEARED chapel true
+SITE pit pit 2 nil
+ok
+INFO off
+uncapped_recruitment_stat_cost_value 515 567 69 23 active [[col:red]]+8%[[/col]]
+ok
+wh_main_emp_art_mortar_recruitable 1348 606 87 184 active
+CLICK mortar_recruitable$ 1 wh_main_emp_art_mortar_recruitable active 1348 606
+ok
+QUEUE 2 9 0 59076
+ok
+wh_main_emp_cav_empire_knights_recruitable 619 606 87 184 active
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable active 619 606
+ok
+QUEUE 2 10 0 58158
+ok
+wh2_dlc13_emp_inf_archers_0_recruitable 376 606 87 184 active
+CLICK archers_0_recruitable$ 1 wh2_dlc13_emp_inf_archers_0_recruitable active 376 606
+ok
+QUEUE 2 11 0 57780
+ok
+SITE wh3_main_combi_region_grunburg refugees refugees 0
+PHASE refugees charter_wef wh3_main_combi_region_grunburg
+SITE wh3_main_combi_region_ubersreik ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_ubersreik
+SITE refugees charter_wef 0 nil
+SITE pit pit 2 nil
+SITE ribs bones 0 nil
+ok
+wh2_dlc13_emp_inf_archers_0_recruitable 1123 606 87 184 active
+uncapped_recruitment_stat_cost_value 515 567 69 23 active [[col:red]]+8%[[/col]]
+ok
+wh2_dlc13_emp_inf_archers_0_recruitable 1123 606 87 184 active
+ok
+HOVER 20,14,17,50,33,4,24,19,20,130,-,-,- 8 510
+ok
+INFO 913 246 430 143 Local training The Bones of the Storm / Armour: +24 / Wood Elf Quarter / Ammunition: +20%
+ok
+wh2_dlc13_emp_inf_archers_0_recruitable 1123 606 87 184 hover
+CLICK archers_0_recruitable$ 1 wh2_dlc13_emp_inf_archers_0_recruitable hover 1123 606
+ok
+QUEUE 2 12 0 57402
+ok
+SWAP charter_def wh3_main_combi_region_grunburg
+ok
+wh2_dlc13_emp_inf_archers_0_recruitable 1123 606 87 184 hover
+ok
+HOVER 20,14,17,50,33,4,24,19,20,130,-,-,- 8 510
+ok
+INFO 913 246 430 143 Local training The Bones of the Storm / Armour: +24 / Dark Elf Quarter / Base missile damage: +20%
+ok
+wh2_dlc13_emp_inf_archers_0_recruitable 1123 606 87 184 hover
+CLICK archers_0_recruitable$ 1 wh2_dlc13_emp_inf_archers_0_recruitable hover 1123 606
+ok
+QUEUE 2 13 0 57024
+ok
+CLEARED charter_def true
+CLEARED bones true
+SITE wh3_main_combi_region_grunburg dragon dragon 0
+PHASE dragon keep wh3_main_combi_region_grunburg
+SITE wh3_main_combi_region_ubersreik anvil anvil 0
+PHASE anvil smiths wh3_main_combi_region_ubersreik
+SITE wh3_main_combi_region_eilhart derby derby 0
+PHASE derby racing wh3_main_combi_region_eilhart
+SITE pit pit 2 nil
+SITE derby racing 0 nil
+SITE anvil smiths 0 nil
+SITE dragon keep 0 nil
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_altdorf
+pit started 2
+pit phase pit
+pit kind pit
+pit count 2
+pit owner wh_main_emp_empire
+ok
+wh_main_emp_cav_empire_knights_recruitable 1366 606 87 184 active
+ok
+HOVER 110,26,30,70,78,62,30,-,-,-,-,-,- 8 510
+ok
+INFO 913 209 430 180 Local training Da Never-Endin’ Derby / Charge bonus: +25% / The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10%
+ok
+wh_main_emp_cav_empire_knights_recruitable 1366 606 87 184 hover
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable hover 1366 606
+ok
+QUEUE 2 14 0 56106
+ok
+wh_main_emp_inf_swordsmen_recruitable 718 606 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 718 606
+ok
+QUEUE 2 15 0 55701
+ok
+QUEUE 2 15 0 55701
+uncapped_recruitment_stat_cost_value 515 567 69 23 active [[col:red]]+8%[[/col]]
+wh_main_emp_inf_swordsmen_recruitable 718 606 87 184 active
+ok
+QueuedLandUnit 0 572 914 60 130 queued
+QueuedLandUnit 1 632 914 60 130 queued
+QueuedLandUnit 2 692 914 60 130 queued
+QueuedLandUnit 3 752 914 60 130 queued
+QueuedLandUnit 4 812 914 60 130 queued
+QueuedLandUnit 5 872 914 60 130 queued
+QueuedLandUnit 6 932 914 60 130 queued
+QueuedLandUnit 7 992 914 60 130 queued
+QueuedLandUnit 8 1052 914 60 130 queued
+QueuedLandUnit 9 1112 914 60 130 queued
+QueuedLandUnit 10 1172 914 60 130 queued
+QueuedLandUnit 11 1232 914 60 130 queued
+QueuedLandUnit 12 1292 914 60 130 queued
+QueuedLandUnit 13 1352 914 60 130 queued
+QueuedLandUnit 14 1412 914 60 130 queued
+INFO off
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_altdorf
+pit started 2
+pit phase pit
+pit kind pit
+pit count 2
+pit owner wh_main_emp_empire
+ok
+CLEARED keep true
+CLEARED smiths true
+SWAP circuit wh3_main_combi_region_eilhart
+SITE wh3_main_combi_region_grunburg ice ice 0
+PHASE ice thaw wh3_main_combi_region_grunburg
+SITE wh3_main_combi_region_ubersreik nest nest 0
+PHASE nest eyrie wh3_main_combi_region_ubersreik
+SITE pit pit 2 nil
+SITE derby circuit 0 nil
+SITE nest eyrie 0 nil
+SITE ice thaw 0 nil
+ok
+wh_main_emp_cav_empire_knights_recruitable 1366 606 87 184 active
+ok
+HOVER 110,26,30,70,78,62,30,-,-,-,-,-,- 8 510
+ok
+INFO 913 246 430 143 Local training A Proper Circuit / Charge bonus: +50% / Mammoth Graveyard / Leadership: +10
+ok
+wh_main_emp_cav_empire_knights_recruitable 1366 606 87 184 hover
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable hover 1366 606
+ok
+QUEUE 2 16 0 54783
+ok
+wh_main_emp_inf_swordsmen_recruitable 718 606 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 718 606
+ok
+QUEUE 2 17 0 54378
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 819 1055
+QUEUE 2 17 0 54378
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_altdorf
+pit started 2
+pit phase pit
+pit kind pit
+pit count 2
+pit owner wh_main_emp_empire
+PRIZE pit wh_dlc06_grn_inf_krimson_killerz_0 nil nil nil
+ok
+ok
+SAVED ru-reik-orders
+player wh_main_emp_empire 2
+ok
+button_end_turn 1825 942 95 95 active
+ok
+ENDTURN 2 wh_main_emp_empire
+COMPLETED 3 wh_main_emp_inf_swordsmen 10247 province_recruitment 5
+COMPLETED 3 wh_main_emp_art_mortar 10248 province_recruitment 4
+COMPLETED 3 wh_main_emp_cav_empire_knights 10249 province_recruitment 0
+COMPLETED 3 wh_main_emp_inf_swordsmen 10250 province_recruitment 2
+COMPLETED 3 wh_main_emp_inf_swordsmen 10251 province_recruitment 2
+COMPLETED 3 wh_main_emp_inf_swordsmen 10252 province_recruitment 5
+COMPLETED 3 wh_main_emp_inf_swordsmen 10253 province_recruitment 2
+COMPLETED 3 wh_main_emp_inf_swordsmen 10254 province_recruitment 2
+COMPLETED 3 wh_main_emp_art_mortar 10255 province_recruitment 0
+COMPLETED 3 wh_main_emp_cav_empire_knights 10256 province_recruitment 0
+COMPLETED 3 wh2_dlc13_emp_inf_archers_0 10257 province_recruitment 0
+COMPLETED 3 wh2_dlc13_emp_inf_archers_0 10258 province_recruitment 0
+COMPLETED 3 wh2_dlc13_emp_inf_archers_0 10259 province_recruitment 0
+COMPLETED 3 wh_main_emp_cav_empire_knights 10260 province_recruitment 0
+COMPLETED 3 wh_main_emp_inf_swordsmen 10261 province_recruitment 5
+COMPLETED 3 wh_main_emp_cav_empire_knights 10262 province_recruitment 0
+COMPLETED 3 wh_main_emp_inf_swordsmen 10263 province_recruitment 2
+LOCALTURN 3 wh_main_emp_empire
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire pit pit nil nil 1 nil 54299
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+TROOPS 1330 3 false
+ROW 1 9274 wh_main_emp_cha_general_0 0 85,55,45,70,34,40,430,-,-,-,-,-,- resistance_missile=+15%,encourages=yes,wh3_main_unit_passive_single_entity=yes,wh3_main_lord_passive_strategist=yes 290 140 - - - - -
+ROW 2 10247 wh_main_emp_inf_swordsmen 5 30,39,39,65,30,14,28,-,-,-,-,-,- wh_main_unit_passive_frenzy=yes 21 7 - - - - -
+ROW 3 10250 wh_main_emp_inf_swordsmen 2 30,36,36,62,30,14,28,-,-,-,-,-,- wh_main_unit_passive_frenzy=yes 21 7 - - - - -
+ROW 4 10251 wh_main_emp_inf_swordsmen 2 30,36,36,62,30,14,28,-,-,-,-,-,- wh_main_unit_passive_frenzy=yes 21 7 - - - - -
+ROW 5 10252 wh_main_emp_inf_swordsmen 5 30,39,39,65,30,14,28,-,-,-,-,-,- wh_main_unit_passive_frenzy=yes 21 7 - - - - -
+ROW 6 10253 wh_main_emp_inf_swordsmen 2 30,36,36,62,30,14,28,-,-,-,-,-,- wh_main_unit_passive_frenzy=yes 21 7 - - - - -
+ROW 7 10254 wh_main_emp_inf_swordsmen 2 30,36,36,62,30,14,28,-,-,-,-,-,- wh_main_unit_passive_frenzy=yes 21 7 - - - - -
+ROW 8 10261 wh_main_emp_inf_swordsmen 5 40,43,43,65,30,14,31,-,-,-,-,-,- wh_main_unit_passive_frenzy=yes 24 7 - - - - -
+ROW 9 10263 wh_main_emp_inf_swordsmen 2 30,36,36,72,30,14,28,-,-,-,-,-,- wh_main_unit_passive_frenzy=yes 21 7 - - - - -
+ROW 10 10257 wh2_dlc13_emp_inf_archers_0 0 20,15,18,50,33,4,24,19.575759887695,20,130,-,-,- - 21 3 17 2 - - 9.9
+ROW 11 10258 wh2_dlc13_emp_inf_archers_0 0 44,15,18,50,33,4,24,19.575759887695,24,130,-,-,- - 21 3 17 2 - - 9.9
+ROW 12 10259 wh2_dlc13_emp_inf_archers_0 0 44,15,18,50,33,4,24,23.010101318359,20,130,-,-,- - 21 3 21 2 - - 9.9
+ROW 13 10249 wh_main_emp_cav_empire_knights 0 110,28,32,70,78,62,30,-,-,-,-,-,- - 21 9 - - - - -
+ROW 14 10256 wh_main_emp_cav_empire_knights 0 110,28,32,70,78,48,30,-,-,-,-,-,- - 21 9 - - - - -
+ROW 15 10260 wh_main_emp_cav_empire_knights 0 120,31,35,70,78,60,33,-,-,-,-,-,- - 24 9 - - - - -
+ROW 16 10262 wh_main_emp_cav_empire_knights 0 110,28,32,80,78,72,30,-,-,-,-,-,- - 21 9 - - - - -
+ROW 17 10248 wh_main_emp_art_mortar 4 20,13,8,54,20,5,24,159.79206848145,26,418,-,-,- can_siege=yes,cant_run=yes 21 3 112 34 79 21 15.4
+ROW 18 10255 wh_main_emp_art_mortar 0 20,11,6,50,20,5,24,145.42874145508,22,418,-,-,- can_siege=yes,cant_run=yes 21 3 112 34 79 21 16.9
+pit last 3
+pit started 2
+pit phase pit
+pit owner wh_main_emp_empire
+pit winner true
+pit count 1
+pit recruit_turn 3
+pit kind pit
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_altdorf
+PRIZE pit wh_dlc06_grn_inf_krimson_killerz_0 true false 0
+POOL ENTRY pit wh_dlc06_grn_inf_krimson_killerz_0
+SITE pit pit 1 nil
+SITE derby circuit 0 nil
+SITE nest eyrie 0 nil
+SITE ice thaw 0 nil
+ok
+PRIZE pit wh_dlc06_grn_inf_krimson_killerz_0 true false 0
+POOL ENTRY pit wh_dlc06_grn_inf_krimson_killerz_0
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1329 16988 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1330 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_dwarfen_tuition/ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1332 16990 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+ok
+ok
+SAVED ru-reik-arrival
+ok
+LandUnit 0 452 914 wh_main_emp_cha_general_0 nil
+LandUnit 1 512 914 wh_main_emp_inf_swordsmen nil
+LandUnit 2 572 914 wh_main_emp_inf_swordsmen nil
+LandUnit 3 632 914 wh_main_emp_inf_swordsmen nil
+LandUnit 4 692 914 wh_main_emp_inf_swordsmen nil
+LandUnit 5 752 914 wh_main_emp_inf_swordsmen nil
+LandUnit 6 812 914 wh_main_emp_inf_swordsmen nil
+LandUnit 7 872 914 wh_main_emp_inf_swordsmen nil
+LandUnit 8 932 914 wh_main_emp_inf_swordsmen nil
+LandUnit 9 992 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 10 1052 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 11 1112 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 12 1172 914 wh_main_emp_cav_empire_knights nil
+LandUnit 13 1232 914 wh_main_emp_cav_empire_knights nil
+LandUnit 14 1292 914 wh_main_emp_cav_empire_knights nil
+LandUnit 15 1352 914 wh_main_emp_cav_empire_knights nil
+LandUnit 16 1412 914 wh_main_emp_art_mortar nil
+LandUnit 17 1472 914 wh_main_emp_art_mortar nil
+CLICK button_mercenary_recruit_renown 1 button_mercenary_recruit_renown active 933 1055
+ok
+wh_dlc06_grn_inf_krimson_killerz_0_mercenary 666 449 87 184 active
+PRIZE pit wh_dlc06_grn_inf_krimson_killerz_0 true false 0
+POOL ENTRY pit wh_dlc06_grn_inf_krimson_killerz_0
+ok
+HOVER 110,43,46,82,29,42,72,-,-,-,-,-,- 8 510
+ok
+CLICK krimson_killerz_0_mercenary 1 wh_dlc06_grn_inf_krimson_killerz_0_mercenary hover 666 449
+ok
+COMPLETED 3 wh_dlc06_grn_inf_krimson_killerz_0 10264  0
+UNIT 1330 10264 wh_dlc06_grn_inf_krimson_killerz_0  0 110,43,46,82,29,42,72,-,-,-,-,-,- 0
+LandUnit 0 422 914 wh_main_emp_cha_general_0 nil
+LandUnit 1 482 914 wh_dlc06_grn_inf_krimson_killerz_0 nil
+LandUnit 2 542 914 wh_main_emp_inf_swordsmen nil
+LandUnit 3 602 914 wh_main_emp_inf_swordsmen nil
+LandUnit 4 662 914 wh_main_emp_inf_swordsmen nil
+LandUnit 5 722 914 wh_main_emp_inf_swordsmen nil
+LandUnit 6 782 914 wh_main_emp_inf_swordsmen nil
+LandUnit 7 842 914 wh_main_emp_inf_swordsmen nil
+LandUnit 8 902 914 wh_main_emp_inf_swordsmen nil
+LandUnit 9 962 914 wh_main_emp_inf_swordsmen nil
+LandUnit 10 1022 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 11 1082 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 12 1142 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 13 1202 914 wh_main_emp_cav_empire_knights nil
+LandUnit 14 1262 914 wh_main_emp_cav_empire_knights nil
+LandUnit 15 1322 914 wh_main_emp_cav_empire_knights nil
+LandUnit 16 1382 914 wh_main_emp_cav_empire_knights nil
+LandUnit 17 1442 914 wh_main_emp_art_mortar nil
+LandUnit 18 1502 914 wh_main_emp_art_mortar nil
+PRIZE pit wh_dlc06_grn_inf_krimson_killerz_0 true false 0
+POOL ENTRY pit wh_dlc06_grn_inf_krimson_killerz_0
+QUEUE 3 0 0 52949
+CLICK button_mercenary_recruit_renown 1 button_mercenary_recruit_renown active 933 1055
+ok
+wh_dlc06_grn_inf_krimson_killerz_0_mercenary 666 449 87 184 inactive
+CLICK ^button_mercenary_recruit_renown$ 1 button_mercenary_recruit_renown selected 933 1055
+ok
+HOVER 40,43,43,65,30,14,31,-,-,-,-,-,- 8 510
+ok
+HOVER 44,15,18,50,33,4,24,23.010101318359,20,130,-,-,- 8 510
+ok
+HOVER 44,15,18,50,33,4,24,19.575759887695,24,130,-,-,- 8 510
+ok
+HOVER 20,15,18,50,33,4,24,19.575759887695,20,130,-,-,- 8 510
+ok
+HOVER 120,31,35,70,78,60,33,-,-,-,-,-,- 8 510
+ok
+HOVER 110,28,32,80,78,72,30,-,-,-,-,-,- 8 510
+ok
+HOVER 110,28,32,70,78,62,30,-,-,-,-,-,- 8 510
+ok
+HOVER 110,28,32,70,78,48,30,-,-,-,-,-,- 8 510
+ok
+HOVER 20,13,8,54,20,5,24,159.79206848145,26,418,-,-,- 8 510
+ok
+HOVER 20,11,6,50,20,5,24,145.42874145508,22,418,-,-,- 8 510
+ok
+CLEARED pit true
+SITE wh3_main_combi_region_altdorf coach coach 0
+PHASE coach remains wh3_main_combi_region_altdorf
+SITE coach remains 0 nil
+SITE derby circuit 0 nil
+SITE nest eyrie 0 nil
+SITE ice thaw 0 nil
+TROOPS 1330 3 false
+ROW 18 10248 wh_main_emp_art_mortar 4 20,13,8,54,20,5,24,159.79206848145,26,418,-,-,- can_siege=yes,cant_run=yes 21 3 112 34 79 21 15.4
+ROW 19 10255 wh_main_emp_art_mortar 0 20,11,6,50,20,5,24,145.42874145508,22,418,-,-,- can_siege=yes,cant_run=yes 21 3 112 34 79 21 16.9
+ok
+ok
+CLICK ^button_create_army$ 1 button_create_army active 1023 1055
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1330 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_dwarfen_tuition/ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1332 16990 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1413 17105 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1414 3528 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil/ulu_raised_amongst_wyverns/ulu_seen_bigger/ulu_circuit_master
+CITY 527 648 352.05358886719 500.23892211914
+C 122 518 646 346.0412902832 498.31048583984 false
+C 541 487 603 325.33224487305 465.52688598633 true
+C 1063 505 614 337.35684204102 474.01205444336 true
+C 1064 482 639 321.99206542969 492.91082763672 true
+C 1327 524 648 350.04946899414 499.8532409668 false
+C 1330 524 650 350.04946899414 501.39599609375 false
+C 1332 548 623 366.08227539063 480.56878662109 true
+C 1413 527 648 352.05358886719 500.23892211914 true
+C 1414 526 646 351.38555908203 498.31048583984 false
+ok
+ACCEPT
+ok
+ACCEPT
+ok
+ACCEPT
+ok
+ACCEPT
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1330 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_dwarfen_tuition/ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1332 16990 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1413 17105 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1414 3528 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil/ulu_raised_amongst_wyverns/ulu_seen_bigger/ulu_circuit_master
+CITY 527 648 352.05358886719 500.23892211914
+C 122 518 646 346.0412902832 498.31048583984 false
+C 541 487 603 325.33224487305 465.52688598633 true
+C 1063 505 614 337.35684204102 474.01205444336 true
+C 1064 482 639 321.99206542969 492.91082763672 true
+C 1327 524 648 350.04946899414 499.8532409668 false
+C 1330 524 650 350.04946899414 501.39599609375 false
+C 1332 548 623 366.08227539063 480.56878662109 true
+C 1413 527 648 352.05358886719 500.23892211914 true
+C 1414 526 646 351.38555908203 498.31048583984 false
+ok
+LEARN 1414 3528 vigil true 1
+LEARN 1414 3528 raised_amongst_wyverns true 1
+LEARN 1414 3528 seen_bigger true 1
+LEARN 1414 3528 circuit_master true 1
+LEARN 1414 3528 race_steward false 0
+ok
+TROOPS 1414 3 false
+ROW 1 10269 wh_main_emp_cha_general_0 0 85,55,55,70,34,40,430,-,-,-,-,-,- resistance_missile=+15%,resistance_magic=+15%,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes 290 140 - - - - -
+ROW 2 10272 wh_main_emp_inf_swordsmen 0 30,32,32,60,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+ROW 3 10273 wh2_dlc13_emp_inf_archers_0 0 20,14,17,50,33,4,24,19,20,130,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 3 17 2 - - 10.0
+ROW 4 10271 wh_main_emp_cav_empire_knights 0 110,26,30,70,109.19999694824,48,30,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 9 - - - - -
+ROW 5 10270 wh_main_brt_cav_pegasus_knights 0 80,36,32,75,168,75,56,-,-,-,-,-,- resistance_magic=+15%,guerrilla_deploy=yes,immune_to_psychology=yes,flying=yes,knight=yes 42 14 - - - - -
+ROW 6 10274 wh_main_emp_art_mortar 0 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,- resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+CITY 527 648 352.05358886719 500.23892211914
+C 122 518 646 346.0412902832 498.31048583984 false
+C 541 487 603 325.33224487305 465.52688598633 true
+C 1063 505 614 337.35684204102 474.01205444336 true
+C 1064 482 639 321.99206542969 492.91082763672 true
+C 1327 524 648 350.04946899414 499.8532409668 false
+C 1330 524 650 350.04946899414 501.39599609375 false
+C 1332 548 623 366.08227539063 480.56878662109 true
+C 1413 527 648 352.05358886719 500.23892211914 true
+C 1414 526 646 351.38555908203 498.31048583984 false
+ok
+ok
+LandUnit 0 672 914 wh_main_emp_cha_general_0 nil
+LandUnit 1 732 914 wh_main_emp_inf_swordsmen nil
+LandUnit 2 792 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 3 852 914 wh_main_emp_cav_empire_knights nil
+LandUnit 4 912 914 wh_main_brt_cav_pegasus_knights nil
+LandUnit 5 972 914 wh_main_emp_art_mortar nil
+ok
+HOVER 80,36,32,75,168,75,56,-,-,-,-,-,- 8 510
+ok
+HOVER 110,26,30,70,109.19999694824,48,30,-,-,-,-,-,- 8 510
+ok
+HOVER 30,32,32,60,30,14,28,-,-,-,-,-,- 8 510
+ok
+HOVER 85,55,55,70,34,40,430,-,-,-,-,-,- 8 510
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 819 1055
+ok
+uncapped_recruitment_stat_cost_value 515 567 69 23 inactive —
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+wh_main_emp_cav_empire_knights_recruitable 1639 606 87 184 active
+uncapped_recruitment_reserve 519 506 36 36 active
+ok
+uncapped_recruitment_stat_cost_value 515 567 69 23 inactive —
+wh_main_emp_cav_empire_knights_recruitable 1639 606 87 184 active
+ok
+CLICK ^uncapped_recruitment_reserve$ 1 uncapped_recruitment_reserve active 519 506
+ok
+CLICK ^uncapped_recruitment_reserve$ 1 uncapped_recruitment_reserve active 519 506
+ok
+uncapped_recruitment_stat_cost_value 515 567 69 23 active [[col:red]]+8%[[/col]]
+ok
+wh_main_emp_cav_empire_knights_recruitable 1639 606 87 184 active
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable active 1639 606
+ok
+QUEUE 3 1 0 51431
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 991 606
+ok
+QUEUE 3 2 0 51026
+ok
+CLEARED remains true
+CLEARED thaw true
+CLEARED circuit true
+CLEARED eyrie true
+SITE wh3_main_combi_region_grunburg coach coach 0
+PHASE coach remains wh3_main_combi_region_grunburg
+SITE wh3_main_combi_region_eilhart pit pit 0
+PHASE pit pit wh3_main_combi_region_eilhart
+SITE wh3_main_combi_region_ubersreik ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_ubersreik
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees charter_wef wh3_main_combi_region_altdorf
+SITE refugees charter_wef 0 nil
+SITE pit pit 0 nil
+SITE ribs bones 0 nil
+SITE coach remains 0 nil
+ok
+wh_main_emp_cav_empire_knights_recruitable 1639 606 87 184 active
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable active 1639 606
+ok
+QUEUE 3 3 0 50108
+ok
+wh2_dlc13_emp_inf_archers_0_recruitable 1396 606 87 184 active
+CLICK archers_0_recruitable$ 1 wh2_dlc13_emp_inf_archers_0_recruitable active 1396 606
+ok
+QUEUE 3 4 0 49730
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 819 1055
+ok
+ok
+CLICK ^button_agents$ 1 button_agents active 1082 1055
+ok
+ok
+SITE refugees charter_wef 0 nil
+SITE pit pit 0 nil
+SITE ribs bones 0 nil
+SITE coach remains 0 nil
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1330 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_dwarfen_tuition/ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1414 3528 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil/ulu_raised_amongst_wyverns/ulu_seen_bigger/ulu_circuit_master
+PERSON 1417 17108 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1418 17109 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1419 17110 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1420 3520 wh_main_emp_captain wh3_main_combi_region_altdorf false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+CITY 527 648 352.05358886719 500.23892211914
+C 122 518 646 346.0412902832 498.31048583984 false
+C 541 487 603 325.33224487305 465.52688598633 true
+C 1063 505 614 337.35684204102 474.01205444336 true
+C 1327 524 648 350.04946899414 499.8532409668 false
+C 1330 524 650 350.04946899414 501.39599609375 false
+C 1414 526 646 351.38555908203 498.31048583984 false
+C 1417 527 648 352.05358886719 500.23892211914 true
+C 1418 548 623 366.08227539063 480.56878662109 true
+C 1419 482 639 321.99206542969 492.91082763672 true
+C 1420 528 646 352.72161865234 498.31048583984 false
+ok
+ACCEPT
+ok
+ACCEPT
+ok
+ACCEPT
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1330 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_dwarfen_tuition/ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1414 3528 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil/ulu_raised_amongst_wyverns/ulu_seen_bigger/ulu_circuit_master
+PERSON 1417 17108 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1418 17109 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1419 17110 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1420 3520 wh_main_emp_captain wh3_main_combi_region_altdorf false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+SWAP charter_def wh3_main_combi_region_altdorf
+SITE refugees charter_def 0 nil
+SITE pit pit 0 nil
+SITE ribs bones 0 nil
+SITE coach remains 0 nil
+ok
+ok
+CLICK ^button_agents$ 1 button_agents active 1082 1055
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1330 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_dwarfen_tuition/ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1414 3528 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil/ulu_raised_amongst_wyverns/ulu_seen_bigger/ulu_circuit_master
+PERSON 1417 17108 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1418 17109 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1419 17110 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1420 3520 wh_main_emp_captain wh3_main_combi_region_altdorf false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+CITY 527 648 352.05358886719 500.23892211914
+C 122 518 646 346.0412902832 498.31048583984 false
+C 541 487 603 325.33224487305 465.52688598633 true
+C 1063 505 614 337.35684204102 474.01205444336 true
+C 1327 524 648 350.04946899414 499.8532409668 false
+C 1330 524 650 350.04946899414 501.39599609375 false
+C 1414 526 646 351.38555908203 498.31048583984 false
+C 1417 527 648 352.05358886719 500.23892211914 true
+C 1418 548 623 366.08227539063 480.56878662109 true
+C 1419 482 639 321.99206542969 492.91082763672 true
+C 1420 528 646 352.72161865234 498.31048583984 false
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1330 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_dwarfen_tuition/ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1414 3528 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil/ulu_raised_amongst_wyverns/ulu_seen_bigger/ulu_circuit_master
+PERSON 1417 17108 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1418 17109 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1419 17110 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1420 3520 wh_main_emp_captain wh3_main_combi_region_altdorf false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1421 3521 wh_main_emp_captain wh3_main_combi_region_altdorf false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_druchii_fletching
+CITY 527 648 352.05358886719 500.23892211914
+C 122 518 646 346.0412902832 498.31048583984 false
+C 541 487 603 325.33224487305 465.52688598633 true
+C 1063 505 614 337.35684204102 474.01205444336 true
+C 1327 524 648 350.04946899414 499.8532409668 false
+C 1330 524 650 350.04946899414 501.39599609375 false
+C 1414 526 646 351.38555908203 498.31048583984 false
+C 1417 527 648 352.05358886719 500.23892211914 true
+C 1418 548 623 366.08227539063 480.56878662109 true
+C 1419 482 639 321.99206542969 492.91082763672 true
+C 1420 528 646 352.72161865234 498.31048583984 false
+C 1421 527 644 352.05358886719 497.15341186523 false
+ok
+ACCEPT
+ok
+ACCEPT
+ok
+ACCEPT
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1330 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_dwarfen_tuition/ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1414 3528 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil/ulu_raised_amongst_wyverns/ulu_seen_bigger/ulu_circuit_master
+PERSON 1417 17108 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1418 17109 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1419 17110 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1420 3520 wh_main_emp_captain wh3_main_combi_region_altdorf false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1421 3521 wh_main_emp_captain wh3_main_combi_region_altdorf false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_druchii_fletching
+CITY 527 648 352.05358886719 500.23892211914
+C 122 518 646 346.0412902832 498.31048583984 false
+C 541 487 603 325.33224487305 465.52688598633 true
+C 1063 505 614 337.35684204102 474.01205444336 true
+C 1327 524 648 350.04946899414 499.8532409668 false
+C 1330 524 650 350.04946899414 501.39599609375 false
+C 1414 526 646 351.38555908203 498.31048583984 false
+C 1417 527 648 352.05358886719 500.23892211914 true
+C 1418 548 623 366.08227539063 480.56878662109 true
+C 1419 482 639 321.99206542969 492.91082763672 true
+C 1420 528 646 352.72161865234 498.31048583984 false
+C 1421 527 644 352.05358886719 497.15341186523 false
+ok
+selected 1420
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1330 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_dwarfen_tuition/ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1414 3528 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil/ulu_raised_amongst_wyverns/ulu_seen_bigger/ulu_circuit_master
+PERSON 1417 17108 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1418 17109 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1419 17110 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1420 3520 wh_main_emp_captain wh3_main_combi_region_altdorf false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1421 3521 wh_main_emp_captain wh3_main_combi_region_altdorf false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_druchii_fletching
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1330 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_dwarfen_tuition/ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1414 3528 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil/ulu_raised_amongst_wyverns/ulu_seen_bigger/ulu_circuit_master
+PERSON 1417 17108 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1418 17109 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1419 17110 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1420 3520 wh_main_emp_captain wh3_main_combi_region_altdorf false true ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1421 3521 wh_main_emp_captain wh3_main_combi_region_altdorf false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_druchii_fletching
+TROOPS 1414 3 false
+ROW 4 10273 wh2_dlc13_emp_inf_archers_0 0 20,14,17,50,33,4,24,19,20,130,-,-,- resistance_magic=+15%,guerrilla_deploy=yes,immune_to_psychology=yes,stalk=yes 21 3 17 2 - - 10.0
+ok
+selected 1421
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1330 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_dwarfen_tuition/ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1414 3528 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil/ulu_raised_amongst_wyverns/ulu_seen_bigger/ulu_circuit_master
+PERSON 1417 17108 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1418 17109 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1419 17110 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1420 3520 wh_main_emp_captain wh3_main_combi_region_altdorf false true ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1421 3521 wh_main_emp_captain wh3_main_combi_region_altdorf false true ulu_vigil_hero/ulu_pit_fighter_hero/ulu_druchii_fletching
+TROOPS 1414 3 false
+ROW 5 10273 wh2_dlc13_emp_inf_archers_0 0 20,16,17,52,33,4,24,19,20,130,-,-,- resistance_magic=+15%,guerrilla_deploy=yes,immune_to_psychology=yes,stalk=yes 21 3 17 2 - - 10.0
+QUEUE 3 4 0 49530
+ok
+ok
+selected 1414
+LandUnit 0 632 914 wh_main_emp_cha_general_0 nil
+LandUnit 1 812 914 wh_main_emp_inf_swordsmen nil
+LandUnit 2 872 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 3 932 914 wh_main_emp_cav_empire_knights nil
+LandUnit 4 992 914 wh_main_brt_cav_pegasus_knights nil
+LandUnit 5 1052 914 wh_main_emp_art_mortar nil
+ok
+HOVER 20,16,17,52,33,4,24,19,20,130,-,-,- 8 510
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 819 1055
+ok
+uncapped_recruitment_stat_cost_value 515 567 69 23 active [[col:red]]+8%[[/col]]
+wh2_dlc13_emp_inf_archers_0_recruitable 1396 606 87 184 active
+ok
+wh2_dlc13_emp_inf_archers_0_recruitable 1396 606 87 184 active
+CLICK archers_0_recruitable$ 1 wh2_dlc13_emp_inf_archers_0_recruitable active 1396 606
+ok
+QUEUE 3 5 0 49152
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 819 1055
+SITE refugees charter_def 0 nil
+SITE pit pit 0 nil
+SITE ribs bones 0 nil
+SITE coach remains 0 nil
+PRIZE pit wh_dlc06_grn_inf_krimson_killerz_0 true false 0
+POOL ENTRY pit wh_dlc06_grn_inf_krimson_killerz_0
+ok
+ok
+SAVED ru-reik-second
+ATTR 5 10273 wh2_dlc13_emp_inf_archers_0 resistance_magic=+15%,guerrilla_deploy=yes,immune_to_psychology=yes,stalk=yes melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+ATTR 2 10285 wh_main_emp_cha_captain_0 resistance_missile=+15%,resistance_magic=+15%,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes,wh_main_unit_passive_frenzy=yes,wh2_dlc25_hero_passive_tools_of_judgement=yes melee_attack=Flaming Attacks,melee_attack=Magical Attacks,weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+ATTR 3 10286 wh_main_emp_cha_captain_0 resistance_missile=+15%,resistance_magic=+15%,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes,wh_main_unit_passive_frenzy=yes melee_attack=Flaming Attacks,melee_attack=Magical Attacks,weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+ATTR 14 10249 wh_main_emp_cav_empire_knights - melee_attack=Magical Attacks,armour=Shielded
+ATTR 15 10256 wh_main_emp_cav_empire_knights - melee_attack=Magical Attacks,armour=Shielded
+ATTR 16 10260 wh_main_emp_cav_empire_knights - melee_attack=Magical Attacks,armour=Shielded
+ATTR 17 10262 wh_main_emp_cav_empire_knights - melee_attack=Magical Attacks,armour=Shielded
+ok
+player wh_main_emp_empire 3
+ok
+ACCEPT
+button_end_turn 1825 942 95 95 active
+ok
+ENDTURN 3 wh_main_emp_empire
+COMPLETED 4 wh_main_emp_cav_empire_knights 11246 province_recruitment 0
+COMPLETED 4 wh_main_emp_inf_swordsmen 11247 province_recruitment 2
+COMPLETED 4 wh_main_emp_cav_empire_knights 11248 province_recruitment 0
+COMPLETED 4 wh2_dlc13_emp_inf_archers_0 11249 province_recruitment 0
+COMPLETED 4 wh2_dlc13_emp_inf_archers_0 11250 province_recruitment 0
+LOCALTURN 4 wh_main_emp_empire
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_def nil nil 0 nil 44703
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+TROOPS 1414 4 false
+ROW 1 10269 wh_main_emp_cha_general_0 0 85,57,55,72,34,40,430,-,-,-,-,-,- resistance_missile=+15%,resistance_magic=+15%,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes 290 140 - - - - -
+ROW 2 10285 wh_main_emp_cha_captain_0 0 85,52,40,67,34,40,375,-,-,-,-,-,- resistance_missile=+15%,resistance_magic=+15%,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes,wh_main_unit_passive_frenzy=yes,wh2_dlc25_hero_passive_tools_of_judgement=yes 250 125 - - - - -
+ROW 3 10286 wh_main_emp_cha_captain_0 0 85,60,48,67,34,40,375,-,-,-,-,-,- resistance_missile=+15%,resistance_magic=+15%,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes,wh_main_unit_passive_frenzy=yes 250 125 - - - - -
+ROW 4 10272 wh_main_emp_inf_swordsmen 0 30,34,32,62,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+ROW 5 11247 wh_main_emp_inf_swordsmen 2 30,38,36,74,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+ROW 6 10273 wh2_dlc13_emp_inf_archers_0 0 20,16,17,52,33,4,24,19,20,130,-,-,- resistance_magic=+15%,guerrilla_deploy=yes,immune_to_psychology=yes,stalk=yes 21 3 17 2 - - 10.0
+ROW 7 11249 wh2_dlc13_emp_inf_archers_0 0 44,17,18,52,33,4,24,19.575759887695,24,130,-,-,- resistance_magic=+15%,guerrilla_deploy=yes,immune_to_psychology=yes,stalk=yes 21 3 17 2 - - 9.9
+ROW 8 11250 wh2_dlc13_emp_inf_archers_0 0 44,17,18,52,33,4,24,23.010101318359,20,130,-,-,- resistance_magic=+15%,guerrilla_deploy=yes,immune_to_psychology=yes,stalk=yes 21 3 21 2 - - 9.9
+ROW 9 10271 wh_main_emp_cav_empire_knights 0 110,28,30,72,109.19999694824,48,30,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 9 - - - - -
+ROW 10 11246 wh_main_emp_cav_empire_knights 0 110,30,32,82,109.19999694824,72,30,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 9 - - - - -
+ROW 11 11248 wh_main_emp_cav_empire_knights 0 134,30,32,72,109.19999694824,48,30,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 9 - - - - -
+ROW 12 10270 wh_main_brt_cav_pegasus_knights 0 80,38,32,77,168,75,56,-,-,-,-,-,- resistance_magic=+15%,guerrilla_deploy=yes,immune_to_psychology=yes,flying=yes,knight=yes 42 14 - - - - -
+ROW 13 10274 wh_main_emp_art_mortar 0 20,12,6,52,20,5,24,108.42105102539,22,380,-,-,- resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+ATTR 6 10273 wh2_dlc13_emp_inf_archers_0 resistance_magic=+15%,guerrilla_deploy=yes,immune_to_psychology=yes,stalk=yes melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+ATTR 7 11249 wh2_dlc13_emp_inf_archers_0 resistance_magic=+15%,guerrilla_deploy=yes,immune_to_psychology=yes,stalk=yes melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+ATTR 8 11250 wh2_dlc13_emp_inf_archers_0 resistance_magic=+15%,guerrilla_deploy=yes,immune_to_psychology=yes,stalk=yes melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+ATTR 1 10269 wh_main_emp_cha_general_0 resistance_missile=+15%,resistance_magic=+15%,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes melee_attack=Flaming Attacks,melee_attack=Magical Attacks,melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1330 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_dwarfen_tuition/ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1414 3528 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil/ulu_raised_amongst_wyverns/ulu_seen_bigger/ulu_circuit_master
+PERSON 1417 17108 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1418 17109 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1419 17110 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1420 3520 wh_main_emp_captain wh3_main_combi_region_altdorf false true ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1421 3521 wh_main_emp_captain wh3_main_combi_region_altdorf false true ulu_vigil_hero/ulu_pit_fighter_hero/ulu_druchii_fletching
+PRIZE pit wh_dlc06_grn_inf_krimson_killerz_0 true false 0
+POOL ENTRY pit wh_dlc06_grn_inf_krimson_killerz_0
+ok
+ok
+SAVED ru-reik-complete
+ok
+LandUnit 0 602 914 wh_main_emp_cha_general_0 nil
+LandUnit 1 782 914 wh_main_emp_inf_swordsmen nil
+LandUnit 2 842 914 wh_main_emp_inf_swordsmen nil
+LandUnit 3 902 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 4 962 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 5 1022 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 6 1082 914 wh_main_emp_cav_empire_knights nil
+LandUnit 7 1142 914 wh_main_emp_cav_empire_knights nil
+LandUnit 8 1202 914 wh_main_emp_cav_empire_knights nil
+LandUnit 9 1262 914 wh_main_brt_cav_pegasus_knights nil
+LandUnit 10 1322 914 wh_main_emp_art_mortar nil
+ok
+HOVER 20,16,17,52,33,4,24,19,20,130,-,-,- 8 510
+ok
+HOVER 44,17,18,52,33,4,24,19.575759887695,24,130,-,-,- 8 510
+ok
+HOVER 44,17,18,52,33,4,24,23.010101318359,20,130,-,-,- 8 510
+ok
+HOVER 110,30,32,82,109.19999694824,72,30,-,-,-,-,-,- 8 510
+ok
+HOVER 134,30,32,72,109.19999694824,48,30,-,-,-,-,-,- 8 510
+ok
+TROOPS 1414 4 false
+ROW 4 10272 wh_main_emp_inf_swordsmen 0 30,34,32,62,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+ROW 5 11247 wh_main_emp_inf_swordsmen 2 30,38,36,74,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+QUEUE 4 0 0 44703
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1330 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_dwarfen_tuition/ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1414 3528 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil/ulu_raised_amongst_wyverns/ulu_seen_bigger/ulu_circuit_master
+PERSON 1417 17108 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1418 17109 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1419 17110 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1420 3520 wh_main_emp_captain wh3_main_combi_region_altdorf false true ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1421 3521 wh_main_emp_captain wh3_main_combi_region_altdorf false true ulu_vigil_hero/ulu_pit_fighter_hero/ulu_druchii_fletching
+ok
+CLEARED charter_def true
+CLEARED remains true
+CLEARED pit true
+CLEARED bones true
+SITE wh3_main_combi_region_altdorf dragon dragon 0
+PHASE dragon dragon wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon dragon nil nil 0 nil 44703
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+same turn nil nil nil
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon dragon dragon ulu_dragon 0 nil 44703
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+choice_button 542 716 400 51 active
+choice_button 1042 716 400 51 active
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 42203
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+tithe 42203 false
+ok
+SITE wh3_main_combi_region_altdorf dragon dragon 0
+PHASE dragon dragon wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon dragon dragon ulu_dragon 0 nil 42203
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+choice_button 542 716 400 51 active
+choice_button 1042 716 400 51 hover
+ok
+DUEL wh3_dlc26_vmp_templehof_qb 1223 false
+challenger 1542 wh2_dlc11_vmp_bloodline_blood_dragon 1223 wh3_main_combi_region_altdorf true
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon dragon nil nil 0 nil 42203
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ok
+SAVED ru-dragon
+ok
+selected 1414
+CLICK ^button_recruitment$ 1 button_recruitment active 819 1055
+ok
+uncapped_recruitment_stat_cost_value 515 567 69 23 inactive —
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+ok
+HOVER 30,34,32,72,30,14,28,-,-,-,-,-,- 8 510
+ok
+INFO off
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 hover
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable hover 991 606
+ok
+QUEUE 4 1 0 41828
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 819 1055
+ok
+attacking wh_main_emp_empire wh3_dlc26_vmp_templehof_qb true wh3_main_combi_region_altdorf
+ok
+button_autoresolve 895 1055 55 55 active
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon dragon nil nil 0 nil 41828
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+CLICK ^button_autoresolve$ 1 button_autoresolve active 895 1055
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon dragon nil nil 0 nil 43516
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+victory false
+ok
+button_captive_option_kill 906 1054 55 55 active
+button_captive_option_enslave_replenishment_only 965 1054 55 55 hover
+button_captive_option_release 1024 1054 55 55 active
+tooltip_captive_options 1030 950 334 128 NewState
+ok
+CLICK ^button_captive_option_enslave_replenishment_only$ 1 button_captive_option_enslave_replenishment_only hover 965 1054
+ok
+battle true wh3_main_combi_region_altdorf land_ambush true true false
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon keep nil nil 0 nil 43516
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+victory true
+DEFENDER wh3_main_combi_region_altdorf wh_dlc02_vmp_cav_blood_knights_0 1
+ok
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ok
+selected 1414
+CLICK ^button_recruitment$ 1 button_recruitment active 819 1055
+ok
+uncapped_recruitment_stat_cost_value 515 567 69 23 inactive —
+QUEUE 4 1 0 43516
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+ok
+HOVER 30,34,32,72,30,14,28,-,-,-,-,-,- 8 510
+ok
+INFO 913 302 430 87 Blood Dragon Keep Melee attack and melee defence: +10%
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 hover
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable hover 991 606
+ok
+QUEUE 4 2 0 43141
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 819 1055
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon keep nil nil 0 nil 43141
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ok
+SAVED ru-duel-pair
+player wh_main_emp_empire 4
+ok
+button_end_turn 1825 942 95 95 active
+ok
+ENDTURN 4 wh_main_emp_empire
+COMPLETED 5 wh_main_emp_inf_swordsmen 12099 province_recruitment 0
+COMPLETED 5 wh_main_emp_inf_swordsmen 12100 province_recruitment 0
+LOCALTURN 5 wh_main_emp_empire
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon keep nil nil 0 nil 37913
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ACCEPT
+ACCEPT
+TROOPS 1414 5 false
+ROW 4 10272 wh_main_emp_inf_swordsmen 0 30,34,32,62,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+ROW 5 11247 wh_main_emp_inf_swordsmen 2 30,38,36,74,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+ROW 6 12099 wh_main_emp_inf_swordsmen 0 30,34,32,62,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+ROW 7 12100 wh_main_emp_inf_swordsmen 0 30,37,35,62,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon keep nil nil 0 nil 37913
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ATTR 4 10272 wh_main_emp_inf_swordsmen resistance_magic=+15%,immune_to_psychology=yes weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+ATTR 5 11247 wh_main_emp_inf_swordsmen resistance_magic=+15%,immune_to_psychology=yes weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+ATTR 6 12099 wh_main_emp_inf_swordsmen resistance_magic=+15%,immune_to_psychology=yes weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+ATTR 7 12100 wh_main_emp_inf_swordsmen resistance_magic=+15%,immune_to_psychology=yes weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+ok
+ok
+LandUnit 0 542 914 wh_main_emp_cha_general_0 nil
+LandUnit 1 722 914 wh_main_emp_inf_swordsmen nil
+LandUnit 2 782 914 wh_main_emp_inf_swordsmen nil
+LandUnit 3 842 914 wh_main_emp_inf_swordsmen nil
+LandUnit 4 902 914 wh_main_emp_inf_swordsmen nil
+LandUnit 5 962 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 6 1022 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 7 1082 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 8 1142 914 wh_main_emp_cav_empire_knights nil
+LandUnit 9 1202 914 wh_main_emp_cav_empire_knights nil
+LandUnit 10 1262 914 wh_main_emp_cav_empire_knights nil
+LandUnit 11 1322 914 wh_main_brt_cav_pegasus_knights nil
+LandUnit 12 1382 914 wh_main_emp_art_mortar nil
+ok
+HOVER 30,34,32,62,30,14,28,-,-,-,-,-,- 8 510
+ok
+HOVER 30,37,35,62,30,14,28,-,-,-,-,-,- 8 510
+ok
+ok
+SAVED ru-keep
+CLEARED keep true
+SITE wh3_main_combi_region_altdorf derby derby 0
+PHASE derby derby wh3_main_combi_region_altdorf
+RACE derby nil 5 10 0 700
+ok
+RACE derby 9 5 10 0 700
+ok
+RACE derby 10 5 15 1 675 wh_main_emp_barracks_3=75
+ok
+RACE derby 10 5 15 1 675 wh_main_emp_barracks_3=75
+ok
+RACE derby 14 5 15 1 675 wh_main_emp_barracks_3=75
+ok
+RACE derby 15 5 20 2 650 wh_main_emp_barracks_3=75,wh_main_emp_worship_3=75
+ok
+RACE derby 19 5 20 2 650 wh_main_emp_barracks_3=75,wh_main_emp_worship_3=75
+ok
+RACE derby 20 5 25 3 625 wh_main_emp_barracks_3=75,wh_main_emp_stables_2=75,wh_main_emp_worship_3=75
+ok
+RACE derby 20 5 25 3 625 wh_main_emp_barracks_3=75,wh_main_emp_stables_2=75,wh_main_emp_worship_3=75
+ok
+choice_button 542 688 400 51 active
+choice_button 1042 688 400 51 active
+PRIZE derby ulu_grn_veh_last_lap nil nil nil
+ok
+RACE racing 24 5 25 3 625 wh_main_emp_barracks_3=75,wh_main_emp_stables_2=75,wh_main_emp_worship_3=75
+RACE racing 25 5 30 4 600 wh_main_emp_barracks_3=75,wh_main_emp_stables_2=75,wh_main_emp_worship_3=75,wh_main_emp_wizards_2=75
+RACE racing 25 5 30 4 600 wh_main_emp_barracks_3=75,wh_main_emp_stables_2=75,wh_main_emp_worship_3=75,wh_main_emp_wizards_2=75
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire derby racing nil nil 4 nil 37913
+RIGHT coach false 0 true
+RIGHT derby false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL derby ulu_grn_veh_last_lap
+PRIZE derby ulu_grn_veh_last_lap true false 0
+POOL ENTRY derby ulu_grn_veh_last_lap
+ok
+ok
+CLICK button_mercenary_recruit_renown 1 button_mercenary_recruit_renown active 933 1055
+ok
+ulu_grn_veh_last_lap_mercenary 666 449 87 184 active
+ulu_emp_inf_keepers_of_the_pyre_mercenary 828 449 87 184 inactive
+ok
+HOVER 65,32,22,62,133,100,35,26.666666030884,20,55,-,-,- 8 510
+ok
+CLICK last_lap_mercenary 1 ulu_grn_veh_last_lap_mercenary hover 666 449
+ok
+COMPLETED 5 ulu_grn_veh_last_lap 12114  0
+QUEUE 5 0 0 36713
+TROOPS 1414 5 false
+ROW 15 12114 ulu_grn_veh_last_lap 0 65,32,22,62,133,100,35,26.666666030884,20,55,-,-,- resistance_physical=+15%,resistance_missile=+25%,resistance_magic=+15%,causes_fear=yes,immune_to_psychology=yes,expendable=yes,wh2_dlc15_unit_passive_pump_harder_ladz=yes,ulu_power_spectators=yes,ulu_power_red=yes,ulu_power_laps=yes 12 23 1 0 10 5 6.0
+PRIZE derby ulu_grn_veh_last_lap true false 0
+POOL ENTRY derby ulu_grn_veh_last_lap
+LandUnit 0 512 914 wh_main_emp_cha_general_0 nil
+LandUnit 1 692 914 wh_main_emp_inf_swordsmen nil
+LandUnit 2 752 914 wh_main_emp_inf_swordsmen nil
+LandUnit 3 812 914 wh_main_emp_inf_swordsmen nil
+LandUnit 4 872 914 wh_main_emp_inf_swordsmen nil
+LandUnit 5 932 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 6 992 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 7 1052 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 8 1112 914 wh_main_emp_cav_empire_knights nil
+LandUnit 9 1172 914 wh_main_emp_cav_empire_knights nil
+LandUnit 10 1232 914 wh_main_emp_cav_empire_knights nil
+LandUnit 11 1292 914 wh_main_brt_cav_pegasus_knights nil
+LandUnit 12 1352 914 ulu_grn_veh_last_lap nil
+LandUnit 13 1412 914 wh_main_emp_art_mortar nil
+ok
+ok
+SAVED ru-lap
+HOVER 65,32,22,62,133,100,35,26.666666030884,20,55,-,-,- 8 510
+ok
+CLICK button_mercenary_recruit_renown 1 button_mercenary_recruit_renown active 933 1055
+ok
+ulu_grn_veh_last_lap_mercenary 828 449 87 184 inactive
+CLICK ^button_mercenary_recruit_renown$ 1 button_mercenary_recruit_renown selected 933 1055
+ok
+CLEARED racing true
+SITE wh3_main_combi_region_altdorf derby derby 0
+PHASE derby derby wh3_main_combi_region_altdorf
+RACE derby 10 5 15 1 575 wh_main_emp_barracks_3=75,wh_main_emp_stables_2=50,wh_main_emp_worship_3=75,wh_main_emp_wizards_2=75
+RACE derby 15 5 20 2 550 wh_main_special_settlement_altdorf_5_emp=75,wh_main_emp_barracks_3=75,wh_main_emp_stables_2=50,wh_main_emp_worship_3=75,wh_main_emp_wizards_2=75
+RACE derby 20 5 25 3 525 wh_main_special_settlement_altdorf_5_emp=50,wh_main_emp_barracks_3=75,wh_main_emp_stables_2=50,wh_main_emp_worship_3=75,wh_main_emp_wizards_2=75
+ok
+choice_button 542 688 400 51 active
+choice_button 1042 688 400 51 active
+ok
+RACE circuit 25 5 25 3 525 wh_main_special_settlement_altdorf_5_emp=50,wh_main_emp_barracks_3=75,wh_main_emp_stables_2=50,wh_main_emp_worship_3=75,wh_main_emp_wizards_2=75
+RACE circuit 50 5 25 3 525 wh_main_special_settlement_altdorf_5_emp=50,wh_main_emp_barracks_3=75,wh_main_emp_stables_2=50,wh_main_emp_worship_3=75,wh_main_emp_wizards_2=75
+PRIZE derby ulu_grn_veh_last_lap true false 0
+POOL ENTRY derby ulu_grn_veh_last_lap
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire derby circuit nil nil 3 nil 36713
+RIGHT coach false 0 true
+RIGHT derby false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL derby ulu_grn_veh_last_lap
+TROOPS 1414 5 false
+ROW 15 12114 ulu_grn_veh_last_lap 0 65,32,22,62,133,100,35,26.666666030884,20,55,-,-,- resistance_physical=+15%,resistance_missile=+25%,resistance_magic=+15%,causes_fear=yes,immune_to_psychology=yes,expendable=yes,wh2_dlc15_unit_passive_pump_harder_ladz=yes,ulu_power_spectators=yes,ulu_power_red=yes,ulu_power_laps=yes 12 23 1 0 10 5 6.0
+training true false
+ok
+CLEARED circuit true
+SITE wh3_main_combi_region_altdorf range range 0
+PHASE range range wh3_main_combi_region_altdorf
+SCRAPNEL range nil 122 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_SET_CAMP 11259=100.00,567=100.00,565=100.00,566=100.00,9233=100.00
+SCRAPNEL range nil 1330 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 9274=100.00,10264=100.00,10247=100.00,10250=100.00,10251=100.00
+SCRAPNEL range nil 1414 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 10269=100.00,10285=100.00,10286=100.00,10272=100.00,11247=100.00
+SCRAPNEL range nil 541 wh3_main_combi_region_helmgart true MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 3389=100.00,3390=100.00,3391=100.00,3392=100.00,3380=100.00
+ok
+TOWN wh_main_emp_lord wh3_main_combi_region_altdorf false
+SCRAPNEL range nil 122 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_SET_CAMP 11259=100.00,567=100.00,565=100.00,566=100.00,9233=100.00
+SCRAPNEL range nil 1330 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 9274=100.00,10264=100.00,10247=100.00,10250=100.00,10251=100.00
+SCRAPNEL range nil 1414 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 10269=100.00,10285=100.00,10286=100.00,10272=100.00,11247=100.00
+SCRAPNEL range nil 541 wh3_main_combi_region_helmgart true MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 3389=100.00,3390=100.00,3391=100.00,3392=100.00,3380=100.00
+ok
+SCRAPNEL range true 122 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_SET_CAMP 11259=100.00,567=100.00,565=100.00,566=100.00,9233=100.00
+SCRAPNEL range true 1330 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 9274=100.00,10264=100.00,10247=100.00,10250=100.00,10251=100.00
+SCRAPNEL range true 1414 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 10269=100.00,10285=100.00,10286=100.00,10272=100.00,11247=100.00
+SCRAPNEL range true 541 wh3_main_combi_region_helmgart true MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 3389=100.00,3390=100.00,3391=100.00,3392=100.00,3380=100.00
+SCRAPNEL range false 122 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_SET_CAMP 11259=98.00,567=97.50,565=97.50,566=97.50,9233=97.50
+SCRAPNEL range false 1330 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 9274=97.74,10264=97.50,10247=97.50,10250=97.50,10251=97.50
+SCRAPNEL range false 1414 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 10269=97.74,10285=97.99,10286=97.99,10272=97.50,11247=97.50
+SCRAPNEL range false 541 wh3_main_combi_region_helmgart true MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 3389=100.00,3390=100.00,3391=100.00,3392=100.00,3380=100.00
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range range nil nil 0 nil 36713
+RIGHT coach false 0 true
+RIGHT derby false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL derby ulu_grn_veh_last_lap
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range range nil nil 0 nil 36713
+RIGHT coach false 0 true
+RIGHT derby false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL derby ulu_grn_veh_last_lap
+ok
+city 527 648
+ARMY 122 wh_main_emp_karl_franz false 518 646 false
+ARMY 1330 wh_main_emp_lord false 524 650 false
+ARMY 1414 wh_main_emp_lord false 528 646 false
+ARMY 1656 wh_main_emp_lord true 527 648 true
+ok
+ok
+selected 1414
+ok
+SCRAPNEL range nil 122 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_SET_CAMP 11259=98.00,567=97.50,565=97.50,566=97.50,9233=97.50
+SCRAPNEL range nil 1330 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 9274=97.74,10264=97.50,10247=97.50,10250=97.50,10251=97.50
+SCRAPNEL range nil 1414 wh3_main_combi_region_altdorf true MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 10269=97.74,10285=97.99,10286=97.99,10272=97.50,11247=97.50
+SCRAPNEL range nil 541 wh3_main_combi_region_helmgart true MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 3389=100.00,3390=100.00,3391=100.00,3392=100.00,3380=100.00
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range range artillery nil 0 nil 36713
+RIGHT coach false 0 true
+RIGHT derby false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL derby ulu_grn_veh_last_lap
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range range artillery nil 0 nil 36713
+RIGHT coach false 0 true
+RIGHT derby false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL derby ulu_grn_veh_last_lap
+ok
+request artillery nil nil
+SCRAPNEL range false 122 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_SET_CAMP 11259=96.00,567=95.00,565=95.00,566=95.00,9233=95.00
+SCRAPNEL range false 1330 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 9274=95.48,10264=95.00,10247=95.00,10250=95.00,10251=95.00
+SCRAPNEL range false 1414 wh3_main_combi_region_altdorf true MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 10269=97.74,10285=97.99,10286=97.99,10272=97.50,11247=97.50
+SCRAPNEL range false 541 wh3_main_combi_region_helmgart true MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 3389=100.00,3390=100.00,3391=100.00,3392=100.00,3380=100.00
+ok
+choice_button 542 669 400 51 active
+choice_button 1042 669 400 51 active
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range range artillery ulu_artillery 0 nil 36713
+RIGHT coach false 0 true
+RIGHT derby false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL derby ulu_grn_veh_last_lap
+ok
+SCRAPNEL waaagh true 122 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_SET_CAMP 11259=96.00,567=95.00,565=95.00,566=95.00,9233=95.00
+SCRAPNEL waaagh true 1330 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 9274=95.48,10264=95.00,10247=95.00,10250=95.00,10251=95.00
+SCRAPNEL waaagh true 1414 wh3_main_combi_region_altdorf true MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 10269=97.74,10285=97.99,10286=97.99,10272=97.50,11247=97.50
+SCRAPNEL waaagh true 541 wh3_main_combi_region_helmgart true MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 3389=100.00,3390=100.00,3391=100.00,3392=100.00,3380=100.00
+SCRAPNEL waaagh false 122 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_SET_CAMP 11259=92.00,567=90.83,565=90.83,566=90.83,9233=90.83
+SCRAPNEL waaagh false 1330 wh3_main_combi_region_altdorf false MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 9274=91.47,10264=90.00,10247=90.83,10250=90.83,10251=90.83
+SCRAPNEL waaagh false 1414 wh3_main_combi_region_altdorf true MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 10269=97.74,10285=97.99,10286=97.99,10272=97.50,11247=97.50
+SCRAPNEL waaagh false 541 wh3_main_combi_region_helmgart true MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT 3389=100.00,3390=100.00,3391=100.00,3392=100.00,3380=100.00
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range waaagh nil nil 0 nil 36713
+RIGHT coach false 0 true
+RIGHT derby false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL derby ulu_grn_veh_last_lap
+DEFENDER wh3_main_combi_region_altdorf wh_main_emp_art_mortar 1
+DEFENDER wh3_main_combi_region_altdorf wh_main_emp_art_helstorm_rocket_battery 1
+DEFENDER wh3_main_combi_region_altdorf wh_main_grn_art_goblin_rock_lobber 1
+DEFENDER wh3_main_combi_region_altdorf wh_main_dwf_art_organ_gun 1
+DEFENDER wh3_main_combi_region_altdorf wh_main_grn_art_doom_diver_catapult 1
+ok
+CLEARED waaagh true
+TROOPS 1414 5 true
+ROW 16 10274 wh_main_emp_art_mortar 0 20,12,6,52,20,5,24,108.42105102539,22,380,-,-,- resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+MILITIA 3394 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,-
+DEFENDER wh3_main_combi_region_altdorf wh_main_emp_art_mortar 1
+SITE wh3_main_combi_region_altdorf workshop workshop 0
+PHASE workshop workshop wh3_main_combi_region_altdorf
+ok
+TROOPS 1414 5 true
+ROW 16 10274 wh_main_emp_art_mortar 0 20,12,6,52,20,5,24,108.42105102539,44,380,-,-,- resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+MILITIA 3394 20,10,6,50,20,5,24,108.42105102539,44,380,-,-,-
+TROOPS 1414 5 true
+ROW 16 10274 wh_main_emp_art_mortar 0 20,12,6,52,20,5,24,108.42105102539,44,380,-,-,- resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+MILITIA 3394 20,10,6,50,20,5,24,108.42105102539,44,380,-,-,-
+TROOPS 1330 5 false
+ROW 18 10248 wh_main_emp_art_mortar 4 20,13,8,54,20,5,24,159.79206848145,26,418,-,-,- can_siege=yes,cant_run=yes 21 3 112 34 79 21 15.4
+ROW 19 10255 wh_main_emp_art_mortar 0 20,11,6,50,20,5,24,145.42874145508,22,418,-,-,- can_siege=yes,cant_run=yes 21 3 112 34 79 21 16.9
+ok
+LandUnit 0 512 914 wh_main_emp_cha_general_0 nil
+LandUnit 1 692 914 wh_main_emp_inf_swordsmen nil
+LandUnit 2 752 914 wh_main_emp_inf_swordsmen nil
+LandUnit 3 812 914 wh_main_emp_inf_swordsmen nil
+LandUnit 4 872 914 wh_main_emp_inf_swordsmen nil
+LandUnit 5 932 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 6 992 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 7 1052 914 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 8 1112 914 wh_main_emp_cav_empire_knights nil
+LandUnit 9 1172 914 wh_main_emp_cav_empire_knights nil
+LandUnit 10 1232 914 wh_main_emp_cav_empire_knights nil
+LandUnit 11 1292 914 wh_main_brt_cav_pegasus_knights nil
+LandUnit 12 1352 914 ulu_grn_veh_last_lap nil
+LandUnit 13 1412 914 wh_main_emp_art_mortar nil
+ok
+selected -1
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire workshop workshop nil nil 0 nil 36713
+RIGHT coach false 0 true
+RIGHT derby false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL derby ulu_grn_veh_last_lap
+ok
+ok
+SAVED ru-stores
+HOVER 20,12,6,52,20,5,24,108.42105102539,44,380,-,-,- 8 510
+ok
+SWAP guild wh3_main_combi_region_altdorf
+TROOPS 1414 5 true
+ROW 16 10274 wh_main_emp_art_mortar 0 20,12,6,52,20,5,24,108.42105102539,44,380,-,-,- resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+MILITIA 3394 20,10,6,50,20,5,24,108.42105102539,44,380,-,-,-
+ok
+HOVER 20,12,6,52,20,5,24,108.42105102539,44,380,-,-,- 8 510
+ok
+CLEARED guild true
+TROOPS 1414 5 true
+ROW 16 10274 wh_main_emp_art_mortar 0 20,12,6,52,20,5,24,108.42105102539,44,380,-,-,- resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+MILITIA 3394 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,-
+ok
+HOVER 20,12,6,52,20,5,24,108.42105102539,22,380,-,-,- 8 510
+ok
+TROOPS 1414 5 true
+ROW 16 10274 wh_main_emp_art_mortar 0 20,12,6,52,20,5,24,108.42105102539,22,380,-,-,- resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+MILITIA 3394 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,-
+ok

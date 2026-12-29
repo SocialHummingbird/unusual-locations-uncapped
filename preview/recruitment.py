@@ -1,4 +1,4 @@
-"""Generate permanent unit-specific upgrade links from the installed roster."""
+"""Build the roster, native recruitment effects and campaign awards."""
 
 from pathlib import Path
 import re
@@ -12,30 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tests"))
 from check import scripts
 
 DEFAULT_DATA = Path.home() / ".local/share/Steam/steamapps/common/Total War WARHAMMER III/data"
-UPGRADES = {
-    "ulu_derby": ("Da Great Snotling Derby", [("wh_main_effect_character_stat_speed", 20), ("wh_main_effect_character_stat_charge_bonus_add", 25)]),
-    "ulu_circuit": ("A Proper Circuit", [("wh_main_effect_character_stat_speed", 40), ("wh_main_effect_character_stat_charge_bonus_add", 50)]),
-    "ulu_bones": ("Eight Ribs", [("wh_main_effect_character_stat_armour", 24)]),
-    "ulu_anvil": ("The Anvil That Hammers Itself", [
-        ("wh_main_effect_character_stat_armour", 10), ("wh_main_effect_character_stat_weapon_strength", 10)]),
-    "ulu_lance": ("A Splinter of the Lance", [
-        ("wh_main_effect_character_stat_enable_magic_attacks", 1), ("wh_main_effect_character_stat_charge_bonus_add", 20)]),
-    "ulu_champion": ("Champion of the Fightin’ Pit", [("wh_dlc08_effect_ability_enable_frenzy", 1)]),
-    "ulu_venom": ("Dark Elf Fletchers", [("wh_main_effect_character_stat_enable_poison_attacks", 1)]),
-    "ulu_path": ("The Forest Paths", [
-        ("wh_main_effect_attribute_enable_stalk", 1), ("wh_main_effect_attribute_enable_vanguard_deployment", 1)]),
-    "ulu_eyrie": ("Raised at the Wyvern’s Nest", [
-        ("wh_main_effect_character_stat_speed", 20), ("wh_main_effect_character_stat_charge_bonus_add", 25)]),
-    "ulu_tusk": ("Nothing Frightens Us Now", [("wh_main_effect_attribute_enable_immune_to_psychology", 1)]),
-    "ulu_goblin": ("Da Long Range Waaagh!", [
-        ("wh_main_effect_character_stat_range", 5), ("wh_main_effect_character_stat_missile_damage", 10),
-        ("wh3_dlc23_effect_character_stat_explosive_damage", 30), ("wh_main_effect_character_stat_ammunition", 10),
-        ("wh3_main_effect_force_stat_accuracy", -30)]),
-    "ulu_drill": ("Training at Blood Dragon Keep", [
-        ("wh_main_effect_force_stat_melee_attack_pct", 10),
-        ("wh3_main_effect_force_stat_melee_defence_mult", 10)]),
-    "ulu_rifling": ("Dwarfen Engineering", [("wh_main_effect_character_stat_range", 5)]),
-}
+from training import add_training
 
 
 def add_recruitment(tables, loc, folder):
@@ -49,47 +26,7 @@ def add_recruitment(tables, loc, folder):
     from sixth_records import defenders
     defenders(tables, loc, data)
     config = seventh_records(tables, loc, data)
-    flyers = {row[4] for row in data["unit_set_to_unit_junctions"] + tables["unit_set_to_unit_junctions"]
-              if row[5] == "flying_units" and row[4] and not row[0]}
-    # Some ordinary flying units only appear as exclusions from the land set.
-    flyers.update(row[4] for row in data["unit_set_to_unit_junctions"]
-                  if row[5] == "all_units_excluding_flying" and row[0] and row[4])
-    classes = {row[7]: row[5] for row in data["land_units"]}
-    artillery = [r for r in data["unit_set_to_unit_junctions"] if r[-1] == "all_land_artillery"]
-    assert all(not any(r[:3]) for r in artillery)
-    # This private category is separate from aspects, scrap and the Flesh Lab.
-    tables["unit_purchasable_effects_categories"].append(("icon_salvage_weapon.png", "ulu_school"))
-    for key, (label, effects) in UPGRADES.items():
-        tables["effect_bundles"].append((key, label, label, "character", 0, "", True, False, True))
-        loc["effect_bundles_localised_title_" + key] = label
-        loc["effect_bundles_localised_description_" + key] = label
-        tables["unit_purchasable_effects"].append(("wh2_dlc16_throt_flesh_lab_zero_cost_augments",
-                                                  key, key, "ulu_school", None))
-        for effect, amount in effects:
-            tables["effect_bundles_to_effects_junctions"].append((
-                key, effect, "character_to_character_own", amount, "start_turn_completed"))
-    for unit in data["main_units"] + tables["main_units"]:
-        if unit[4] or unit[2] in ("lord", "hero") or not unit[5]:
-            continue
-        key = unit[14]
-        links = tables["unit_purchasable_effect_sets"]
-        links.append((key, "ulu_anvil", False))
-        links.append((key, "ulu_bones", False))
-        if "cavalry" in unit[2] or "chariot" in unit[2] or "chariot" in classes.get(unit[5], ""):
-            links.extend([(key, "ulu_derby", False), (key, "ulu_circuit", False)])
-        links.append((key, "ulu_drill", False))
-        links.append((key, "ulu_tusk", False))
-        if unit[2] in ("melee_cavalry", "missile_cavalry", "monstrous_cavalry"):
-            links.append((key, "ulu_lance", False))
-        if unit[2] == "melee_infantry":
-            links.append((key, "ulu_champion", False))
-        if unit[2] == "missile_infantry":
-            links.extend([(key, "ulu_venom", False), (key, "ulu_path", False)])
-        if key in flyers:
-            links.append((key, "ulu_eyrie", False))
-        if any(r[3] == classes.get(unit[5]) or r[4] == key for r in artillery):
-            links.append((key, "ulu_rifling", False))
-            links.append((key, "ulu_goblin", False))
+    config += "\n" + add_training(tables, loc, data)
 
     trait = "ulu_mad_cap_taste"
     tables["trait_info"].append((trait,))

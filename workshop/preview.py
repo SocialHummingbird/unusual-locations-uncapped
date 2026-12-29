@@ -27,8 +27,9 @@ def description(copy):
             yield '<p>' + text + '</p>'
 
 
-CURRENT = "r2.8"
-PREVIOUS = "r2.7"
+RELEASE = "r2.9"
+PILOT = "r2.8"  # Last four-regiment gallery
+OVERHAUL = "r2.7"
 CAPTURES = HERE.parent / "preview/evidence/vanilla-pilot"
 REVISED = {1, 34, 60, 68}
 EARLIER = HERE.parent / "preview/evidence/art-overhaul"
@@ -60,9 +61,9 @@ def location_slide(site, target):
 
 def slides(release, out):
     """Keep the released gallery frozen. Pair each regiment with its origin."""
-    current = release == CURRENT
-    limit = 70 if release in (CURRENT, PREVIOUS, "r2.6") else 60 if release == "r2.5" else 47
-    paired = release in (CURRENT, PREVIOUS)
+    current = release == PILOT
+    limit = 70 if release in (PILOT, OVERHAUL, "r2.6") else 60 if release == "r2.5" else 47
+    paired = release in (PILOT, OVERHAUL)
     prefix = "ulu-" + release.replace(".", "")
     yield ICON, "Launcher emblem"
     if current:
@@ -85,11 +86,11 @@ def slides(release, out):
             yield path, f"{REGIMENTS[n]} · {site.name} (location {n})"
 
 
-def extras(dist, out, images):
+def extras(dist, out, images, regiments=REGIMENTS, source_folder=CAPTURES):
     """Keep the battle originals lossless and fit the Steam preview limit."""
     with ZipFile(dist / "Unusual Locations Uncapped - RoR screenshots.zip", "w") as battles:
-        for number in REGIMENTS:
-            source = CAPTURES / "battles" / f"ulu-ror-{number}.png"
+        for number in regiments:
+            source = source_folder / "battles" / f"ulu-ror-{number:02}.png"
             battles.writestr(ZipInfo(source.name), source.read_bytes())
     steam = out / "steam"
     steam.mkdir(exist_ok=True)
@@ -98,7 +99,7 @@ def extras(dist, out, images):
         if src.stat().st_size < 1_000_000:
             continue
         target = steam / (src.stem + ".jpg")
-        for quality in (93, 90, 87, 84, 80):
+        for quality in (93, 90, 87, 84, 80, 76, 72, 68):
             subprocess.run(["magick", src, "-sampling-factor", "4:4:4", "-strip",
                             "-quality", str(quality), target], check=True)
             if target.stat().st_size < 1_000_000:
@@ -107,22 +108,25 @@ def extras(dist, out, images):
             raise ValueError(f"Workshop preview too large: {name}")
 
 
-def build(release=CURRENT):
+def build(release=RELEASE):
+    if release == RELEASE:
+        from full_gallery import run_gallery
+        return run_gallery(rebuild=True)
     out = HERE / release
     dist = HERE.parent / "dist-preview"
     out.mkdir(exist_ok=True)
-    copy = (HERE / OFFLINE).read_bytes()
-    if release != CURRENT:
-        dist /= release
-        if (dist / ARCHIVE).exists():
-            with ZipFile(dist / ARCHIVE) as previous:
-                copy = previous.read(OFFLINE)
+    dist /= release
+    if (dist / ARCHIVE).exists():
+        with ZipFile(dist / ARCHIVE) as previous:
+            copy = previous.read(OFFLINE)
+    else:
+        copy = (HERE / release / OFFLINE).read_bytes()
     if release != "r2":
         shutil.copyfile(HERE / "r2/cover.png", out / "cover.png")
     shutil.copyfile(HERE / ICON, out / ICON)
     entries = list(slides(release, out))
     gallery = [p for p, _ in entries]
-    if release == CURRENT:
+    if release == PILOT:
         assert len(set(gallery)) == len(gallery) == 75
         for number in REGIMENTS:
             index = gallery.index(f"gallery/ulu-r28-ror-{number}.png")
@@ -138,9 +142,12 @@ def build(release=CURRENT):
                        'CAPTION': 'Launcher emblem', 'DESCRIPTION': '\n'.join(description(copy.decode()))}.items():
         page = page.replace(f'@{key}@', value)
     assert not re.search(r'@[A-Z]+@|\[/?(?:url|img|b|h2)\]', page)
+    if release == PILOT:
+        page = page.replace('../' + OFFLINE, OFFLINE)
+        (out / OFFLINE).write_bytes(copy)
     (out / 'preview.html').write_text(page)
     dist.mkdir(parents=True, exist_ok=True)
-    if release == CURRENT:
+    if release == PILOT:
         extras(dist, out, gallery[1:])
     with ZipFile(dist / ARCHIVE, 'w') as z:
         z.writestr(ZipInfo('preview.html'), page.replace('../' + OFFLINE, OFFLINE))
@@ -151,5 +158,5 @@ def build(release=CURRENT):
 
 if __name__ == '__main__':
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--release", choices=("r2", "r2.1", "r2.2", "r2.3", "r2.4", "r2.5", "r2.6", PREVIOUS, CURRENT), default=CURRENT)
+    parser.add_argument("--release", choices=("r2", "r2.1", "r2.2", "r2.3", "r2.4", "r2.5", "r2.6", OVERHAUL, PILOT, RELEASE), default=RELEASE)
     build(parser.parse_args().release)

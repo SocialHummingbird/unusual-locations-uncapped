@@ -1,0 +1,58 @@
+ICON 621 929 73 64
+PANEL 695 525 400 498
+TEXT dy_title 695 526 400 47 Da Great Snotling Derby 0
+TEXT dy_secondary_title 695 565 400 31 The Short Cut 0
+TEXT description_window 695 596 400 71 There is a prize for the first wagon home. So far the stewards have only had to pay for the wheels. 0
+FX effects_list 695 667 404 329
+FX building_info_garrison_effects 691 940 350 56
+FX effect_icon 701 940 24 24
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+building_information 695 525 400 498
+ building_info_holder 695 525 400 498
+  building_information_holder 695 525 400 498
+   smoke_holder 695 525 400 221
+    panel_smoke_t 701 530 390 216
+   dy_title 695 526 400 47 Da Great Snotling Derby
+    hbar 705 559 380 14
+   dy_secondary_title 695 565 400 31 The Short Cut
+   description_window 695 596 400 71 There is a prize for the first wagon home. So far the stewards have only had to pay for the wheels.
+   effects_list 695 667 404 329
+    building_info_generic_entry0 695 667 400 68 [[col:green]][[col:green]]Charge bonus: +25% (cavalry and chariot units recruited locally in this province)[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry1 695 735 400 49 [[col:green]][[col:green]]Lords recruited in this province grant +20% Speed to cavalry and chariots in their army[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry2 695 784 400 49 [[col:red]]One building takes 25% damage every 5 turns. Next race in 5 turns[[/col]]
+    building_info_generic_entry3 695 833 400 31 [[col:yellow]]Races run: 0/3. The third race triggers a dilemma.[[/col]]
+    building_info_generic_entry4 695 864 400 31 [[col:red]]Control: -5[[/col]]
+    building_info_generic_entry5 695 895 400 49 [[col:red]]Income from all buildings: -10% (local region)[[/col]]
+    building_info_garrison_effects 691 940 350 56
+     title_parent 691 940 388 24
+      tx_enables 729 940 350 24 Provides garrison:
+      effect_icon 701 940 24 24
+     entry_parent 691 964 350 32
+      unit_1 691 964 360 40
+       unit_name 743 964 308 32 Snotling Pump Wagons
+       unit_cat_frame 715 968 26 26
+        unit_category_icon 717 970 22 22
+       garrison_size 701 971 20 20 3
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 828 1012 132 3
+      in_progress_comp 828 1012 132 3
+ROW dy_title Da Great Snotling Derby
+ROW unit_name Snotling Pump Wagons
+ROW garrison_size 3
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh2_dlc15_grn_veh_snotling_pump_wagon_0,wh2_dlc15_grn_veh_snotling_pump_wagon_0,wh2_dlc15_grn_veh_snotling_pump_wagon_0,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire derby derby nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 636x667+789+665

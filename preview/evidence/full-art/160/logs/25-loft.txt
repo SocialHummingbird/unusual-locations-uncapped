@@ -1,0 +1,43 @@
+ICON 621 929 73 64
+PANEL 695 607 400 416
+TEXT dy_title 695 608 400 47 The Pigeon Loft 0
+TEXT dy_secondary_title 695 647 400 31 Imperial Pigeon Post 0
+TEXT description_window 695 678 400 90 The birds can carry a blackpowder charge across a battlefield. The engineer has yet to convince them that the return journey is unnecessary. 0
+FX effects_list 695 768 400 228
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+building_information 695 607 400 416
+ building_info_holder 695 607 400 416
+  building_information_holder 695 607 400 416
+   smoke_holder 695 607 400 221
+    panel_smoke_t 701 612 390 216
+   dy_title 695 608 400 47 The Pigeon Loft
+    hbar 705 641 380 14
+   dy_secondary_title 695 647 400 31 Imperial Pigeon Post
+   description_window 695 678 400 90 The birds can carry a blackpowder charge across a battlefield. The engineer has yet to convince them that the return journey is unnecessary.
+   effects_list 695 768 400 228
+    building_info_generic_entry0 695 768 400 31 [[col:green]][[col:green]]Pigeon Bombs ×3 when defending this settlement[[/col]][[/col]]
+    building_info_generic_entry1 695 799 400 68 [[col:green]][[col:green]]Heroes recruited in this province gain the trait A Bird in Hand and keep one extra Pigeon Bomb per battle[[/col]][[/col]]
+    building_info_generic_entry2 695 867 400 49 [[col:green]][[col:yellow]]Each turn under siege, an 80% chance the besieging army loses 10% strength[[/col]][[/col]]
+    building_info_generic_entry3 695 916 400 49 [[col:green]][[col:red]]Otherwise (20%) the main settlement building takes 25% damage[[/col]][[/col]]
+    building_info_generic_entry4 695 965 400 31 [[col:green]][[col:red]]A sack closes the loft[[/col]][[/col]]
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 815 1012 158 3
+      in_progress_comp 815 1012 158 3
+ROW dy_title The Pigeon Loft
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire loft loft nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 636x561+789+771

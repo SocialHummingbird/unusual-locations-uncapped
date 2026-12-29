@@ -1,0 +1,115 @@
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 4 wh3_main_combi_region_altdorf 49602 trial
+served 679
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 518 646
+1330 wh_main_emp_lord wh3_main_combi_region_marienburg false 444 668
+1358 wh_dlc04_emp_arch_lector wh3_main_combi_region_marienburg false 443 658
+1439 wh_main_emp_lord wh3_main_combi_region_eilhart false 482 639
+1563 wh_main_emp_lord wh3_main_combi_region_altdorf false 526 646
+SITE ribs bones 0 nil
+besieger 487 wh_main_grn_greenskins
+TROOPS 1439 4 true
+ROW 10 10283 wh_main_emp_art_mortar 0 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,- resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+CLEARED bones true
+SITE wh3_main_combi_region_eilhart workshop workshop 0
+PHASE workshop workshop wh3_main_combi_region_eilhart
+SIEGE wh_main_grn_greenskins 1564 wh3_main_combi_region_eilhart
+TROOPS 1439 4 true
+ROW 10 10283 wh_main_emp_art_mortar 0 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,- resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+SITE workshop workshop 0 nil
+ok
+TROOPS 1439 4 true
+ROW 10 10283 wh_main_emp_art_mortar 0 20,10,6,50,20,5,24,108.42105102539,44,380,-,-,- resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 4 wh_main_emp_empire
+INVADER 4 487 633 false
+button_attack_container 1048 1138 80 80 NewState
+button_attack 1048 1138 80 80 active
+TROOPS 1439 4 true
+ROW 10 10283 wh_main_emp_art_mortar 0 20,10,6,50,20,5,24,108.42105102539,44,380,-,-,- resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+ok
+CLICK ^button_attack$ 1 button_attack active 1048 1138
+ok
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 4 wh3_main_combi_region_altdorf 49602 trial
+served 709
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 518 646
+1330 wh_main_emp_lord wh3_main_combi_region_marienburg false 444 668
+1358 wh_dlc04_emp_arch_lector wh3_main_combi_region_marienburg false 443 658
+1439 wh_main_emp_lord wh3_main_combi_region_eilhart false 482 639
+1563 wh_main_emp_lord wh3_main_combi_region_altdorf false 526 646
+TROOPS 1439 4 true
+ROW 10 10283 wh_main_emp_art_mortar 0 20,10,6,50,20,5,24,108.42105102539,44,380,-,-,- resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+SITE workshop workshop 0 nil
+ok
+ORC wh3_main_combi_region_ubersreik 496 616
+ok
+AI 4 false
+method function
+hp 15
+space 476 645
+space 484 647
+space -1 -1
+space 487 643
+ok
+GAME wh_main_emp_empire 4 wh3_main_combi_region_altdorf 49583 trial
+served 738
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 518 646
+1330 wh_main_emp_lord wh3_main_combi_region_marienburg false 444 668
+1358 wh_dlc04_emp_arch_lector wh3_main_combi_region_marienburg false 443 658
+1439 wh_main_emp_lord wh3_main_combi_region_eilhart false 482 639
+1563 wh_main_emp_lord wh3_main_combi_region_altdorf false 526 646
+ok
+LOCALTURN 5 wh_main_emp_empire
+ERROR [string "local log=......"]:1158: attempt to call method 'name' (a nil value)
+ACCEPT
+ERROR [string "local log=......"]:1158: attempt to call method 'name' (a nil value)
+null? false
+unit false true 476 645 true
+TROOPS 1439 5 true
+ROW 10 10283 wh_main_emp_art_mortar 0 20,10,6,50,20,5,24,108.42105102539,44,380,-,-,- resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+ok
+target false 487 643
+target false 484 647
+target true 493 644
+in wh3_main_combi_region_eilhart
+ok
+orc true 493 644 20
+SIEGE wh_main_grn_greenskins 1564 wh3_main_combi_region_eilhart
+ok
+ok
+SAVED stores-field
+sent
+ok
+move 493 644 false
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 5 wh_main_emp_empire
+ENDTURN 5 wh_main_emp_empire
+INVADER 5 493 644 false
+button_attack 1048 1138 80 80 hover
+target wh3_main_combi_region_eilhart
+ok
+TROOPS 1439 5 true
+ROW 10 10283 wh_main_emp_art_mortar 0 20,10,6,50,20,5,24,108.42105102539,44,380,-,-,- resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+SITE workshop workshop 0 nil
+ok
+CLICK ^button_attack$ 1 button_attack active 1048 1138
+ok
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 5 wh3_main_combi_region_altdorf 44327 trial
+served 754
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 518 646
+1330 wh_main_emp_lord wh3_main_combi_region_marienburg false 444 668
+1358 wh_dlc04_emp_arch_lector wh3_main_combi_region_marienburg false 443 658
+1439 wh_main_emp_lord wh3_main_combi_region_eilhart false 482 639
+1563 wh_main_emp_lord wh3_main_combi_region_altdorf false 526 646
+TROOPS 1439 5 true
+ROW 10 10283 wh_main_emp_art_mortar 0 20,10,6,50,20,5,24,108.42105102539,44,380,-,-,- resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+SITE workshop workshop 0 nil
+ok
+TROOPS 1439 5 true
+ROW 10 10283 wh_main_emp_art_mortar 0 20,10,6,50,20,5,24,108.42105102539,44,380,-,-,- resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+ok

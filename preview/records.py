@@ -5,6 +5,13 @@ from struct import calcsize, unpack
 
 # WH3 9.0.6 tables. s = UTF-8, o = optional UTF-8, i/q = signed, f = float, ? = bool.
 SCHEMA = {
+    "ui_unit_bullet_point_enums": (4, "ssio"),
+    "ui_unit_bullet_point_unit_overrides": (0, "ss"),
+    "battle_animations_table": (0, "ss"),
+    "culture_to_battle_animation_tables": (0, "ss"),
+    "battle_vortexs": (20, "ioiifff?fffsf?sfssoffio?fof?sdd??of"),
+    "unit_abilities_additional_ui_effects": (3, "sis"),
+    "special_ability_phases_to_additional_ui_effects_junctions": (0, "ss"),
     "campaign_effect_scopes": (2, "ssosso"),
     "effect_bonus_value_attrition_record_junctions": (0, "sss"),
     "unit_abilities": (17, "s?sosos??so?"),
@@ -20,9 +27,12 @@ SCHEMA = {
     "trait_level_effects": (0, "sssf"),
     "effect_bonus_value_unit_record_junctions": (0, "sss"),
     "effect_bonus_value_ids_unit_sets": (0, "sss"),
-    "unit_purchasable_effects_categories": (0, "ss"),
-    "unit_purchasable_effects": (2, "sssso"),
-    "unit_purchasable_effect_sets": (0, "ss?"),
+    "unit_set_unit_attribute_junctions": (0, "sss"),
+    "effect_bonus_value_unit_set_unit_attribute_junctions": (0, "sss"),
+    "unit_set_unit_ability_junctions": (0, "sss"),
+    "effect_bonus_value_unit_set_unit_ability_junctions": (0, "sss"),
+    "unit_set_special_ability_phase_junctions": (0, "sss"),
+    "effect_bonus_value_unit_set_special_ability_phase_junctions": (1, "sss"),
     "effect_bundles_to_effects_junctions": (3, "sssfs"),
     "building_chain_availability_sets": (0, "ss"),
     "building_chain_set_items": (0, "o?so"),
@@ -61,6 +71,10 @@ def string(data, wide=False):
 
 
 REFERENCE = {
+    # Historical comparisons only. The preview never emits purchase records.
+    "unit_purchasable_effects_categories": (0, "ss"),
+    "unit_purchasable_effects": (2, "sssso"),
+    "unit_purchasable_effect_sets": (0, "ss?"),
     "faction_set_effect_bundles": (0, "sss"),
     "plague_effects": (2, "soooo"),
     "land_units": (54, "isisisssosiiiioisoissssoo?ffoiiisssfoiiiiiiiis????sssoooff??"),
@@ -127,6 +141,9 @@ SCHEMA.update({
     "ancillaries": (0, "sss???iiioo???siiii?ooiio???s"),
     "ancillary_info": (0, "s"),
     "ancillary_to_effects": (0, "sssf"),
+    "ancillary_to_included_agents": (0, "ss"),
+    "banners": (1, "ss"),
+    "banners_permitted_unit_sets": (0, "ss"),
     "ancillary_types": (0, "ss"),
     "character_skill_node_sets": (0, "o?oso?oo"),
     "character_skill_node_set_items": (0, "ss?"),
@@ -139,6 +156,8 @@ SCHEMA.update({
     "campaign_character_art_sets": (7, "osooo??off"),
     "campaign_character_arts": (0, "siiosooooooooqiii"),
     "battle_entities": (39, "ssfffffffffsfffffi??fffsfssfsiif?ffiooffi?o??offis?ffffo??"),
+    "projectiles": (53, "sssosisiiifffii??ffffiiooof?ofiffoof???ioi????i????fo?ffos"),
+    "missile_weapons": (12, "s?so??"),
     "melee_weapons": (25, "iisiifsooifff?oiifo?"),
     "unit_attributes_to_groups_junctions": (2, "so"),
     "unit_description_short_texts": (0, "s"),

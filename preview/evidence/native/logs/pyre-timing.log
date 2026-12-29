@@ -1,0 +1,13 @@
+PYRE-TIMER 318700
+PYRE-TRY 320200 1500 true nil
+PYRE-EDGE 320400 1700 true 30 32 32 69 14 28 - - - - - - - resistance_ward_save=+15%,immune_to_psychology=yes 21 7 - - - - -
+PYRE-EDGE 350500 31800 false 30 32 32 69 14 28 - - - - - - - - 21 7 - - - - -
+PYRE-TRY 355300 36600 false [string "local uc,u=ctrl(side,6); local a=by(side,3); local g=ctrl(side,3)..."]:4: calling 'perform_special_ability' on bad self (error: unit '6' does not support this special ability)
+PYRE-TRY 408700 90000 false [string "local uc,u=ctrl(side,6); local a=by(side,3); local g=ctrl(side,3)..."]:4: calling 'perform_special_ability' on bad self (error: unit '6' does not support this special ability)
+PYRE-TRY 410800 92100 false [string "local uc,u=ctrl(side,6); local a=by(side,3); local g=ctrl(side,3)..."]:4: calling 'perform_special_ability' on bad self (error: unit '6' does not support this special ability)
+PYRE-TRY 413700 95000 false [string "local uc,u=ctrl(side,6); local a=by(side,3); local g=ctrl(side,3)..."]:4: calling 'perform_special_ability' on bad self (error: unit '6' does not support this special ability)
+PYRE-TRY 440600 121900 true nil
+PYRE-EDGE 440800 122100 true 30 32 32 69 14 28 - - - - - - - resistance_ward_save=+15%,immune_to_psychology=yes 21 7 - - - - -
+PYRE-TRY 442700 124000 false [string "local uc,u=ctrl(side,6); local a=by(side,3); local g=ctrl(side,3)..."]:4: calling 'perform_special_ability' on bad self (error: unit '6' does not support this special ability)
+PYRE-EDGE 470900 152200 false 30 32 32 69 14 28 - - - - - - - - 21 7 - - - - -
+PYRE-TRY 564700 246000 false [string "local uc,u=ctrl(side,6); local a=by(side,3); local g=ctrl(side,3)..."]:4: calling 'perform_special_ability' on bad self (error: unit '6' does not support this special ability)

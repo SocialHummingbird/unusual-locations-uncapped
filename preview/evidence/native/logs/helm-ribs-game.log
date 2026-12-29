@@ -1,0 +1,27 @@
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 4 wh3_main_combi_region_altdorf 49602 trial
+served 679
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 518 646
+1330 wh_main_emp_lord wh3_main_combi_region_marienburg false 444 668
+1358 wh_dlc04_emp_arch_lector wh3_main_combi_region_marienburg false 443 658
+1439 wh_main_emp_lord wh3_main_combi_region_eilhart false 482 639
+1563 wh_main_emp_lord wh3_main_combi_region_altdorf false 526 646
+castle wh3_main_combi_region_helmgart wh_main_emp_empire 487 603
+CLEARED bones true
+SITE wh3_main_combi_region_eilhart workshop workshop 0
+PHASE workshop workshop wh3_main_combi_region_eilhart
+SITE wh3_main_combi_region_helmgart ribs ribs 0
+PHASE ribs ribs wh3_main_combi_region_helmgart
+SITE workshop workshop 0 nil
+SITE ribs ribs 0 nil
+SIEGE wh_main_grn_greenskins 1564 wh3_main_combi_region_helmgart
+ok
+ok
+SAVED test-helm-ribs
+ENDTURN 4 wh_main_emp_empire
+INVADER 4 487 633 false
+button_attack 1048 1207 80 80 active
+target wh3_main_combi_region_helmgart
+ok
+CLICK ^button_attack$ 1 button_attack active 1048 1138
+ok

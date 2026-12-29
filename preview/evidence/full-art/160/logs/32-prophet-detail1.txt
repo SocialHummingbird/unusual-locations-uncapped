@@ -1,0 +1,25 @@
+ICON 621 929 73 64
+PANEL 695 558 400 465
+TEXT dy_title 695 559 400 47 The Prophet of Doom 0
+TEXT dy_secondary_title 695 598 400 31 The Last Congregation 0
+TEXT description_window 695 629 400 90 A preacher has persuaded hundreds of Flagellants that the world ends on Tuesday. The town has never been so well behaved. 0
+FX effects_list 695 719 404 277
+FX building_info_contextual_effect_entry0 695 848 410 48
+FX tx_effect_requirement 705 848 400 17
+FX effect_list 705 865 400 31
+FX entry_effect0 705 865 400 31
+FX building_info_contextual_effect_entry1 695 896 410 48
+FX tx_effect_requirement 705 896 400 17
+FX effect_list 705 913 400 31
+FX entry_effect0 705 913 400 31
+FX building_info_garrison_effects 691 940 350 56
+FX effect_icon 701 940 24 24
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+tooltip_docker 1739 1080 245 36 NewState
+effect_bundle_tooltip_hover 1193 7 24 24 default
+tooltip_default 948 779 386 88 NewState [[img:ui/campaign ui/effect_bundles/diplomacy.png]][[/img]] These totals replace the previous garris
+description_window 695 629 400 90 MainState A preacher has persuaded hundreds of Flagellants that the world ends on Tuesday. The town has never
+
+CROP 947x626+788+707

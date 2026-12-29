@@ -1,0 +1,57 @@
+ICON 621 929 73 64
+PANEL 695 518 400 505
+TEXT dy_title 695 519 400 47 A Shrine to the Great Maw 0
+TEXT dy_secondary_title 695 558 400 31 The Feast of Twelve 0
+TEXT description_window 695 589 400 90 A passing Ogre army left a stone mouth behind. The cooks have laid twelve places. There is only one guest. 0
+FX effects_list 695 679 404 317
+FX building_info_garrison_effects 691 940 350 56
+FX effect_icon 701 940 24 24
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+building_information 695 518 400 505
+ building_info_holder 695 518 400 505
+  building_information_holder 695 518 400 505
+   smoke_holder 695 518 400 221
+    panel_smoke_t 701 523 390 216
+   dy_title 695 519 400 47 A Shrine to the Great Maw
+    hbar 705 552 380 14
+   dy_secondary_title 695 558 400 31 The Feast of Twelve
+   description_window 695 589 400 90 A passing Ogre army left a stone mouth behind. The cooks have laid twelve places. There is only one guest.
+   effects_list 695 679 404 317
+    building_info_generic_entry0 695 679 400 49 [[col:green]][[col:green]]Post-battle loot +50% for your armies in this province[[/col]][[/col]]
+    building_info_generic_entry1 695 728 400 31 [[col:green]][[col:green]]Meat +15 for Ogre armies starting in this region[[/col]][[/col]]
+    building_info_generic_entry2 695 759 400 68 [[col:yellow]]Places filled 0/12. Each turn, +1 place, +1 for owning a farm or pasture and +1 for having an army in this province.[[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry3 695 827 400 68 [[col:yellow]]One-off events at 3 and 6 places. Every 12 places, your armies in this province recover 10% strength. Spare places carry over.[[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry4 695 895 400 49 [[col:red]]Growth: -40 (local province)[[/col]]
+    building_info_garrison_effects 691 940 350 56
+     title_parent 691 940 388 24
+      tx_enables 729 940 350 24 Provides garrison:
+      effect_icon 701 940 24 24
+     entry_parent 691 964 350 32
+      unit_1 691 964 360 40
+       unit_name 743 964 308 32 Ironguts
+       unit_cat_frame 715 968 26 26
+        unit_category_icon 717 970 22 22
+       garrison_size 701 971 20 20 2
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 813 1012 162 3
+      in_progress_comp 813 1012 162 3
+ROW dy_title A Shrine to the Great Maw
+ROW unit_name Ironguts
+ROW garrison_size 2
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh3_main_ogr_inf_ironguts_0,wh3_main_ogr_inf_ironguts_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire maw maw nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 636x676+789+656

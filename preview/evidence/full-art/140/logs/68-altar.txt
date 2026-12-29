@@ -1,0 +1,43 @@
+ICON 717 1037 73 64
+PANEL 791 759 400 372
+TEXT dy_title 791 760 400 46 The Altar of the Unslain Goat 0
+TEXT dy_secondary_title 791 798 400 32 A Matter of Precedence 0
+TEXT description_window 791 830 400 95 The intended sacrifice is wearing the high priest’s helmet. The priest and his assistants are dead. Nobody has volunteered to fetch it. 0
+FX effects_list 791 925 400 179
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+building_information 791 759 400 372
+ building_info_holder 791 759 400 372
+  building_information_holder 791 759 400 372
+   smoke_holder 791 759 400 221
+    panel_smoke_t 797 764 390 216
+   dy_title 791 760 400 46 The Altar of the Unslain Goat
+    hbar 801 792 380 14
+   dy_secondary_title 791 798 400 32 A Matter of Precedence
+   description_window 791 830 400 95 The intended sacrifice is wearing the high priest’s helmet. The priest and his assistants are dead. Nobody has volunteered to fetch it.
+   effects_list 791 925 400 179
+    building_info_generic_entry0 791 925 400 53 [[col:green]][[col:green]]+10 Leadership for your armies in this province[[/col]][[/col]]
+    building_info_generic_entry1 791 978 400 73 [[col:green]][[col:yellow]]Your first Lord to enter this settlement takes the Goat. Win six battles with its army for a dilemma.[[/col]][[/col]]
+    building_info_generic_entry2 791 1051 400 53 [[col:green]]Corruption: -5 (local region)[[/col]]
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 931 1120 118 3
+      in_progress_comp 931 1120 118 3
+ROW dy_title The Altar of the Unslain Goat
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+ROW dy_title Under-City Discovered! Altdorf
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire altar altar nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 580x460+832+882

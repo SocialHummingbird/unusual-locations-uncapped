@@ -1,7 +1,8 @@
 """Named field regiments, the Goat, battle phases and worldwide site data."""
 from pathlib import Path
 from struct import pack, unpack
-from locations import TRAM, LAPS, WITNESSES, WYVERN, GOAT, GOR_GUARD, FERAL
+import keepers
+from locations import KEEPERS, TRAM, LAPS, WITNESSES, WYVERN, GOAT, GOR_GUARD, FERAL
 from goat_records import add_goat
 from sixth_records import ABILITIES, PHASES
 
@@ -12,10 +13,11 @@ ROSTER = {
     WITNESSES: ("wh_dlc03_bst_inf_bestigor_herd_0","The Witnesses","They insist they arrived afterwards. One carries the General’s lunch.",1500,375),
     TRAM: ("wh_main_emp_veh_steam_tank","The Last Tram to Nuln","The last service of the evening carries an armed guard.",2500,625),
     WYVERN: (FERAL,"The Crag-Eater","The quarrymen have taught it to let go on command.",1300,325),
+    KEEPERS: (keepers.BASE, keepers.TITLE, keepers.STORY, 1200, 300),
 }
-CULTURES={LAPS:"wh_main_group_greenskins",WITNESSES:"wh_dlc03_group_beastmen",TRAM:"wh_main_group_empire"}
+CULTURES={KEEPERS:"wh_main_group_empire",LAPS:"wh_main_group_greenskins",WITNESSES:"wh_dlc03_group_beastmen",TRAM:"wh_main_group_empire"}
 AUX = ("land_units_to_battle_personalities_junctions", "unit_missile_weapon_junctions",
-       "battle_entities","melee_weapons","unit_attributes_to_groups_junctions","campaign_character_arts","agent_subtypes",
+       "projectiles","missile_weapons","battle_entities","melee_weapons","unit_attributes_to_groups_junctions","campaign_character_arts","agent_subtypes",
        "building_levels","battlefield_engines","character_skills","special_ability_phases","special_ability_to_invalid_usage_flags")
 CASTS = {
     "stamp":("Foot of Gork","wh3_dlc26_army_abilities_da_plan_foot_of_gork",1),
@@ -99,7 +101,7 @@ def add_units(t,loc,data):
                 t["unit_set_to_unit_junctions"].append((False,None,None,None,key,"wh2_main_ror_units_all"))
                 t["mercenary_pool_to_groups_junctions"].append((key,0,63739100+no,"wh_dlc04_emp_units_of_renown_pool",
                                                               "wh3_main_rogue_minor_cults",None,None))
-            t["unit_variants"].append((None,key,key,key if key in (GOAT,WITNESSES) else skin[3],key))
+            t["unit_variants"].append((None,key,key,key if key in (GOAT,WITNESSES,KEEPERS) else skin[3],key))
             for a,u,scope in data[ABILITIES]:
                 if key!=GOAT and u==source and scope=="*": t[ABILITIES].append((a,key,scope))
         if key in (LAPS,TRAM):
@@ -147,6 +149,7 @@ def add_units(t,loc,data):
             land[1],land[4],land[42],land[43]="wh2_main_body_110",45,15,10
             land[10:13]=48,46,90
             t[ABILITIES].extend([(AURA,key,"*"),(FRENZY,key,"*")])
+        elif key==KEEPERS: keepers.add_keepers(t,loc,data,main,land)
         elif key==WYVERN: land[1]="wh2_dlc10_bone_90"
         for col,kind in [(6,"historical"),(20,"short")]:
             land[col]=key
@@ -293,13 +296,14 @@ def records(t,loc,data):
         return "{"+",".join('["'+k+'"]='+repr(v) for k,v in sorted(mapping.items()))+"}"
     return "    seventh.prices = "+lua(eligible)+"\n    seventh.ruins = "+lua(ruin_for)
 
-def files():
+def files(folder=None):
     art=Path(__file__).resolve().parents[1]/"art/batch-07"
     for p in sorted((art/"ui").rglob("*.png")):
         yield p.relative_to(art).as_posix(),p.read_bytes()
     yield "script/battle/mod/ulu_witnesses.lua", Path(__file__).with_name("witnesses.lua").read_bytes()
     import goat_mesh
     yield from goat_mesh.files()
+    yield from keepers.files(folder)
     def label(text):
         return pack("<H",len(text))+text.encode()
     portrait=f"ui/portraits/portholes/no_culture/{GOAT}_0.png"

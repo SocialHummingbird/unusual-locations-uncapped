@@ -1,0 +1,45 @@
+ICON 621 929 73 64
+PANEL 695 676 400 347
+TEXT dy_title 695 677 400 47 The Anvil That Hammers Itself 0
+TEXT dy_secondary_title 695 716 400 31 The Smith’s Due 0
+TEXT description_window 695 747 400 71 It works by day and by night. On holy days it hammers rather more quietly. 0
+FX effects_list 695 818 400 178
+building_information 695 676 400 347
+ building_info_holder 695 676 400 347
+  building_information_holder 695 676 400 347
+   smoke_holder 695 676 400 221
+    panel_smoke_t 701 681 390 216
+   dy_title 695 677 400 47 The Anvil That Hammers Itself
+    hbar 705 710 380 14
+   dy_secondary_title 695 716 400 31 The Smith’s Due
+   description_window 695 747 400 71 It works by day and by night. On holy days it hammers rather more quietly.
+   effects_list 695 818 400 178
+    building_info_generic_entry0 695 818 400 49 [[col:green]][[col:green]]Armour: +10 and base weapon damage: +10% (units recruited locally in this province)[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry1 695 867 400 49 [[col:yellow]]Units recruited locally in this province: 0/10. The tenth triggers a dilemma.[[/col]]
+    building_info_generic_entry2 695 916 400 31 [[col:red]]Control: -2[[/col]]
+    building_info_generic_entry3 695 947 400 49 [[col:red]]Income from all buildings: -10% (local province)[[/col]]
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 813 1012 162 3
+      in_progress_comp 813 1012 162 3
+ROW dy_title The Anvil That Hammers Itself
+ROW dy_title Path to Victory Reikland
+ROW dy_title Mission Issued! Engage the Enemy
+ROW dy_title The Black Coach Altdorf
+ROW dy_title A Dwarfen Engineers’ Workshop Karaz-a-Karak
+ROW dy_title A Blood Dragon’s Challenge Helmgart
+ROW dy_title A Wyvern’s Nest Bloodpeak
+ROW dy_title The Frozen Mammoth Troll Fjord
+ROW dy_title A Doom Diver Proving Ground Gnashrak's Lair
+ROW dy_title A Pilgrims’ Encampment Montfort
+ROW dy_title A Greenskin Fightin’ Pit Barak Varr
+ROW dy_title A Refugee Quarter Essen
+ROW dy_title The Anvil That Hammers Itself Nuln
+ROW dy_title Da Great Snotling Derby Grunburg
+ROW dy_title The Ribcage of Something Enormous Weismund
+UNITS wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire anvil anvil nil nil 0 nil 67000
+
+ISSUES []
+CROP 636x472+789+860

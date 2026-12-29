@@ -1,0 +1,51 @@
+ICON 621 929 73 64
+PANEL 695 400 400 623
+TEXT dy_title 695 401 400 47 The Bones of the Storm 0
+TEXT dy_secondary_title 695 440 400 31 Eight Good Reasons 0
+TEXT description_window 695 471 400 71 A Dragon Ogre Shaggoth lay here. Every thunderclap sets the bones humming. 0
+FX effects_list 695 542 400 454
+building_information 695 400 400 623
+ building_info_holder 695 400 400 623
+  building_information_holder 695 400 400 623
+   smoke_holder 695 400 400 221
+    panel_smoke_t 701 405 390 216
+   dy_title 695 401 400 47 The Bones of the Storm
+    hbar 705 434 380 14
+   dy_secondary_title 695 440 400 31 Eight Good Reasons
+   description_window 695 471 400 71 A Dragon Ogre Shaggoth lay here. Every thunderclap sets the bones humming.
+   effects_list 695 542 400 454
+    building_info_generic_entry0 695 542 400 31 [[col:green]][[col:green]]+40 armour when defending this settlement[[/col]][[/col]]
+    building_info_generic_entry1 695 573 400 49 [[col:green]]Exotic Animals resource production: 10 cages (local region)[[/col]]
+    building_info_generic_entry2 695 622 400 49 [[col:green]][[col:green]]Armour: +24 (units recruited locally in this province)[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry3 695 671 400 49 [[col:green]][[col:green]]Chain Lightning: 3 uses per battle (all armies in this province)[[/col]][[/col]]
+    building_info_generic_entry4 695 720 400 31 [[col:green]][[col:red]]Demolition costs 15,000 gold[[/col]][[/col]]
+    building_info_generic_entry5 695 751 400 49 [[col:red]]Chaos Undivided corruption: +5 (local region)[[/col]]
+    building_info_generic_entry6 695 800 400 49 [[col:red]]Khorne corruption: +5 (local region)[[/col]]
+    building_info_generic_entry7 695 849 400 49 [[col:red]]Nurgle corruption: +5 (local region)[[/col]]
+    building_info_generic_entry8 695 898 400 49 [[col:red]]Slaanesh corruption: +5 (local region)[[/col]]
+    building_info_generic_entry9 695 947 400 49 [[col:red]]Tzeentch corruption: +5 (local region)[[/col]]
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 833 1012 123 3
+      in_progress_comp 833 1012 123 3
+ROW dy_title The Bones of the Storm
+ROW dy_title Path to Victory Reikland
+ROW dy_title Mission Issued! Engage the Enemy
+ROW dy_title The Black Coach Altdorf
+ROW dy_title A Dwarfen Engineers’ Workshop Karaz-a-Karak
+ROW dy_title A Blood Dragon’s Challenge Helmgart
+ROW dy_title A Wyvern’s Nest Bloodpeak
+ROW dy_title The Frozen Mammoth Troll Fjord
+ROW dy_title A Doom Diver Proving Ground Gnashrak's Lair
+ROW dy_title A Pilgrims’ Encampment Montfort
+ROW dy_title A Greenskin Fightin’ Pit Barak Varr
+ROW dy_title A Refugee Quarter Essen
+ROW dy_title The Anvil That Hammers Itself Nuln
+ROW dy_title Da Great Snotling Derby Grunburg
+ROW dy_title The Ribcage of Something Enormous Weismund
+UNITS wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs bones nil nil 0 nil 67000
+
+ISSUES []
+CROP 636x828+789+504

@@ -1,0 +1,20 @@
+GOAT 1362 ulu_unslain_goat false
+subpanel_character 23 887 180 180 NewState
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 57928
+RIGHT tram false 0 true
+RIGHT derby false 0 true
+RIGHT nest false 0 true
+RIGHT coach false 0 true
+RIGHT altar false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+POOL tram ulu_emp_veh_last_tram
+POOL derby ulu_grn_veh_last_lap
+POOL altar ulu_bst_inf_witnesses
+unit_information_parent 0 0 1984 1116 default
+unit_information -2 255 293 607 NewState
+magic_effect_porthole 0 863 228 228 default
+porthole_mask 0 858 242 258 default
+porthole_top 0 886 59 70 NewState
+
+CROP 2560x1440+0+0

@@ -1,0 +1,444 @@
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 1 wh3_main_combi_region_altdorf 67000 trial
+served 468
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+OWN wh3_main_combi_region_altdorf wh_main_emp_empire
+0 wh_main_special_settlement_altdorf_5_emp
+1 wh_main_emp_port_1
+2 wh_main_emp_barracks_3
+3 wh_main_emp_stables_2
+4 wh_main_emp_forges_3
+5 empty
+6 empty
+7 empty
+8 empty
+9 empty
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+ok
+ACCEPT
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+ok
+SITE wh3_main_combi_region_altdorf coach coach 0
+PHASE coach coach wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 0 nil 67000
+ERROR [string "local log=......"]:556: attempt to call method 'quantity' (a nil value)
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 0 nil 67000
+units 122 wh_main_emp_empire wh3_main_combi_region_altdorf 66 9 524 648 false
+units 350 wh_main_emp_empire_separatists wh3_main_combi_region_altdorf 243 6 535 630 false
+saved_data table: 000000004C993698
+creation_event function: 000000004C7C4538
+chance_if_valid 10
+ulu_type coach
+slot_key wh3_main_slot_set_minor_cult_63732009
+key mc_ulu_coach
+condition function: 000000004C7ADC48
+is_valid function: 000000004C7ADA90
+complete_on_removal true
+intro_incident_key ulu_intro_coach
+valid_from_turn 20
+ok
+ok
+SAVED coach-zero
+spawn wh3_main_combi_region_altdorf 520 645
+enemy 1065
+ok
+units 122 wh_main_emp_empire wh3_main_combi_region_altdorf 66 9 524 648 false
+units 350 wh_main_emp_empire_separatists wh3_main_combi_region_altdorf 243 6 535 630 false
+units 1065 wh2_dlc09_tmb_dune_kingdoms wh3_main_combi_region_altdorf 949 2 520 645 false
+valid nil
+attacking wh_main_emp_empire wh2_dlc09_tmb_dune_kingdoms true wh3_main_combi_region_altdorf
+ok
+ok
+button_autoresolve 991 1163 55 55 active
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 0 nil 67000
+true
+ok
+CLICK ^button_autoresolve$ 1 button_autoresolve active 991 1163
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 0 nil 67715
+ok
+battle true wh3_main_combi_region_altdorf land_ambush true true false
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 1 nil 67715
+ok
+ACCEPT
+destination 122 550 615
+spawn wh3_main_combi_region_grunburg 555 626
+enemy 1067
+ok
+attacking wh_main_emp_empire wh2_dlc09_tmb_dune_kingdoms true wh3_main_combi_region_grunburg
+ok
+button_autoresolve 991 1213 55 55 9
+ok
+CLICK ^button_autoresolve$ 1 button_autoresolve active 991 1163
+ok
+battle true wh3_main_combi_region_grunburg land_ambush true true false
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 1 nil 68429
+ACCEPT
+ok
+destination 122 518 646
+spawn wh3_main_combi_region_altdorf 526 642
+enemy 1069
+ok
+attacking wh_main_emp_empire wh2_dlc09_tmb_dune_kingdoms true wh3_main_combi_region_altdorf
+ok
+ok
+button_autoresolve 991 1163 55 55 9
+ok
+CLICK ^button_autoresolve$ 1 button_autoresolve active 991 1163
+ok
+battle true wh3_main_combi_region_altdorf land_ambush true true false
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 2 nil 69144
+ACCEPT
+ok
+ok
+SAVED coach-two
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 2 nil 69144
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+ok
+spawn wh3_main_combi_region_altdorf 526 642
+enemy 1071
+ok
+units 350 wh_main_emp_empire_separatists wh3_main_combi_region_altdorf 243 6 535 630 false
+units 122 wh_main_emp_empire wh3_main_combi_region_altdorf 66 9 518 646 false
+units 1071 wh2_dlc09_tmb_dune_kingdoms wh3_main_combi_region_altdorf 952 2 526 642 false
+attacking wh_main_emp_empire_separatists wh2_dlc09_tmb_dune_kingdoms true wh3_main_combi_region_altdorf
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 2 nil 69144
+ok
+CLICK ^button_autoresolve$ 1 button_autoresolve active 991 1163
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 2 nil 69599
+ok
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach coach ulu_coach 3 nil 69599
+battle true wh3_main_combi_region_altdorf land_ambush true true false
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach coach ulu_coach 3 nil 69599
+button_txt 878 234 420 51 active A Knock from Inside
+button_txt 675 715 325 51 active Open the door
+button_txt 1175 715 325 51 active Burn the coach
+dilemma_active 898 599 1080 723 NewState
+dilemma 548 255 1080 723 NewState
+dilemma_list 568 690 1040 288 NewState
+CcoCdirEventsDilemmaChoiceDetailRecordulu_coachFIRST 588 705 500 217 wh3
+CcoCdirEventsDilemmaChoiceDetailRecordulu_coachSECOND 1088 705 500 258 wh3
+choice_button 638 715 400 51 active
+choice_button 1138 715 400 51 active
+ok
+ok
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach coach ulu_coach 3 nil 69599
+ok
+SAVED coach-pending
+SAVED coach-pending
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach remains nil nil 3 nil 69599
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire V 0 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire V 0 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 0 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 18
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1062 16864 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1073 16871 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach remains nil nil 3 nil 69599
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 518 646
+ok
+ok
+ok
+ok
+LandUnit 0 768 1022 wh_main_emp_cha_karl_franz_0 nil
+LandUnit 1 828 1022 wh_main_emp_inf_halberdiers nil
+LandUnit 2 888 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 3 948 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 4 1008 1022 wh2_dlc13_emp_inf_greatswords_ror_0 nil
+LandUnit 5 1068 1022 wh_main_emp_inf_handgunners nil
+LandUnit 6 1128 1022 wh_main_emp_inf_handgunners nil
+LandUnit 7 1188 1022 wh_main_emp_cav_reiksguard nil
+LandUnit 8 1248 1022 wh_main_emp_art_mortar nil
+button_mercenary_recruit_renown 1117 1163 55 55 active
+mercenary_recruitment_button_container 1062 1163 827 478 default
+button_mercenary_recruit_imperial_supply 1062 1163 55 55 active
+button_mercenary_recruit_renown 1117 1163 55 55 active
+recruitment_docker 735 290 706 1207 NewState
+ogre_camp_recruitment_panel_docker 805 974 820 666 NewState
+button_recruitment 1003 1163 55 55 active
+mercenary_recruitment_button_container 1062 1163 827 478 default
+ok
+CLICK ^button_mercenary_recruit_renown$ 1 button_mercenary_recruit_renown active 1117 1163
+ok
+ulu_emp_inf_keepers_of_the_pyre_mercenary 762 557 87 184 active
+button_hire_mercenary 916 898 398 52 inactive
+ok
+HOVER 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 8 617
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach remains nil nil 3 nil 69599
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ulu_emp_inf_keepers_of_the_pyre_mercenary 762 557 87 184 13
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_66_0_300_1200resistance_magic_30 153 904 28 28 11
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_66_0_300_1200unbreakable_0 124 904 28 28 11
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_66_0_300_1200mounted_fire_move_0 95 904 28 28 11
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_66_0_300_1200hide_forest_0 66 904 28 28 11
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_66_0_300_1200guerrilla_deploy_0 37 904 28 28 11
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_66_0_300_1200ulu_light_the_pyre_0 8 904 28 28 11
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_66_0_300_1200guerrilla_deploy_0 37 904 28 28 11
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_66_0_300_1200mounted_fire_move_0 95 904 28 28 11
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_66_0_300_1200unbreakable_0 124 904 28 28 11
+ok
+CLICK keepers_of_the_pyre_mercenary$ 1 ulu_emp_inf_keepers_of_the_pyre_mercenary hover 762 557
+ok
+button_hire_mercenary 916 898 398 52 active
+CLICK button_hire_mercenary$ 1 button_hire_mercenary active 916 898
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach remains nil nil 3 nil 68399
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+UNIT 122 8098 ulu_emp_inf_keepers_of_the_pyre  0 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 0
+ok
+LandUnit 0 768 1022 wh_main_emp_cha_karl_franz_0 nil
+LandUnit 1 828 1022 wh_main_emp_inf_halberdiers nil
+LandUnit 2 888 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 3 948 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 4 1008 1022 wh2_dlc13_emp_inf_greatswords_ror_0 nil
+LandUnit 5 1068 1022 ulu_emp_inf_keepers_of_the_pyre nil
+LandUnit 6 1128 1022 wh_main_emp_inf_handgunners nil
+LandUnit 7 1188 1022 wh_main_emp_inf_handgunners nil
+LandUnit 8 1248 1022 wh_main_emp_cav_reiksguard nil
+LandUnit 9 1308 1022 wh_main_emp_art_mortar nil
+ok
+ok
+SAVED pyre-hired
+CLICK ^button_mercenary_recruit_renown$ 1 button_mercenary_recruit_renown active 1117 1163
+ok
+ulu_emp_inf_keepers_of_the_pyre_mercenary 762 557 87 184 inactive
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_66_0_300_1200resistance_magic_30 153 904 28 28 passive
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_66_0_300_1200unbreakable_0 124 904 28 28 passive
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_66_0_300_1200mounted_fire_move_0 95 904 28 28 passive
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_66_0_300_1200hide_forest_0 66 904 28 28 passive
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_66_0_300_1200guerrilla_deploy_0 37 904 28 28 passive
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_66_0_300_1200ulu_light_the_pyre_0 8 904 28 28 active
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach remains nil nil 3 nil 68399
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ulu_emp_inf_keepers_of_the_pyre_mercenary 762 557 87 184 inactive
+button_mercenary_recruit_renown 1117 1163 55 55 selected
+button_hire_mercenary 916 898 398 52 inactive
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach remains nil nil 3 nil 68399
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ammo The amount of ammunition this unit can carry into battle.
+
+Once this has been exhausted the unit will be forced to switch to melee to continue fighting.
+
+After the battle, ammunition is fully replenished. 0
+melee_attack This determines the chance of a successful hit on the enemy when the unit is engaged in melee.
+
+Battle-hardened troops will gain experience through melee, improving this skill. 0
+missile_damage_over_time The damage caused by a missile attack, split between base and armour piercing.
+
+Armour-piercing damage is always applied, base damage can be blocked by armour.
+
+ Base Missile Damage: 12
+ Armour-Piercing Missile Damage: 2
+ Reload Time: 9.0 seconds
+
+Damage value shown is damage over 10 seconds 6
+ok
+CLICK ^button_mercenary_recruit_renown$ 1 button_mercenary_recruit_renown selected 1117 1163
+CLEARED remains true
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 68399
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+SITE wh3_main_combi_region_ubersreik pilgrims pilgrims 0
+PHASE pilgrims chapel wh3_main_combi_region_ubersreik
+SITE wh3_main_combi_region_grunburg ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_grunburg
+SITE wh3_main_combi_region_eilhart ice ice 0
+PHASE ice thaw wh3_main_combi_region_eilhart
+SITE wh3_main_combi_region_altdorf range range 0
+PHASE range waaagh wh3_main_combi_region_altdorf
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ok
+wh_main_emp_cav_empire_knights_recruitable 1599 714 87 184 active
+wh_main_emp_cav_empire_knights_recruitable 1599 714 87 184 active
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable active 1599 714
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range waaagh nil nil 0 nil 68399
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+wh_main_emp_art_mortar_recruitable 2328 714 87 184 active
+CLICK mortar_recruitable$ 1 wh_main_emp_art_mortar_recruitable active 2328 714
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+ok
+QUEUE 1 3 0 66524
+CLEARED bones true
+CLEARED thaw true
+CLEARED chapel true
+CLEARED waaagh true
+wh_main_emp_cav_empire_knights_recruitable 1599 714 87 184 active
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable active 1599 714
+ok
+wh_main_emp_art_mortar_recruitable 2328 714 87 184 active
+CLICK mortar_recruitable$ 1 wh_main_emp_art_mortar_recruitable active 2328 714
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+ok
+SITE wh3_main_combi_region_grunburg ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_grunburg
+SITE wh3_main_combi_region_eilhart ice ice 0
+PHASE ice thaw wh3_main_combi_region_eilhart
+SITE wh3_main_combi_region_ubersreik derby derby 0
+PHASE derby circuit wh3_main_combi_region_ubersreik
+SITE wh3_main_combi_region_altdorf range range 0
+PHASE range waaagh wh3_main_combi_region_altdorf
+wh_main_emp_cav_empire_knights_recruitable 1599 714 87 184 active
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable active 1599 714
+ok
+wh_main_emp_art_mortar_recruitable 2328 714 87 184 active
+CLICK mortar_recruitable$ 1 wh_main_emp_art_mortar_recruitable active 2328 714
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+ok
+QUEUE 1 9 0 62774
+UNIT 122 8098 ulu_emp_inf_keepers_of_the_pyre  0 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 0
+ok
+ok
+SAVED corrected-orders
+QUEUE 1 9 0 62774
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 122 564 wh_main_emp_art_mortar  0 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,- 0
+UNIT 122 8098 ulu_emp_inf_keepers_of_the_pyre  0 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 0
+SITE ribs bones 0 nil
+SITE range waaagh 0 nil
+SITE derby circuit 0 nil
+SITE ice thaw 0 nil
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range waaagh nil nil 0 nil 62774
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+QUEUE 1 9 0 62639
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 122 564 wh_main_emp_art_mortar  0 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,- 0
+UNIT 122 8098 ulu_emp_inf_keepers_of_the_pyre  0 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 0
+ok
+QUEUE 2 0 0 64428
+UNIT 122 9231 wh_main_emp_cav_empire_knights province_recruitment 2 134,28,32,82,78,62,30,-,-,-,-,-,- 0
+UNIT 122 9234 wh_main_emp_cav_empire_knights province_recruitment 2 110,28,32,72,78,48,30,-,-,-,-,-,- 0
+UNIT 122 9237 wh_main_emp_cav_empire_knights province_recruitment 2 134,28,32,82,78,72,30,-,-,-,-,-,- 0
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 122 9233 wh_main_emp_inf_swordsmen province_recruitment 0 54,32,32,70,30,14,28,-,-,-,-,-,- 0
+UNIT 122 9236 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 122 9239 wh_main_emp_inf_swordsmen province_recruitment 0 54,32,32,70,30,14,28,-,-,-,-,-,- 0
+UNIT 122 564 wh_main_emp_art_mortar  0 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,- 0
+UNIT 122 9232 wh_main_emp_art_mortar province_recruitment 0 44,10,6,60,20,5,24,108.42105102539,26,380,-,-,- 0
+UNIT 122 9235 wh_main_emp_art_mortar province_recruitment 0 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,- 0
+UNIT 122 9238 wh_main_emp_art_mortar province_recruitment 0 44,10,6,60,20,5,24,108.42105102539,26,380,-,-,- 0
+UNIT 122 8098 ulu_emp_inf_keepers_of_the_pyre  0 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 0
+ACCEPT
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range waaagh nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 11
+ok
+ACCEPT
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1062 16864 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1076 16874 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+CLEARED waaagh true
+CLEARED bones true
+CLEARED circuit true
+CLEARED thaw true
+ok
+ok
+SAVED corrected-arrival
+SITE wh3_main_combi_region_altdorf coach coach 0
+PHASE coach coach wh3_main_combi_region_altdorf
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 2 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ok
+SAVED coach-two-new
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ok
+SAVED coach-zero-new
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach coach nil 3 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ok
+SAVED coach-request
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach coach nil 3 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach coach ulu_coach 3 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+choice_button 638 715 400 51 active
+choice_button 1138 715 400 51 active
+ok
+CLICK ^choice_button$ 2 choice_button active 638 715
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach retinue nil nil 3 3 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1062 16864 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1076 16874 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1328 16987 wh_main_vmp_vampire_death wh3_main_combi_region_altdorf false false
+PERSON 1329 16988 wh_main_vmp_wight_king wh3_main_combi_region_altdorf false false
+PERSON 1330 16989 wh_main_vmp_banshee wh3_main_combi_region_altdorf false false
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+ok
+ok
+SAVED coach-open-test

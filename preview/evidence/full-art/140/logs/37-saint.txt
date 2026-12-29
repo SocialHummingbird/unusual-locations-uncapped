@@ -1,0 +1,43 @@
+ICON 717 1037 73 64
+PANEL 791 768 400 363
+TEXT dy_title 791 769 400 46 The Relic of Saint Someone 0
+TEXT dy_secondary_title 791 807 400 32 The Custodians of the Hand 0
+TEXT description_window 791 839 400 75 Pilgrims flock to see a saint’s left hand. Three neighbouring chapels claim to have it too. 0
+FX effects_list 791 914 400 190
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+building_information 791 768 400 363
+ building_info_holder 791 768 400 363
+  building_information_holder 791 768 400 363
+   smoke_holder 791 768 400 221
+    panel_smoke_t 797 773 390 216
+   dy_title 791 769 400 46 The Relic of Saint Someone
+    hbar 801 801 380 14
+   dy_secondary_title 791 807 400 32 The Custodians of the Hand
+   description_window 791 839 400 75 Pilgrims flock to see a saint’s left hand. Three neighbouring chapels claim to have it too.
+   effects_list 791 914 400 190
+    building_info_generic_entry0 791 914 400 73 [[col:green]][[col:yellow]]A visit from a non-player Empire, Bretonnian or Kislevite army triggers a dilemma while a religious building stands here[[/col]][[/col]]
+    building_info_generic_entry1 791 987 400 53 [[col:green]][[col:red]]The relic leaves if the last religious building here is lost[[/col]][[/col]]
+    building_info_generic_entry2 791 1040 400 32 [[col:green]][[col:green]]+200 gold at the start of your turn[[/col]][[/col]]
+    building_info_generic_entry3 791 1072 400 32 [[col:green]]Control: +5[[/col]]
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 925 1120 131 3
+      in_progress_comp 925 1120 131 3
+ROW dy_title The Relic of Saint Someone
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire saint saint nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 580x450+832+892

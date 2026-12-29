@@ -1,0 +1,45 @@
+ICON 717 1037 73 64
+PANEL 791 632 400 499
+TEXT dy_title 791 633 400 46 A Pocket of Stolen Time 0
+TEXT dy_secondary_title 791 671 400 32 Borrowed Hours 0
+TEXT description_window 791 703 400 75 The builders finished the hall on Tuesday. Next week they intend to start on the foundations. 0
+FX effects_list 791 778 400 326
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+building_information 791 632 400 499
+ building_info_holder 791 632 400 499
+  building_information_holder 791 632 400 499
+   smoke_holder 791 632 400 221
+    panel_smoke_t 797 637 390 216
+   dy_title 791 633 400 46 A Pocket of Stolen Time
+    hbar 801 665 380 14
+   dy_secondary_title 791 671 400 32 Borrowed Hours
+   description_window 791 703 400 75 The builders finished the hall on Tuesday. Next week they intend to start on the foundations.
+   effects_list 791 778 400 326
+    building_info_generic_entry0 791 778 400 53 [[col:green]][[col:yellow]]Each turn has an equal chance of accelerated or reversed time.[[/col]][[/col]]
+    building_info_generic_entry1 791 831 400 73 [[col:green]][[col:red]]Accelerated time. +200 unit experience per turn in this region. −20% provincial replenishment.[[/col]][[/col]]
+    building_info_generic_entry2 791 904 400 94 [[col:green]][[col:red]]Your first spellcaster to enter this province gains Outside of Time and one Dance of Despair per battle, but returns critically wounded. The pocket vanishes.[[/col]][[/col]]
+    building_info_generic_entry3 791 998 400 53 [[col:green]]Growth: +100 (local province)[[/col]]
+    building_info_generic_entry4 791 1051 400 53 [[col:green]]Construction time: -50% for all buildings (local province)[[/col]]
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 929 1120 123 3
+      in_progress_comp 929 1120 123 3
+ROW dy_title A Pocket of Stolen Time
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+ROW dy_title Under-City Discovered! Altdorf
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire pocket pocket nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 580x610+832+732

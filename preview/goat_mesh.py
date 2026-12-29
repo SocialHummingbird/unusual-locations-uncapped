@@ -137,8 +137,8 @@ class Mesh:
         ball(0,1.428,.966,.084,.024,.06,4,27)
         return self
 
-    def export(self):
-        rig=b'bigcat04b' if self.cam else b'stag01'
+    def export(self,rig=None):
+        rig=rig or (b'bigcat04b' if self.cam else b'stag01')
         header=bytearray(940)
         ident=pack('<12f',1,0,0,0,0,1,0,0,0,0,1,0)
         header[640:784]=ident*3

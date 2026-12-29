@@ -1,0 +1,141 @@
+{
+  "baseline": "r2.8",
+  "attempts": [
+    {
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Use case: style-transfer. One 16:9 wide, full-bleed illustrated discovery scene, viewed at 380 × 214 pixels.\nImage 1 — Target, the current Second Muster. Keep only the joke of a dead soldier waiting for his pay. Completely repaint it.\nImage 2 — Vanilla Nagash Diplomacy. Primary visual reference for the limited brown palette, the surface and small tonal range, the meagre light and broken ink work, skeletons and the perspective across a table.\nImage 3 — Vanilla Empire Messenger. Primary visual reference for period clothing, the size of the figures and their soft half-lost contours. Match the worn painting technique of these two originals as closely as possible.\nA single dryly comic incident. In a dim soldiers' pay tent, a balding Old World quartermaster at left has his quill frozen just above the open page of a huge payroll ledger on a trestle table. He looks sideways in profound weariness at the outstretched, unmistakably skeletal hand of a single long-dead armoured infantryman at right in a battered old kettle helmet. The bare, articulated finger bones of its palm-up hand reach above the book towards the quill, demanding pay. A queue of more dead troops barely suggested in the smoke behind it. The ledger, quill and skeletal hand in the middle distance are the clearest cluster of marks. Half-length figures, quiet negative space, rough scumbled earth and dark umber washes, the two faces and knuckles catching rubbed yellow ochre light, pale strokes almost wiped away on a single stained, grainy parchment ground edge to edge. Keep the restraint and economy of images 2 and 3, even in the faces. No lettering, no captions, no frames, no decorative borders, no bright red or blue, no magic glow, no polished outlines or saturated storybook colour, no white edges.",
+        "referenced_image_paths": [
+          "r28/e06.png",
+          "diplomacy.png",
+          "messenger.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Target, the current Second Muster",
+        "Vanilla Nagash Diplomacy",
+        "Vanilla Empire Messenger"
+      ],
+      "key": "e06",
+      "id": "e06-01",
+      "master": "masters/paintings/second_muster.png",
+      "output": "ui/eventpics/all/ulu_second_muster.png",
+      "inputs": [
+        {
+          "file": "r28/e06.png",
+          "role": "r28",
+          "internal": "ui/eventpics/all/ulu_second_muster.png",
+          "sha256": "1691478c6b1a24dd9ed3116a8d41be408d9bc5d13ce183a5ef6dca1dda26a66f"
+        },
+        {
+          "file": "diplomacy.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/nag/diplomacy.png",
+          "sha256": "52a334a5094b27031adbeea483cca19bc46753c0df035d8bd970843b3eae4443"
+        },
+        {
+          "file": "messenger.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/emp/messenger.png",
+          "sha256": "1a7779eba6bda9002ac0c788e615db1bba361be59e36a8f4595303b3ebb91ebe"
+        }
+      ],
+      "wh": 380,
+      "generation": "exec-d6f5cf1c-6fe7-4251-a50c-879de827db10.png",
+      "sha256": "5723aa1e408a75502335a2250716928c8b9f69f9972e6423e8cf3f256b292fd1",
+      "selected": true,
+      "export_sha256": "3d5fcc769f6dac8c0d5a65c465480d95b0f5f9016d0d099e01c1d8fc4f59d25c"
+    },
+    {
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Use case: style-transfer. Square transparent game building stamp.\nImage 1 — Target, the current Second Muster building icon. Keep its diagonal gesture but replace the armoured fist with exposed skeletal fingers.\nImage 2 — Vanilla The Cabal. Match this ancient woodblock print's silhouette, economy of shading, hand anatomy and worn dark sepia ink.\nImage 3 — Vanilla Unearthed Tomb. Match the ink coverage, scratchy small strokes and broken outer edges.\nA skeletal hand coming up from the lower left, two long knobbly finger bones and a thumb pinching a single round coin between their tips at upper right. Show visibly separate elongated bone segments, negative space in the palm, ragged wrist ending at a cuff. Clearly distinguish ONE pale muted antique gold coin with an ink rim, just under one third of the whole icon width, mostly visible face-on with one tiny stamped star and no lettering. Light, dry warm charcoal strokes and small areas of solid dark ink, negative space like the two original references, restrained crumbling shadows between the bones. Big simple silhouette at 74 × 74. Centre it, occupy 88% of the canvas. Leave narrow clear margins on all sides. The light areas between ink strokes are transparent. Genuinely transparent background. No parchment rectangle, black fill, frames, medallion background, gradients, scenery, lens reflections, glow, text or labels.",
+        "referenced_image_paths": [
+          "r28/i06.png",
+          "minor_cult_the_cabal.png",
+          "minor_cult_unearthed_tomb.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Target, the current Second Muster building icon",
+        "Vanilla The Cabal",
+        "Vanilla Unearthed Tomb"
+      ],
+      "key": "i06",
+      "id": "i06-01",
+      "master": "masters/stamps/second_muster.png",
+      "output": "ui/buildings/icons/ulu_second_muster.png",
+      "inputs": [
+        {
+          "file": "r28/i06.png",
+          "role": "r28",
+          "internal": "ui/buildings/icons/ulu_second_muster.png",
+          "sha256": "c3c9da6a060da62f9cf26537866411bbbb2bd479fb42dab1e8853197dc793eaf"
+        },
+        {
+          "file": "minor_cult_the_cabal.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/minor_cult_the_cabal.png",
+          "sha256": "8ffdb5096ef60fe2e72509aafa9de3a9ed554d3dcf30166adc7c5be06c53eb47"
+        },
+        {
+          "file": "minor_cult_unearthed_tomb.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/minor_cult_unearthed_tomb.png",
+          "sha256": "7eb0703f6870d941bd2db6a0cab02aaaa072a19bb715debd210d6bbd651af687"
+        }
+      ],
+      "wh": 74,
+      "generation": "exec-8dfe2b9b-4210-446a-a19c-696b97e71a41.png",
+      "sha256": "5a4e6cd32ee23db88a5afbb92fc96f9e7b129ef6607ad86e57cec27abdb7a1f1",
+      "selected": true,
+      "export_sha256": "5012a73bddf5e218d1853a660f76f621447a7de836ff9ba06f052e202a205733"
+    },
+    {
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Use case: stylized-concept. One very small round campaign inventory icon for a dark fantasy strategy game, square transparent PNG.\nImage 1 — Vanilla Dead Man’s Chest. Primary reference for scale, circular silhouette, thick black edge-vignette fading to transparent corners, cool teal painted light, worn metal, chiselled dark lines.\nImage 2 — Vanilla Standard of the Undying Legion. Reference for the high-contrast ochre and ivory details, simplified painted surfaces, shape separation at a tiny 59 × 59 pixel display size.\nThe Quartermaster’s Ledger. In the middle of a deep teal smoky circular glow, show one chunky CLOSED worn brown leather account book, gold page edges on the right, slightly tilted in perspective with a tarnished golden clasp and ivory skull badge fixed to the cover. A single ivory quill peeks up diagonally from between the pages. Keep the chunky book and pale badge the clear focus. Match the visual scale, brushwork, edge treatment and limited colour palette of the examples. The roundel should fill the square, touch all four side midpoints and have transparent corners. Render actual alpha. No added frame, banner, person, lettering, numbers or watermark.",
+        "referenced_image_paths": [
+          "wh2_dlc11_anc_magic_standard_dead_mans_chest.png",
+          "wh2_dlc09_anc_magic_standard_standard_of_the_undying_legion.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Vanilla Dead Man’s Chest",
+        "Vanilla Standard of the Undying Legion"
+      ],
+      "key": "l06",
+      "id": "l06-01",
+      "master": "masters/ancillaries/quartermasters_ledger.png",
+      "output": "ui/campaign ui/ancillaries/ulu_quartermasters_ledger.png",
+      "inputs": [
+        {
+          "file": "wh2_dlc11_anc_magic_standard_dead_mans_chest.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/campaign ui/ancillaries/wh2_dlc11_anc_magic_standard_dead_mans_chest.png",
+          "sha256": "cf6a35196ee54e5d828c4a7b6b9c32619c30fb768881f89a98ee3607fab088d3"
+        },
+        {
+          "file": "wh2_dlc09_anc_magic_standard_standard_of_the_undying_legion.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/campaign ui/ancillaries/wh2_dlc09_anc_magic_standard_standard_of_the_undying_legion.png",
+          "sha256": "8f5ec596ba5e8abb51c8cc7440e4da123da956360427b14ac2abe3a2f76fa62c"
+        }
+      ],
+      "wh": 59,
+      "generation": "exec-34c1407b-b9e9-4352-aa5f-a9abd920c79c.png",
+      "sha256": "8197e9c136aa2282843e9286a35eaaa3d5d71673cede68f13f17f8ba5a75980a",
+      "selected": true,
+      "export_sha256": "bff2cd916acb1d16d35f8c0150a9b1ed7a8f5d71dc50c2ed32c978dd2d57cfdd"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+game_startup_mode campaign_load "ulu-skv-start.save";
+mod "zz_ulu_paths_trial.pack";
+mod "uncapped_recruitment.pack";

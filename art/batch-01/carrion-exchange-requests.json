@@ -1,0 +1,216 @@
+{
+  "baseline": "r2.8",
+  "attempts": [
+    {
+      "key": "e03",
+      "id": "e03-01",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Use case: style-transfer.\nImage 1 — Target, the mod’s previous Carrion Exchange scene. Preserve the story, the arrangement of soldier, vendor and dented helmet, no other surface treatment.\nImage 2 — Vanilla Imperial Supplies. Primary reference for brushwork, colours, broken grain, scale of the wagon, tarnished surfaces and the buildings lost in dust.\nImage 3 — Vanilla High Elf Land Defeat. Follow the stained, abraded vellum surface from edge to edge, the way shadows are blocked in and the equipment emerges from haze.\nRepaint in the exact subdued visual language of images 2 and 3. A wide rectangular 16:9 narrative painting for a 380 × 214 in-game event picture. At left a weary Imperial soldier, his hand at his brow, recognises the dented plumed helm he's being sold back. At right a coarse laughing salvager behind a handcart full of the dead men's battered armour. Set the helmet brightly against deep shadow between them. One torn faded madder stripe on the plume echoes the tattered slashed sleeve. A single crow perched on the cart rail. The faint silhouettes of a ruined town dissolve into dusty warm-grey light beyond. Muted umber, old ochre, smoked charcoal shadows with dull oxblood on cloth. No bright blue sky, no polished metal. Lose most outlines, suggest expressions in a handful of bold broken strokes, distance almost erased. Light and shapes, not detail. No white corner or blank border anywhere, no deckle, no paper cutout, no modern digital fantasy finish, no lettering, no frame. Full bleed from edge to edge.",
+        "referenced_image_paths": [
+          "r28/e03.png",
+          "imperial_supplies.png",
+          "land_defeat.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Target, the mod’s previous Carrion Exchange scene. Preserve the story, the arrangement of soldier, vendor and dented helmet, no other surface treatment.",
+        "Vanilla Imperial Supplies. Primary reference for brushwork, colours, broken grain, scale of the wagon, tarnished surfaces and the buildings lost in dust.",
+        "Vanilla High Elf Land Defeat. Follow the stained, abraded vellum surface from edge to edge, the way shadows are blocked in and the equipment emerges from haze."
+      ],
+      "output": "ui/eventpics/all/ulu_carrion_exchange.png",
+      "wh": 380,
+      "inputs": [
+        {
+          "file": "r28/e03.png",
+          "role": "r28",
+          "internal": "ui/eventpics/all/ulu_carrion_exchange.png",
+          "sha256": "4f84ffbe75831cd5fc52624e6850c75272ed24767bde44fd5d9bf9b09244b551"
+        },
+        {
+          "file": "imperial_supplies.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/all/imperial_supplies.png",
+          "sha256": "a200cada2a292e829e393771e1541ca80feb77374b013502fc837268fcc7b4b2"
+        },
+        {
+          "file": "land_defeat.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/hef/land_defeat.png",
+          "sha256": "e4daa27fd9a5708daf0a82f38b74474b01ba98b8c216b537c5b18cadc96c839b"
+        }
+      ],
+      "master": "masters/paintings/carrion_exchange.png",
+      "generation": "exec-1f29ed17-66a5-4b9c-9495-a06bacfe07d0.png",
+      "sha256": "c6333208dc788bb17c07d34c7279f28173f5ac8ee384c6a1259f57a5fa5889e4",
+      "selected": true
+    },
+    {
+      "key": "i03",
+      "id": "i03-01",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Use case: style-transfer.\nImage 1 — Target, our earlier crow perched on a battered knight’s helmet. Keep this exact idea, simplify and redraw.\nImage 2 — Vanilla Witch Hunters building icon. Use its proportion of dark print to open cuts, muted black-brown and deft hand-inked contours.\nImage 3 — Vanilla Skaven Salvage building icon. Reference for little worn nicks, jagged silhouette, hatched detail, open gaps in the metal.\nA single square transparent building stamp. Balance the crow's head and open hooked beak with an angled, dented closed great helm below it, both facing right. One claw grips the crown. Clearly readable wing and ragged tail. Recut the old solid black shape with four spare feather barbs on the wing, a slight nick in the beak, one long cut to the brow and three open vertical visor slots. Style it like the two separate game stamps: handmade woodcut of a single near-black desaturated brown ink. No shading or gradient, no highlight ink, no lines of white paint: all the cut detail goes right through to transparency like the references. Prominent connected silhouette, generous transparent margins, legible at 66 pixels. No plinth, no text, no numeral, no border. No sticker outline.",
+        "referenced_image_paths": [
+          "r28/i03.png",
+          "minor_cult_witch_hunters.png",
+          "skaven_salvage.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Target, our earlier crow perched on a battered knight’s helmet. Keep this exact idea, simplify and redraw.",
+        "Vanilla Witch Hunters building icon. Use its proportion of dark print to open cuts, muted black-brown and deft hand-inked contours.",
+        "Vanilla Skaven Salvage building icon. Reference for little worn nicks, jagged silhouette, hatched detail, open gaps in the metal."
+      ],
+      "output": "ui/buildings/icons/ulu_carrion_exchange.png",
+      "wh": 74,
+      "inputs": [
+        {
+          "file": "r28/i03.png",
+          "role": "r28",
+          "internal": "ui/buildings/icons/ulu_carrion_exchange.png",
+          "sha256": "1f4f3d0d28bad3e6ae5546f01998167376487632169146dc4b40edb2ecd316a9"
+        },
+        {
+          "file": "minor_cult_witch_hunters.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/minor_cult_witch_hunters.png",
+          "sha256": "405ea2455587da1a80fdab80434e5ab8ece45db3f72b132329d1a829dd3545e7"
+        },
+        {
+          "file": "skaven_salvage.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/skaven_salvage.png",
+          "sha256": "8e3598ccdeec76dd89aa4491ae2fc3820ba7e4bbf0d3218d81aa4b927129049f"
+        }
+      ],
+      "master": "masters/stamps/carrion_exchange.png",
+      "generation": "exec-c1cf0f30-5931-47ef-ac1f-a6d6136e5cc2.png",
+      "sha256": "9509d1064e69f8be5f281d9d9a1319f0561a5514bb8d674136dcac2eae5f3f51",
+      "selected": true
+    },
+    {
+      "key": "last_stand",
+      "id": "last_stand-01",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Use case: stylized-concept.\nImage 1 — Vanilla René de Cartes’ Banner. Match the battered gilt crossbar, proportions, chunky dark outline, shaded folds and diagonal staff.\nImage 2 — Vanilla Standard of Discipline. Follow its round pool of tarnished olive light darkening to charcoal at the edge, compact heraldry and broad highlights.\nThe Standard of the Last Stand. A dark indigo-blue banner carrying a big ivory kite shield with an antique brass rim pierced from behind by three upright golden pike points. One heavy worn forked hem. Sturdy dark shaft on the left with brass cap. Desaturated olive light behind the shield. A new single native Warhammer III campaign ancillary icon in the same art style as the two separate game images attached here. Square composition for a 59 × 59 game slot. Reproduce the icon format of the examples: a painted magic standard at near full height, cloth billowing to the right and a hazy, dark circular pool of coloured light with edges falling into black. Transparent outside the circular pool including all four corners, as in both references. Keep soft-edged lighting inside the roundel. No extra frame. At this tiny size use broad shapes, saturated shadows, hand-inked dark outlines, warm specular glints, high contrast and one clear emblem. No lettering, no typography, no ground or landscape, no secondary shield outside the flag, no interface or mockup. Individually designed entirely new standard.",
+        "referenced_image_paths": [
+          "wh2_dlc14_anc_banner_rene_de_cartes.png",
+          "wh_main_anc_magic_standard_standard_of_discipline.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Vanilla René de Cartes’ Banner. Match the battered gilt crossbar, proportions, chunky dark outline, shaded folds and diagonal staff.",
+        "Vanilla Standard of Discipline. Follow its round pool of tarnished olive light darkening to charcoal at the edge, compact heraldry and broad highlights."
+      ],
+      "output": "ui/campaign ui/ancillaries/ulu_last_stand.png",
+      "wh": 59,
+      "inputs": [
+        {
+          "file": "wh2_dlc14_anc_banner_rene_de_cartes.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/campaign ui/ancillaries/wh2_dlc14_anc_banner_rene_de_cartes.png",
+          "sha256": "33206b93d0fca72bc9e26b04daf7bc57991ddceeb766729463e799afe66dd502"
+        },
+        {
+          "file": "wh_main_anc_magic_standard_standard_of_discipline.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/campaign ui/ancillaries/wh_main_anc_magic_standard_standard_of_discipline.png",
+          "sha256": "d061a5778ddc613d73f154611891bdb342a8dd723950d8055b137707e4dda026"
+        }
+      ],
+      "master": "masters/standards/last_stand.png",
+      "generation": "exec-3f6600b9-53ac-4681-b815-45e844668d8c.png",
+      "sha256": "39a20c17d0ec525268894d6cc933fa970233d135581b6cd2a4f356b35e604305",
+      "selected": true
+    },
+    {
+      "key": "butchers_colours",
+      "id": "butchers_colours-01",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Use case: stylized-concept.\nImage 1 — Vanilla Blood Banner. Direct reference for scale of the pole, the dusky red cloth and the round vignette behind the cloth.\nImage 2 — Vanilla Razor Standard. Direct reference for battered hem, warm hand-painted highlights, strong simplified metal device, outlines and shadow.\nThe Butcher's Colours. A ragged oxblood red standard with a single oversized iron butcher's cleaver, blade of bone-white steel with a nick, the handle lower left, heavy blade rising diagonally towards the right. Suggest dark brown stains along lower tatters, one gold rivet. Left-hand dark shaft. Haunting smoky red-brown light behind it. A new single native Warhammer III campaign ancillary icon in the same art style as the two separate game images attached here. Square composition for a 59 × 59 game slot. Reproduce the icon format of the examples: a painted magic standard at near full height, cloth billowing to the right and a hazy, dark circular pool of coloured light with edges falling into black. Transparent outside the circular pool including all four corners, as in both references. Keep soft-edged lighting inside the roundel. No extra frame. At this tiny size use broad shapes, saturated shadows, hand-inked dark outlines, warm specular glints, high contrast and one clear emblem. No lettering, no typography, no ground or landscape, no secondary shield outside the flag, no interface or mockup. Individually designed entirely new standard.",
+        "referenced_image_paths": [
+          "wh2_main_anc_magic_standard_the_blood_banner.png",
+          "wh_main_anc_magic_standard_razor_standard.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Vanilla Blood Banner. Direct reference for scale of the pole, the dusky red cloth and the round vignette behind the cloth.",
+        "Vanilla Razor Standard. Direct reference for battered hem, warm hand-painted highlights, strong simplified metal device, outlines and shadow."
+      ],
+      "output": "ui/campaign ui/ancillaries/ulu_butchers_colours.png",
+      "wh": 59,
+      "inputs": [
+        {
+          "file": "wh2_main_anc_magic_standard_the_blood_banner.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/campaign ui/ancillaries/wh2_main_anc_magic_standard_the_blood_banner.png",
+          "sha256": "200ef151c89347334bf620fd7598f64a24444d720ae5fa1bd2a205edf9b6b1b5"
+        },
+        {
+          "file": "wh_main_anc_magic_standard_razor_standard.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/campaign ui/ancillaries/wh_main_anc_magic_standard_razor_standard.png",
+          "sha256": "863369cf32be8bfb315e6798a4124713c0bc713ba0d546980062fe50bcc5cea1"
+        }
+      ],
+      "master": "masters/standards/butchers_colours.png",
+      "generation": "exec-2c21c6a0-0258-4a95-8611-08b838ccfd37.png",
+      "sha256": "8954a6e7803071fb2949b48f17485db7d846d8115b322837d7cea72365707e5a",
+      "selected": true
+    },
+    {
+      "key": "marksman",
+      "id": "marksman-01",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Use case: stylized-concept.\nImage 1 — Vanilla Banner of the Empress’ Eye. Match scale, warm spot illumination on the pole, and one big heraldic device that reads at game size.\nImage 2 — Vanilla Holed Banner of Militia. Follow the old cloth, gaps in the fly, chipped metal fittings, curved folds and painted depth of the circular background.\nThe Marksman's Pennant. A windswept forest green two-point pennon, weathered yellow trim. A single oversized ivory arrow pointing diagonally upwards through the centre of one simple gold target ring. Fletching visible. Scuffed brass staff to the left, cool grey-green pool of light beyond it. A new single native Warhammer III campaign ancillary icon in the same art style as the two separate game images attached here. Square composition for a 59 × 59 game slot. Reproduce the icon format of the examples: a painted magic standard at near full height, cloth billowing to the right and a hazy, dark circular pool of coloured light with edges falling into black. Transparent outside the circular pool including all four corners, as in both references. Keep soft-edged lighting inside the roundel. No extra frame. At this tiny size use broad shapes, saturated shadows, hand-inked dark outlines, warm specular glints, high contrast and one clear emblem. No lettering, no typography, no ground or landscape, no secondary shield outside the flag, no interface or mockup. Individually designed entirely new standard.",
+        "referenced_image_paths": [
+          "wh3_main_anc_magic_standard_banner_of_the_empress_eye.png",
+          "wh2_dlc11_anc_magic_standard_holed_banner_of_militia.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Vanilla Banner of the Empress’ Eye. Match scale, warm spot illumination on the pole, and one big heraldic device that reads at game size.",
+        "Vanilla Holed Banner of Militia. Follow the old cloth, gaps in the fly, chipped metal fittings, curved folds and painted depth of the circular background."
+      ],
+      "output": "ui/campaign ui/ancillaries/ulu_marksman.png",
+      "wh": 59,
+      "inputs": [
+        {
+          "file": "wh3_main_anc_magic_standard_banner_of_the_empress_eye.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/campaign ui/ancillaries/wh3_main_anc_magic_standard_banner_of_the_empress_eye.png",
+          "sha256": "cbbb810d8b4b92540ad992006f882937f8893e17b69d4a06879835dfb903135e"
+        },
+        {
+          "file": "wh2_dlc11_anc_magic_standard_holed_banner_of_militia.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/campaign ui/ancillaries/wh2_dlc11_anc_magic_standard_holed_banner_of_militia.png",
+          "sha256": "8d4c07fe807011383701bfa6fd01ede5db5c088ea3d6e46620c0f8f7f542699d"
+        }
+      ],
+      "master": "masters/standards/marksman.png",
+      "generation": "exec-f2847e2c-8c41-4cd8-a2e8-a5c1b42df5a0.png",
+      "sha256": "2dfcda00116d007b137668cadec1910ef9de71435f5db684b284c1d1a737dcb2",
+      "selected": true
+    }
+  ]
+}

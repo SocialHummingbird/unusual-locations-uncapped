@@ -71,11 +71,11 @@ def originals(data, attempts):
     return result
 
 
-def check_request(r, attempts, hashes, release):
+def check_request(r, attempts, hashes, release, *, works=WORKS, baseline="r27"):
     tag = r["id"]
     args, inputs = r["args"], r["inputs"]
     paths = args["referenced_image_paths"]
-    work = WORKS[r["output"]]
+    work = works[r["output"]]
     require(r["tool"] == "image_gen.imagegen" and r["build"] == 27229048, tag)
     require(args["transparent_background"] == (work.width == 74), tag)
     require(len(inputs) >= 3 and len(paths) == len(set(paths)) == len(inputs), tag)
@@ -100,16 +100,21 @@ def check_request(r, attempts, hashes, release):
         )
         require(src["received"] <= r["submitted"], f"{tag} parent chronology")
     else:
-        require(target["role"] == "r27" and target["internal"] == work.path, tag)
+        require(target["role"] == baseline and target["internal"] == work.path, tag)
         require(target["sha256"] == sha256(release[work.path]).hexdigest(), tag)
-        require(target["file"] == "r27/" + work.path, tag)
+        if baseline == "r27":
+            require(target["file"] == "r27/" + work.path, tag)
+        else:
+            part = "icon" if work.width == 74 else "scene"
+            require(target["file"] == f"{baseline}/{Path(work.path).stem}-{part}.png", tag)
     pair = inputs[1:3]
     require(pair[0]["sha256"] != pair[1]["sha256"], f"{tag} repeated reference")
     for image in pair:
         require(image["role"] == "vanilla", f"{tag} missing original")
         path = image["internal"]
         require(path.startswith(FAMILIES[work.width]), f"{tag} wrong artwork family")
-        require(image["file"] == "vanilla/" + path, f"{tag} reference path")
+        source = "vanilla/" + path if baseline == "r27" else Path(path).name
+        require(image["file"] == source, f"{tag} reference path")
         require(hashes.get((image["pack"], path)) == image["sha256"], f"{tag} changed reference")
     if work.width == 74:
         require(pair[0]["internal"].startswith("ui/buildings/icons/minor_cult_"), tag)
@@ -133,21 +138,21 @@ def check_request(r, attempts, hashes, release):
         )
 
 
-def verify_local(attempts):
+def verify_local(attempts, local=LOCAL):
     """Compare the portable ledger with the original, machine-local tool arguments."""
-    submitted = read_json(LOCAL / "submitted.json")
+    submitted = read_json(local / "submitted.json")
     require(attempts.keys() == submitted.keys(), "Submission coverage")
     for tag, r in attempts.items():
-        folder = LOCAL / "attempts" / tag
+        folder = local / "attempts" / tag
         request = read_json(folder / "request.json")
         receipt = read_json(folder / "record.json")
         require(request["args"] == submitted[tag] == receipt["args"], tag)
         require(receipt["sha256"] == digest(folder / "image.png") == r["sha256"], tag)
         args = deepcopy(r["args"])
-        args["referenced_image_paths"] = [str(LOCAL / f) for f in args["referenced_image_paths"]]
+        args["referenced_image_paths"] = [str(local / f) for f in args["referenced_image_paths"]]
         require(args == submitted[tag], f"{tag} submitted arguments")
         for item in r["inputs"]:
-            require(digest(LOCAL / item["file"]) == item["sha256"], f"{tag} source changed")
+            require(digest(local / item["file"]) == item["sha256"], f"{tag} source changed")
 
 
 def verify_master(r, master):

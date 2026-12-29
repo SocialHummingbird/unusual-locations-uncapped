@@ -1,0 +1,66 @@
+GATE range eligible wh3_main_combi_region_floating_village wh_main_sc_vmp_vampire_counts climate_wasteland true true 10 8
+GATE range excluded wh3_main_combi_region_zlatlan wh2_main_sc_lzd_lizardmen climate_jungle true false 10 8
+GATE workshop eligible wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 15 5
+GATE workshop excluded wh3_main_combi_region_zoishenk wh3_main_sc_ksl_kislev climate_frozen true false 15 5
+GATE dragon eligible wh3_main_combi_region_wurtbad wh_main_sc_emp_empire climate_temperate true true 15 5
+GATE dragon excluded wh3_main_combi_region_zlatlan wh2_main_sc_lzd_lizardmen climate_jungle true false 15 5
+GATE nest eligible wh3_main_combi_region_floating_village wh_main_sc_vmp_vampire_counts climate_wasteland true true 15 5
+GATE nest excluded wh3_main_combi_region_zlatlan wh2_main_sc_lzd_lizardmen climate_jungle true false 15 5
+GATE ice eligible wh3_main_combi_region_zoishenk wh3_main_sc_ksl_kislev climate_frozen true true 20 4
+GATE ice excluded wh3_main_combi_region_zlatlan wh2_main_sc_lzd_lizardmen climate_jungle true false 20 4
+GATE anvil normal wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 25 4
+SEARCH anvil 25 4 6 wh3_main_combi_region_altdorf
+GATE derby normal wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 5 4
+SEARCH derby 5 4 8 wh3_main_combi_region_altdorf
+GATE ribs normal wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 5 3
+SEARCH ribs 5 3 80 wh3_main_combi_region_altdorf
+GATE dragon lord wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 15 5
+GATE workshop imperial wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 15 5
+ok
+GATE pit age10 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true false 5 12
+GATE pit age9 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 5 12
+GATE pit age0 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 5 12
+SEARCH pit 5 12 2 wh3_main_combi_region_altdorf
+GATE pit race wh3_main_combi_region_gnashraks_lair wh_main_sc_grn_greenskins climate_mountain false true 5 12
+GATE pilgrims age10 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true false 8 10
+GATE pilgrims age9 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 8 10
+GATE pilgrims age0 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 8 10
+SEARCH pilgrims 8 10 1 wh3_main_combi_region_altdorf
+GATE coach V19-age10 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true false 20 10
+GATE coach V19-age9 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true false 20 10
+GATE coach V19-age0 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true false 20 10
+GATE coach V20-age10 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true false 20 10
+GATE coach V20-age9 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 20 10
+GATE coach V20-age0 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 20 10
+SEARCH coach 20 10 4 wh3_main_combi_region_altdorf
+ok
+SEARCH dragon 15 5 20 wh3_main_combi_region_altdorf
+SEARCH workshop 15 5 1 wh3_main_combi_region_altdorf
+wh3_main_combi_region_eilhart wh_main_emp_empire_separatists
+wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists
+wh3_main_combi_region_grunburg wh_main_emp_empire_separatists
+wh3_main_combi_region_carroburg wh_main_emp_middenland
+wh3_main_combi_region_kemperbad wh_main_emp_talabecland
+ok
+SITE wh3_main_combi_region_altdorf range range 0
+PHASE range range wh3_main_combi_region_altdorf
+OUTSIDE false
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range range nil nil 0 nil 67000
+CLEARED range true
+ok
+true true
+GATE refugees abandoned wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true false 5 12
+GATE refugees one wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true false 5 12
+GATE refugees two wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 5 12
+SEARCH refugees 5 12 2 wh3_main_combi_region_altdorf
+ok
+GATE ice claim wh3_main_combi_region_zoishenk wh_main_sc_emp_empire climate_frozen true true 20 4
+SEARCH ice 20 4 38 wh3_main_combi_region_zoishenk
+GATE nest claim wh3_main_combi_region_floating_village wh_main_sc_emp_empire climate_wasteland true true 15 5
+SEARCH nest 15 5 6 wh3_main_combi_region_floating_village
+GATE range claim wh3_main_combi_region_floating_village wh_main_sc_emp_empire climate_wasteland true true 10 8
+SEARCH range 10 8 30 wh3_main_combi_region_floating_village
+SITE wh3_main_combi_region_altdorf workshop workshop 0
+PHASE workshop workshop wh3_main_combi_region_altdorf
+UNIT 122 564 wh_main_emp_art_mortar  0 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,- 0
+ok

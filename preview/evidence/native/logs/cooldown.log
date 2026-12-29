@@ -1,0 +1,577 @@
+first tick wh_main_emp_empire
+ready wh_main_emp_empire false
+UNIT 122 8098 ulu_emp_inf_keepers_of_the_pyre  0 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 0
+duel character_cqi:122 character_cqi:1074
+ok
+CLICK ^button_attack$ 1 button_attack active 1048 1138
+ok
+first tick wh_main_emp_empire
+UNIT 122 8098 ulu_emp_inf_keepers_of_the_pyre  0 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach remains nil nil 3 nil 68415
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1062 16864 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1073 16871 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+ok
+army 122 66 10 521 641 false
+army 541 433 14 487 603 true
+army 1073 434 19 527 648 true
+army 1062 946 6 548 623 true
+army 1063 947 7 505 614 true
+army 1064 948 7 482 639 true
+ok
+ok
+CLICK ^button_create_army$ 1 button_create_army active 1119 1163
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1062 16864 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1073 16871 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1075 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil
+UNIT 122 8098 ulu_emp_inf_keepers_of_the_pyre  0 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 0
+ok
+ACCEPT
+ok
+UNIT 122 8098 ulu_emp_inf_keepers_of_the_pyre  0 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 0
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+DETAIL 8098 303 resistance_magic:Spell resistance: [[col:green]]+30%[[/col]],guerrilla_deploy:Vanguard Deployment,hide_forest:Hide (forest),mounted_fire_move:Fire Whilst Moving,unbreakable:Unbreakable,ulu_light_the_pyre:Light the Pyre
+weapon_damage Base Weapon Damage: 24  Armour-Piercing Weapon Damage: 8
+missile_damage_over_time Base Missile Damage: 12  Armour-Piercing Missile Damage: 2  Reload Time: 9.0 seconds Damage value shown is damage over 10 seconds
+ok
+UNIT 122 8098 ulu_emp_inf_keepers_of_the_pyre  0 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 0
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+DETAIL 8108 253 resistance_missile:Missile Resistance: [[col:green]]+15%[[/col]],resistance_magic:Spell resistance: [[col:green]]+15%[[/col]],encourages:Encourage,hide_forest:Hide (forest),immune_to_psychology:Immune to Psychology,wh3_main_unit_passive_single_entity:Wounds,wh3_main_lord_passive_strategist:Tactician
+weapon_damage Base Weapon Damage: 290  Armour-Piercing Weapon Damage: 140
+missile_damage_over_time -
+DETAIL 561 245 resistance_magic:Spell resistance: [[col:green]]+15%[[/col]],hide_forest:Hide (forest),immune_to_psychology:Immune to Psychology,unbreakable:Unbreakable,wh2_dlc13_unit_abilities_bathed_in_blood:Bathed in Blood
+weapon_damage Base Weapon Damage: 10  Armour-Piercing Weapon Damage: 25  Bonus vs. Infantry: 14
+missile_damage_over_time -
+DETAIL 568 152 resistance_magic:Spell resistance: [[col:green]]+15%[[/col]],hide_forest:Hide (forest),immune_to_psychology:Immune to Psychology
+weapon_damage Base Weapon Damage: 21  Armour-Piercing Weapon Damage: 3
+missile_damage_over_time Base Missile Damage: 5  Armour-Piercing Missile Damage: 17  Reload Time: 13.0 seconds Damage value shown is damage over 10 seconds
+ok
+ok
+UNIT 1075 8098 ulu_emp_inf_keepers_of_the_pyre  0 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 0
+DETAIL 8098 303 resistance_magic:Spell resistance: [[col:green]]+45%[[/col]],guerrilla_deploy:Vanguard Deployment,hide_forest:Hide (forest),immune_to_psychology:Immune to Psychology,mounted_fire_move:Fire Whilst Moving,unbreakable:Unbreakable,ulu_light_the_pyre:Light the Pyre
+weapon_damage Base Weapon Damage: 24  Armour-Piercing Weapon Damage: 8
+missile_damage_over_time Base Missile Damage: 12  Armour-Piercing Missile Damage: 2  Reload Time: 9.0 seconds Damage value shown is damage over 10 seconds
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach remains nil nil 3 nil 67815
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ok
+SAVED pyre-transferred
+capital wh3_main_combi_region_altdorf
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_middenland nil nil nil nil nil nil 67815
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+UNIT 1075 8098 ulu_emp_inf_keepers_of_the_pyre  0 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 0
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1062 16864 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1075 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_middenland nil nil nil nil nil nil 67815
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+here wh3_main_combi_region_grunburg false
+DETAIL 8098 303 resistance_magic:Spell resistance: [[col:green]]+45%[[/col]],guerrilla_deploy:Vanguard Deployment,hide_forest:Hide (forest),immune_to_psychology:Immune to Psychology,mounted_fire_move:Fire Whilst Moving,unbreakable:Unbreakable,ulu_light_the_pyre:Light the Pyre
+weapon_damage Base Weapon Damage: 24  Armour-Piercing Weapon Damage: 8
+missile_damage_over_time Base Missile Damage: 12  Armour-Piercing Missile Damage: 2  Reload Time: 9.0 seconds Damage value shown is damage over 10 seconds
+LandUnit 0 768 1022 wh_main_emp_cha_general_0 nil
+LandUnit 1 828 1022 wh2_dlc13_emp_inf_greatswords_ror_0 nil
+LandUnit 2 888 1022 ulu_emp_inf_keepers_of_the_pyre nil
+LandUnit 3 948 1022 wh_main_emp_inf_handgunners nil
+ok
+ok
+button_disband 890 957 55 55 active
+ok
+CLICK ^button_disband$ 1 button_disband active 890 957
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_middenland nil nil nil nil nil nil 67815
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 67815
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+CLICK ^button_mercenary_recruit_renown$ 1 button_mercenary_recruit_renown active 1117 1163
+ok
+ulu_emp_inf_keepers_of_the_pyre_mercenary 762 557 87 184 inactive
+ok
+atwar wh_main_grn_greenskins
+atwar wh_dlc03_bst_beastmen
+atwar wh2_dlc09_tmb_dune_kingdoms
+T 1 wh3_main_combi_region_altdorf
+SITE wh3_main_combi_region_eilhart derby derby 0
+PHASE derby racing wh3_main_combi_region_eilhart
+SITE wh3_main_combi_region_ubersreik nest nest 0
+PHASE nest eyrie wh3_main_combi_region_ubersreik
+SITE wh3_main_combi_region_grunburg pit pit 0
+PHASE pit pit wh3_main_combi_region_grunburg
+ok
+ok
+SAVED pyre-disbanded
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1077 16874 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1078 16875 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1079 3527 wh_main_emp_lord false true false ulu_vigil
+PERSON 1080 16876 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+ok
+ACCEPT
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1077 16874 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1078 16875 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1079 3527 wh_main_emp_lord false true false ulu_vigil
+PERSON 1080 16876 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1081 3523 wh_dlc04_emp_arch_lector wh3_main_combi_region_altdorf false false ulu_raised_amongst_wyverns/ulu_pit_fighter/ulu_race_steward/ulu_race_steward
+DETAIL 562 152 hide_forest:Hide (forest)
+weapon_damage Base Weapon Damage: 21  Armour-Piercing Weapon Damage: 3
+missile_damage_over_time Base Missile Damage: 5  Armour-Piercing Missile Damage: 17  Reload Time: 13.0 seconds Damage value shown is damage over 10 seconds
+ok
+rank 1
+DETAIL 8152 227 resistance_missile:Missile Resistance: [[col:green]]+15%[[/col]],encourages:Encourage,hide_forest:Hide (forest),wh3_main_unit_passive_single_entity:Wounds,wh_dlc04_hero_passive_divine_power:Divine Power,wh2_dlc25_hero_passive_tools_of_judgement:Tools of Judgement,wh_dlc04_spell_bound_hammer_of_sigmar_upgraded:Grand Hammer of Sigmar
+weapon_damage Base Weapon Damage: 266  Armour-Piercing Weapon Damage: 114  Bonus vs. Infantry: 10
+missile_damage_over_time -
+DETAIL 561 245 hide_forest:Hide (forest),unbreakable:Unbreakable,wh_main_unit_passive_frenzy:Frenzy,wh2_dlc13_unit_abilities_bathed_in_blood:Bathed in Blood
+weapon_damage Base Weapon Damage: 10  Armour-Piercing Weapon Damage: 25  Bonus vs. Infantry: 14
+missile_damage_over_time -
+DETAIL 568 152 hide_forest:Hide (forest)
+weapon_damage Base Weapon Damage: 21  Armour-Piercing Weapon Damage: 3
+missile_damage_over_time Base Missile Damage: 5  Armour-Piercing Missile Damage: 17  Reload Time: 13.0 seconds Damage value shown is damage over 10 seconds
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+UNIT 1081 8153 wh_main_emp_cav_empire_knights  0 110,26,30,70,93.600006103516,48,30,-,-,-,-,-,- 0
+UNIT 1081 8156 wh_main_brt_cav_pegasus_knights  0 80,36,32,75,147,75,56,-,-,-,-,-,- 0
+UNIT 1081 8154 wh_main_emp_veh_steam_tank  0 160,36,20,100,48,80,250,465,40,380,-,-,- 0
+DETAIL 568 152 hide_forest:Hide (forest)
+weapon_damage Base Weapon Damage: 21  Armour-Piercing Weapon Damage: 3
+missile_damage_over_time Base Missile Damage: 5  Armour-Piercing Missile Damage: 17  Reload Time: 13.0 seconds Damage value shown is damage over 10 seconds
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 117265
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ok
+UNIT 122 8160 wh_main_emp_cav_empire_knights  0 110,26,30,70,78,48,30,-,-,-,-,-,- 0
+UNIT 122 8159 wh_main_brt_cav_pegasus_knights  0 80,36,32,75,105,75,56,-,-,-,-,-,- 0
+UNIT 1081 8153 wh_main_emp_cav_empire_knights  0 110,26,30,70,93.600006103516,48,30,-,-,-,-,-,- 0
+UNIT 1081 8156 wh_main_brt_cav_pegasus_knights  0 80,36,32,75,147,75,56,-,-,-,-,-,- 0
+UNIT 122 8157 wh_main_vmp_mon_fell_bats  0 0,19,44,30,110,6,26,-,-,-,-,-,- 0
+UNIT 1081 8161 wh_main_vmp_mon_fell_bats  0 0,19,44,30,132,6,26,-,-,-,-,-,- 0
+UNIT 122 8158 wh_main_chs_cav_chaos_chariot  0 110,22,28,70,78,76,40,-,-,-,-,-,- 0
+UNIT 1081 8162 wh_main_chs_cav_chaos_chariot  0 110,22,28,70,93.600006103516,76,40,-,-,-,-,-,- 0
+end_turn_docker 2020 1050 252 288 NewState
+button_end_turn 2017 1050 95 95 active
+here wh3_main_combi_region_altdorf
+ok
+SITE wh3_main_combi_region_altdorf ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_altdorf
+button_recruitment 1003 1163 55 55 active
+global_effect_list 1289 -4 48 35 NewState
+LandUnit 0 768 1022 wh_dlc04_emp_cha_arch_lector_0 nil
+LandUnit 1 828 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 2 888 1022 wh2_dlc13_emp_inf_greatswords_ror_0 nil
+LandUnit 3 948 1022 wh_main_emp_inf_handgunners nil
+LandUnit 4 1008 1022 wh_main_chs_cav_chaos_chariot nil
+LandUnit 5 1068 1022 wh_main_emp_cav_empire_knights nil
+LandUnit 6 1128 1022 wh_main_brt_cav_pegasus_knights nil
+LandUnit 7 1188 1022 wh_main_vmp_mon_fell_bats nil
+LandUnit 8 1248 1022 wh_main_emp_veh_steam_tank nil
+ok
+UNIT 122 8160 wh_main_emp_cav_empire_knights  0 110,26,30,70,78,48,30,-,-,-,-,-,- 0
+UNIT 122 8159 wh_main_brt_cav_pegasus_knights  0 80,36,32,75,105,75,56,-,-,-,-,-,- 0
+UNIT 1081 8153 wh_main_emp_cav_empire_knights  0 110,26,35,75,93.600006103516,48,30,-,-,-,-,-,- 0
+UNIT 1081 8156 wh_main_brt_cav_pegasus_knights  0 80,36,37,80,147,75,56,-,-,-,-,-,- 0
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 433 87 184 active
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+global 754 386 670 295 global
+global_available_slot 1063 406 18 25 available
+global_available_slot 1080 406 18 25 available
+global_available_slot 1097 406 18 25 available
+global_available_slot 969 687 18 25 available
+global_available_slot 986 687 18 25 available
+global_available_slot 1003 687 18 25 available
+global_available_slot 1020 687 18 25 available
+global_available_slot 1037 687 18 25 available
+global_available_slot 1054 687 18 25 available
+global_available_slot 1071 687 18 25 available
+global_available_slot 1088 687 18 25 available
+global_available_slot 1105 687 18 25 available
+global_available_slot 1122 687 18 25 available
+global_available_slot 1139 687 18 25 available
+global_available_slot 1156 687 18 25 available
+global_available_slot 1173 687 18 25 available
+global_available_slot 1190 687 18 25 available
+global_effect_list 1289 -4 48 35 NewState
+local1 754 667 670 295 local
+ok
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_grunburg
+pit started 1
+pit phase pit
+pit kind pit
+pit count 0
+pit owner wh_main_emp_empire
+wh_main_emp_inf_swordsmen_recruitable 951 433 87 184 active
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 2 wh_main_emp_inf_swordsmen_recruitable active 951 433
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 433 87 184 active
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 2 wh_main_emp_inf_swordsmen_recruitable active 951 714
+ok
+wh_main_emp_cav_empire_knights_recruitable 1599 433 87 184 active
+wh_main_emp_cav_empire_knights_recruitable 1599 714 87 184 active
+CLICK empire_knights_recruitable$ 2 wh_main_emp_cav_empire_knights_recruitable active 1599 714
+ok
+QUEUE 1 2 1 115318
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_grunburg
+pit started 1
+pit phase pit
+pit kind pit
+pit count 0
+pit owner wh_main_emp_empire
+QueuedLandUnit 0 1268 1022 60 130 queued
+QueuedLandUnit 1 1328 1022 60 130 queued
+QueuedLandUnit 2 1388 1022 60 130 queued
+ok
+QUEUE 1 2 1 115318
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 1 wh_main_emp_empire
+COMPLETED 2 wh_main_emp_inf_swordsmen 9270 province_recruitment 2
+COMPLETED 2 wh_main_emp_cav_empire_knights 9271 province_recruitment 0
+LOCALTURN 2 wh_main_emp_empire
+UNIT 122 8160 wh_main_emp_cav_empire_knights  0 110,26,30,70,78,48,30,-,-,-,-,-,- 0
+UNIT 122 8159 wh_main_brt_cav_pegasus_knights  0 80,36,32,75,105,75,56,-,-,-,-,-,- 0
+UNIT 1081 8153 wh_main_emp_cav_empire_knights  0 110,26,35,75,93.600006103516,48,30,-,-,-,-,-,- 0
+UNIT 1081 9271 wh_main_emp_cav_empire_knights province_recruitment 0 134,26,35,75,93.600006103516,60,30,-,-,-,-,-,- 0
+UNIT 1081 8156 wh_main_brt_cav_pegasus_knights  0 80,36,37,80,147,75,56,-,-,-,-,-,- 0
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 1081 8155 wh_main_emp_inf_swordsmen  0 30,32,37,65,30,14,28,-,-,-,-,-,- 0
+UNIT 1081 9270 wh_main_emp_inf_swordsmen province_recruitment 2 54,34,39,67,30,14,28,-,-,-,-,-,- 0
+pit last 2
+pit started 1
+pit phase pit
+pit owner wh_main_emp_empire
+pit count 1
+pit recruit_turn 2
+pit kind pit
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_grunburg
+QUEUE 2 0 1 114953
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs bones nil nil 0 nil 114953
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+button_end_turn 2017 1050 95 95 active
+old true
+ok
+ENDTURN 2 wh_main_emp_empire
+COMPLETED 3 wh_main_emp_inf_swordsmen 10184 faction_recruitment 0
+LOCALTURN 3 wh_main_emp_empire
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 1081 8155 wh_main_emp_inf_swordsmen  0 30,32,37,65,30,14,28,-,-,-,-,-,- 0
+UNIT 1081 9270 wh_main_emp_inf_swordsmen province_recruitment 2 54,34,39,67,30,14,28,-,-,-,-,-,- 0
+UNIT 1081 10184 wh_main_emp_inf_swordsmen faction_recruitment 0 30,32,37,65,30,14,28,-,-,-,-,-,- 0
+pit last 3
+pit started 1
+pit phase pit
+pit owner wh_main_emp_empire
+pit count 1
+pit recruit_turn 2
+pit kind pit
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_grunburg
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1077 16874 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1078 16875 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1080 16876 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1081 3523 wh_dlc04_emp_arch_lector wh3_main_combi_region_altdorf false false ulu_raised_amongst_wyverns/ulu_pit_fighter/ulu_race_steward/ulu_race_steward
+PERSON 1334 16993 wh2_pro07_emp_amethyst_wizard wh3_main_combi_region_eilhart false false ulu_pit_fighter_hero
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs bones nil nil 0 nil 114225
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+QUEUE 3 0 0 114225
+ok
+ACCEPT
+ACCEPT
+pool? false
+old false 3527 true
+button_end_turn 2017 1050 95 95 active
+ok
+ok
+CLICK ^button_create_army$ 1 button_create_army active 1119 1163
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1077 16874 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1078 16875 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1079 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil
+PERSON 1080 16876 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1081 3523 wh_dlc04_emp_arch_lector wh3_main_combi_region_altdorf false false ulu_raised_amongst_wyverns/ulu_pit_fighter/ulu_race_steward/ulu_race_steward
+PERSON 1334 16993 wh2_pro07_emp_amethyst_wizard wh3_main_combi_region_eilhart false false ulu_pit_fighter_hero
+UNIT 122 8160 wh_main_emp_cav_empire_knights  0 110,26,30,70,78,48,30,-,-,-,-,-,- 0
+UNIT 122 8159 wh_main_brt_cav_pegasus_knights  0 80,36,32,75,105,75,56,-,-,-,-,-,- 0
+UNIT 1081 8153 wh_main_emp_cav_empire_knights  0 110,26,35,75,93.600006103516,48,30,-,-,-,-,-,- 0
+UNIT 1081 9271 wh_main_emp_cav_empire_knights province_recruitment 0 134,26,35,75,93.600006103516,60,30,-,-,-,-,-,- 0
+UNIT 1081 8156 wh_main_brt_cav_pegasus_knights  0 80,36,37,80,147,75,56,-,-,-,-,-,- 0
+UNIT 122 8158 wh_main_chs_cav_chaos_chariot  0 110,22,28,70,78,76,40,-,-,-,-,-,- 0
+UNIT 1081 8162 wh_main_chs_cav_chaos_chariot  0 110,22,33,75,93.600006103516,76,40,-,-,-,-,-,- 0
+ok
+CLICK ^button_mercenary_recruit_renown$ 1 button_mercenary_recruit_renown active 1117 1163
+ok
+ulu_emp_inf_keepers_of_the_pyre_mercenary 762 557 87 184 inactive
+ok
+ERROR [string "local log=......"]:369: ^button_disband$
+LandUnit 0 768 1022 wh_main_emp_cha_general_0 nil
+ok
+button_disband 770 1012 55 55 hover
+CLICK ^button_disband$ 1 button_disband hover 770 1012
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1077 16874 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1078 16875 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1080 16876 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1081 3523 wh_dlc04_emp_arch_lector wh3_main_combi_region_altdorf false false ulu_raised_amongst_wyverns/ulu_pit_fighter/ulu_race_steward/ulu_race_steward
+PERSON 1334 16993 wh2_pro07_emp_amethyst_wizard wh3_main_combi_region_eilhart false false ulu_pit_fighter_hero
+PERSON 1408 3527 wh_main_emp_lord false true false ulu_vigil
+button_end_turn 2017 1050 95 95 active
+ok
+ok
+SAVED after-dismiss
+player wh_main_emp_empire 3
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 3 wh_main_emp_empire
+LOCALTURN 4 wh_main_emp_empire
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs bones nil nil 0 nil 113396
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+player wh_main_emp_empire 4
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 4 wh_main_emp_empire
+LOCALTURN 5 wh_main_emp_empire
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs bones nil nil 0 nil 112567
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+player wh_main_emp_empire 5
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 5 wh_main_emp_empire
+LOCALTURN 6 wh_main_emp_empire
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs bones nil nil 0 nil 111738
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+player wh_main_emp_empire 6
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 6 wh_main_emp_empire
+LOCALTURN 7 wh_main_emp_empire
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs bones nil nil 0 nil 110889
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ACCEPT
+player wh_main_emp_empire 7
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 7 wh_main_emp_empire
+LOCALTURN 8 wh_main_emp_empire
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs bones nil nil 0 nil 110040
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ACCEPT
+player wh_main_emp_empire 8
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 8 wh_main_emp_empire
+LOCALTURN 9 wh_main_emp_empire
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs bones nil nil 0 nil 109191
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+player wh_main_emp_empire 9
+choice_button 638 655 400 51 active
+choice_button 1138 655 400 51 active
+choice_button 638 779 400 51 active
+ok
+CLICK ^choice_button$ 3 choice_button active 638 779
+ok
+player wh_main_emp_empire 9
+ok
+ACCEPT
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 9 wh_main_emp_empire
+LOCALTURN 10 wh_main_emp_empire
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs bones nil nil 0 nil 108362
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ACCEPT
+player wh_main_emp_empire 10
+choice_button 638 600 400 51 active
+choice_button 1138 600 400 51 active
+choice_button 638 753 400 51 active
+ok
+CLICK ^choice_button$ 3 choice_button active 1138 600
+ok
+player wh_main_emp_empire 10
+ok
+ACCEPT
+ACCEPT
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 10 wh_main_emp_empire
+LOCALTURN 11 wh_main_emp_empire
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs bones nil nil 0 nil 107532
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1077 16874 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1078 16875 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1080 16876 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1081 3523 wh_dlc04_emp_arch_lector wh3_main_combi_region_altdorf false false ulu_raised_amongst_wyverns/ulu_pit_fighter/ulu_race_steward/ulu_race_steward
+PERSON 1334 16993 wh2_pro07_emp_amethyst_wizard wh3_main_combi_region_eilhart false false ulu_pit_fighter_hero
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs bones nil nil 0 nil 107532
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+choice_button 638 600 400 51 active
+choice_button 1138 600 400 51 active
+choice_button 638 753 400 51 active
+ok
+ERROR [string "local log=......"]:369: ^button_create_army$
+CLICK ^choice_button$ 3 choice_button active 1138 600
+ok
+CLICK ^button_create_army$ 1 button_create_army active 1119 1163
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1077 16874 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1078 16875 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1080 16876 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1081 3523 wh_dlc04_emp_arch_lector wh3_main_combi_region_altdorf false false ulu_raised_amongst_wyverns/ulu_pit_fighter/ulu_race_steward/ulu_race_steward
+PERSON 1334 16993 wh2_pro07_emp_amethyst_wizard wh3_main_combi_region_eilhart false false ulu_pit_fighter_hero
+PERSON 1408 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil
+CLICK ^button_mercenary_recruit_renown$ 1 button_mercenary_recruit_renown active 1117 1163
+ok
+ulu_emp_inf_keepers_of_the_pyre_mercenary 762 557 87 184 active
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs bones nil nil 0 nil 107532
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+CLICK keepers_of_the_pyre_mercenary$ 1 ulu_emp_inf_keepers_of_the_pyre_mercenary hover 762 557
+ok
+CLICK ^button_hire_mercenary$ 1 button_hire_mercenary active 916 898
+ok
+COMPLETED 11 ulu_emp_inf_keepers_of_the_pyre 16503  0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs bones nil nil 0 nil 106332
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+UNIT 1408 16503 ulu_emp_inf_keepers_of_the_pyre  0 40,42,36,100,36,14,52,15.555555343628,24,110,-,-,- 0
+rehired 1
+ok
+ok
+SAVED replaced
+destination 1081 443 658
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1064 16866 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1077 16874 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1078 16875 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1080 16876 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1081 3523 wh_dlc04_emp_arch_lector wh3_main_combi_region_marienburg false false ulu_raised_amongst_wyverns/ulu_pit_fighter/ulu_race_steward/ulu_race_steward
+PERSON 1334 16993 wh2_pro07_emp_amethyst_wizard wh3_main_combi_region_eilhart false false ulu_pit_fighter_hero
+PERSON 1408 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,30,14,48,-,-,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,30,14,48,-,-,-,-,-,- 0
+UNIT 1081 8155 wh_main_emp_inf_swordsmen  0 30,32,37,65,30,14,48,-,-,-,-,-,- 0
+UNIT 1081 9270 wh_main_emp_inf_swordsmen province_recruitment 2 54,34,39,67,30,14,48,-,-,-,-,-,- 0
+UNIT 1081 10184 wh_main_emp_inf_swordsmen faction_recruitment 0 30,32,37,65,30,14,48,-,-,-,-,-,- 0
+ok
+UNIT 122 563 wh_main_emp_cav_reiksguard  1 120,35,32,76,78,62,60,-,-,-,-,-,- 0
+UNIT 122 8160 wh_main_emp_cav_empire_knights  0 110,26,30,70,78,48,50,-,-,-,-,-,- 0
+UNIT 1081 8153 wh_main_emp_cav_empire_knights  0 110,26,35,75,93.600006103516,48,50,-,-,-,-,-,- 0
+UNIT 1081 9271 wh_main_emp_cav_empire_knights province_recruitment 0 134,26,35,75,93.600006103516,60,50,-,-,-,-,-,- 0
+DETAIL 16503 306 resistance_magic:Spell resistance: [[col:green]]+45%[[/col]],guerrilla_deploy:Vanguard Deployment,hide_forest:Hide (forest),immune_to_psychology:Immune to Psychology,mounted_fire_move:Fire Whilst Moving,unbreakable:Unbreakable,ulu_light_the_pyre:Light the Pyre
+weapon_damage Base Weapon Damage: 44  Armour-Piercing Weapon Damage: 8
+missile_damage_over_time Base Missile Damage: 12  Armour-Piercing Missile Damage: 2  Reload Time: 9.0 seconds Damage value shown is damage over 10 seconds
+CLICK ^button_mercenary_recruit_renown$ 1 button_mercenary_recruit_renown active 1117 1163
+ok
+ulu_emp_inf_keepers_of_the_pyre_mercenary 762 557 87 184 inactive
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_1581_0_306_1200resistance_magic_45 182 904 28 28 passive
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_1581_0_306_1200unbreakable_0 153 904 28 28 passive
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_1581_0_306_1200mounted_fire_move_0 124 904 28 28 passive
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_1581_0_306_1200immune_to_psychology_0 95 904 28 28 passive
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_1581_0_306_1200hide_forest_0 66 904 28 28 passive
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_1581_0_306_1200guerrilla_deploy_0 37 904 28 28 passive
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_1581_0_306_1200ulu_light_the_pyre_0 8 904 28 28 active
+ok

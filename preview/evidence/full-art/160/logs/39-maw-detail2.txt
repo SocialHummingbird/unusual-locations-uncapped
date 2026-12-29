@@ -1,0 +1,17 @@
+ICON 621 929 73 64
+PANEL 695 518 400 505
+TEXT dy_title 695 519 400 47 A Shrine to the Great Maw 0
+TEXT dy_secondary_title 695 558 400 31 The Feast of Twelve 0
+TEXT description_window 695 589 400 90 A passing Ogre army left a stone mouth behind. The cooks have laid twelve places. There is only one guest. 0
+FX effects_list 695 679 404 317
+FX building_info_garrison_effects 691 940 350 56
+FX effect_icon 701 940 24 24
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+tooltip_docker 1739 1080 245 36 NewState
+effect_bundle_tooltip_hover 1183 7 24 24 default
+tooltip_default 948 783 419 88 NewState [[img:ui/campaign ui/effect_bundles/army.png]][[/img]] A feast restores 10% strength to your survivi
+description_window 695 589 400 90 MainState A passing Ogre army left a stone mouth behind. The cooks have laid twelve places. There is only one
+
+CROP 989x678+788+655

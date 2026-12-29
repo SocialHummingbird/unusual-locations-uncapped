@@ -1,0 +1,222 @@
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 4 wh3_main_combi_region_altdorf 49602 trial
+served 679
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 518 646
+1330 wh_main_emp_lord wh3_main_combi_region_marienburg false 444 668
+1358 wh_dlc04_emp_arch_lector wh3_main_combi_region_marienburg false 443 658
+1439 wh_main_emp_lord wh3_main_combi_region_eilhart false 482 639
+1563 wh_main_emp_lord wh3_main_combi_region_altdorf false 526 646
+SIEGE BEFORE 487 633 wh_main_grn_greenskins
+SIEGE wh_main_grn_greenskins 1564 wh3_main_combi_region_eilhart
+SITE ribs bones 0 nil
+TOWN? true true 482 639
+TROOPS 1439 4 true
+ROW 3 10277 wh_main_emp_inf_swordsmen 0 30,32,32,60,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+ROW 4 11242 wh_main_emp_inf_swordsmen 0 30,32,32,70,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+ok
+TROOPS 1358 4 false
+ROW 1 9321 wh_dlc04_emp_cha_arch_lector_0 0 95,35,55,75,31,26,380,-,-,-,-,-,- resistance_missile=+15%,encourages=yes,wh3_main_unit_passive_single_entity=yes,wh_dlc04_hero_passive_divine_power=yes,wh2_dlc25_hero_passive_tools_of_judgement=yes,wh_dlc04_spell_bound_hammer_of_sigmar_upgraded=yes 266 114 - - - - -
+ROW 2 10294 wh_main_emp_cha_captain_0 0 85,50,40,65,34,40,375,-,-,-,-,-,- resistance_missile=+15%,encourages=yes,wh3_main_unit_passive_single_entity=yes,wh_main_unit_passive_frenzy=yes,wh2_dlc25_hero_passive_tools_of_judgement=yes 250 125 - - - - -
+ROW 3 10295 wh_main_emp_cha_captain_0 0 85,50,40,65,34,40,375,-,-,-,-,-,- resistance_missile=+15%,encourages=yes,wh3_main_unit_passive_single_entity=yes,wh_main_unit_passive_frenzy=yes 250 125 - - - - -
+ROW 4 9239 wh_main_emp_inf_swordsmen 0 54,32,32,70,30,14,28,-,-,-,-,-,- - 21 7 - - - - -
+ROW 5 10273 wh_main_emp_inf_swordsmen 0 30,32,32,60,30,14,28,-,-,-,-,-,- - 21 7 - - - - -
+ROW 6 10270 wh2_dlc13_emp_inf_archers_0 0 44,14,17,50,33,4,24,22.400001525879,20,130,-,-,- guerrilla_deploy=yes,stalk=yes 21 3 20 2 - - 10.0
+ROW 7 10271 wh2_dlc13_emp_inf_archers_0 0 44,14,17,50,33,4,24,19,24,130,-,-,- guerrilla_deploy=yes,stalk=yes 21 3 17 2 - - 10.0
+ROW 8 10274 wh2_dlc13_emp_inf_archers_0 0 20,14,17,50,33,4,24,19,20,130,-,-,- guerrilla_deploy=yes,stalk=yes 21 3 17 2 - - 10.0
+ROW 9 568 wh_main_emp_inf_handgunners 0 20,16,17,50,33,4,24,16.923076629639,22,145,-,-,- guerrilla_deploy=yes,stalk=yes 21 3 5 17 - - 13.0
+ROW 10 9237 wh_main_emp_cav_empire_knights 2 134,28,32,82,78,72,30,-,-,-,-,-,- - 21 9 - - - - -
+ROW 11 10275 wh_main_emp_cav_empire_knights 0 110,26,30,70,78,48,30,-,-,-,-,-,- - 21 9 - - - - -
+ROW 12 9238 wh_main_emp_art_mortar 0 44,10,6,60,20,5,24,108.42105102539,26,380,-,-,- can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+ATTR 1 9321 wh_dlc04_emp_cha_arch_lector_0 resistance_missile=+15%,encourages=yes,wh3_main_unit_passive_single_entity=yes,wh_dlc04_hero_passive_divine_power=yes,wh2_dlc25_hero_passive_tools_of_judgement=yes,wh_dlc04_spell_bound_hammer_of_sigmar_upgraded=yes melee_attack=Magical Attacks,weapon_damage=Bonus vs. Infantry,Bonus vs. Infantry: 10
+ATTR 2 10294 wh_main_emp_cha_captain_0 resistance_missile=+15%,encourages=yes,wh3_main_unit_passive_single_entity=yes,wh_main_unit_passive_frenzy=yes,wh2_dlc25_hero_passive_tools_of_judgement=yes melee_attack=Flaming Attacks,melee_attack=Magical Attacks,armour=Shielded
+ATTR 3 10295 wh_main_emp_cha_captain_0 resistance_missile=+15%,encourages=yes,wh3_main_unit_passive_single_entity=yes,wh_main_unit_passive_frenzy=yes melee_attack=Flaming Attacks,melee_attack=Magical Attacks,armour=Shielded
+ATTR 4 9239 wh_main_emp_inf_swordsmen - armour=Shielded
+ATTR 5 10273 wh_main_emp_inf_swordsmen - armour=Shielded
+ATTR 6 10270 wh2_dlc13_emp_inf_archers_0 guerrilla_deploy=yes,stalk=yes melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+ATTR 7 10271 wh2_dlc13_emp_inf_archers_0 guerrilla_deploy=yes,stalk=yes melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+ATTR 8 10274 wh2_dlc13_emp_inf_archers_0 guerrilla_deploy=yes,stalk=yes melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+ATTR 9 568 wh_main_emp_inf_handgunners guerrilla_deploy=yes,stalk=yes melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=Armour Piercing,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+ATTR 10 9237 wh_main_emp_cav_empire_knights - armour=Shielded
+ATTR 11 10275 wh_main_emp_cav_empire_knights - armour=Shielded
+ATTR 12 9238 wh_main_emp_art_mortar can_siege=yes,cant_run=yes
+TROOPS 1563 4 false
+ROW 1 11246 wh_main_emp_cha_general_0 0 85,63,45,70,34,40,505,-,-,-,-,-,- resistance_missile=+15%,encourages=yes,wh3_main_unit_passive_single_entity=yes 290 215 - - - - -
+ROW 2 11248 wh_main_emp_inf_halberdiers 0 30,26,42,70,30,8,28,-,-,-,-,-,- charge_defense_vs_large=yes,charge_reflection=yes 8 20 - - - - -
+ROW 3 11247 wh_main_emp_inf_swordsmen 0 30,32,32,60,30,14,28,-,-,-,-,-,- - 21 7 - - - - -
+ROW 4 11249 wh_main_chs_cav_chaos_chariot 0 110,22,28,70,93.600006103516,76,40,-,-,-,-,-,- attrition_immunity=yes 29 11 - - - - -
+ROW 5 11252 wh_main_emp_cav_empire_knights 0 110,26,30,70,93.600006103516,48,30,-,-,-,-,-,- - 21 9 - - - - -
+ROW 6 11250 wh_main_brt_cav_pegasus_knights 0 80,36,32,75,147,75,56,-,-,-,-,-,- guerrilla_deploy=yes,flying=yes,knight=yes 42 14 - - - - -
+ROW 7 11251 wh_main_vmp_mon_fell_bats 0 0,19,44,30,132,6,26,-,-,-,-,-,- causes_fear=yes,attrition_immunity=yes,guerrilla_deploy=yes,undead=yes,flying=yes,wh_main_unit_passive_unstable=yes,wh_main_unit_passive_unstable_mark_ii=yes 20 6 - - - - -
+ROW 8 11253 wh_main_emp_art_mortar 0 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,- can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 4 wh_main_emp_empire
+INVADER 4 487 633 false
+BATTLE 1439 wh3_main_combi_region_eilhart
+button_attack 1048 1138 80 80 active
+popup_pre_battle 0 0 2180 1226 NewState
+GAME wh_main_emp_empire 4 wh3_main_combi_region_altdorf 49602 trial
+served 708
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 518 646
+1330 wh_main_emp_lord wh3_main_combi_region_marienburg false 444 668
+1358 wh_dlc04_emp_arch_lector wh3_main_combi_region_marienburg false 443 658
+1439 wh_main_emp_lord wh3_main_combi_region_eilhart false 482 639
+1563 wh_main_emp_lord wh3_main_combi_region_altdorf false 526 646
+ok
+AI 484 637 true
+button_attack 1048 1138 80 80 active
+ok
+TOWN? true true 482 639
+TROOPS 1439 4 true
+ROW 3 10277 wh_main_emp_inf_swordsmen 0 70,32,32,60,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+ROW 4 11242 wh_main_emp_inf_swordsmen 0 70,32,32,70,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+MILITIA true
+UNIT 1355 8083 wh_main_emp_inf_spearmen_0  0 70,20,34,60,30,4,25,-,-,-,-,-,- 0
+UNIT 1355 8084 wh_main_emp_inf_spearmen_0  0 70,20,34,60,30,4,25,-,-,-,-,-,- 0
+UNIT 1355 8085 wh_main_emp_inf_spearmen_0  0 70,20,34,60,30,4,25,-,-,-,-,-,- 0
+UNIT 1355 8080 wh_main_emp_inf_swordsmen  0 70,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 1355 8081 wh_main_emp_inf_swordsmen  0 70,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 1355 8082 wh_main_emp_inf_swordsmen  0 70,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 1355 8079 wh_main_emp_inf_crossbowmen  0 60,14,17,50,33,4,24,18.461538314819,22,160,-,-,- 0
+ok
+CLICK ^button_attack$ 1 button_attack active 1048 1138
+ok
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 4 wh3_main_combi_region_altdorf 49602 trial
+served 708
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 518 646
+1330 wh_main_emp_lord wh3_main_combi_region_marienburg false 444 668
+1358 wh_dlc04_emp_arch_lector wh3_main_combi_region_marienburg false 443 658
+1439 wh_main_emp_lord wh3_main_combi_region_eilhart false 482 639
+1563 wh_main_emp_lord wh3_main_combi_region_altdorf false 526 646
+TOWN? true true 482 639
+TROOPS 1439 4 true
+ROW 3 10277 wh_main_emp_inf_swordsmen 0 70,32,32,60,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+ROW 4 11242 wh_main_emp_inf_swordsmen 0 70,32,32,70,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+TROOPS 1439 4 true
+ROW 1 10276 wh_main_emp_cha_general_0 0 125,55,55,70,34,40,430,-,-,-,-,-,- resistance_missile=+15%,resistance_magic=+15%,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes 290 140 - - - - -
+ROW 2 10278 wh_main_emp_inf_halberdiers 0 70,26,42,70,30,8,28,-,-,-,-,-,- resistance_magic=+15%,charge_defense_vs_large=yes,immune_to_psychology=yes,charge_reflection=yes 8 20 - - - - -
+ROW 3 10277 wh_main_emp_inf_swordsmen 0 70,32,32,60,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+ROW 4 11242 wh_main_emp_inf_swordsmen 0 70,32,32,70,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+ROW 5 10279 wh_main_chs_cav_chaos_chariot 0 150,22,28,70,109.19999694824,76,40,-,-,-,-,-,- resistance_magic=+15%,attrition_immunity=yes,immune_to_psychology=yes 29 11 - - - - -
+ROW 6 10282 wh_main_emp_cav_empire_knights 0 150,26,30,70,109.19999694824,48,30,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 9 - - - - -
+ROW 7 11243 wh_main_emp_cav_empire_knights 0 150,26,30,80,109.19999694824,72,30,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 9 - - - - -
+ROW 8 10280 wh_main_brt_cav_pegasus_knights 0 120,36,32,75,168,75,56,-,-,-,-,-,- resistance_magic=+15%,guerrilla_deploy=yes,immune_to_psychology=yes,flying=yes,knight=yes 42 14 - - - - -
+ROW 9 10281 wh_main_vmp_mon_fell_bats 0 40,19,44,30,132,6,26,-,-,-,-,-,- resistance_magic=+15%,causes_fear=yes,attrition_immunity=yes,guerrilla_deploy=yes,immune_to_psychology=yes,undead=yes,flying=yes,wh_main_unit_passive_unstable=yes,wh_main_unit_passive_unstable_mark_ii=yes 20 6 - - - - -
+ROW 10 10283 wh_main_emp_art_mortar 0 60,10,6,50,20,5,24,108.42105102539,22,380,-,-,- resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+ATTR 1 10276 wh_main_emp_cha_general_0 resistance_missile=+15%,resistance_magic=+15%,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes melee_attack=Flaming Attacks,melee_attack=Magical Attacks,melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+ATTR 2 10278 wh_main_emp_inf_halberdiers resistance_magic=+15%,charge_defense_vs_large=yes,immune_to_psychology=yes,charge_reflection=yes weapon_damage=Armour Piercing,weapon_damage=Bonus vs. Large,Bonus vs. Large: 21
+ATTR 3 10277 wh_main_emp_inf_swordsmen resistance_magic=+15%,immune_to_psychology=yes weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+ATTR 4 11242 wh_main_emp_inf_swordsmen resistance_magic=+15%,immune_to_psychology=yes weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+ATTR 5 10279 wh_main_chs_cav_chaos_chariot resistance_magic=+15%,attrition_immunity=yes,immune_to_psychology=yes weapon_damage=Bonus vs. Infantry,weapon_damage=Bonus vs. Large,Bonus vs. Infantry: 18
+ATTR 6 10282 wh_main_emp_cav_empire_knights resistance_magic=+15%,immune_to_psychology=yes weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+ATTR 7 11243 wh_main_emp_cav_empire_knights resistance_magic=+15%,immune_to_psychology=yes weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+ATTR 8 10280 wh_main_brt_cav_pegasus_knights resistance_magic=+15%,guerrilla_deploy=yes,immune_to_psychology=yes,flying=yes,knight=yes weapon_damage=Bonus vs. Large,Bonus vs. Large: 20,armour=Shielded
+ATTR 9 10281 wh_main_vmp_mon_fell_bats resistance_magic=+15%,causes_fear=yes,attrition_immunity=yes,guerrilla_deploy=yes,immune_to_psychology=yes,undead=yes,flying=yes,wh_main_unit_passive_unstable=yes,wh_main_unit_passive_unstable_mark_ii=yes weapon_damage=Bonus vs. Large,Bonus vs. Large: 5
+ATTR 10 10283 wh_main_emp_art_mortar resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes weapon_damage=Bonus vs. Large,Bonus vs. Large: 5
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1330 3527 wh_main_emp_lord wh3_main_combi_region_marienburg false false ulu_dwarfen_tuition/ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1337 3520 wh_main_emp_captain wh3_main_combi_region_marienburg false true ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1344 3522 wh_main_emp_captain wh3_main_combi_region_marienburg false true ulu_vigil_hero/ulu_pit_fighter_hero/ulu_druchii_fletching
+PERSON 1351 3521 wh_main_emp_captain wh3_main_combi_region_marienburg false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1354 17009 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1355 17010 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1358 3523 wh_dlc04_emp_arch_lector wh3_main_combi_region_marienburg false false
+PERSON 1359 17013 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1360 3540 wh3_dlc25_emp_engineer wh3_main_combi_region_marienburg false false
+PERSON 1439 3528 wh_main_emp_lord wh3_main_combi_region_eilhart false false ulu_vigil/ulu_raised_amongst_wyverns/ulu_seen_bigger/ulu_circuit_master
+PERSON 1443 17134 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1563 17129 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_raised_amongst_wyverns/ulu_race_steward/ulu_race_steward
+ok
+button_attack 1048 1138 80 80 hover
+button_autoresolve 991 1163 55 55 active
+autoplay 4
+ok
+button_attack 1048 1138 80 80 hover
+button_autoresolve 991 1163 55 55 active
+autoplay 4
+ok
+CLICK ^button_autoresolve$ 1 button_autoresolve active 991 1163
+ok
+GAME wh_main_emp_empire 4 wh3_main_combi_region_altdorf 49602 trial
+served 717
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 518 646
+1330 wh_main_emp_lord wh3_main_combi_region_marienburg false 444 668
+1358 wh_dlc04_emp_arch_lector wh3_main_combi_region_marienburg false 443 658
+1563 wh_main_emp_lord wh3_main_combi_region_altdorf false 526 646
+ERROR [string "local log=......"]:924: attempt to index local 'c' (a boolean value)
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1330 3527 wh_main_emp_lord wh3_main_combi_region_marienburg false false ulu_dwarfen_tuition/ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1337 3520 wh_main_emp_captain wh3_main_combi_region_marienburg false true ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1344 3522 wh_main_emp_captain wh3_main_combi_region_marienburg false true ulu_vigil_hero/ulu_pit_fighter_hero/ulu_druchii_fletching
+PERSON 1351 3521 wh_main_emp_captain wh3_main_combi_region_marienburg false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1354 17009 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1358 3523 wh_dlc04_emp_arch_lector wh3_main_combi_region_marienburg false false
+PERSON 1359 17013 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1360 3540 wh3_dlc25_emp_engineer wh3_main_combi_region_marienburg false false
+PERSON 1443 17134 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1563 17129 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_raised_amongst_wyverns/ulu_race_steward/ulu_race_steward
+ALLY wh_main_brt_bretonnia wh3_main_combi_region_couronne wh_main_brt_bretonnia true
+4
+ok
+NOW 4
+OWN wh3_main_combi_region_eilhart wh_main_grn_greenskins
+0 wh_main_grn_settlement_minor_1
+1 wh_main_grn_farm_1
+2 empty
+3 empty
+ATTR 6 10270 wh2_dlc13_emp_inf_archers_0 guerrilla_deploy=yes,stalk=yes melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+ATTR 7 10271 wh2_dlc13_emp_inf_archers_0 guerrilla_deploy=yes,stalk=yes melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+ATTR 8 10274 wh2_dlc13_emp_inf_archers_0 guerrilla_deploy=yes,stalk=yes melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+ok
+LOCALTURN 5 wh_main_emp_empire
+LOCALTURN 5 wh_main_emp_empire
+NOW 5
+ALLY wh_main_brt_bretonnia wh3_main_combi_region_couronne wh_main_brt_bretonnia true
+ok
+GAME wh_main_emp_empire 5 wh3_main_combi_region_altdorf 46159 trial
+served 737
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 518 646
+1330 wh_main_emp_lord wh3_main_combi_region_marienburg false 444 668
+1358 wh_dlc04_emp_arch_lector wh3_main_combi_region_marienburg false 443 658
+1563 wh_main_emp_lord wh3_main_combi_region_altdorf false 526 646
+OWN wh3_main_combi_region_eilhart wh_main_grn_greenskins
+0 wh_main_grn_settlement_minor_1
+1 wh_main_grn_farm_1
+2 empty
+3 empty
+ATTR 6 10270 wh2_dlc13_emp_inf_archers_0 guerrilla_deploy=yes,stalk=yes melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+ATTR 7 10271 wh2_dlc13_emp_inf_archers_0 guerrilla_deploy=yes,stalk=yes melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+ATTR 8 10274 wh2_dlc13_emp_inf_archers_0 guerrilla_deploy=yes,stalk=yes melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1330 3527 wh_main_emp_lord wh3_main_combi_region_marienburg false false ulu_dwarfen_tuition/ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1344 3522 wh_main_emp_captain wh3_main_combi_region_marienburg false true ulu_vigil_hero/ulu_pit_fighter_hero/ulu_druchii_fletching
+PERSON 1351 3521 wh_main_emp_captain wh3_main_combi_region_marienburg false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1354 17009 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1358 3523 wh_dlc04_emp_arch_lector wh3_main_combi_region_marienburg false false
+PERSON 1359 17013 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1360 3540 wh3_dlc25_emp_engineer wh3_main_combi_region_marienburg false false
+PERSON 1443 17134 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1563 17129 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_raised_amongst_wyverns/ulu_race_steward/ulu_race_steward
+PERSON 1666 3520 wh_main_emp_captain false true false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+ATTR 5 10270 wh2_dlc13_emp_inf_archers_0 guerrilla_deploy=yes,stalk=yes melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+ATTR 6 10271 wh2_dlc13_emp_inf_archers_0 guerrilla_deploy=yes,stalk=yes melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+ATTR 7 10274 wh2_dlc13_emp_inf_archers_0 guerrilla_deploy=yes,stalk=yes melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+TROOPS 1358 5 false
+ROW 5 10270 wh2_dlc13_emp_inf_archers_0 0 44,14,17,50,33,4,24,22.400001525879,20,130,-,-,- guerrilla_deploy=yes,stalk=yes 21 3 20 2 - - 10.0
+ROW 6 10271 wh2_dlc13_emp_inf_archers_0 0 44,14,17,50,33,4,24,19,24,130,-,-,- guerrilla_deploy=yes,stalk=yes 21 3 17 2 - - 10.0
+ROW 7 10274 wh2_dlc13_emp_inf_archers_0 0 20,14,17,50,33,4,24,19,20,130,-,-,- guerrilla_deploy=yes,stalk=yes 21 3 17 2 - - 10.0
+ok

@@ -1,0 +1,192 @@
+battle boot table table table
+request x view
+
+layout 1 1 wh_main_emp_cha_karl_franz_0 -31 195 1 180 0
+layout 1 2 wh_main_emp_inf_halberdiers 9 145 29 182 0
+layout 1 3 wh_main_emp_inf_swordsmen -27 145 29 182 0
+layout 1 4 wh_main_emp_inf_swordsmen -59 145 29 182 0
+layout 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 -92 144 33 182 0
+layout 1 6 ulu_emp_inf_keepers_of_the_pyre 2 120 31 182 110
+layout 1 7 wh_main_emp_inf_handgunners -20 172 41 182 145
+layout 1 8 wh_main_emp_inf_handgunners -66 172 41 182 145
+layout 1 9 wh_main_emp_cav_reiksguard 99 179 40 182 0
+layout 1 10 ulu_grn_mon_crag_eater -118 174 4 180 0
+layout 1 11 ulu_grn_veh_last_lap 51 184 38 182 0
+layout 1 12 wh_main_emp_art_mortar -48 196 20 182 380
+layout 2 1 wh_main_grn_cha_orc_warboss_0 -1 -188 1 0 0
+layout 2 2 wh_main_grn_inf_goblin_spearmen 57 -155 35 1 0
+layout 2 3 wh_main_grn_inf_goblin_spearmen -20 -154 35 1 0
+layout 2 4 wh_main_grn_inf_orc_boyz -58 -158 35 2 0
+layout 2 5 wh_main_grn_inf_orc_boyz 20 -158 35 2 0
+layout 2 6 wh_main_grn_mon_giant 23 -190 4 0 0
+layout 2 7 wh_main_grn_mon_giant -24 -190 4 0 0
+layout 2 8 wh_main_grn_mon_trolls 50 -194 26 2 0
+layout 2 9 wh_main_grn_mon_trolls -52 -193 26 2 0
+finished
+request x freeze
+
+held 1 2 nil
+finished
+request x freeze
+
+held 1 2 function
+finished
+request x action
+
+D 1 1 6 ulu_emp_inf_keepers_of_the_pyre 1006 6 120 7320 40 42 36 100 14 32 24 15.555555343628 - - - - - resistance_magic=+30%,guerrilla_deploy=yes,mounted_fire_move=yes,unbreakable=yes,ulu_light_the_pyre=yes 24 8 12 2 - - 9.0
+D 1 1 10 ulu_grn_mon_crag_eater 1010 10 1 6640 90 52 36 77 80 450 - - - - - - - resistance_missile=+25%,can_siege=yes,causes_fear=yes,causes_terror=yes,flying=yes,ulu_power_quarry=yes 150 300 - - - - -
+D 1 1 11 ulu_grn_veh_last_lap 1011 11 24 6284 65 30 22 69 100 35 20 26.666666030884 - - - - - resistance_physical=+15%,resistance_missile=+25%,causes_fear=yes,expendable=yes,wh2_dlc15_unit_passive_pump_harder_ladz=yes,ulu_power_spectators=yes,ulu_power_red=yes,ulu_power_laps=yes 12 23 1 0 10 5 6.0
+finished
+request x action
+
+moved 2.184458732605 528.89813232422 113.93063354492
+finished
+request x action
+
+moved 1.7079474925995 529.19268798828 115.4892578125
+finished
+request x action
+
+moved 0.42794752120972 529.19268798828 114.00925445557
+finished
+request x action
+
+moved 2.2379474639893 529.19268798828 113.86925506592
+finished
+request x action
+
+moved 1.6379475593567 529.19268798828 113.88925170898
+finished
+request x action
+
+moved 5.9079475402832 529.19268798828 113.56925201416
+finished
+request x action
+
+moved 5.9279470443726 529.19268798828 114.40925598145
+finished
+request x action
+
+moved 5.9279470443726 529.19268798828 114.08925628662
+finished
+request x view
+
+layout 1 1 wh_main_emp_cha_karl_franz_0 -31 195 1 180 0
+layout 1 2 wh_main_emp_inf_halberdiers 7 143 29 182 0
+layout 1 3 wh_main_emp_inf_swordsmen -27 145 29 182 0
+layout 1 4 wh_main_emp_inf_swordsmen -59 145 29 182 0
+layout 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 -91 144 33 182 0
+layout 1 6 ulu_emp_inf_keepers_of_the_pyre 1 120 31 182 110
+layout 1 7 wh_main_emp_inf_handgunners -21 172 41 182 145
+layout 1 8 wh_main_emp_inf_handgunners -64 172 41 182 145
+layout 1 9 wh_main_emp_cav_reiksguard 99 179 40 182 0
+layout 1 10 ulu_grn_mon_crag_eater -118 174 4 180 0
+layout 1 11 ulu_grn_veh_last_lap 51 184 38 182 0
+layout 1 12 wh_main_emp_art_mortar -48 196 20 182 380
+layout 1 13 ulu_grn_inf_spectators 51 180 14 1 0
+layout 2 1 wh_main_grn_cha_orc_warboss_0 -1 -188 1 0 0
+layout 2 2 wh_main_grn_inf_goblin_spearmen 57 -155 35 2 0
+layout 2 3 wh_main_grn_inf_goblin_spearmen -18 -154 35 357 0
+layout 2 4 wh_main_grn_inf_orc_boyz -58 -156 35 2 0
+layout 2 5 wh_main_grn_inf_orc_boyz 20 -158 35 2 0
+layout 2 6 wh_main_grn_mon_giant 23 -190 4 0 0
+layout 2 7 wh_main_grn_mon_giant -24 -190 4 0 0
+layout 2 8 wh_main_grn_mon_trolls 50 -193 26 2 0
+layout 2 9 wh_main_grn_mon_trolls -55 -197 26 2 0
+finished
+request x action
+
+moved -117.09999084473 562.8154296875 174.55999755859
+finished
+request x action
+
+moved -118.79998779297 562.8154296875 174.00999450684
+finished
+request x action
+
+moved -118.7799911499 562.8154296875 174.38000488281
+finished
+request x action
+
+moved 53.079509735107 536.96350097656 182.89631652832
+finished
+request x action
+
+moved 51.049690246582 536.96337890625 184.52597045898
+finished
+request x action
+
+T 160800 1 11 1011 threshold_fresh 240 24 51 184 false false false 0 0.99936383962631
+finished
+request x view
+
+layout 1 1 wh_main_emp_cha_karl_franz_0 -31 195 1 180 0
+layout 1 2 wh_main_emp_inf_halberdiers 9 143 29 182 0
+layout 1 3 wh_main_emp_inf_swordsmen -27 145 29 182 0
+layout 1 4 wh_main_emp_inf_swordsmen -59 145 29 182 0
+layout 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 -91 144 33 182 0
+layout 1 6 ulu_emp_inf_keepers_of_the_pyre 1 120 31 182 110
+layout 1 7 wh_main_emp_inf_handgunners -21 172 41 182 145
+layout 1 8 wh_main_emp_inf_handgunners -64 172 41 182 145
+layout 1 9 wh_main_emp_cav_reiksguard 99 179 40 182 0
+layout 1 10 ulu_grn_mon_crag_eater -118 174 4 180 0
+layout 1 11 ulu_grn_veh_last_lap 44 150 38 182 0
+layout 1 12 wh_main_emp_art_mortar -48 196 20 182 380
+layout 1 13 ulu_grn_inf_spectators 51 180 14 1 0
+layout 2 1 wh_main_grn_cha_orc_warboss_0 -1 -188 1 0 0
+layout 2 2 wh_main_grn_inf_goblin_spearmen 57 -155 35 2 0
+layout 2 3 wh_main_grn_inf_goblin_spearmen -20 -154 35 357 0
+layout 2 4 wh_main_grn_inf_orc_boyz -58 -156 35 2 0
+layout 2 5 wh_main_grn_inf_orc_boyz 20 -158 35 2 0
+layout 2 6 wh_main_grn_mon_giant 23 -190 4 0 0
+layout 2 7 wh_main_grn_mon_giant -24 -190 4 0 0
+layout 2 8 wh_main_grn_mon_trolls 50 -193 26 2 0
+layout 2 9 wh_main_grn_mon_trolls -55 -197 26 2 0
+finished
+request x action
+
+moved 35.267963409424 525.22222900391 105.93897247314
+finished
+request x action
+
+moved 29.113311767578 524.29473876953 87.848892211914
+finished
+request x action
+
+moved 29.293312072754 524.29473876953 87.998893737793
+finished
+request x action
+
+moved 31.713312149048 524.29473876953 87.018890380859
+finished
+request x action
+
+moved 31.813310623169 524.29473876953 86.28889465332
+finished
+request x action
+
+moved 31.813310623169 524.29473876953 85.718894958496
+finished
+request x action
+
+moved 31.013311386108 524.29473876953 88.708892822266
+finished
+request x action
+
+moved 31.513311386108 524.29473876953 88.108894348145
+finished
+request x action
+
+moved 30.603311538696 524.29473876953 90.228889465332
+finished
+request x action
+
+moved 31.363311767578 524.29473876953 89.268890380859
+finished
+request x action
+
+8 attack_building attack_building_q attack_line attack_line_q attack_location attack_location_q attack_unit attack_unit_q
+0
+1 trigger_projectile_launch
+D 1 1 12 wh_main_emp_art_mortar 1012 12 44 4356 20 10 6 59 5 24 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+finished

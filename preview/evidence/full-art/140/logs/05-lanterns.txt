@@ -1,0 +1,52 @@
+ICON 717 1037 73 64
+PANEL 791 655 400 476
+TEXT dy_title 791 656 400 46 The Lantern Road 0
+TEXT dy_secondary_title 791 694 400 32 Company of Lamplighters 0
+TEXT description_window 791 726 400 95 The locals pay for fresh oil at every milepost. They’re beginning to wonder why the army gets to use the road for free. 0
+FX effects_list 791 821 400 283
+FX building_info_contextual_effect_entry0 791 1033 410 71
+FX tx_effect_requirement 801 1033 400 18
+FX effect_list 801 1051 400 53
+FX entry_effect0 801 1051 400 53
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+building_information 791 655 400 476
+ building_info_holder 791 655 400 476
+  building_information_holder 791 655 400 476
+   smoke_holder 791 655 400 221
+    panel_smoke_t 797 660 390 216
+   dy_title 791 656 400 46 The Lantern Road
+    hbar 801 688 380 14
+   dy_secondary_title 791 694 400 32 Company of Lamplighters
+   description_window 791 726 400 95 The locals pay for fresh oil at every milepost. They’re beginning to wonder why the army gets to use the road for free.
+   effects_list 791 821 400 283
+    building_info_generic_entry0 791 821 400 53 [[col:green]][[col:green]]Movement range +30% for your armies starting here[[/col]][[/col]]
+    building_info_generic_entry1 791 874 400 53 [[col:green]][[col:yellow]]An enemy army triggers a dilemma on arrival or if already here at the start of your turn[[/col]][[/col]]
+    building_info_generic_entry2 791 927 400 53 [[col:green]][[col:red]]The lamplighters leave after two consecutive turns below 0 Control[[/col]][[/col]]
+    building_info_generic_entry3 791 980 400 53 [[col:red]]Income from all buildings: -15% (local region)[[/col]]
+    building_info_contextual_effect_entry0 791 1033 410 71
+     tx_effect_requirement 801 1033 400 18 When [[img:icon_public_order]][[/img]]Control is 50 or more:
+     effect_list 801 1051 400 53
+      entry_effect0 801 1051 400 53 [[col:green]][[col:green]]Ambush defence +50% for your armies starting here[[/col]][[/col]]
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 923 1120 134 3
+      in_progress_comp 923 1120 134 3
+ROW dy_title The Lantern Road
+ROW entry_effect0 [[col:green]][[col:green]]Ambush defence +50% for your armies starting here[[/col]][[/col]]
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire lanterns lanterns nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 580x582+832+760

@@ -1,0 +1,16 @@
+HOVER 90,52,36,70,110,80,450,-,-,-,-,-,- 8 510
+unit_information -2 255 293 601 NewState
+tooltip_default 1237 890 269 79 NewState The Crag-Eater (Feral Wyvern)
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs nil nil 0 nil 56330
+RIGHT coach false 0 true
+RIGHT derby false 0 true
+RIGHT nest false 0 true
+RIGHT company_wef false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+POOL derby ulu_grn_veh_last_lap
+UNIT 122 8206 ulu_emp_inf_keepers_of_the_pyre  0 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 0
+UNIT 122 8207 ulu_grn_mon_crag_eater  0 90,52,36,70,110,80,450,-,-,-,-,-,- 0
+UNIT 122 8208 ulu_grn_veh_last_lap  0 65,30,22,60,95,100,35,26.666666030884,20,55,-,-,- 0
+
+CROP 2560x1440+0+0

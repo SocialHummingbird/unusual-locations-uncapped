@@ -1,0 +1,57 @@
+ICON 717 1037 73 64
+PANEL 791 562 400 569
+TEXT dy_title 791 563 400 46 A Skaven Burrow Collapse 0
+TEXT dy_secondary_title 791 601 400 32 Scratching at the Bricks 0
+TEXT description_window 791 633 400 95 The surveyor assured us the tunnels ran for barely a mile. His assistant has just come up through a bakery three towns away. 0
+FX effects_list 791 728 400 376
+FX building_info_contextual_effect_entry0 791 960 410 144
+FX tx_effect_requirement 801 960 400 18
+FX effect_list 801 978 400 126
+FX entry_effect0 801 978 400 53
+FX entry_effect1 801 1031 400 73
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+building_information 791 562 400 569
+ building_info_holder 791 562 400 569
+  building_information_holder 791 562 400 569
+   smoke_holder 791 562 400 221
+    panel_smoke_t 797 567 390 216
+   dy_title 791 563 400 46 A Skaven Burrow Collapse
+    hbar 801 595 380 14
+   dy_secondary_title 791 601 400 32 Scratching at the Bricks
+   description_window 791 633 400 95 The surveyor assured us the tunnels ran for barely a mile. His assistant has just come up through a bakery three towns away.
+   effects_list 791 728 400 376
+    building_info_generic_entry0 791 728 400 53 [[col:green]][[col:green]]Movement range +40% for your armies starting here[[/col]][[/col]]
+    building_info_generic_entry1 791 781 400 32 [[col:green]][[col:red]]Ambush defence −40% for your armies here[[/col]][[/col]]
+    building_info_generic_entry2 791 813 400 94 [[col:green]][[col:red]]Each Under-City destroyed in your lands, including the first, adds 30 Skaven corruption here and reveals another Under-City if possible[[/col]][[/col]]
+    building_info_generic_entry3 791 907 400 53 [[col:red]]Skaven corruption: +5 (local region)[[/col]]
+    building_info_contextual_effect_entry0 791 960 410 144
+     tx_effect_requirement 801 960 400 18 When [[img:icon_corruption_skv]][[/img]]Skaven corruption is 100 or more:
+     effect_list 801 978 400 126
+      entry_effect0 801 978 400 53 [[col:green]][[col:red]]The tunnels collapse and a hostile army emerges![[/col]][[/col]]
+      entry_effect1 801 1031 400 73 [[col:green]][[col:green]]Destroy it and your victorious Lord gains the Through the Rat Runs trait, granting Stalk and Vanguard Deployment[[/col]][[/col]]
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 909 1120 163 3
+      in_progress_comp 909 1120 163 3
+ROW dy_title A Skaven Burrow Collapse
+ROW entry_effect0 [[col:green]][[col:red]]The tunnels collapse and a hostile army emerges![[/col]][[/col]]
+ROW entry_effect1 [[col:green]][[col:green]]Destroy it and your victorious Lord gains the Through the Rat Runs trait, granting Stalk and Vanguard Deployment[[/col]][[/col]]
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+ROW dy_title Under-City Discovered! Altdorf
+ROW dy_title Under-City Discovered!
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire burrow burrow nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 580x692+832+650

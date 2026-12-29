@@ -1,0 +1,12 @@
+ICON 621 929 73 64
+PANEL 695 400 400 623
+TEXT dy_title 695 401 400 47 The Bones of the Storm 0
+TEXT dy_secondary_title 695 440 400 31 Eight Good Reasons 0
+TEXT description_window 695 471 400 71 A Dragon Ogre Shaggoth lay here. Every thunderclap sets the bones humming. 0
+FX effects_list 695 542 400 454
+tooltip_docker 1739 1080 245 36 NewState
+effect_bundle_tooltip_hover 1190 7 24 24 default
+tooltip_default 948 682 421 88 NewState [[img:ui/campaign ui/effect_bundles/defence.png]][[/img]] Training is fixed when the order is placed
+description_window 695 471 400 71 MainState A Dragon Ogre Shaggoth lay here. Every thunderclap sets the bones humming.
+
+CROP 992x830+788+503

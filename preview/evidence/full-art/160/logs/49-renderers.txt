@@ -1,0 +1,42 @@
+ICON 621 929 73 64
+PANEL 695 639 400 384
+TEXT dy_title 695 640 400 47 The Troll-Fat Renderers 0
+TEXT dy_secondary_title 695 679 400 31 Waste Nothing 0
+TEXT description_window 695 710 400 90 A pound of flesh makes a pound of fat. By morning the leg is whole again. The butcher has ordered a second vat. 0
+FX effects_list 695 800 400 196
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+building_information 695 639 400 384
+ building_info_holder 695 639 400 384
+  building_information_holder 695 639 400 384
+   smoke_holder 695 639 400 221
+    panel_smoke_t 701 644 390 216
+   dy_title 695 640 400 47 The Troll-Fat Renderers
+    hbar 705 673 380 14
+   dy_secondary_title 695 679 400 31 Waste Nothing
+   description_window 695 710 400 90 A pound of flesh makes a pound of fat. By morning the leg is whole again. The butcher has ordered a second vat.
+   effects_list 695 800 400 196
+    building_info_generic_entry0 695 800 400 49 [[col:green]][[col:green]]Regeneration for all armies while in this province, including enemies[[/col]][[/col]]
+    building_info_generic_entry1 695 849 400 49 [[col:green]][[col:red]]Weakness to fire +25% for those armies. Both effects end on leaving.[[/col]][[/col]]
+    building_info_generic_entry2 695 898 400 49 [[col:green]][[col:yellow]]3% chance each turn of a hostile Troll army. Defeat it to trigger a dilemma.[[/col]][[/col]]
+    building_info_generic_entry3 695 947 400 49 [[col:red]]Growth: -30 (local province)[[/col]]
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 833 1012 123 3
+      in_progress_comp 833 1012 123 3
+ROW dy_title The Troll-Fat Renderers
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire renderers renderers nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 636x520+789+812

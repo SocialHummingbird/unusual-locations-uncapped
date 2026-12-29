@@ -1,0 +1,43 @@
+ICON 621 929 73 64
+PANEL 695 609 400 414
+TEXT dy_title 695 610 400 47 A Doom Diver Proving Ground 0
+TEXT dy_secondary_title 695 649 400 31 Da Test Pilots 0
+TEXT description_window 695 680 400 71 The record for the longest flight is still disputed. The pilot has yet to return. 0
+FX effects_list 695 751 400 245
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+building_information 695 609 400 414
+ building_info_holder 695 609 400 414
+  building_information_holder 695 609 400 414
+   smoke_holder 695 609 400 221
+    panel_smoke_t 701 614 390 216
+   dy_title 695 610 400 47 A Doom Diver Proving Ground
+    hbar 705 643 380 14
+   dy_secondary_title 695 649 400 31 Da Test Pilots
+   description_window 695 680 400 71 The record for the longest flight is still disputed. The pilot has yet to return.
+   effects_list 695 751 400 245
+    building_info_generic_entry0 695 751 400 49 [[col:green]][[col:yellow]]End a turn with artillery garrisoned in this settlement to trigger a dilemma next turn[[/col]][[/col]]
+    building_info_generic_entry1 695 800 400 49 [[col:green]][[col:red]]Attrition 2% per turn for all field armies in this province, even if immune[[/col]][[/col]]
+    building_info_generic_entry2 695 849 400 49 [[col:green]]Doom Diver Strikes ×2 per battle for your armies in this province[[/col]]
+    building_info_generic_entry3 695 898 400 49 [[col:green]]Diplomatic relations: +20 with Greenskins (settlement owner)[[/col]]
+    building_info_generic_entry4 695 947 400 49 [[col:red]]Growth: -20 (local province)[[/col]]
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 814 1012 161 3
+      in_progress_comp 814 1012 161 3
+ROW dy_title A Doom Diver Proving Ground
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range range nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 636x558+789+774

@@ -1,0 +1,351 @@
+first tick wh2_main_skv_clan_moulder
+GAME wh2_main_skv_clan_moulder 1 wh3_main_combi_region_hell_pit 54000 trial
+served 467
+102 wh2_dlc16_skv_throt_the_unclean wh3_main_combi_region_hell_pit false 687 804
+TEST-REGION ulu_kit wh_main_effect_force_army_campaign_recruitment_points 4 true
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 944 1163
+ok
+uncapped_recruitment_reserve 615 614 36 36 active
+ok
+CLICK ^uncapped_recruitment_reserve$ 1 uncapped_recruitment_reserve active 615 614
+ok
+CLICK ^uncapped_recruitment_reserve$ 1 uncapped_recruitment_reserve active 615 614
+ok
+uncapped_recruitment_stat_cost_value 611 675 69 23 active [[col:red]]+8%[[/col]]
+uncapped_recruitment_stat_melee_value 680 675 63 23 active [[col:green]]+2%[[/col]]
+uncapped_recruitment_stat_defence_value 743 675 63 23 active [[col:green]]+2%[[/col]]
+uncapped_recruitment_stat_leadership_value 806 675 63 23 inactive —
+uncapped_recruitment_stat_damage_value 611 702 69 23 active [[col:green]]+2%[[/col]]
+uncapped_recruitment_stat_missile_value 680 702 63 23 active [[col:green]]+2%[[/col]]
+uncapped_recruitment_stat_reload_value 743 702 63 23 active [[col:green]]−1%[[/col]]
+uncapped_recruitment_stat_charge_value 806 702 63 23 inactive —
+uncapped_recruitment_reset_caption 654 614 170 36 Label [[img:ui/skins/default/uncapped_recruitment_open.png]][[/img]] 5   [[img:ui/skins/default/uncapped_r
+uncapped_recruitment_slot_1 1182 689 17 17 Band
+uncapped_recruitment_slot_2 1199 689 17 17 Band
+uncapped_recruitment_slot_3 1216 689 17 17 Band
+uncapped_recruitment_slot_4 1233 689 17 17 Band
+uncapped_recruitment_slot_5 1250 689 17 17 Band
+uncapped_recruitment_slot_6 1290 689 17 17 Band
+uncapped_recruitment_slot_7 1307 689 17 17 Band
+ok
+wh2_main_skv_inf_clanrats_1_recruitable 1006 714 87 184 active
+ok
+wh2_main_skv_inf_clanrats_1_recruitable 1006 714 87 184 hover
+CLICK clanrats_1_recruitable$ 1 wh2_main_skv_inf_clanrats_1_recruitable hover 1006 714
+ok
+QUEUE 1 1 0 53622
+QueuedLandUnit 0 1358 1022 60 130 queued
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 944 1163
+SITE wh3_main_combi_region_hell_pit ice ice 0
+PHASE ice thaw wh3_main_combi_region_hell_pit
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 944 1163
+ok
+wh2_main_skv_inf_clanrats_1_recruitable 1006 714 87 184 active
+ok
+wh2_main_skv_inf_clanrats_1_recruitable 1006 714 87 184 hover
+CLICK clanrats_1_recruitable$ 1 wh2_main_skv_inf_clanrats_1_recruitable hover 1006 714
+ok
+QUEUE 1 2 0 53244
+QueuedLandUnit 0 1328 1022 60 130 queued
+QueuedLandUnit 1 1388 1022 60 130 queued
+ok
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 944 1163
+ok
+ok
+SAVED skv-ru-orders
+player wh2_main_skv_clan_moulder 1
+ok
+ACCEPT
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 1 wh2_main_skv_clan_moulder
+COMPLETED 2 wh2_main_skv_inf_clanrats_1 9243 province_recruitment 0
+COMPLETED 2 wh2_main_skv_inf_clanrats_1 9244 province_recruitment 0
+LOCALTURN 2 wh2_main_skv_clan_moulder
+REVIEW wh3_main_combi_region_hell_pit wh2_main_skv_clan_moulder ice thaw nil nil 0 nil 55136
+ok
+ACCEPT
+ACCEPT
+UNIT 102 468 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 470 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 9243 wh2_main_skv_inf_clanrats_1 province_recruitment 0 25,24,22,45,42,10,26,-,-,-,-,-,- 1 uncapped_recruitment_weapons_2
+UNIT 102 9244 wh2_main_skv_inf_clanrats_1 province_recruitment 0 25,24,22,55,42,10,26,-,-,-,-,-,- 1 uncapped_recruitment_weapons_2
+QUEUE 2 0 0 55136
+ok
+LandUnit 0 728 1022 wh2_dlc16_skv_cha_throt_the_unclean_0 nil
+LandUnit 1 788 1022 wh2_main_skv_inf_skavenslave_spearmen_0 nil
+LandUnit 2 848 1022 wh2_main_skv_inf_clanrats_1 nil
+LandUnit 3 908 1022 wh2_main_skv_inf_clanrats_1 nil
+LandUnit 4 968 1022 wh2_main_skv_inf_clanrats_1 nil
+LandUnit 5 1028 1022 wh2_main_skv_inf_clanrats_1 nil
+LandUnit 6 1088 1022 wh2_main_skv_inf_night_runners_1 nil
+LandUnit 7 1148 1022 wh2_main_skv_inf_night_runners_1 nil
+LandUnit 8 1208 1022 wh2_dlc16_skv_mon_rat_ogre_mutant nil
+LandUnit 9 1268 1022 wh2_dlc16_skv_mon_wolf_rats_0 nil
+LandUnit 10 1328 1022 wh2_dlc16_skv_mon_wolf_rats_0 nil
+LandUnit 11 1388 1022 wh2_main_skv_mon_rat_ogres nil
+ok
+LISTEN function: 00000000012FB740 2
+CURRENCY skv_mutagen 100
+CLICK ^button_flesh_lab$ 1 button_flesh_lab active 2099 997
+ok
+CcoCampaignUnit9243 968 805 60 178 active
+CcoCampaignUnit9244 1028 805 60 178 active
+insanity_percentage 798 939 39 29 instability_0 10%
+insanity_percentage 858 939 39 29 instability_0 10%
+insanity_percentage 918 939 39 29 instability_0 10%
+insanity_percentage 978 939 39 29 instability_0 10%
+insanity_percentage 1038 939 39 29 instability_0 10%
+insanity_percentage 1098 939 39 29 instability_0 10%
+insanity_percentage 1158 939 39 29 instability_0 10%
+insanity_percentage 1218 939 39 29 instability_0 10%
+insanity_percentage 1278 939 39 29 unstable
+insanity_percentage 1338 939 39 29 instability_0 10%
+insanity_percentage 1398 939 39 29 instability_0 10%
+ok
+CLICK ^ccocampaignunit9243$ 1 CcoCampaignUnit9243 active 968 805
+ok
+insanity_percentage 798 939 39 29 instability_0 10%
+insanity_percentage 858 939 39 29 instability_0 10%
+insanity_percentage 918 939 39 29 instability_0 10%
+insanity_percentage 978 939 39 29 instability_0 10%
+insanity_percentage 1038 939 39 29 instability_0 10%
+insanity_percentage 1098 939 39 29 instability_0 10%
+insanity_percentage 1158 939 39 29 instability_0 10%
+insanity_percentage 1218 939 39 29 instability_0 10%
+insanity_percentage 1278 939 39 29 unstable
+insanity_percentage 1338 939 39 29 instability_0 10%
+insanity_percentage 1398 939 39 29 instability_0 10%
+ok
+LAB_ROLL 406 10 false
+LAB_PURCHASE 9243 wh2_dlc16_throt_flesh_lab_inf_aug_1
+CURRENCY skv_mutagen 75
+UNIT 102 468 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 470 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 9243 wh2_main_skv_inf_clanrats_1 province_recruitment 0 45,24,22,45,42,10,26,-,-,-,-,-,- 2 uncapped_recruitment_weapons_2,wh2_dlc16_throt_flesh_lab_inf_aug_1
+UNIT 102 9244 wh2_main_skv_inf_clanrats_1 province_recruitment 0 25,24,22,55,42,10,26,-,-,-,-,-,- 1 uncapped_recruitment_weapons_2
+insanity_percentage 798 939 39 29 instability_0 10%
+insanity_percentage 858 939 39 29 instability_0 10%
+insanity_percentage 918 939 39 29 instability_0 10%
+insanity_percentage 978 939 39 29 instability_0 20%
+insanity_percentage 1038 939 39 29 instability_0 10%
+insanity_percentage 1098 939 39 29 instability_0 10%
+insanity_percentage 1158 939 39 29 instability_0 10%
+insanity_percentage 1218 939 39 29 instability_0 10%
+insanity_percentage 1278 939 39 29 unstable
+insanity_percentage 1338 939 39 29 instability_0 10%
+insanity_percentage 1398 939 39 29 instability_0 10%
+ok
+CLICK ^ccocampaignunit9244$ 1 CcoCampaignUnit9244 active 1028 805
+ok
+insanity_percentage 798 939 39 29 instability_0 10%
+insanity_percentage 858 939 39 29 instability_0 10%
+insanity_percentage 918 939 39 29 instability_0 10%
+insanity_percentage 978 939 39 29 instability_0 20%
+insanity_percentage 1038 939 39 29 instability_0 10%
+insanity_percentage 1098 939 39 29 instability_0 10%
+insanity_percentage 1158 939 39 29 instability_0 10%
+insanity_percentage 1218 939 39 29 instability_0 10%
+insanity_percentage 1278 939 39 29 unstable
+insanity_percentage 1338 939 39 29 instability_0 10%
+insanity_percentage 1398 939 39 29 instability_0 10%
+ok
+LAB_ROLL 406 10 false
+LAB_PURCHASE 9244 wh2_dlc16_throt_flesh_lab_inf_aug_1
+CURRENCY skv_mutagen 50
+UNIT 102 468 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 470 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 9243 wh2_main_skv_inf_clanrats_1 province_recruitment 0 45,24,22,45,42,10,26,-,-,-,-,-,- 2 uncapped_recruitment_weapons_2,wh2_dlc16_throt_flesh_lab_inf_aug_1
+UNIT 102 9244 wh2_main_skv_inf_clanrats_1 province_recruitment 0 45,24,22,55,42,10,26,-,-,-,-,-,- 2 uncapped_recruitment_weapons_2,wh2_dlc16_throt_flesh_lab_inf_aug_1
+insanity_percentage 798 939 39 29 instability_0 10%
+insanity_percentage 858 939 39 29 instability_0 10%
+insanity_percentage 918 939 39 29 instability_0 10%
+insanity_percentage 978 939 39 29 instability_0 20%
+insanity_percentage 1038 939 39 29 instability_0 20%
+insanity_percentage 1098 939 39 29 instability_0 10%
+insanity_percentage 1158 939 39 29 instability_0 10%
+insanity_percentage 1218 939 39 29 instability_0 10%
+insanity_percentage 1278 939 39 29 unstable
+insanity_percentage 1338 939 39 29 instability_0 10%
+insanity_percentage 1398 939 39 29 instability_0 10%
+ok
+insanity_percentage 798 939 39 29 instability_0 10%
+insanity_percentage 858 939 39 29 instability_0 10%
+insanity_percentage 918 939 39 29 instability_0 10%
+insanity_percentage 978 939 39 29 instability_0 20%
+insanity_percentage 1038 939 39 29 instability_0 20%
+insanity_percentage 1098 939 39 29 instability_0 10%
+insanity_percentage 1158 939 39 29 instability_0 10%
+insanity_percentage 1218 939 39 29 instability_0 10%
+insanity_percentage 1278 939 39 29 unstable
+insanity_percentage 1338 939 39 29 instability_0 10%
+insanity_percentage 1398 939 39 29 instability_0 10%
+ok
+CLICK ^ccocampaignunit9243$ 1 CcoCampaignUnit9243 active 968 805
+ok
+insanity_percentage 798 939 39 29 instability_0 10%
+insanity_percentage 858 939 39 29 instability_0 10%
+insanity_percentage 918 939 39 29 instability_0 10%
+insanity_percentage 978 939 39 29 instability_0 20%
+insanity_percentage 1038 939 39 29 instability_0 20%
+insanity_percentage 1098 939 39 29 instability_0 10%
+insanity_percentage 1158 939 39 29 instability_0 10%
+insanity_percentage 1218 939 39 29 instability_0 10%
+insanity_percentage 1278 939 39 29 unstable
+insanity_percentage 1338 939 39 29 instability_0 10%
+insanity_percentage 1398 939 39 29 instability_0 10%
+ok
+LAB_ROLL 406 30 false
+LAB_PURCHASE 9243 wh2_dlc16_throt_flesh_lab_inf_aug_0
+CURRENCY skv_mutagen 25
+UNIT 102 468 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 470 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 9243 wh2_main_skv_inf_clanrats_1 province_recruitment 0 45,24,22,45,42,10,26,-,-,-,-,-,- 3 uncapped_recruitment_weapons_2,wh2_dlc16_throt_flesh_lab_inf_aug_0,wh2_dlc16_throt_flesh_lab_inf_aug_1
+UNIT 102 9244 wh2_main_skv_inf_clanrats_1 province_recruitment 0 45,24,22,55,42,10,26,-,-,-,-,-,- 2 uncapped_recruitment_weapons_2,wh2_dlc16_throt_flesh_lab_inf_aug_1
+insanity_percentage 798 939 39 29 instability_0 10%
+insanity_percentage 858 939 39 29 instability_0 10%
+insanity_percentage 918 939 39 29 instability_0 10%
+insanity_percentage 978 939 39 29 instability_0 30%
+insanity_percentage 1038 939 39 29 instability_0 20%
+insanity_percentage 1098 939 39 29 instability_0 10%
+insanity_percentage 1158 939 39 29 instability_0 10%
+insanity_percentage 1218 939 39 29 instability_0 10%
+insanity_percentage 1278 939 39 29 unstable
+insanity_percentage 1338 939 39 29 instability_0 10%
+insanity_percentage 1398 939 39 29 instability_0 10%
+ok
+CLICK ^ccocampaignunit9244$ 1 CcoCampaignUnit9244 active 1028 805
+ok
+insanity_percentage 798 939 39 29 instability_0 10%
+insanity_percentage 858 939 39 29 instability_0 10%
+insanity_percentage 918 939 39 29 instability_0 10%
+insanity_percentage 978 939 39 29 instability_0 30%
+insanity_percentage 1038 939 39 29 instability_0 20%
+insanity_percentage 1098 939 39 29 instability_0 10%
+insanity_percentage 1158 939 39 29 instability_0 10%
+insanity_percentage 1218 939 39 29 instability_0 10%
+insanity_percentage 1278 939 39 29 unstable
+insanity_percentage 1338 939 39 29 instability_0 10%
+insanity_percentage 1398 939 39 29 instability_0 10%
+ok
+LAB_ROLL 406 30 false
+LAB_PURCHASE 9244 wh2_dlc16_throt_flesh_lab_inf_aug_0
+CURRENCY skv_mutagen 0
+UNIT 102 468 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 470 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 9243 wh2_main_skv_inf_clanrats_1 province_recruitment 0 45,24,22,45,42,10,26,-,-,-,-,-,- 3 uncapped_recruitment_weapons_2,wh2_dlc16_throt_flesh_lab_inf_aug_0,wh2_dlc16_throt_flesh_lab_inf_aug_1
+UNIT 102 9244 wh2_main_skv_inf_clanrats_1 province_recruitment 0 45,24,22,55,42,10,26,-,-,-,-,-,- 3 uncapped_recruitment_weapons_2,wh2_dlc16_throt_flesh_lab_inf_aug_0,wh2_dlc16_throt_flesh_lab_inf_aug_1
+insanity_percentage 798 939 39 29 instability_0 10%
+insanity_percentage 858 939 39 29 instability_0 10%
+insanity_percentage 918 939 39 29 instability_0 10%
+insanity_percentage 978 939 39 29 instability_0 30%
+insanity_percentage 1038 939 39 29 instability_0 30%
+insanity_percentage 1098 939 39 29 instability_0 10%
+insanity_percentage 1158 939 39 29 instability_0 10%
+insanity_percentage 1218 939 39 29 instability_0 10%
+insanity_percentage 1278 939 39 29 unstable
+insanity_percentage 1338 939 39 29 instability_0 10%
+insanity_percentage 1398 939 39 29 instability_0 10%
+ok
+ok
+CURRENCY skv_mutagen 0
+ok
+CURRENCY skv_mutagen 0
+CcoCampaignUnit468 848 805 60 178 active
+CcoCampaignUnit469 1088 805 60 178 active
+CcoCampaignUnit477 728 805 60 178 inactive
+CcoCampaignUnit473 788 805 60 178 active
+CcoCampaignUnit470 908 805 60 178 active
+CcoCampaignUnit476 1148 805 60 178 active
+CcoCampaignUnit474 1208 805 60 178 inactive
+CcoCampaignUnit471 1268 805 60 178 inactive
+CcoCampaignUnit472 1328 805 60 178 inactive
+CcoCampaignUnit475 1388 805 60 178 inactive
+ok
+ok
+CURRENCY skv_mutagen 60
+insanity_percentage 798 939 39 29 instability_0 10%
+insanity_percentage 858 939 39 29 instability_0 10%
+insanity_percentage 918 939 39 29 instability_0 10%
+insanity_percentage 978 939 39 29 instability_0 30%
+insanity_percentage 1038 939 39 29 instability_0 30%
+insanity_percentage 1098 939 39 29 instability_0 10%
+insanity_percentage 1158 939 39 29 instability_0 10%
+insanity_percentage 1218 939 39 29 instability_0 10%
+insanity_percentage 1278 939 39 29 unstable
+insanity_percentage 1338 939 39 29 instability_0 10%
+insanity_percentage 1398 939 39 29 instability_0 10%
+ok
+CLICK ^ccocampaignunit468$ 1 CcoCampaignUnit468 active 848 805
+ok
+insanity_percentage 798 939 39 29 instability_0 10%
+insanity_percentage 858 939 39 29 instability_0 10%
+insanity_percentage 918 939 39 29 instability_0 10%
+insanity_percentage 978 939 39 29 instability_0 30%
+insanity_percentage 1038 939 39 29 instability_0 30%
+insanity_percentage 1098 939 39 29 instability_0 10%
+insanity_percentage 1158 939 39 29 instability_0 10%
+insanity_percentage 1218 939 39 29 instability_0 10%
+insanity_percentage 1278 939 39 29 unstable
+insanity_percentage 1338 939 39 29 instability_0 10%
+insanity_percentage 1398 939 39 29 instability_0 10%
+ok
+LAB_ROLL 406 5 false
+LAB_PURCHASE 468 wh2_dlc16_throt_flesh_lab_inf_aug_1
+CURRENCY skv_mutagen 35
+UNIT 102 468 wh2_main_skv_inf_clanrats_1  0 45,24,22,45,42,10,26,-,-,-,-,-,- 1 wh2_dlc16_throt_flesh_lab_inf_aug_1
+UNIT 102 470 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 9243 wh2_main_skv_inf_clanrats_1 province_recruitment 0 45,24,22,45,42,10,26,-,-,-,-,-,- 3 uncapped_recruitment_weapons_2,wh2_dlc16_throt_flesh_lab_inf_aug_0,wh2_dlc16_throt_flesh_lab_inf_aug_1
+UNIT 102 9244 wh2_main_skv_inf_clanrats_1 province_recruitment 0 45,24,22,55,42,10,26,-,-,-,-,-,- 3 uncapped_recruitment_weapons_2,wh2_dlc16_throt_flesh_lab_inf_aug_0,wh2_dlc16_throt_flesh_lab_inf_aug_1
+insanity_percentage 798 939 39 29 instability_0 10%
+insanity_percentage 858 939 39 29 instability_0 20%
+insanity_percentage 918 939 39 29 instability_0 10%
+insanity_percentage 978 939 39 29 instability_0 30%
+insanity_percentage 1038 939 39 29 instability_0 30%
+insanity_percentage 1098 939 39 29 instability_0 10%
+insanity_percentage 1158 939 39 29 instability_0 10%
+insanity_percentage 1218 939 39 29 instability_0 10%
+insanity_percentage 1278 939 39 29 unstable
+insanity_percentage 1338 939 39 29 instability_0 10%
+insanity_percentage 1398 939 39 29 instability_0 10%
+ok
+CLICK ^ccocampaignunit470$ 1 CcoCampaignUnit470 active 908 805
+ok
+insanity_percentage 798 939 39 29 instability_0 10%
+insanity_percentage 858 939 39 29 instability_0 20%
+insanity_percentage 918 939 39 29 instability_0 10%
+insanity_percentage 978 939 39 29 instability_0 30%
+insanity_percentage 1038 939 39 29 instability_0 30%
+insanity_percentage 1098 939 39 29 instability_0 10%
+insanity_percentage 1158 939 39 29 instability_0 10%
+insanity_percentage 1218 939 39 29 instability_0 10%
+insanity_percentage 1278 939 39 29 unstable
+insanity_percentage 1338 939 39 29 instability_0 10%
+insanity_percentage 1398 939 39 29 instability_0 10%
+ok
+LAB_ROLL 406 5 false
+LAB_PURCHASE 470 wh2_dlc16_throt_flesh_lab_inf_aug_1
+CURRENCY skv_mutagen 10
+UNIT 102 468 wh2_main_skv_inf_clanrats_1  0 45,24,22,45,42,10,26,-,-,-,-,-,- 1 wh2_dlc16_throt_flesh_lab_inf_aug_1
+UNIT 102 470 wh2_main_skv_inf_clanrats_1  0 45,24,22,45,42,10,26,-,-,-,-,-,- 1 wh2_dlc16_throt_flesh_lab_inf_aug_1
+UNIT 102 9243 wh2_main_skv_inf_clanrats_1 province_recruitment 0 45,24,22,45,42,10,26,-,-,-,-,-,- 3 uncapped_recruitment_weapons_2,wh2_dlc16_throt_flesh_lab_inf_aug_0,wh2_dlc16_throt_flesh_lab_inf_aug_1
+UNIT 102 9244 wh2_main_skv_inf_clanrats_1 province_recruitment 0 45,24,22,55,42,10,26,-,-,-,-,-,- 3 uncapped_recruitment_weapons_2,wh2_dlc16_throt_flesh_lab_inf_aug_0,wh2_dlc16_throt_flesh_lab_inf_aug_1
+insanity_percentage 798 939 39 29 instability_0 10%
+insanity_percentage 858 939 39 29 instability_0 20%
+insanity_percentage 918 939 39 29 instability_0 20%
+insanity_percentage 978 939 39 29 instability_0 30%
+insanity_percentage 1038 939 39 29 instability_0 30%
+insanity_percentage 1098 939 39 29 instability_0 10%
+insanity_percentage 1158 939 39 29 instability_0 10%
+insanity_percentage 1218 939 39 29 instability_0 10%
+insanity_percentage 1278 939 39 29 unstable
+insanity_percentage 1338 939 39 29 instability_0 10%
+insanity_percentage 1398 939 39 29 instability_0 10%
+ok
+ok
+ok
+SAVED skv-ru-two

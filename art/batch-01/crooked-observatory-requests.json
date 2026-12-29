@@ -1,0 +1,101 @@
+{
+  "baseline": "r2.8",
+  "attempts": [
+    {
+      "key": "e04",
+      "id": "e04-01",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Use case: style-transfer.\nImage 1 — Target, the existing Crooked Observatory painting. Preserve the narrative and the angle of the telescope. Repaint it from scratch with radically quieter treatment.\nImage 2 — Vanilla Celestial College. Primary reference for the worn umber ground, sparse wiry ink strokes, the way tinted light leaks over the surface and the hue of the single restrained blue line in the sky.\nImage 3 — Vanilla Winds of Magic Change. Primary reference for the silhouettes of rooftops dissolving into the ground, texture scale, atmosphere, broad brush marks, areas scumbled out almost to nothing.\nMake a single wide, full bleed, 16:9 campaign incident illustration for a strategy game's discovery box. An Old World astronomer braces his eye against an absurdly long, crooked, tapering brass telescope on a rickety rooftop on the left. Below the tube his one hapless assistant hangs by both hands from the far end of a tilt lever, boots dangling in empty space above the gables. The human figures have real weight and are readable at the final 380 × 214 pixel size. Keep the tube, the eye at its base, the hanging figure and a single uncanny constellation as the strongest marks. At upper right a short arc of tiny pale cold-blue stars bends back unexpectedly to meet the telescope lens like the sky is tracking the astronomer. The night sky is a mottled expanse of dark smoke and earth pigment over rough old parchment, as abstract and sparse as images 2 and 3. Give the sky space. Let the far buildings fall away into half-erased strokes. Restrict highlights to a few rubbed brass edges and a trace of cool light. Broken dry pigment, worn ink and tempera, soft stains all the way to the edges, no blank border. Avoid polished outlines, lavish tiny details, white page edges, ornate engraving, legible symbols, constellations drawn as beasts, bright swirling portals, magic beams, moon, modern glossy concept art, interface, captions or lettering.",
+        "referenced_image_paths": [
+          "r28/e04.png",
+          "wh3_college_of_magic_celestial.png",
+          "winds_of_magic_change.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Target, the existing Crooked Observatory painting",
+        "Vanilla Celestial College",
+        "Vanilla Winds of Magic Change"
+      ],
+      "output": "ui/eventpics/all/ulu_crooked_observatory.png",
+      "wh": 380,
+      "inputs": [
+        {
+          "file": "r28/e04.png",
+          "role": "r28",
+          "internal": "ui/eventpics/all/ulu_crooked_observatory.png",
+          "sha256": "12865ec73f4d71a2ee53754769028cf17a7fab1ca77832c24c11bfb977f35648"
+        },
+        {
+          "file": "wh3_college_of_magic_celestial.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/emp/wh3_college_of_magic_celestial.png",
+          "sha256": "77916e31581eb2e5296247f435ca72f68c27ccc0235d3aabf3fdd3d63cda5f80"
+        },
+        {
+          "file": "winds_of_magic_change.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/all/winds_of_magic_change.png",
+          "sha256": "fca9530366246881bce7edaa14566630544f2cc6e13422a5ad37f7ef90adee7a"
+        }
+      ],
+      "master": "masters/paintings/crooked_observatory.png",
+      "generation": "exec-8a57596d-e05f-4a32-b850-45315c296842.png",
+      "sha256": "b6ea805840c559802ae8ba4742d7bbd002a1e6b345d0f6488c9edfd73ad1a8bd",
+      "selected": true,
+      "export_sha256": "dc5828ea89abc1169f7669f86c203c8d356737582deb1e946f7f320209fc1108"
+    },
+    {
+      "key": "i04",
+      "id": "i04-01",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Use case: style-transfer.\nImage 1 — Target, the current Crooked Observatory building stamp. Keep its angle and instantly recognisable subject. Redraw with a cleaner printed line.\nImage 2 — Vanilla Dwarf Rangers. Primary reference for the tower proportions, economy of straight architectural cuts and the thickness of the delicate gaps in the ink at small size.\nImage 3 — Vanilla Grand Observatory of Xing Po. Direct reference for the slanting telescope, the separation of tube and roof by open space and the tiny instrument supports.\nOne isolated tiny square ink stamp for a campaign building slot. A short slightly crooked medieval stone observatory with a simple split domed roof. A long clearly recognisable jointed telescope tilts to the upper right from a fork on top, with an open oval at the wide end. Strong readable diagonal. Leave a narrow clear wedge of sky between tube and roof. Two simple cut rings in the tube, an arched door and two slim window slits. Lighter, finer and more regular cuts than image 1, like the two supplied vanilla building stamps. Slightly worn hand inked edge, economical silhouette. Readable at 66 pixels. Use a single muted very dark brown-black ink and true alpha. The highlighted cuts in the tower, roof and telescope must be completely transparent. No white paint, no grey, no shading or gradient, no coloured scenery, no platform, no heavy keyline, no glyphs, no numbers, no text, no frame or backing. Centre the whole building and leave a transparent margin on all sides.",
+        "referenced_image_paths": [
+          "r28/i04.png",
+          "minor_cult_dwarf_rangers.png",
+          "cathay_special_grand_observatory_of_xing_po.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Target, the current Crooked Observatory building stamp",
+        "Vanilla Dwarf Rangers",
+        "Vanilla Grand Observatory of Xing Po"
+      ],
+      "output": "ui/buildings/icons/ulu_crooked_observatory.png",
+      "wh": 74,
+      "inputs": [
+        {
+          "file": "r28/i04.png",
+          "role": "r28",
+          "internal": "ui/buildings/icons/ulu_crooked_observatory.png",
+          "sha256": "e44965c4bb494de47f6b205013f116e7d8c5446e57aa523a34abf889f51788d2"
+        },
+        {
+          "file": "minor_cult_dwarf_rangers.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/minor_cult_dwarf_rangers.png",
+          "sha256": "8d9b65871202da2492eb68694b7b466d9c76dfbd6cb2b4a37da6f20459ab6c44"
+        },
+        {
+          "file": "cathay_special_grand_observatory_of_xing_po.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/cathay_special_grand_observatory_of_xing_po.png",
+          "sha256": "c6d49b040c79fb7d982d34a3441c8dc2ba31a78c3988baff9d2581d352ebf858"
+        }
+      ],
+      "master": "masters/stamps/crooked_observatory.png",
+      "generation": "exec-ac3e251f-eec2-4fc3-bed3-a5bf21cb2e55.png",
+      "sha256": "927a5f5a71a469f27a2203f36c4a57364b348b58ca0eae3c59d23d851c72e6b9",
+      "selected": true,
+      "export_sha256": "25e3bb24c7cec7096361b47a5e90ecdcf956f4376325a9c7a16bd93889ee6a7e"
+    }
+  ]
+}

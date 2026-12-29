@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Unusual Locations Uncapped · Artwork review</title>
+<style>
+:root{
+  --ink:#121518;--layer:#1a1e22;--field:#101316;--line:#3b4143;--fine:#50483d;
+  --paper:#f0e4cf;--gold:#e5bb76;--muted:#aeb5b4;--text:#e1dfd7;--green:#a3d3bf;
+  --title:Georgia,"DejaVu Serif",serif;--edge:clamp(12px,2.7vw,52px)
+}
+*{box-sizing:border-box}
+html{background:var(--ink);color:var(--text);font:16px/1.55 system-ui,sans-serif;scrollbar-gutter:stable}
+body{margin:0;background:linear-gradient(180deg,#211f1e 0,transparent 430px);min-height:100vh}
+a{color:var(--gold);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:#ffe9bb}
+:focus-visible{outline:3px solid #eed6a3;outline-offset:4px}
+h1,h2,h3,h4,p,figure{margin:0}
+h1,h2,h3,h4{font-family:var(--title);font-weight:400;line-height:1.18;color:var(--paper)}
+h1{font-size:clamp(1.85rem,3.1vw,3.3rem);letter-spacing:-.028em}
+h2{font-size:clamp(1.45rem,2.25vw,2.2rem);letter-spacing:-.018em}
+h3{font-size:clamp(1.18rem,1.8vw,1.55rem)}
+h4{font-size:1.12rem}
+p,p+ul{max-width:82ch;margin-top:.65rem}
+em{color:var(--paper)}
+strong{color:var(--paper);font-weight:600}
+code{font:13px/1.55 ui-monospace,monospace;overflow-wrap:anywhere}
+img{display:block;max-width:100%;height:auto}
+figure,article,aside,section,div,nav{min-width:0}
+select,button,input{font:inherit;max-width:100%;color:var(--paper);background:#16191b;border:1px solid #5b5c56;border-radius:4px}
+button,select,.button{cursor:pointer}
+button,.button,input,select{padding:8px 13px;line-height:1.4}
+input::placeholder{color:var(--muted)}
+button,.button{font-size:.9rem;border:1px solid #665746;background:#24241f;border-radius:4px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;color:var(--gold);min-height:39px}
+button:hover,.button:hover{background:#443727}
+button[aria-pressed=true],button[aria-checked=true]{background:var(--gold);border-color:var(--gold);color:#20170e;font-weight:600}
+header{border-top:3px solid #925540;border-bottom:1px solid var(--fine);background:#151719}
+.wrap{max-width:1780px;margin:auto;padding-inline:var(--edge)}
+.top,.menu,.row,.actions,.split,.choose,.options,.counter{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.top,.split,.choose{justify-content:space-between}
+.top{padding-block:16px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:1.1rem/1.25 var(--title);color:var(--paper)}
+.brand img{width:48px;flex:none;box-shadow:0 0 0 1px #7b613e}
+.brand small,.kicker,.label,.type{font:600 11px/1.4 system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--gold)}
+.brand small{display:block;margin-top:4px;font-size:10px;color:var(--muted)}
+.menu{gap:19px;font-size:.89rem}
+.menu a,.jump,.quiet-link{text-decoration:none;color:var(--muted)}
+.menu a:hover,.menu a[aria-current=page],.jump:hover,.quiet-link:hover{color:var(--gold)}
+.menu a[aria-current=page]{text-decoration:underline;text-underline-offset:7px}
+.menu .gallery{color:var(--gold);border-left:1px solid #6a5540;padding-left:18px}
+main{padding-block:26px 42px}
+footer{padding-block:26px 48px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+footer a{margin-right:14px}
+.intro{margin:8px 0 25px}
+.kicker{margin:0 0 9px}
+.dek{max-width:73ch;font-size:1.04rem;color:#c7c5bf;margin-top:12px}
+.story{font:italic 1.1rem/1.52 var(--title);color:#ddc9a8;max-width:80ch}
+.note,.legend,.type,.muted,.help{color:var(--muted)}
+.legend,.help{font-size:.88rem}
+.note{font-size:.95rem}
+.legend{display:flex;gap:9px 16px;flex-wrap:wrap;margin-top:12px}
+.note a,.legend a,.links a{text-decoration:underline;text-decoration-color:#79684c}
+.controls,.choose,.options,.tabs{gap:8px}
+.controls{display:flex;flex-wrap:wrap;align-items:center}
+.controls a{min-width:44px;font-size:1.1rem;line-height:1}
+.controls select{width:min(340px,50vw);font-size:.92rem}
+.counter{gap:14px;font-size:.95rem;color:var(--muted);line-height:1.45}
+.counter b{font-size:1.15rem;font-weight:500;color:var(--green)}
+.jump{font-size:.92rem}
+.choose{margin:0 0 24px}
+.number{font-variant-numeric:tabular-nums;font-size:.85rem;letter-spacing:.04em;color:var(--gold)}
+.pill{padding:3px 9px;display:inline-block;font-size:.74rem;border:1px solid #554e43;border-radius:4px;letter-spacing:.02em;background:#26231f;color:var(--gold)}
+.pill.held{color:var(--green);border-color:#3f5d53;background:#192724}
+.card{border:1px solid var(--line);background:var(--layer);padding:18px;border-radius:6px}
+.section{border-top:1px solid var(--fine);padding-top:25px;margin-top:33px}
+.section>.split{margin-bottom:14px}
+.heading{display:flex;align-items:baseline;gap:7px 14px;flex-wrap:wrap}
+.heading .type{font-weight:500;letter-spacing:.045em}
+.compare{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0}
+.compare.small{gap:12px;margin-bottom:0}
+.compare.paint{max-width:1616px}
+.compare.paint figure{width:100%;max-width:380px;justify-self:center}
+.compare figcaption{display:flex;flex-direction:column;font-size:.86rem;margin-top:10px;line-height:1.45;overflow-wrap:anywhere}
+.compare .label{font-size:10px;color:#bcb6aa;margin-bottom:3px}
+.compare .selected .label{color:var(--gold)}
+.frame{display:grid;place-items:center;background:var(--field);color:inherit;min-height:var(--size);box-shadow:0 0 0 1px #3b3e40}
+.frame:focus-visible{position:relative;z-index:1}
+.frame:hover{box-shadow:0 0 0 1px var(--gold)}
+.selected .frame{box-shadow:0 0 0 2px #d9b476}
+.small .frame{padding:10px 5px;min-height:calc(var(--size) + 20px)}
+.frame.wood,.icon-tile{background:#e1d5bb}
+.small figure{text-align:center}
+.small .frame img{max-width:100%;object-fit:contain}
+.small .label{font-size:10px}
+.design{margin-top:24px;padding:23px 0 5px;border-top:1px solid var(--fine)}
+.design-text{display:grid;grid-template-columns:1fr 1fr;gap:16px 32px;margin-top:16px}
+.design-text aside{border-left:2px solid #87704a;padding-left:15px}
+.design-text p{margin-top:0;font-size:.96rem}
+.design-text .note{margin-top:6px;font-size:.88rem}
+.compact{display:grid;grid-template-columns:minmax(500px,1.12fr) 1fr;gap:36px;align-items:center}
+.compact .design-text{display:block}
+.compact .design-text p+p{margin-top:.45rem}
+.compact .design-text aside{margin-top:15px}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:7px 19px;margin-top:13px;font-size:.86rem}
+.references{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.references p{margin:.42rem 0}
+details{margin-top:15px}
+summary{cursor:pointer;color:var(--gold);font-size:.94rem}
+summary:hover{color:var(--paper)}
+details[open]>summary{margin-bottom:12px}
+details details{padding-left:12px;border-left:2px solid var(--fine)}
+.record{padding:15px 18px;background:#191d21;border:1px solid #343a3e;border-radius:4px;overflow-wrap:anywhere}
+.record code,.record a{overflow-wrap:anywhere}
+.record code{display:block;margin-top:5px}
+.mixing{overflow-x:auto;margin:9px 0;background:#101418;padding:6px}
+.mixing img{max-width:none}
+.results{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:20px 18px}
+.search{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:20px 0}
+.search input{flex:1 1 260px}
+.search select{flex:0 1 auto}
+.tile{border:1px solid var(--line);border-radius:5px;background:var(--layer);display:block;text-decoration:none;overflow:hidden;color:var(--paper)}
+.tile:hover,.small-link:hover{border-color:var(--gold)}
+.tile-photo{position:relative;display:flex;align-items:center;justify-content:center;min-height:130px;background:#0d1112}
+.tile-photo>img{width:100%;aspect-ratio:380/214;object-fit:contain;background:#101316}
+.tile-text{display:flex;align-items:center;gap:10px;padding:11px 12px;min-height:72px}
+.tile-text .icon-tile{width:44px;flex:none;border-radius:2px}
+.tile-text .tile-title{font:1rem/1.25 var(--title);min-width:0;flex:1}
+.tile-text .number{font:600 .72rem/1.5 system-ui,sans-serif;display:block;letter-spacing:.06em;margin-bottom:3px}
+.toolrow{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:18px 12px}
+.small-link{font-size:.82rem;text-align:center;text-decoration:none;overflow-wrap:anywhere}
+.small-link .frame{height:var(--h);margin:0 auto 7px;min-height:0}
+.tiles.hidden-names{grid-template-columns:repeat(auto-fill,minmax(var(--w),1fr));gap:9px}
+.tiles.hidden-names .tile-label{display:none}
+.tiles.hidden-names .frame{margin:0}
+.half,.pair,.clean-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.pair{align-items:start;margin-top:14px}
+.clean-grid{margin-top:16px}
+.clean-grid figcaption,.sheet figcaption{font-size:.88rem;color:var(--muted);margin-bottom:8px}
+.clean-grid a,.sheet a{display:block;width:fit-content;max-width:100%}
+.sample{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;background:var(--field);border:1px solid var(--line);border-radius:4px}
+.sample img{margin:auto;max-width:100%;object-fit:contain}
+.sample .pic{margin-block:auto;max-width:100%;display:block}
+.sample a img:hover,.sheet img:hover{filter:brightness(1.06)}
+.sample .sample-top,.sample figcaption{width:100%;padding:11px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sample .sample-top{font-size:.95rem;color:var(--paper);background:var(--layer);border-bottom:1px solid var(--line)}
+.sample .sample-top strong{font-weight:500}
+.sample figcaption{font-size:.82rem;color:var(--muted)}
+.sample .sample-top .size{font-variant-numeric:tabular-nums;color:var(--gold);font-size:.82rem}
+.sample figcaption a{white-space:nowrap}
+.sample figcaption span{display:flex;gap:13px;flex-wrap:wrap}
+.snapgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:16px;margin:16px 0}
+.snapgrid:not(.dual) .wide{grid-column:1/-1}
+.snapgrid:not(.dual) .wide img{max-height:895px}
+.snapgrid.dual .off{align-self:stretch}
+.off{background:transparent;min-height:108px;border:1px dashed #42443e;color:var(--muted);padding:15px;font-size:.9rem}
+.game-nav{display:flex;gap:12px;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:3;background:#171a1ef7;padding:12px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.sub{margin:25px 0 10px}
+.callout{padding:13px 17px;border-left:2px solid #bb8947;background:#28231e;color:#f3d8ab;font-size:.93rem;max-width:85ch;margin-top:17px}
+.footnav{padding-top:21px;border-top:1px solid var(--line);margin-top:36px}
+.footnav a{max-width:46%;font-size:.95rem}
+.footnav a:last-child{text-align:right}
+.sheet{margin-top:24px}
+.sheet img{margin:0 auto}
+.pairs{margin-top:14px}
+details.group{border-top:1px solid var(--line);padding:16px 0}
+details.group>summary{font-size:1.04rem}
+.report{padding:23px;background:var(--layer);border:1px solid var(--line);border-radius:6px}
+.report h3{margin-bottom:12px}
+.report dl{margin:0}
+.report dd{margin:4px 0 14px}
+.report dt{color:var(--muted);font-size:.85rem}
+.report ul{padding-inline-start:20px}
+.report+.report{margin-top:15px}
+.clean-grid img{width:100%}
+#results:empty::before{content:"No matching locations."}
+@media(max-width:1680px){
+  .compare.paint{grid-template-columns:repeat(2,minmax(0,1fr));max-width:818px;margin-right:auto;margin-left:auto;gap:18px}
+  .large{display:grid;grid-template-columns:minmax(792px,818px) 1fr;align-items:start;gap:35px}
+  .large .compare{width:100%}
+  .large .design-text{display:block}
+  .large .design-text aside{margin-top:22px}
+}
+@media(max-width:1240px){
+  .large,.compact{display:block}
+  .large .design-text,.compact .design-text{display:grid}
+  .large .design-text aside,.compact .design-text aside{margin-top:0}
+  .compare.small{max-width:800px;margin-inline:auto}
+}
+@media(max-width:930px){
+  .menu{gap:12px}
+  .menu .gallery{padding-left:10px}
+  .design-text,.compact .design-text,.large .design-text,.references,.half{grid-template-columns:1fr}
+  .snapgrid,.pair,.clean-grid{grid-template-columns:1fr}
+  .snapgrid.dual{gap:10px}
+  .snapgrid.dual>*:nth-child(even){margin-bottom:22px}
+  .snapgrid .off{display:none}
+  .choose .counter{display:none}
+  .game-nav{position:static}
+}
+@media(max-width:796px){
+  .compare.paint{grid-template-columns:1fr}
+  .compare.small{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .compare.paint figcaption{margin-top:6px}
+  .controls select{max-width:calc(100vw - 162px);width:375px}
+  .menu{font-size:.83rem;row-gap:10px}
+  .top{gap:13px}
+  .menu .gallery{border:0;padding:0}
+  .story{font-size:1.02rem}
+  .report{padding:16px}
+  .compare.paint .frame{min-height:0}
+  .design{margin-top:21px;padding-top:19px}
+  .links{gap:8px 15px}
+  .choose{margin-bottom:16px}
+  .snapgrid,.clean-grid{margin:14px 0}
+  .card{padding:12px}
+  .record{padding:12px}
+  .intro{margin-top:0}
+}
+.compare.portrait{grid-template-columns:repeat(2,minmax(135px,1fr)) repeat(2,minmax(312px,2fr));max-width:1240px;margin-inline:auto}
+@media(max-width:1060px){.compare.portrait{grid-template-columns:repeat(2,minmax(0,1fr));max-width:750px}}
+@media(max-width:715px){.compare.small.portrait{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+<a href="#all" class="brand"><img width="48" height="48" src="gallery/uncapped_unusual_locations.png" alt="">
+<span>Unusual Locations Uncapped<small>Private artwork review</small></span></a>
+<nav class="menu" aria-label="Review">
+<a href="#all">Locations</a><a href="#icons">Building icons</a><a href="#cards">Cards &amp; items</a><a href="#sheets">Comparisons</a><a href="#proof">Game tests</a><a class="gallery" href="gallery/preview.html">Workshop preview ↗</a>
+</nav></div></header>
+<main class="wrap" id="content"><noscript>Open in a browser with JavaScript enabled to compare the pictures.</noscript></main>
+<footer class="wrap split"><div><a href="#all">All 70 locations</a><a href="../full-visual-rework-checklist.csv" download>Checklist ↓</a><a href="Workshop gallery.zip" download>Offline gallery ↓</a></div>
+<span>Local preview · Steam build 27229048 · English</span></footer>
+<script>
+"use strict";
+const data=<!--DATA-->;
+const root=document.getElementById('content'),sites=data.sites;
+let scale="160",hidden=false,filter='',subset='all';
+const plain=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const refname=s=>s.split('/').pop().replace(/\.png$/,'').replace(/_/g,' ').replace(/\b\w/g,m=>m.toUpperCase());
+const num=n=>String(n).padStart(2,'0');
+const link=(url,title,opts='')=>`<a href="${plain(url)}" ${opts}>${plain(title)}</a>`;
+const save=(url,name)=>link(url,name,'download');
+const graphic=(url,alt,w,h,lazy=false)=>`<img src="${plain(url)}" alt="${plain(alt)}"${w?' width="'+w+'" height="'+h+'"':''}${lazy?' loading="lazy"':''}>`;
+const picture=(path,alt,cl='',w,h,lazy=false)=>`<a class="${cl}" href="${plain(path)}" target="_blank" rel="noopener">${graphic(path,alt,w,h,lazy)}</a>`;
+const heading=(kicker,title,text='')=>`<div class="intro"><div class="kicker">${plain(kicker)}</div><h1>${plain(title)}</h1>${text?'<p class="dek">'+plain(text)+'</p>':''}</div>`;
+const tag=d=>`<span class="pill ${d.new?'':'held'}">${d.new?'Redrawn':'Retained'}</span>`;
+const group=s=>s.group?'Group '+s.group+' · '+data.groups[s.group-1][0]:'Earlier review · Retained';
+const selectSite=(id='')=>`<select aria-label="Go to location" id="select"><option value="">Go to a location</option>${sites.map(s=>`<option value="${s.id}"${s.id===id?' selected':''}>${s.id} · ${plain(s.title)}</option>`).join('')}</select>`;
+const tile=s=>{
+  const [d,icon]=s.designs;
+  return `<a class="tile" href="#${s.id}"><div class="tile-photo">${graphic(d.now,'',380,214,true)}</div>
+   <div class="tile-text"><div class="icon-tile">${graphic(icon.now,'',74,74,true)}</div><div class="tile-title"><span class="number">${s.id} · ${d.new?'Redrawn':'Retained'}</span>${plain(s.title)}</div></div></a>`;
+};
+function filterSites(){
+  const q=filter.toLocaleLowerCase('en-GB').trim();
+  const chosen=sites.filter(s=>{
+    const flags={all:true,new:s.group>0,held:s.group===0,extra:s.designs.length>2,after:Object.keys(s.views['160']).some(k=>k.startsWith('forms/'))};
+    return (flags[subset]||'g'+s.group===subset)&&[s.id,s.title,s.story,...s.designs.map(d=>d.name)].join(' ').toLocaleLowerCase('en-GB').includes(q);
+  });
+  document.querySelector('#results').innerHTML=chosen.map(tile).join('');
+  document.querySelector('#found').textContent=chosen.length+' of 70';
+}
+function all(){
+ root.innerHTML=heading('Art catalogue · 70 locations','Unusual Locations Uncapped',
+ 'Open a location to compare the earlier artwork, the tested export and both vanilla references, then see the result in Immortal Empires.')+
+ `<div class="split"><div class="counter"><span><b>97</b> redraws</span><span><b>57</b> retained designs</span><span><b>2</b> UI scales</span></div>
+ <div class="actions"><a href="#05" class="button">Start with the Lantern Road →</a><a href="${data.pack}" download class="button">Tested pack ↓</a></div></div>
+ <div class="search"><input id="search" placeholder="Search by name, character or number" aria-label="Search locations" type="search" value="${plain(filter)}">
+ <select aria-label="Filter locations" id="subset">
+ <option value="all">All locations</option><option value="new">Redrawn locations</option><option value="held">Retained locations</option>
+ <option value="extra">Units, characters and items</option><option value="after">Later forms tested</option>
+ ${data.groups.map(([name],i)=>`<option value="g${i+1}">${i+1} · ${plain(name)}</option>`).join('')}
+ </select><span class="number" role="status" id="found"></span></div><div id="results" class="results"></div>`;
+ const el=root.querySelector('#search'),sel=root.querySelector('#subset');
+ sel.value=subset;
+ el.oninput=()=>{filter=el.value;filterSites()};
+ sel.onchange=()=>{subset=sel.value;filterSites()};
+ filterSites();
+}
+function stripControl(){
+ return `<div class="choose">${selectSite()}<button id="hide" aria-pressed="${hidden}">${hidden?'Show names':'Hide names'}</button></div>`;
+}
+function collection(list,w,h){
+ return `<div class="tiles ${hidden?'hidden-names':''}" style="--w:${w}px;--h:${h}px">${list.map(([s,d])=>
+ `<a class="small-link" href="#${s.id}" aria-label="${s.id} ${plain(d.name)}">
+ <span class="frame ${d.width===74?'wood':''}">${graphic(d.now,'',d.width,d.height)}</span>
+ <span class="tile-label">${s.id} · ${plain(d.name)}</span></a>`).join('')}</div>`;
+}
+function pieces(kind){
+ const cards=kind==='cards',intro=cards?'Nine unit cards, the Goat’s portrait, the three standards and the Ledger. Select a design to inspect its actual frame, badges or assignment.':'Compare all 70 ink marks at 74 pixels. The parchment here is a viewing aid. The exported PNGs have transparent backgrounds.';
+ const designs=sites.flatMap(s=>s.designs.map(d=>[s,d]));
+ let html=heading('Tested exports',cards?'Cards, portrait and items':'Building icons',intro)+stripControl();
+ for(const [w,h,label] of (cards?[[60,130,'Unit cards'],[128,128,'Portrait'],[59,59,'Magic Standards and Quartermaster’s Ledger']]:[[74,74,'Building icons']])){
+  const list=designs.filter(([,d])=>d.width===w);
+  html+=`<section class="section"><div class="split"><h2>${plain(label)}</h2><span class="number">${w} × ${h}</span></div>${collection(list,w,h)}</section>`;
+ }
+ if(!cards){
+  html+='<section class="section"><h2>In the settlement slots</h2><p class="note">Read each row from left to right, starting with the False Beacon.</p>'+
+   ['140','160'].map(n=>sheet(data.overview['slots-'+n],n+'% · All 70 settlement slots')).join('')+'</section>';
+ }else html+=sheet(data.overview['standards-140'],'140% · The three standards in use');
+ root.innerHTML=html;
+ document.querySelector('#hide').onclick=()=>{
+   hidden=!hidden;
+   document.querySelectorAll('.tiles').forEach(el=>el.classList.toggle('hidden-names',hidden));
+   const b=document.getElementById('hide');b.setAttribute('aria-pressed',hidden);b.textContent=hidden?'Show names':'Hide names';
+ };
+}
+function study(d){
+ const list=d.variants.map(v=>`<div class="record">
+ <strong>${plain(v.id)}</strong> · ${{'select':'Selected','reject':'Set aside','no image':'No image returned'}[v.outcome]}
+ <p>${plain(v.reason)}</p>
+ <div class="links">${link(v.receipt,'Inputs and prompt')}${v.study?link(v.study,'Original study')+link(v.strip,'Comparison'):''}</div></div>`).join('');
+ return `<details><summary>Source, references and pack check${list?' · '+d.variants.length+' '+(d.variants.length>1?'requests':'request'):''}</summary>
+ <div class="record">
+ <div class="references">${d.refs.map((r,i)=>`<div><span class="label">Reference ${i+1} · ${r.w} × ${r.h}</span>
+ <p>${plain(r.role)}</p>${link(r.src,r.path)}<code>${plain(r.pack)} · ${r.sha}</code></div>`).join('')}</div>
+ <p><strong>Selected request</strong> · ${link(d.record,d.attempt)}</p>
+ <div class="links">${link(d.source,'Master image')}${link(d.now,'Exported PNG')}${d.models.map((p,i)=>link(p,'In-game model '+(i+1))).join('')}</div>
+ <p><strong>Matched in the tested pack</strong></p>
+ ${d.packed.map(path=>'<code>'+plain(path)+'</code>').join('')}<code>SHA-256 · ${d.hash}</code>
+ </div>${list}</details>`;
+}
+function mixed(d){
+ const pos=d.position;
+ return `<details><summary>Compare without labels</summary><p class="note">The row includes other vanilla examples. Scroll sideways to see it at native size.</p>
+ <div class="mixing" tabindex="0">${picture(d.mixed,'Unlabelled comparison row','','','',true)}</div>
+ <details><summary>Reveal the order</summary>
+ <ol>${d.sequence.map((v,i)=>`<li>${link(v.path,i+1===pos?'Tested export · '+d.name:v.path.includes('baseline/')?'Before the rework':refname(v.name))}</li>`).join('')}</ol></details></details>`;
+}
+function design(d,s){
+ const field=d.width===380?'paint':d.width===128?'small portrait':'small';
+ const label=d.width===380?'Discovery painting':d.width===74?'Building icon':d.name;
+ const set=[[d.old,'Before','Starting preview',d.width,d.height],[d.now,'In the pack',d.new?'New artwork':'Retained artwork',d.width,d.height],
+ ...d.refs.map((r,i)=>[r.src,'Vanilla reference '+(i+1),refname(r.path),r.w,r.h])];
+ const size=Math.max(...set.map(a=>a[4]));
+ const panels=set.map(([path,kind,name,w,h],idx)=>
+ `<figure class="${idx===1?'selected':''}">${picture(path,kind+' · '+name,'frame'+(d.width===74?' wood':''),w,h)}
+ <figcaption><span class="label">${plain(kind)}</span>${plain(name)}</figcaption></figure>`).join('');
+ return `<section class="design" data-design="${d.key}"><div class="heading"><h2>${plain(label)}</h2>
+ <span class="type">${d.width} × ${d.height}${d.width===74?' · Transparent':''}</span>${tag(d)}</div>
+ <div class="${field==='paint'?'large':d.width===128?'':'compact'}"><div class="compare ${field}" style="--size:${size}px">${panels}</div>
+ <div class="design-text"><div><p>${plain(d.reason)}</p>${d.new?'<p class="note">Brief · '+plain(d.brief)+'</p>':''}</div><aside>
+ <div class="label">The two references</div>${d.refs.map(r=>`<p class="note">${plain(r.role)}</p>`).join('')}</aside></div></div>
+ ${mixed(d)}${study(d)}</section>`;
+}
+const special={
+ '09-earned':'A Knock from Inside · Starting without the regiment',
+ '09-active':'Keepers of the Pyre · Available to hire','09-hired':'Keepers of the Pyre · Newly hired',
+ '09-ror':'Keepers of the Pyre · Already in service','68-commission':'The Unslain Goat · Recruitment',
+ '68-roaming':'The Unslain Goat · On the campaign map','68-embedded':'The Unslain Goat · Embedded in the test army',
+ '58-garrison-black_grail_knight':'Knight · First defender’s hover panel',
+ '60-garrison-judy':'Judy · Defender’s hover panel','60-garrison-luna':'Luna · First defender’s hover panel'
+};
+function label(key,s){
+ if(data.labels[key])return data.labels[key];
+ const [type,slug]=key.split('/');
+ if(type==='png')return 'Full building tooltip';
+ if(type==='events')return 'Framed discovery painting';
+ if(type==='garrison')return slug.endsWith('village')?'Minor settlement garrison':'Provincial capital garrison';
+ if(type==='cards'){
+   if(s.id!=='68'&&slug==='68-embedded')return 'Full cards in the staged army';
+   if(special[slug])return special[slug];
+   return slug.endsWith('-army')?'Regiment in the army':'Regiments of Renown';
+ }
+ if(slug.endsWith('-discovery'))return 'Discovery';
+ if(slug.endsWith('-discovery-end'))return 'Discovery · End of the scroll';
+ if(slug.includes('-detail')){
+   const [who,n]=slug.split('-detail');
+   return (data.labels['forms/'+who]||'Settlement')+' · Eye panel '+n;
+ }
+ throw Error('Unknown view '+key);
+}
+function panel(key,s,zoom){
+ const trace=s.views[zoom][key],title=label(key,s),wide=/^(battles|cards|forms)|choice|incident/.test(key);
+ if(!trace){
+   const msg=key.endsWith('-end')?'The full text fits without scrolling.':'This extra view was taken at 160%.';
+   return `<div class="off">${zoom}% · ${plain(title)}<br>${msg}</div>`;
+ }
+ return `<figure class="sample ${wide?'wide':''}"><div class="sample-top"><strong>${plain(title)}</strong>
+  <span class="size">${zoom}%</span></div>${picture(trace.pic,title+' at '+zoom+'%','pic',null,null,true)}
+  <figcaption>${link(trace.pic,'Original PNG','target="_blank" rel="noopener"')}<span>${trace.screen?link(trace.screen,'Full screen','target="_blank" rel="noopener"'):''}
+  ${trace.log?link(trace.log,'UI record','target="_blank" rel="noopener"'):''}</span></figcaption></figure>`;
+}
+function ordered(s){
+ const keys=[...new Set([...Object.keys(s.views['160']),...Object.keys(s.views['140'])])];
+ const subsets=[];
+ function pick(title,re,priority=[],info=''){
+   const sub=keys.filter(key=>!subsets.some(rest=>rest.keys.includes(key))&&re.test(key));
+   const sort=k=>{const i=priority.findIndex(x=>k.includes(x));return i<0?99:i};
+   sub.sort((a,b)=>sort(a)-sort(b)||a.localeCompare(b));
+   if(sub.length)subsets.push({title,keys:sub,info});
+ }
+ pick('Discovery and settlement',new RegExp('^png/|^panels/'+s.id+'-discovery|^panels/'+s.id+'-'+s.slug+'-detail'),['-discovery','png/','-detail']);
+ pick('Later forms',/choice-|incident-|^forms|^panels.*-detail/,['choice-','incident-','forms/','-detail'],'The campaign conditions were staged. A dilemma names the option used. An incident shows the resulting state.');
+ for(const item of ['stand','butchers','marksman','ledger'])
+   pick(item==='ledger'?'The Quartermaster’s Ledger':data.labels['cards/03-'+item+'-pool'].split(' · ')[0],
+     new RegExp('^cards/(03|06)-(reward-'+item+'$|'+item+'-)'),['-reward-','-pool','-assigned','-prebattle','-on-unit']);
+ pick('Defenders',/^garrison|garrison-/,['-village','garrison/','-garrison-']);
+ pick('Character and recruitment panels',/^cards/,['-earned','-active','-hired','-ror','-army','-commission','-roaming','-embedded']);
+ pick('Manual battles',/^battles/,[], 'Select the image to inspect the complete stat card at 2560 × 1440.');
+ pick('Workshop source',/^events/);
+ if(subsets.flatMap(r=>r.keys).length!==keys.length)throw Error('Unsorted panels for '+s.id);
+ return subsets;
+}
+function views(s){
+ const sections=ordered(s);
+ const scales=scale==='both'?['140','160']:[scale];
+ const blocks=sections.map(section=>{
+  const keys=section.keys.filter(k=>scales.some(z=>s.views[z][k]));
+  if(!keys.length)return '';
+  const pictures=keys.map(k=>scales.map(z=>panel(k,s,z)).join('')).join('');
+  const grid=`<div class="snapgrid ${scale==='both'?'dual':''}">${pictures}</div>`;
+  if(section.title==='Workshop source')return `<details><summary>Framed discovery used in the gallery</summary>${grid}</details>`;
+  return `<h3 class="sub">${plain(section.title)}</h3>${section.info?'<p class="note">'+plain(section.info)+'</p>':''}${grid}`;
+ }).join('');
+ document.querySelector('#captures').innerHTML=blocks;
+ document.querySelectorAll('[data-scale]').forEach(btn=>btn.setAttribute('aria-pressed',btn.dataset.scale===scale));
+}
+function cautions(s){
+ const captain=['58','60'].includes(s.id);
+ const three=s.id==='58'||s.id==='68';
+ let lines=[];
+ if(captain)lines.push('The first garrison slot uses the local commander’s name on hover for '+(s.id==='58'?'the Knight':'Luna')+'. The unit ID, building tooltip, card and battle name identify the correct defender.');
+ if(three)lines.push('In the 160% battle with 3D portraits enabled, the porthole shows a close crop of '+(s.id==='58'?'the mounted Knight’s equipment':'the Goat’s legs')+'. The live 3D model is unchanged.');
+ if(captain)lines.push('With 2D portraits enabled the circle can stay on the general. Check the highlighted unit’s card and title.');
+ if(s.id==='68')lines.push('The campaign and battle tests with 2D portraits enabled show the illustrated Goat in the circle.');
+ if(s.id==='09')lines.push('The first army already had the Keepers, so their card was greyed out. In a second run I burned the coach and hired them.');
+ return lines.length?`<p class="callout">${lines.map(plain).join(' ')}</p>`:'';
+}
+function site(s){
+ const [back,fwd]=[sites[(+s.id+68)%70],sites[+s.id%70]];
+ const counts=s.designs.length;
+ const title=`<div class="kicker">${s.id} / 70 &nbsp; · &nbsp; ${plain(group(s))}</div>
+ <h1>${plain(s.title)}</h1><p class="story">${plain(s.story)}</p>`;
+ root.innerHTML=`<div class="choose">
+ <div class="controls"><a class="button" aria-label="Previous location" href="#${back.id}">←</a>${selectSite(s.id)}
+ <a class="button" aria-label="Next location" href="#${fwd.id}">→</a></div>
+ <span class="counter">${counts} designs · Arrow keys change location</span>
+ <div class="actions"><button id="skip">In the game ↓</button>
+ <a class="button" href="${data.gallery}#slide-${s.slide}">Gallery · ${num(s.slide)} ↗</a></div></div>
+ ${title}
+ ${s.designs.map(d=>design(d,s)).join('')}
+ <section class="section" id="ingame">
+ <div class="game-nav"><h2>In Immortal Empires</h2>
+ <div class="controls" role="group" aria-label="Interface scale">
+ ${['140','160','both'].map(z=>`<button data-scale="${z}">${z==='both'?'Compare':z+'%'}</button>`).join('')}
+ </div></div>
+ <p class="note">Staged single-player tests at 2560 × 1440. Open the PNG for the exact crop or the full screen for context. ${link('#proof','Clean campaigns and test method')}</p>
+ ${cautions(s)}
+ <div id="captures"></div></section>
+ <div class="footnav split">${link('#'+back.id,'← '+back.id+' · '+back.title)}${link('#'+fwd.id,fwd.id+' · '+fwd.title+' →')}</div>`;
+ const game=document.querySelector('#ingame');
+ document.querySelector('#skip').onclick=()=>game.scrollIntoView();
+ root.querySelectorAll('[data-scale]').forEach(btn=>btn.onclick=()=>{
+   if(scale===btn.dataset.scale)return;
+   scale=btn.dataset.scale;views(s);game.scrollIntoView();
+ });
+ views(s);
+}
+function sheet(pic,note){
+ return `<figure class="sheet"><figcaption>${plain(note)}</figcaption>${picture(pic,note,'',null,null,true)}</figure>`;
+}
+function groups(){
+ root.innerHTML=heading('Six drawing groups · Final review','Comparisons',
+  'Read the notes made during the drawing pass, then check the complete set. Click a sheet to see it at its native resolution.')+
+  `<div class="links">${link('#icons','Hide the icon labels')}${link('#cards','Compare unit cards')}${link('../art-plan/index.html#queue','Original briefs')}</div>
+   <section class="section"><div class="split"><h2>Across all 70 locations</h2></div>
+   <p>${plain(data.notes[6])}</p>
+   <p class="note">These notes describe the export review. For the following in-game checks see ${link('#proof','Game tests')}.</p>`+
+   [0,16,32,48,64].map(k=>sheet(data.sheets['eall'+k],'Discoveries '+num(k+1)+'–'+num(Math.min(70,k+16)))).join('')+
+   sheet(data.sheets.iall0,'All 70 building marks')+sheet(data.sheets.uall0,'The nine unit cards')+
+   sheet(data.sheets.pall0,'The Unslain Goat')+sheet(data.sheets.aall0,'Standards and Ledger')+
+   '</section><section class="section"><h2>Work groups</h2>'+
+   data.groups.map(([name,ids],i)=>`<details class="group"><summary>${i+1} · ${plain(name)}</summary>
+      <p>${plain(data.notes[i])}</p><div class="links">${ids.map(id=>link('#'+num(id),num(id)+' · '+sites[id-1].title)).join('')}</div>
+      ${sheet(data.sheets['eset'+(i+1)],'Discovery paintings')}${sheet(data.sheets['iset'+(i+1)],'Building icons')}</details>`).join('')+'</section>';
+}
+function proof(){
+ const archive=Object.entries(data.archives).map(([k,v])=>save(v,k)).join('');
+ root.innerHTML=heading('Immortal Empires · English · 2560 × 1440','Game tests and downloads',
+  'The artwork was checked in the running game at 140% and 160% UI scale. The gallery and this review stay local.')+
+  `<div class="half">
+   <div class="report"><h3>Tested build</h3>
+   <dl>
+   <dt>${save(data.pack,'Download the local pack ↓')}</dt><dd><code>${data.sha}</code></dd>
+   <dt>${link('baseline/uncapped_unusual_locations.pack','Starting preview')}</dt><dd><code>${data.before}</code></dd>
+   <dt>Checkout with existing local work</dt><dd><code>${data.checkout}</code></dd>
+   </dl>
+   <p>Two builds matched byte for byte. The 97 changed files are 48 paintings, 48 marks and the Knight’s card. All 213 other payloads match the starting preview.</p>
+   <div class="links">${link(data.proof,'Source and capture hashes')}${link(data.staged,'Staged test record')}${link(data.sessions,'Clean session record')}
+   ${save(data.checksums,'SHA-256 checksums ↓')}
+   ${save('../full-visual-rework-checklist.csv','Review checklist ↓')}${save(data.archive,'76-slide Workshop preview ↓')}</div>
+   <p><strong>Source archives</strong></p><div class="links">${archive}</div>
+   </div><div>
+   <div class="report"><h3>Reference checks</h3>
+   <p>Each of the 154 designs has two recorded vanilla inputs. Each new request used the actual files alongside the subject guide. There were 97 selections, 14 rejected studies and one request that returned no image. All 57 designs from earlier reviews were kept.</p>
+   <p>All 156 art paths match the exports. The Goat’s portrait and unit card each have two paths. The database checks covered all 70 starting locations, 302 later forms and the incident and dilemma mappings.</p>
+   <div class="links">${link(data.ledger,'Requests and decisions')}${link('#sheets','Group comparisons')}${link('../art-plan/index.html#all','Frozen art plan')}
+   ${link('../native/index.html','Earlier recruitment review')}${link('../full-visual-rework-goal.html','Original goal')}</div></div>
+   <div class="report"><h3>Staged campaigns and manual battles</h3>
+   <p>To reach the full set I used copies of saves, temporary script access and a separate test mod. The test pack used the same artwork. I placed locations, set counters, prepared armies and moved some units into daylight. The gallery uses actual game panels.</p>
+   <p>At each scale I checked 70 discoveries, 70 starting tooltips, 32 additional eye panels and 17 later forms. The later forms cover ten dilemma choices and seven incidents. I checked all five Regiments of Renown, four character cards, the 2D Goat portrait and four items.</p>
+   <div class="links">${link('#03','Standards')}${link('#06','Ledger')}${link('#09','Keepers')}${link('#33','Crag-Eater')}${link('#34','Last Tram')}${link('#63','Last Lap Ladz')}${link('#68','Witnesses and Goat')}</div>
+   </div></div>
+  </div>
+  <section class="section"><h2>Two display issues</h2>
+  <p>On the first garrison card the hover panel can give the local commander’s name for ${link('#58','the Black Grail Knight')} or ${link('#60','Luna')}. The unit ID, artwork, building tooltip and battle title all agree.</p>
+  <p>The 3D battle portholes for the Knight and ${link('#68','the Goat')} crop their live models closely. In 2D the portrait can stay on the general when selecting a garrison defender. The Goat’s illustrated portrait shows correctly in 2D. The 3D models and portrait cameras are unchanged.</p>
+  <div class="links">${link(data.settings['2D'],'2D setting in battle')}${link(data.settings['3D'],'3D setting in battle')}</div></section>
+  <section class="section"><h2>Clean launches</h2>
+  <p>The following six launches used one copy of the mod at a time, without the test scripts. I used an isolated profile and copies of saves. Open any screenshot for the full frame.</p>
+  <p>These are the three saves I loaded with the finished preview. The second is ready for Karl to order the Halberdiers. The third puts the new bridge and door near the inn and the burned coach.</p>
+  <div class="links">${Object.entries(data.saves).map(([name,path])=>save(path,name+' ↓')).join('')}</div>
+  ${data.clean.map(block=>`<h3 class="sub">${plain(block.title)}</h3><p>${plain(block.text)}</p>
+    <div class="clean-grid">${block.images.map(item=>`<figure><figcaption>${plain(item.alt)}</figcaption>
+    ${picture(item.pic,item.alt,'',2560,1440,true)}</figure>`).join('')}</div>`).join('')}</section>`;
+}
+function go(){
+ const hash=location.hash.slice(1)||'all';
+ const selected=sites.find(s=>s.id===hash);
+ if(selected)site(selected);
+ else if(hash==='icons'||hash==='cards')pieces(hash);
+ else if(hash==='sheets')groups();
+ else if(hash==='proof')proof();
+ else all();
+ document.title=root.querySelector('h1').textContent+' · Artwork review';
+ document.querySelectorAll('.menu a').forEach(a=>a.getAttribute('href')==='#'+(selected?'all':hash)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ const chooser=root.querySelector('#select');
+ if(chooser)chooser.onchange=()=>{if(chooser.value)location.hash=chooser.value};
+ window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',go);
+window.addEventListener('keydown',e=>{
+ if(!/^#\d\d$/.test(location.hash)||!['ArrowLeft','ArrowRight'].includes(e.key)||e.altKey||e.metaKey||e.ctrlKey||e.shiftKey||e.target.closest('input,select,button,summary,.mixing'))return;
+ e.preventDefault(); const i=Number(location.hash.slice(1))-1;
+ location.hash=sites[(i+(e.key==='ArrowLeft'?69:1))%70].id;
+});
+go();
+</script>
+</body>
+</html>

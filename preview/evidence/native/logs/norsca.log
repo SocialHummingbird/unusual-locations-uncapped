@@ -1,0 +1,349 @@
+first tick wh_dlc08_nor_norsca
+GAME wh_dlc08_nor_norsca 1 wh3_main_combi_region_troll_fjord 6000 trial
+served 465
+ERROR [string "local log=......"]:190: attempt to call method 'name' (a nil value)
+PRIZE ice wh_pro04_nor_mon_war_mammoth_ror_0 nil nil nil
+POOL ENTRY ice wh_pro04_nor_mon_war_mammoth_ror_0
+CAPACITY 1 wh_pro04_nor_mon_war_mammoth_ror_0 0
+ERROR [string "local log=......"]:1076: attempt to call method 'name' (a nil value)
+PRIZE ice wh_pro04_nor_mon_war_mammoth_ror_0 nil nil nil
+POOL ENTRY ice wh_pro04_nor_mon_war_mammoth_ror_0
+CAPACITY 1 wh_pro04_nor_mon_war_mammoth_ror_0 0
+WULFRIK 1 1 sea 205 false 6000
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca nil nil nil nil nil nil 6000
+OWN wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca
+0 wh_main_nor_settlement_minor_1
+1 wh_main_nor_port_1
+2 empty
+3 empty
+SEA true 153 472 false climate_frozen
+ok
+ok
+ok
+WULFRIK 205
+UNIT 205 959 wh_dlc08_nor_mon_war_mammoth_0  0 50,30,28,60,56,68,525,-,-,-,-,-,- 0
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ok
+ACCEPT
+ok
+SAVED nor-start
+RECEIPT 1 50000 6000 56000
+destination 205 392 801
+PRIZE ice wh_pro04_nor_mon_war_mammoth_ror_0 nil nil nil
+POOL ENTRY ice wh_pro04_nor_mon_war_mammoth_ror_0
+CAPACITY 1 wh_pro04_nor_mon_war_mammoth_ror_0 0
+WULFRIK 1 1 wh3_main_combi_region_troll_fjord 205 false 56000
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca nil nil nil nil nil nil 56000
+SITE wh3_main_combi_region_troll_fjord ice ice 0
+PHASE ice ice wh3_main_combi_region_troll_fjord
+ADJ wh3_main_combi_region_troll_fjord false
+ARMY wh_dlc08_nor_cha_wulfrik_0 lord
+ARMY wh_dlc08_nor_inf_marauder_champions_0 melee_infantry
+ARMY wh_dlc08_nor_inf_marauder_berserkers_0 melee_infantry
+ARMY wh_dlc08_nor_inf_marauder_berserkers_0 melee_infantry
+ARMY wh_main_nor_inf_chaos_marauders_1 melee_infantry
+ARMY wh_main_nor_inf_chaos_marauders_1 melee_infantry
+ARMY wh_main_nor_cav_marauder_horsemen_1 missile_cavalry
+ARMY wh_main_nor_cav_marauder_horsemen_1 missile_cavalry
+ARMY wh_dlc08_nor_mon_war_mammoth_0 monster
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+PRIZE ice wh_pro04_nor_mon_war_mammoth_ror_0 nil nil nil
+POOL ENTRY ice wh_pro04_nor_mon_war_mammoth_ror_0
+CAPACITY 1 wh_pro04_nor_mon_war_mammoth_ror_0 0
+WULFRIK 1 36 wh3_main_combi_region_troll_fjord 205 false 56000
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca ice ice nil nil 0 nil 56000
+button_end_turn 2017 1050 95 95 active
+ok
+ok
+CLICK button_mercenary_recruit_renown 1 button_mercenary_recruit_renown active 1062 1163
+ok
+wh_pro04_nor_mon_war_mammoth_ror_0_mercenary 1410 557 87 184 active
+ok
+No details available
+ok
+CLICK war_mammoth_ror_0_mercenary 1 wh_pro04_nor_mon_war_mammoth_ror_0_mercenary active 1410 557
+ok
+wh_pro04_nor_mon_war_mammoth_ror_0_mercenary 1410 557 87 184 inactive
+ok
+PRIZE ice wh_pro04_nor_mon_war_mammoth_ror_0 nil nil nil
+POOL ENTRY ice wh_pro04_nor_mon_war_mammoth_ror_0
+CAPACITY 1 wh_pro04_nor_mon_war_mammoth_ror_0 0
+WULFRIK 1 36 wh3_main_combi_region_troll_fjord 205 false 56000
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca ice ice nil nil 0 nil 56000
+ok
+COMPLETED 1 wh_pro04_nor_mon_war_mammoth_ror_0 8080 wh3_main_regiments_of_renown_pool 0
+PRIZE ice wh_pro04_nor_mon_war_mammoth_ror_0 nil nil nil
+POOL ENTRY ice wh_pro04_nor_mon_war_mammoth_ror_0
+CAPACITY 1 wh_pro04_nor_mon_war_mammoth_ror_0 0
+WULFRIK 1 36 wh3_main_combi_region_troll_fjord 205 false 53850
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca ice ice nil nil 0 nil 53850
+UNIT 205 8080 wh_pro04_nor_mon_war_mammoth_ror_0 wh3_main_regiments_of_renown_pool 0 80,43,38,75,56,68,525,38.109756469727,200,90,-,-,- 0
+CLICK button_mercenary_recruit_renown 1 button_mercenary_recruit_renown active 1062 1163
+ok
+wh_pro04_nor_mon_war_mammoth_ror_0_mercenary 1734 557 87 184 inactive
+ok
+spawn wh3_main_combi_region_troll_fjord 394 796
+enemy 1065
+ok
+units 205 wh_dlc08_nor_norsca wh3_main_combi_region_troll_fjord 107 10 392 801 false
+units 1065 wh2_dlc09_tmb_dune_kingdoms wh3_main_combi_region_troll_fjord 949 2 394 796 false
+attacking wh_dlc08_nor_norsca wh2_dlc09_tmb_dune_kingdoms true wh3_main_combi_region_troll_fjord
+ok
+button_autoresolve 991 1163 55 55 active
+button_attack_container 1048 1138 80 80 NewState
+button_attack 1048 1138 80 80 active
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca ice ice nil nil 0 nil 53850
+ok
+CLICK ^button_autoresolve$ 1 button_autoresolve active 991 1163
+ok
+PRIZE ice wh_pro04_nor_mon_war_mammoth_ror_0 nil nil nil
+POOL ENTRY ice wh_pro04_nor_mon_war_mammoth_ror_0
+CAPACITY 1 wh_pro04_nor_mon_war_mammoth_ror_0 0
+WULFRIK 1 36 wh3_main_combi_region_troll_fjord 205 false 54949
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca ice ice nil nil 0 nil 54949
+ok
+battle true wh3_main_combi_region_troll_fjord land_ambush true true false
+PRIZE ice wh_pro04_nor_mon_war_mammoth_ror_0 nil nil nil
+POOL ENTRY ice wh_pro04_nor_mon_war_mammoth_ror_0
+CAPACITY 1 wh_pro04_nor_mon_war_mammoth_ror_0 0
+WULFRIK 1 36 wh3_main_combi_region_troll_fjord 205 false 54949
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca ice ice nil nil 0 nil 54949
+NO GUN 1
+ok
+ok
+SAVED nor-frozen
+player wh_dlc08_nor_norsca 1
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 1 wh_dlc08_nor_norsca
+TURN 1
+ok
+1
+ok
+RECEIPT 2 200 55316 55516
+LOCALTURN 2 wh_dlc08_nor_norsca
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca ice ice nil nil 0 nil 55516
+ok
+ACCEPT
+PRIZE ice wh_pro04_nor_mon_war_mammoth_ror_0 nil nil nil
+POOL ENTRY ice wh_pro04_nor_mon_war_mammoth_ror_0
+CAPACITY 2 wh_pro04_nor_mon_war_mammoth_ror_0 0
+WULFRIK 2 36 wh3_main_combi_region_troll_fjord 205 false 55516
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca ice ice nil nil 0 nil 55516
+ok
+spawn wh3_main_combi_region_troll_fjord 394 796
+enemy 1321
+ok
+UNIT 205 9240 wh_main_emp_art_mortar  0 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,- 0
+attacking wh_dlc08_nor_norsca wh2_dlc09_tmb_dune_kingdoms true wh3_main_combi_region_troll_fjord
+ok
+button_autoresolve 991 1163 55 55 active
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca ice ice nil nil 0 nil 55516
+ok
+button_autoresolve 991 1163 55 55 active
+PRIZE ice wh_pro04_nor_mon_war_mammoth_ror_0 nil nil nil
+POOL ENTRY ice wh_pro04_nor_mon_war_mammoth_ror_0
+CAPACITY 2 wh_pro04_nor_mon_war_mammoth_ror_0 0
+WULFRIK 2 36 wh3_main_combi_region_troll_fjord 205 false 55516
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca ice ice nil nil 0 nil 55516
+ok
+CLICK ^button_autoresolve$ 1 button_autoresolve active 991 1163
+ok
+battle true wh3_main_combi_region_troll_fjord land_ambush true true false
+PRIZE ice wh_pro04_nor_mon_war_mammoth_ror_0 true true 1
+POOL ENTRY ice wh_pro04_nor_mon_war_mammoth_ror_0
+CAPACITY 2 wh_pro04_nor_mon_war_mammoth_ror_0 1
+WULFRIK 2 36 wh3_main_combi_region_troll_fjord 205 false 56615
+DEFENDER wh3_main_combi_region_troll_fjord wh_dlc08_nor_mon_war_mammoth_1 1
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca ice thaw nil nil 0 nil 56615
+RIGHT ice true 1 true
+DEFENDER wh3_main_combi_region_troll_fjord wh_dlc08_nor_mon_war_mammoth_1 1
+ok
+ACCEPT
+ok
+CLICK button_mercenary_recruit_renown 1 button_mercenary_recruit_renown active 1062 1163
+ok
+wh_pro04_nor_mon_war_mammoth_ror_0_mercenary 1410 557 87 184 active
+ok
+CLICK war_mammoth_ror_0_mercenary 1 wh_pro04_nor_mon_war_mammoth_ror_0_mercenary active 1410 557
+ok
+COMPLETED 2 wh_pro04_nor_mon_war_mammoth_ror_0 9244 wh3_main_regiments_of_renown_pool 0
+PRIZE ice wh_pro04_nor_mon_war_mammoth_ror_0 true true 1
+POOL ENTRY ice wh_pro04_nor_mon_war_mammoth_ror_0
+CAPACITY 2 wh_pro04_nor_mon_war_mammoth_ror_0 1
+WULFRIK 2 36 wh3_main_combi_region_troll_fjord 205 false 54465
+DEFENDER wh3_main_combi_region_troll_fjord wh_dlc08_nor_mon_war_mammoth_1 1
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca ice thaw nil nil 0 nil 54465
+RIGHT ice true 1 true
+UNIT 205 8080 wh_pro04_nor_mon_war_mammoth_ror_0 wh3_main_regiments_of_renown_pool 0 80,43,38,75,56,68,525,38.109756469727,200,90,-,-,- 0
+UNIT 205 9244 wh_pro04_nor_mon_war_mammoth_ror_0 wh3_main_regiments_of_renown_pool 0 80,43,38,75,56,68,525,38.109756469727,200,90,-,-,- 0
+LandUnit 0 728 1022 wh_dlc08_nor_cha_wulfrik_3 nil
+LandUnit 1 788 1022 wh_dlc08_nor_inf_marauder_champions_0 nil
+LandUnit 2 848 1022 wh_dlc08_nor_inf_marauder_berserkers_0 nil
+LandUnit 3 908 1022 wh_dlc08_nor_inf_marauder_berserkers_0 nil
+LandUnit 4 968 1022 wh_main_nor_inf_chaos_marauders_1 nil
+LandUnit 5 1028 1022 wh_main_nor_inf_chaos_marauders_1 nil
+LandUnit 6 1088 1022 wh_main_nor_cav_marauder_horsemen_1 nil
+LandUnit 7 1148 1022 wh_main_nor_cav_marauder_horsemen_1 nil
+LandUnit 8 1208 1022 wh_pro04_nor_mon_war_mammoth_ror_0 nil
+LandUnit 9 1268 1022 wh_pro04_nor_mon_war_mammoth_ror_0 nil
+LandUnit 10 1328 1022 wh_dlc08_nor_mon_war_mammoth_0 nil
+LandUnit 11 1388 1022 wh_main_emp_art_mortar nil
+ok
+HOVER 80,43,38,75,56,68,525,38.109756469727,200,90,-,-,- 8 617
+ok
+UNIT 205 8080 wh_pro04_nor_mon_war_mammoth_ror_0 wh3_main_regiments_of_renown_pool 0 80,43,38,75,56,68,525,38.109756469727,200,90,-,-,- 0
+UNIT 205 9244 wh_pro04_nor_mon_war_mammoth_ror_0 wh3_main_regiments_of_renown_pool 0 80,43,38,75,56,68,525,38.109756469727,200,90,-,-,- 0
+PRIZE ice wh_pro04_nor_mon_war_mammoth_ror_0 true true 1
+POOL ENTRY ice wh_pro04_nor_mon_war_mammoth_ror_0
+CAPACITY 2 wh_pro04_nor_mon_war_mammoth_ror_0 1
+WULFRIK 2 36 wh3_main_combi_region_troll_fjord 205 false 54465
+DEFENDER wh3_main_combi_region_troll_fjord wh_dlc08_nor_mon_war_mammoth_1 1
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca ice thaw nil nil 0 nil 54465
+RIGHT ice true 1 true
+CLICK button_mercenary_recruit_renown 1 button_mercenary_recruit_renown active 1062 1163
+ok
+wh_pro04_nor_mon_war_mammoth_ror_0_mercenary 1734 557 87 184 inactive
+CLICK ^button_mercenary_recruit_renown$ 1 button_mercenary_recruit_renown selected 1062 1163
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ok
+wh_main_nor_inf_chaos_marauders_0_recruitable 789 714 87 184 active
+ok
+wh_main_nor_inf_chaos_marauders_0_recruitable 789 714 87 184 active
+ok
+HOVER 15,34,28,70,35,18,28,-,-,-,-,-,- 8 617
+ok
+INFO 873 409 430 88 Mammoth Graveyard Leadership: +10
+wh_main_nor_inf_chaos_marauders_0_recruitable 789 714 87 184 hover
+CLICK chaos_marauders_0_recruitable$ 1 wh_main_nor_inf_chaos_marauders_0_recruitable hover 789 714
+ok
+QUEUE 2 1 0 54065
+ok
+ok
+SAVED nor-thaw
+player wh_dlc08_nor_norsca 2
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 2 wh_dlc08_nor_norsca
+COMPLETED 3 wh_main_nor_inf_chaos_marauders_0 10208 province_recruitment 0
+LOCALTURN 3 wh_dlc08_nor_norsca
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca ice thaw nil nil 0 nil 53694
+RIGHT ice true 1 true
+ok
+ACCEPT
+ACCEPT
+UNIT 205 10208 wh_main_nor_inf_chaos_marauders_0 province_recruitment 0 15,34,28,70,35,18,28,-,-,-,-,-,- 0
+PRIZE ice wh_pro04_nor_mon_war_mammoth_ror_0 true true 1
+POOL ENTRY ice wh_pro04_nor_mon_war_mammoth_ror_0
+CAPACITY 3 wh_pro04_nor_mon_war_mammoth_ror_0 1
+WULFRIK 3 36 wh3_main_combi_region_troll_fjord 205 false 53694
+DEFENDER wh3_main_combi_region_troll_fjord wh_dlc08_nor_mon_war_mammoth_1 1
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca ice thaw nil nil 0 nil 53694
+RIGHT ice true 1 true
+ok
+ok
+LandUnit 0 698 1022 wh_dlc08_nor_cha_wulfrik_3 nil
+LandUnit 1 758 1022 wh_dlc08_nor_inf_marauder_champions_0 nil
+LandUnit 2 818 1022 wh_main_nor_inf_chaos_marauders_0 nil
+LandUnit 3 878 1022 wh_dlc08_nor_inf_marauder_berserkers_0 nil
+LandUnit 4 938 1022 wh_dlc08_nor_inf_marauder_berserkers_0 nil
+LandUnit 5 998 1022 wh_main_nor_inf_chaos_marauders_1 nil
+LandUnit 6 1058 1022 wh_main_nor_inf_chaos_marauders_1 nil
+LandUnit 7 1118 1022 wh_main_nor_cav_marauder_horsemen_1 nil
+LandUnit 8 1178 1022 wh_main_nor_cav_marauder_horsemen_1 nil
+LandUnit 9 1238 1022 wh_pro04_nor_mon_war_mammoth_ror_0 nil
+LandUnit 10 1298 1022 wh_pro04_nor_mon_war_mammoth_ror_0 nil
+LandUnit 11 1358 1022 wh_dlc08_nor_mon_war_mammoth_0 nil
+LandUnit 12 1418 1022 wh_main_emp_art_mortar nil
+ok
+HOVER 15,34,28,70,35,18,28,-,-,-,-,-,- 8 617
+ok
+CLEARED thaw true
+ok
+UNIT 205 10208 wh_main_nor_inf_chaos_marauders_0 province_recruitment 0 15,34,28,70,35,18,28,-,-,-,-,-,- 0
+PRIZE ice wh_pro04_nor_mon_war_mammoth_ror_0 true true 1
+POOL ENTRY ice wh_pro04_nor_mon_war_mammoth_ror_0
+CAPACITY 3 wh_pro04_nor_mon_war_mammoth_ror_0 1
+WULFRIK 3 36 wh3_main_combi_region_troll_fjord 205 false 53694
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca nil nil nil nil nil nil 53694
+RIGHT ice true 1 true
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ok
+wh_main_nor_inf_chaos_marauders_0_recruitable 789 714 87 184 active
+ok
+HOVER 15,34,28,70,35,18,28,-,-,-,-,-,- 8 617
+ok
+INFO off
+ok
+wh_main_nor_inf_chaos_marauders_0_recruitable 789 714 87 184 hover
+CLICK chaos_marauders_0_recruitable$ 1 wh_main_nor_inf_chaos_marauders_0_recruitable hover 789 714
+ok
+QUEUE 3 1 0 53294
+ok
+player wh_dlc08_nor_norsca 3
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 3 wh_dlc08_nor_norsca
+COMPLETED 4 wh_main_nor_inf_chaos_marauders_0 11145 province_recruitment 0
+LOCALTURN 4 wh_dlc08_nor_norsca
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca nil nil nil nil nil nil 52838
+RIGHT ice true 1 true
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+UNIT 205 10208 wh_main_nor_inf_chaos_marauders_0 province_recruitment 0 15,34,28,70,35,18,28,-,-,-,-,-,- 0
+UNIT 205 11145 wh_main_nor_inf_chaos_marauders_0 province_recruitment 0 15,34,28,60,35,18,28,-,-,-,-,-,- 0
+PRIZE ice wh_pro04_nor_mon_war_mammoth_ror_0 true true 1
+POOL ENTRY ice wh_pro04_nor_mon_war_mammoth_ror_0
+CAPACITY 4 wh_pro04_nor_mon_war_mammoth_ror_0 1
+WULFRIK 4 36 wh3_main_combi_region_troll_fjord 205 false 52838
+REVIEW wh3_main_combi_region_troll_fjord wh_dlc08_nor_norsca nil nil nil nil nil nil 52838
+RIGHT ice true 1 true
+ok
+ok
+LandUnit 0 668 1022 wh_dlc08_nor_cha_wulfrik_3 nil
+LandUnit 1 728 1022 wh_dlc08_nor_inf_marauder_champions_0 nil
+LandUnit 2 788 1022 wh_main_nor_inf_chaos_marauders_0 nil
+LandUnit 3 848 1022 wh_main_nor_inf_chaos_marauders_0 nil
+LandUnit 4 908 1022 wh_dlc08_nor_inf_marauder_berserkers_0 nil
+LandUnit 5 968 1022 wh_dlc08_nor_inf_marauder_berserkers_0 nil
+LandUnit 6 1028 1022 wh_main_nor_inf_chaos_marauders_1 nil
+LandUnit 7 1088 1022 wh_main_nor_inf_chaos_marauders_1 nil
+LandUnit 8 1148 1022 wh_main_nor_cav_marauder_horsemen_1 nil
+LandUnit 9 1208 1022 wh_main_nor_cav_marauder_horsemen_1 nil
+LandUnit 10 1268 1022 wh_pro04_nor_mon_war_mammoth_ror_0 nil
+LandUnit 11 1328 1022 wh_pro04_nor_mon_war_mammoth_ror_0 nil
+LandUnit 12 1388 1022 wh_dlc08_nor_mon_war_mammoth_0 nil
+LandUnit 13 1448 1022 wh_main_emp_art_mortar nil
+ok
+HOVER 15,34,28,70,35,18,28,-,-,-,-,-,- 8 617
+ok
+HOVER 15,34,28,60,35,18,28,-,-,-,-,-,- 8 617
+ok

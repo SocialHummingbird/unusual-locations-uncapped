@@ -1,0 +1,44 @@
+ICON 717 1037 73 64
+PANEL 791 758 400 373
+TEXT dy_title 791 759 400 46 A Refugee Quarter 0
+TEXT dy_secondary_title 791 797 400 32 A Street of Their Own 0
+TEXT description_window 791 829 400 75 The gatekeeper has put up another row of hooks. 0
+FX effects_list 791 904 400 200
+building_information 791 758 400 373
+ building_info_holder 791 758 400 373
+  building_information_holder 791 758 400 373
+   smoke_holder 791 758 400 221
+    panel_smoke_t 797 763 390 216
+   dy_title 791 759 400 46 A Refugee Quarter
+    hbar 801 791 380 14
+   dy_secondary_title 791 797 400 32 A Street of Their Own
+   description_window 791 829 400 75 The gatekeeper has put up another row of hooks.
+   effects_list 791 904 400 200
+    building_info_generic_entry0 791 904 400 53 [[col:red]]−150 gold at the start of your turn (local region)[[/col]]
+    building_info_generic_entry1 791 957 400 94 [[col:green]][[col:yellow]]A dilemma follows a settlement upgrade or the resettlement of a neighbouring ruin recorded on arrival. At maximum tier it triggers immediately.[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry2 791 1051 400 53 [[col:green]]Growth: +80 (local province)[[/col]]
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 932 1120 117 3
+      in_progress_comp 932 1120 117 3
+ROW dy_title A Refugee Quarter
+ROW dy_title Path to Victory Reikland
+ROW dy_title Mission Issued! Engage the Enemy
+ROW dy_title The Black Coach Altdorf
+ROW dy_title A Dwarfen Engineers’ Workshop Karaz-a-Karak
+ROW dy_title A Blood Dragon’s Challenge Helmgart
+ROW dy_title A Wyvern’s Nest Bloodpeak
+ROW dy_title The Frozen Mammoth Troll Fjord
+ROW dy_title A Doom Diver Proving Ground Gnashrak's Lair
+ROW dy_title A Pilgrims’ Encampment Montfort
+ROW dy_title A Greenskin Fightin’ Pit Barak Varr
+ROW dy_title A Refugee Quarter Essen
+ROW dy_title The Anvil That Hammers Itself Nuln
+ROW dy_title Da Great Snotling Derby Grunburg
+ROW dy_title The Ribcage of Something Enormous Weismund
+UNITS wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees nil nil 0 nil 67000
+
+ISSUES []
+CROP 580x461+832+881

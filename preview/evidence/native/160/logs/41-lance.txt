@@ -1,0 +1,16 @@
+SITE wh3_main_combi_region_altdorf pilgrims pilgrims 0
+PHASE pilgrims pilgrims wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire pilgrims chapel nil nil 0 nil 63400
+RIGHT coach false 0 true
+RIGHT derby false 0 true
+RIGHT nest false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+POOL derby ulu_grn_veh_last_lap
+
+ITEM dy_title 1319 290 400 218 NewState A Splinter of the Lance
+ITEM description_background 1329 363 360 193 NewState
+ITEM dy_details_text 1329 363 360 176 NewState The first Grail Knight knelt before the splinter. The pilgrims began laying the foundations that afternoon.  Grail Knights join the garrison. Cavalry recruited locally gain +30% charge bonus. Lords recruited here grant Magical Attacks to cavalry in their army.
+ITEM pic_frame 1318 50 382 216 NewState
+ITEM button_accept 1433 561 56 56 active
+CROP 549x763+1685+49

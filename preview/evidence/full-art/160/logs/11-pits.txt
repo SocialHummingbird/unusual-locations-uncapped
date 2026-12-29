@@ -1,0 +1,72 @@
+ICON 621 929 73 64
+PANEL 695 507 400 516
+TEXT dy_title 695 508 400 47 Clan Moulder Breeding Pits 0
+TEXT dy_secondary_title 695 547 400 31 Clan Moulder 0
+TEXT description_window 695 578 400 71 The Packmasters buy anything that still draws breath. Every night the bars bend a little further. 0
+FX effects_list 695 649 404 347
+FX building_info_contextual_effect_entry0 695 827 410 85
+FX tx_effect_requirement 705 827 400 17
+FX effect_list 705 844 400 68
+FX entry_effect0 705 844 400 68
+FX building_info_garrison_effects 691 908 350 88
+FX effect_icon 701 908 24 24
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+building_information 695 507 400 516
+ building_info_holder 695 507 400 516
+  building_information_holder 695 507 400 516
+   smoke_holder 695 507 400 221
+    panel_smoke_t 701 512 390 216
+   dy_title 695 508 400 47 Clan Moulder Breeding Pits
+    hbar 705 541 380 14
+   dy_secondary_title 695 547 400 31 Clan Moulder
+   description_window 695 578 400 71 The Packmasters buy anything that still draws breath. Every night the bars bend a little further.
+   effects_list 695 649 404 347
+    building_info_generic_entry0 695 649 400 49 [[col:green]][[col:green]]Recruit The Thing-Thing as a Regiment of Renown. Skaven gain one extra slot.[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry1 695 698 400 31 [[col:red]]Control: -10[[/col]]
+    building_info_generic_entry2 695 729 400 49 [[col:green]]Growth: +40 (local province)[[/col]]
+    building_info_generic_entry3 695 778 400 49 [[col:red]]Skaven corruption: +6 (local region)[[/col]]
+    building_info_contextual_effect_entry0 695 827 410 85
+     tx_effect_requirement 705 827 400 17 When [[img:icon_corruption_skv]][[/img]]Skaven corruption is 100 or more:
+     effect_list 705 844 400 68
+      entry_effect0 705 844 400 68 [[col:green]][[col:red]]At least 2% attrition each turn for all armies outside settlements in this province, even if immune[[/col]][[/col]]
+    building_info_garrison_effects 691 908 350 88
+     title_parent 691 908 388 24
+      tx_enables 729 908 350 24 Provides garrison:
+      effect_icon 701 908 24 24
+     entry_parent 691 932 350 64
+      unit_1 691 932 360 40
+       unit_name 743 932 308 32 Rat Ogres
+       unit_cat_frame 715 936 26 26
+        unit_category_icon 717 938 22 22
+       garrison_size 701 939 20 20 2
+      unit_2 691 964 360 40
+       unit_name 743 964 308 32 Packmaster
+       unit_cat_frame 715 968 26 26
+        unit_category_icon 717 970 22 22
+       garrison_size 701 971 20 20 1
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 816 1012 156 3
+      in_progress_comp 816 1012 156 3
+ROW dy_title Clan Moulder Breeding Pits
+ROW entry_effect0 [[col:green]][[col:red]]At least 2% attrition each turn for all armies outside settlements in this province, even if immune[[/col]][[/col]]
+ROW unit_name Rat Ogres
+ROW garrison_size 2
+ROW unit_name Packmaster
+ROW garrison_size 1
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+UNITS wh2_dlc16_skv_cha_packmaster_0,wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh2_main_skv_mon_rat_ogres,wh2_main_skv_mon_rat_ogres,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire pits pits nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 636x690+789+642

@@ -1,0 +1,2 @@
+game_startup_mode campaign_load "ulu-academy.save";
+mod "uncapped_unusual_locations.pack";

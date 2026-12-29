@@ -1,0 +1,29 @@
+TARGET wh3_main_combi_region_altdorf 319
+ITEM events 1511 51 435 637 none
+ITEM event_layouts 1511 51 380 1285 none
+ITEM incident 1511 51 380 529 NewState
+ITEM list 1511 280 380 328 NewState
+ITEM dy_title 1511 290 400 218 NewState The Altar of the Unslain Goat
+ITEM panel_smoke_t 1515 292 372 216 default
+ITEM hbar 1501 321 400 19 NewState
+ITEM dy_subtitle 1511 340 380 22 NewState Altdorf
+ITEM description_background 1521 362 360 211 NewState
+ITEM dy_details_slider 1521 375 360 192 NewState
+ITEM vslider 1853 400 21 178 active
+ITEM frame_top 1854 376 20 24 NewState
+ITEM frame_bottom 1853 530 19 24 NewState
+ITEM handle 1855 411 18 119 active
+ITEM top 1856 377 15 22 active
+ITEM bottom 1856 529 15 22 inactive
+ITEM description_view 1521 363 340 192 NewState The intended sacrifice is wearing the high priest’s helmet. The priest and his assistants are dead. Nobody has volunteered to fetch it.  The first Lord you send into the settlement acquires a transferable follower. Six victories bring the matter before the general staff.
+ITEM picture_holder 1511 51 382 216 NewState
+ITEM dy_event_picture 1511 51 380 214 NewState
+ITEM dy_movie_frame 1511 51 380 214 NewState
+ITEM pic_frame 1510 50 382 216 NewState
+ITEM button_set 1605 578 288 55 NewState
+ITEM accept_holder 1605 578 96 56 NewState
+ITEM button_accept 1625 577 56 56 active
+ITEM zoom_holder 1701 578 96 56 NewState
+ITEM button_zoom 1721 577 56 56 active
+
+CROP 501x715+1762+44

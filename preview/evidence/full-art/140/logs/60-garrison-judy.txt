@@ -1,0 +1,172 @@
+SITE wh3_main_combi_region_altdorf inn inn 0
+inn
+garrison_list 565 996 368 110 5
+garrison_list 1005 996 161 110 5
+garrison_list 1231 996 161 110 5
+garrison_list 1457 996 161 60 5
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+ROW dy_title Under-City Discovered! Altdorf
+ROW dy_title The False Beacon Marienburg
+ROW dy_title The Thirteenth Bell Tobaro
+ROW dy_title The Last Loaf Grunburg
+ROW dy_title The Carrion Exchange Helmgart
+ROW dy_title The Crooked Observatory Altdorf
+ROW dy_title The Lantern Road Grunburg
+ROW dy_title The Second Muster Ubersreik
+ROW dy_title Shrine of Stromfels Marienburg
+ROW dy_title A Gnoblar Scrapheap Karak Ungor
+ROW dy_title The Black Coach Altdorf
+ROW dy_title Red Crown Encampment Middenheim
+ROW dy_title Clan Moulder Breeding Pits Hell Pit
+ROW dy_title Mad Cap Mushroom Caverns Karak Ungor
+ROW dy_title The Moon Empress’s Roost Nan-Gau
+ROW dy_title A Garden of Morr Middenheim
+ROW dy_title A Cult of Sotek Sacrificial Pit Itza
+ROW dy_title A Dwarfen Engineers’ Workshop Karaz-a-Karak
+ROW dy_title An Akshina Safe House Kislev
+ROW dy_title A Temple of Manann Marienburg
+ROW dy_title A Blood Dragon’s Challenge Helmgart
+ROW dy_title A Troupe of Wardancers Laurelorn Forest
+ROW dy_title A Forgotten Cask of Bugman’s XXXXXX Karaz-a-Karak
+ROW dy_title A Slayer’s Last Stand Kraka Drak
+ROW dy_title A Stranded Dwarfen Gyrocopter Zhufbar
+ROW dy_title The Abandoned Menagerie Altdorf
+ROW dy_title The Pigeon Loft Nuln
+ROW dy_title The Halfling’s Kitchen Altdorf
+ROW dy_title The Unpaid Toll Marienburg
+ROW dy_title A Misplaced Plaque of the Old Ones Itza
+ROW dy_title The Sleeping Guardians Khemri
+ROW dy_title A Squig Infestation Karak Eight Peaks
+ROW dy_title The Prophet of Doom Nuln
+ROW dy_title A Wyvern’s Nest Bloodpeak
+ROW dy_title A Stranded Steam Tank Nuln
+ROW dy_title The Frozen Mammoth Troll Fjord
+ROW dy_title A Doom Diver Proving Ground Gnashrak's Lair
+ROW dy_title The Relic of Saint Someone Middenheim
+ROW dy_title A Field of the Restless Dead Essen
+ROW dy_title A Shrine to the Great Maw Flayed Rock
+ROW dy_title A Deserted Slave Market Marienburg
+ROW dy_title A Pilgrims’ Encampment Montfort
+ROW dy_title An Abandoned Plague Cauldron Essen
+ROW dy_title A Greenskin Fightin’ Pit Barak Varr
+ROW dy_title A Burnt-out Witch Hunter’s Residence Kislev
+ROW dy_title A Skaven Burrow Collapse Miragliano
+ROW dy_title A Refugee Quarter Essen
+ROW dy_title A Deserted Chaos Warshrine Praag
+ROW dy_title The Sleeping Giant Altdorf
+ROW dy_title The Troll-Fat Renderers Altdorf
+ROW dy_title Blackpowder Cellars Altdorf
+ROW dy_title A Cracked Waystone Altdorf
+ROW dy_title The Gnoblar Curiosity Market Altdorf
+ROW dy_title The Gallows Tree Altdorf
+ROW dy_title A Runaway Hellcannon Altdorf
+ROW dy_title The Anvil That Hammers Itself Nuln
+ROW dy_title The Harpy Roost Altdorf
+ROW dy_title Door Without a Wall Altdorf
+ROW dy_title The Black Grail Knight Altdorf
+ROW dy_title A Bickering of Horrors Altdorf
+ROW dy_title The Storyteller and the Daemon Altdorf
+ROW dy_title Gork’s Footprint Altdorf
+ROW dy_title A Pocket of Stolen Time Altdorf
+ROW dy_title Da Great Snotling Derby Grunburg
+ROW dy_title The Black Glass of Ulgu Altdorf
+ROW dy_title The Insatiable Strongbox Altdorf
+ROW dy_title The Cairn of Lost Colours Altdorf
+ROW dy_title The Wandering Ogre Sawbones Altdorf
+ROW dy_title The Altar of the Unslain Goat Altdorf
+ROW dy_title The Ribcage of Something Enormous Weismund
+ROW dy_title A Tempest in Chains Altdorf
+ROW dy_title What’s on the Other Side?
+ROW dy_title The Last Round
+ROW dy_title The Last Ladle
+ROW dy_title One Cap Too Many
+ROW dy_title Oh! We Know This One!
+ROW dy_title Let Sleeping Giants Lie
+ROW dy_title The Great Vortex
+ROW dy_title Still Warm
+ROW dy_title A Knock from Inside
+ROW dy_title Artillery War
+ROW dy_title Count the Strokes Altdorf
+ROW dy_title See You Next Tuesday Altdorf
+ROW dy_title A Cloud of Breath Altdorf
+ROW dy_title The Last Crossing Altdorf
+ROW dy_title A Slight Rattle Altdorf
+ROW dy_title The Other Foot Altdorf
+ROW dy_title The Last Link Snaps Altdorf
+UNITS ulu_luna,wh_main_emp_cha_wizard_fire_0,ulu_judy,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire inn inn nil nil 0 nil 64428
+RIGHT coach false 0 true
+RIGHT nest false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+
+TROOP 565 1006 23 50 CcoCampaignUnit9371
+TROOP 588 1006 23 50 CcoCampaignUnit9364
+TROOP 611 1006 23 50 CcoCampaignUnit9370
+TROOP 634 1006 23 50 CcoCampaignUnit3395
+TROOP 657 1006 23 50 CcoCampaignUnit3396
+TROOP 680 1006 23 50 CcoCampaignUnit8061
+TROOP 703 1006 23 50 CcoCampaignUnit8062
+TROOP 726 1006 23 50 CcoCampaignUnit8063
+TROOP 749 1006 23 50 CcoCampaignUnit9284
+TROOP 772 1006 23 50 CcoCampaignUnit9363
+TROOP 795 1006 23 50 CcoCampaignUnit8054
+TROOP 818 1006 23 50 CcoCampaignUnit8055
+TROOP 841 1006 23 50 CcoCampaignUnit8056
+TROOP 864 1006 23 50 CcoCampaignUnit8058
+TROOP 887 1006 23 50 CcoCampaignUnit8059
+TROOP 910 1006 23 50 CcoCampaignUnit8060
+TROOP 565 1056 23 50 CcoCampaignUnit3393
+TROOP 588 1056 23 50 CcoCampaignUnit8057
+TROOP 611 1056 23 50 CcoCampaignUnit3394
+TROOP 1005 1006 23 50 CcoCampaignUnit8083
+TROOP 1028 1006 23 50 CcoCampaignUnit8084
+TROOP 1051 1006 23 50 CcoCampaignUnit8085
+TROOP 1074 1006 23 50 CcoCampaignUnit8080
+TROOP 1097 1006 23 50 CcoCampaignUnit8081
+TROOP 1120 1006 23 50 CcoCampaignUnit8082
+TROOP 1143 1006 23 50 CcoCampaignUnit8079
+TROOP 1005 1056 23 50 CcoCampaignUnit9242
+TROOP 1028 1056 23 50 CcoCampaignUnit9243
+TROOP 1051 1056 23 50 CcoCampaignUnit9245
+TROOP 1074 1056 23 50 CcoCampaignUnit9244
+TROOP 1231 1006 23 50 CcoCampaignUnit8076
+TROOP 1254 1006 23 50 CcoCampaignUnit8077
+TROOP 1277 1006 23 50 CcoCampaignUnit8078
+TROOP 1300 1006 23 50 CcoCampaignUnit9251
+TROOP 1323 1006 23 50 CcoCampaignUnit9252
+TROOP 1346 1006 23 50 CcoCampaignUnit9253
+TROOP 1369 1006 23 50 CcoCampaignUnit8073
+TROOP 1231 1056 23 50 CcoCampaignUnit8074
+TROOP 1254 1056 23 50 CcoCampaignUnit8075
+TROOP 1277 1056 23 50 CcoCampaignUnit9254
+TROOP 1300 1056 23 50 CcoCampaignUnit8072
+TROOP 1323 1056 23 50 CcoCampaignUnit9250
+TROOP 1457 1006 23 50 CcoCampaignUnit8069
+TROOP 1480 1006 23 50 CcoCampaignUnit8070
+TROOP 1503 1006 23 50 CcoCampaignUnit8071
+TROOP 1526 1006 23 50 CcoCampaignUnit8067
+TROOP 1549 1006 23 50 CcoCampaignUnit8068
+TROOP 1572 1006 23 50 CcoCampaignUnit8108
+TROOP 1595 1006 23 50 CcoCampaignUnit8065
+HOVER 15,34,22,55,40,15,285,-,-,-,-,-,- 8 617
+unit_information -2 363 293 601 NewState
+tx_unit-type -2 369 290 30 default Judy
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire inn inn nil nil 0 nil 64428
+RIGHT coach false 0 true
+RIGHT nest false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+GARRISON 1360 wh_main_emp_lord names_name_2147355169 names_name_2147354631
+UNIT 0 9371 ulu_luna
+UNIT 1 9364 wh_main_emp_cha_wizard_fire_0
+UNIT 2 9370 ulu_judy
+UNIT 3 3395 wh_main_emp_inf_halberdiers
+
+CROP 2560x1440+0+0

@@ -45,19 +45,7 @@ do
         reward.done=pool_unit(f,key)~=nil
     end
 
-    function fourth.trained(ctx)
-        local u=ctx:unit()
-        if not u:has_force_commander() then return end
-        local c=u:force_commander()
-        if not c:has_region() then return end
-        for _,pair in ipairs({{"nest","eyrie","ulu_eyrie"},{"ice","thaw","ulu_tusk"},{"range","waaagh","ulu_goblin"}}) do
-            local s,r=batch.current(pair[1])
-            if s and s.phase==pair[2] and s.owner==c:faction():name() and c:region():province_name()==r:province_name() then
-                -- The purchasable set contains only the eligible unit keys.
-                batch.upgrade(u,pair[3])
-            end
-        end
-    end
+
 end
 
 do
@@ -610,7 +598,6 @@ do
             local job=doom_raid(c:faction():name())
             if job then resolve_invasion(job) end
         end,true)
-        listen("UnitTrained",true,fourth.trained)
         listen("CharacterSackedSettlement",true,function(c) fourth.record("sack",c:garrison_residence():region()) end)
         listen("BuildingDemolished",true,function() cm:callback(faith,0.1) end)
         listen("EndOfRound",true,function()

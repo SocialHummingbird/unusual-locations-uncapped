@@ -18,16 +18,26 @@ local function restore()
     end
     visit(function(s, region)
         batch.sync(s, region)
+        batch.train_here(s, region)
         third.sync(s, region)
         fourth.sync(s, region)
         fifth.sync(s, region)
-        if s.kind == "crown" or s.kind == "exchange" or s.kind == "lanterns" then refresh_province(region) end
+        apply_arrears(s, region)
+        -- A save can fall between consuming a wagon and the deferred menu.
+        if s.phase == "exchange" and s.request == "exchange" and not s.pending then
+            offer(s, region, "exchange")
+        end
+        if s.kind == "crown" or s.kind == "exchange" or s.kind == "lanterns" or s.phase == "company" then
+            refresh_province(region)
+        end
     end)
 end
 
 cm:add_post_first_tick_callback(function()
     if not registered or not MINOR_CULT_REGIONS or not cm:get_faction(owner) then return end
     restore()
+    batch.remember_serving()
+    batch.order_tips()
     fifth.install()
     local function listen(event, test, fn)
         core:add_listener("ulu_" .. event, event, test, fn, true)
@@ -45,7 +55,14 @@ cm:add_post_first_tick_callback(function()
         fourth.finish(c:faction())
         fifth.finish(c:faction())
         seventh.finish(c:faction())
-        if c:faction():is_human() then investigate(c) end
+        if c:faction():is_human() then
+            investigate(c)
+            -- WH3 sets is_factions_turn() early, before BuildingCompleted,
+            -- WorldStartRound and the change to the next turn number.
+            local data = state()
+            data.ended_on = data.ended_on or {}
+            data.ended_on[c:faction():name()] = cm:turn_number()
+        end
     end)
     listen("PendingBattle", true, function()
         state().counted = false
@@ -76,7 +93,7 @@ cm:add_post_first_tick_callback(function()
     for _, event in ipairs({"CharacterFinishedMovingEvent", "CharacterEntersGarrison",
                             "CharacterLeavesGarrison", "CharacterRecruited"}) do
         listen(event, true, function(c)
-            if event == "CharacterRecruited" then batch.caster(c:character()) third.recruit(c:character()) fifth.recruit(c:character()) end
+            if event == "CharacterRecruited" then batch.teach(c:character()) batch.caster(c:character()) third.recruit(c:character()) fifth.recruit(c:character()) end
             arrival(c:character())
         end)
     end

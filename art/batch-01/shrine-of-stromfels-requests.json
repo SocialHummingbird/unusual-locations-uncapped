@@ -1,0 +1,101 @@
+{
+  "baseline": "r2.8",
+  "attempts": [
+    {
+      "key": "e07",
+      "id": "e07-01",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Use case: style-transfer. Paint a single wide 16:9 illustrated campaign event scene, edge to edge, to read at 380 × 214 pixels.\nImage 1 — Target, the current Shrine of Stromfels. Retain its wry story and arrangement, completely repaint the scene. Discard its saturated colours, fine digital detail, blank page margins and bright sky.\nImage 2 — Vanilla Sea Monster Attack. Use this as the direct primary painting reference. Follow its physical paint surface, greys and dark umbers, compressed contrast, the coarse form of the foaming sea, slashes of shadow and broken lit edges. Look at how the large arc frames the action.\nImage 3 — Vanilla Naval Defeat. Use as the direct reference for the broken mast in the spray, the colour of the distance, the smoky air and rubbed ink texture throughout the painting.\nCompose as a third illustration from the same set as images 2 and 3. A huge bleached but weathered SHARK JAW hangs over a shrine on a grim, cold, late-medieval coast. The irregular arcade of triangular teeth above and two or three teeth along the lower edge frame the event. Almost black in the corners. A desperate adult wrecking sailor, left in profile, holds a glint of silver in his cupped hands out to the shrine priest on the right. The priest in heavy, dull oxblood-brown robes holds his salt-weathered staff and studiously looks up and away with his nose in the air. Their big simple silhouettes emerge from brown shadow, a few forceful strokes showing the faces. Silver at the centre is the clearest small light. The wreck, just a hint of a mast at an angle behind their hands, nearly disappears into the sea spray. \nKeep the value range, grain and worn, rough, unsentimental late medieval history painting of the two sea references. The scene is quiet and grimly funny. Loose broken marks, unpainted shadows, little dry scumbled ochre, charcoal, subdued muddy grey green. Very few controlled highlights, no hard detailed finish to the figures or teeth. No brilliant scarlet or blue sky. No decorative border, typography, map symbols, white corners, letters, game UI, caption or vignette frame.",
+        "referenced_image_paths": [
+          "r28/e07.png",
+          "sea_monster_attack.png",
+          "wh2_naval_defeat.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Target, the current Shrine of Stromfels",
+        "Vanilla Sea Monster Attack",
+        "Vanilla Naval Defeat"
+      ],
+      "output": "ui/eventpics/all/ulu_shrine_of_stromfels.png",
+      "wh": 380,
+      "inputs": [
+        {
+          "file": "r28/e07.png",
+          "role": "r28",
+          "internal": "ui/eventpics/all/ulu_shrine_of_stromfels.png",
+          "sha256": "5936bef4015d5395401286cb5be094dd11b4222f1a54db68faea0fd715bb8a06"
+        },
+        {
+          "file": "sea_monster_attack.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/cst/sea_monster_attack.png",
+          "sha256": "40d435ba6625fe6d801cbb75f07628f7bb4b2940470a4ac6be4e666d418ae00b"
+        },
+        {
+          "file": "wh2_naval_defeat.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/all/wh2_naval_defeat.png",
+          "sha256": "90704b08abc094d615f973652ab25ee611748e3d1c4d2c8220f43dd510e513e0"
+        }
+      ],
+      "master": "masters/paintings/shrine_of_stromfels.png",
+      "generation": "exec-f517a044-7dc6-44d1-b375-97cb36b9ab02.png",
+      "sha256": "ba60ea451fcfdaf6e9e3e54aca8f37649ce0007a06d6afc97f0e96f1424513b6",
+      "selected": true,
+      "export_sha256": "1af603a8bb13d010ed244bba6379de00c00a5c44cdf0b9f25a278243ef2e1598"
+    },
+    {
+      "key": "i07",
+      "id": "i07-01",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Use case: style-transfer. One tiny, standalone 1:1 square black-ink building stamp on a fully transparent background for a strategy game. Target size 74 × 74.\nImage 1 — Target, the existing shark jaw and wave emblem. Redraw the symbol from scratch, keeping this subject of open shark jaws with a wave below. Make the jaws slightly less bulky.\nImage 2 — Vanilla Beached Black Ark. Direct reference for the amount of ink, asymmetrical cut shapes, torn ends, open channels, and the pointy crest of water.\nImage 3 — Vanilla Vampire Coast ship anchor. Direct reference for the rough thin edges, lost areas and lively tapering strokes of ink at game size.\nA weathered tooth-lined SHARK JAW held open, viewed from the side, arches above a single separate stylised breaking wave. The pointed upper jaw sweeps back and hooks down to the right. Three or four large distinct triangular teeth. A lighter lower jaw and a strip of completely open transparent air separating it from the wave. Keep a large open mouth. Slightly irregular, chipped carved black woodcut stamp with bold flattened angular brush strokes, fine broken cuts and small ink gaps as in the two game icons. One flat colour of near-black ink. All negative space is entirely clear alpha. Fill about 88 percent of the square. Readable at a thumbnail with a clean clear gap all around. No outer circle, no background, no shadow, paper, white fill, letters, extra symbols, text, medallion, polished sports logo, smooth vector curves, shading, dimensional relief, or gradients.",
+        "referenced_image_paths": [
+          "r28/i07.png",
+          "minor_cult_black_ark.png",
+          "cst_ship_anchor.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Target, the existing shark jaw and wave emblem",
+        "Vanilla Beached Black Ark",
+        "Vanilla Vampire Coast ship anchor"
+      ],
+      "output": "ui/buildings/icons/ulu_shrine_of_stromfels.png",
+      "wh": 74,
+      "inputs": [
+        {
+          "file": "r28/i07.png",
+          "role": "r28",
+          "internal": "ui/buildings/icons/ulu_shrine_of_stromfels.png",
+          "sha256": "49be9efe498d9f5043ef1a2cb54f867c8d8cc8dc10270295863b5920c1add27c"
+        },
+        {
+          "file": "minor_cult_black_ark.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/minor_cult_black_ark.png",
+          "sha256": "24b2ebc26c74a615266a2d428c126b10ac46e1e2aa05b0bb3d84f87b0120b2d6"
+        },
+        {
+          "file": "cst_ship_anchor.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/cst_ship_anchor.png",
+          "sha256": "f6b46c2f2f29a8bed42d9990082097523943582370bfc1a6ea289f970a8b0947"
+        }
+      ],
+      "master": "masters/stamps/shrine_of_stromfels.png",
+      "generation": "exec-98eb6d3a-f6bf-42dd-845b-bfd0c4d7b88c.png",
+      "sha256": "6b46587ad1161c207dbd3b6a17d8aeaacf5736c3828d1aea3456bc6624de0e62",
+      "selected": true,
+      "export_sha256": "b401ce34bd22133a11c1372ff33d804ea864c0a2da51295df8b75dea308301ee"
+    }
+  ]
+}

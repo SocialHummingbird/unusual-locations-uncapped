@@ -1,0 +1,17 @@
+ICON 717 1037 73 64
+PANEL 791 653 400 478
+TEXT dy_title 791 654 400 46 A Deserted Slave Market 0
+TEXT dy_secondary_title 791 692 400 32 The Auctioneers’ Ledgers 0
+TEXT description_window 791 724 400 95 The auction blocks are empty, but the ledgers survive. Someone has torn out the last few pages. 0
+FX effects_list 791 819 404 285
+FX building_info_garrison_effects 787 1047 350 57
+FX effect_icon 797 1047 24 24
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+tooltip_docker 1931 1188 245 36 NewState
+effect_bundle_tooltip_hover 1291 7 24 24 default
+tooltip_default 1045 944 413 88 NewState [[img:ui/campaign ui/effect_bundles/diplomacy.png]][[/img]] If both are extinct, end a turn here wit
+description_window 791 724 400 95 MainState The auction blocks are empty, but the ledgers survive. Someone has torn out the last few pages.
+
+CROP 897x587+831+756

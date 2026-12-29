@@ -1,0 +1,165 @@
+ICON 717 1037 73 64
+PANEL 791 363 400 768
+TEXT dy_title 791 364 400 46 Long Range Waaagh! 0
+TEXT dy_secondary_title 791 402 400 32 Da Test Pilots 0
+TEXT description_window 791 434 400 75 Both batteries have agreed a range. Nobody has thought to tell the village in between. 0
+FX effects_list 791 509 404 595
+FX building_info_garrison_effects 787 948 350 156
+FX effect_icon 797 948 24 24
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+building_information 791 363 400 768
+ building_info_holder 791 363 400 768
+  building_information_holder 791 363 400 768
+   smoke_holder 791 363 400 221
+    panel_smoke_t 797 368 390 216
+   dy_title 791 364 400 46 Long Range Waaagh!
+    hbar 801 396 380 14
+   dy_secondary_title 791 402 400 32 Da Test Pilots
+   description_window 791 434 400 75 Both batteries have agreed a range. Nobody has thought to tell the village in between.
+   effects_list 791 509 404 595
+    building_info_generic_entry0 791 509 400 73 [[col:green]][[col:green]]Ammunition: +20% (artillery units recruited locally in this province)[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry1 791 582 400 73 [[col:green]][[col:green]]Lords recruited in this province grant +5% range, +10% missile damage and +30% explosive damage to artillery in their army[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry2 791 655 400 53 [[col:green]][[col:red]]Attrition 4% per turn for all field armies in this province, even if immune[[/col]][[/col]]
+    building_info_generic_entry3 791 708 400 53 [[col:green]]Doom Diver Strikes ×2 per battle for your armies in this province[[/col]]
+    building_info_generic_entry4 791 761 400 32 [[col:red]]Control: -10[[/col]]
+    building_info_generic_entry5 791 793 400 53 [[col:green]]Diplomatic relations: +30 with Greenskins (settlement owner)[[/col]]
+    building_info_generic_entry6 791 846 400 53 [[col:red]]Growth: -20 (local province)[[/col]]
+    building_info_generic_entry7 791 899 400 53 [[col:red]]Income from all buildings: -5% (local province)[[/col]]
+    building_info_garrison_effects 787 948 350 156
+     title_parent 787 948 388 24
+      tx_enables 825 948 350 24 Provides garrison:
+      effect_icon 797 948 24 24
+     entry_parent 787 972 350 132
+      unit_1 787 972 360 40
+       unit_name 839 972 308 33 Goblin Rock Lobbers
+       unit_cat_frame 811 976 26 26
+        unit_category_icon 813 978 22 22
+       garrison_size 797 979 20 20 1
+      unit_2 787 1005 360 40
+       unit_name 839 1005 308 33 Doom Diver Catapults
+       unit_cat_frame 811 1009 26 26
+        unit_category_icon 813 1011 22 22
+       garrison_size 797 1012 20 20 1
+      unit_3 787 1038 360 40
+       unit_name 839 1038 308 33 Organ Guns
+       unit_cat_frame 811 1042 26 26
+        unit_category_icon 813 1044 22 22
+       garrison_size 797 1045 20 20 1
+      unit_4 787 1071 360 40
+       unit_name 839 1071 308 33 Helstorm Rocket Battery
+       unit_cat_frame 811 1075 26 26
+        unit_category_icon 813 1077 22 22
+       garrison_size 797 1078 20 20 1
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 933 1120 114 3
+      in_progress_comp 933 1120 114 3
+ROW dy_title Long Range Waaagh!
+ROW unit_name Goblin Rock Lobbers
+ROW garrison_size 1
+ROW unit_name Doom Diver Catapults
+ROW garrison_size 1
+ROW unit_name Organ Guns
+ROW garrison_size 1
+ROW unit_name Helstorm Rocket Battery
+ROW garrison_size 1
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+ROW dy_title Under-City Discovered! Altdorf
+ROW dy_title The False Beacon Marienburg
+ROW dy_title The Thirteenth Bell Tobaro
+ROW dy_title The Last Loaf Grunburg
+ROW dy_title The Carrion Exchange Helmgart
+ROW dy_title The Crooked Observatory Altdorf
+ROW dy_title The Lantern Road Grunburg
+ROW dy_title The Second Muster Ubersreik
+ROW dy_title Shrine of Stromfels Marienburg
+ROW dy_title A Gnoblar Scrapheap Karak Ungor
+ROW dy_title The Black Coach Altdorf
+ROW dy_title Red Crown Encampment Middenheim
+ROW dy_title Clan Moulder Breeding Pits Hell Pit
+ROW dy_title Mad Cap Mushroom Caverns Karak Ungor
+ROW dy_title The Moon Empress’s Roost Nan-Gau
+ROW dy_title A Garden of Morr Middenheim
+ROW dy_title A Cult of Sotek Sacrificial Pit Itza
+ROW dy_title A Dwarfen Engineers’ Workshop Karaz-a-Karak
+ROW dy_title An Akshina Safe House Kislev
+ROW dy_title A Temple of Manann Marienburg
+ROW dy_title A Blood Dragon’s Challenge Helmgart
+ROW dy_title A Troupe of Wardancers Laurelorn Forest
+ROW dy_title A Forgotten Cask of Bugman’s XXXXXX Karaz-a-Karak
+ROW dy_title A Slayer’s Last Stand Kraka Drak
+ROW dy_title A Stranded Dwarfen Gyrocopter Zhufbar
+ROW dy_title The Abandoned Menagerie Altdorf
+ROW dy_title The Pigeon Loft Nuln
+ROW dy_title The Halfling’s Kitchen Altdorf
+ROW dy_title The Unpaid Toll Marienburg
+ROW dy_title A Misplaced Plaque of the Old Ones Itza
+ROW dy_title The Sleeping Guardians Khemri
+ROW dy_title A Squig Infestation Karak Eight Peaks
+ROW dy_title The Prophet of Doom Nuln
+ROW dy_title A Wyvern’s Nest Bloodpeak
+ROW dy_title A Stranded Steam Tank Nuln
+ROW dy_title The Frozen Mammoth Troll Fjord
+ROW dy_title A Doom Diver Proving Ground Gnashrak's Lair
+ROW dy_title The Relic of Saint Someone Middenheim
+ROW dy_title A Field of the Restless Dead Essen
+ROW dy_title A Shrine to the Great Maw Flayed Rock
+ROW dy_title A Deserted Slave Market Marienburg
+ROW dy_title A Pilgrims’ Encampment Montfort
+ROW dy_title An Abandoned Plague Cauldron Essen
+ROW dy_title A Greenskin Fightin’ Pit Barak Varr
+ROW dy_title A Burnt-out Witch Hunter’s Residence Kislev
+ROW dy_title A Skaven Burrow Collapse Miragliano
+ROW dy_title A Refugee Quarter Essen
+ROW dy_title A Deserted Chaos Warshrine Praag
+ROW dy_title The Sleeping Giant Altdorf
+ROW dy_title The Troll-Fat Renderers Altdorf
+ROW dy_title Blackpowder Cellars Altdorf
+ROW dy_title A Cracked Waystone Altdorf
+ROW dy_title The Gnoblar Curiosity Market Altdorf
+ROW dy_title The Gallows Tree Altdorf
+ROW dy_title A Runaway Hellcannon Altdorf
+ROW dy_title The Anvil That Hammers Itself Nuln
+ROW dy_title The Harpy Roost Altdorf
+ROW dy_title Door Without a Wall Altdorf
+ROW dy_title The Black Grail Knight Altdorf
+ROW dy_title A Bickering of Horrors Altdorf
+ROW dy_title The Storyteller and the Daemon Altdorf
+ROW dy_title Gork’s Footprint Altdorf
+ROW dy_title A Pocket of Stolen Time Altdorf
+ROW dy_title Da Great Snotling Derby Grunburg
+ROW dy_title The Black Glass of Ulgu Altdorf
+ROW dy_title The Insatiable Strongbox Altdorf
+ROW dy_title The Cairn of Lost Colours Altdorf
+ROW dy_title The Wandering Ogre Sawbones Altdorf
+ROW dy_title The Altar of the Unslain Goat Altdorf
+ROW dy_title The Ribcage of Something Enormous Weismund
+ROW dy_title A Tempest in Chains Altdorf
+ROW dy_title What’s on the Other Side?
+ROW dy_title The Last Round
+ROW dy_title The Last Ladle
+ROW dy_title One Cap Too Many
+ROW dy_title Oh! We Know This One!
+ROW dy_title Let Sleeping Giants Lie
+ROW dy_title The Great Vortex
+ROW dy_title Still Warm
+ROW dy_title A Knock from Inside
+ROW dy_title Artillery War
+UNITS wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_dwf_art_organ_gun,wh_main_emp_art_mortar,wh_main_grn_art_goblin_rock_lobber,wh_main_emp_art_helstorm_rocket_battery,wh_main_grn_art_doom_diver_catapult
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range waaagh nil nil 0 nil 64428
+RIGHT coach false 0 true
+RIGHT nest false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+
+ISSUES []
+CROP 580x926+832+416

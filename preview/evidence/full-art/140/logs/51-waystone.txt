@@ -1,0 +1,43 @@
+ICON 717 1037 73 64
+PANEL 791 799 400 332
+TEXT dy_title 791 800 400 46 A Cracked Waystone 0
+TEXT dy_secondary_title 791 838 400 32 A Fracture in the Vortex 0
+TEXT description_window 791 870 400 75 The crack widens every winter. Today the rain fell upwards and vanished into it. 0
+FX effects_list 791 945 400 159
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+building_information 791 799 400 332
+ building_info_holder 791 799 400 332
+  building_information_holder 791 799 400 332
+   smoke_holder 791 799 400 221
+    panel_smoke_t 797 804 390 216
+   dy_title 791 800 400 46 A Cracked Waystone
+    hbar 801 832 380 14
+   dy_secondary_title 791 838 400 32 A Fracture in the Vortex
+   description_window 791 870 400 75 The crack widens every winter. Today the rain fell upwards and vanished into it.
+   effects_list 791 945 400 159
+    building_info_generic_entry0 791 945 400 53 [[col:green]][[col:red]]Winds of Magic reserve capacity −30 for all armies in the province[[/col]][[/col]]
+    building_info_generic_entry1 791 998 400 53 [[col:green]][[col:yellow]]Start a later turn with all corruption here at zero to trigger a dilemma[[/col]][[/col]]
+    building_info_generic_entry2 791 1051 400 53 [[col:green]]Corruption: -10 (local region)[[/col]]
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 932 1120 117 3
+      in_progress_comp 932 1120 117 3
+ROW dy_title A Cracked Waystone
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+ROW dy_title Under-City Discovered! Altdorf
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire waystone waystone nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 580x413+832+929

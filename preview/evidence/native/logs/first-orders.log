@@ -1,0 +1,1111 @@
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 1 wh3_main_combi_region_altdorf 16569 trial
+served 468
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+OWN wh3_main_combi_region_altdorf wh_main_emp_empire
+0 wh_main_special_settlement_altdorf_1_emp
+1 wh_main_emp_port_1
+2 wh_main_emp_barracks_1
+3 empty
+4 empty
+5 empty
+6 empty
+7 empty
+8 empty
+9 empty
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 542 551 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+UNIT 122 569 wh_main_emp_cha_karl_franz_0  0 100,71,45,80,-,65,517,-,-,-,-,-,- 0
+UNIT 122 567 wh_main_emp_inf_halberdiers  0 30,26,42,70,-,8,28,-,-,-,-,-,- 0
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,-,-,- 0
+UNIT 122 561 wh2_dlc13_emp_inf_greatswords_ror_0  0 95,32,30,100,-,18,35,-,-,-,-,-,- 0
+UNIT 122 562 wh_main_emp_inf_handgunners  0 20,16,17,50,-,4,24,-,22,-,-,-,- 0
+UNIT 122 568 wh_main_emp_inf_handgunners  0 20,16,17,50,-,4,24,-,22,-,-,-,- 0
+UNIT 122 563 wh_main_emp_cav_reiksguard  0 120,34,31,75,-,62,40,-,-,-,-,-,- 0
+UNIT 122 564 wh_main_emp_art_mortar  0 20,10,6,50,-,5,24,-,22,-,-,-,- 0
+ok
+QueuedLandUnit 0 1308 1262 60 130 queued
+QUEUE 1 1 0 66569
+ok
+CLICK queuedlandunit 1 QueuedLandUnit 0 queued 1308 1022
+TEST-BUNDLE ulu_kit wh_main_effect_unit_recruitment_points 10 true
+ok
+QUEUE 1 0 0 67000
+OWN wh3_main_combi_region_altdorf wh_main_emp_empire
+0 wh_main_special_settlement_altdorf_5_emp
+1 wh_main_emp_port_1
+2 wh_main_emp_barracks_3
+3 empty
+4 empty
+5 empty
+6 empty
+7 empty
+8 empty
+9 empty
+button_recruitment 1003 1163 55 55 active
+ok
+OWN wh3_main_combi_region_altdorf wh_main_emp_empire
+0 wh_main_special_settlement_altdorf_5_emp
+1 wh_main_emp_port_1
+2 wh_main_emp_barracks_3
+3 empty
+4 empty
+5 empty
+6 empty
+7 empty
+8 empty
+9 empty
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ok
+OWN wh3_main_combi_region_altdorf wh_main_emp_empire
+0 wh_main_special_settlement_altdorf_5_emp
+1 wh_main_emp_port_1
+2 wh_main_emp_barracks_3
+3 empty
+4 empty
+5 empty
+6 empty
+7 empty
+8 empty
+9 empty
+wh_main_emp_inf_greatswords_recruitable 789 714 87 184 active
+wh_main_emp_inf_halberdiers_recruitable 870 714 87 184 active
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+wh_main_emp_inf_spearmen_1_recruitable 1032 714 87 184 active
+wh_main_emp_inf_spearmen_0_recruitable 1113 714 87 184 active
+wh2_dlc13_emp_inf_huntsmen_0_recruitable 1194 714 87 184 active
+wh_main_emp_inf_crossbowmen_recruitable 1275 714 87 184 active
+wh2_dlc13_emp_inf_archers_0_recruitable 1356 714 87 184 active
+button_recruitment 1003 1163 55 55 selected
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 1003 1163
+ok
+OWN wh3_main_combi_region_altdorf wh_main_emp_empire
+0 wh_main_special_settlement_altdorf_5_emp
+1 wh_main_emp_port_1
+2 wh_main_emp_barracks_3
+3 wh_main_emp_stables_2
+4 wh_main_emp_forges_3
+5 empty
+6 empty
+7 empty
+8 empty
+9 empty
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ok
+wh_main_emp_inf_greatswords_recruitable 789 714 87 184 active
+wh_main_emp_inf_halberdiers_recruitable 870 714 87 184 active
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+wh_main_emp_inf_spearmen_1_recruitable 1032 714 87 184 active
+wh_main_emp_inf_spearmen_0_recruitable 1113 714 87 184 active
+wh2_dlc13_emp_inf_huntsmen_0_recruitable 1194 714 87 184 active
+wh_main_emp_inf_crossbowmen_recruitable 1275 714 87 184 active
+wh2_dlc13_emp_inf_archers_0_recruitable 1356 714 87 184 active
+wh3_dlc29_emp_cav_knights_panther_recruitable 1437 714 87 184 active
+wh_main_emp_cav_reiksguard_recruitable 1518 714 87 184 active
+wh_main_emp_cav_empire_knights_recruitable 1599 714 87 184 active
+wh3_dlc25_emp_cav_knights_of_the_black_rose_recruitable 1680 714 87 184 active
+wh_dlc04_emp_cav_knights_blazing_sun_0_recruitable 1761 714 87 184 active
+wh2_dlc13_emp_veh_war_wagon_1_recruitable 1842 714 87 184 active
+wh2_dlc13_emp_veh_war_wagon_0_recruitable 1923 714 87 184 active
+wh3_dlc25_emp_veh_marienburg_land_ship_recruitable 2004 714 87 184 active
+wh_main_emp_art_helstorm_rocket_battery_recruitable 2085 714 87 184 active
+wh_main_emp_art_helblaster_volley_gun_recruitable 2166 714 87 184 active
+wh_main_emp_art_great_cannon_recruitable 2247 714 87 184 active
+wh_main_emp_art_mortar_recruitable 2328 714 87 184 active
+ok
+SAVED Empire laboratory
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+QUEUE 1 0 0 67000
+ok
+SITE wh3_main_combi_region_altdorf dragon dragon 0
+PHASE dragon keep wh3_main_combi_region_altdorf
+SITE dragon keep 0 wh3_main_combi_region_altdorf
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+ok
+QUEUE 1 2 0 66250
+SITE wh3_main_combi_region_altdorf anvil anvil 0
+PHASE anvil anvil wh3_main_combi_region_altdorf
+SITE anvil anvil 0 wh3_main_combi_region_altdorf
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+ok
+QUEUE 1 3 0 65875
+SITE wh3_main_combi_region_altdorf ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_altdorf
+SITE ribs bones 0 wh3_main_combi_region_altdorf
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+ok
+QUEUE 1 4 0 65500
+CLEARED bones true
+wh2_dlc13_emp_inf_archers_0_recruitable 1356 714 87 184 active
+CLICK archers_0_recruitable$ 1 wh2_dlc13_emp_inf_archers_0_recruitable active 1356 714
+ok
+QUEUE 1 5 0 65150
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees charter_def wh3_main_combi_region_altdorf
+SITE refugees charter_def 0 wh3_main_combi_region_altdorf
+wh2_dlc13_emp_inf_archers_0_recruitable 1356 714 87 184 active
+CLICK archers_0_recruitable$ 1 wh2_dlc13_emp_inf_archers_0_recruitable active 1356 714
+ok
+QUEUE 1 6 0 64800
+SWAP charter_wef wh3_main_combi_region_altdorf
+SITE refugees charter_wef 0 wh3_main_combi_region_altdorf
+wh2_dlc13_emp_inf_archers_0_recruitable 1356 714 87 184 active
+CLICK archers_0_recruitable$ 1 wh2_dlc13_emp_inf_archers_0_recruitable active 1356 714
+ok
+QUEUE 1 7 0 64450
+CLEARED charter_wef true
+wh_main_emp_cav_empire_knights_recruitable 1599 714 87 184 active
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable active 1599 714
+ok
+QUEUE 1 8 0 63600
+SITE wh3_main_combi_region_altdorf derby derby 0
+PHASE derby derby wh3_main_combi_region_altdorf
+SITE derby derby 0 wh3_main_combi_region_altdorf
+wh_main_emp_cav_empire_knights_recruitable 1599 714 87 184 active
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable active 1599 714
+ok
+QUEUE 1 9 0 62750
+SWAP circuit wh3_main_combi_region_altdorf
+SITE derby circuit 0 wh3_main_combi_region_altdorf
+wh_main_emp_cav_empire_knights_recruitable 1599 714 87 184 active
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable active 1599 714
+ok
+QUEUE 1 10 0 61900
+SITE wh3_main_combi_region_altdorf pilgrims pilgrims 0
+PHASE pilgrims chapel wh3_main_combi_region_altdorf
+SITE pilgrims chapel 0 wh3_main_combi_region_altdorf
+wh_main_emp_cav_empire_knights_recruitable 1599 714 87 184 active
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable active 1599 714
+ok
+QUEUE 1 11 0 61050
+SITE wh3_main_combi_region_altdorf range range 0
+PHASE range waaagh wh3_main_combi_region_altdorf
+SITE range waaagh 0 wh3_main_combi_region_altdorf
+wh_main_emp_art_mortar_recruitable 2328 714 87 184 inactive
+CLICK mortar_recruitable$ 1 wh_main_emp_art_mortar_recruitable inactive 2328 714
+ok
+QUEUE 1 11 0 61050
+QueuedLandUnit 0 1028 1022 60 130 queued
+QueuedLandUnit 1 1088 1022 60 130 queued
+QueuedLandUnit 2 1148 1022 60 130 queued
+QueuedLandUnit 3 1208 1022 60 130 queued
+QueuedLandUnit 4 1268 1022 60 130 queued
+QueuedLandUnit 5 1328 1022 60 130 queued
+QueuedLandUnit 6 1388 1022 60 130 queued
+QueuedLandUnit 7 1448 1022 60 130 queued
+QueuedLandUnit 8 1508 1022 60 130 queued
+QueuedLandUnit 9 1568 1022 60 130 queued
+QueuedLandUnit 10 1628 1022 60 130 queued
+ok
+CLEARED waaagh true
+ok
+SAVED orders
+QUEUE 1 11 0 61050
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,-,-,- 0
+ok
+QUEUE 1 11 0 61050
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,-,-,- 0
+ok
+QUEUE 2 0 0 63022
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,-,-,- 0
+UNIT 122 9201 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,-,-,- 0
+UNIT 122 9202 wh_main_emp_inf_swordsmen province_recruitment 0 30,35,35,60,-,14,28,-,-,-,-,-,- 0
+UNIT 122 9203 wh_main_emp_inf_swordsmen province_recruitment 0 40,32,32,60,-,14,30,-,-,-,-,-,- 0
+UNIT 122 9204 wh_main_emp_inf_swordsmen province_recruitment 0 54,32,32,60,-,14,28,-,-,-,-,-,- 0
+UNIT 122 9205 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,50,-,4,24,-,20,-,-,-,- 0
+UNIT 122 9206 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,50,-,4,24,-,20,-,-,-,- 0
+UNIT 122 9207 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,50,-,4,24,-,24,-,-,-,- 0
+UNIT 122 9208 wh_main_emp_cav_empire_knights province_recruitment 2 110,28,32,72,-,48,30,-,-,-,-,-,- 0
+UNIT 122 9209 wh_main_emp_cav_empire_knights province_recruitment 2 110,28,32,72,-,60,30,-,-,-,-,-,- 0
+UNIT 122 9210 wh_main_emp_cav_empire_knights province_recruitment 2 110,28,32,72,-,72,30,-,-,-,-,-,- 0
+UNIT 122 9211 wh_main_emp_cav_empire_knights province_recruitment 2 110,28,32,72,-,62,30,-,-,-,-,-,- 0
+ACCEPT
+ok
+ACCEPT
+ok
+SAVED arrival
+LandUnit 13 1268 1022 60 130 active
+LandUnit 14 1328 1022 60 130 active
+LandUnit 15 1388 1022 60 130 active
+ok
+HOVER 20,16,17,50,-,4,24,-,22,-,-,-,- 8 617
+ok
+stat_name 36 617 168 24 default  Armour
+stat_name 36 642 168 24 default  Leadership
+stat_name 36 667 168 24 default  Speed
+stat_name 36 692 168 24 default  Melee Attack
+stat_name 36 717 168 24 default  Melee Defence
+stat_name 36 742 168 24 default  Weapon Strength
+stat_name 36 767 178 24 default  Charge Bonus
+stat_name 36 792 168 24 default  Ammunition
+stat_name 36 817 158 24 default  Range
+stat_name 36 842 153 24 default  Missile Strength
+ok
+CcoUnitStat1788660000 14 642 262 24
+name_icon_parent 36 642 190 24
+stat_name 36 642 168 24
+CcoUnitStat3389432336 14 667 262 24
+name_icon_parent 36 667 190 24
+stat_name 36 667 168 24
+CcoUnitStat3425202672 14 692 262 24
+name_icon_parent 36 692 190 24
+stat_name 36 692 168 24
+CcoUnitStat3409519808 14 717 262 24
+name_icon_parent 36 717 190 24
+stat_name 36 717 168 24
+CcoUnitStat3407706096 14 742 262 24
+name_icon_parent 36 742 190 24
+stat_name 36 742 168 24
+CcoUnitStat1670518720 14 767 262 24
+name_icon_parent 36 767 190 24
+stat_name 36 767 178 24
+CcoUnitStat3392733856 14 792 262 24
+name_icon_parent 36 792 190 24
+stat_name 36 792 168 24
+CcoUnitStat2034375296 14 817 262 24
+name_icon_parent 36 817 190 24
+CcoUnitStat1824465648 14 842 262 24
+name_icon_parent 36 842 190 24
+row_header_abilities 7 870 275 35
+dy_title 7 869 275 34
+LandUnit 0 nil wh_main_emp_cha_karl_franz_0
+LandUnit 1 nil wh_main_emp_inf_halberdiers
+LandUnit 2 nil wh_main_emp_inf_swordsmen
+LandUnit 3 nil wh_main_emp_inf_swordsmen
+LandUnit 4 nil wh_main_emp_inf_swordsmen
+LandUnit 5 nil wh_main_emp_inf_swordsmen
+LandUnit 6 nil wh_main_emp_inf_swordsmen
+LandUnit 7 nil wh_main_emp_inf_swordsmen
+LandUnit 8 nil wh2_dlc13_emp_inf_greatswords_ror_0
+LandUnit 9 nil wh2_dlc13_emp_inf_archers_0
+LandUnit 10 nil wh2_dlc13_emp_inf_archers_0
+LandUnit 11 nil wh2_dlc13_emp_inf_archers_0
+LandUnit 12 nil wh_main_emp_inf_handgunners
+LandUnit 13 nil wh_main_emp_inf_handgunners
+LandUnit 14 nil wh_main_emp_cav_reiksguard
+LandUnit 15 nil wh_main_emp_cav_empire_knights
+LandUnit 16 nil wh_main_emp_cav_empire_knights
+LandUnit 17 nil wh_main_emp_cav_empire_knights
+LandUnit 18 nil wh_main_emp_cav_empire_knights
+LandUnit 19 nil wh_main_emp_art_mortar
+ok
+CcoUnitStat3420574368 nil nil nil
+CcoUnitStat1788660000 nil nil nil
+CcoUnitStat3389432336 nil nil nil
+CcoUnitStat3425202672 nil nil nil
+CcoUnitStat3409519808 nil nil nil
+CcoUnitStat3407706096 nil nil nil
+CcoUnitStat1670518720 nil nil nil
+CcoUnitStat3392733856 nil nil nil
+CcoUnitStat2034375296 nil nil nil
+CcoUnitStat1824465648 nil nil nil
+CcoUnitStatModIcon1952742736 nil nil nil
+ok
+scalar_speed 33
+stat_speed
+stat_shot_damage
+stat_missile_damage
+stat_missile_strength
+scalar_missile_range 130
+stat_range
+stat_missile_damage_over_time 22.400001525879
+stat_missile_damage_base
+stat_ranged_damage
+stat_missile_damage_10s
+ok
+HOVER 20,14,17,50,-,4,24,-,20,-,-,-,- 8 617
+ok
+HOVER 20,14,17,50,-,4,24,-,20,-,-,-,- 8 617
+ok
+HOVER 20,14,17,50,-,4,24,-,24,-,-,-,- 8 617
+ok
+stat_name 36 742  Weapon Strength
+dy_value 205 742 24
+stat_name 36 767  Charge Bonus
+dy_value 215 767 4
+stat_name 36 792  Ammunition
+dy_value 205 792 24
+stat_name 36 817  Range
+dy_value 195 817 130
+stat_name 36 842  Missile Strength
+dy_value 205 842 19
+dy_title 7 869 Abilities
+ok
+UNIT 122 9205 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,50,33,4,24,19,20,130,-,-,- 0
+UNIT 122 9206 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,50,33,4,24,22.400001525879,20,130,-,-,- 0
+UNIT 122 9207 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,50,33,4,24,19,24,130,-,-,- 0
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 122 9201 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 122 9202 wh_main_emp_inf_swordsmen province_recruitment 0 30,35,35,60,30,14,28,-,-,-,-,-,- 0
+UNIT 122 9203 wh_main_emp_inf_swordsmen province_recruitment 0 40,32,32,60,30,14,30,-,-,-,-,-,- 0
+UNIT 122 9204 wh_main_emp_inf_swordsmen province_recruitment 0 54,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 122 9208 wh_main_emp_cav_empire_knights province_recruitment 2 110,28,32,72,78,48,30,-,-,-,-,-,- 0
+UNIT 122 9209 wh_main_emp_cav_empire_knights province_recruitment 2 110,28,32,72,78,60,30,-,-,-,-,-,- 0
+UNIT 122 9210 wh_main_emp_cav_empire_knights province_recruitment 2 110,28,32,72,78,72,30,-,-,-,-,-,- 0
+UNIT 122 9211 wh_main_emp_cav_empire_knights province_recruitment 2 110,28,32,72,78,62,30,-,-,-,-,-,- 0
+wh3_main_combi_region_eilhart wh_main_emp_empire_separatists
+wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists
+wh3_main_combi_region_grunburg wh_main_emp_empire_separatists
+wh3_main_combi_region_altdorf wh_main_emp_empire
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1315 16977 wh3_dlc25_emp_gold_wizard wh3_main_combi_region_altdorf false false
+ok
+ok
+SITE wh3_main_combi_region_altdorf pit pit 0
+PHASE pit pit wh3_main_combi_region_altdorf
+SITE wh3_main_combi_region_grunburg workshop workshop 0
+PHASE workshop workshop wh3_main_combi_region_grunburg
+SITE wh3_main_combi_region_eilhart range range 0
+PHASE range waaagh wh3_main_combi_region_eilhart
+SITE wh3_main_combi_region_ubersreik pilgrims pilgrims 0
+PHASE pilgrims chapel wh3_main_combi_region_ubersreik
+SITE workshop workshop 0 nil
+SITE range waaagh 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_eilhart,wh3_main_combi_region_grunburg,wh3_main_combi_region_ubersreik
+SITE pilgrims chapel 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_eilhart,wh3_main_combi_region_grunburg,wh3_main_combi_region_ubersreik
+SITE pit pit 0 nil
+ok
+button_create_army 1119 1163 55 55 active
+CLICK ^button_create_army$ 1 button_create_army active 1119 1163
+ok
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1315 16977 wh3_dlc25_emp_gold_wizard wh3_main_combi_region_altdorf false false
+PERSON 1316 16978 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1317 16979 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1318 16980 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1319 16981 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1320 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+1320 wh_main_emp_lord wh3_main_combi_region_altdorf false 526 646
+button_recruitment 1003 1163 55 55 active
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ACCEPT
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+wh_main_emp_art_mortar_recruitable 2328 714 87 184 active
+QUEUE 2 0 0 62422
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+ok
+CLICK queuedlandunit 1 QueuedLandUnit 0 queued 828 1022
+ok
+QUEUE 2 0 0 62422
+pit 0
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+ok
+wh2_dlc13_emp_inf_archers_0_recruitable 1356 714 87 184 active
+CLICK archers_0_recruitable$ 1 wh2_dlc13_emp_inf_archers_0_recruitable active 1356 714
+ok
+wh_main_emp_inf_halberdiers_recruitable 870 714 87 184 active
+CLICK halberdiers_recruitable$ 1 wh_main_emp_inf_halberdiers_recruitable active 870 714
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+ok
+wh_main_emp_inf_spearmen_0_recruitable 1113 714 87 184 active
+CLICK spearmen_0_recruitable$ 1 wh_main_emp_inf_spearmen_0_recruitable active 1113 714
+ok
+wh_main_emp_inf_spearmen_1_recruitable 1032 714 87 184 active
+CLICK spearmen_1_recruitable$ 1 wh_main_emp_inf_spearmen_1_recruitable active 1032 714
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+ok
+wh_main_emp_cav_empire_knights_recruitable 1599 714 87 184 active
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable active 1599 714
+ok
+wh_main_emp_art_mortar_recruitable 2328 714 87 184 active
+CLICK mortar_recruitable$ 1 wh_main_emp_art_mortar_recruitable active 2328 714
+ok
+wh_main_emp_art_great_cannon_recruitable 2247 714 87 184 active
+CLICK great_cannon_recruitable$ 1 wh_main_emp_art_great_cannon_recruitable active 2247 714
+ok
+wh_main_emp_art_helstorm_rocket_battery_recruitable 2085 714 87 184 active
+CLICK helstorm_rocket_battery_recruitable$ 1 wh_main_emp_art_helstorm_rocket_battery_recruitable active 2085 714
+ok
+QUEUE 2 11 0 56397
+SITE workshop workshop 0 nil
+SITE range waaagh 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_eilhart,wh3_main_combi_region_grunburg,wh3_main_combi_region_ubersreik
+SITE pilgrims chapel 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_eilhart,wh3_main_combi_region_grunburg,wh3_main_combi_region_ubersreik
+SITE pit pit 0 nil
+ok
+HOVER 30,32,32,60,30,14,28,-,-,-,-,-,- 8 617
+ok
+ok
+PIT queued
+QUEUE 2 11 0 56397
+SITE workshop workshop 0 nil
+SITE range waaagh 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_eilhart,wh3_main_combi_region_grunburg,wh3_main_combi_region_ubersreik
+SITE pilgrims chapel 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_eilhart,wh3_main_combi_region_grunburg,wh3_main_combi_region_ubersreik
+SITE pit pit 0 nil
+ok
+ACCEPT
+ok
+ACCEPT
+ok
+ACCEPT
+ok
+ACCEPT
+ok
+ok
+QUEUE 2 11 0 56397
+SITE workshop workshop 0 nil
+SITE range waaagh 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_eilhart,wh3_main_combi_region_grunburg,wh3_main_combi_region_ubersreik
+SITE pilgrims chapel 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_eilhart,wh3_main_combi_region_grunburg,wh3_main_combi_region_ubersreik
+SITE pit pit 0 nil
+UNIT 1320 9248 wh_main_emp_cha_general_0  0 85,55,45,70,34,40,430,-,-,-,-,-,- 0
+winner nil
+ok
+button_autoresolve 991 1163 55 55 9
+button_autoresolve 991 1163 55 55 9
+button_show_advice 56 2 38 38 3
+ok
+CLICK ^button_autoresolve$ 1 button_autoresolve active 991 1163
+ok
+QUEUE 3 1 0 56429
+SITE workshop workshop 0 nil
+SITE pilgrims chapel 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_grunburg,wh3_main_combi_region_ubersreik
+SITE pit pit 0 nil
+UNIT 1320 9248 wh_main_emp_cha_general_0  0 85,55,45,70,34,40,430,-,-,-,-,-,- 0
+UNIT 1320 10146 wh_main_emp_inf_spearmen_1 province_recruitment 2 30,21,44,62,30,4,25,-,-,-,-,-,- 0
+UNIT 1320 10145 wh_main_emp_inf_spearmen_0 province_recruitment 2 30,21,36,62,30,4,25,-,-,-,-,-,- 0
+UNIT 1320 10143 wh_main_emp_inf_halberdiers province_recruitment 2 30,28,44,72,30,8,28,-,-,-,-,-,- 0
+UNIT 1320 10141 wh_main_emp_inf_swordsmen province_recruitment 2 30,34,34,62,30,14,28,-,-,-,-,-,- 0
+UNIT 1320 10144 wh_main_emp_inf_swordsmen province_recruitment 5 30,37,37,65,30,14,28,-,-,-,-,-,- 0
+UNIT 1320 10147 wh_main_emp_inf_swordsmen province_recruitment 5 30,37,37,65,30,14,28,-,-,-,-,-,- 0
+UNIT 1320 10142 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,50,33,4,24,19,20,130,-,-,- 0
+UNIT 1320 10148 wh_main_emp_cav_empire_knights province_recruitment 0 110,26,30,70,78,106,30,-,-,-,-,-,- 0
+UNIT 1320 10150 wh_main_emp_art_great_cannon province_recruitment 4 20,12,7,54,20,5,24,268.2926940918,26,495,-,-,- 0
+UNIT 1320 10149 wh_main_emp_art_mortar province_recruitment 4 20,12,7,54,20,5,24,155.19897460938,26,418,-,-,- 0
+winner true
+ok
+PIT 0 true
+ACCEPT
+ok
+PIT arrival
+ACCEPT
+UNIT 122 564 wh_main_emp_art_mortar  0 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,- 0
+UNIT 1320 10149 wh_main_emp_art_mortar province_recruitment 4 20,12,7,54,20,5,24,155.19897460938,26,418,-,-,- 0
+UNIT 122 9208 wh_main_emp_cav_empire_knights province_recruitment 2 110,28,32,72,78,48,30,-,-,-,-,-,- 0
+UNIT 122 9209 wh_main_emp_cav_empire_knights province_recruitment 2 110,28,32,72,78,60,30,-,-,-,-,-,- 0
+UNIT 122 9210 wh_main_emp_cav_empire_knights province_recruitment 2 110,28,32,72,78,72,30,-,-,-,-,-,- 0
+UNIT 122 9211 wh_main_emp_cav_empire_knights province_recruitment 2 110,28,32,72,78,62,30,-,-,-,-,-,- 0
+UNIT 1320 10148 wh_main_emp_cav_empire_knights province_recruitment 0 110,26,30,70,78,106,30,-,-,-,-,-,- 0
+ok
+ACCEPT
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1315 16977 wh3_dlc25_emp_gold_wizard wh3_main_combi_region_altdorf false false
+PERSON 1316 16978 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1318 16980 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1319 16981 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1320 3527 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+ok
+wh3_main_combi_region_altdorf ulu_training_chapel ulu_local_cavalry_charge 30
+wh3_main_combi_region_altdorf ulu_race ulu_progress_champion 0
+wh3_main_combi_region_grunburg ulu_training_chapel ulu_local_cavalry_charge 30
+wh3_main_combi_region_ubersreik ulu_training_chapel ulu_local_cavalry_charge 30
+ok
+destination 1320 550 615
+ok
+button_create_army 1119 1163 55 55 active
+CLICK ^button_create_army$ 1 button_create_army active 1119 1163
+ok
+CLEARED chapel true
+CLEARED workshop true
+CLEARED pit true
+SITE wh3_main_combi_region_altdorf ice ice 0
+PHASE ice thaw wh3_main_combi_region_altdorf
+SITE wh3_main_combi_region_ubersreik derby derby 0
+PHASE derby circuit wh3_main_combi_region_ubersreik
+SITE wh3_main_combi_region_grunburg coach coach 0
+PHASE coach remains wh3_main_combi_region_grunburg
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1315 16977 wh3_dlc25_emp_gold_wizard wh3_main_combi_region_altdorf false false
+PERSON 1318 16980 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1320 3527 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1398 17100 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1399 17101 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1400 3528 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_vigil/ulu_seen_bigger/ulu_circuit_master
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ok
+ACCEPT
+wh_main_emp_cav_empire_knights_recruitable 1599 714 87 184 active
+wh_main_emp_art_mortar_recruitable 2328 714 87 184 active
+QUEUE 3 0 0 55829
+wh_main_emp_cav_empire_knights_recruitable 1599 714 87 184 active
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable active 1599 714
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+SITE coach remains 0 nil
+SITE derby circuit 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_grunburg,wh3_main_combi_region_ubersreik
+SITE ice thaw 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_grunburg,wh3_main_combi_region_ubersreik
+ok
+CLEARED thaw true
+CLEARED circuit true
+ACCEPT
+wh_main_emp_cav_empire_knights_recruitable 1599 714 87 184 active
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable active 1599 714
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+ACCEPT
+ok
+QUEUE 3 4 0 53379
+QueuedLandUnit 0 828 1022 60 130 queued
+QueuedLandUnit 1 888 1022 60 130 queued
+QueuedLandUnit 2 948 1022 60 130 queued
+QueuedLandUnit 3 1008 1022 60 130 queued
+ok
+TEST-REGION ulu_crowmen table: 00000000D2856400 nil true
+TEST-REGION ulu_crowmen table: 00000000D285D8E0 nil true
+TEST-REGION ulu_crowmen table: 00000000D2862218 nil true
+wh_main_emp_cav_empire_knights_recruitable 1599 714 87 184 active
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable active 1599 714
+ok
+wh_main_emp_art_mortar_recruitable 2328 714 87 184 active
+CLICK mortar_recruitable$ 1 wh_main_emp_art_mortar_recruitable active 2328 714
+ok
+removed ulu_crowmen
+removed ulu_crowmen
+TEST-REGION ulu_crowmen table: 00000000C5EB65B8 nil true
+wh_main_emp_cav_empire_knights_recruitable 1599 714 87 184 active
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable active 1599 714
+ok
+wh_main_emp_art_mortar_recruitable 2328 714 87 184 active
+CLICK mortar_recruitable$ 1 wh_main_emp_art_mortar_recruitable active 2328 714
+ok
+removed ulu_crowmen
+TEST-REGION ulu_crowmen table: 00000000D20407D8 nil true
+removed ulu_crowmen
+wh_main_emp_cav_empire_knights_recruitable 1599 714 87 184 active
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable active 1599 714
+ok
+wh_main_emp_art_mortar_recruitable 2328 714 87 184 active
+CLICK mortar_recruitable$ 1 wh_main_emp_art_mortar_recruitable active 2328 714
+ok
+removed ulu_crowmen
+removed ulu_crowmen
+removed ulu_crowmen
+SITE wh3_main_combi_region_altdorf ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_altdorf
+SITE wh3_main_combi_region_ubersreik pilgrims pilgrims 0
+PHASE pilgrims chapel wh3_main_combi_region_ubersreik
+SITE wh3_main_combi_region_grunburg range range 0
+PHASE range waaagh wh3_main_combi_region_grunburg
+wh_main_emp_cav_empire_knights_recruitable 1599 714 87 184 active
+CLICK empire_knights_recruitable$ 1 wh_main_emp_cav_empire_knights_recruitable active 1599 714
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+QUEUE 3 11 0 48029
+ok
+wh_main_emp_art_mortar_recruitable 2328 714 87 184 active
+CLICK mortar_recruitable$ 1 wh_main_emp_art_mortar_recruitable active 2328 714
+ok
+QUEUE 3 13 0 47004
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1315 16977 wh3_dlc25_emp_gold_wizard wh3_main_combi_region_altdorf false false
+PERSON 1318 16980 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1320 3527 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1398 17100 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1400 3528 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_vigil/ulu_seen_bigger/ulu_circuit_master
+PERSON 1403 17104 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+SITE range waaagh 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_grunburg,wh3_main_combi_region_ubersreik
+SITE pilgrims chapel 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_grunburg,wh3_main_combi_region_ubersreik
+SITE ribs bones 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_grunburg,wh3_main_combi_region_ubersreik
+ok
+SAVED scope
+CLICK ^button_autoresolve$ 1 button_autoresolve active 991 1163
+ok
+QUEUE 3 13 0 47004
+SITE range waaagh 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_grunburg,wh3_main_combi_region_ubersreik
+SITE pilgrims chapel 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_grunburg,wh3_main_combi_region_ubersreik
+SITE ribs bones 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_grunburg,wh3_main_combi_region_ubersreik
+ok
+QUEUE 4 0 0 45653
+UNIT 1400 10162 wh_main_emp_cha_general_0  0 85,55,55,70,34,40,430,-,-,-,-,-,- 0
+UNIT 1400 11131 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,90,30,14,28,-,-,-,-,-,- 0
+UNIT 1400 11133 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 1400 11141 wh_main_emp_inf_swordsmen province_recruitment 0 54,32,32,60,30,14,28,-,-,-,-,-,- 0
+UNIT 1400 11130 wh_main_emp_cav_empire_knights province_recruitment 0 110,26,30,100,109.19999694824,120,30,-,-,-,-,-,- 0
+UNIT 1400 11132 wh_main_emp_cav_empire_knights province_recruitment 0 110,26,30,70,109.19999694824,48,30,-,-,-,-,-,- 0
+UNIT 1400 11134 wh_main_emp_cav_empire_knights province_recruitment 0 110,26,30,70,109.19999694824,48,30,-,-,-,-,-,- 0
+UNIT 1400 11136 wh_main_emp_cav_empire_knights province_recruitment 0 120,26,30,80,109.19999694824,60,30,-,-,-,-,-,- 0
+UNIT 1400 11138 wh_main_emp_cav_empire_knights province_recruitment 0 120,26,30,80,109.19999694824,60,30,-,-,-,-,-,- 0
+UNIT 1400 11140 wh_main_emp_cav_empire_knights province_recruitment 0 134,26,30,70,109.19999694824,91,30,-,-,-,-,-,- 0
+UNIT 1400 11135 wh_main_emp_art_mortar province_recruitment 0 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,- 0
+UNIT 1400 11137 wh_main_emp_art_mortar province_recruitment 0 30,10,6,60,20,5,24,108.42105102539,26,380,-,-,- 0
+UNIT 1400 11139 wh_main_emp_art_mortar province_recruitment 0 30,10,6,60,20,5,24,108.42105102539,26,380,-,-,- 0
+UNIT 1400 11142 wh_main_emp_art_mortar province_recruitment 0 44,10,6,50,20,5,24,108.42105102539,26,380,-,-,- 0
+SITE range waaagh 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_grunburg
+SITE ribs bones 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_grunburg
+ACCEPT
+ok
+QUEUE 4 0 0 45653
+UNIT 1320 11129 wh_main_emp_art_helstorm_rocket_battery province_recruitment 4 20,12,7,54,20,5,24,440.96124267578,26.333333969116,528,-,-,- 0
+ACCEPT
+SITE range waaagh 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_grunburg
+SITE ribs bones 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_grunburg
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1315 16977 wh3_dlc25_emp_gold_wizard wh3_main_combi_region_altdorf false false
+PERSON 1320 3527 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1398 17100 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1400 3528 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_vigil/ulu_seen_bigger/ulu_circuit_master
+PERSON 1403 17104 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+ok
+saved scope results
+ACCEPT
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees charter_wef wh3_main_combi_region_altdorf
+SITE wh3_main_combi_region_grunburg pit pit 0
+PHASE pit pit wh3_main_combi_region_grunburg
+SITE pit pit 0 nil
+SITE refugees charter_wef 0 wh3_main_combi_region_altdorf,wh3_main_combi_region_grunburg
+ok
+ACCEPT
+OWN wh3_main_combi_region_altdorf wh_main_emp_empire
+0 wh_main_special_settlement_altdorf_5_emp
+1 wh_main_emp_port_1
+2 wh_main_emp_barracks_3
+3 wh_main_emp_stables_2
+4 wh_main_emp_forges_3
+5 wh_main_emp_worship_3
+6 wh_main_emp_wizards_2
+7 empty
+8 empty
+9 empty
+ok
+button_agents 1178 1163 55 55 active
+radar_icon_parent_agents 1599 -173 1186 922 default
+button_create_army 1119 1163 55 55 active
+ok
+CLICK ^button_agents$ 1 button_agents active 1178 1163
+ok
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1315 16977 wh3_dlc25_emp_gold_wizard wh3_main_combi_region_altdorf false false
+PERSON 1320 3527 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1400 3528 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_vigil/ulu_seen_bigger/ulu_circuit_master
+PERSON 1529 17176 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1530 17177 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1531 3520 wh_main_emp_captain wh3_main_combi_region_altdorf false false ulu_pit_fighter_hero/ulu_forest_ways
+ok
+ACCEPT
+SWAP charter_def wh3_main_combi_region_altdorf
+SITE wh3_main_combi_region_grunburg coach coach 0
+PHASE coach remains wh3_main_combi_region_grunburg
+ok
+ACCEPT
+ok
+CLICK ^button_agents$ 1 button_agents active 1178 1163
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1315 16977 wh3_dlc25_emp_gold_wizard wh3_main_combi_region_altdorf false false
+PERSON 1320 3527 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1400 3528 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_vigil/ulu_seen_bigger/ulu_circuit_master
+PERSON 1529 17176 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1531 3520 wh_main_emp_captain wh3_main_combi_region_altdorf false false ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1533 17179 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1534 3521 wh_main_emp_captain wh3_main_combi_region_altdorf false false ulu_vigil_hero/ulu_druchii_fletching
+ok
+ACCEPT
+1531 526 646
+destination 1531 543 616
+1534 528 646
+destination 1534 539 625
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+1320 wh_main_emp_lord wh3_main_combi_region_grunburg false 550 615
+1400 wh_main_emp_lord wh3_main_combi_region_grunburg false 546 625
+ok
+ACCEPT
+ok
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1315 16977 wh3_dlc25_emp_gold_wizard wh3_main_combi_region_altdorf false false
+PERSON 1320 3527 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1400 3528 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_vigil/ulu_seen_bigger/ulu_circuit_master
+PERSON 1529 17176 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1531 3520 wh_main_emp_captain wh3_main_combi_region_grunburg false true ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1533 17179 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1534 3521 wh_main_emp_captain wh3_main_combi_region_grunburg false true ulu_vigil_hero/ulu_druchii_fletching
+ok
+SAVED embedded
+ok
+ok
+LandUnit 0 668 1022 wh_main_emp_cha_general_0 nil
+LandUnit 1 848 1022 wh_main_emp_inf_spearmen_1 nil
+LandUnit 2 908 1022 wh_main_emp_inf_spearmen_0 nil
+LandUnit 3 968 1022 wh_main_emp_inf_halberdiers nil
+LandUnit 4 1028 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 5 1088 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 6 1148 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 7 1208 1022 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 8 1268 1022 wh_main_emp_cav_empire_knights nil
+LandUnit 9 1328 1022 wh_main_emp_art_great_cannon nil
+LandUnit 10 1388 1022 wh_main_emp_art_mortar nil
+LandUnit 11 1448 1022 wh_main_emp_art_helstorm_rocket_battery nil
+ok
+HOVER 20,14,17,50,33,4,24,19,20,130,-,-,- 8 617
+ok
+ok
+HOVER 30,34,34,62,30,14,28,-,-,-,-,-,- 8 617
+ok
+CcoUnitAbilityDetailsCampaignUnit_10141wh_main_unit_passive_frenzy_0 8 829 28 28 11
+ok
+HOVER 20,14,17,50,33,4,24,19,20,130,-,-,- 8 617
+ok
+info_panel_holder 0 966 242 258
+primary_info_panel_holder 0 966 242 258
+info_panel_background 0 966 269 468
+CharacterInfoPopup 0 966 261 258
+character_info_parent 0 966 338 367
+subpanel_character 23 995 180 180
+model_parent 23 995 228 228
+smoke 3 971 220 228
+magic_effect_porthole 0 971 228 228
+3D_window 23 995 180 180
+right_side_holder 195 973 139 263
+porthole_mask 0 966 242 258
+action_points_parent 0 966 242 121
+ap_bar 2 968 114 119
+ap_frame 0 966 242 226
+porthole_top 0 994 59 70
+equipment 70 960 219 264
+equipment_list 70 960 166 160
+item_1_parent 102 960 45 45
+item_2_parent 140 971 45 45
+item_3_parent 172 997 45 45
+ability_list 8 904 290 40
+CcoUnitAbilityDetailsCampaignUnit_10142hide_forest_0 8 904 28 28
+ok
+1531 true
+1534 true
+1320 false
+ok
+HOVER 20,14,17,50,33,4,24,19,20,130,-,-,- 8 617
+ok
+CcoEffectulu_missile_stalkcharacter_to_force_own1.01 1511 408 362 47 6
+CcoEffectulu_missile_vanguardcharacter_to_force_own1.01 1511 455 362 67 6
+ok
+ACCEPT
+true
+ok
+ACCEPT
+ok
+HOVER 20,14,17,50,33,4,24,19,20,130,-,-,- 8 617
+ok
+CcoUnitAbilityDetailsCampaignUnit_10142hide_forest_0 8 904 28 28 11
+LandUnit 0 668 1022 wh_main_emp_cha_general_0 nil
+LandUnit 1 848 1022 wh_main_emp_inf_spearmen_1 nil
+LandUnit 2 908 1022 wh_main_emp_inf_spearmen_0 nil
+LandUnit 3 968 1022 wh_main_emp_inf_halberdiers nil
+LandUnit 4 1028 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 5 1088 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 6 1148 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 7 1208 1022 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 8 1268 1022 wh_main_emp_cav_empire_knights nil
+LandUnit 9 1328 1022 wh_main_emp_art_great_cannon nil
+LandUnit 10 1388 1022 wh_main_emp_art_mortar nil
+LandUnit 11 1448 1022 wh_main_emp_art_helstorm_rocket_battery nil
+ok
+ok
+HOVER 20,14,17,50,33,4,24,19,20,130,-,-,- 8 617
+ok
+CcoUnitAbilityDetailsCampaignUnit_10142hide_forest_0 8 904 28 28 11
+ok
+ok
+HOVER 20,14,17,50,33,4,24,19,20,130,-,-,- 8 617
+ok
+CcoUnitAbilityDetailsCampaignUnit_10142hide_forest_0 8 904 28 28 11
+ok
+CcoUnitAbilityDetailsCampaignUnit_10142hide_forest_0 8 904 28 28 11
+wh3_main_bundle_force_crackdown_corruption
+wh_main_bundle_stance_army_default
+wh3_main_bundle_force_additional_army_upkeep
+ulu_winds
+ERROR [string "local log=......"]:540: attempt to call method 'has_unit_attribute' (a nil value)
+HOVER 30,34,34,62,30,14,28,-,-,-,-,-,- 8 617
+ok
+CcoUnitAbilityDetailsCampaignUnit_10141hide_forest_0 37 829 28 28 11
+CcoUnitAbilityDetailsCampaignUnit_10141wh_main_unit_passive_frenzy_0 8 829 28 28 11
+ok
+wh_main_effect_attribute_enable_immune_to_psychology 1
+wh_main_effect_attribute_enable_stalk 1
+wh_main_effect_attribute_enable_vanguard_deployment 1
+wh_main_effect_force_stat_melee_attack 1
+ok
+HOVER 20,14,17,50,33,4,24,19,20,130,-,-,- 8 617
+ok
+CcoUnitAbilityDetailsCampaignUnit_10142hide_forest_0 8 904 28 28 11
+ok
+UNIT 122 9205 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,50,33,4,24,19,20,130,-,-,- 0
+UNIT 122 9206 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,50,33,4,24,22.400001525879,20,130,-,-,- 0
+UNIT 122 9207 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,50,33,4,24,19,24,130,-,-,- 0
+UNIT 1320 10142 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,50,33,4,24,19,20,130,-,-,- 0
+UNIT 1320 11156 wh2_dlc13_emp_inf_archers_0  0 20,17,17,52,33,4,24,19,20,130,-,-,- 0
+ok
+LandUnit 0 638 1022 wh_main_emp_cha_general_0 nil
+LandUnit 1 818 1022 wh_main_emp_inf_spearmen_1 nil
+LandUnit 2 878 1022 wh_main_emp_inf_spearmen_0 nil
+LandUnit 3 938 1022 wh_main_emp_inf_halberdiers nil
+LandUnit 4 998 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 5 1058 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 6 1118 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 7 1178 1022 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 8 1238 1022 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 9 1298 1022 wh_main_emp_cav_empire_knights nil
+LandUnit 10 1358 1022 wh_main_emp_art_great_cannon nil
+LandUnit 11 1418 1022 wh_main_emp_art_mortar nil
+LandUnit 12 1478 1022 wh_main_emp_art_helstorm_rocket_battery nil
+ok
+HOVER 20,17,17,52,33,4,24,19,20,130,-,-,- 8 617
+ok
+CcoUnitAbilityDetailsCampaignUnit_11156stalk_0 95 904 28 28 11
+CcoUnitAbilityDetailsCampaignUnit_11156guerrilla_deploy_0 8 904 28 28 11
+CcoUnitAbilityDetailsCampaignUnit_11156immune_to_psychology_0 66 904 28 28 11
+UNIT 122 9205 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,50,33,4,24,19,20,130,-,-,- 0
+UNIT 122 9206 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,50,33,4,24,22.400001525879,20,130,-,-,- 0
+UNIT 122 9207 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,50,33,4,24,19,24,130,-,-,- 0
+UNIT 1320 10142 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,17,17,52,33,4,24,19,20,130,-,-,- 0
+UNIT 1320 11156 wh2_dlc13_emp_inf_archers_0  0 20,17,17,52,33,4,24,19,20,130,-,-,- 0
+ok
+ok
+LandUnit 0 608 1022 wh_main_emp_cha_general_0 nil
+LandUnit 1 788 1022 wh_main_emp_inf_spearmen_1 nil
+LandUnit 2 848 1022 wh_main_emp_inf_spearmen_0 nil
+LandUnit 3 908 1022 wh_main_emp_inf_halberdiers nil
+LandUnit 4 968 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 5 1028 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 6 1088 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 7 1148 1022 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 8 1208 1022 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 9 1268 1022 wh_main_emp_inf_handgunners nil
+LandUnit 10 1328 1022 wh_main_emp_cav_empire_knights nil
+LandUnit 11 1388 1022 wh_main_emp_art_great_cannon nil
+LandUnit 12 1448 1022 wh_main_emp_art_mortar nil
+LandUnit 13 1508 1022 wh_main_emp_art_helstorm_rocket_battery nil
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1315 16977 wh3_dlc25_emp_gold_wizard wh3_main_combi_region_altdorf false false
+PERSON 1320 3527 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1400 3528 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_vigil/ulu_seen_bigger/ulu_circuit_master
+PERSON 1529 17176 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1531 3520 wh_main_emp_captain wh3_main_combi_region_grunburg false true ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1533 17179 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1534 3521 wh_main_emp_captain wh3_main_combi_region_grunburg false true ulu_vigil_hero/ulu_druchii_fletching
+ok
+HOVER 20,16,17,52,33,4,24,19,20,130,-,-,- 8 617
+ok
+CcoUnitAbilityDetailsCampaignUnit_10142stalk_0 66 904 28 28 11
+CcoEffectulu_missile_stalkcharacter_to_force_own1.01 1511 408 362 47 6
+CcoUnitAbilityDetailsCampaignUnit_10142guerrilla_deploy_0 8 904 28 28 11
+CcoUnitAbilityDetailsCampaignUnit_10142stalk_0 66 904 28 28 11
+CcoUnitAbilityDetailsCampaignUnit_10142hide_forest_0 37 904 28 28 11
+CcoUnitAbilityDetailsCampaignUnit_10142guerrilla_deploy_0 8 904 28 28 11
+ok
+HOVER 20,16,17,52,33,4,24,19,20,130,-,-,- 8 617
+ok
+CcoUnitAbilityDetailsCampaignUnit_11156stalk_0 66 904 28 28 11
+CcoEffectulu_missile_stalkcharacter_to_force_own1.01 1511 408 362 47 6
+CcoUnitAbilityDetailsCampaignUnit_11156guerrilla_deploy_0 8 904 28 28 11
+UNIT 122 9205 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,50,33,4,24,19,20,130,-,-,- 0
+UNIT 122 9206 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,50,33,4,24,22.400001525879,20,130,-,-,- 0
+UNIT 122 9207 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,50,33,4,24,19,24,130,-,-,- 0
+UNIT 1320 10142 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,16,17,52,33,4,24,19,20,130,-,-,- 0
+UNIT 1320 11156 wh2_dlc13_emp_inf_archers_0  0 20,16,17,52,33,4,24,19,20,130,-,-,- 0
+ok
+ACCEPT
+ok
+HOVER 20,16,17,52,33,4,24,19,20,130,-,-,- 8 617
+ok
+CcoUnitAbilityDetailsCampaignUnit_10142stalk_0 66 904 28 28 11
+CcoUnitAbilityDetailsCampaignUnit_10142hide_forest_0 37 904 28 28 11
+CcoUnitAbilityDetailsCampaignUnit_10142guerrilla_deploy_0 8 904 28 28 11
+bar_mod 233 825 26 8
+bar_base 233 825 26 8
+mod_icon_list 194 821 16 16
+icon 12 842 24 24
+bar_mod 233 850 8 8
+bar_base 233 850 8 8
+mod_icon_list 189 846 16 16
+CcoUnitStatModIcon3898242080 189 846 16 16
+value_holder 205 842 21 24
+dy_value 205 842 21 24
+ok
+HOVER 20,18,17,52,33,4,24,16.923076629639,22,145,-,-,- 8 617
+ok
+CcoUnitAbilityDetailsCampaignUnit_11157stalk_0 66 904 28 28 11
+CcoUnitAbilityDetailsCampaignUnit_11157guerrilla_deploy_0 8 904 28 28 11
+ok
+GAME wh_main_emp_empire 4 wh3_main_combi_region_altdorf 44953 trial
+served 663
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+1320 wh_main_emp_lord wh3_main_combi_region_grunburg false 550 615
+1400 wh_main_emp_lord wh3_main_combi_region_grunburg false 546 625
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1315 16977 wh3_dlc25_emp_gold_wizard wh3_main_combi_region_altdorf false false
+PERSON 1320 3527 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1400 3528 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_vigil/ulu_seen_bigger/ulu_circuit_master
+PERSON 1529 17176 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1531 3520 wh_main_emp_captain wh3_main_combi_region_grunburg false true ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1533 17179 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1534 3521 wh_main_emp_captain wh3_main_combi_region_grunburg false true ulu_vigil_hero/ulu_druchii_fletching
+LandUnit 0 608 1022 wh_main_emp_cha_general_0 nil
+LandUnit 1 788 1022 wh_main_emp_inf_spearmen_1 nil
+LandUnit 2 848 1022 wh_main_emp_inf_spearmen_0 nil
+LandUnit 3 908 1022 wh_main_emp_inf_halberdiers nil
+LandUnit 4 968 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 5 1028 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 6 1088 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 7 1148 1022 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 8 1208 1022 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 9 1268 1022 wh_main_emp_inf_handgunners nil
+LandUnit 10 1328 1022 wh_main_emp_cav_empire_knights nil
+LandUnit 11 1388 1022 wh_main_emp_art_great_cannon nil
+LandUnit 12 1448 1022 wh_main_emp_art_mortar nil
+LandUnit 13 1508 1022 wh_main_emp_art_helstorm_rocket_battery nil
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1315 16977 wh3_dlc25_emp_gold_wizard wh3_main_combi_region_altdorf false false
+PERSON 1320 3527 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1400 3528 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_vigil/ulu_seen_bigger/ulu_circuit_master
+PERSON 1529 17176 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1531 3520 wh_main_emp_captain wh3_main_combi_region_grunburg false true ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1533 17179 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1534 3521 wh_main_emp_captain wh3_main_combi_region_grunburg false true ulu_vigil_hero/ulu_druchii_fletching
+ok
+ACCEPT
+1531 0
+1534 0
+1320 83.30078125
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1315 16977 wh3_dlc25_emp_gold_wizard wh3_main_combi_region_altdorf false false
+PERSON 1320 3527 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1400 3528 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_vigil/ulu_seen_bigger/ulu_circuit_master
+PERSON 1529 17176 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1531 3520 wh_main_emp_captain wh3_main_combi_region_grunburg false true ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1533 17179 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1534 3521 wh_main_emp_captain wh3_main_combi_region_grunburg false true ulu_vigil_hero/ulu_druchii_fletching
+units 608 1022 960 130
+AgentUnit 0 668 1022 60 130
+card_image_holder 668 1022 60 130
+campaign 668 1022 176 256
+selected_frame 668 1022 60 130
+AgentUnit 1 728 1022 60 130
+card_image_holder 728 1022 60 130
+campaign 728 1022 176 256
+selected_frame 728 1022 60 130
+LandUnit 0 608 1022 60 130
+card_image_holder 608 1022 60 130
+campaign 608 1022 176 256
+selected_frame 608 1022 60 130
+LandUnit 1 788 1022 60 130
+card_image_holder 788 1022 60 130
+campaign 788 1022 176 256
+selected_frame 788 1022 60 130
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1315 16977 wh3_dlc25_emp_gold_wizard wh3_main_combi_region_altdorf false false
+PERSON 1320 3527 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1400 3528 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_vigil/ulu_seen_bigger/ulu_circuit_master
+PERSON 1529 17176 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1531 3520 wh_main_emp_captain wh3_main_combi_region_grunburg false true ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1533 17179 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1534 3521 wh_main_emp_captain wh3_main_combi_region_nuln false false ulu_vigil_hero/ulu_druchii_fletching
+ok
+LandUnit 0 638 1022 wh_main_emp_cha_general_0 nil
+LandUnit 1 758 1022 wh_main_emp_inf_spearmen_1 nil
+LandUnit 2 818 1022 wh_main_emp_inf_spearmen_0 nil
+LandUnit 3 878 1022 wh_main_emp_inf_halberdiers nil
+LandUnit 4 938 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 5 998 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 6 1058 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 7 1118 1022 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 8 1178 1022 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 9 1238 1022 wh_main_emp_inf_handgunners nil
+LandUnit 10 1298 1022 wh_main_emp_cav_empire_knights nil
+LandUnit 11 1358 1022 wh_main_emp_art_great_cannon nil
+LandUnit 12 1418 1022 wh_main_emp_art_mortar nil
+LandUnit 13 1478 1022 wh_main_emp_art_helstorm_rocket_battery nil
+ok
+HOVER 20,14,17,50,33,4,24,19,20,130,-,-,- 8 617
+ok
+CcoUnitAbilityDetailsCampaignUnit_10142stalk_0 66 904 28 28 11
+CcoUnitAbilityDetailsCampaignUnit_10142hide_forest_0 37 904 28 28 11
+CcoUnitAbilityDetailsCampaignUnit_10142guerrilla_deploy_0 8 904 28 28 11
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1315 16977 wh3_dlc25_emp_gold_wizard wh3_main_combi_region_altdorf false false
+PERSON 1320 3527 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1400 3528 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_vigil/ulu_seen_bigger/ulu_circuit_master
+PERSON 1529 17176 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1531 3520 wh_main_emp_captain wh3_main_combi_region_grunburg false false ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1533 17179 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1534 3521 wh_main_emp_captain wh3_main_combi_region_nuln false false ulu_vigil_hero/ulu_druchii_fletching
+ok
+LandUnit 0 668 1022 wh_main_emp_cha_general_0 nil
+LandUnit 1 728 1022 wh_main_emp_inf_spearmen_1 nil
+LandUnit 2 788 1022 wh_main_emp_inf_spearmen_0 nil
+LandUnit 3 848 1022 wh_main_emp_inf_halberdiers nil
+LandUnit 4 908 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 5 968 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 6 1028 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 7 1088 1022 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 8 1148 1022 wh2_dlc13_emp_inf_archers_0 nil
+LandUnit 9 1208 1022 wh_main_emp_inf_handgunners nil
+LandUnit 10 1268 1022 wh_main_emp_cav_empire_knights nil
+LandUnit 11 1328 1022 wh_main_emp_art_great_cannon nil
+LandUnit 12 1388 1022 wh_main_emp_art_mortar nil
+LandUnit 13 1448 1022 wh_main_emp_art_helstorm_rocket_battery nil
+ok
+HOVER 20,14,17,50,33,4,24,19,20,130,-,-,- 8 617
+ok
+CcoUnitAbilityDetailsCampaignUnit_10142hide_forest_0 8 904 28 28 11
+ok
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1315 16977 wh3_dlc25_emp_gold_wizard wh3_main_combi_region_altdorf false false
+PERSON 1320 3527 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_dwarfen_tuition/ulu_goblinoid_ballistics/ulu_blessed_lances/ulu_pit_fighter
+PERSON 1400 3528 wh_main_emp_lord wh3_main_combi_region_grunburg false false ulu_vigil/ulu_seen_bigger/ulu_circuit_master
+PERSON 1529 17176 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1531 3520 wh_main_emp_captain wh3_main_combi_region_grunburg false true ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1533 17179 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1534 3521 wh_main_emp_captain wh3_main_combi_region_nuln false true ulu_vigil_hero/ulu_druchii_fletching
+ok
+HOVER 20,14,17,50,33,4,24,19,20,130,-,-,- 8 617
+ok
+CcoUnitAbilityDetailsCampaignUnit_10142hide_forest_0 8 904 28 28 11
+ok

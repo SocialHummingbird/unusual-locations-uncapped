@@ -29,9 +29,9 @@
     "site": 2,
     "name": "The Last Loaf",
     "source": "masters/paintings/last_loaf.png",
-    "source_sha256": "6b5a2a11fd465418010cc05f8d2a41fd2f2fd4d4efe810ca2982813fa581e573",
+    "source_sha256": "fe2e20d69b05261a6f89498bf04bbae03040292b8eadee889a52e7ce3e5511b5",
     "path": "ui/eventpics/all/ulu_last_loaf.png",
-    "sha256": "866c61a32182cfa2fa364d5b9a7ab83a47ed79e15d15f97c9e5d95ac3ca81606",
+    "sha256": "a83b5739a6dc5bdde4a41a2ffb2b970b597907843a7249b4d6fd64d2e5e3ee51",
     "pixels": [
       380,
       214
@@ -42,9 +42,9 @@
     "site": 2,
     "name": "The Last Loaf",
     "source": "masters/stamps/last_loaf.png",
-    "source_sha256": "c227aac1f3325e87f894fe86db373a4c1440f33100f64667d8a579a29126e36e",
+    "source_sha256": "ce2c7b61ed0ccaab99342bf1a4c432900408d829c49cccc55c6641a89f673d91",
     "path": "ui/buildings/icons/ulu_last_loaf.png",
-    "sha256": "02222a33f2c9c221b9a4408382d3a7677d39523eb87b69a8bc34837b13f821d0",
+    "sha256": "c1ec890f438bcb238b4755a98fb9b625594c9f7766c9475ca8cab630362819da",
     "pixels": [
       74,
       74
@@ -55,9 +55,9 @@
     "site": 3,
     "name": "The Carrion Exchange",
     "source": "masters/paintings/carrion_exchange.png",
-    "source_sha256": "4c6231f7d6a0295dcdc4e3681a487a3f8012656f38e0fd417ee7e557be39d55e",
+    "source_sha256": "c6333208dc788bb17c07d34c7279f28173f5ac8ee384c6a1259f57a5fa5889e4",
     "path": "ui/eventpics/all/ulu_carrion_exchange.png",
-    "sha256": "4f84ffbe75831cd5fc52624e6850c75272ed24767bde44fd5d9bf9b09244b551",
+    "sha256": "989648c230305e5cf3f5b87d2bda054641f761b7428c6f07bf62fbd8b2a96c7b",
     "pixels": [
       380,
       214
@@ -68,9 +68,9 @@
     "site": 3,
     "name": "The Carrion Exchange",
     "source": "masters/stamps/carrion_exchange.png",
-    "source_sha256": "8c9bcd4ae6a27c0537873e81be955587d88f3bfa31899c597319621a7a6fc4ad",
+    "source_sha256": "9509d1064e69f8be5f281d9d9a1319f0561a5514bb8d674136dcac2eae5f3f51",
     "path": "ui/buildings/icons/ulu_carrion_exchange.png",
-    "sha256": "1f4f3d0d28bad3e6ae5546f01998167376487632169146dc4b40edb2ecd316a9",
+    "sha256": "5c3efb303ed05dee52bf7ee007636972637a8f2c0ef3ea4060eabdd7ac9f1074",
     "pixels": [
       74,
       74
@@ -81,9 +81,9 @@
     "site": 4,
     "name": "The Crooked Observatory",
     "source": "masters/paintings/crooked_observatory.png",
-    "source_sha256": "5476837e28c8df1d796b6d467c5561a8e71f094539ce1a8cf4781264fdd3f863",
+    "source_sha256": "b6ea805840c559802ae8ba4742d7bbd002a1e6b345d0f6488c9edfd73ad1a8bd",
     "path": "ui/eventpics/all/ulu_crooked_observatory.png",
-    "sha256": "12865ec73f4d71a2ee53754769028cf17a7fab1ca77832c24c11bfb977f35648",
+    "sha256": "dc5828ea89abc1169f7669f86c203c8d356737582deb1e946f7f320209fc1108",
     "pixels": [
       380,
       214
@@ -94,9 +94,9 @@
     "site": 4,
     "name": "The Crooked Observatory",
     "source": "masters/stamps/crooked_observatory.png",
-    "source_sha256": "dc4de7aeaea3746cc4956afc9e877581b152c1015564b662208be443da940280",
+    "source_sha256": "927a5f5a71a469f27a2203f36c4a57364b348b58ca0eae3c59d23d851c72e6b9",
     "path": "ui/buildings/icons/ulu_crooked_observatory.png",
-    "sha256": "e44965c4bb494de47f6b205013f116e7d8c5446e57aa523a34abf889f51788d2",
+    "sha256": "25e3bb24c7cec7096361b47a5e90ecdcf956f4376325a9c7a16bd93889ee6a7e",
     "pixels": [
       74,
       74
@@ -107,9 +107,9 @@
     "site": 5,
     "name": "The Lantern Road",
     "source": "masters/paintings/lantern_road.png",
-    "source_sha256": "ceee868d5ffd8d0b62d4bdd5a50acf4da2b13bc605c3375004c83995436b702c",
+    "source_sha256": "db4638ffb12133523dd2e1842c66de7b4c45cd3adffc10ed85e6ee37e6fef639",
     "path": "ui/eventpics/all/ulu_lantern_road.png",
-    "sha256": "6b302af5aa8d897cfd456fee5e68ade9108de17f46b9f8633af8aabb08a5ff5e",
+    "sha256": "c3087951b454f8b081f82c65f99aed5e522b84893aadee545c025a4ebd55c75c",
     "pixels": [
       380,
       214
@@ -120,22 +120,22 @@
     "site": 5,
     "name": "The Lantern Road",
     "source": "masters/stamps/lantern_road.png",
-    "source_sha256": "ad4d9bf9132f94c5f1a71f44f60c749c9eaff6e0b7c08beedcdf91b9267e5713",
+    "source_sha256": "81c359f26ceda27450d645b8b7db78ade5dfde17e029e354695ea73b480624a7",
     "path": "ui/buildings/icons/ulu_lantern_road.png",
-    "sha256": "0a4d62d91158cdb33e621af3bf2b2b5e2ff2cedbee76d6feb2a4ada11733723c",
+    "sha256": "4bb0012e0c0fa13b7342784d1b9f7e0ecf294c96daa110268af553ba6719293b",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 6,
     "name": "The Second Muster",
     "source": "masters/paintings/second_muster.png",
-    "source_sha256": "6dfa19c247d055be513adab777d190840dad670f60b77b8b8ff156f6498df3be",
+    "source_sha256": "5723aa1e408a75502335a2250716928c8b9f69f9972e6423e8cf3f256b292fd1",
     "path": "ui/eventpics/all/ulu_second_muster.png",
-    "sha256": "1691478c6b1a24dd9ed3116a8d41be408d9bc5d13ce183a5ef6dca1dda26a66f",
+    "sha256": "3d5fcc769f6dac8c0d5a65c465480d95b0f5f9016d0d099e01c1d8fc4f59d25c",
     "pixels": [
       380,
       214
@@ -146,22 +146,22 @@
     "site": 6,
     "name": "The Second Muster",
     "source": "masters/stamps/second_muster.png",
-    "source_sha256": "6a1c44ba94846354791cdd76259994dee4e18c7adfa7688763bc9b763973c287",
+    "source_sha256": "5a4e6cd32ee23db88a5afbb92fc96f9e7b129ef6607ad86e57cec27abdb7a1f1",
     "path": "ui/buildings/icons/ulu_second_muster.png",
-    "sha256": "c3c9da6a060da62f9cf26537866411bbbb2bd479fb42dab1e8853197dc793eaf",
+    "sha256": "5012a73bddf5e218d1853a660f76f621447a7de836ff9ba06f052e202a205733",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "transparent two-tone trim, fit 66x66, centre"
   },
   {
     "site": 7,
     "name": "Shrine of Stromfels",
     "source": "masters/paintings/shrine_of_stromfels.png",
-    "source_sha256": "ae99ee30b73f4ca261202fffef7e66bb2c9f68fecaa124145bd5430c5b6ce2aa",
+    "source_sha256": "ba60ea451fcfdaf6e9e3e54aca8f37649ce0007a06d6afc97f0e96f1424513b6",
     "path": "ui/eventpics/all/ulu_shrine_of_stromfels.png",
-    "sha256": "5936bef4015d5395401286cb5be094dd11b4222f1a54db68faea0fd715bb8a06",
+    "sha256": "1af603a8bb13d010ed244bba6379de00c00a5c44cdf0b9f25a278243ef2e1598",
     "pixels": [
       380,
       214
@@ -172,9 +172,9 @@
     "site": 7,
     "name": "Shrine of Stromfels",
     "source": "masters/stamps/shrine_of_stromfels.png",
-    "source_sha256": "185212161a12b17f55c95292bd992681c138090b75adf3aa9cc691831804e6b3",
+    "source_sha256": "6b46587ad1161c207dbd3b6a17d8aeaacf5736c3828d1aea3456bc6624de0e62",
     "path": "ui/buildings/icons/ulu_shrine_of_stromfels.png",
-    "sha256": "49be9efe498d9f5043ef1a2cb54f867c8d8cc8dc10270295863b5920c1add27c",
+    "sha256": "b401ce34bd22133a11c1372ff33d804ea864c0a2da51295df8b75dea308301ee",
     "pixels": [
       74,
       74
@@ -185,9 +185,9 @@
     "site": 8,
     "name": "A Gnoblar Scrapheap",
     "source": "masters/paintings/gnoblar_scrapheap.png",
-    "source_sha256": "c02b2c44e063501841bff7283992ebd27ddd78a7630ff16a1289988252daafba",
+    "source_sha256": "c880a20fcd423c9ac26ed9f2ee0d7381966edaa1ccc9bf402e099152f364aa25",
     "path": "ui/eventpics/all/ulu_gnoblar_scrapheap.png",
-    "sha256": "6c02a80a67ca645399ee955ea0bda4bef5a438d1d34318d6573aa0120a676f8e",
+    "sha256": "8ed21cd1f665aa971a7cf9ac339a99dc186192faca5a2d57affce04209fc1069",
     "pixels": [
       380,
       214
@@ -198,9 +198,9 @@
     "site": 8,
     "name": "A Gnoblar Scrapheap",
     "source": "masters/stamps/gnoblar_scrapheap.png",
-    "source_sha256": "07ff5a2eae0c6268a0c18f229b79fb7784e1ef0674629a34533adad608e18e0c",
+    "source_sha256": "a1e00f950233e02a383e952287c17bbfa96f755d55491929c6d97047a0d0ef07",
     "path": "ui/buildings/icons/ulu_gnoblar_scrapheap.png",
-    "sha256": "b1ea2a159d14e3677c64130c24fc3144927187f6dbe6dc7e3d8df63efd2674fe",
+    "sha256": "f11034b285a5cf201abeb2098a36236d496461c32133aa0d6c90e78ee1d208b5",
     "pixels": [
       74,
       74
@@ -211,9 +211,9 @@
     "site": 9,
     "name": "The Black Coach",
     "source": "masters/paintings/black_coach.png",
-    "source_sha256": "51ec6bad609e64b734ac93a2e05d37d10d10ce41494c4f299b38172eb25b832f",
+    "source_sha256": "8dde3a5025fc8c20710492629e6ad4dcf39500d6e872c8a82089dd42141e2471",
     "path": "ui/eventpics/all/ulu_black_coach.png",
-    "sha256": "341f28f7f6f1200c319b4f095d4c469730b9043ea193ccc18b58451283609b93",
+    "sha256": "b24d6d7846c119a9d5f98fa0ba5cd74f0a2c792c920e157aecf8afc55ed086da",
     "pixels": [
       380,
       214
@@ -224,9 +224,9 @@
     "site": 9,
     "name": "The Black Coach",
     "source": "masters/stamps/black_coach.png",
-    "source_sha256": "f894e0c285cb604892db52eb7b5151d465da5b1d3fea781f5e2914a76fd741cd",
+    "source_sha256": "57f07b98970fa387aca1b288a166c359bf0441004c8b9802f15a05ba0af5c650",
     "path": "ui/buildings/icons/ulu_black_coach.png",
-    "sha256": "ad53d3e1b56337fe2ff8100ec5e9ae225a5e0d6b8debce18623825dc1137ee5f",
+    "sha256": "4f9c2ead286c92f4dc852a63923deba0da968385ddc83c85fac24b509129f7f7",
     "pixels": [
       74,
       74
@@ -237,9 +237,9 @@
     "site": 10,
     "name": "Red Crown Encampment",
     "source": "masters/paintings/red_crown_encampment.png",
-    "source_sha256": "3d29ddcc2faaf060ad179320cbb2d3eaddb08961a7cca41d67821bcdfa43e809",
+    "source_sha256": "8da79dcc6f98b853fe2506566ff9a6f8bcebc412d8fcfa9357f4bed485d6b185",
     "path": "ui/eventpics/all/ulu_red_crown_encampment.png",
-    "sha256": "376bd7d85a51b06e6338ed03bc0b38aa1ba658fa7f7162ec8b86c35dbdbbbc10",
+    "sha256": "c1767a26a711eae7872c8e503ea9f0c8a306d61e588660fe5e7f728e9504070c",
     "pixels": [
       380,
       214
@@ -250,13 +250,13 @@
     "site": 10,
     "name": "Red Crown Encampment",
     "source": "masters/stamps/red_crown_encampment.png",
-    "source_sha256": "f6e81172b4f699e091dc63e4e6d3a1156f698a03cd7cf0f623d110b1a8423f39",
+    "source_sha256": "f28350ada645d256c859f197b79c91eda979a6c1072609295923002f44b0a5d5",
     "path": "ui/buildings/icons/ulu_red_crown_encampment.png",
-    "sha256": "abe230780e269270b25297448845a5368fd9071e3e3b51e011e7131e67f88c10",
+    "sha256": "475540e05df225dc69a30f376a45be14dad8f73e08012ca9a438fdcb1e0e9f11",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   }
 ]

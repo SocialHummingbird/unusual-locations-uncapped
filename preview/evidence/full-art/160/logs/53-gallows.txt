@@ -1,0 +1,43 @@
+ICON 621 929 73 64
+PANEL 695 627 400 396
+TEXT dy_title 695 628 400 47 The Gallows Tree 0
+TEXT dy_secondary_title 695 667 400 31 The Hanging Judge 0
+TEXT description_window 695 698 400 71 Only the crows can remember the last time the judge took off his black cap. 0
+FX effects_list 695 769 400 227
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+building_information 695 627 400 396
+ building_info_holder 695 627 400 396
+  building_information_holder 695 627 400 396
+   smoke_holder 695 627 400 221
+    panel_smoke_t 701 632 390 216
+   dy_title 695 628 400 47 The Gallows Tree
+    hbar 705 661 380 14
+   dy_secondary_title 695 667 400 31 The Hanging Judge
+   description_window 695 698 400 71 Only the crows can remember the last time the judge took off his black cap.
+   effects_list 695 769 400 227
+    building_info_generic_entry0 695 769 400 49 [[col:green]][[col:green]]Ambush success chance +10% for friendly armies in this province[[/col]][[/col]]
+    building_info_generic_entry1 695 818 400 49 [[col:green]][[col:yellow]]At 50 Control or higher, a dilemma follows at the start of your turn[[/col]][[/col]]
+    building_info_generic_entry2 695 867 400 31 [[col:green]]Control: +15[[/col]]
+    building_info_generic_entry3 695 898 400 49 [[col:red]]Growth: -40 (local province)[[/col]]
+    building_info_generic_entry4 695 947 400 49 [[col:red]]Vampiric corruption: +20 (local region)[[/col]]
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 839 1012 110 3
+      in_progress_comp 839 1012 110 3
+ROW dy_title The Gallows Tree
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire gallows gallows nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 636x535+789+797

@@ -305,6 +305,8 @@ do
     raids.field={{"wh_main_vmp_vampire_counts_qb1","wh_main_vmp_vampire_counts_qb2","wh_main_vmp_vampire_counts_qb3"},
         "wh_main_vmp_master_necromancer",{"wh_main_vmp_inf_grave_guard_0",4},
         {"wh_main_vmp_inf_zombie",8},{"wh_main_vmp_cav_black_knights_0",2}}
+    raids.muster={raids.field[1],"wh_main_vmp_master_necromancer",{"wh_main_vmp_inf_grave_guard_0",3},
+        {"wh_main_vmp_inf_skeleton_warriors_0",4},{"wh_main_vmp_cav_black_knights_0",1}}
     raids.renderers={{"wh_main_grn_greenskins_qb1","wh_main_grn_greenskins_qb2","wh_main_grn_greenskins_qb3"},
         "wh_main_grn_orc_warboss",{"wh_main_grn_mon_trolls",4},{"wh2_dlc15_grn_mon_river_trolls_0",3},
         {"wh2_dlc15_grn_mon_stone_trolls_0",3}}
@@ -331,12 +333,13 @@ do
                 local c=cm:get_character_by_cqi(id)
                 if not c or c:is_null_interface() or not c:has_military_force() then return end
                 local site=active(s)
+                if s.kind=="muster" and (s.phase~="muster" or s.arrears~=2) then site=nil end
                 if site and not host:at_war_with(site:owning_faction()) then
                     cm:force_declare_war(host:name(),s.owner,false,false)
                 end
                 if not site or s.deployed or not host:at_war_with(site:owning_faction())
                     or (s.kind=="blackgrail" and not transform(s,"challenge_road"))
-                    or ((s.kind=="zoo" or s.kind=="field" or s.kind=="burrow" or s.kind=="runaway") and not close(s)) or (s.kind=="plaque" and not transform(s,"study")) then
+                    or ((s.kind=="zoo" or s.kind=="field" or s.kind=="burrow" or s.kind=="runaway" or s.kind=="muster") and not close(s)) or (s.kind=="plaque" and not transform(s,"study")) then
                     cm:kill_character(cm:char_lookup_str(c),true,true)
                     return
                 end
@@ -353,7 +356,11 @@ do
                 local raid={leader=id,force=c:military_force():command_queue_index(),target=s.key,enemy=s.owner,host=host:name()}
                 d.raids=d.raids or {}
                 d.raids[host:name()]=raid
-                if s.kind~="plaque" then
+                if s.kind=="muster" then
+                    -- Deserters are a settlement attack, with no hunt or bounty.
+                    order_attack(host,raid)
+                    return
+                elseif s.kind~="plaque" then
                     d.hunts=d.hunts or {}
                     d.hunts[s.kind]={force=raid.force,owner=s.owner,host=host:name(),region=s.key}
                     if sixth.raids[s.kind] then incident(site,sixth.raids[s.kind])

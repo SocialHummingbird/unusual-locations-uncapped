@@ -1,0 +1,41 @@
+ICON 621 929 73 64
+PANEL 695 724 400 299
+TEXT dy_title 695 725 400 47 A Squig Infestation 0
+TEXT dy_secondary_title 695 764 400 31 The Cattle Shed 0
+TEXT description_window 695 795 400 90 The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name. 0
+FX effects_list 695 885 400 142
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+building_information 695 724 400 299
+ building_info_holder 695 724 400 299
+  building_information_holder 695 724 400 299
+   smoke_holder 695 724 400 221
+    panel_smoke_t 701 729 390 216
+   dy_title 695 725 400 47 A Squig Infestation
+    hbar 705 758 380 14
+   dy_secondary_title 695 764 400 31 The Cattle Shed
+   description_window 695 795 400 90 The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name.
+   effects_list 695 885 400 142
+    building_info_generic_entry0 695 885 400 31 [[col:yellow]]Broods ready 0/3   One hatches every two turns[[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry1 695 916 400 31 [[col:white]]Growth 0 (−20 per brood)[[/col]]
+    building_info_generic_entry2 695 947 400 49 [[col:yellow]]Once per siege, all broods attack for 8% damage each[[/col]]
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 834 1012 121 3
+      in_progress_comp 834 1012 121 3
+ROW dy_title A Squig Infestation
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire brood brood nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 636x410+789+922

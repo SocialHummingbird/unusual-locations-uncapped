@@ -1,0 +1,46 @@
+ICON 621 929 73 64
+PANEL 695 497 400 526
+TEXT dy_title 695 498 400 47 The Thirteenth Bell 0
+TEXT dy_secondary_title 695 537 400 31 The Bellringers 0
+TEXT description_window 695 568 400 71 The bellringer has locked the tower and cut the rope. Tonight the bell rang again. 0
+FX effects_list 695 639 400 357
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+building_information 695 497 400 526
+ building_info_holder 695 497 400 526
+  building_information_holder 695 497 400 526
+   smoke_holder 695 497 400 221
+    panel_smoke_t 701 502 390 216
+   dy_title 695 498 400 47 The Thirteenth Bell
+    hbar 705 531 380 14
+   dy_secondary_title 695 537 400 31 The Bellringers
+   description_window 695 568 400 71 The bellringer has locked the tower and cut the rope. Tonight the bell rang again.
+   effects_list 695 639 400 357
+    building_info_generic_entry0 695 639 400 31 [[col:yellow]]Tolls 0/13   Skaven corruption 0[[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry1 695 670 400 49 [[col:green]][[col:yellow]]Each turn, Skaven corruption has a 2 in 3 chance of rising by 13. Otherwise it falls by 13.[[/col]][[/col]]
+    building_info_generic_entry2 695 719 400 68 [[col:green]][[col:yellow]]Up to three rolls per turn. Each has a chance to ring equal to the Skaven corruption percentage. The first twelve tolls each add 5 corruption.[[/col]][[/col]]
+    building_info_generic_entry3 695 787 400 31 [[col:green]]+0 gold per turn[[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry4 695 818 400 49 [[col:green]][[col:green]]Winds of Magic reserve capacity +13 for your armies in this province[[/col]][[/col]]
+    building_info_generic_entry5 695 867 400 49 [[col:green]][[col:yellow]]At zero Skaven corruption the Bell falls silent and disappears[[/col]][[/col]]
+    building_info_generic_entry6 695 916 400 49 [[col:green]][[col:red]]At 100 Skaven corruption the thirteenth toll hands this settlement to the Skaven![[/col]][[/col]]
+    building_info_generic_entry7 695 965 400 31 [[col:green]][[col:red]]Demolition costs 1,300 gold[[/col]][[/col]]
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 834 1012 120 3
+      in_progress_comp 834 1012 120 3
+ROW dy_title The Thirteenth Bell
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire bell bell nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 636x703+789+629

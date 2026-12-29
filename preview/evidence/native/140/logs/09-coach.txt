@@ -1,0 +1,58 @@
+ICON 717 1037 73 64
+PANEL 791 727 400 404
+TEXT dy_title 791 728 400 46 The Black Coach 0
+TEXT dy_secondary_title 791 766 400 32 The Count’s Retinue 0
+TEXT description_window 791 798 400 95 Each night the coach returns to the battlefield. The passenger has been dead for some time, but the servants are hopeful. 0
+FX effects_list 791 893 404 211
+FX building_info_garrison_effects 787 1047 350 57
+FX effect_icon 797 1047 24 24
+building_information 791 727 400 404
+ building_info_holder 791 727 400 404
+  building_information_holder 791 727 400 404
+   smoke_holder 791 727 400 221
+    panel_smoke_t 797 732 390 216
+   dy_title 791 728 400 46 The Black Coach
+    hbar 801 760 380 14
+   dy_secondary_title 791 766 400 32 The Count’s Retinue
+   description_window 791 798 400 95 Each night the coach returns to the battlefield. The passenger has been dead for some time, but the servants are hopeful.
+   effects_list 791 893 404 211
+    building_info_generic_entry0 791 893 400 73 [[col:green]][[col:yellow]]Each battle fought in this region fills one blood flask. Filling the third triggers a dilemma.[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry1 791 966 400 32 [[col:yellow]]Blood flasks filled 0/3[[/col]]
+    building_info_generic_entry2 791 998 400 53 [[col:red]]Vampiric corruption: +8 (local region)[[/col]]
+    building_info_garrison_effects 787 1047 350 57
+     title_parent 787 1047 388 24
+      tx_enables 825 1047 350 24 Provides garrison:
+      effect_icon 797 1047 24 24
+     entry_parent 787 1071 350 33
+      unit_1 787 1071 360 40
+       unit_name 839 1071 308 33 Black Coach
+       unit_cat_frame 811 1075 26 26
+        unit_category_icon 813 1077 22 22
+       garrison_size 797 1078 20 20 1
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 904 1120 172 3
+      in_progress_comp 904 1120 172 3
+ROW dy_title The Black Coach
+ROW unit_name Black Coach
+ROW garrison_size 1
+ROW dy_title Path to Victory Reikland
+ROW dy_title Mission Issued! Engage the Enemy
+ROW dy_title The Black Coach Altdorf
+ROW dy_title A Dwarfen Engineers’ Workshop Karaz-a-Karak
+ROW dy_title A Blood Dragon’s Challenge Helmgart
+ROW dy_title A Wyvern’s Nest Bloodpeak
+ROW dy_title The Frozen Mammoth Troll Fjord
+ROW dy_title A Doom Diver Proving Ground Gnashrak's Lair
+ROW dy_title A Pilgrims’ Encampment Montfort
+ROW dy_title A Greenskin Fightin’ Pit Barak Varr
+ROW dy_title A Refugee Quarter Essen
+ROW dy_title The Anvil That Hammers Itself Nuln
+ROW dy_title Da Great Snotling Derby Grunburg
+ROW dy_title The Ribcage of Something Enormous Weismund
+UNITS wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_vmp_veh_black_coach,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 0 nil 67000
+
+ISSUES []
+CROP 580x498+832+844

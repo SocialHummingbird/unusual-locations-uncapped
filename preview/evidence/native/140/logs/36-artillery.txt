@@ -1,0 +1,50 @@
+ITEM events 898 599 435 133 none
+ITEM event_layouts 898 599 380 1285 none
+ITEM dilemma_active 898 599 1080 743 NewState
+ITEM dilemma 548 245 1080 743 NewState
+ITEM background 558 245 1292 1138 NewState
+ITEM main_holder 788 245 1447 702 NewState
+ITEM title_holder 788 245 1060 249 NewState
+ITEM panel_smoke_t 558 253 1060 216 default
+ITEM panel_title 738 220 700 59 NewState
+ITEM button_txt 878 224 420 51 active Artillery War
+ITEM pic_holder 818 285 540 216 NewState
+ITEM dy_event_picture 898 284 380 214 NewState
+ITEM dy_movie_frame 898 284 380 214 NewState
+ITEM pic_frame 897 283 382 216 NewState
+ITEM spacer 788 496 600 12 default
+ITEM details_holder 838 508 810 227 NewState
+ITEM dy_details_text 838 514 500 180 MainState
+ITEM dy_description 838 554 500 89 MainState A Goblin in a singed leather apron has brought you a range chart. He wants to see which of you can hit the town from furthest away.
+ITEM stroke_wh3 838 509 500 180 default
+ITEM dilemma_list 568 680 1040 308 NewState
+ITEM CcoCdirEventsDilemmaChoiceDetailRecordulu_artilleryFIRST 588 695 500 115 wh3
+ITEM choice_button 638 705 400 51 active
+ITEM button_txt 675 705 325 51 active Pound them to dust
+ITEM payload_list 638 746 400 59 NewState
+ITEM CcoCampaignPayloadInfoEntry3392591152 638 746 418 59 default [[col:green]]Destroy the proving ground. You keep your artillery.[[/col]]
+ITEM CcoCdirEventsDilemmaChoiceDetailRecordulu_artillerySECOND 1088 695 500 278 wh3
+ITEM choice_button 1138 705 400 51 active
+ITEM button_txt 1175 705 325 51 active Give ’em a proper target
+ITEM payload_list 1138 746 400 222 NewState
+ITEM CcoCampaignPayloadInfoEntry3117722240 1138 746 418 222 default [[col:green]]Long Range Waaagh! Four guns join the garrison. Keep the strikes. Attrition rises to 4%. −10 Control, −20 growth, −5% building income and +30 relations with Greenskins.  Artillery recruited locally gains +20% ammunition. New Lords grant their artillery +5% range, +10% missile damage and +30% explosive damage.[[/col]]
+
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range range artillery ulu_artillery 0 nil 63500
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+
+CROP 1290x923+635+249
+
+CHOICE 2
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range waaagh nil nil 0 nil 63500
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil nil 0 nil nil

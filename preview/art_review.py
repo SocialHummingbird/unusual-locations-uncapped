@@ -11,7 +11,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from check_art import RELEASE
-from locations import LOCATIONS
+from locations import KEEPERS, LOCATIONS
 
 repo = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(repo / "tests"))
@@ -28,18 +28,20 @@ def build():
     frozen = repo / "dist-preview/r2.6/uncapped_unusual_locations.pack"
     assert sha256(frozen.read_bytes()).hexdigest() == RELEASE
     old = dict(scripts(frozen, 3, re.compile(".*")))
+    release = dict(scripts(repo / "dist-preview/r2.7" / frozen.name, 3, re.compile(".*")))
     before = output / "before"
     before.mkdir(exist_ok=True)
     entries = defaultdict(list)
     for ledger in sorted(repo.glob("art/batch-*/exports.json")):
         for row in json.loads(ledger.read_text()):
-            folder = ledger.parent
-            archived = output / "released" / folder.name
-            if (archived / row["path"]).is_file():
-                folder = archived
-                row["sha256"] = sha256((folder / row["path"]).read_bytes()).hexdigest()
-                if row["pixels"] == [60, 130]:
-                    row.pop("also_packed_as", None)
+            if row["path"] == f"ui/units/icons/{KEEPERS}.png":
+                continue  # The Keepers arrived after both of these releases.
+            folder = output / "released" / ledger.parent.name
+            image = (folder / row["path"]).read_bytes()
+            assert image == release[row["path"]] and (folder / row["source"]).is_file()
+            row["sha256"] = sha256(image).hexdigest()
+            if row.get("also_packed_as") not in release:
+                row.pop("also_packed_as", None)
             entries[row["site"]].append((row, folder))
     page = [
         """<!doctype html>

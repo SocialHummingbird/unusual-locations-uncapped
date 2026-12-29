@@ -1,0 +1,66 @@
+ICON 717 1037 73 64
+PANEL 791 583 400 548
+TEXT dy_title 791 584 400 46 Mad Cap Mushroom Caverns 0
+TEXT dy_secondary_title 791 622 400 32 Mad Cap Growers 0
+TEXT description_window 791 654 400 95 A Night Goblin offers the court wizard a handful of scarlet mushrooms. The wizard has already paid for a second helping. 0
+FX effects_list 791 749 404 355
+FX building_info_contextual_effect_entry0 791 960 410 91
+FX tx_effect_requirement 801 960 400 18
+FX effect_list 801 978 400 73
+FX entry_effect0 801 978 400 73
+FX building_info_garrison_effects 787 1047 350 57
+FX effect_icon 797 1047 24 24
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+building_information 791 583 400 548
+ building_info_holder 791 583 400 548
+  building_information_holder 791 583 400 548
+   smoke_holder 791 583 400 221
+    panel_smoke_t 797 588 390 216
+   dy_title 791 584 400 46 Mad Cap Mushroom Caverns
+    hbar 801 616 380 14
+   dy_secondary_title 791 622 400 32 Mad Cap Growers
+   description_window 791 654 400 95 A Night Goblin offers the court wizard a handful of scarlet mushrooms. The wizard has already paid for a second helping.
+   effects_list 791 749 404 355
+    building_info_generic_entry0 791 749 400 53 [[col:green]][[col:green]]Winds of Magic reserve capacity +20 for all armies in this province[[/col]][[/col]]
+    building_info_generic_entry1 791 802 400 53 [[col:green]][[col:red]]Miscast chance +20% for all spellcasters in those armies[[/col]][[/col]]
+    building_info_generic_entry2 791 855 400 32 [[col:red]]Control: -5[[/col]]
+    building_info_generic_entry3 791 887 400 73 [[col:green]]Chance of Winds of Magic increasing in strength when changing: +20% (local province)[[/col]]
+    building_info_contextual_effect_entry0 791 960 410 91
+     tx_effect_requirement 801 960 400 18 When population surplus is 4 or more
+     effect_list 801 978 400 73
+      entry_effect0 801 978 400 73 [[col:green]][[col:yellow]]The growers will present a dilemma. Your choice can give new spellcasters in this province a permanent trait.[[/col]][[/col]]
+    building_info_garrison_effects 787 1047 350 57
+     title_parent 787 1047 388 24
+      tx_enables 825 1047 350 24 Provides garrison:
+      effect_icon 797 1047 24 24
+     entry_parent 787 1071 350 33
+      unit_1 787 1071 360 40
+       unit_name 839 1071 308 33 Night Goblins (Fanatics)
+       unit_cat_frame 811 1075 26 26
+        unit_category_icon 813 1077 22 22
+       garrison_size 797 1078 20 20 1
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 951 1120 78 3
+      in_progress_comp 951 1120 78 3
+ROW dy_title Mad Cap Mushroom Caverns
+ROW entry_effect0 [[col:green]][[col:yellow]]The growers will present a dilemma. Your choice can give new spellcasters in this province a permanent trait.[[/col]][[/col]]
+ROW unit_name Night Goblins (Fanatics)
+ROW garrison_size 1
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_grn_inf_night_goblin_fanatics,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire caps caps nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 580x667+832+675

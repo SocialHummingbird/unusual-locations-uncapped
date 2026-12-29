@@ -1,0 +1,278 @@
+first tick wh2_main_skv_clan_moulder
+GAME wh2_main_skv_clan_moulder 1 wh3_main_combi_region_hell_pit 9000 trial
+served 467
+102 wh2_dlc16_skv_throt_the_unclean wh3_main_combi_region_hell_pit false 687 804
+OWN wh3_main_combi_region_hell_pit wh2_main_skv_clan_moulder
+0 wh2_main_special_settlement_hellpit_1
+1 wh2_main_skv_clanrats_1
+2 empty
+3 empty
+4 empty
+5 empty
+6 empty
+7 empty
+8 empty
+9 empty
+START wh3_main_combi_region_hell_pit 102
+province wh3_main_combi_region_hell_pit wh2_main_skv_clan_moulder
+CURRENCY skv_mutagen 100
+CURRENCY skv_growth_vat 60
+CURRENCY skaven_food 52
+UNIT 102 468 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 470 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+DEBUG function: 00000000E196A8B0
+ok
+ok
+OWN wh3_main_combi_region_hell_pit wh2_main_skv_clan_moulder
+0 wh2_main_special_settlement_hellpit_2
+1 wh2_main_skv_clanrats_2
+2 empty
+3 empty
+4 empty
+5 empty
+6 empty
+7 empty
+8 empty
+9 empty
+CURRENCY skv_mutagen 100
+ok
+tutorial_halo_group 595 404 1409 681 NewState
+tutorial_halo_circle 1972 1053 32 32 default
+button_skip_frame 2095 1060 57 75 default
+button_skip 2099 1060 56 80 active
+button_skip_frame 2095 1060 57 75 default
+button_skip 2099 1060 56 80 active
+ok
+CLICK ^button_skip$ 1 button_skip active 2099 1060
+ok
+button_skip_frame 2095 1060 57 75 default
+button_skip 2099 1060 56 80 active
+tutorial_halo_group 595 404 1417 689 NewState
+tutorial_halo_circle 1963 1044 49 49 default
+advice_text_panel 107 63 370 160 NewState
+ok
+CLICK ^button_skip$ 1 button_skip active 2099 1060
+ok
+button_skip_frame 2095 1060 57 75 default
+button_skip 2099 1060 56 80 active
+tutorial_halo_group 595 404 1416 688 NewState
+tutorial_halo_circle 1964 1045 47 47 default
+advice_text_panel 107 63 370 160 NewState
+button_flesh_lab 2099 997 83 66 active
+flesh_lab_top_bar 1147 -4 241 69 NewState
+text_pointer_flesh_lab_button 1710 957 300 135 semitransparent
+text_pointer_flesh_lab_button_line_parent 1710 1089 400 75 NewState
+ok
+tutorial_halo_group 595 404 1 1 NewState
+advice_text_panel 107 63 370 160 NewState
+ok
+10_INFANTRY 926 504 86 72
+hex_item 926 504 92 78
+button_close 938 487 30 30
+tutorial_halo_circle 928 477 50 50
+highlight_dummy 693 68 790 84 default
+fullscreen_highlight 0 0 2176 1224 NewState
+button_show_advice 56 2 38 38 inactive
+advice_interface 0 50 650 308 NewState
+advice_text_panel 107 63 370 160 NewState
+ok
+button_close 1060 1168 56 56 active
+button_close 938 487 30 30 active
+ok
+TOUR 938 487
+TOUR 1446 707
+TOUR 1006 659
+TOUR 1301 667
+TOUR 373 540
+TOUR 1451 266
+TOUR 809 822
+button_close 1060 1168 56 56 active
+tutorial_halo_group 595 404 1 1 NewState
+ok
+ok
+ACCEPT
+button_recruitment 1003 1163 55 55 active
+ok
+ok
+SAVED skv-start
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ok
+wh2_main_skv_inf_clanrat_spearmen_1_recruitable 789 714 87 184 active
+wh2_main_skv_inf_clanrats_1_recruitable 870 714 87 184 active
+wh2_main_skv_inf_clanrat_spearmen_0_recruitable 951 714 87 184 active
+wh2_main_skv_inf_clanrats_0_recruitable 1032 714 87 184 active
+wh3_dlc29_skv_inf_pusbags_recruitable 1113 714 87 184 active
+wh2_main_skv_inf_skavenslave_spearmen_0_recruitable 1194 714 87 184 active
+wh2_main_skv_inf_skavenslaves_0_recruitable 1275 714 87 184 active
+wh2_main_skv_inf_skavenslave_slingers_0_recruitable 1356 714 87 184 active
+ok
+wh2_main_skv_inf_clanrats_1_recruitable 870 714 87 184 active
+ok
+wh2_main_skv_inf_clanrats_1_recruitable 870 714 87 184 hover
+CLICK clanrats_1_recruitable$ 1 wh2_main_skv_inf_clanrats_1_recruitable hover 870 714
+ok
+QUEUE 1 1 0 53650
+QueuedLandUnit 0 1358 1022 60 130 queued
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 1003 1163
+SITE wh3_main_combi_region_hell_pit ice ice 0
+PHASE ice thaw wh3_main_combi_region_hell_pit
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ok
+wh2_main_skv_inf_clanrats_1_recruitable 870 714 87 184 active
+ok
+wh2_main_skv_inf_clanrats_1_recruitable 870 714 87 184 hover
+CLICK clanrats_1_recruitable$ 1 wh2_main_skv_inf_clanrats_1_recruitable hover 870 714
+ok
+QUEUE 1 2 0 53300
+QueuedLandUnit 0 1328 1022 60 130 queued
+QueuedLandUnit 1 1388 1022 60 130 queued
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 1003 1163
+ok
+ok
+SAVED skv-orders
+player wh2_main_skv_clan_moulder 1
+ok
+ACCEPT
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 1 wh2_main_skv_clan_moulder
+COMPLETED 2 wh2_main_skv_inf_clanrats_1 9223 province_recruitment 0
+COMPLETED 2 wh2_main_skv_inf_clanrats_1 9224 province_recruitment 0
+LOCALTURN 2 wh2_main_skv_clan_moulder
+REVIEW wh3_main_combi_region_hell_pit wh2_main_skv_clan_moulder ice thaw nil nil 0 nil 55192
+ok
+ACCEPT
+ACCEPT
+UNIT 102 468 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 470 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 9223 wh2_main_skv_inf_clanrats_1 province_recruitment 0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 9224 wh2_main_skv_inf_clanrats_1 province_recruitment 0 25,24,22,55,42,10,26,-,-,-,-,-,- 0
+QUEUE 2 0 0 55192
+ok
+CURRENCY skv_mutagen 100
+button_flesh_lab 2099 997 83 66 active
+ok
+LandUnit 0 728 1022 wh2_dlc16_skv_cha_throt_the_unclean_0 nil
+LandUnit 1 788 1022 wh2_main_skv_inf_skavenslave_spearmen_0 nil
+LandUnit 2 848 1022 wh2_main_skv_inf_clanrats_1 nil
+LandUnit 3 908 1022 wh2_main_skv_inf_clanrats_1 nil
+LandUnit 4 968 1022 wh2_main_skv_inf_clanrats_1 nil
+LandUnit 5 1028 1022 wh2_main_skv_inf_clanrats_1 nil
+LandUnit 6 1088 1022 wh2_main_skv_inf_night_runners_1 nil
+LandUnit 7 1148 1022 wh2_main_skv_inf_night_runners_1 nil
+LandUnit 8 1208 1022 wh2_dlc16_skv_mon_rat_ogre_mutant nil
+LandUnit 9 1268 1022 wh2_dlc16_skv_mon_wolf_rats_0 nil
+LandUnit 10 1328 1022 wh2_dlc16_skv_mon_wolf_rats_0 nil
+LandUnit 11 1388 1022 wh2_main_skv_mon_rat_ogres nil
+ok
+ok
+SAVED skv-lab
+CLICK ^button_flesh_lab$ 1 button_flesh_lab active 2099 997
+ok
+CcoCampaignUnit9223 968 805 60 178 active
+CcoCampaignUnit9224 1028 805 60 178 active
+1_INFANTRY 713 636 86 72 active
+ok
+button_infantry_augments 718 93 240 46 selected
+1_INFANTRY 713 636 86 72 active
+2_INFANTRY 855 636 86 72 active
+3_INFANTRY 997 636 86 72 active
+4_INFANTRY 784 592 86 72 active
+5_INFANTRY 926 592 86 72 active
+6_INFANTRY 713 548 86 72 active
+7_INFANTRY 855 548 86 72 active
+8_INFANTRY 997 548 86 72 active
+9_INFANTRY 784 504 86 72 active
+10_INFANTRY 926 504 86 72 active
+11_INFANTRY 713 460 86 72 active
+12_INFANTRY 855 460 86 72 active
+13_INFANTRY 997 460 86 72 active
+14_INFANTRY 784 416 86 72 active
+15_INFANTRY 926 416 86 72 active
+16_INFANTRY 713 372 86 72 active
+17_INFANTRY 855 372 86 72 active
+18_INFANTRY 997 372 86 72 active
+ok
+CLICK ^ccocampaignunit9223$ 1 CcoCampaignUnit9223 active 968 805
+ok
+CLICK ^2_infantry$ 1 2_INFANTRY active 855 636
+ok
+button_confirm 1127 682 312 51 active
+button_txt 1164 682 237 51 active
+LISTEN function: 00000000E196A8B0 2
+ok
+CURRENCY skv_mutagen 100
+button_confirm 1127 682 312 51 active
+hex_item 713 636 92 78 active
+hex_item 855 636 92 78 active_selected
+hex_item 997 636 92 78 active
+hex_item 784 592 92 78 locked
+hex_item 926 592 92 78 locked
+hex_item 713 548 92 78 locked
+hex_item 855 548 92 78 locked
+hex_item 997 548 92 78 locked
+hex_item 784 504 92 78 locked
+hex_item 926 504 92 78 locked
+hex_item 713 460 92 78 locked
+hex_item 855 460 92 78 locked
+hex_item 997 460 92 78 locked
+hex_item 784 416 92 78 locked
+hex_item 926 416 92 78 locked
+hex_item 713 372 92 78 locked
+hex_item 855 372 92 78 locked
+hex_item 997 372 92 78 locked
+ok
+LAB_ROLL 406 5 false
+LAB_PURCHASE 9223 wh2_dlc16_throt_flesh_lab_inf_aug_1
+button_confirm 1127 682 312 51 inactive
+CURRENCY skv_mutagen 75
+UNIT 102 468 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 470 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 9223 wh2_main_skv_inf_clanrats_1 province_recruitment 0 45,24,22,45,42,10,26,-,-,-,-,-,- 1 wh2_dlc16_throt_flesh_lab_inf_aug_1
+UNIT 102 9224 wh2_main_skv_inf_clanrats_1 province_recruitment 0 25,24,22,55,42,10,26,-,-,-,-,-,- 0
+ok
+CLICK ^ccocampaignunit9224$ 1 CcoCampaignUnit9224 active 1028 805
+ok
+LAB_ROLL 406 5 false
+LAB_PURCHASE 9224 wh2_dlc16_throt_flesh_lab_inf_aug_1
+augment_instability_effect 1268 805 60 130 inactive
+CURRENCY skv_mutagen 50
+UNIT 102 468 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 470 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 9223 wh2_main_skv_inf_clanrats_1 province_recruitment 0 45,24,22,45,42,10,26,-,-,-,-,-,- 1 wh2_dlc16_throt_flesh_lab_inf_aug_1
+UNIT 102 9224 wh2_main_skv_inf_clanrats_1 province_recruitment 0 45,24,22,55,42,10,26,-,-,-,-,-,- 1 wh2_dlc16_throt_flesh_lab_inf_aug_1
+DETAIL 9224 88 resistance_magic:Spell resistance: [[col:green]]+15%[[/col]],attrition_immunity:Resilience,hide_forest:Hide (forest),wh2_main_unit_passive_strength_in_numbers:Strength in Numbers,wh2_main_unit_passive_scurry_away:Scurry Away!
+weapon_damage Base Weapon Damage: 20  Armour-Piercing Weapon Damage: 6
+missile_damage_over_time -
+ok
+CcoCampaignUnit9224 1028 805 60 266
+dy_number 1035 895 17 17 1
+insanity_holder 1028 935 59 48
+ok
+CLICK ^ccocampaignunit9224$ 1 CcoCampaignUnit9224 selected 1028 805
+ok
+LAB_ROLL 406 10 false
+LAB_PURCHASE 9224 wh2_dlc16_throt_flesh_lab_inf_aug_0
+CURRENCY skv_mutagen 25
+UNIT 102 468 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 470 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 9223 wh2_main_skv_inf_clanrats_1 province_recruitment 0 45,24,22,45,42,10,26,-,-,-,-,-,- 1 wh2_dlc16_throt_flesh_lab_inf_aug_1
+UNIT 102 9224 wh2_main_skv_inf_clanrats_1 province_recruitment 0 45,24,22,55,42,10,26,-,-,-,-,-,- 2 wh2_dlc16_throt_flesh_lab_inf_aug_0,wh2_dlc16_throt_flesh_lab_inf_aug_1
+ok
+CLICK ^ccocampaignunit9223$ 1 CcoCampaignUnit9223 active 968 805
+ok
+LAB_ROLL 406 10 false
+LAB_PURCHASE 9223 wh2_dlc16_throt_flesh_lab_inf_aug_0
+CURRENCY skv_mutagen 0
+UNIT 102 468 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 470 wh2_main_skv_inf_clanrats_1  0 25,24,22,45,42,10,26,-,-,-,-,-,- 0
+UNIT 102 9223 wh2_main_skv_inf_clanrats_1 province_recruitment 0 45,24,22,45,42,10,26,-,-,-,-,-,- 2 wh2_dlc16_throt_flesh_lab_inf_aug_0,wh2_dlc16_throt_flesh_lab_inf_aug_1
+UNIT 102 9224 wh2_main_skv_inf_clanrats_1 province_recruitment 0 45,24,22,55,42,10,26,-,-,-,-,-,- 2 wh2_dlc16_throt_flesh_lab_inf_aug_0,wh2_dlc16_throt_flesh_lab_inf_aug_1
+ok
+CLICK ^button_close$ 1 button_close active 1060 1168
+ok
+ok
+SAVED skv-two

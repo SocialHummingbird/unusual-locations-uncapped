@@ -17,6 +17,8 @@ class Notice:
     detail: str = ""
     condition: str = ""
     live: bool = False
+    heading: str = ""
+    recruitment: str = ""
 
 
 def decision(key, text, condition="", detail=""):
@@ -32,8 +34,8 @@ def benefit(key, text, icon, detail="", condition=""):
     return Notice(key, text, icon, "green", detail, condition)
 
 
-def danger(key, text, icon="attrition", detail="", condition=""):
-    return Notice(key, text, icon, "red", detail, condition)
+def danger(key, text, icon="attrition", detail="", condition="", *, heading=""):
+    return Notice(key, text, icon, "red", detail, condition, heading=heading)
 
 
 def hint(key, text, detail="", condition=""):
@@ -52,7 +54,25 @@ CONDITIONS = {
 # One name for each distinct defender. Count duplicates from the building's
 # armed citizenry list, including units that share a card but have different keys.
 STORIES = {
-    "company": "The pay chest is empty. The names on the muster roll have been written in ink this time.",
+    "workshop": "The ranges are entered in chalk. The grudges are entered in ink.",
+    "dragon": "The knight has held the ford since the death of the last Count. He was the last Count.",
+    "nest": "The watchman has been issued with a long pole and a shorter term of service.",
+    "ice": "The cutters are paid by the tusk. The lookouts are paid by the hour.",
+    "range": "The record for the longest flight is still disputed. The pilot has yet to return.",
+    "pilgrims": "Every pilgrim brings a candle. Very few think to bring their supper.",
+    "pit": "The only rule is that the winner must be able to climb out.",
+    "anvil": "It works by day and by night. On holy days it hammers rather more quietly.",
+    "derby": "There is a prize for the first wagon home. So far the stewards have only had to pay for the wheels.",
+    "ribs": "For a penny, the sexton will let you climb the smallest rib. For twopence, he will lend you a rope.",
+    "coach": "Each night the coach returns to the battlefield. The passenger has been dead for some time, but the servants are hopeful.",
+    "exchange": "The salvagers take only from the dead. The better a man’s boots, the less particular they are on this point.",
+    "observatory": "The roof turns to follow the stars. On a clear night you can see the stars turn to follow the roof.",
+    "beacon": "The wreckers tend their beacon with all the diligence of the harbour watch, lest any richly laden merchantman pass the reef in safety.",
+    "loaf": "Long before the ovens are lit, the hungry throng the bakehouse steps, for the guild dispenses its loaves at the governor’s expense.",
+    "muster": "Yesterday’s casualties have reported for duty. The quartermaster would like to know whether to pay their arrears.",
+    "stromfels": "The priest promises safe passage. He won’t say what happened to the last man who refused to pay.",
+    "scrap": "The Gnoblars have bought every broken sword for miles around. They’ve no intention of mending them.",
+    "company": "The company has never deserted, complained about its rations or requested leave. Several of the wives have, however, raised objections.",
     "growers": "The court wizard has taken to wearing a hood. His new assistants are very particular about the light.",
     "squigs": "The growers have fled. The Squigs ate the last of the props yesterday.",
     "crypt": "The cemetery register lies open on the gatepost. Someone is ticking off the names as they leave.",
@@ -90,7 +110,7 @@ STORIES = {
     "strain": "A second ladle hangs beside the pot. There’s a queue for seconds.",
     "chapter": "A fresh register lies open by the fire. The first page is already full.",
     "consecrated": "New bearers have shouldered the altar. The voice that answers is their own.",
-    "free": "The bread still comes out hot at dawn. The governor hasn’t seen a bill in weeks.",
+    "free": "The millers deliver their flour and the carters their firewood, yet neither has called upon the governor for payment in quite some time.",
     "launcher": "The Gnoblars have run out of scrap. The governor has taken to counting his cutlery.",
     "retinue": "The carriage curtains are open. A footman is counting the guests.",
     "remains": "Three men stand watch over the ashes. None will take the night watch alone.",
@@ -98,15 +118,40 @@ STORIES = {
 
 # Discovery text stays separate from the short, italic building description.
 DISCOVERY = {
-    "coach": "A Black Coach guards the settlement. Each battle in the region fills a blood flask. The third brings a decision.",
-    "dragon": "Your armies starting here lose 50% movement. One of your Lords can answer the challenge here from your next turn.",
+    "muster": "The first of the headstones has just been delivered.",
+    "stromfels": "According to the harbourmaster’s accounts, it was paid for by a ship due in on Thursday.",
+    "scrap": "Two of them are now pacing out the distance to his office.",
+    "exchange": "Their owners have enquired how soon you mean to give battle, and whether your men will be wearing their good armour.",
+    "observatory": "They are rather less pleased to report that the discovery appears to be mutual.",
+    "beacon": "Whatever the truth of the matter, the number of merchant vessels foundering upon the nearby reefs has increased considerably. "
+              "Curiously, so too have the fortunes of the local merchants.\n\n"
+              "The harbourmaster has recently acquired a rather splendid new residence.",
+    "loaf": "The Guild of Bakers has pledged a loaf to every household in need. "
+            "The master baker sends his first bill, with his warmest thanks for your generosity.",
+    "coach": "The ostler is quite certain he buried this pair yesterday.",
+    "workshop": "The youngest of the engineers suggests that you stand well back.",
+    "dragon": "His squire enquires whether you have brought a purse.",
+    "ice": "One of the cutters has asked if he might be excused the use of a hammer.",
+    "range": "A third Goblin has volunteered to find out. His mates are winding back the sling.",
+    "pilgrims": "He has put the bread on your account.",
+    "pit": "The governor has been invited to open the proceedings.",
+    "refugees": "Every morning someone comes to see if a neighbour has arrived.",
+    "anvil": "In evidence they have submitted a breastplate, still warm.",
+    "derby": "The baker has lodged an objection. He was under the impression that the first lap was the last.",
+    "ribs": "This morning, the bellringer handed in his notice.",
     "cairn": "Three Slayers stand guard. Your next victory in the province starts a hunt. Expect a hostile army.",
-    "nest": "Each of your victories in this or an adjacent province hatches an egg. The third hatch brings a decision.",
+    "nest": "On the opposite slope, a party of Orcs is making the ascent. Each is carrying a saddle.",
     "field": "Another regiment of Grave Guard joins the garrison each turn, up to four. On the following turn, whoever called the roll will have an answer.",
 }
 
 
 def flavour(item):
+    if item.key == "refugees":
+        return "The gatekeeper has put up another row of hooks."
+    if item.key == "charter_def":
+        return "The fletchers have asked for a lock on the well. They have supplied their own key."
+    if item.key == "charter_wef":
+        return "A copse has sprung up inside the walls. At roll call, it answers."
     if item.key.startswith("charter_"):
         return "The keys still hang by the gate. One by one they are finding new doors."
     return STORIES.get(item.key, item.story)
@@ -116,22 +161,39 @@ def discovery(item):
     return item.story + "\n\n" + DISCOVERY.get(item.key, item.rules)
 
 
+def local_training(key, effects, who="units", icon="army", extra=""):
+    return Notice(key, f"{effects}\n({who} recruited locally in this province)", icon, "green",
+                  "Training is fixed when the order is placed. The regiment keeps it when it moves or changes armies." + extra,
+                  recruitment=effects)
+
+
+def teacher(key, effect, trait, who="Lords"):
+    return benefit(key, f"{who} recruited in this province {effect}", "general_ability",
+                   f"Trait gained: {trait}. Only newly recruited {who} gain this trait. "
+                   "It stays with the character. Army effects apply to both new and existing units.")
+
+
 NOTICES = {
     "beacon": [
-        danger("wrecks", f"Attrition {ATTRITION}% per turn for all armies at sea off this port, including your own. Docked armies are safe.",
-               detail="Only the sea region served by this port is affected. A Temple of Manann protects its owner’s armies."),
+        danger("wrecks", f"Causes {ATTRITION}% attrition per turn to all armies in the neighbouring sea region (excluding armies in port)",
+               detail="All armies, regardless of allegiance, suffer attrition at the beginning of their faction’s turn. "
+                      "Armies under the protection of a Temple of Manann are exempt."),
     ],
     "exchange": [
-        benefit("salvage", "Post-battle loot +50% for your armies in this province", "treasury"),
-        live("wagons", "Wagons filled in region effects", "treasury"),
-        decision("exchange", "Each of your victories in this province fills a wagon. Three full wagons or resettling the last ruin trigger a dilemma. If all wagons are empty, the traders leave without paying."),
+        benefit("exchange_loot", "Income from post-battle loot: +50%\n(your armies in this province)", "treasury"),
+        live("wagons", "Each of your victories in this province fills a wagon. (Wagons filled: 0/3)", "treasury"),
+        decision("exchange", "Once all three wagons are filled, or the last ruined settlement in the province is colonised, the salvagers will offer you their spoils."),
+        hint("exchange_price", "Each filled wagon may be exchanged for a Magic Standard or 1,500 gold."),
+        live("exchange_empty", "If the last ruin is resettled before your first victory, the salvagers will leave empty-handed.", "diplomacy"),
     ],
     "observatory": [
-        danger("alignment", f"{ALIGNMENT}% chance each turn of +100 Tzeentch corruption for one turn. "
-               "All susceptible Lords leading armies in this region then gain the Corrupted by Tzeentch trait, even enemies.",
-               "corruption_tzeentch", "One roll at the start of the settlement owner’s turn affects all eligible Lords, even below 50 Tzeentch corruption. "
-               "Warriors of Chaos, Norsca, Beastmen, Daemons of Chaos, Tzeentch and Chaos Dwarfs are exempt."),
-        benefit("winds", "Winds of Magic reserve capacity +30 for five turns for your armies starting here",
+        danger("alignment", f"{ALIGNMENT}% chance at the start of your turn for Tzeentch corruption to surge "
+               "and Lords in this region to gain a negative trait.",
+               "corruption_tzeentch", "A single roll affects all eligible Lords leading armies in this region, "
+               "friend or foe, even at 0 Tzeentch corruption. "
+               "Warriors of Chaos, Norsca, Beastmen, Daemons of Chaos, Tzeentch and Chaos Dwarfs are immune.",
+               heading="An Unfortunate Alignment"),
+        benefit("winds", "Winds of Magic reserve capacity: +30 for 5 turns\n(your armies starting their turn in this region)",
                 "magic", condition="TzeentchCorruption50"),
     ],
     "lanterns": [
@@ -141,11 +203,13 @@ NOTICES = {
         live("lit", "Ambush defence +50% for your armies starting here", "icon_effects_ambush",
              colour="green", condition="PublicOrderGreaterThan50"),
     ],
-    "muster": [decision("muster", "A dilemma follows after 5 turns, or sooner if you successfully defend this settlement")],
+    "muster": [decision("muster", "Pay Parade in 5 turns, or sooner if you successfully defend this settlement. Arrears due: 2,000 gold")],
+    "company": [benefit("company_winds", "Winds of Magic reserve capacity: +10\n(all Vampire Counts armies in this province, including enemies)", "magic")],
     "stromfels": [
-        hint("blessing", "At turn start, one of your Lords in this province gains the Seafarer and Master & Commander traits at full rank",
-             "The shrine chooses at random among Lords leading armies who lack either trait at full rank."),
-        hint("departure", "The shrine waits for an eligible Lord, chooses one at random and then closes"),
+        hint("blessing", "At the start of your turn, one of your Lords in this province will gain traits associated with this location.",
+             "One Lord leading an army in this province is chosen at random. Lords who already have both traits "
+             "at full rank are excluded. If no Lord qualifies, the shrine will wait."),
+        hint("departure", "This location will then be removed."),
     ],
     "crown": [
         benefit("crown_ambush", "Ambush success +10% for all armies in this province, including enemies", "icon_effects_ambush"),
@@ -177,7 +241,8 @@ NOTICES = {
                 "The Vampire Counts and Vampire Coast cannot use the Raise Dead button here."),
     ],
     "crypt": [benefit("bodies", "Corpses +100 per turn in this province", "corruption_vampiric")],
-    "workshop": [decision("workshop", f"A dilemma follows after {WORKSHOP_IDLE} turns without completing an artillery order in this province. A completed order resets the count.")],
+    "workshop": [decision("workshop", f"After {WORKSHOP_IDLE} turns without recruiting artillery in this province, a dilemma will be triggered.",
+                          detail="Completing an artillery order resets the count. Placing or cancelling an order has no effect.")],
     "akshina": [
         benefit("expose", "Enemy ambushes exposed here and in adjacent regions at turn start", "icon_effects_ambush"),
         danger("kislev", "Kislevite factions can see your armies here", "cult"),
@@ -196,7 +261,7 @@ NOTICES = {
         live("challenge", "From next turn, a dilemma awaits the first of your Lords here", "diplomacy"),
     ],
     "keep": [
-        benefit("duellists", "Melee attack and melee defence +10% permanently for units recruited in this province", "melee"),
+        local_training("duellists", "Melee attack and melee defence: +10%", icon="melee"),
     ],
     "dancers": [
         benefit("dance", "Ambush defence +40% for your armies in this region", "icon_effects_ambush"),
@@ -269,17 +334,24 @@ NOTICES = {
         decision("nest", "Each of your victories in this or an adjacent province hatches an egg. The third hatch triggers a dilemma."),
         live("hatchlings", "Each of the first two adds a Feral Wyvern to the garrison, +3 Exotic Animals, −15 growth and −3 Control", "army"),
     ],
-    "eyrie": [benefit("eyrie", "Flying units recruited in this province gain +20% speed and +25 charge bonus permanently", "army")],
+    "eyrie": [
+        local_training("eyrie", "Charge bonus: +25%", "flying units", "melee"),
+        teacher("wyvern_training", "grant +20% Speed to flying units in their army", "Raised Amongst Wyverns"),
+    ],
     "roosted": [benefit("wyvern", "Recruit the Crag-Eater as a Regiment of Renown", "unit_capacity")],
     "tank": [decision("tank", "End a turn here with two or more cavalry or chariot units in one army to trigger a dilemma next turn")],
     "blockhouse": [benefit("ammo", "Ammunition +50% when defending this settlement", "artillery")],
     "ice": [hint("thaw", "A battle here involving artillery on either side frees the Mammoth. It joins the garrison and the gold and trade goods stop.")],
-    "thaw": [live("mammoth", "Norscan chieftains can hire another Regiment of Renown", "unit_capacity"), benefit("tusk", "Units recruited in this province gain Immunity to Psychology", "defence")],
+    "thaw": [
+        local_training("tusk", "Leadership: +10", icon="defence"),
+        teacher("mammoth_training", "grant Immune to Psychology and +5 Bonus vs. Large to their army", "Seen Bigger"),
+        live("mammoth", "Unit capacity: +1 for Soulcrusher", "unit_capacity", colour="green"),
+    ],
     "range": [decision("range", "End a turn with artillery garrisoned in this settlement to trigger a dilemma next turn")],
     "waaagh": [
-        benefit("gun_range", "Range +5% and ammunition +10% for artillery recruited in this province", "artillery"),
-        benefit("gun_damage", "Missile damage +10% and splash damage +30% for the same artillery", "artillery"),
-        danger("gun_accuracy", "Accuracy −30% for that artillery. All five changes are permanent.", "artillery"),
+        local_training("gun_ammo", "Ammunition: +20%", "artillery units", "artillery"),
+        teacher("gun_damage", "grant +5% range, +10% missile damage and +30% explosive damage to artillery in their army",
+                "Goblinoid Ballistics"),
     ],
     "saint": [decision("saint", "A visit from a non-player Empire, Bretonnian or Kislevite army triggers a dilemma while a religious building stands here")],
     "field": [
@@ -296,7 +368,8 @@ NOTICES = {
     ],
     "pilgrims": [hint("vigil", "The pilgrims will consecrate this site if you successfully defend the settlement or Grail Knights end a later turn here")],
     "chapel": [
-        benefit("blades", "Cavalry recruited in this province gain Magical Attacks and +20 charge bonus permanently", "melee"),
+        local_training("blades", "Charge bonus: +30%", "cavalry units", "melee"),
+        teacher("chapel_training", "grant Magical Attacks to cavalry in their army", "Blessed Lances"),
         live("chivalry", "Bretonnia gains 2 Chivalry per turn", "diplomacy", colour="green"),
     ],
     "cauldron": [decision("cauldron", "A dilemma will decide the fate of the brew", "NurgleCorruption50")],
@@ -304,10 +377,13 @@ NOTICES = {
     "hospital": [benefit("hospital", "Your armies and settlements in this province are protected from hostile plagues", "plague",
                         "Harmful symptoms are suppressed. The infection and its notification may remain.")],
     "pit": [
-        live("champions", "Recruits trained in region effects", "experience"),
-        benefit("pit_rank", "Local melee infantry recruits in this province gain +2 ranks", "experience"),
-        benefit("winner", "Every third recruit gains +5 ranks instead and permanent Frenzy", "melee"),
-        live("prize", "The first champion earns one extra recruitment slot for Krimson Killerz", "unit_capacity"),
+        benefit("pit_rank", "Recruit rank: +2 for melee infantry recruited locally in this province", "experience"),
+        live("champions", "Melee infantry trained: 0/3", "experience",
+             "Every third local melee infantry unit to finish training gains +5 ranks instead of +2. Cancelled orders, global recruitment and instant hires do not count."),
+        benefit("winner", "Every third unit gains +5 ranks instead", "experience"),
+        benefit("pit_training", "Lords and Heroes recruited in this province gain Pit Fighter", "general_ability",
+                "Lords grant Frenzy to melee infantry in their army. Heroes gain Frenzy themselves. The trait stays with the character."),
+        live("prize", "The first champion grants +1 unit capacity for Krimson Killerz", "unit_capacity", colour="green"),
     ],
     "residence": [
         decision("residence", "End a turn here with a Hero outside an army to trigger a dilemma next turn. The Hero gains 4,000 experience once and can earn a permanent trait."),
@@ -333,25 +409,36 @@ NOTICES = {
         benefit("reserve_winds", "Winds of Magic reserve capacity +30 in this province", "magic"),
         benefit("mages", "Spellcaster recruit rank +5 in this province", "experience"),
     ],
-    "charter_def": [benefit("poison", "Missile infantry recruited in this province gain Poison Attacks permanently", "army")],
-    "charter_wef": [benefit("stalk", "Missile infantry recruited in this province gain Stalk and Vanguard Deployment permanently", "army")],
+    "charter_def": [
+        local_training("def_shot", "Base missile damage: +20%", "missile infantry"),
+        teacher("poison", "grant Poison Attacks to missile infantry in their army while embedded", "Druchii Fletching", "Heroes"),
+    ],
+    "charter_wef": [
+        local_training("wef_ammo", "Ammunition: +20%", "missile infantry"),
+        teacher("stalk", "grant Stalk and Vanguard Deployment to missile infantry in their army while embedded", "Forest Ways", "Heroes"),
+    ],
     "charter_lzd": [benefit("terrain", "Your armies in this province ignore mountain and swamp attrition", "defence")],
     "warshrine": [
         live("favours", "Enemy armies destroyed in region effects", "chaos_gifts"),
         live("voice", "Destroy three enemy field armies anywhere, then end a turn here with a Lord to trigger a dilemma. That Lord will gain a permanent trait.", "diplomacy",
              "Each field army destroyed earns one Favour. Retreating armies and garrisons do not count."),
     ],
-    "loaf": [decision("loaf", "The bakers will present a dilemma at the start of your turn", "PublicOrderGreaterThan25")],
-    "free": [hint("follow_up", "A further event follows 10–20 turns after you accept the offer")],
+    "loaf": [decision("loaf", "At the start of your turn, the master baker will make you an offer", "PublicOrderGreaterThan25")],
+    "free": [hint("follow_up", "A further event will trigger 10–20 turns after the offer is accepted")],
     "scrap": [
-        live("scrap", "Scraplauncher chance in region effects", "construction"),
-        hint("scrap_battle", "+1 percentage point per battle in this province, up to 100%"),
-        hint("finished", "Once built, the Scraplauncher joins the garrison. Recruitment returns to normal and the crew cost 3 Control."),
+        live("scrap", "The Gnoblars may finish their contraption at the start of your turn. "
+             "See region effects for the current chance.", "construction"),
+        hint("scrap_battle", "Each battle fought in this province increases this chance by 1 percentage point",
+             "Battles involving any faction count towards this total. The chance cannot exceed 100%."),
     ],
     "coach": [
-        live("flasks", "Blood flasks filled in region effects", "corruption_vampiric",
-             "Every battle in this region fills one flask, whoever fights or wins."),
-        decision("coach", "Each battle in this region fills one flask, whoever wins. The third triggers a dilemma."),
+        decision("coach", "Each battle fought in this region fills one blood flask. Filling the third triggers a dilemma.",
+                 detail="Battles between other factions count, whoever wins."),
+        live("flasks", "Blood flasks filled 0/3", "corruption_vampiric"),
+    ],
+    "remains": [
+        benefit("vigil_training", "Lords and Heroes recruited in this province gain the trait Keepers of the Vigil", "army",
+                "Grants Flaming Attacks and Magical Attacks to the character. Lords also grant Immune to Psychology and +15% Spell Resistance to their army."),
     ],
     "bell": [
         live("tolls", "Tolls and corruption in region effects", "corruption_skaven",
@@ -376,7 +463,7 @@ def shared_notices(key):
         return [benefit("sacrifice", "Skaven corruption −30 for each Skaven army defeated in this or an adjacent province", "corruption_skaven",
                         "The first sacrifice counts. Sacrifices continue after three cohorts have joined the garrison.")]
     if key in ("workshop", "guild"):
-        return [benefit("range", "Range +5% permanently for artillery recruited in this province", "artillery"),
+        return [teacher("range", "grant +5% range and +10% reload skill to artillery in their army", "Dwarfen Tuition"),
                 benefit("munitions", "Artillery ammunition +100% when defending this settlement", "artillery")]
     if key in ("gyro", "airfield"):
         return [benefit("scouting", "Reveals enemy armies here and in adjacent regions", "defence")]
@@ -453,14 +540,21 @@ def notices(item):
 
 
 def add_tooltips(items, tables, loc):
+    loc["ulu_training_title"] = "Local training"
+    loc["ulu_order_workshop"] = loc["ulu_order_guild"] = "Recruit rank: +4"
+    loc["ulu_order_pit"] = ("Recruit rank: +2 on completion\n"
+                            "Every third unit gains +5 instead.\n"
+                            "Melee infantry trained: %d/3")
     for key, (expression, heading) in CONDITIONS.items():
         tables["building_effect_context_expressions"].append((expression, key, False, False))
         loc["building_effect_context_expressions_display_text_" + key] = heading
     defined, bindings = {}, {}
     for item in items:
         level = "ulu_" + item.key + "_1"
-        for rank, row in enumerate(notices(item), 2):
+        for rank, row in enumerate(notices(item), 1 if item.key == "exchange" else 2):
             key = row.key
+            if row.recruitment:
+                loc["ulu_order_" + item.key] = row.recruitment
             if row.text:
                 key = "ulu_tip_" + key
                 if key not in defined:
@@ -468,8 +562,10 @@ def add_tooltips(items, tables, loc):
                     icon = row.icon + ".png"
                     tables["effects"].append((key, icon, rank, icon, "campaign", True))
                     # A literal percent in an effect goes through WH3's %n formatter.
-                    label = row.text.replace("%", "%%")
-                    loc["effects_description_" + key] = f"[[col:{row.colour}]]{label}[[/col]]"
+                    label = f"[[col:{row.colour}]]{row.text}[[/col]]"
+                    if row.heading:
+                        label = f"[[col:yellow]]{row.heading}[[/col]]\n{label}"
+                    loc["effects_description_" + key] = label.replace("%", "%%")
                     if row.detail:
                         tables["effects_additional_tooltip_details"].append((key, "ui/campaign ui/effect_bundles/" + icon, None))
                         loc["effects_additional_tooltip_details_localised_description_" + key] = row.detail
@@ -520,7 +616,7 @@ def travellers(item):
     elif key == "runaway":
         yield decision(key, "2% chance of a dilemma each turn. Each defensive battle adds 1 percentage point.")
     elif key in ("anvil", "smiths"):
-        yield benefit("forge", "Local recruits in this province gain +10 armour and +10% weapon strength permanently", "army")
+        yield local_training("forge", "Armour: +10 and base weapon damage: +10%", extra=" Armour-piercing damage is unchanged.")
         if key == "anvil":
             yield decision(key, "Complete ten local recruits in the province to trigger a dilemma")
     elif key.startswith("harpies"):
@@ -562,7 +658,8 @@ NOTICES.update({
     "altar": [decision("altar", "Your first Lord to enter this settlement takes the Goat. Win six battles with its army for a dilemma.")],
     "ribs": [decision("ribs", "Bring a Lord into this settlement to investigate the eight ribs and trigger a dilemma.")],
     "bones": [
-        benefit("ribbed", "Recruits in this province gain +24 armour permanently. All armies here gain three uses of Chain Lightning per battle.", "army"),
+        local_training("ribbed", "Armour: +24", icon="defence", extra=" Each of the eight ribs grants +3 Armour."),
+        benefit("chain_cast", "Chain Lightning: 3 uses per battle\n(all armies in this province)", "magic"),
         danger("bones_cost", "Demolition costs 15,000 gold", "treasury")],
     "chains": [
         danger("squall", "All armies in this province suffer −40% missile range and −30% flying speed."),
@@ -584,7 +681,11 @@ for _key in ("pocket", "rewound"):
         danger("clock_collapse", "Your first spellcaster to enter this province gains Outside of Time and one Dance of Despair per battle, but returns critically wounded. The pocket vanishes.")]
 for _key in ("derby", "racing", "circuit"):
     _speed, _charge = (40, 50) if _key == "circuit" else (20, 25)
-    NOTICES[_key] = [benefit("laps" + str(_speed), f"Cavalry and chariots recruited in this province gain +{_speed}% speed and +{_charge}% charge bonus permanently.", "army")]
+    NOTICES[_key] = [
+        local_training("laps" + str(_speed), f"Charge bonus: +{_charge}%", "cavalry and chariot units"),
+        teacher("race_training_" + str(_speed), f"grant +{_speed}% Speed to cavalry and chariots in their army",
+                "Master of the Circuit" if _key == "circuit" else "Race Steward"),
+    ]
     if _key != "circuit":
         NOTICES[_key].append(live("laps", "A race damages one building by 25% every five turns.", colour="red"))
     if _key == "derby":

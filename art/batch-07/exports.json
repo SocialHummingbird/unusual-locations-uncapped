@@ -3,9 +3,9 @@
     "site": 61,
     "name": "Gork’s Footprint",
     "source": "masters/paintings/footprint.png",
-    "source_sha256": "8d84cbebca6accb1b0d84a891028ca1ac75c017419522c601799fda3b4f2944d",
+    "source_sha256": "90cb11e7d105f3342f87682d7795e82e6b6403391ac389bd6c2aed3537bce978",
     "path": "ui/eventpics/all/ulu_footprint.png",
-    "sha256": "7a6c6bea5e0ed71a2d35cb8bcf7613c61875886788a5fdac9d9d3147d8667adf",
+    "sha256": "807fb21b1e44a6292d2e84111efbfd4334d504553bd6dc495d22728ed09ebbe9",
     "pixels": [
       380,
       214
@@ -16,22 +16,22 @@
     "site": 61,
     "name": "Gork’s Footprint",
     "source": "masters/stamps/footprint.png",
-    "source_sha256": "bd19a2d052a0dcdbbe67849a1dc2fba01391ea80525b2488f36cc1ccd37cf7c2",
+    "source_sha256": "2004c30dad1b1fa0e5661d2c9519aca8768618f2c101a21b00921368e0da97e6",
     "path": "ui/buildings/icons/ulu_footprint.png",
-    "sha256": "920b0630c75c4aebac16f3f08fddfe1b1bf6cd0052cb4929243adb8b2d521e1c",
+    "sha256": "5625f603e824233dfc6d6a9a86701a7ff5448d996ed8f73de93e1700aec9f98c",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 62,
     "name": "A Pocket of Stolen Time",
     "source": "masters/paintings/pocket.png",
-    "source_sha256": "1d58b4d10ee5024a4c0bec154ecd0919844dab92e095d896116ed5269decd206",
+    "source_sha256": "37dacc0aeaaebb7e5c9b483580a87637eaf9a25f6a32c2889bcc8550624d5213",
     "path": "ui/eventpics/all/ulu_pocket.png",
-    "sha256": "8017c0b7e6b1a3919e9352557c7393dfa021ffcbf2d69edf2c1bbecb435f51b3",
+    "sha256": "d8d83376d0d0db9f8954e5f678b3d3fd081648a026d6899b09e4885f0af30f1c",
     "pixels": [
       380,
       214
@@ -42,22 +42,22 @@
     "site": 62,
     "name": "A Pocket of Stolen Time",
     "source": "masters/stamps/pocket.png",
-    "source_sha256": "f577418866678814abdbefa66ed0b770bfc429ab6c96b0f7453c84520bf09f45",
+    "source_sha256": "8f623dec4a4a29e62fedd6c5a7ec162e608c71a2a57ed13a418c08b5017e6093",
     "path": "ui/buildings/icons/ulu_pocket.png",
-    "sha256": "6107e49efc7e563c0d6155d43866c3e80e73b54746260268e6a981010f1b2f26",
+    "sha256": "b51c21810b593a80e71daa93b4131841ee4e6f5725a1fd1befd965eec9bec56a",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 63,
     "name": "Da Great Snotling Derby",
     "source": "masters/paintings/derby.png",
-    "source_sha256": "c9fb81e09a213faa0709e7014e2c930632dc17b8bf6e6277f61c16ddc3017bb8",
+    "source_sha256": "1ec4806a0b23327ba18629607e11723e3284a90a0a698eed26c5e983ed220b00",
     "path": "ui/eventpics/all/ulu_derby.png",
-    "sha256": "249fa20f58497eb72fbaf31fcda6343eaf0b55fd3a6e9b4198e8a16e5aa3512a",
+    "sha256": "e353b3dfe22ee992d65c50cb6a58324760db08497315dde14d63eccf7728680f",
     "pixels": [
       380,
       214
@@ -68,9 +68,9 @@
     "site": 63,
     "name": "Da Great Snotling Derby",
     "source": "masters/stamps/derby.png",
-    "source_sha256": "700bb84c3e19a2f437a9681eecf229ad4757721a69a075684429051d67490c7c",
+    "source_sha256": "ab450048263f1cdea79ca8bf2ae274c5c3a44b942767177d53b52f9159b37f07",
     "path": "ui/buildings/icons/ulu_derby.png",
-    "sha256": "db4076896f0a36373031f6a02d851cfa7a40ca69fdb05323cf9554da72e0df52",
+    "sha256": "88edb5ae57c506f8e640637d7da9be6cc14ac1b83c1e13ccdf7c40514882a273",
     "pixels": [
       74,
       74
@@ -81,9 +81,9 @@
     "site": 64,
     "name": "The Black Glass of Ulgu",
     "source": "masters/paintings/glass.png",
-    "source_sha256": "a8943c75020f0e276f1b34b83942e8d746290c271ac89448c724c51afa6c18e2",
+    "source_sha256": "596f23a263ca7bdae22c58366a188569a82b0871c9796e394d24dab0e5b7d39f",
     "path": "ui/eventpics/all/ulu_glass.png",
-    "sha256": "9a0893853e872eeb22b6f87fafb87d32e3ebe4f65e47dc4db06b986ec6b06614",
+    "sha256": "8f41ca8a93a7779ca6820af11fd347f04e6149f9420883c3e32eaaa572dfdd2c",
     "pixels": [
       380,
       214
@@ -94,22 +94,22 @@
     "site": 64,
     "name": "The Black Glass of Ulgu",
     "source": "masters/stamps/glass.png",
-    "source_sha256": "21950f611405cddee1903a00798827a67b5aef263dabc629bc8247db29a32125",
+    "source_sha256": "6001c4b40dff5f02563de4f56392a391376e9417eddedf96ff47fc05f6c7bf82",
     "path": "ui/buildings/icons/ulu_glass.png",
-    "sha256": "42fd73cc480ffcbf2fc8c0bdadc473bdd5e6921e984bfd8f1b57ce837e5a5242",
+    "sha256": "7307ec8af5352c115055786ee794010000937e11c98cec1bcb9dec07d46a8830",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 65,
     "name": "The Insatiable Strongbox",
     "source": "masters/paintings/strongbox.png",
-    "source_sha256": "68e1da82f227d55db2e90038dc24e606f51e4b737ddd1760a8f8ba0dcc0679b6",
+    "source_sha256": "769a55d169f633b50203736d17e49c90678af22e513df063f0e64a39918f98ec",
     "path": "ui/eventpics/all/ulu_strongbox.png",
-    "sha256": "6d0dd6d7d7df1d2baec1dab9c770f3375c549a37f7b87cc1746c30e723466d6e",
+    "sha256": "4a9a64272cf7d59acd56034a99414b68d3976060eaf3020731dea4f0f9d29555",
     "pixels": [
       380,
       214
@@ -120,22 +120,22 @@
     "site": 65,
     "name": "The Insatiable Strongbox",
     "source": "masters/stamps/strongbox.png",
-    "source_sha256": "0ef2fd3f8bb02b8ff17635e9110d30754c897c711a692029bac5a7d034cfb839",
+    "source_sha256": "bdef368a07eb276fa853a2a58767e582da970bad51047925973aa7c25eeb331b",
     "path": "ui/buildings/icons/ulu_strongbox.png",
-    "sha256": "a219fe4e158b5c25a3c1869e2db139292dee663ebacc6bae33b80d7a8eadfa04",
+    "sha256": "710e3c9a846fe1f6cd59c6f4c6c0358691fd7641a1bafb13e5e73a13e0a0e8e0",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 66,
     "name": "The Cairn of Lost Colours",
     "source": "masters/paintings/colours.png",
-    "source_sha256": "5b0a63bf1e6752a59eb7d33b91ffe6dd7e8371b5e250eedfdd93a8e1a3f3c953",
+    "source_sha256": "173d81daca01dc90d0cf513807c6ce54639c8551cc44625882dce4ab873cf92a",
     "path": "ui/eventpics/all/ulu_colours.png",
-    "sha256": "2decc1ae732b301525bdae3eb07543cc1a43d6783b8fe11048e0e751a5a1bb94",
+    "sha256": "12916b5d5534e688e2a0f7abcc78e9be165f3a5c75525504113c36573b800d1b",
     "pixels": [
       380,
       214
@@ -146,22 +146,22 @@
     "site": 66,
     "name": "The Cairn of Lost Colours",
     "source": "masters/stamps/colours.png",
-    "source_sha256": "ff6b8daa8a15e16b487ac1d7c434ed11cef97452fc49e7b0b8d230864c8c31e7",
+    "source_sha256": "0f60eee339107b4892061f06ddd86b743d30774d44602475b79e1deafc33beb9",
     "path": "ui/buildings/icons/ulu_colours.png",
-    "sha256": "40a6ad75ca9f5329ca19ebbf797b2bb2a5f252650ead4a33515ec5eb4e9319f5",
+    "sha256": "c42b6a1124168f5d88f4aff28136a6ba3af81230f782eb0ba7a4becacfcb3a96",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 67,
     "name": "The Wandering Ogre Sawbones",
     "source": "masters/paintings/sawbones.png",
-    "source_sha256": "738d5c4ce1f9eb6a08fb7bcfcde3041f30686f3cb44e0e3c71b3276347b83006",
+    "source_sha256": "6cbe10d8be2bc0c50c5ca5b7b87d67e2e5c5ec60c6ce6a85d047178618f6c428",
     "path": "ui/eventpics/all/ulu_sawbones.png",
-    "sha256": "276d33e28fc7235c7e0f69d0fd4ccfbd7c73963750434eef320a9f1783787841",
+    "sha256": "0dd1fa64592ebebf265cfa0953239f3a09b62cd23c875828f71c175d661202c9",
     "pixels": [
       380,
       214
@@ -172,14 +172,14 @@
     "site": 67,
     "name": "The Wandering Ogre Sawbones",
     "source": "masters/stamps/sawbones.png",
-    "source_sha256": "98ce20977580acb8884861b7091cfe8f20769ced2b8bcbbe900445944b472233",
+    "source_sha256": "4e72ea22b8f485267e3874ff0ef33f457f6460095d29a101495f2acc17ba067b",
     "path": "ui/buildings/icons/ulu_sawbones.png",
-    "sha256": "f557b50030f398073b9c9ed08df85ccd02c9ce616dc4d5af478923817a8cdb68",
+    "sha256": "aa40c908258b45ab53619430c6ca8501796a14dec429c1d49eab8a37331f2f11",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 68,
@@ -211,9 +211,9 @@
     "site": 69,
     "name": "The Ribcage of Something Enormous",
     "source": "masters/paintings/ribs.png",
-    "source_sha256": "ab1d80526630eb8a20c67f47d4d85b2789e34bfad44d60614ad916fc89384c3d",
+    "source_sha256": "b131226053486a91e170562c1be750e7d97ab0d4f5011d5bbe5ce2b9d2e87e70",
     "path": "ui/eventpics/all/ulu_ribs.png",
-    "sha256": "2a573f506e5595cd132db6d13ba4c69673e1b4e5b210e8ee41829b083c7a5c00",
+    "sha256": "4f6f4dd8f1f64c3afe5ed42a6a12cf6322d83126fd86c847eb5e28b1adeba9f4",
     "pixels": [
       380,
       214
@@ -224,9 +224,9 @@
     "site": 69,
     "name": "The Ribcage of Something Enormous",
     "source": "masters/stamps/ribs.png",
-    "source_sha256": "f879b46be07a0bab519d3f3d0fd9e5a6a0c9401fcb95b6075b26f748dfd62fea",
+    "source_sha256": "53e940e1787b354edf185d0b4777f81cc25fca50a01e569e2eae582275b8f4cc",
     "path": "ui/buildings/icons/ulu_ribs.png",
-    "sha256": "ad2a005c9935473d46ae134ae757707cca4a8ba05318acd628353054218bfd29",
+    "sha256": "62f7512d8a455bc20467c3fa623d598ec98f734d2aa511b8dc0c29a81eb6c94c",
     "pixels": [
       74,
       74
@@ -237,9 +237,9 @@
     "site": 70,
     "name": "A Tempest in Chains",
     "source": "masters/paintings/chains.png",
-    "source_sha256": "593f5ac9450d3465cafc99f0024e7d23e627d51cdb4b4176b4b1e30687e3476c",
+    "source_sha256": "e01ea00888d74015294a4d3b19499f705b035e96f5b742faffb5e81f3f0fc3af",
     "path": "ui/eventpics/all/ulu_chains.png",
-    "sha256": "51f66cda3c88c115575a7e7027e5be180338279070a99de86580a643c515e5a7",
+    "sha256": "84783e928514d09ae87f4045dddf8e90eb9bbd8d47e0806c21ba03951a138bc3",
     "pixels": [
       380,
       214
@@ -250,22 +250,35 @@
     "site": 70,
     "name": "A Tempest in Chains",
     "source": "masters/stamps/chains.png",
-    "source_sha256": "da3c88e8508c3ad68d1ff3194f7780073b78c1d739753599e9f6a97eccc12664",
+    "source_sha256": "0a2bab7598173e7ee0d7924aa9aaa7a9846a01381bee8ea9cbf31c0da2ae06b3",
     "path": "ui/buildings/icons/ulu_chains.png",
-    "sha256": "970ccbcebe0b2e84e0520ac65c7f0caca1d07fea751c928b7c6871576b28cd9d",
+    "sha256": "82dc3774a94225c9c6696e680124b8adb37d2c35be5ff3f1cd72094f07f01977",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
+  },
+  {
+    "site": 9,
+    "name": "Keepers of the Pyre",
+    "source": "masters/cards/keepers.png",
+    "source_sha256": "ff25305a6b975e6de5fd975c45400b2ee6407223484b982258c85681c46d741e",
+    "path": "ui/units/icons/ulu_emp_inf_keepers_of_the_pyre.png",
+    "sha256": "32f3b28bd75b4d45a1366ac77f258dbd78411def53f67bf3f23e76bb4ce365d3",
+    "pixels": [
+      60,
+      130
+    ],
+    "crop": "cover, centre"
   },
   {
     "site": 33,
     "name": "The Crag-Eater",
     "source": "masters/cards/crag.png",
-    "source_sha256": "a433ce6c330472e3040fc30d5ccb74cc7ae4a924fc64986fea59eacbd14a05d7",
+    "source_sha256": "7bb6acd20a17831ff6d8e3c91f54e0d9f1f170bf719478066e1f3f2b216bee16",
     "path": "ui/units/icons/ulu_grn_mon_crag_eater.png",
-    "sha256": "8ee43673f3b6baba31d9d45e2448c1170c38c0278a48189ca42834e751971ec1",
+    "sha256": "232e98e48f62bc32c3f787e9c7b73192107e6f260393e1ad1d50cf6c17302842",
     "pixels": [
       60,
       130
@@ -289,9 +302,9 @@
     "site": 63,
     "name": "Da Last Lap Ladz",
     "source": "masters/cards/lap.png",
-    "source_sha256": "0fdba4891aee2c9e0f6fbc0b0ac0688089a07f74fb2cdebfa19b50884a9205c9",
+    "source_sha256": "c19caa2ee4a4a00f97adf2f329c27e34fc3acfe8b8368a764795c5728f8b1612",
     "path": "ui/units/icons/ulu_grn_veh_last_lap.png",
-    "sha256": "92a9e889c977f578239ef90ac96ebc34b1c0ec7bdda24c256865801f36ad7a95",
+    "sha256": "7b970a7fe20d51e33d5b4992f9f5997c1e3e025140497f967f9673c7bc48c0f0",
     "pixels": [
       60,
       130

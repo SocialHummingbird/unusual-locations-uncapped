@@ -1,0 +1,43 @@
+ICON 621 929 73 64
+PANEL 695 774 400 249
+TEXT dy_title 695 775 400 47 A Blood Dragon’s Challenge 0
+TEXT dy_secondary_title 695 814 400 31 Blood Dragons 0
+TEXT description_window 695 845 400 71 The knight has held the ford since the death of the last Count. He was the last Count. 0
+FX effects_list 695 916 400 80
+building_information 695 774 400 249
+ building_info_holder 695 774 400 249
+  building_information_holder 695 774 400 249
+   smoke_holder 695 774 400 221
+    panel_smoke_t 701 779 390 216
+   dy_title 695 775 400 47 A Blood Dragon’s Challenge
+    hbar 705 808 380 14
+   dy_secondary_title 695 814 400 31 Blood Dragons
+   description_window 695 845 400 71 The knight has held the ford since the death of the last Count. He was the last Count.
+   effects_list 695 916 400 80
+    building_info_generic_entry0 695 916 400 49 [[col:green]][[col:red]]Movement range −50% for your armies starting here[[/col]][[/col]]
+    building_info_generic_entry1 695 965 400 31 [[col:red]]Defeat the Blood Dragon’s army to win the duel[[/col]]
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 832 1012 125 3
+      in_progress_comp 832 1012 125 3
+ROW dy_title A Blood Dragon’s Challenge
+ROW dy_title Path to Victory Reikland
+ROW dy_title Mission Issued! Engage the Enemy
+ROW dy_title The Black Coach Altdorf
+ROW dy_title A Dwarfen Engineers’ Workshop Karaz-a-Karak
+ROW dy_title A Blood Dragon’s Challenge Helmgart
+ROW dy_title A Wyvern’s Nest Bloodpeak
+ROW dy_title The Frozen Mammoth Troll Fjord
+ROW dy_title A Doom Diver Proving Ground Gnashrak's Lair
+ROW dy_title A Pilgrims’ Encampment Montfort
+ROW dy_title A Greenskin Fightin’ Pit Barak Varr
+ROW dy_title A Refugee Quarter Essen
+ROW dy_title The Anvil That Hammers Itself Nuln
+ROW dy_title Da Great Snotling Derby Grunburg
+ROW dy_title The Ribcage of Something Enormous Weismund
+UNITS wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon dragon nil nil 0 nil 67000
+
+ISSUES []
+CROP 636x345+789+987

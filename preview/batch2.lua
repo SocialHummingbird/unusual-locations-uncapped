@@ -353,18 +353,8 @@ do
             cm:force_add_trait(cm:char_lookup_str(c), "ulu_mad_cap_taste", true, 1)
         end
     end
-    local function upgrade(unit, key)
-        local owned = unit:get_unit_purchased_effects()
-        for i = 0, owned:num_items()-1 do
-            if owned:item_at(i):record_key() == key then return end
-        end
-        each(unit:get_unit_purchasable_effects(), function(effect)
-            if effect:record_key() == key then cm:faction_purchase_unit_effect(unit:faction(), unit, effect) end
-        end)
-    end
-    batch.upgrade = upgrade
     function batch.trained(context)
-        if not current("workshop") and not current("dragon") then return end
+        if not current("workshop") then return end
         local unit = context:unit()
         if not unit:has_force_commander() then return end
         local lord = unit:force_commander()
@@ -374,10 +364,7 @@ do
         if w and unit:is_unit_in_set("all_land_artillery") then
             w.work = cm:turn_number()
             if not w.pending then w.request = nil end
-            upgrade(unit, "ulu_rifling")
         end
-        local keep = province_site("dragon", r, f)
-        if keep and keep.phase == "keep" then upgrade(unit, "ulu_drill") end
     end
 
     function batch.tick(s, r, turn)

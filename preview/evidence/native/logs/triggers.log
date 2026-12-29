@@ -1,0 +1,632 @@
+GAME wh_main_emp_empire 1 wh3_main_combi_region_altdorf 67000 trial
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 67000
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+SITE wh3_main_combi_region_altdorf coach coach 0
+PHASE coach coach wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf coach coach 0
+PHASE coach coach wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 2 nil 67000
+SITE wh3_main_combi_region_altdorf coach coach 0
+PHASE coach retinue wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach retinue nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf coach coach 0
+PHASE coach remains wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach remains nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf workshop workshop 0
+PHASE workshop workshop wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire workshop workshop nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf workshop workshop 0
+PHASE workshop workshop wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire workshop workshop nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf workshop workshop 0
+PHASE workshop guild wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire workshop guild nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf dragon dragon 0
+PHASE dragon dragon wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon dragon nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf dragon dragon 0
+PHASE dragon dragon wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon dragon nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf dragon dragon 0
+PHASE dragon keep wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon keep nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf nest nest 0
+PHASE nest nest wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nest nest nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf nest nest 0
+PHASE nest chick wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nest chick nil nil 1 nil 67000
+SITE wh3_main_combi_region_altdorf nest nest 0
+PHASE nest pair wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nest pair nil nil 2 nil 67000
+SITE wh3_main_combi_region_altdorf nest nest 0
+PHASE nest eyrie wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nest eyrie nil nil 3 nil 67000
+SITE wh3_main_combi_region_altdorf nest nest 0
+PHASE nest roosted wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nest roosted nil nil 3 nil 67000
+SITE wh3_main_combi_region_altdorf ice ice 0
+PHASE ice ice wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ice ice nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf ice ice 0
+PHASE ice thaw wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ice thaw nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf range range 0
+PHASE range range wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range range nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf range range 0
+PHASE range waaagh wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range waaagh nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf pilgrims pilgrims 0
+PHASE pilgrims pilgrims wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire pilgrims pilgrims nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf pilgrims pilgrims 0
+PHASE pilgrims chapel wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire pilgrims chapel nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf pit pit 0
+PHASE pit pit wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire pit pit nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf pit pit 0
+PHASE pit pit wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire pit pit nil nil 1 nil 67000
+SITE wh3_main_combi_region_altdorf pit pit 0
+PHASE pit pit wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire pit pit nil nil 2 nil 67000
+SITE wh3_main_combi_region_altdorf pit pit 0
+PHASE pit pit wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire pit pit nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees refugees wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees charter_brt wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_brt nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees charter_cth wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_cth nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees charter_def wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_def nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees charter_dwf wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_dwf nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees charter_emp wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_emp nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees charter_hef wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_hef nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees charter_ksl wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_ksl nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees charter_lzd wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_lzd nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees charter_wef wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_wef nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf anvil anvil 0
+PHASE anvil anvil wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire anvil anvil nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf anvil anvil 0
+PHASE anvil anvil wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire anvil anvil nil nil 9 nil 67000
+SITE wh3_main_combi_region_altdorf anvil anvil 0
+PHASE anvil smiths wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire anvil smiths nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf derby derby 0
+PHASE derby derby wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire derby derby nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf derby derby 0
+PHASE derby derby wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire derby derby nil nil 2 nil 67000
+SITE wh3_main_combi_region_altdorf derby derby 0
+PHASE derby racing wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire derby racing nil nil 3 nil 67000
+SITE wh3_main_combi_region_altdorf derby derby 0
+PHASE derby circuit wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire derby circuit nil nil 3 nil 67000
+SITE wh3_main_combi_region_altdorf ribs ribs 0
+PHASE ribs ribs wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf ribs ribs 0
+PHASE ribs ribs wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs nil nil 0 nil 67000
+SITE wh3_main_combi_region_altdorf ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs bones nil nil 0 nil 67000
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 67000
+GATE range eligible wh3_main_combi_region_floating_village wh_main_sc_vmp_vampire_counts climate_wasteland true true 10 8
+GATE range excluded wh3_main_combi_region_zlatlan wh2_main_sc_lzd_lizardmen climate_jungle true false 10 8
+GATE workshop eligible wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 15 5
+GATE workshop excluded wh3_main_combi_region_zoishenk wh3_main_sc_ksl_kislev climate_frozen true false 15 5
+GATE dragon eligible wh3_main_combi_region_wurtbad wh_main_sc_emp_empire climate_temperate true true 15 5
+GATE dragon excluded wh3_main_combi_region_zlatlan wh2_main_sc_lzd_lizardmen climate_jungle true false 15 5
+GATE nest eligible wh3_main_combi_region_floating_village wh_main_sc_vmp_vampire_counts climate_wasteland true true 15 5
+GATE nest excluded wh3_main_combi_region_zlatlan wh2_main_sc_lzd_lizardmen climate_jungle true false 15 5
+GATE ice eligible wh3_main_combi_region_zoishenk wh3_main_sc_ksl_kislev climate_frozen true true 20 4
+GATE ice excluded wh3_main_combi_region_zlatlan wh2_main_sc_lzd_lizardmen climate_jungle true false 20 4
+GATE anvil normal wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 25 4
+SEARCH anvil 25 4 6 wh3_main_combi_region_altdorf
+GATE derby normal wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 5 4
+SEARCH derby 5 4 8 wh3_main_combi_region_altdorf
+GATE ribs normal wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 5 3
+SEARCH ribs 5 3 80 wh3_main_combi_region_altdorf
+GATE dragon lord wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 15 5
+GATE workshop imperial wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 15 5
+GATE pit age10 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true false 5 12
+GATE pit age9 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 5 12
+GATE pit age0 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 5 12
+SEARCH pit 5 12 2 wh3_main_combi_region_altdorf
+GATE pit race wh3_main_combi_region_gnashraks_lair wh_main_sc_grn_greenskins climate_mountain false true 5 12
+GATE pilgrims age10 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true false 8 10
+GATE pilgrims age9 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 8 10
+GATE pilgrims age0 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 8 10
+SEARCH pilgrims 8 10 1 wh3_main_combi_region_altdorf
+GATE coach V19-age10 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true false 20 10
+GATE coach V19-age9 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true false 20 10
+GATE coach V19-age0 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true false 20 10
+GATE coach V20-age10 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true false 20 10
+GATE coach V20-age9 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 20 10
+GATE coach V20-age0 wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 20 10
+SEARCH coach 20 10 4 wh3_main_combi_region_altdorf
+SEARCH dragon 15 5 20 wh3_main_combi_region_altdorf
+SEARCH workshop 15 5 1 wh3_main_combi_region_altdorf
+SITE wh3_main_combi_region_altdorf range range 0
+PHASE range range wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range range nil nil 0 nil 67000
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 67000
+SITE wh3_main_combi_region_altdorf coach coach 0
+PHASE coach coach wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach coach ulu_coach 3 nil 67000
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach coach ulu_coach 3 nil 67000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 1042 679
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach remains nil nil 3 nil 67000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil nil 3 nil nil
+SITE wh3_main_combi_region_altdorf workshop workshop 0
+PHASE workshop workshop wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire workshop workshop nil nil 0 nil 67000
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire workshop workshop workshop ulu_workshop 0 nil 67000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 542 735
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire workshop guild nil nil 0 nil 66000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil nil 0 nil nil
+SITE wh3_main_combi_region_altdorf dragon dragon 0
+PHASE dragon dragon wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon dragon dragon ulu_dragon 0 nil 66000
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon dragon dragon ulu_dragon 0 nil 66000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 1042 716
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+SITE wh3_main_combi_region_altdorf nest nest 0
+PHASE nest nest wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nest pair hatch ulu_hatch 3 nil 63500
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nest pair hatch ulu_hatch 3 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 1042 725
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nest roosted nil nil 3 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil nil 3 nil nil
+SITE wh3_main_combi_region_altdorf range range 0
+PHASE range range wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range range artillery ulu_artillery 0 nil 63500
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range range artillery ulu_artillery 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 1042 669
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range waaagh nil nil 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil nil 0 nil nil
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees refugees wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_def ulu_refugees_def 0 nil 63500
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_def ulu_refugees_def 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 1042 707
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_def nil nil 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil def 0 nil nil
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees refugees wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_wef ulu_refugees_wef 0 nil 63500
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_wef ulu_refugees_wef 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 1042 697
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_wef nil nil 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil wef 0 nil nil
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees refugees wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_brt ulu_refugees_brt 0 nil 63500
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_brt ulu_refugees_brt 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 1042 725
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_brt nil nil 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil brt 0 nil nil
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees refugees wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_cth ulu_refugees_cth 0 nil 63500
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_cth ulu_refugees_cth 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 1042 725
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_cth nil nil 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil cth 0 nil nil
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees refugees wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_dwf ulu_refugees_dwf 0 nil 63500
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_dwf ulu_refugees_dwf 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 1042 716
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_dwf nil nil 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil dwf 0 nil nil
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees refugees wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_emp ulu_refugees_emp 0 nil 63500
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_emp ulu_refugees_emp 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 1042 725
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_emp nil nil 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil emp 0 nil nil
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees refugees wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_hef ulu_refugees_hef 0 nil 63500
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_hef ulu_refugees_hef 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 1042 716
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_hef nil nil 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil hef 0 nil nil
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees refugees wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_ksl ulu_refugees_ksl 0 nil 63500
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_ksl ulu_refugees_ksl 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 1042 716
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_ksl nil nil 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil ksl 0 nil nil
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees refugees wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_lzd ulu_refugees_lzd 0 nil 63500
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_lzd ulu_refugees_lzd 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 1042 716
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_lzd nil nil 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil lzd 0 nil nil
+SITE wh3_main_combi_region_altdorf anvil anvil 0
+PHASE anvil anvil wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire anvil anvil anvil ulu_anvil 10 nil 63500
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire anvil anvil anvil ulu_anvil 10 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 542 716
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire anvil smiths nil nil 10 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil nil 10 nil nil
+SITE wh3_main_combi_region_altdorf derby derby 0
+PHASE derby derby wh3_main_combi_region_altdorf
+RACE 1 11
+RACE 2 16
+RACE 3 21
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire derby derby derby ulu_derby 3 nil 63500
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire derby derby derby ulu_derby 3 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 542 688
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire derby racing nil nil 3 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil nil 3 nil nil
+SITE wh3_main_combi_region_altdorf ribs ribs 0
+PHASE ribs ribs wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs ribs ulu_ribs 0 nil 63500
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs ribs ulu_ribs 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 1042 697
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs bones nil nil 0 nil 63500
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil nil 0 true nil
+SITE wh3_main_combi_region_altdorf dragon dragon 0
+PHASE dragon keep wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon keep nil nil 0 nil 63500
+ACCEPT
+SITE wh3_main_combi_region_altdorf ice ice 0
+PHASE ice ice wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ice thaw nil nil 0 nil 63500
+ACCEPT
+SITE wh3_main_combi_region_altdorf pilgrims pilgrims 0
+PHASE pilgrims pilgrims wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire pilgrims chapel nil nil 0 nil 63400
+ACCEPT
+SITE wh3_main_combi_region_altdorf pit pit 0
+PHASE pit pit wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire pit pit nil nil 0 nil 63400
+ACCEPT
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire pit pit nil nil 0 nil 63400
+SITE wh3_main_combi_region_altdorf workshop workshop 0
+PHASE workshop workshop wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire workshop workshop nil nil 0 nil 30
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire workshop workshop workshop ulu_workshop_no0 0 nil 30
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 542 735
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire workshop workshop workshop nil 0 nil 30
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil nil 0 nil 2
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire workshop workshop workshop nil 0 nil 60030
+SITE wh3_main_combi_region_altdorf dragon dragon 0
+PHASE dragon dragon wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon dragon dragon ulu_dragon_no1 0 nil 30
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon dragon dragon ulu_dragon_no1 0 nil 30
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CLICK ^choice_button$ 2 choice_button active 1042 716
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon dragon dragon nil 0 nil 30
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil nil 0 nil 2
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon dragon dragon nil 0 nil 60030
+SITE wh3_main_combi_region_altdorf workshop workshop 0
+PHASE workshop workshop wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire workshop workshop nil nil 0 nil 60030
+CLICK ^choice_button$ 2 choice_button active 1042 735
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 60030
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+SITE wh3_main_combi_region_altdorf nest nest 0
+PHASE nest nest wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nest pair hatch ulu_hatch 3 nil 60030
+CLICK ^choice_button$ 2 choice_button active 542 725
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nest eyrie nil nil 3 nil 60030
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil nil 3 nil nil
+SITE wh3_main_combi_region_altdorf range range 0
+PHASE range range wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range range artillery ulu_artillery 0 nil 60030
+CLICK ^choice_button$ 2 choice_button active 542 669
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 60030
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees refugees wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_wef ulu_refugees_wef 0 nil 60030
+CLICK ^choice_button$ 2 choice_button active 542 697
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 60030
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+SITE wh3_main_combi_region_altdorf anvil anvil 0
+PHASE anvil anvil wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire anvil anvil anvil ulu_anvil 10 nil 60030
+CLICK ^choice_button$ 2 choice_button active 1042 716
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 60030
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+SITE wh3_main_combi_region_altdorf derby derby 0
+PHASE derby derby wh3_main_combi_region_altdorf
+RACE 1 11
+RACE 2 16
+RACE 3 21
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire derby derby derby ulu_derby 3 nil 60030
+CLICK ^choice_button$ 2 choice_button active 1042 688
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire derby circuit nil nil 3 nil 60030
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil nil 3 nil nil
+SITE wh3_main_combi_region_altdorf ribs ribs 0
+PHASE ribs ribs wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs ribs ulu_ribs 0 nil 60030
+CLICK ^choice_button$ 2 choice_button active 542 697
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs nil nil 0 nil 60030
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil nil 0 true nil
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs nil nil 0 nil 60030
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs nil nil 0 nil 60030
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs nil nil 0 nil 60030
+CLICK ^button_mercenary_recruit_renown$ 1 button_mercenary_recruit_renown active 1021 1055
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs nil nil 0 nil 60030
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs nil nil 0 nil 60030
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs nil nil 0 nil 60030
+CLICK ^ulu_emp_inf_keepers_of_the_pyre_mercenary$ 1 ulu_emp_inf_keepers_of_the_pyre_mercenary active 747 449
+CLICK ^ulu_grn_mon_crag_eater_mercenary$ 1 ulu_grn_mon_crag_eater_mercenary active 828 449
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs nil nil 0 nil 60030
+CLICK ^button_hire_mercenary$ 1 button_hire_mercenary active 820 790
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs nil nil 0 nil 57530
+CLICK ^button_mercenary_recruit_renown$ 1 button_mercenary_recruit_renown active 1021 1055
+CLICK ^ulu_grn_veh_last_lap_mercenary$ 1 ulu_grn_veh_last_lap_mercenary active 747 449
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs nil nil 0 nil 57530
+CLICK ^button_hire_mercenary$ 1 button_hire_mercenary active 820 790
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs nil nil 0 nil 56330
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs nil nil 0 nil 56330
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs nil nil 0 nil 56330
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ribs ribs nil nil 0 nil 56330
+SAVED roster
+GAME wh_main_emp_empire 1 wh3_main_combi_region_altdorf 56330 trial
+GATE refugees none wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true false 5 12
+GATE refugees abandoned wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true false 5 12
+GATE refugees one wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true false 5 12
+GATE refugees two wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true true 5 12
+SEARCH refugees 5 12 2 wh3_main_combi_region_altdorf
+GATE ice claim wh3_main_combi_region_zoishenk wh_main_sc_emp_empire climate_frozen true true 20 4
+SEARCH ice 20 4 38 wh3_main_combi_region_zoishenk
+GATE nest claim wh3_main_combi_region_floating_village wh_main_sc_emp_empire climate_wasteland true true 15 5
+SEARCH nest 15 5 6 wh3_main_combi_region_floating_village
+GATE range claim wh3_main_combi_region_floating_village wh_main_sc_emp_empire climate_wasteland true true 10 8
+SEARCH range 10 8 30 wh3_main_combi_region_floating_village
+SITE wh3_main_combi_region_altdorf workshop workshop 0
+PHASE workshop workshop wh3_main_combi_region_altdorf
+SITE wh3_main_combi_region_altdorf pilgrims pilgrims 0
+PHASE pilgrims pilgrims wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire pilgrims chapel nil nil 0 nil 56330
+ACCEPT
+SITE wh3_main_combi_region_altdorf workshop workshop 0
+PHASE workshop workshop wh3_main_combi_region_altdorf
+SITE wh3_main_combi_region_grunburg nest nest 0
+PHASE nest pair wh3_main_combi_region_grunburg
+SITE wh3_main_combi_region_altdorf ice ice 0
+PHASE ice ice wh3_main_combi_region_altdorf
+ERROR [string "local log=......"]:807: attempt to call field 'start' (a nil value)
+THAW 56530 wh3_main_combi_region_altdorf
+CLICK ^button_autoresolve$ 1 button_autoresolve active 895 1055
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire ice thaw nil nil 0 nil 57080
+GAME wh_main_emp_empire 1 wh3_main_combi_region_altdorf 57080 trial
+CLICK ^choice_button$ 2 choice_button active 542 725
+ACCEPT
+ACCEPT
+SITE wh3_main_combi_region_altdorf dragon dragon 0
+PHASE dragon dragon wh3_main_combi_region_altdorf
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon dragon dragon ulu_dragon 0 nil 57080
+CLICK ^choice_button$ 2 choice_button active 542 716
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon dragon nil nil 0 nil 57080
+PROVINCE wh3_main_combi_region_eilhart rebels V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik rebels V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT wh3_dlc26_vmp_templehof_qb 950 nil 0 nil nil
+CLICK ^button_autoresolve$ 1 button_autoresolve active 895 1055
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon keep nil nil 0 nil 58379
+ACCEPT
+ACCEPT

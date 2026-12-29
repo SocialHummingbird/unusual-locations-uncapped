@@ -1,0 +1,50 @@
+ITEM events 802 545 435 133 none
+ITEM event_layouts 802 545 380 1284 none
+ITEM dilemma_active 802 545 1080 632 NewState
+ITEM dilemma 452 247 1080 632 NewState
+ITEM background 462 247 1292 1138 NewState
+ITEM main_holder 692 247 1447 702 NewState
+ITEM title_holder 692 247 1060 249 NewState
+ITEM panel_smoke_t 462 255 1060 216 default
+ITEM panel_title 642 222 700 59 NewState
+ITEM button_txt 782 226 420 51 active Oh! We Know This One!
+ITEM pic_holder 722 287 540 216 NewState
+ITEM dy_event_picture 802 286 380 214 NewState
+ITEM dy_movie_frame 802 286 380 214 NewState
+ITEM pic_frame 801 285 382 216 NewState
+ITEM spacer 692 498 600 12 default
+ITEM details_holder 742 510 810 227 NewState
+ITEM dy_details_text 742 516 500 180 MainState
+ITEM dy_description 742 559 500 84 MainState Our latest discovery answers part of their riddle. The Horrors arrive at the gates, delighted, with eight hundred and eighty-eight supplementary questions.
+ITEM stroke_wh3 742 511 500 180 default
+ITEM dilemma_list 472 682 1040 217 NewState
+ITEM CcoCdirEventsDilemmaChoiceDetailRecordulu_riddleFIRST 492 697 500 167 wh3
+ITEM choice_button 542 707 400 51 active
+ITEM button_txt 579 707 325 51 active Help them
+ITEM payload_list 542 748 400 111 NewState
+ITEM CcoCampaignPayloadInfoEntry3498048080 542 748 418 111 default [[col:green]]Lose 100 percentage points of research rate for ten turns. The cave empties. An immortal rank 15 Exalted Horror Hero joins you with the Nearly There trait, granting +10 research while active.[[/col]]
+ITEM CcoCdirEventsDilemmaChoiceDetailRecordulu_riddleSECOND 992 697 500 149 wh3
+ITEM choice_button 1042 707 400 51 active
+ITEM button_txt 1079 707 325 51 active Tease them
+ITEM payload_list 1042 748 400 93 NewState
+ITEM CcoCampaignPayloadInfoEntry3497092816 1042 748 418 93 default [[col:green]]The Cave of Befuddlement keeps all existing effects, adds +10 research and houses one regiment each of Blue, Pink and Exalted Pink Horrors.[[/col]]
+
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire riddle riddle riddle ulu_riddle 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 11
+
+CROP 1416x869+572+276
+
+CHOICE 2
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire riddle befuddled nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 11
+CURRENT nil nil nil 0 nil nil

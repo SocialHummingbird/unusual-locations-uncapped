@@ -1,0 +1,50 @@
+ITEM events 802 545 435 133 none
+ITEM event_layouts 802 545 380 1284 none
+ITEM dilemma_active 802 545 1080 595 NewState
+ITEM dilemma 452 265 1080 595 NewState
+ITEM background 462 265 1292 1138 NewState
+ITEM main_holder 692 265 1447 702 NewState
+ITEM title_holder 692 265 1060 249 NewState
+ITEM panel_smoke_t 462 273 1060 216 default
+ITEM panel_title 642 240 700 59 NewState
+ITEM button_txt 782 244 420 51 active Let Sleeping Giants Lie
+ITEM pic_holder 722 305 540 216 NewState
+ITEM dy_event_picture 802 304 380 214 NewState
+ITEM dy_movie_frame 802 304 380 214 NewState
+ITEM pic_frame 801 303 382 216 NewState
+ITEM spacer 692 516 600 12 default
+ITEM details_holder 742 528 810 227 NewState
+ITEM dy_details_text 742 534 500 180 MainState
+ITEM dy_description 742 586 500 65 MainState A head the size of a haywain appears over the palisade. He wants breakfast. The brewer has a suggestion of his own.
+ITEM stroke_wh3 742 529 500 180 default
+ITEM dilemma_list 472 700 1040 217 NewState
+ITEM CcoCdirEventsDilemmaChoiceDetailRecordulu_giantFIRST 492 715 500 130 wh3
+ITEM choice_button 542 725 400 51 active
+ITEM button_txt 579 725 325 51 active Feed him
+ITEM payload_list 542 766 400 74 NewState
+ITEM CcoCampaignPayloadInfoEntry3146021296 542 766 418 74 default [[col:green]]Keep one Giant in the garrison and −20 growth permanently. The road reopens and he will sleep soundly.[[/col]]
+ITEM CcoCdirEventsDilemmaChoiceDetailRecordulu_giantSECOND 992 715 500 130 wh3
+ITEM choice_button 1042 725 400 51 active
+ITEM button_txt 1079 725 325 51 active Get him drunk
+ITEM payload_list 1042 766 400 74 NewState
+ITEM CcoCampaignPayloadInfoEntry3503931360 1042 766 418 74 default [[col:green]]Spend 500 gold. He recalls the ancient memories of his people. Gain +20% research for ten turns. The Giant leaves and the road reopens.[[/col]]
+
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire giant giant giant ulu_giant 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 11
+
+CROP 1416x821+572+299
+
+CHOICE 1
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire giant fed nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 11
+CURRENT nil nil nil 0 nil nil

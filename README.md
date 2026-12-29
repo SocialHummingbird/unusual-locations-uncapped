@@ -12,7 +12,7 @@ You can still only have one at a time. Each type keeps its usual campaign limit,
 
 ## Immortal Empires
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [Download r2.8](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.8) · [Offline gallery](<dist-preview/Unusual Locations Uncapped Workshop preview.zip>) · [Changelog](CHANGELOG.md) · [Release record](workshop/uncapped_unusual_locations.json)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [Download r2.9](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.9) · [Offline gallery](<dist-preview/Unusual Locations Uncapped Workshop preview.zip>) · [Changelog](CHANGELOG.md) · [Release record](workshop/uncapped_unusual_locations.json)
 
 There are **70 new Unusual Locations** to discover in Immortal Empires. Twenty-three of them can turn up in any settlement you own with a free slot, whichever race you’re playing.
 
@@ -28,15 +28,17 @@ Tow it out and you can hire The Last Tram to Nuln from the Regiments of Renown p
 
 Then there’s the Unslain Goat. Six victories are enough to take it from regimental mascot to General. Whether you want to make a Legendary Hero of it is up to you.
 
-The gallery shows all 70 starting tooltips and the four Regiments of Renown unique to this mod. The [campaign guide](preview/README.md) also gives away the choices you’ll face and how they turn out.
+The gallery shows all 70 starting tooltips and the five Regiments of Renown unique to this mod. The [campaign guide](preview/README.md) also gives away the choices you’ll face and how they turn out.
 
 Keep a separate save and leave the mod enabled for that campaign. The mod keeps your existing locations, choices and progress when you upgrade. If you’ve already earned The Emperor’s Wrath, you keep it. If a new location needs a particular event to happen, the mod can only count what it’s recorded.
+
+**Continuing a campaign from r2.8?** Loading your save removes the old training upgrades from Unusual Locations. Your regiments keep their ranks and faction upgrades. The [new training rules](preview/README.md#training-your-troops) apply to new recruits.
 
 Subscribe on Steam or copy the pack and its matching PNG from the GitHub release into the game’s `data` folder and enable the mod in the launcher. Use one copy at a time.
 
 Tested in single-player on the Windows build of Warhammer III 9.0.6 under Proton, on its own and alongside Ambush Uncapped, Corruption Uncapped, Movement Uncapped, Public Order Uncapped and Recruitment Uncapped. Multiplayer and combinations with other mods that change Unusual Locations are untested.
 
-See the [r2.8 artwork checks](preview/evidence/vanilla-pilot/README.md) for the updated illustrations and the Goat’s campaign card and the [r2.6 playtest report](preview/evidence/batch-07/README.md) for the campaign checks and outstanding issues, including the army limit shown in the recruitment panel.
+The [r2.9 artwork and save checks](preview/evidence/full-art/README.md) and [recruitment tests](preview/evidence/native/README.md) cover the new build. Earlier reports include the [r2.8 artwork checks](preview/evidence/vanilla-pilot/README.md) for the Goat’s campaign card and the [r2.6 playtest report](preview/evidence/batch-07/README.md) for the campaign checks and outstanding issues, including the army limit shown in the recruitment panel.
 
 ## Settlement fix on its own
 

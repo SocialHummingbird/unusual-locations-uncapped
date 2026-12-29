@@ -1,6 +1,7 @@
 """Player-facing outcomes. The bakers’ offer deliberately gives nothing away."""
 
 from locations import DAMAGE, INVESTIGATION_COST, PAIRS
+import exchange
 
 DILEMMAS = {
     "loaf": ("loaf", "No Queue This Morning",
@@ -13,12 +14,12 @@ DILEMMAS = {
                  ("Keep them lit", "Enemy armies across the province suffer −30 ambush success and −5 Stealth for five turns.")),
     "muster": ("muster", "Pay Parade",
                "Three companies stand at attention. The men have brought the pay ledgers with them. Several entries predate the town.",
-               ("Pay 2,000 gold", "Keep all three Grave Guard permanently. End the recruitment, growth and corruption effects."),
-               ("Strike them from the rolls", "Dismiss the company. Gain 25 Control and remove 20 Vampiric corruption immediately.")),
+               ("Pay 2,000 gold", "Keep 3 Grave Guard and +2 global recruitment capacity. Gain 1 Wight King. Growth −10, Vampiric corruption +10. All Vampire Counts armies in the province gain +10 Winds of Magic capacity."),
+               ("Strike them from the rolls", "Dismiss the company. Gain The Quartermaster’s Ledger, +25 Control and −20 Vampiric corruption immediately.")),
     "coach": ("coach", "A Knock from Inside",
               "The footman empties the third flask. From inside the coach come three sharp knocks. He hands you the key.",
-              ("Open the door", "Gain a Vampire, Wight King and Banshee as Heroes. Keep one Black Coach in the garrison. +10 Vampiric corruption in total, −5 Control and −5 relations with all Order factions."),
-              ("Burn the coach", "The remains grant +5 Untainted. A Witch Hunter and priests of Sigmar and Ulric join the garrison.")),
+              ("Open the door", "Gain three Heroes: a Vampire (Death), a Wight King and a Banshee.\n\nThe Black Coach stays in the garrison. Vampiric corruption rises to +10 per turn. Control: −5. Diplomatic relations: −5 with all Order factions."),
+              ("Burn the coach", "Remove 100 Vampiric corruption across the province. Unlock one regiment of Keepers of the Pyre for recruitment.\n\nThe Remains give −5 Corruption and +5 Control. A Witch Hunter and priests of Sigmar and Ulric replace the Coach in the garrison. New Lords and Heroes here gain Keepers of the Vigil.")),
     "investigate": ("crown", "Antlers in the Treeline",
                     "Your agent has found a trail through the woods. You could take the camp tonight or drive the faithful elsewhere.",
                     (f"Pay {INVESTIGATION_COST:,} gold", "Destroy the camp and free this settlement."),
@@ -28,17 +29,17 @@ DILEMMAS = {
              ("Let them spread", f"Every building here suffers {DAMAGE}% damage. The camp stays but will never rise again. A new camp opens elsewhere in your empire."),
              ("Fight", f"The camp closes. A hostile Great Bray-Shaman attacks with {PAIRS} Marauders, {PAIRS} Ungor Herds and a Jabberslythe.")),
 }
+# Preserve two-button offers already queued in a save. Fresh offers use the
+# full menu appended below, keeping the other locations' junction IDs stable.
 for count in range(1, 4):
-    DILEMMAS[f"exchange_{count}"] = ("exchange", "Those Are Our Colours",
-        f"The traders are packing up. Wagons filled — {count} of 3. The quartermaster recognises your regimental colours under the mud.",
-        ("Sell the spoils", f"Take {count * 1500:,} gold. The traders depart."),
-        ("Issue the kit", f"For five turns, +{count} recruit rank and −{count * 15}% local recruitment cost in this province. The traders depart."))
+    DILEMMAS[f"exchange_{count}"] = ("exchange", exchange.TITLE, exchange.STORY,
+        exchange.sale(count), ("Examine the standards", "Choose a Magic Standard for each wagon you keep."))
 
 # A choice that cannot be honoured never silently consumes the site.
 for event, skip, why in [
     ("investigate", 1, "There is no other eligible settlement for the cult to move to."),
     ("rise", 0, "There is no other eligible settlement for the cult to spread to."),
-    ("muster", 0, "The treasury cannot cover the arrears."),
+    ("muster", 0, "The company demands 2,000 gold. The treasury cannot cover the arrears."),
     ("investigate", 0, "The treasury cannot cover the raid."),
 ]:
     site, title, desc, first, second = DILEMMAS[event]
@@ -47,8 +48,11 @@ for event, skip, why in [
     DILEMMAS[event + "_no" + str(skip)] = (site, title, desc + " " + why, *choices)
 
 INCIDENTS = {
-    "launcher": ("scrap", "Mind the Spoon", "The first test demolished the quartermaster’s office. Your garrison now has a Gnoblar Scraplauncher. Recruitment returns to normal and the crew cost you 3 Control."),
-    "stromfels": ("stromfels", "Stromfels’ Blessing", "The tide has taken the shrine. One of your Lords has gained both Seafarer and Master & Commander at full rank."),
+    "launcher": ("scrap", "Mind the Spoon", "The first shot demolished the quartermaster’s office.\n\n"
+                 "The Gnoblars are loading what remains of it for the second.\n\n"
+                 "Recruitment cost and recruit rank return to normal. One Gnoblar Scraplauncher joins the garrison. "
+                 "This province suffers −3 Control."),
+    "stromfels": ("stromfels", "Stromfels’ Blessing", "The tide has taken the shrine. {{CcoCampaignEventIncident:FirstTargetName}} has gained both Seafarer and Master & Commander at full rank."),
     "empty": ("exchange", "Nothing to Declare", "The last ruin has been resettled. The salvagers leave with empty wagons."),
     "retire": ("loaf", "The Last Batch", "The ovens are cold. The guild has closed its doors."),
     "walkout": ("lanterns", "Out of Oil", "After two turns of unrest, the lamplighters have abandoned the road."),
@@ -58,11 +62,13 @@ BUNDLES = {
     "wagons": ("region", "The Carrion Exchange"),
     "flasks": ("region", "The Black Coach"),
     "chance": ("region", "A Gnoblar Scrapheap"),
-    "kit": ("region", "Salvaged Equipment"),
+    "kit": ("region", "Salvaged Equipment"),  # Only for timers already running in old saves.
     "dark": ("region", "Lamps Extinguished"),
     "light": ("force", "The Lantern Road"),
     "camp": ("force", "Red Crown Encampment"),
     "salvage": ("force", "The Carrion Exchange"),
+    "arrears": ("region", "Pay in Arrears"),
+    "company_winds": ("force", "The Unquiet Company"),
     "alignment": ("region", "An Unfortunate Alignment"),
     "road": ("force", "The Lantern Road"),
     "winds": ("force", "The Crooked Observatory"),
@@ -78,10 +84,10 @@ DILEMMAS.update({
     "workshop": ("workshop", "Idle Hands",
                  f"The last job in the book is {WORKSHOP_IDLE} turns old. The master engineer has wrapped his measuring tools in oilcloth. A permanent charter would persuade him to unpack.",
                  (f"Endow the workshop for {ENDOWMENT:,} gold", "Keep the engineers permanently. They will never ask for another payment."),
-                 ("Let them go", "The workshop closes. Guns already built keep their ranks and additional range.")),
+                 ("Let them go", "The workshop closes. Artillery keeps its ranks. Lords retain Dwarfen Tuition.")),
     "dragon": ("dragon", "The Gauntlet or the Purse",
                "On the bridge the knight waits in absolute silence. His squire points to the gauntlet, then the purse. Across the water a line of crimson lances rises from the mist.",
-               ("Accept the duel", "Face a hostile Blood Dragon army here. Defeat it to claim the Keep, a Blood Knights garrison and +10 Vampiric corruption. Future provincial recruits permanently gain +10% melee attack and defence."),
+               ("Accept the duel", "Face a hostile Blood Dragon army here. Defeat it to claim the Keep, a Blood Knights garrison and +10 Vampiric corruption. Units recruited locally gain +10% melee attack and melee defence."),
                (f"Pay the tithe of {TITHE:,} gold", "Concede the challenge. The knight leaves and the crossing reopens. You forfeit the Keep.")),
 })
 for event, index in [("workshop", 0), ("dragon", 1)]:
@@ -146,8 +152,8 @@ DILEMMAS.update({
              ("The doom is real", "Fight the invasion. Hold the town and destroy the host for a Shrine to Order, trade goods, a priest, +5 Control, +5 Untainted, +5% provincial income and +10 relations with uncorrupted factions.")),
     "hatch": ("nest", "Still Warm",
               "The Orcs have brought three saddles. The eldest Wyvern has already eaten a rider. Two will stay here either way, producing 6 Exotic Animals at the cost of 30 growth and 6 Control.",
-              ("Keep the eyrie", "Flying units recruited in this province permanently gain +20% speed and +25 charge bonus."),
-              ("Give the Orcs their pick", "Gain one recruitment slot for the Crag-Eater, a Feral Wyvern Regiment of Renown.")),
+              ("Keep the eyrie", "Flying units recruited locally gain +25% charge bonus. Lords recruited in this province grant +20% Speed to flying units in their army."),
+              ("Give the Orcs their pick", "Unlock the Crag-Eater (Feral Wyvern) for recruitment through Regiments of Renown. Only one can serve at a time.")),
     "horses": ("tank", "More Horses",
                "‘Just lend me the teams for an hour.’ The commander looks at the mud. ‘Perhaps two.’ The road reopens either way and you keep the horses.",
                ("Tow it out", "Clear the site and gain one recruitment slot for The Last Tram to Nuln (Steam Tank)."),
@@ -155,7 +161,7 @@ DILEMMAS.update({
     "artillery": ("range", "Artillery War",
                   "A Goblin in a singed leather apron has brought you a range chart. He wants to see which of you can hit the town from furthest away.",
                   ("Pound them to dust", "Destroy the proving ground. You keep your artillery."),
-                  ("Give ’em a proper target", "Long Range Waaagh! Four guns guard the town. 4% attrition, −10 Control, −20 growth, −5% provincial income, +30 Greenskin relations. Keep the strikes. New provincial artillery gains +5% range, +10% damage, +30% splash, +10% ammunition and −30% accuracy.")),
+                  ("Give ’em a proper target", "Long Range Waaagh! Four guns join the garrison. Keep the strikes. Attrition rises to 4%. −10 Control, −20 growth, −5% building income and +30 relations with Greenskins.\n\nArtillery recruited locally gains +20% ammunition. New Lords grant their artillery +5% range, +10% missile damage and +30% explosive damage.")),
     "patron": ("saint", "Whose Saint Is It Anyway?",
                "The visiting chaplain has counted six fingers on the hand. The pilgrims have asked him to count again. Dedicate the shrine. The collections and Control bonus continue.",
                ("Sigmar", "Reiksguard defend the relic. +5 relations with Reikland."),
@@ -172,7 +178,7 @@ INCIDENTS.update({
     "silence": ("bell", "A Quiet Night", "No sound from the belfry. Without the taint of the rats, the stones have fallen in on themselves."),
     "thirteen": ("bell", "Who Rang Thirteen?", "The streets have split open. A Grey Seer and his vermin now hold the capital."),
     "shrine": ("prophet", "See You Next Tuesday", "The survivors have raised a Shrine to Order where the preacher stood. A Warrior Priest keeps watch with four Flagellants."),
-    "thawed": ("ice", "A Cloud of Breath", "The cutters have fled with their tools. A War Mammoth defends the graveyard and new provincial recruits gain immunity to psychology. Snow protection remains. Norsca also gains a slot for Soulcrusher."),
+    "thawed": ("ice", "A Cloud of Breath", "The first breath sent the cutters running. The second blew the roof off their hut.\n\nA War Mammoth now guards the settlement. Local recruits gain +10 Leadership. Lords recruited here grant Immune to Psychology and +5 Bonus vs. Large to their army."),
     "rising": ("field", "The Roll of the Dead", "A Master Necromancer has taken the four regiments. Destroy his army to remove 60 Vampiric corruption here. Your winning Lord gains Flaming Attacks and +15 melee attack, and their army gains +10 leadership against Undead factions."),
     "burial": ("field", "Present and Correct", "The Grave Guard stay. A Necromancer joins you and you gain one slot for The Claw of Nagash."),
     "pyre": ("field", "Ashes to Ashes", "The dead are quiet again. Their conqueror bears the flame."),
@@ -213,8 +219,8 @@ for origin, community in COMMUNITIES.items():
         ("Raise a relief company", f"Clear the site. Gain 2 population surplus, up to the cap, and one permanent recruitment slot for {community.title}. Normal costs apply."),
         ("Give them a charter", f"Keep +80 growth and gain 2 {community.label} in the garrison. In this province {community.benefit}"))
 INCIDENTS.update({
-    "splinter": ("pilgrims", "A Splinter of the Lance", "The relic is genuine. A Grail Chapel retains the pilgrims and adds Grail Knights. New provincial cavalry permanently gain Magical Attacks and +20 charge bonus. Bretonnia also gains 2 Chivalry per turn."),
-    "champion": ("pit", "Who’s Next?", "The pit has its first champion. You can hire one more regiment of Krimson Killerz. Every third local melee infantry recruit will follow the champion’s example."),
+    "splinter": ("pilgrims", "A Splinter of the Lance", "The first Grail Knight knelt before the splinter. The pilgrims began laying the foundations that afternoon.\n\nGrail Knights join the garrison. Cavalry recruited locally gain +30% charge bonus. Lords recruited here grant Magical Attacks to cavalry in their army."),
+    "champion": ("pit", "Who’s Next?", "The crowd wanted a rematch. The other fellow had to be carried out in a bucket.\n\nYour first champion grants +1 unit capacity for Krimson Killerz. Every third local melee infantry recruit continues to gain +5 ranks."),
     "breach": ("burrow", "Scratching at the Bricks", "A Master Assassin, 6 Gutter Runners and 2 Death Runners have emerged. The burrow has collapsed. Destroy this army to earn Stalk and Vanguard Deployment for your Lord."),
     "tunnels": ("burrow", "Through the Rat Runs", "Your victorious Lord has learnt how to disappear in broad daylight, gaining Stalk and Vanguard Deployment permanently."),
     "summons": ("warshrine", "Three Offerings", "The shrine waits. End a turn in the region with the Lord who will answer it."),
@@ -256,7 +262,7 @@ DILEMMAS.update({
               ("Let it loose", "Lose the location and face a hostile army with Hellcannons. Defeat it to recruit The Soul of Damnation or add one more place for it.")),
     "anvil": ("anvil", "The Smith’s Due",
               "Ten regiments equipped, and not a single farthing paid in guild dues. The smiths would like either a pension or a very large hammer.",
-              ("Pay the smiths", "Pay 100 gold each turn. Keep provincial training, −10% building income and −2 Control."),
+              ("Pay the smiths", "Pay 100 gold per turn. Local recruits keep gaining +10 armour and +10% base weapon damage. Retain −10% building income and −2 Control."),
               ("Break the Anvil", "Receive a rare weapon. Lose the location. Units already trained keep their improvements.")),
     "door": ("door", "What’s on the Other Side?",
              "There is a polite cough from the empty field. A key turns in the lock. Our visitor has a hand on the latch.",
@@ -294,8 +300,8 @@ BUNDLES.update({
 DILEMMAS.update({
     "derby": ("derby", "Once More Round the Bakery",
               "The winning driver has been found in the flour bin. He would like to go round again.",
-              ("Maintain the races", "Recruit Da Last Lap Ladz once at a time. Remove the Control penalty. A building still takes 25% damage every five turns. Keep training and the three defenders."),
-              ("Establish a proper circuit", "End the damage. Future cavalry and chariots recruited in this province gain +40% speed and +50% charge bonus in total. Keep −5 Control and the defenders.")),
+              ("Maintain the races", "Unlock Da Last Lap Ladz for recruitment. Remove the Control penalty. Races still damage a building every 5 turns. Keep −10% building income, the garrison and current training."),
+              ("Establish a proper circuit", "End the damage. Keep −5 Control, −10% building income and the garrison.\n\nCavalry and chariots recruited locally gain +50% charge bonus. New Lords grant them +40% Speed in their army. Existing units and Lords keep their original bonuses.")),
     "strongbox": ("strongbox", "A Taste for Enchantment",
                   "Someone left a chain on the lid. It has eaten all the links except the one with the padlock.",
                   ("Chain it shut", "Receive a unique magical item. Remove the Strongbox and all its effects."),
@@ -307,7 +313,7 @@ DILEMMAS.update({
     "ribs": ("ribs", "Who Wakes the Mountain?",
              "The eighth arch ends in a shoulder blade. Your scouts have uncovered the remains of a Dragon Ogre Shaggoth.",
              ("Leave them intact", "Keep +2,000 defensive supplies, +40 defender armour and 8 Exotic Animals each turn."),
-             ("Unearth the Shaggoth", "Trade the supplies for permanent +24 armour on provincial recruits. Keep +40 defender armour. Produce 10 Exotic Animals. +5 of each Chaos corruption. All armies here gain three Chain Lightnings. Demolition costs 15,000 gold.")),
+             ("Unearth the Shaggoth", "Lose the supplies. Retain +40 armour for defenders. Local recruits gain +3 armour per rib (+24 in total). Produce 10 Exotic Animals and +5 of each Chaos corruption. All armies in the province gain 3 uses of Chain Lightning per battle. Demolition costs 15,000 gold.")),
 })
 INCIDENTS.update({
     "tracks": ("footprint", "The Other Foot", "Every building took 50% damage. Armies in the region lost a quarter of their strength. Gork has finished walking."),
@@ -322,3 +328,15 @@ for _name in ("footprint", "tracks", "pocket", "rewound", "glass", "colours", "s
     BUNDLES["seven_" + _name] = ("region" if _name in ("standard","disaster") else "force", {
         "gales": "A Tempest in Chains", "ribguard": "The Ribcage", "disaster": "An Agricultural Disaster",
         "study":"Accelerated Time", "watch":"The Cairn of Lost Colours", "standard": "Lost Colours", "storm": "Storm of Magic"}.get(_name, _name.title()))
+
+DILEMMAS.update(exchange.offers())
+
+# Preserve the old first deferral key and the IDs of every existing choice.
+for missed, cost in enumerate((
+    "Miss your first payment. Control −5 per turn until settled. The quartermaster returns next turn.",
+    "Miss your second payment. Control stays at −5. Vampiric corruption rises to +16 in total. A third refusal will provoke a revolt.",
+    "The company will desert. The location will be lost and a hostile undead army will attack this settlement.",
+)):
+    label = "Leave them for now" if missed < 2 else "Refuse them a third time"
+    suffix = ("no0", "late", "last")[missed]
+    DILEMMAS["muster_" + suffix] = (*DILEMMAS["muster_no0"][:3], (label, cost), DILEMMAS["muster"][-1])

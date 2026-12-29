@@ -1,4 +1,4 @@
-"""Verify the offline release and the native crops used on all 75 slides."""
+"""Verify the offline release and the native crops used on the r2.8 and r2.9 slides."""
 
 import json
 import re
@@ -14,12 +14,12 @@ from preview import (
     CAPTURES,
     REVISED,
     panels,
-    CURRENT,
+    PILOT,
     HERE,
     ICON,
     LOCATIONS,
     OFFLINE,
-    PREVIOUS,
+    OVERHAUL,
     REGIMENTS,
 )
 
@@ -34,10 +34,10 @@ def contains(canvas, path, x, y):
         assert canvas.crop(area).tobytes() == panel.convert("RGB").tobytes(), path
 
 
-def check():
-    old = json.loads((HERE / PREVIOUS / "release.json").read_text())
-    out = HERE / CURRENT
-    dist = HERE.parent / "dist-preview"
+def check_pilot():
+    old = json.loads((HERE / OVERHAUL / "release.json").read_text())
+    out = HERE / PILOT
+    dist = HERE.parent / "dist-preview" / PILOT
     order = [ICON]
     for number in range(1, 71):
         order.append(f"gallery/ulu-r28-site-{number:02}.png")
@@ -53,7 +53,7 @@ def check():
         assert len(battles.namelist()) == 4
         page = gallery.read("preview.html").decode()
         assert re.findall(r'<a href="(.*?)" aria-current=', page) == order
-        assert gallery.read(OFFLINE) == (HERE / old["description"]).read_bytes()
+        assert gallery.read(OFFLINE) == (out / OFFLINE).read_bytes()
         assert digest(gallery.read(OFFLINE)) == old["description_sha256"]
         assert digest(gallery.read("cover.png")) == old["cover_sha256"]
         assert digest(gallery.read(ICON)) == old["thumbnail_sha256"]
@@ -105,6 +105,12 @@ def check():
     print(
         "75 slides. Launcher first, 70 discovery and tooltip pairs, three character panels and four battle captures. Eight slides updated. Cover and description preserved."
     )
+
+
+def check():
+    from full_gallery import run_gallery
+    check_pilot()
+    run_gallery()
 
 
 if __name__ == "__main__":

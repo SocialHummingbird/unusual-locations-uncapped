@@ -1,0 +1,7 @@
+PASS 310 packed paths. 21 added, 3 removed, 62 changed, 227 unchanged. No trial payload, diagnostic code, school or training purchases.
+SHA f8447fbb0432180f77cc7134f7a7edd2c1aeccb8f7120a3ae91a8a19b2245281
+PASS Rebuilds, local file, campaign candidate and smoke-test copy match.
+PASS workshop 622 unchanged files.
+PASS src 1 unchanged files.
+PASS Release files, branding, root instructions and companion pack unchanged.
+49 tracked edits to text, data and source files against starting worktree.

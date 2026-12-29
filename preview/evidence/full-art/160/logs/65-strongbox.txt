@@ -1,0 +1,42 @@
+ICON 621 929 73 64
+PANEL 695 676 400 347
+TEXT dy_title 695 677 400 47 The Insatiable Strongbox 0
+TEXT dy_secondary_title 695 716 400 31 The Quartermaster’s Pet 0
+TEXT description_window 695 747 400 71 There are two keys. One opens the lock. The other is for prising its jaws apart. 0
+FX effects_list 695 818 400 178
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+building_information 695 676 400 347
+ building_info_holder 695 676 400 347
+  building_information_holder 695 676 400 347
+   smoke_holder 695 676 400 221
+    panel_smoke_t 701 681 390 216
+   dy_title 695 677 400 47 The Insatiable Strongbox
+    hbar 705 710 380 14
+   dy_secondary_title 695 716 400 31 The Quartermaster’s Pet
+   description_window 695 747 400 71 There are two keys. One opens the lock. The other is for prising its jaws apart.
+   effects_list 695 818 400 178
+    building_info_generic_entry0 695 818 400 49 [[col:yellow]]Items salvaged 0/15. A rare item at 5, 10 and 15, then a dilemma.[[/col]]
+    building_info_generic_entry1 695 867 400 31 [[col:red]]Control: -3[[/col]]
+    building_info_generic_entry2 695 898 400 49 [[col:red]]Chaos Undivided corruption: +5 (local region)[[/col]]
+    building_info_generic_entry3 695 947 400 49 [[col:green]]Magic item drop chance from battle: +25% (settlement owner)[[/col]]
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 837 1012 115 3
+      in_progress_comp 837 1012 115 3
+ROW dy_title The Insatiable Strongbox
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire strongbox strongbox nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 636x472+789+860

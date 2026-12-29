@@ -1,0 +1,40 @@
+ICON 621 929 73 64
+PANEL 695 756 400 267
+TEXT dy_title 695 757 400 47 A Blood Dragon’s Challenge 0
+TEXT dy_secondary_title 695 796 400 31 Blood Dragons 0
+TEXT description_window 695 827 400 71 The knight has held the ford since the death of the last Count. He was the last Count. 0
+FX effects_list 695 898 400 98
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+building_information 695 756 400 267
+ building_info_holder 695 756 400 267
+  building_information_holder 695 756 400 267
+   smoke_holder 695 756 400 221
+    panel_smoke_t 701 761 390 216
+   dy_title 695 757 400 47 A Blood Dragon’s Challenge
+    hbar 705 790 380 14
+   dy_secondary_title 695 796 400 31 Blood Dragons
+   description_window 695 827 400 71 The knight has held the ford since the death of the last Count. He was the last Count.
+   effects_list 695 898 400 98
+    building_info_generic_entry0 695 898 400 49 [[col:green]][[col:red]]Movement range −50% for your armies starting here[[/col]][[/col]]
+    building_info_generic_entry1 695 947 400 49 [[col:green]][[col:yellow]]From next turn, a dilemma awaits the first of your Lords here[[/col]][[/col]]
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 836 1012 117 3
+      in_progress_comp 836 1012 117 3
+ROW dy_title A Blood Dragon’s Challenge
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire dragon dragon nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 636x369+789+963

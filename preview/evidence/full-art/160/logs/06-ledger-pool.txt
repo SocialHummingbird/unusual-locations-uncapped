@@ -1,0 +1,38 @@
+dy_name 1089 324 267 28 Otter von Sowterhoffen
+dy_name 1214 469 134 30 Altdorf
+dy_name 1312 292 231 30 Dragon Tooth
+dy_name 1312 362 231 30 None
+dy_name 1312 432 231 30 None
+general_ancillaries_equipped 1282 548 320 480
+CcoCampaignAncillary57 1312 584 260 50
+dy_name 1312 584 231 50 Road Warden
+dy_name 1312 654 243 50 None
+dy_name 1312 724 243 50 None
+dy_name 1312 794 243 50 None
+dy_name 1312 864 243 50 None
+dy_name 1312 934 243 50 None
+general_ancillaries_panel 1619 298 294 418
+CcoCampaignAncillary168 1619 306 294 50
+dy_name 1653 306 231 50 The Quartermaster’s Ledger
+edict_tooltip 1261 0 392 384
+dy_heading_textbox_copy_0 1261 4 392 35 The Quartermaster’s Ledger (Uncommon)
+dy_description_textbox_copy_2 1261 40 392 135 Some of the names have been crossed out several times. Others have been added in remarkably fresh ink. [[col:yellow]]This magic item or ancillary can only be equipped by the following: Lord[[/col]]
+dy_textbox_copy_3 1261 175 392 24 Left-click or drag to equip
+CcoCampaignAncillary166 1619 366 294 50
+dy_name 1653 366 231 50 The Butcher’s Colours
+CcoCampaignAncillary167 1619 426 294 50
+dy_name 1653 426 231 50 The Marksman’s Pennant
+CcoCampaignAncillary165 1619 486 294 50
+dy_name 1653 486 231 50 The Standard of the Last Stand
+CcoCampaignAncillary56 1619 546 294 50
+dy_name 1653 546 231 50 Camp Follower
+CcoCampaignAncillary58 1619 606 294 50
+dy_name 1653 606 231 50 Camp Follower
+CcoCampaignAncillary57 1619 666 294 50
+dy_name 1653 666 231 50 Road Warden
+HELD ulu_quartermasters_ledger true false
+HELD ulu_last_stand true false
+HELD ulu_butchers_colours true false
+HELD ulu_marksman true false
+
+CROP 865x936+1615+0

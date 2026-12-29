@@ -1,0 +1,364 @@
+first tick wh3_cp1_cth_tiger_warriors
+GAME wh3_cp1_cth_tiger_warriors 1 wh3_main_combi_region_vale_of_titans 6000 trial
+served 467
+50 wh3_cp1_cth_bhashiva wh3_main_combi_region_vale_of_titans false 1065 561
+OWN wh3_main_combi_region_vale_of_titans wh3_cp1_cth_tiger_warriors
+0 wh3_cp1_cth_bhashiva_settlement_minor_2
+1 wh3_cp1_cth_den_tigers_1_bhashiva
+2 empty
+3 empty
+START wh3_main_combi_region_vale_of_titans 50
+province wh3_main_combi_region_vale_of_titans wh3_cp1_cth_tiger_warriors
+province wh3_main_combi_region_fire_mouth wh3_main_ogr_blood_guzzlers
+province wh3_main_combi_region_bloodpeak wh3_main_ogr_blood_guzzlers
+UNIT 50 236 wh3_main_cth_inf_jade_warriors_1  0 70,22,38,64,30.799999237061,8,28,-,-,-,-,-,- 0
+UNIT 50 238 wh3_main_cth_inf_jade_warriors_1  0 70,22,38,64,30.799999237061,8,28,-,-,-,-,-,- 0
+DEBUG function: 00000000DDD5A310
+ok
+INSIGNIAS 0 56000 0 0 0
+ok
+OWN wh3_main_combi_region_vale_of_titans wh3_cp1_cth_tiger_warriors
+0 wh3_cp1_cth_bhashiva_settlement_minor_2
+1 wh3_cp1_cth_den_tigers_1_bhashiva
+2 wh3_cp1_cth_armoury_tigers_2
+3 empty
+advice_text_panel 107 63 370 160 NewState
+ok
+advice_text_panel 107 63 370 160 NewState
+ok
+CcoCampaignSettlementwh3_main_combi_region_shang_wu 2099 198 24 24 zoomed_out
+CcoCampaignSettlementwh3_main_combi_region_shang_yang 2070 130 24 24 zoomed_out
+cp1_cth_shang_yang_holder 1110 -4 96 82 default
+cp1_cth_shang_yang_missions_progress_holder_top_bar 1110 -4 96 82 default
+ok
+ok
+ACCEPT
+button_recruitment 946 1163 55 55 active
+ok
+ok
+SAVED cth-start
+CLICK ^button_recruitment$ 1 button_recruitment active 946 1163
+ok
+wh3_cp1_cth_inf_tiger_warriors_dual_axe_recruitable 789 714 87 184 active
+wh3_main_cth_inf_peasant_spearmen_1_recruitable 870 714 87 184 active
+wh3_main_cth_inf_jade_warriors_1_recruitable 951 714 87 184 locked
+wh3_main_cth_inf_jade_warriors_0_recruitable 1032 714 87 184 locked
+wh3_main_cth_inf_jade_warrior_crossbowmen_1_recruitable 1113 714 87 184 locked
+wh3_main_cth_inf_jade_warrior_crossbowmen_0_recruitable 1194 714 87 184 locked
+wh3_main_cth_cav_jade_lancers_0_recruitable 1275 714 87 184 locked
+ok
+wh3_main_cth_inf_jade_warriors_0_recruitable 1032 714 87 184 locked
+ok
+wh3_main_cth_inf_jade_warriors_0_recruitable 1032 714 87 184 locked
+CLICK jade_warriors_0_recruitable$ 1 wh3_main_cth_inf_jade_warriors_0_recruitable locked 1032 714
+ok
+QUEUE 1 0 0 56000
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 946 1163
+SITE wh3_main_combi_region_vale_of_titans ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_vale_of_titans
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 946 1163
+ok
+wh3_main_cth_inf_jade_warriors_0_recruitable 1032 714 87 184 locked
+ok
+wh3_main_cth_inf_jade_warriors_0_recruitable 1032 714 87 184 locked
+CLICK jade_warriors_0_recruitable$ 1 wh3_main_cth_inf_jade_warriors_0_recruitable locked 1032 714
+ok
+QUEUE 1 0 0 56000
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 946 1163
+ok
+ok
+SAVED cth-orders
+player wh3_cp1_cth_tiger_warriors 1
+ok
+ACCEPT
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 1 wh3_cp1_cth_tiger_warriors
+LOCALTURN 2 wh3_cp1_cth_tiger_warriors
+REVIEW wh3_main_combi_region_vale_of_titans wh3_cp1_cth_tiger_warriors ribs bones nil nil 0 nil 57961
+ok
+REVIEW wh3_main_combi_region_vale_of_titans wh3_cp1_cth_tiger_warriors ribs bones nil nil 0 nil 57961
+SHOP table: 0000000081F44970
+CLEARED bones true
+INSIGNIAS 1 57961 3 3 3
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 946 1163
+ok
+wh3_main_cth_inf_jade_warriors_0_recruitable 870 714 87 184 active
+INSIGNIAS 2 57961 3 3 3
+ok
+ok
+SAVED cth-armoury
+wh3_main_cth_inf_jade_warriors_0_recruitable 870 714 87 184 active
+ok
+wh3_main_cth_inf_jade_warriors_0_recruitable 870 714 87 184 active
+ok
+wh3_main_cth_inf_jade_warriors_0_recruitable 870 714 87 184 hover
+CLICK jade_warriors_0_recruitable$ 1 wh3_main_cth_inf_jade_warriors_0_recruitable hover 870 714
+ok
+QUEUE 2 1 0 57493
+QueuedLandUnit 0 1248 1022 60 130 queued
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 946 1163
+SITE wh3_main_combi_region_vale_of_titans ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_vale_of_titans
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 946 1163
+ok
+wh3_main_cth_inf_jade_warriors_0_recruitable 870 714 87 184 active
+ok
+wh3_main_cth_inf_jade_warriors_0_recruitable 870 714 87 184 hover
+CLICK jade_warriors_0_recruitable$ 1 wh3_main_cth_inf_jade_warriors_0_recruitable hover 870 714
+ok
+QUEUE 2 2 0 57025
+QueuedLandUnit 0 1248 1022 60 130 queued
+QueuedLandUnit 1 1308 1022 60 130 queued
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 946 1163
+ok
+ok
+SAVED cth-orders
+player wh3_cp1_cth_tiger_warriors 2
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 2 wh3_cp1_cth_tiger_warriors
+COMPLETED 3 wh3_main_cth_inf_jade_warriors_0 10153 province_recruitment 0
+COMPLETED 3 wh3_main_cth_inf_jade_warriors_0 10154 province_recruitment 0
+LOCALTURN 3 wh3_cp1_cth_tiger_warriors
+REVIEW wh3_main_combi_region_vale_of_titans wh3_cp1_cth_tiger_warriors ribs bones nil nil 0 nil 58986
+ok
+ACCEPT
+UNIT 50 10153 wh3_main_cth_inf_jade_warriors_0 province_recruitment 0 70,24,34,64,30.799999237061,12,28,-,-,-,-,-,- 0
+UNIT 50 10154 wh3_main_cth_inf_jade_warriors_0 province_recruitment 0 94,24,34,64,30.799999237061,12,28,-,-,-,-,-,- 0
+QUEUE 3 0 0 58986
+ok
+INSIGNIAS open 58986 3 3 3
+UNIT 50 10153 wh3_main_cth_inf_jade_warriors_0 province_recruitment 0 70,24,34,64,30.799999237061,12,28,-,-,-,-,-,- 0
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade true 1
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade true 1
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_3_upgrade true 1
+UNIT 50 10154 wh3_main_cth_inf_jade_warriors_0 province_recruitment 0 94,24,34,64,30.799999237061,12,28,-,-,-,-,-,- 0
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade true 1
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade true 1
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_3_upgrade true 1
+LandUnit 0 768 1022 wh3_cp1_cth_cha_bhashiva nil
+LandUnit 1 828 1022 wh3_cp1_cth_inf_tiger_warriors_dual_axe nil
+LandUnit 2 888 1022 wh3_cp1_cth_inf_tiger_warriors_dual_axe nil
+LandUnit 3 948 1022 wh3_main_cth_inf_jade_warriors_1 nil
+LandUnit 4 1008 1022 wh3_main_cth_inf_jade_warriors_1 nil
+LandUnit 5 1068 1022 wh3_main_cth_inf_jade_warriors_0 nil
+LandUnit 6 1128 1022 wh3_main_cth_inf_jade_warriors_0 nil
+LandUnit 7 1188 1022 wh3_cp1_cth_inf_iron_claw_guandao nil
+LandUnit 8 1248 1022 wh3_main_cth_inf_jade_warrior_crossbowmen_0 nil
+LandUnit 9 1308 1022 wh3_main_cth_inf_jade_warrior_crossbowmen_0 nil
+ok
+ok
+SAVED cth-none
+button_toggle_panel 1396 1198 inactive
+button_subpanel_parent 866 1153 default
+button_subpanel 866 1153 NewState
+button_group_army 946 1163 NewState
+button_recruitment 946 1163 active
+mercenary_recruitment_button_container 1005 1163 default
+button_mercenary_recruit_cp1_shang_yang_support 1005 1163 active
+button_mercenary_recruit_renown 1060 1163 active
+button_mercenary_recruit_mercenary_recruitment 1115 1163 active
+button_unit_banners 1174 1163 inactive
+ok
+button_unit_banners 1174 1163 55 55 inactive
+button_mercenary_recruit_cp1_shang_yang_support 1005 1163 55 55 active
+CcoCampaignSettlementwh3_main_combi_region_shang_yang 2070 130 24 24 zoomed_out
+cp1_cth_shang_yang_holder 1110 -4 96 82 default
+cp1_cth_shang_yang_missions_progress_holder_top_bar 1110 -4 96 82 default
+ok
+unit_strength_number 80
+unit_strength_number 90
+unit_strength_number 90
+dy_winds 50
+dy_change (+0)
+tooltip_default Insignias
+expanded_text
+Assign an Insignia to units, altering their effectiveness in battle.
+
+[[col:red]]Unlock Armies of Shang-Yang feature to gain access to Insignias.[[/col]]
+TIGER current_tier 1
+TIGER cai_turn_to_unlock_next_tier 1
+ok
+FAVOUR 200 goals_achieved
+ok
+ACCEPT
+ACCEPT
+button_unit_banners 1174 1163 55 55 hover
+CLICK ^button_unit_banners$ 1 button_unit_banners hover 1174 1163
+ok
+shang_yang_banners 449 537 1278 508 NewState
+units_panel_shang_yang_banners 672 452 832 508 NewState
+banner_upgrades_list_box 678 494 820 460 NewState
+banner_upgrades_parent 956 494 538 444 NewState
+total_banner_cost 1081 727 73 26 positive
+total_banner_cost 1081 1001 73 26 positive
+total_banner_cost 1081 1264 73 26 positive
+tx_banners_disclaimer 696 896 260 46 default
+cp1_cth_banners_frame 948 1022 60 130 selected
+cp1_cth_banners_frame 1008 1022 60 130 available
+cp1_cth_banners_frame 1068 1022 60 130 available
+cp1_cth_banners_frame 1128 1022 60 130 available
+button_unit_banners 1174 1163 55 55 selected_hover
+CcoUnitPurchasableEffectRecordwh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade 974 505 490 262 active
+CcoUnitPurchasableEffectRecordwh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade 974 779 490 262 active
+CcoUnitPurchasableEffectRecordwh3_cp1_cth_aosy_g1_jade_infantry_3_upgrade 974 1053 490 251 active
+equip_upgrade_holder 748 818 274 51 positive
+equipment 70 960 219 264 NewState
+equipment_list 70 960 166 160 NewState
+ok
+ok
+button_unit_banners 1174 1163 55 55 active
+LandUnit 0 768 1022 wh3_cp1_cth_cha_bhashiva nil
+LandUnit 1 828 1022 wh3_cp1_cth_inf_tiger_warriors_dual_axe nil
+LandUnit 2 888 1022 wh3_cp1_cth_inf_tiger_warriors_dual_axe nil
+LandUnit 3 948 1022 wh3_main_cth_inf_jade_warriors_1 nil
+LandUnit 4 1008 1022 wh3_main_cth_inf_jade_warriors_1 nil
+LandUnit 5 1068 1022 wh3_main_cth_inf_jade_warriors_0 nil
+LandUnit 6 1128 1022 wh3_main_cth_inf_jade_warriors_0 nil
+LandUnit 7 1188 1022 wh3_cp1_cth_inf_iron_claw_guandao nil
+LandUnit 8 1248 1022 wh3_main_cth_inf_jade_warrior_crossbowmen_0 nil
+LandUnit 9 1308 1022 wh3_main_cth_inf_jade_warrior_crossbowmen_0 nil
+ok
+CLICK ^button_unit_banners$ 1 button_unit_banners active 1174 1163
+ok
+cp1_cth_banners_frame 948 1022 60 130 available
+cp1_cth_banners_frame 1008 1022 60 130 available
+cp1_cth_banners_frame 1068 1022 60 130 selected
+cp1_cth_banners_frame 1128 1022 60 130 available
+button_upgrade 688 818 274 51 inactive
+button_unit_banners 1174 1163 55 55 selected
+ok
+cp1_cth_banners_frame 948 1022 60 130 available
+cp1_cth_banners_frame 1008 1022 60 130 available
+cp1_cth_banners_frame 1068 1022 60 130 selected
+cp1_cth_banners_frame 1128 1022 60 130 available
+ok
+CLICK aosy_g1_jade_infantry_1_upgrade$ 1 CcoUnitPurchasableEffectRecordwh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade active 974 505
+ok
+button_upgrade 688 818 274 51 active
+cp1_cth_banners_frame 948 1022 60 130 available
+cp1_cth_banners_frame 1008 1022 60 130 available
+cp1_cth_banners_frame 1068 1022 60 130 selected
+cp1_cth_banners_frame 1128 1022 60 130 available
+CLICK ^button_upgrade$ 1 button_upgrade active 688 818
+ok
+INSIGNIAS cth-base-tiger 59486 2 3 3
+UNIT 50 10153 wh3_main_cth_inf_jade_warriors_0 province_recruitment 0 70,30,30,64,30.799999237061,12,32,-,-,-,-,-,- 1 wh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade false
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade true 1
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_3_upgrade true 1
+UNIT 50 10154 wh3_main_cth_inf_jade_warriors_0 province_recruitment 0 94,24,34,64,30.799999237061,12,28,-,-,-,-,-,- 0
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade true 1
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade true 1
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_3_upgrade true 1
+ok
+cp1_cth_banners_frame 948 1022 60 130 available
+cp1_cth_banners_frame 1008 1022 60 130 available
+cp1_cth_banners_frame 1068 1022 60 130 available
+cp1_cth_banners_frame 1128 1022 60 130 selected
+ok
+CLICK aosy_g1_jade_infantry_1_upgrade$ 1 CcoUnitPurchasableEffectRecordwh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade selected 974 505
+ok
+button_upgrade 688 818 274 51 active
+cp1_cth_banners_frame 948 1022 60 130 available
+cp1_cth_banners_frame 1008 1022 60 130 available
+cp1_cth_banners_frame 1068 1022 60 130 available
+cp1_cth_banners_frame 1128 1022 60 130 selected
+CLICK ^button_upgrade$ 1 button_upgrade active 688 818
+ok
+INSIGNIAS cth-ribs-tiger 59486 1 3 3
+UNIT 50 10153 wh3_main_cth_inf_jade_warriors_0 province_recruitment 0 70,30,30,64,30.799999237061,12,32,-,-,-,-,-,- 1 wh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade false
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade true 1
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_3_upgrade true 1
+UNIT 50 10154 wh3_main_cth_inf_jade_warriors_0 province_recruitment 0 94,30,30,64,30.799999237061,12,32,-,-,-,-,-,- 1 wh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade false
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade true 1
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_3_upgrade true 1
+ok
+cp1_cth_banners_frame 948 1022 60 130 available
+cp1_cth_banners_frame 1008 1022 60 130 available
+cp1_cth_banners_frame 1068 1022 60 130 selected
+cp1_cth_banners_frame 1128 1022 60 130 available
+ok
+CLICK aosy_g1_jade_infantry_2_upgrade$ 1 CcoUnitPurchasableEffectRecordwh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade active 974 779
+ok
+button_upgrade 688 818 274 51 active
+cp1_cth_banners_frame 948 1022 60 130 available
+cp1_cth_banners_frame 1008 1022 60 130 available
+cp1_cth_banners_frame 1068 1022 60 130 selected
+cp1_cth_banners_frame 1128 1022 60 130 available
+CLICK ^button_upgrade$ 1 button_upgrade active 688 818
+ok
+INSIGNIAS cth-base-emperor 59486 2 2 3
+UNIT 50 10153 wh3_main_cth_inf_jade_warriors_0 province_recruitment 0 90,24,40,64,28,12,28,-,-,-,-,-,- 1 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade true 1
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade false
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_3_upgrade true 1
+UNIT 50 10154 wh3_main_cth_inf_jade_warriors_0 province_recruitment 0 94,30,30,64,30.799999237061,12,32,-,-,-,-,-,- 1 wh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade false
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade true 1
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_3_upgrade true 1
+ok
+cp1_cth_banners_frame 948 1022 60 130 available
+cp1_cth_banners_frame 1008 1022 60 130 available
+cp1_cth_banners_frame 1068 1022 60 130 available
+cp1_cth_banners_frame 1128 1022 60 130 selected
+ok
+CLICK aosy_g1_jade_infantry_2_upgrade$ 1 CcoUnitPurchasableEffectRecordwh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade selected 974 779
+ok
+button_upgrade 688 818 274 51 active
+cp1_cth_banners_frame 948 1022 60 130 available
+cp1_cth_banners_frame 1008 1022 60 130 available
+cp1_cth_banners_frame 1068 1022 60 130 available
+cp1_cth_banners_frame 1128 1022 60 130 selected
+CLICK ^button_upgrade$ 1 button_upgrade active 688 818
+ok
+INSIGNIAS cth-ribs-emperor 59486 3 1 3
+UNIT 50 10153 wh3_main_cth_inf_jade_warriors_0 province_recruitment 0 90,24,40,64,28,12,28,-,-,-,-,-,- 1 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade true 1
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade false
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_3_upgrade true 1
+UNIT 50 10154 wh3_main_cth_inf_jade_warriors_0 province_recruitment 0 114,24,40,64,28,12,28,-,-,-,-,-,- 1 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade true 1
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade false
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_3_upgrade true 1
+ok
+INSIGNIAS after 59486 3 1 3
+UNIT 50 10153 wh3_main_cth_inf_jade_warriors_0 province_recruitment 0 90,24,40,64,28,12,28,-,-,-,-,-,- 1 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade true 1
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade false
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_3_upgrade true 1
+UNIT 50 10154 wh3_main_cth_inf_jade_warriors_0 province_recruitment 0 114,24,40,64,28,12,28,-,-,-,-,-,- 1 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade true 1
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade false
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_3_upgrade true 1
+cp1_cth_banners_frame 948 1022 60 130 available
+cp1_cth_banners_frame 1008 1022 60 130 available
+cp1_cth_banners_frame 1068 1022 60 130 available
+cp1_cth_banners_frame 1128 1022 60 130 selected
+ok
+CLICK ^button_unit_banners$ 1 button_unit_banners selected 1174 1163
+ok
+INSIGNIAS pre_save 59486 3 1 3
+UNIT 50 10153 wh3_main_cth_inf_jade_warriors_0 province_recruitment 0 90,24,40,64,28,12,28,-,-,-,-,-,- 1 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade true 1
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade false
+OFFER 10153 wh3_cp1_cth_aosy_g1_jade_infantry_3_upgrade true 1
+UNIT 50 10154 wh3_main_cth_inf_jade_warriors_0 province_recruitment 0 114,24,40,64,28,12,28,-,-,-,-,-,- 1 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_1_upgrade true 1
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_2_upgrade false
+OFFER 10154 wh3_cp1_cth_aosy_g1_jade_infantry_3_upgrade true 1
+loader nil nil nil
+ok
+ok
+SAVED cth-changed

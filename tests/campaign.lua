@@ -51,6 +51,7 @@ end
 local ctx = {faction=region.owning_faction, region=function() return region end,
     owner=function() return rogue end, remover=region.owning_faction}
 local live, events, pending, incidents, effects, rolls, order, by_key
+function region:has_effect_bundle(key) return effects[key] or false end
 local function emit(event, context)
     for _, l in ipairs(events[event] or {}) do
         if l.test == true or l.test(context or ctx) then l.callback(context or ctx) end
@@ -94,6 +95,7 @@ cm = {force_diplomacy=nothing, foreign_slot_set_reveal_to_faction=nothing,
     get_faction=function(_, key) if key == owner then return rogue end end,
     get_region=function(_, key) if key == site then return region end end,
     model=function(self) return self end, world=function(self) return self end,
+    faction_list=function() return {num_items=function()return 0 end} end,
     shared_states_manager=function(self) return self end, get_state_as_bool_value=yes,
     region_manager=function(self) return self end, random_number=function() return 1 end,
     region_list=function() return {num_items=function() return 1 end,item_at=function() return region end} end}

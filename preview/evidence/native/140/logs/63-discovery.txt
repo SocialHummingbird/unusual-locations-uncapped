@@ -1,0 +1,6 @@
+dy_title 1511 290 400 218 Da Great Snotling Derby
+description_background 1521 362 360 193
+pic_frame 1510 50 382 216
+button_accept 1625 554 56 56
+
+CROP 479x723+1761+36

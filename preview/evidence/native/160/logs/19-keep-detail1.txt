@@ -1,0 +1,14 @@
+ICON 621 929 73 64
+PANEL 695 704 400 319
+TEXT dy_title 695 705 400 47 Blood Dragon Keep 0
+TEXT dy_secondary_title 695 744 400 31 Blood Dragons 0
+TEXT description_window 695 775 400 71 The challenger’s gauntlet hangs above the gate. At dusk the students file into the yard. 0
+FX effects_list 695 846 404 150
+FX building_info_garrison_effects 691 940 350 56
+FX effect_icon 701 940 24 24
+tooltip_docker 1739 1080 245 36 NewState
+effect_bundle_tooltip_hover 1190 7 24 24 default
+tooltip_default 948 811 382 88 NewState [[img:ui/campaign ui/effect_bundles/melee.png]][[/img]] Training is fixed when the order is placed.
+description_window 695 775 400 71 MainState The challenger’s gauntlet hangs above the gate. At dusk the students file into the yard.
+
+CROP 942x438+788+895

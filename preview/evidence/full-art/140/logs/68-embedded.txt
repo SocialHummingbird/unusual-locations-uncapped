@@ -1,0 +1,59 @@
+GOAT 1364 ulu_unslain_goat true
+subpanel_character 23 995 180 180 NewState
+LandUnit 0 518 1022 wh_main_emp_cha_karl_franz_0 nil
+LandUnit 1 638 1022 ulu_luna nil
+LandUnit 2 698 1022 ulu_black_grail_knight nil
+LandUnit 3 758 1022 ulu_judy nil
+LandUnit 4 818 1022 ulu_bst_inf_witnesses nil
+LandUnit 5 878 1022 wh_main_emp_inf_halberdiers nil
+LandUnit 6 938 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 7 998 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 8 1058 1022 wh2_dlc13_emp_inf_greatswords_ror_0 nil
+LandUnit 9 1118 1022 ulu_emp_inf_keepers_of_the_pyre nil
+LandUnit 10 1178 1022 wh_main_emp_inf_handgunners nil
+LandUnit 11 1238 1022 wh_main_emp_inf_handgunners nil
+LandUnit 12 1298 1022 wh_main_emp_cav_reiksguard nil
+LandUnit 13 1358 1022 wh_main_emp_cav_empire_knights nil
+LandUnit 14 1418 1022 ulu_grn_mon_crag_eater nil
+LandUnit 15 1478 1022 ulu_emp_veh_last_tram nil
+LandUnit 16 1538 1022 ulu_grn_veh_last_lap nil
+LandUnit 17 1598 1022 wh_main_emp_art_mortar nil
+ID 122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+SLOT 1 569 wh_main_emp_cha_karl_franz_0 0
+SLOT 2 9382 ulu_luna 0
+SLOT 3 9383 ulu_unslain_goat 0
+SLOT 4 9380 ulu_black_grail_knight 0
+SLOT 5 9381 ulu_judy 0
+SLOT 6 9379 ulu_bst_inf_witnesses 0
+SLOT 7 567 wh_main_emp_inf_halberdiers 0
+SLOT 8 9236 wh_main_emp_inf_swordsmen 0
+SLOT 9 9239 wh_main_emp_inf_swordsmen 0
+SLOT 10 561 wh2_dlc13_emp_inf_greatswords_ror_0 0
+SLOT 11 8098 ulu_emp_inf_keepers_of_the_pyre 0
+SLOT 12 562 wh_main_emp_inf_handgunners 0
+SLOT 13 568 wh_main_emp_inf_handgunners 0
+SLOT 14 563 wh_main_emp_cav_reiksguard 0
+SLOT 15 9237 wh_main_emp_cav_empire_knights 2
+SLOT 16 9376 ulu_grn_mon_crag_eater 0
+SLOT 17 9377 ulu_emp_veh_last_tram 0
+SLOT 18 9378 ulu_grn_veh_last_lap 0
+SLOT 19 9238 wh_main_emp_art_mortar 0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 57928
+RIGHT tram false 0 true
+RIGHT derby false 0 true
+RIGHT nest false 0 true
+RIGHT coach false 0 true
+RIGHT altar false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+POOL tram ulu_emp_veh_last_tram
+POOL derby ulu_grn_veh_last_lap
+POOL altar ulu_bst_inf_witnesses
+ulu_strike_diver 468 976 40 47 NewState
+unit_information_parent 0 0 2176 1224 default
+unit_information -2 363 293 607 NewState
+magic_effect_porthole 0 971 228 228 default
+porthole_mask 0 966 242 258 default
+porthole_top 0 994 59 70 NewState
+
+CROP 2560x1440+0+0

@@ -10,9 +10,11 @@ do
         local n, phase = s.count, s.phase
         local deciding = s.pending or s.request
         if key == "laps" then
-            return "One building takes 25% damage every five turns. Next race in "..math.max(0,(s.due or s.started+5)-cm:turn_number()).." turns.", "red"
+            local left = math.max(0, (s.due or s.started+5)-cm:turn_number())
+            local when = left == 0 and "Next race due" or "Next race in "..left..(left==1 and " turn" or " turns")
+            return "One building takes 25% damage every 5 turns. "..when, "red"
         elseif key == "decision_derby" and not deciding then
-            return "Races run "..n.."/3. Decide the future of the course after race three."
+            return "Races run: "..n.."/3. The third race triggers a dilemma."
         elseif key == "decision_strongbox" and not deciding then
             return "Items salvaged "..n.."/15. A rare item at 5, 10 and 15, then a dilemma."
         elseif key == "hungry" then
@@ -55,7 +57,29 @@ do
             return "Next magical item in "..left.." turns, then every ten turns"
         elseif key == "fissure" and s.taint then
             return corruptions[s.taint].." corruption +10 this turn. One random corruption each turn.", "red"
+        elseif key == "decision_muster" then
+            local price = "Arrears due: 2,000 gold"
+            local left = s.started + 5 - cm:turn_number()
+            local notice
+            if s.pending then
+                notice = "A decision awaits you"
+            elseif s.retry and s.retry > cm:turn_number() then
+                notice = "The quartermaster returns next turn"
+            elseif deciding or left < 1 then
+                notice = "The quartermaster is due to call"
+            else
+                local when = left == 1 and "next turn" or "in " .. left .. " turns"
+                notice = when .. ", or sooner if you successfully defend this settlement"
+            end
+            local text = "Pay Parade " .. (notice:match("^%u") and "· " or "") .. notice .. "\n" .. price
+            if s.arrears == 1 then
+                return text .. "\n1 missed payment. Control −5. Miss another payment for +10 Vampiric corruption.", "red"
+            elseif s.arrears == 2 then
+                return text .. "\n2 missed payments. Control −5 and +10 additional Vampiric corruption. Refuse again and the company will attack!", "red"
+            end
+            return text
         elseif key:sub(1,9) == "decision_" then
+            if key == "decision_ribs" and s.decided then return false end
             if deciding then return "A decision awaits you" end
             if key == "decision_renderers" and (s.deployed or s.must_spawn) then
                 return "Defeat the Troll army to trigger a dilemma."
@@ -64,20 +88,18 @@ do
             elseif key == "decision_curios" then
                 return "Magical items "..n.."/3. Next in "..math.max(0,(s.due or 0)-cm:turn_number()).." turns. Every five turns until the third triggers a dilemma."
             elseif key == "decision_anvil" then
-                return "Local recruits "..n.."/10. Finish ten in this province to trigger a dilemma."
-            elseif key == "decision_muster" then
-                local left = s.started + 5 - cm:turn_number()
-                if left < 1 then return "The quartermaster is due to call" end
-                local when = left == 1 and "next turn" or "in " .. left .. " turns"
-                return "A dilemma follows " .. when .. ", or sooner if you successfully defend this settlement"
+                return "Units recruited locally in this province: "..n.."/10. The tenth triggers a dilemma."
             elseif key == "decision_workshop" then
                 local idle = math.min(idle_limit, cm:turn_number() - (s.work or s.started))
-                return "Idle turns " .. idle .. "/" .. idle_limit .. ". A dilemma follows at " .. idle_limit ..
-                    ". Finish recruiting artillery in this province to reset the count."
+                return "Turns without recruiting artillery in this province: "..idle.."/"..idle_limit..
+                    ". After "..idle_limit.." turns a dilemma is triggered."
             end
         elseif key == "flasks" then return "Blood flasks filled " .. n .. "/3"
-        elseif key == "scrap" then return n .. "% chance each turn to finish the Scraplauncher"
-        elseif key == "wagons" then return "Wagons filled " .. n .. "/3"
+        elseif key == "scrap" then return n .. "% chance at the start of your turn for the Gnoblars to finish their contraption"
+        elseif key == "wagons" then
+            if deciding then return "Wagons remaining: " .. n end
+            return "Each of your victories in this province fills a wagon. (Wagons filled: " .. n .. "/3)"
+        elseif key == "exchange_empty" and n > 0 then return false
         elseif key == "road" or key == "lit" then
             if cm:turn_number() < (s.dark_until or 0) then
                 if key == "road" then return "Lamps doused. Ambush success +50% here" end
@@ -164,7 +186,7 @@ do
             if n == 1 then return "The second hatch adds a Feral Wyvern to the garrison, +3 Exotic Animals, −15 growth and −3 Control" end
         elseif key == "mammoth" then
             if r:owning_faction():subculture() ~= "wh_dlc08_sc_nor_norsca" then return false end
-            return "An extra War Mammoth is available through Regiments of Renown", "green"
+            return "Unit capacity: +1 for Soulcrusher (War Mammoth)", "green"
         elseif key == "divers" then
             local uses = r:owning_faction():subculture() == third.grn and 3 or 2
             return "Doom Diver Strikes ×" .. uses .. " per battle for your armies in this province"
@@ -200,8 +222,8 @@ do
             end
             return "Growth −40 in this province", "red"
         elseif key == "champions" then
-            if n == 2 then return "Recruits trained 2/3   The next is a champion!" end
-            return "Local melee infantry trained " .. n .. "/3"
+            if n == 2 then return "Melee infantry trained: 2/3. The next recruit is a champion!" end
+            return "Melee infantry trained: " .. n .. "/3"
         elseif key == "prize" then
             if s.winner then return false end
         elseif key == "taint" and corruptions[s.taint] then
@@ -259,6 +281,10 @@ do
                     end
                 else
                     local text = row:GetStateText()
+                    if s.kind == "muster" and text:match("Recruitment capacity:") then
+                        text = text:gsub("Recruitment capacity:", "Global recruitment capacity:", 1)
+                        row:SetStateText(text)
+                    end
                     local label = text:match("^%[%[col:%a+%]%](.*)%[%[/col%]%]")
                     local key = keys[label] or keys[text]
                     if id:match("^entry_effect") then
@@ -287,8 +313,10 @@ do
 
     local function render()
         local data = cm:get_saved_value(save_key)
-        if not data or not tooltip_keys then return end
-        local list = find_uicomponent(core:get_ui_root(), "settlement_panel", "settlement_list")
+        if not data or not tooltip_keys or not core:is_ui_created() then return end
+        local root = core:get_ui_root()
+        if not is_uicomponent(root) then return end
+        local list = find_uicomponent(root, "settlement_panel", "settlement_list")
         if not list or not list:Visible() then return end
         for i = 0, list:ChildCount() - 1 do
             local town = UIComponent(list:Find(i))

@@ -1,4 +1,4 @@
-"""Reconcile the 149 designs with the frozen r2.6 and r2.7 packs and the seven export ledgers."""
+"""Keep the 149 historical designs separate from the 150 current exports."""
 
 import json
 import re
@@ -8,9 +8,33 @@ from hashlib import sha256
 from struct import unpack
 from zipfile import ZipFile
 
-from locations import GOAT, JUDY, KNIGHT, LAPS, LOCATIONS, LUNA, TRAM, WITNESSES, WYVERN
+from build_preview import encode_pack
+from locations import GOAT, JUDY, KEEPERS, KNIGHT, LAPS, LOCATIONS, LUNA, TRAM, WITNESSES, WYVERN
 
 RELEASE = "6e2276d5a7333bb2c8b22030c6e1ba53bc9a3601fab195081deb39acbd0ce0cd"
+START = "f8447fbb0432180f77cc7134f7a7edd2c1aeccb8f7120a3ae91a8a19b2245281"
+
+
+def before_redraw(root, files):
+    """Recover the exact training preview from the frozen 97 original images."""
+    book = json.loads((root / "art/full-requests.json").read_text())
+    assert book["baseline"] == START
+    selected = [r for r in book["attempts"] if r["selected"]]
+    assert len(selected) == len({r["output"] for r in selected}) == 97
+    assert [r["key"] for r in selected] == book["order"]
+    original = dict(files)
+    folders = dict(expected())
+    for r in selected:
+        path = r["output"]
+        site, folder, w, h = folders[path]
+        assert site == r["origin"] and [w, h] == r["pixels"]
+        prior = root / "preview/evidence/art-overhaul/released" / folder.split("/")[-1] / path
+        original[path] = prior.read_bytes()
+        assert original[path] != files[path] and sha256(files[path]).hexdigest() == r["export_sha256"]
+    # A new path, an altered script or even one modified localisation byte also fails.
+    assert sha256(encode_pack(original)).hexdigest() == START, "Unexpected change outside the 97 images"
+    print("PASS  Exact starting preview recovered. 97 changed artworks and 213 unchanged payloads.")
+    return original
 
 
 def expected():
@@ -51,22 +75,22 @@ def pixels(blob, width, height):
     return raw
 
 
-def check_art(root, files, scripts):
+def check_art(root, files, scripts, *, released):
     record = json.loads((root / "workshop/r2.6/release.json").read_text())
     pack = root / "dist-preview/r2.6" / record["pack"]
     assert record["sha256"] == sha256(pack.read_bytes()).hexdigest() == RELEASE
     old = dict(scripts(pack, 3, re.compile(".*")))
     unit = f"ui/units/icons/{GOAT}.png"
     hero = f"ui/portraits/units/no_culture/{GOAT}_0.png"
-    assert files.keys() == old.keys() | {hero}, "The pack index has changed"
-    assert files[hero] == files[unit] and hero not in old
+    assert released.keys() == old.keys() | {hero}, "The pack index has changed"
+    assert released[hero] == released[unit] and hero not in old
     paths = dict(expected())
     port = f"ui/portraits/portholes/no_culture/{GOAT}_0.png"
     agent = f"ui/campaign ui/agents/{GOAT}.png"
-    changed = {k for k in old if files[k] != old[k]}
+    changed = {k for k in old if released[k] != old[k]}
     allowed = set(paths) | {port}
     assert len(paths) == 149 and changed == allowed, sorted(changed ^ allowed)
-    assert files[port] == files[agent]
+    assert released[port] == released[agent]
     # Keep the four approved sites separate from the 135 unmodified designs.
     r27 = root / "dist-preview/r2.7" / record["pack"]
     pilot = json.loads((root / "art/pilot/exports.json").read_text())
@@ -76,8 +100,12 @@ def check_art(root, files, scripts):
     selected = {r["path"]: r for r in pilot["exports"]}
     assert len(selected) == 14
     assert selected.keys() == {k for k, v in paths.items() if v[0] in (1, 34, 60, 68)}
-    assert {k for k in before if files[k] != before[k]} == selected.keys() | {port}
-    assert all(sha256(files[k]).hexdigest() == r["sha256"] for k, r in selected.items())
+    assert {k for k in before if released[k] != before[k]} == selected.keys() | {port}
+    assert all(sha256(released[k]).hexdigest() == r["sha256"] for k, r in selected.items())
+    # The r2.8 pilot is frozen. Check today's exports against the working pack.
+    added = f"ui/units/icons/{KEEPERS}.png"
+    assert added not in old and added not in released
+    paths[added] = (9, "art/batch-07", 60, 130)
     copies = {agent: port, unit: hero}
     ledgers = {}
     masters = set()
@@ -118,7 +146,8 @@ def check_art(root, files, scripts):
     def check_one(key):
         _, _, w, h = paths[key]
         data = pixels(files[key], w, h)
-        assert data != pixels(old[key], w, h), key
+        if key != added:
+            assert data != pixels(old[key], w, h), key
         alpha = data[3::4]
         if w == 74:
             assert min(alpha) == 0 and max(alpha) > 224, key
@@ -129,8 +158,9 @@ def check_art(root, files, scripts):
         return sha256(data).digest()
 
     with ThreadPoolExecutor(max_workers=6) as pool:
-        assert len(set(pool.map(check_one, paths))) == 149
+        assert len(set(pool.map(check_one, paths))) == 150
     print(
-        f"PASS  70 paintings, 70 woodcuts, 8 cards, 1 portrait twice. 15 replacements since r2.7, one additional Hero card path and {len(before) - 15} unchanged payloads. Seven source archives verified."
+        "PASS  70 paintings, 70 woodcuts, 9 cards, 1 portrait twice. "
+        "Verified the r2.8 pilot and all seven current source archives."
     )
     return old

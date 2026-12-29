@@ -1,0 +1,52 @@
+ICON 717 1037 73 64
+PANEL 791 677 400 454
+TEXT dy_title 791 678 400 46 An Abandoned Plague Cauldron 0
+TEXT dy_secondary_title 791 716 400 32 The Last Ladle 0
+TEXT description_window 791 748 400 95 The last victim was buried a week ago. Somebody still comes every night to stir the pot. 0
+FX effects_list 791 843 400 261
+FX building_info_contextual_effect_entry0 791 1054 410 50
+FX tx_effect_requirement 801 1054 400 18
+FX effect_list 801 1072 400 32
+FX entry_effect0 801 1072 400 32
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+building_information 791 677 400 454
+ building_info_holder 791 677 400 454
+  building_information_holder 791 677 400 454
+   smoke_holder 791 677 400 221
+    panel_smoke_t 797 682 390 216
+   dy_title 791 678 400 46 An Abandoned Plague Cauldron
+    hbar 801 710 380 14
+   dy_secondary_title 791 716 400 32 The Last Ladle
+   description_window 791 748 400 95 The last victim was buried a week ago. Somebody still comes every night to stir the pot.
+   effects_list 791 843 400 261
+    building_info_generic_entry0 791 843 400 73 [[col:green]][[col:green]]Your armies in this province have −100% chance of infection and immunity to plague attrition[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry1 791 916 400 32 [[col:red]]Growth −40 in this province[[/col]]
+    building_info_generic_entry2 791 948 400 53 [[col:green]][[col:red]]Triple weight for this province when Nurgle chooses where to return[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry3 791 1001 400 53 [[col:red]]Nurgle corruption: +8 (local region)[[/col]]
+    building_info_contextual_effect_entry0 791 1054 410 50
+     tx_effect_requirement 801 1054 400 18 When [[img:icon_corruption_nur]][[/img]]Nurgle corruption is 50 or more:
+     effect_list 801 1072 400 32
+      entry_effect0 801 1072 400 32 [[col:green]][[col:yellow]]A dilemma will decide the fate of the brew[[/col]][[/col]]
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 904 1120 173 3
+      in_progress_comp 904 1120 173 3
+ROW dy_title An Abandoned Plague Cauldron
+ROW entry_effect0 [[col:green]][[col:yellow]]A dilemma will decide the fate of the brew[[/col]][[/col]]
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire cauldron cauldron nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 580x557+832+785

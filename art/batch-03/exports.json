@@ -3,9 +3,9 @@
     "site": 21,
     "name": "A Forgotten Cask of Bugman’s XXXXXX",
     "source": "masters/paintings/bugmans_cask.png",
-    "source_sha256": "ed6a72b107229cc7576429cc1e58488b5fea985c79059163a31bc431e93a674b",
+    "source_sha256": "1015675aa5ec81fe9fe340eeb93b4f6fd2774c82e4016ee35d02091db6c904b6",
     "path": "ui/eventpics/all/ulu_bugmans_cask.png",
-    "sha256": "07e16219bd4d9bd6eefcef0cfdc3adc24f61c1c99eeb9e553548023d1e37bf10",
+    "sha256": "6e4c08ca8cbf05155340a6a17b67df99e73971d7193326e531435d3928468c33",
     "pixels": [
       380,
       214
@@ -16,22 +16,22 @@
     "site": 21,
     "name": "A Forgotten Cask of Bugman’s XXXXXX",
     "source": "masters/stamps/bugmans_cask.png",
-    "source_sha256": "7c454a50226642c2a3b039ec3145ad018c1dea43b3048f8760a03448513cf054",
+    "source_sha256": "75fe432f06a386317fb3acd462d9b3523d4d83eac822ed454e38b3997a259174",
     "path": "ui/buildings/icons/ulu_bugmans_cask.png",
-    "sha256": "faf446e5b02d799c321cfc3cf75793e304c45e5d312381192c34ee03efa38d92",
+    "sha256": "968715191c6999989ec760175f627a536f3be8607f8df93307a8878c2656775a",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 22,
     "name": "A Slayer’s Last Stand",
     "source": "masters/paintings/slayer_cairn.png",
-    "source_sha256": "f9a86d2a7fcea6bb7b07b7282d0d21b5140c5d93ecb2a05083fe877d902912ee",
+    "source_sha256": "80ba29e0ee6baecb81dbd7b895341d8e6ac417a97940bdcfa6fd9402d1a3040f",
     "path": "ui/eventpics/all/ulu_slayer_cairn.png",
-    "sha256": "5e214d6c9d236063e0cf97442e1c2fe9517f4ad8cbe34a60cd0d421ca32b30e6",
+    "sha256": "08a3686d02788056892fa305c6327410bdd964d5ee096738369cc8867f641c61",
     "pixels": [
       380,
       214
@@ -42,22 +42,22 @@
     "site": 22,
     "name": "A Slayer’s Last Stand",
     "source": "masters/stamps/slayer_cairn.png",
-    "source_sha256": "5a1b418310aa6b19da5a36ee09ffb90fb433e113f8d49a10db86d10e36ca8c07",
+    "source_sha256": "a4482ba13d9d6f836e1f42e541b84ffb826c046f9335edf7c7137ea47dc50a59",
     "path": "ui/buildings/icons/ulu_slayer_cairn.png",
-    "sha256": "0d46706ce59d9982b595b3db9e1429f71c2e64465041a007a589b1f254a5e653",
+    "sha256": "457408ce40889ec2040af7fb25c1bd9e6dcbe7ad7443477552b56f942b23cd32",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 23,
     "name": "A Stranded Dwarfen Gyrocopter",
     "source": "masters/paintings/stranded_gyro.png",
-    "source_sha256": "8dcba02da2b3885ab003b2f2ea9748d29c8360926b4d7f485f2907d60eb00f53",
+    "source_sha256": "b41df6156aa100b65d1b317344f823150a9fd1572389b559a0ec761c691a399b",
     "path": "ui/eventpics/all/ulu_stranded_gyro.png",
-    "sha256": "147a297883c666f0d83397a84abee00524f7e90f34224098ef5dea15bdfcf329",
+    "sha256": "3e4e4f0dbf472678b6823954dae431402bbdbdb1ab2c8c7577b4f90f39b2a0e3",
     "pixels": [
       380,
       214
@@ -68,22 +68,22 @@
     "site": 23,
     "name": "A Stranded Dwarfen Gyrocopter",
     "source": "masters/stamps/stranded_gyro.png",
-    "source_sha256": "f8a10cd6360728f2ac472d11e6195f7d8b7f882a5879dfef7fcfd74a486f6d01",
+    "source_sha256": "4b31555fe19c0c8db3ff987ec6caebec64ae6f277c44a30cd0c3ef65c19d7c0e",
     "path": "ui/buildings/icons/ulu_stranded_gyro.png",
-    "sha256": "e40fc5cd380a85521a6a86110a0cfabb7e92c039398cbb067753ae70447ae3b8",
+    "sha256": "6595ca1f2dc218a1e722ace6e683f97e5025907b3dd49d7276047d9a61127b3f",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 24,
     "name": "The Abandoned Menagerie",
     "source": "masters/paintings/menagerie.png",
-    "source_sha256": "b87095f831b3f2a871138495fa1953c44cc98deec68aba03d6cae602f1aba39c",
+    "source_sha256": "d3c1e98da62e221b47b3cc05450b69acc64a3446db0e1a47fd88d17917cb1cd3",
     "path": "ui/eventpics/all/ulu_menagerie.png",
-    "sha256": "30b0f821c33b4fbe590e3881d8809a8b4afad53b3bc33ab08be86c1075fa53ea",
+    "sha256": "6fd8b791d45b8853b5ad22024be50afb84a5aff655921507be6fe2de57e33b9d",
     "pixels": [
       380,
       214
@@ -94,22 +94,22 @@
     "site": 24,
     "name": "The Abandoned Menagerie",
     "source": "masters/stamps/menagerie.png",
-    "source_sha256": "54065165ebbdaf1c128146b53d41e9a5cbd4183ec967fd86acd8b82ac95cd3c8",
+    "source_sha256": "c070bd61eadbc5ef8dd94865599551c1ce2600e498cdb37cbf4491a161eae46f",
     "path": "ui/buildings/icons/ulu_menagerie.png",
-    "sha256": "3937bd66f1da3f7bd6bd6d20886d89b7d588addfd2da822359586f5c79d1f5dd",
+    "sha256": "f1ab04e0fd3e8ee5cc5a8e352023c5a15e87c8ad863ce3afc326ab682ab44f0c",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 25,
     "name": "The Pigeon Loft",
     "source": "masters/paintings/pigeon_loft.png",
-    "source_sha256": "059920ed3d62ab271f7fa655cb8da22c157326e3fd51f999e92fcb29c5be19ab",
+    "source_sha256": "8a03463ddba43a9c55477925f3f1a0bde1ac687c195b2cb709e235f895c2f9a9",
     "path": "ui/eventpics/all/ulu_pigeon_loft.png",
-    "sha256": "f12568f9c0cc1c48a6dbd4df3b6248d7cd75fc2b1b211af90121a4d26b0fedce",
+    "sha256": "a0ea36b79bd6c0aac278fa4ee03c367b0cbeb42e779b360c9cbbe7e84c01b51b",
     "pixels": [
       380,
       214
@@ -120,22 +120,22 @@
     "site": 25,
     "name": "The Pigeon Loft",
     "source": "masters/stamps/pigeon_loft.png",
-    "source_sha256": "e33d7429d4a9ae097b3a085c96fcba1f4e46b4bdceb4b26d64d9032bd180a35b",
+    "source_sha256": "12665c8bd81d6362bae4e3622d8e103112d57895f2a6579542da4c320104f59a",
     "path": "ui/buildings/icons/ulu_pigeon_loft.png",
-    "sha256": "72fdeb1d77bd1e41d3d730f8b5ffabc9ea0d38a9d7ffc0fa7a3350f58efb0189",
+    "sha256": "772d89468eb51865be73b2c2346f6dadbccb53f6cf4c0ecb937550f9fd007628",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 26,
     "name": "The Halfling’s Kitchen",
     "source": "masters/paintings/halfling_kitchen.png",
-    "source_sha256": "f8b220751eed5f8ff69270c3d7e7666421222a8aee886415ab04ded2cd38f427",
+    "source_sha256": "427a77351173c4e3dde111f426f085f23cae9bf7b44985b8ee106fee5318a137",
     "path": "ui/eventpics/all/ulu_halfling_kitchen.png",
-    "sha256": "031b8e37db604ca18219264bbaf7d7a502c57b62eda18c9d3c44886ebbcacf73",
+    "sha256": "2a3cdf96a4d8a9c125838b2ba1ed29ae2fa7c532d98c769625c45d6bcfde5b64",
     "pixels": [
       380,
       214
@@ -146,22 +146,22 @@
     "site": 26,
     "name": "The Halfling’s Kitchen",
     "source": "masters/stamps/halfling_kitchen.png",
-    "source_sha256": "667db6199e205defcef922e7e02db5b4cc1b6f03e3368fb62ab660a33d907b21",
+    "source_sha256": "ab4a168123d422ceb9c34480affd26bf61f9674d890fa93cd766cca67fdb8224",
     "path": "ui/buildings/icons/ulu_halfling_kitchen.png",
-    "sha256": "550b0aa72fd79ffeea41fcb26eb378cd6322d9e46bfd664d61ba295548d30e58",
+    "sha256": "1fbe8a3c5f0d831c8ae4d1d60a25a126ff71fc5fc38429b5599addb0ae79b1fc",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 27,
     "name": "The Unpaid Toll",
     "source": "masters/paintings/dwarf_toll.png",
-    "source_sha256": "6eeadb675f0732389203c3b7cbc1a2defc59ea31c129ae40ba78c76c0c687131",
+    "source_sha256": "024fe88e0c72c6c1c0838e42432f2db259c515f83054b81e2f717d9356d5a4a8",
     "path": "ui/eventpics/all/ulu_dwarf_toll.png",
-    "sha256": "b4bf29c1787cb633778af1385a8fedaace63fc3136c46b06cae83d18af5a198b",
+    "sha256": "01f7f992ca3ee53b2553f31117a753f4dfea92852772ed4c1255f32a1f7ecf6f",
     "pixels": [
       380,
       214
@@ -172,22 +172,22 @@
     "site": 27,
     "name": "The Unpaid Toll",
     "source": "masters/stamps/dwarf_toll.png",
-    "source_sha256": "c68e4f84ea6a630ac7aea34f5b46a0565f6a6b9fb6f0bee44ad8cf01a984673e",
+    "source_sha256": "b5ac607fff2c1d82863b9d173aa796c5ffa768f9b3aed731d205c538b2fad133",
     "path": "ui/buildings/icons/ulu_dwarf_toll.png",
-    "sha256": "eccd5b696ceda6590c8fb2464e0bbf2e3452cf0656d9591a76e5f378a5144ffb",
+    "sha256": "291cdc398818df6fb6c013ec0241c31ff01b8eeee1e0b614fc015d3d00527e46",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 28,
     "name": "A Misplaced Plaque of the Old Ones",
     "source": "masters/paintings/misplaced_plaque.png",
-    "source_sha256": "3700b7ca25f4c0c55f1a86ebccaccf9dfd3a947f32cd7b5ca859b729c0e7023d",
+    "source_sha256": "cc235eddcf9e082531af5da7af4192ed0ba931f949f70b33627cd8985dca151c",
     "path": "ui/eventpics/all/ulu_misplaced_plaque.png",
-    "sha256": "4a0c6f6705265845c750c7196768e245f908cd678ef557df84298f7e90b25020",
+    "sha256": "16055f1b4eb9391323460c667bfe5176d9095ddc149f55b47aed1880d5e24f84",
     "pixels": [
       380,
       214
@@ -198,22 +198,22 @@
     "site": 28,
     "name": "A Misplaced Plaque of the Old Ones",
     "source": "masters/stamps/misplaced_plaque.png",
-    "source_sha256": "d729f0fdd1e5b189388b2032530560f4eeebd26b6dc5ebb7e5abacfe2ca7f62c",
+    "source_sha256": "f22c266d40742a1678e3b3fd487c6eaad1e79f6ebe11ef25665f3d68c9f62ab8",
     "path": "ui/buildings/icons/ulu_misplaced_plaque.png",
-    "sha256": "f1ff03254bfa3f78919067af407bc082e4a97c1fec665881d8a2d3f680432217",
+    "sha256": "8f4231b47ff4105d0478b1c6f65e3fa16bb17f0e95afc997e9b0453fa71d23d1",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 29,
     "name": "The Sleeping Guardians",
     "source": "masters/paintings/sleeping_guardians.png",
-    "source_sha256": "ee27360d8f4e0db81400b73aa1036aaf1afbbe5d1145bf72a5710c88b3ad18d5",
+    "source_sha256": "03554e83431baa0c7cfb45aa713ea6130da42de15d40b53fa10e9dfaca4fc765",
     "path": "ui/eventpics/all/ulu_sleeping_guardians.png",
-    "sha256": "0df12970b202d5eaca4e338477084044dc90461ffdae6f283b84e0922f45e2ea",
+    "sha256": "b4c619d4eec3570cdc0c7a95cee9cd793848335589cfae8bbb04f9d9c81cd10d",
     "pixels": [
       380,
       214
@@ -224,22 +224,22 @@
     "site": 29,
     "name": "The Sleeping Guardians",
     "source": "masters/stamps/sleeping_guardians.png",
-    "source_sha256": "f60e20349f3a23f43a24f8c7ed87fc874d200ae09117be613b5a6e35ea187ab3",
+    "source_sha256": "759c421a519fcbcabd43ce279de0d14e79583f93da8e753628cead32555f47d0",
     "path": "ui/buildings/icons/ulu_sleeping_guardians.png",
-    "sha256": "b57ba7fcb94f472f34fed1f4c203d768c906b51d21cdb591bce7df6edfa162ca",
+    "sha256": "ce6414ea72eb9ed7517be1698aa244a109f596949eba7cff480e67f432c29859",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 30,
     "name": "A Squig Infestation",
     "source": "masters/paintings/squig_infestation.png",
-    "source_sha256": "4900594888fd1cd089efeeaa979c99e0e8ba329e22aa8e3f5e5f0b090e47443f",
+    "source_sha256": "f16de64f06ee7d53524044efb427445892f30fd1ae48726a8c52b36e6c60fd63",
     "path": "ui/eventpics/all/ulu_squig_infestation.png",
-    "sha256": "f6ce2a484293ede08f64963111645c67e2116aac5414e08671712a7561e03142",
+    "sha256": "310a206a290d1e1b3f017cbb02bb26ec730121e81a4dd7911f1cb50df298ecf3",
     "pixels": [
       380,
       214
@@ -250,13 +250,13 @@
     "site": 30,
     "name": "A Squig Infestation",
     "source": "masters/stamps/squig_infestation.png",
-    "source_sha256": "0936045eba1ecc61fba113ebbed4df7aeb86d88bb82f21b15059759d22bedc8d",
+    "source_sha256": "e5c1f9d909624510fae1231c2eef0de551b86bf9bc78cd6b4be8cf519d1fd718",
     "path": "ui/buildings/icons/ulu_squig_infestation.png",
-    "sha256": "fe0e3ed8cbd5d17a2a07d82f0b79f68a4a805a7f26b3bed9dfd24d32965ef11b",
+    "sha256": "60cf4408f161a25a87cb99b35bc204f032d940a475de7761dcab54d572eae47d",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   }
 ]

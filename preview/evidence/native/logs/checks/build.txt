@@ -1,0 +1,24 @@
+f8447fbb0432180f77cc7134f7a7edd2c1aeccb8f7120a3ae91a8a19b2245281
+18434797 f8447fbb0432180f77cc7134f7a7edd2c1aeccb8f7120a3ae91a8a19b2245281
+18434797 f8447fbb0432180f77cc7134f7a7edd2c1aeccb8f7120a3ae91a8a19b2245281
+PASS  Two independent builds and in-game candidate match
+dist-preview/uncapped_unusual_locations.pack (70 additions, 18,434,797 bytes)
+PASS  Standard local build matches
+python -B preview/check_preview.py
+379 assertions
+PASS  only a hostile muster offers a trait, Vampire Counts true
+python -B art/check_location_review.py --verify-local
+7 assertions
+PASS  The Last Loaf. 3 requests, four vanilla originals and two packed images.
+python -B art/check_pilot_captures.py
+16 assertions
+battles/goat.png portrait 0.607 runner-up 0.37 closest portrait
+python -B workshop/check_gallery.py
+74 assertions
+75 slides. Launcher first, 70 discovery and tooltip pairs, three character panels and four battle captures. Eight slides updated. Cover and description preserved.
+python -B preview/check_captures.py
+354 assertions
+Total 12 candidates 82 minimum 0.9586
+python -B tests/check.py
+17 assertions
+PASS  campaigns without the mechanic are skipped

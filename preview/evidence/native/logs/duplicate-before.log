@@ -1,0 +1,46 @@
+[interventions] <106.3s>   dilemma_62_ulu_refugees_wef added trigger condition for event ScriptEventStartTransientIntervention
+[interventions] <106.3s>   dilemma_62_ulu_refugees_wef starting
+[interventions] <106.3s>   		querying intervention dilemma_62_ulu_refugees_wef
+[interventions] <106.3s>   			dilemma_62_ulu_refugees_wef with cost [0] is set so that it must trigger, adding it to the top of the list
+[interventions] <106.3s>   	no intervention is currently pending, waiting a period of 0.5s before triggering the next intervention [dilemma_62_ulu_refugees_wef]
+[interventions] <107.0s>   		querying intervention dilemma_62_ulu_refugees_wef
+[interventions] <107.0s>   			dilemma_62_ulu_refugees_wef with cost [0] is set so that it must trigger, adding it to the top of the list
+[interventions] <107.0s>   		querying intervention dilemma_62_ulu_refugees_wef
+[interventions] <107.0s>   			dilemma_62_ulu_refugees_wef with cost [0] is set so that it must trigger, adding it to the top of the list
+[interventions] <107.0s>   dilemma_62_ulu_refugees_wef added trigger condition for event ScriptEventStartTransientIntervention
+[interventions] <107.0s>   dilemma_62_ulu_refugees_wef starting
+[interventions] <107.0s>   		querying intervention dilemma_62_ulu_refugees_wef
+[interventions] <107.0s>   		querying intervention dilemma_62_ulu_refugees_wef
+[interventions] <107.0s>   			dilemma_62_ulu_refugees_wef with cost [0] is set so that it must trigger, adding it to the top of the list
+[interventions] <107.0s>   			dilemma_62_ulu_refugees_wef with cost [0] is set so that it must trigger, adding it to the top of the list
+[interventions] <107.6s>   			dilemma_62_ulu_refugees_wef with cost [0] is set so that it must trigger, adding it to the top of the list
+[interventions] <107.6s>   			dilemma_62_ulu_refugees_wef with cost [0] is set so that it must trigger, adding it to the top of the list
+[interventions] <107.6s>   	next intervention is [dilemma_62_ulu_refugees_wef], cost is [0] and current expenditure is [0]. This intervention is set to must trig
+[interventions] <107.6s>   	all checks have cleared, proceeding to trigger intervention [dilemma_62_ulu_refugees_wef] - current expenditure is now 0
+[out] <107.6s>   	###### Starting intervention dilemma_62_ulu_refugees_wef with output stamp 476 - see interventions tab for more output ######
+[interventions] <107.6s>   dilemma_62_ulu_refugees_wef is triggering
+[out] <107.6s>   ++ triggering dilemma [ulu_refugees_wef] with targets from db for faction with cqi [62] (key: wh_main_emp_empire), whitelisting event type: true
+[out] <107.6s>    * DilemmaIssuedEvent received for faction wh_main_emp_empire, key is ulu_refugees_wef
+[interventions] <107.6s>   dilemma_62_ulu_refugees_wef is completed
+[interventions] <107.6s>   dilemma_62_ulu_refugees_wef stopping
+[interventions] <107.6s>   dilemma_62_ulu_refugees_wef restart listeners started
+[interventions] <107.6s>   			dilemma_62_ulu_refugees_wef with cost [0] is set to must trigger, but is not currently eligible to trigger
+[ui] <122.1s>   	path from root:	root > events > event_layouts > dilemma_active > dilemma > background > dilemma_list > CcoCdirEventsDilemmaChoiceDetailRecordulu
+[design] <122.1s>   empire_dilemma_choice - ulu_refugees_wef
+[interventions] <122.4s>   			dilemma_62_ulu_refugees_wef with cost [0] is set so that it must trigger, adding it to the top of the list
+[out] <122.4s>   ++ triggering dilemma [wh2_dlc13_emp_elector_politics_14] with targets from db for faction with cqi [62] (key: wh_main_emp_empire), whitelisting
+[interventions] <122.4s>   			dilemma_62_ulu_refugees_wef with cost [0] is set to must trigger, but is not currently eligible to trigger
+[interventions] <122.4s>   	next intervention is [dilemma_62_ulu_refugees_wef], cost is [0] and current expenditure is [0]. This intervention is set to must trig
+[interventions] <122.4s>   	a dilemma is pending - the next intervention [dilemma_62_ulu_refugees_wef] has to wait. Starting listener for dilemma completion and
+[interventions] <138.5s>   			dilemma_62_ulu_refugees_wef with cost [0] is set so that it must trigger, adding it to the top of the list
+[interventions] <138.5s>   	next intervention is [dilemma_62_ulu_refugees_wef], cost is [0] and current expenditure is [0]. This intervention is set to must trig
+[interventions] <138.5s>   	all checks have cleared, proceeding to trigger intervention [dilemma_62_ulu_refugees_wef] - current expenditure is now 0
+[out] <138.5s>   ###### Starting intervention dilemma_62_ulu_refugees_wef with output stamp 492 - see interventions tab for more output ######
+[interventions] <138.5s>   dilemma_62_ulu_refugees_wef is triggering
+[out] <138.5s>   ++ triggering dilemma [ulu_refugees_wef] with targets from db for faction with cqi [62] (key: wh_main_emp_empire), whitelisting event type: true
+[out] <138.6s>    * DilemmaIssuedEvent received for faction wh_main_emp_empire, key is ulu_refugees_wef
+[interventions] <138.6s>   dilemma_62_ulu_refugees_wef is completed
+[interventions] <138.6s>   dilemma_62_ulu_refugees_wef stopping
+[interventions] <138.6s>   dilemma_62_ulu_refugees_wef restart listeners started
+[ui] <187.5s>   	path from root:	root > events > event_layouts > dilemma_active > dilemma > background > dilemma_list > CcoCdirEventsDilemmaChoiceDetailRecordulu
+[design] <187.6s>   empire_dilemma_choice - ulu_refugees_wef

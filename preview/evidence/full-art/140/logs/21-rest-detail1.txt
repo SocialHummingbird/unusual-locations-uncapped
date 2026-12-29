@@ -1,0 +1,17 @@
+ICON 717 1037 73 64
+PANEL 791 799 400 332
+TEXT dy_title 791 800 400 46 Rangers’ Rest 0
+TEXT dy_secondary_title 791 838 400 32 The Cellar 0
+TEXT description_window 791 870 400 75 The last drop went to the innkeeper. He’s expecting a fresh delivery from the mountains. 0
+FX effects_list 791 945 404 159
+FX building_info_garrison_effects 787 1047 350 57
+FX effect_icon 797 1047 24 24
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+tooltip_docker 1931 1188 245 36 NewState
+effect_bundle_tooltip_hover 1285 7 24 24 default
+tooltip_default 1045 982 236 88 NewState [[img:ui/campaign ui/effect_bundles/army.png]][[/img]] Normal upkeep applies.
+description_window 791 870 400 75 MainState The last drop went to the innkeeper. He’s expecting a fresh delivery from the mountains.
+
+CROP 688x415+831+928

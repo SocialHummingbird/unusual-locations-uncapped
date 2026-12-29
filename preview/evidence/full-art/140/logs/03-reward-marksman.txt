@@ -1,0 +1,53 @@
+ITEM events 898 599 435 133 none
+ITEM event_layouts 898 599 380 1285 none
+ITEM dilemma_active 898 599 1080 580 NewState
+ITEM dilemma 548 327 1080 580 NewState
+ITEM background 558 327 1292 1138 NewState
+ITEM main_holder 788 327 1447 702 NewState
+ITEM title_holder 788 327 1060 249 NewState
+ITEM panel_smoke_t 558 335 1060 216 default
+ITEM panel_title 738 302 700 59 NewState
+ITEM button_txt 878 306 420 51 active Those Are Our Colours
+ITEM pic_holder 818 367 540 216 NewState
+ITEM dy_event_picture 898 366 380 214 NewState
+ITEM dy_movie_frame 898 366 380 214 NewState
+ITEM pic_frame 897 365 382 216 NewState
+ITEM spacer 788 578 600 12 default
+ITEM details_holder 838 590 810 227 NewState
+ITEM dy_details_text 838 596 500 180 MainState
+ITEM dy_description 838 646 500 69 MainState The quartermaster has retrieved the standard. The salvagers are still waiting for your instructions.
+ITEM stroke_wh3 838 591 500 180 default
+ITEM dilemma_list 568 762 1040 220 NewState
+ITEM CcoCdirEventsDilemmaChoiceDetailRecordulu_exchange_1_3FIRST 588 777 500 115 wh3
+ITEM choice_button 638 787 400 51 active
+ITEM button_txt 675 787 325 51 active The Marksman’s Pennant
+ITEM payload_list 638 828 400 59 NewState
+ITEM CcoCampaignPayloadInfoEntry3445996608 638 828 418 59 default [[col:green]]+20% range and +20% reload time reduction. Costs one wagon.[[/col]]
+ITEM CcoCdirEventsDilemmaChoiceDetailRecordulu_exchange_1_3SECOND 1088 777 500 115 wh3
+ITEM choice_button 1138 787 400 51 active
+ITEM button_txt 1175 787 325 51 active Sell the remaining spoils
+ITEM payload_list 1138 828 400 59 NewState
+ITEM CcoCampaignPayloadInfoEntry3456340816 1138 828 418 59 default [[col:green]]Sell 1 wagon for 1,500 gold. The salvagers depart.[[/col]]
+
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire exchange exchange exchange ulu_exchange_1_3 1 nil 64428
+RIGHT coach false 0 true
+RIGHT nest false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 11
+
+CROP 1290x732+635+345
+
+CHOICE 1
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 64428
+RIGHT coach false 0 true
+RIGHT nest false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 11

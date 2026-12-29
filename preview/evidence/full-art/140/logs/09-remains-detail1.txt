@@ -1,0 +1,17 @@
+ICON 717 1037 73 64
+PANEL 791 701 400 430
+TEXT dy_title 791 702 400 46 The Black Coach’s Remains 0
+TEXT dy_secondary_title 791 740 400 32 The Eternal Vigil 0
+TEXT description_window 791 772 400 75 Three men stand watch over the ashes. None will take the night watch alone. 0
+FX effects_list 791 847 404 257
+FX building_info_garrison_effects 787 981 350 123
+FX effect_icon 797 981 24 24
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+tooltip_docker 1931 1188 245 36 NewState
+effect_bundle_tooltip_hover 1285 7 24 24 default
+tooltip_default 1045 909 418 104 NewState [[img:ui/campaign ui/effect_bundles/army.png]][[/img]] Grants Flaming Attacks and Magical Attacks to
+description_window 791 772 400 75 MainState Three men stand watch over the ashes. None will take the night watch alone.
+
+CROP 902x531+831+812

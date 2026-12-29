@@ -1,0 +1,14 @@
+ICON 717 1037 73 64
+PANEL 791 568 400 563
+TEXT dy_title 791 569 400 46 Da Great Snotling Derby 0
+TEXT dy_secondary_title 791 607 400 32 The Short Cut 0
+TEXT description_window 791 639 400 95 There is a prize for the first wagon home. So far the stewards have only had to pay for the wheels. 0
+FX effects_list 791 734 404 370
+FX building_info_garrison_effects 787 1047 350 57
+FX effect_icon 797 1047 24 24
+tooltip_docker 1931 1188 245 36 NewState
+effect_bundle_tooltip_hover 1293 7 24 24 default
+tooltip_default 1045 869 383 104 NewState [[img:ui/campaign ui/effect_bundles/general_ability.png]][[/img]] Trait gained: Race Steward. Only n
+description_window 791 639 400 95 MainState There is a prize for the first wagon home. So far the stewards have only had to pay for the wheels.
+
+CROP 861x687+831+656

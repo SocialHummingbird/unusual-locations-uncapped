@@ -1,0 +1,42 @@
+ICON 621 929 73 64
+PANEL 695 639 400 384
+TEXT dy_title 695 640 400 47 A Field of the Restless Dead 0
+TEXT dy_secondary_title 695 679 400 31 The Night Watch 0
+TEXT description_window 695 710 400 71 The roll of the dead is read at dusk. Last night a voice in the field answered to its name. 0
+FX effects_list 695 781 400 215
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+building_information 695 639 400 384
+ building_info_holder 695 639 400 384
+  building_information_holder 695 639 400 384
+   smoke_holder 695 639 400 221
+    panel_smoke_t 701 644 390 216
+   dy_title 695 640 400 47 A Field of the Restless Dead
+    hbar 705 673 380 14
+   dy_secondary_title 695 679 400 31 The Night Watch
+   description_window 695 710 400 71 The roll of the dead is read at dusk. Last night a voice in the field answered to its name.
+   effects_list 695 781 400 215
+    building_info_generic_entry0 695 781 400 49 [[col:yellow]]Grave Guard mustered 0/4   One regiment per turn[[/col]]
+    building_info_generic_entry1 695 830 400 49 [[col:red]]A hostile army will rise the turn after the fourth regiment arrives![[/col]]
+    building_info_generic_entry2 695 879 400 68 [[col:green]][[col:green]]Destroy the risen army to give your victorious Lord the Keeper of the Pyre trait and remove 60 Vampiric corruption from this province.[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry3 695 947 400 49 [[col:red]]Vampiric corruption: +10 (local region)[[/col]]
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 838 1012 113 3
+      in_progress_comp 838 1012 113 3
+ROW dy_title A Field of the Restless Dead
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire field field nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 636x520+789+812

@@ -1,0 +1,56 @@
+ICON 621 929 73 64
+PANEL 695 605 400 418
+TEXT dy_title 695 606 400 47 A Deserted Slave Market 0
+TEXT dy_secondary_title 695 645 400 31 The Auctioneers’ Ledgers 0
+TEXT description_window 695 676 400 71 The auction blocks are empty, but the ledgers survive. Someone has torn out the last few pages. 0
+FX effects_list 695 747 404 249
+FX building_info_garrison_effects 691 940 350 56
+FX effect_icon 701 940 24 24
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+building_information 695 605 400 418
+ building_info_holder 695 605 400 418
+  building_information_holder 695 605 400 418
+   smoke_holder 695 605 400 221
+    panel_smoke_t 701 610 390 216
+   dy_title 695 606 400 47 A Deserted Slave Market
+    hbar 705 639 380 14
+   dy_secondary_title 695 645 400 31 The Auctioneers’ Ledgers
+   description_window 695 676 400 71 The auction blocks are empty, but the ledgers survive. Someone has torn out the last few pages.
+   effects_list 695 747 404 249
+    building_info_generic_entry0 695 747 400 31 [[col:green]]+12 gold per turn (10% of factionwide trade)[[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry1 695 778 400 68 [[col:green]][[col:yellow]]Defeat a Dark Elf or Chaos Dwarf army anywhere to trigger a dilemma. Your victorious Lord can gain a trait.[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry2 695 846 400 49 [[col:green]]Growth: +60 (local province)[[/col]]
+    building_info_generic_entry3 695 895 400 49 [[col:red]]Income from all buildings: -20% (local region)[[/col]]
+    building_info_garrison_effects 691 940 350 56
+     title_parent 691 940 388 24
+      tx_enables 729 940 350 24 Provides garrison:
+      effect_icon 701 940 24 24
+     entry_parent 691 964 350 32
+      unit_1 691 964 360 40
+       unit_name 743 964 308 32 Free Company Militia
+       unit_cat_frame 715 968 26 26
+        unit_category_icon 717 970 22 22
+       garrison_size 701 971 20 20 3
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 814 1012 161 3
+      in_progress_comp 814 1012 161 3
+ROW dy_title A Deserted Slave Market
+ROW unit_name Free Company Militia
+ROW garrison_size 3
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc04_emp_inf_free_company_militia_0,wh_dlc04_emp_inf_free_company_militia_0,wh_dlc04_emp_inf_free_company_militia_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire market market nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 636x563+789+769

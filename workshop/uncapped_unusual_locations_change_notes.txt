@@ -1,7 +1,9 @@
-r2.8 · Four new sets of illustrations
+r2.9 · Keepers of the Pyre
 
-The False Beacon, A Stranded Steam Tank, The Storyteller and the Daemon and The Altar of the Unslain Goat have new discovery paintings and building icons.
+Keep a copy of your save before upgrading. Loading an r2.8 campaign removes the old training upgrades from Unusual Locations. Your regiments keep their ranks and faction upgrades. Existing units and characters won’t gain the new training retrospectively.
 
-Judy, Luna, the Unslain Goat, the Last Tram to Nuln and the Witnesses have new unit cards. The Goat also has a new portrait and should no longer appear in your army as a Goblin.
+The province supplying a local recruitment order now determines the regiment’s training. Some locations also teach newly recruited Lords and Heroes traits that benefit the armies they serve.
 
-Campaign rules and save data are unchanged.
+Burn the Black Coach and you can hire the Keepers of the Pyre, even if you subsequently lose the town. The Carrion Exchange offers a choice of three Magic Standards. You can still sell as many of the wagons as you like. Dismissing the Second Muster earns you the Quartermaster’s Ledger.
+
+There are new discovery paintings and building icons for 66 locations, four new or revised unit cards and new pictures for all 70 locations in the gallery. Each of the five Regiments of Renown follows the location where you can earn it.

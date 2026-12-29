@@ -1,0 +1,31 @@
+Wagons,Choices in order,Treasury before,Treasury after,Gold gained,Standards in inventory
+1,Sell remainder,6000,7500,1500,None
+1,Last Stand,7500,7500,0,Last Stand
+1,Butcher’s Colours,7500,7500,0,Butcher’s Colours
+1,Marksman’s Pennant,7500,7500,0,Marksman’s Pennant
+2,Sell remainder,7500,10500,3000,None
+2,Last Stand then Sell remainder,10500,12000,1500,Last Stand
+2,Butcher’s Colours then Sell remainder,12000,13500,1500,Butcher’s Colours
+2,Marksman’s Pennant then Sell remainder,13500,15000,1500,Marksman’s Pennant
+2,Last Stand then Butcher’s Colours,15000,15000,0,Last Stand + Butcher’s Colours
+2,Last Stand then Marksman’s Pennant,15000,15000,0,Last Stand + Marksman’s Pennant
+2,Butcher’s Colours then Last Stand,15000,15000,0,Last Stand + Butcher’s Colours
+2,Butcher’s Colours then Marksman’s Pennant,15000,15000,0,Butcher’s Colours + Marksman’s Pennant
+2,Marksman’s Pennant then Last Stand,15000,15000,0,Last Stand + Marksman’s Pennant
+2,Marksman’s Pennant then Butcher’s Colours,15000,15000,0,Butcher’s Colours + Marksman’s Pennant
+3,Sell remainder,15000,19500,4500,None
+3,Last Stand then Sell remainder,19500,22500,3000,Last Stand
+3,Butcher’s Colours then Sell remainder,22500,25500,3000,Butcher’s Colours
+3,Marksman’s Pennant then Sell remainder,25500,28500,3000,Marksman’s Pennant
+3,Last Stand then Butcher’s Colours then Sell remainder,28500,30000,1500,Last Stand + Butcher’s Colours
+3,Last Stand then Marksman’s Pennant then Sell remainder,30000,31500,1500,Last Stand + Marksman’s Pennant
+3,Butcher’s Colours then Last Stand then Sell remainder,31500,33000,1500,Last Stand + Butcher’s Colours
+3,Butcher’s Colours then Marksman’s Pennant then Sell remainder,33000,34500,1500,Butcher’s Colours + Marksman’s Pennant
+3,Marksman’s Pennant then Last Stand then Sell remainder,34500,36000,1500,Last Stand + Marksman’s Pennant
+3,Marksman’s Pennant then Butcher’s Colours then Sell remainder,36000,37500,1500,Butcher’s Colours + Marksman’s Pennant
+3,Last Stand then Butcher’s Colours then Marksman’s Pennant,37500,37500,0,Last Stand + Butcher’s Colours + Marksman’s Pennant
+3,Last Stand then Marksman’s Pennant then Butcher’s Colours,37500,37500,0,Last Stand + Butcher’s Colours + Marksman’s Pennant
+3,Butcher’s Colours then Last Stand then Marksman’s Pennant,37500,37500,0,Last Stand + Butcher’s Colours + Marksman’s Pennant
+3,Butcher’s Colours then Marksman’s Pennant then Last Stand,37500,37500,0,Last Stand + Butcher’s Colours + Marksman’s Pennant
+3,Marksman’s Pennant then Last Stand then Butcher’s Colours,37500,37500,0,Last Stand + Butcher’s Colours + Marksman’s Pennant
+3,Marksman’s Pennant then Butcher’s Colours then Last Stand,37500,37500,0,Last Stand + Butcher’s Colours + Marksman’s Pennant

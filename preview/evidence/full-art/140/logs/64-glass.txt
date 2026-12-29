@@ -1,0 +1,46 @@
+ICON 606 1037 73 64
+PANEL 680 739 400 392
+TEXT dy_title 680 740 400 46 The Black Glass of Ulgu 0
+TEXT dy_secondary_title 680 778 400 32 The Other Company 0
+TEXT description_window 680 810 400 75 Yesterday the watch saluted its reflection. This morning the reflection was still on parade. 0
+FX effects_list 680 885 400 219
+ICON 680 1037 73 64
+ICON 754 1037 73 64
+ICON 828 1037 73 64
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+building_information 680 739 400 392
+ building_info_holder 680 739 400 392
+  building_information_holder 680 739 400 392
+   smoke_holder 680 739 400 221
+    panel_smoke_t 686 744 390 216
+   dy_title 680 740 400 46 The Black Glass of Ulgu
+    hbar 690 772 380 14
+   dy_secondary_title 680 778 400 32 The Other Company
+   description_window 680 810 400 75 Yesterday the watch saluted its reflection. This morning the reflection was still on parade.
+   effects_list 680 885 400 219
+    building_info_generic_entry0 680 885 400 73 [[col:green]][[col:green]]+20% ambush success, +2 Stealth and +10 Winds reserve capacity for your armies in this province[[/col]][[/col]]
+    building_info_generic_entry1 680 958 400 73 [[col:yellow]]Garrison an army at turn end to reflect up to three ordinary units. Copies 0/10. Reserve 0/19.[[/col]]
+    building_info_generic_entry2 680 1031 400 73 [[col:green]][[col:red]]At 19 reserves the next garrisoned Lord is copied. A hostile army leaves next turn to hunt a Book of Nagash.[[/col]][[/col]]
+   bottom_padding 680 1104 100 17
+   stick_progress_bar 680 1121 394 11
+    bar_extents_and_pos 685 1120 389 3
+     auto_resizing_comp 840 1120 79 3
+      in_progress_comp 840 1120 79 3
+ROW dy_title The Black Glass of Ulgu
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+ROW dy_title Under-City Discovered! Altdorf
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire glass glass nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 580x484+702+858

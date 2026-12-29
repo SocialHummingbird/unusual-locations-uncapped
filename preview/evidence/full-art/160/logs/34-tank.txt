@@ -1,0 +1,42 @@
+ICON 621 929 73 64
+PANEL 695 657 400 366
+TEXT dy_title 695 658 400 47 A Stranded Steam Tank 0
+TEXT dy_secondary_title 695 697 400 31 The Stranded Crew 0
+TEXT description_window 695 728 400 71 A Steam Tank is buried up to its boiler in mud. Its commander refuses to leave. 0
+FX effects_list 695 799 400 197
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+building_information 695 657 400 366
+ building_info_holder 695 657 400 366
+  building_information_holder 695 657 400 366
+   smoke_holder 695 657 400 221
+    panel_smoke_t 701 662 390 216
+   dy_title 695 658 400 47 A Stranded Steam Tank
+    hbar 705 691 380 14
+   dy_secondary_title 695 697 400 31 The Stranded Crew
+   description_window 695 728 400 71 A Steam Tank is buried up to its boiler in mud. Its commander refuses to leave.
+   effects_list 695 799 400 197
+    building_info_generic_entry0 695 799 400 68 [[col:green]][[col:yellow]]End a turn here with two or more cavalry or chariot units in one army to trigger a dilemma next turn[[/col]][[/col]]
+    building_info_generic_entry1 695 867 400 31 [[col:green]][[col:green]]Steam Cannon ×3 when defending this settlement[[/col]][[/col]]
+    building_info_generic_entry2 695 898 400 49 [[col:green]][[col:green]]Movement range −40% for enemy armies starting here[[/col]][[/col]]
+    building_info_generic_entry3 695 947 400 49 [[col:red]]Income from all buildings: -30% (local region)[[/col]]
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 811 1012 166 3
+      in_progress_comp 811 1012 166 3
+ROW dy_title A Stranded Steam Tank
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire tank tank nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 636x496+789+836

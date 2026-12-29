@@ -1,0 +1,1798 @@
+{
+  "baseline": "r2.8",
+  "build_id": "27229048",
+  "root": "dist-preview/location-review/native/inputs",
+  "models": "relative to project root",
+  "attempts": [
+    {
+      "id": "e09a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Paint one original 16:9 campaign event vignette for an existing strategy game mod. Image 1 is our current Black Coach scene to repaint. Preserve the story, coach facing left, the crouched gaunt footman examining a tiny red flask by the wheel, the veiled coffin. Radically simplify the rendering. Study image 2 for scale, dry irregular shapes, flat profile and murky aged ochre plaster surface. Image 3 guides the disintegrating edges and spectral greenish-brown shadows. No sampling or duplicating either. This should read as a tiny old oil sketch under layers of smoke and varnish. A looming near-black funeral coach with wrought finials, drooping faded curtains, a little dull brass. Its thin team of horses dissolves into dirty bone-grey vapour to the left. Lost battlefield underfoot. The footman holds the single note of strong red. Muted umber and olive. Broad masses, little detail, broken scumbled strokes. Fill all four edges, no light margin, no framing, no text, no UI, no sharp modern outlines, no blue sunset, no photographic gloss.",
+        "referenced_image_paths": [
+          "e090.png",
+          "e091.png",
+          "e092.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Previous composition and narrative",
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment"
+      ],
+      "inputs": [
+        {
+          "file": "e090.png",
+          "internal": "ui/eventpics/all/ulu_black_coach.png",
+          "role": "before",
+          "sha256": "341f28f7f6f1200c319b4f095d4c469730b9043ea193ccc18b58451283609b93"
+        },
+        {
+          "file": "e091.png",
+          "internal": "ui/eventpics/all/imperial_supplies.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "a200cada2a292e829e393771e1541ca80feb77374b013502fc837268fcc7b4b2"
+        },
+        {
+          "file": "e092.png",
+          "internal": "ui/eventpics/vmp/funeral.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "77f7587c03b0a08adc3de24faef0cc2cfa9c944ccbd732a5f9caa29409c4d7da"
+        }
+      ],
+      "generation": "exec-211bf1ff-415b-4e85-a98a-e85aa2d8331f.png",
+      "selected": true,
+      "batch": 1,
+      "origin": 9,
+      "master": "masters/paintings/black_coach.png",
+      "output": "ui/eventpics/all/ulu_black_coach.png",
+      "sha256": "8dde3a5025fc8c20710492629e6ad4dcf39500d6e872c8a82089dd42141e2471",
+      "export_sha256": "b24d6d7846c119a9d5f98fa0ba5cd74f0a2c792c920e157aecf8afc55ed086da",
+      "pixels": [
+        380,
+        214
+      ],
+      "crop": "cover, centre"
+    },
+    {
+      "id": "i09a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style-transfer redraw a single 74x74 strategy-game building icon as a square transparent PNG. Reference 1 is our existing curtained funerary coach wheel. Keep that exact simple subject. Image 2 is a guide to the hand-cut line weight and unprinted openings between spokes. Image 3 guides ragged corners and the relative size of the ink mass. Only dark charcoal-brown ink and transparent empty space including behind every spoke. Make a bolder, clearer woodcut with natural irregular chops, a large eight-spoked wooden wheel under two tied-back heavy ragged curtains and one small pointed cornice. Bigger transparent spaces between eight simple spokes and in cloth folds. Readable at thumbnail size. Centre with five percent clear margin. No skull, no words, no background, no shading or greys, no gradients, no drop shadows, no outer badge or enclosing border.",
+        "referenced_image_paths": [
+          "i090.png",
+          "i091.png",
+          "i092.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Existing subject",
+        "Silhouette, ink weight and negative space at slot size",
+        "Woodcut style, ink weight and secondary details"
+      ],
+      "inputs": [
+        {
+          "file": "i090.png",
+          "internal": "ui/buildings/icons/ulu_black_coach.png",
+          "role": "before",
+          "sha256": "ad53d3e1b56337fe2ff8100ec5e9ae225a5e0d6b8debce18623825dc1137ee5f"
+        },
+        {
+          "file": "i091.png",
+          "internal": "ui/buildings/icons/minor_cult_cathayan_caravan.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "2a360a106802c9ef154e7f806b14a46143ce72710ec6136f6c060a8861628be1"
+        },
+        {
+          "file": "i092.png",
+          "internal": "ui/buildings/icons/minor_cult_silver_pinnacle.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "8cea19970bcc9799dc813562d1f672282978a34a6957a473ae4893ac10903d03"
+        }
+      ],
+      "generation": "exec-013deadc-ee7d-47f5-a9f1-bc7dcfc47476.png",
+      "selected": true,
+      "batch": 1,
+      "origin": 9,
+      "master": "masters/stamps/black_coach.png",
+      "output": "ui/buildings/icons/ulu_black_coach.png",
+      "sha256": "57f07b98970fa387aca1b288a166c359bf0441004c8b9802f15a05ba0af5c650",
+      "export_sha256": "4f9c2ead286c92f4dc852a63923deba0da968385ddc83c85fac24b509129f7f7",
+      "pixels": [
+        74,
+        74
+      ],
+      "crop": "transparent trim, fit 66x66, centre"
+    },
+    {
+      "id": "e16a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. Paint a single original full-bleed 16:9 campaign event picture for an existing strategy game mod, to be seen at 380 by 214 pixels. Input 1 is the current mod painting to completely redraw, keep only its subject. Inputs 2 and 3 are direct style references, do not copy their contents or trace. An irascible dwarf engineer in profile leans in from the left to measure a smoking cannon bore on the right with a broad pair of inside callipers – render the two brass jaws against the dark hollow at the end of the cannon. A streak of cold light across polished gauges and his scowling, goggled face; his beard vanishes in soot. A soft orange furnace glow and dangling chain in the distance. Compact, deliberately foreshortened construction and broken edges as in input 2. Lose much of the workshop into dry sienna and ochre ground as in input 3. Let it look scratched into a grimy brass plate, sparse dark contours, no clean digital shading, low contrast exactly like the last two inputs. Edges of the image filled with dark mottled pigment, no pale border, no text or interface. Broad dry scumbled brush and irregular washes over a timeworn stained surface. Lost detail, evocative masses, dark edges worn through. Resist modern spectacle, crisp fantasy concept art or a polished render.",
+        "referenced_image_paths": [
+          "e160.png",
+          "e161.png",
+          "e162.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Previous composition and narrative",
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment"
+      ],
+      "inputs": [
+        {
+          "file": "e160.png",
+          "internal": "ui/eventpics/all/ulu_engineers_workshop.png",
+          "role": "before",
+          "sha256": "66fe7b97cf9cfc4c57002a4d37233556133fae7f7a87bbf62349156bd8b334d2"
+        },
+        {
+          "file": "e161.png",
+          "internal": "ui/eventpics/dwf/malakai_battles.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "49e585969e579cb408f19ffbccc0cb258c6d65f2202d7c9531b2feda8af42dfa"
+        },
+        {
+          "file": "e162.png",
+          "internal": "ui/eventpics/dwf/civilisation_up.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "0e6d11c886c857ba6948ee0174befe50b7ba33fe0d9c9ab629e7bae77ce91012"
+        }
+      ],
+      "generation": "exec-b1643c5a-8d49-4f3c-a34b-4033c9a526d2.png",
+      "selected": true,
+      "batch": 2,
+      "origin": 16,
+      "master": "masters/paintings/engineers_workshop.png",
+      "output": "ui/eventpics/all/ulu_engineers_workshop.png",
+      "sha256": "be7cde355f6b056f31b23777f209bb7fe51375e7c4bf45e396b3d2322a149c72",
+      "export_sha256": "e0f14dd07f12ae1ef788adfe60481fe3fcca30f0d4ff762bf46da522e3ba506d",
+      "pixels": [
+        380,
+        214
+      ],
+      "crop": "cover, centre"
+    },
+    {
+      "id": "i16a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. One square transparent PNG, a strategy game woodcut icon seen at 74 x 74. First input is our mod design to redraw. Keep its subject. Input 2 guides irregular inky solids and unprinted openings, input 3 guides proportion and edging, never copy. A short cannon barrel seen from the front at a slight angle with an open pair of angular Dwarfen measuring callipers spanning its round muzzle. Use the hard-cut edges of reference 2 and clear radiating shapes of reference 3. Open up the bore and leave a cut of light between the tool and barrel. One or two facets on the metal. Icon must read as engineering tools at small size. No lettering or runes. Disregard the purple colour. Silhouette cut in very dark brown-black ink only, all negative space truly transparent through and around it. Hewn, asymmetric, minimal lines. Fit inside the square with a five percent clear margin. Avoid background, gradient, shading, outer frame, words, UI or glows.",
+        "referenced_image_paths": [
+          "i160.png",
+          "i161.png",
+          "i162.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Existing subject",
+        "Silhouette, ink weight and negative space at slot size",
+        "Woodcut style, ink weight and secondary details"
+      ],
+      "inputs": [
+        {
+          "file": "i160.png",
+          "internal": "ui/buildings/icons/ulu_engineers_workshop.png",
+          "role": "before",
+          "sha256": "0bec2041d7008ae305d6ce33350b0a0d578f21610cabff885b8510d71d069976"
+        },
+        {
+          "file": "i161.png",
+          "internal": "ui/buildings/icons/minor_cult_dwarf_construction_company.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "6953930de9172f7dd36eb2a4b407f2ca327fcb18e0f68ab93a7b559ed681cbfb"
+        },
+        {
+          "file": "i162.png",
+          "internal": "ui/buildings/icons/dwarf_workshop_artillery.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "4a31d8df7c81175123e094bb89c180a68ec2d8fc0479c3ce07a04e346b693fb6"
+        }
+      ],
+      "generation": "exec-c27a19d2-76b9-462f-b9d8-04d1646bf0ca.png",
+      "selected": true,
+      "batch": 2,
+      "origin": 16,
+      "master": "masters/stamps/engineers_workshop.png",
+      "output": "ui/buildings/icons/ulu_engineers_workshop.png",
+      "sha256": "fdf46d1cb90cb61f3686c0fafa4db39f42fb49923ac96eff9206331e1155584d",
+      "export_sha256": "14afa8ae48fb3de60cc5522af38306eb9b96396aef6d874bcb08a3207171341a",
+      "pixels": [
+        74,
+        74
+      ],
+      "crop": "transparent trim, fit 66x66, centre"
+    },
+    {
+      "id": "e19a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. Paint a single original full-bleed 16:9 campaign event picture for an existing strategy game mod, to be seen at 380 by 214 pixels. Input 1 is the current mod painting to completely redraw, keep only its subject. Inputs 2 and 3 are direct style references, do not copy their contents or trace. A solitary, menacing pale knight in dark red lacquered plate and bat-winged helmet sits on a black war horse blocking a shallow ford. He holds out an empty gauntlet in demand for a toll. Several little purses lie on the stones at the horse's feet. One distant broken tower. Copy the handling of the desaturated green-ochre haze and almost dissolved face behind a dark visor from input 2. Input 3 for the lean painted horse and hints of architecture lost in mist. Reframe as a middle-distance figure looming against a milky sky, heavy shadows. Make only his chipped crimson plate stand out from the soft, weathered parchment surface. Edges of the image filled with dark mottled pigment, no pale border, no text or interface. Broad dry scumbled brush and irregular washes over a timeworn stained surface. Lost detail, evocative masses, dark edges worn through. Resist modern spectacle, crisp fantasy concept art or a polished render.",
+        "referenced_image_paths": [
+          "e190.png",
+          "e191.png",
+          "e192.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Previous composition and narrative",
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment"
+      ],
+      "inputs": [
+        {
+          "file": "e190.png",
+          "internal": "ui/eventpics/all/ulu_dragon_challenge.png",
+          "role": "before",
+          "sha256": "d19bc1cef322766b00bdac4db1e478505041ef12e948a50a48e1b7dc79b09032"
+        },
+        {
+          "file": "e191.png",
+          "internal": "ui/eventpics/vmp/land_victory.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "6f0b45131cbbb87bce07ba725065fc82307ed64c370a476617c0b2d9a468a4f0"
+        },
+        {
+          "file": "e192.png",
+          "internal": "ui/eventpics/brt/green_knight_appears.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "08af2e3e2440ea4b508200d6365a8f81363f0d290b034971124a924bca942d0e"
+        }
+      ],
+      "generation": "exec-7050dc5e-d224-429b-8acf-049c0032bdb2.png",
+      "selected": true,
+      "batch": 2,
+      "origin": 19,
+      "master": "masters/paintings/dragon_challenge.png",
+      "output": "ui/eventpics/all/ulu_dragon_challenge.png",
+      "sha256": "3db9b3195d57c1e2a4f604d29df54a75c31b13449c314f93e99a739c606a0e98",
+      "export_sha256": "6360c1d9e1938e384bac1a19e67cab53ac80303fe78a0c2ce8be164976c8e080",
+      "pixels": [
+        380,
+        214
+      ],
+      "crop": "cover, centre"
+    },
+    {
+      "id": "i19a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. One square transparent PNG, a strategy game woodcut icon seen at 74 x 74. First input is our mod design to redraw. Keep its subject. Input 2 guides irregular inky solids and unprinted openings, input 3 guides proportion and edging, never copy. A completely enclosed knight's helm in profile with a slit visor. One great notched bat wing sweeps back high from it. A knotted leather purse on a loop hangs just underneath the chin. Separate the purse from the helm. Solid black silhouette with uneven open cuts. Use the helmet in the second image for angle and the weapon in the third for the tapering ornamental curves. Ignore purple hue. Silhouette cut in very dark brown-black ink only, all negative space truly transparent through and around it. Hewn, asymmetric, minimal lines. Fit inside the square with a five percent clear margin. Avoid background, gradient, shading, outer frame, words, UI or glows.",
+        "referenced_image_paths": [
+          "i190.png",
+          "i191.png",
+          "i192.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Existing subject",
+        "Silhouette, ink weight and negative space at slot size",
+        "Woodcut style, ink weight and secondary details"
+      ],
+      "inputs": [
+        {
+          "file": "i190.png",
+          "internal": "ui/buildings/icons/ulu_dragon_challenge.png",
+          "role": "before",
+          "sha256": "187e9529dcc3055f4daad0645bcc4b597a5399fda7c6ae7732dcdb432aad7db6"
+        },
+        {
+          "file": "i191.png",
+          "internal": "ui/buildings/icons/minor_cult_witch_hunters.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "405ea2455587da1a80fdab80434e5ab8ece45db3f72b132329d1a829dd3545e7"
+        },
+        {
+          "file": "i192.png",
+          "internal": "ui/buildings/icons/special_altdorf_castle_reikguard.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "10d412e89b388f879cba626f6d816a30e6eb0f12cffd4febe30a07c82e54c06d"
+        }
+      ],
+      "generation": "exec-877e504b-e834-481d-9488-abd1b5c1bd0e.png",
+      "selected": true,
+      "batch": 2,
+      "origin": 19,
+      "master": "masters/stamps/dragon_challenge.png",
+      "output": "ui/buildings/icons/ulu_dragon_challenge.png",
+      "sha256": "76f0724ebef94d71a28867c9184e25096224e9b8e5d0cb2f4f1ab93a8820aa78",
+      "export_sha256": "19c0e20e8881060c70693c13e7679e985198e6ee187314ac24dad35d90910a3a",
+      "pixels": [
+        74,
+        74
+      ],
+      "crop": "transparent trim, fit 66x66, centre"
+    },
+    {
+      "id": "e33a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. Paint a single original full-bleed 16:9 campaign event picture for an existing strategy game mod, to be seen at 380 by 214 pixels. Input 1 is the current mod painting to completely redraw, keep only its subject. Inputs 2 and 3 are direct style references, do not copy their contents or trace. A Wyvern's Nest. Only THREE great warm ochre eggs, nestled on a treacherous ledge overlooking the void. Lower left is a dense arc of thorns and bones catching the sun, a triangular composition of the three mottled eggs among them. They look leathery and dangerously close to hatching, the sole warm deep turmeric accent against the cold smoke-grey upper void. A hint of mountaintop far away disappearing in the storm. Empty sky, no living figures, no visible wyvern. Use the second input's scale of shapes and granular texture, the third's dark spare hooks, muted hand-stained palette and dissolution into old parchment. Keep the eggs large enough to read at icon scale. Edges of the image filled with dark mottled pigment, no pale border, no text or interface. Broad dry scumbled brush and irregular washes over a timeworn stained surface. Lost detail, evocative masses, dark edges worn through. Resist modern spectacle, crisp fantasy concept art or a polished render.",
+        "referenced_image_paths": [
+          "e330.png",
+          "e331.png",
+          "e332.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Previous composition and narrative",
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment"
+      ],
+      "inputs": [
+        {
+          "file": "e330.png",
+          "internal": "ui/eventpics/all/ulu_wyvern_nest.png",
+          "role": "before",
+          "sha256": "cde0e0a93b4419fb022ee93e35bc99ab426a5f3b65d180c58f34956f1b9d2ffd"
+        },
+        {
+          "file": "e331.png",
+          "internal": "ui/eventpics/all/attrition_mountain.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "c5ab3b962a33a32c68432a6593bbcaf85ade6f154e81cba0c693806d7586a1f7"
+        },
+        {
+          "file": "e332.png",
+          "internal": "ui/eventpics/chs/land_victory.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "2e11d5bb572f50dbe3801613aaca1dc1f0e6d575d09b92f6bc6bf8eef6672402"
+        }
+      ],
+      "generation": "exec-2fe4a743-5027-4db2-ae5a-0f48c7fda701.png",
+      "selected": false,
+      "batch": 4,
+      "origin": 33,
+      "master": "studies/e33a-source.png",
+      "output": "studies/e33a.png",
+      "sha256": "6e6008942de3276a5a4ce4827db94e0417da066a13997e409e3982dfda0bd305",
+      "rejected": "The dark mountain range and bright shells made a complete landscape. The empty sky and hooked twigs were lost at game size.",
+      "export_sha256": "9585418f03303b4535d7e3eedddd27fa39b8d0e8cafef330dfa19d400a3732b8"
+    },
+    {
+      "id": "e33b",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "One original wide 16:9 event picture for a strategy game mod, at tiny 380 x 214 size. Style comes directly from the FIRST TWO pictures. Draw in the exact same media as those aged, faded paintings. Notice the density of pigment, dry abrasion, fine scratches and dark cracked edges, the broad expanses of coarse tan grey brown stained leather with only a hint of paint applied, the very dark thin sharp shapes, the uneven pale ink wash and the very sparse muted coloured pigment. The THIRD picture shows the subject matter and rough composition. It is too heavy, cinematic, uniform, dark and polished. Repaint it from scratch in the weathered and fragmentary technique of examples one and two. A ledge and wild empty mountain sky in the manner of image one. Close to viewer, a group of exactly THREE clearly distinguishable warm ochre Wyvern eggs in a nest of hooked twigs on a steep rocky precipice. Lift the contrast in a few crisp dark claw-like branches as in the second image. Empty sky, no animals or people. Three egg ovals seen in perspective, with dull patches of sulphurous yellow and ruddy brown on rough leathery shells. The idea is that the Wyvern is missing. Scumble the paint away at the base of the nest with a rush of bare stone-grey surface. Background barely exists, skyline implied with a few lines. The scene reads at once. Break up the subject with patches of worn surface, a couple of oblique creases and marks where the thinner paint has rubbed away. Small bold near-black brush accents to focus the eye, with much of the scene in grey umber midtones. Restrained palette. Full bleed, corners darkened by wear. Single finished illustration. No border or text or watermark, no cinematic lighting, no UI, no glows, no lens effects or photo-real rendering.",
+        "referenced_image_paths": [
+          "e331.png",
+          "e332.png",
+          "../studies/e33a.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment",
+        "Composition and subject of the preceding study"
+      ],
+      "inputs": [
+        {
+          "file": "e331.png",
+          "internal": "ui/eventpics/all/attrition_mountain.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "c5ab3b962a33a32c68432a6593bbcaf85ade6f154e81cba0c693806d7586a1f7"
+        },
+        {
+          "file": "e332.png",
+          "internal": "ui/eventpics/chs/land_victory.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "2e11d5bb572f50dbe3801613aaca1dc1f0e6d575d09b92f6bc6bf8eef6672402"
+        },
+        {
+          "role": "study",
+          "internal": "studies/e33a.png",
+          "file": "../studies/e33a.png",
+          "sha256": "9585418f03303b4535d7e3eedddd27fa39b8d0e8cafef330dfa19d400a3732b8"
+        }
+      ],
+      "generation": "exec-7eb99103-d43b-49d3-b979-b868e0d91e55.png",
+      "selected": true,
+      "batch": 4,
+      "origin": 33,
+      "master": "masters/paintings/wyvern_nest.png",
+      "output": "ui/eventpics/all/ulu_wyvern_nest.png",
+      "sha256": "d2ee8e27efe85d0dadd6e4682ae6029140bb9318984a019f80034aab41663f72",
+      "export_sha256": "1ae9ffdfce57dd3f4119bc7ef4229614f2bb2df5bc142f7b238a24c6328335cd",
+      "pixels": [
+        380,
+        214
+      ],
+      "crop": "cover, centre"
+    },
+    {
+      "id": "i33a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. One square transparent PNG, a strategy game woodcut icon seen at 74 x 74. First input is our mod design to redraw. Keep its subject. Input 2 guides irregular inky solids and unprinted openings, input 3 guides proportion and edging, never copy. A Wyvern's Nest. Three upright large egg silhouettes at slightly different angles with space between them, high middle one. Each egg has a single bold irregular cut for reflected light. Enclose them in a low shallow nest of a FEW heavy, crooked interlaced twigs with sharp hooked ends. The crooks turn up at either side. Choose graphic legibility, no speckling or small scratches. Silhouette cut in very dark brown-black ink only, all negative space truly transparent through and around it. Hewn, asymmetric, minimal lines. Fit inside the square with a five percent clear margin. Avoid background, gradient, shading, outer frame, words, UI or glows.",
+        "referenced_image_paths": [
+          "i330.png",
+          "i331.png",
+          "i332.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Existing subject",
+        "Silhouette, ink weight and negative space at slot size",
+        "Woodcut style, ink weight and secondary details"
+      ],
+      "inputs": [
+        {
+          "file": "i330.png",
+          "internal": "ui/buildings/icons/ulu_wyvern_nest.png",
+          "role": "before",
+          "sha256": "92de51c5455d9930df2991347357b7d19e117d9bc628d82048b7e29d99332a8c"
+        },
+        {
+          "file": "i331.png",
+          "internal": "ui/buildings/icons/minor_cult_ancient_ruins.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "3d44847e133503826e4cbd54bd2b114a39a9c28c12bf8622dbb025793e8cdba8"
+        },
+        {
+          "file": "i332.png",
+          "internal": "ui/buildings/icons/special_hexoatl_incubator.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "dd034abf702f1fb15ec01190d8eeca9205d072d029678b84c314af39d2692130"
+        }
+      ],
+      "generation": "exec-6c8c6de9-16ae-4193-b159-c245d9f683f1.png",
+      "selected": true,
+      "batch": 4,
+      "origin": 33,
+      "master": "masters/stamps/wyvern_nest.png",
+      "output": "ui/buildings/icons/ulu_wyvern_nest.png",
+      "sha256": "4bc007866b209eac5c877e2b4e6b8fb9cf6bc40f51132351c18a9cf31e8a3333",
+      "export_sha256": "e435054eb5e5c7286156f45863925b8d138ff040851ce15f1b17cc7403795638",
+      "pixels": [
+        74,
+        74
+      ],
+      "crop": "transparent trim, fit 66x66, centre"
+    },
+    {
+      "id": "e35a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. Paint a single original full-bleed 16:9 campaign event picture for an existing strategy game mod, to be seen at 380 by 214 pixels. Input 1 is the current mod painting to completely redraw, keep only its subject. Inputs 2 and 3 are direct style references, do not copy their contents or trace. Show the discovery of a gigantic woolly war mammoth partly visible deep inside an ice wall, still frozen solid. Low viewpoint behind three very small fur-clad ice cutters at bottom left. One reaches up with a weak torch. The light picks out a single immense curling ivory tusk and the hint of a shattered timber war howdah in the ice. The rest of the beast disappears behind dirty, cracked permafrost. Take the massive scale, scratchy, faded earthy marks from input 2 and depth swallowed by blowing snow from input 3. Soot-black and dirty green-grey, dun snow, one glimmer of amber. No glowing turquoise or strong saturation. Edges of the image filled with dark mottled pigment, no pale border, no text or interface. Broad dry scumbled brush and irregular washes over a timeworn stained surface. Lost detail, evocative masses, dark edges worn through. Resist modern spectacle, crisp fantasy concept art or a polished render.",
+        "referenced_image_paths": [
+          "e350.png",
+          "e351.png",
+          "e352.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Previous composition and narrative",
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment"
+      ],
+      "inputs": [
+        {
+          "file": "e350.png",
+          "internal": "ui/eventpics/all/ulu_frozen_mammoth.png",
+          "role": "before",
+          "sha256": "fa0700aec4a2ae116951952928b64c27259bc592e97e2cb02064205b64f2da40"
+        },
+        {
+          "file": "e351.png",
+          "internal": "ui/eventpics/nor/faction.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "067cb811fc53cdf69d099a81b80cfce039f934231a64aab6fd6a970171953e5b"
+        },
+        {
+          "file": "e352.png",
+          "internal": "ui/eventpics/ksl/winter_activated.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "eae764896ae8ac66e4371bf799337a51d4e789c4f4f6b63f59c38618167b515f"
+        }
+      ],
+      "generation": "exec-7ebdd283-fded-41b2-9fb7-ca68df3d3236.png",
+      "selected": true,
+      "batch": 4,
+      "origin": 35,
+      "master": "masters/paintings/frozen_mammoth.png",
+      "output": "ui/eventpics/all/ulu_frozen_mammoth.png",
+      "sha256": "987ab2dd6bc51ec824e0596b1f8ec57f1e688d3719ccbbc2358e3ff0aff706c8",
+      "export_sha256": "f1eb126f46b9841a1fbd3b76f45e33eac487f67744d57c914f422858440f36eb",
+      "pixels": [
+        380,
+        214
+      ],
+      "crop": "cover, centre"
+    },
+    {
+      "id": "i35a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. One square transparent PNG, a strategy game woodcut icon seen at 74 x 74. First input is our mod design to redraw. Keep its subject. Input 2 guides irregular inky solids and unprinted openings, input 3 guides proportion and edging, never copy. One monumental curling woolly mammoth tusk with a broad base, projecting from an angular block of cracked ice. The tusk sweeps upwards and hooks back to a long point, clearly distinct from a sword. Show the overlapping ice, two icicles and sharp fissures as open cuts through the ink. The reference’s magenta colour is irrelevant. Retain a large, bold dark shape. Silhouette cut in very dark brown-black ink only, all negative space truly transparent through and around it. Hewn, asymmetric, minimal lines. Fit inside the square with a five percent clear margin. Avoid background, gradient, shading, outer frame, words, UI or glows.",
+        "referenced_image_paths": [
+          "i350.png",
+          "i351.png",
+          "i352.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Existing subject",
+        "Silhouette, ink weight and negative space at slot size",
+        "Woodcut style, ink weight and secondary details"
+      ],
+      "inputs": [
+        {
+          "file": "i350.png",
+          "internal": "ui/buildings/icons/ulu_frozen_mammoth.png",
+          "role": "before",
+          "sha256": "ce3c0a299bedbc91f87817d844164b7889091ce57af433e5fe8c0562a5272b15"
+        },
+        {
+          "file": "i351.png",
+          "internal": "ui/buildings/icons/minor_cult_underworld_sea_entrance.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "8d9dcc0e2650dc8dd20a7bf802cbee7235f2946bc8936c434fd715d778646291"
+        },
+        {
+          "file": "i352.png",
+          "internal": "ui/buildings/icons/wh3_dlc24_special_glacial_caves.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "5fd62efe3ee0cdaa573f6d9f41c3e42d7b31ab7753a2d44d2486edfee2b9c04e"
+        }
+      ],
+      "generation": "exec-302094ba-0bee-42cc-857d-df4d1f47f880.png",
+      "selected": true,
+      "batch": 4,
+      "origin": 35,
+      "master": "masters/stamps/frozen_mammoth.png",
+      "output": "ui/buildings/icons/ulu_frozen_mammoth.png",
+      "sha256": "bd9feeed6df911af6cefa7246f1e9b6c48499114947deb51aa638862a90fd35c",
+      "export_sha256": "76dacc059432eab1d6f3dd96f1ee6ecb49c8786d5914a7cd2ab1b22e876befd0",
+      "pixels": [
+        74,
+        74
+      ],
+      "crop": "transparent trim, fit 66x66, centre"
+    },
+    {
+      "id": "e36a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. Paint a single original full-bleed 16:9 campaign event picture for an existing strategy game mod, to be seen at 380 by 214 pixels. Input 1 is the current mod painting to completely redraw, keep only its subject. Inputs 2 and 3 are direct style references, do not copy their contents or trace. Doom Diver Proving Ground. A goblin centred in the taut leather pouch of a monstrous wooden Y sling; his arms are strapped to two rigid canvas wings. His battered spiked helmet and bulging eyes thrust out towards the viewer, tiny jagged teeth bared. Foreground on either side, two silhouetted hunched goblin spotters gesture in opposite directions, to different hills. Distant tents vanish into foul haze. Dreary dry stains like input 2, sparing faded dark red on his wings, bruised olive faces. Use input 3's very dark framing figures, warm smoke and battered, indistinct brushwork in the centre; leave large areas indistinct. Shadows ground the stakes and gather at the four edges. Edges of the image filled with dark mottled pigment, no pale border, no text or interface. Broad dry scumbled brush and irregular washes over a timeworn stained surface. Lost detail, evocative masses, dark edges worn through. Resist modern spectacle, crisp fantasy concept art or a polished render.",
+        "referenced_image_paths": [
+          "e360.png",
+          "e361.png",
+          "e362.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Previous composition and narrative",
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment"
+      ],
+      "inputs": [
+        {
+          "file": "e360.png",
+          "internal": "ui/eventpics/all/ulu_doom_divers.png",
+          "role": "before",
+          "sha256": "dc19e027349b296c180c6ed4d5aed5131317f53d57d2943ad7b3f7b6294e2645"
+        },
+        {
+          "file": "e361.png",
+          "internal": "ui/eventpics/grn/besieged.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "7c5d366263435f8810ad91b3aa3c2b9a7b207b488d69f204df09d0df1897ef08"
+        },
+        {
+          "file": "e362.png",
+          "internal": "ui/eventpics/grn/gorbad_good.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "5da0c72e24a6726e7c67288bbac24b9f653708af0ec337ec065a5bf7f71ae5b3"
+        }
+      ],
+      "generation": "exec-a77e9f49-a50e-4783-89a4-66cfbb64bdcb.png",
+      "selected": true,
+      "batch": 4,
+      "origin": 36,
+      "master": "masters/paintings/doom_divers.png",
+      "output": "ui/eventpics/all/ulu_doom_divers.png",
+      "sha256": "b136f5c7fde0adfe4dc07b0501ed379e6684125f649a3ccc6d40291e2c42f555",
+      "export_sha256": "a812d62ac40e591fc15a4051d0928fe9a18ffc6cda2b1667bcce3709596db4bc",
+      "pixels": [
+        380,
+        214
+      ],
+      "crop": "cover, centre"
+    },
+    {
+      "id": "i36a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. One square transparent PNG, a strategy game woodcut icon seen at 74 x 74. First input is our mod design to redraw. Keep its subject. Input 2 guides irregular inky solids and unprinted openings, input 3 guides proportion and edging, never copy. Doom Diver Proving Ground. A stout forked Y of rough tree trunks, cross the feet. One insane goblin poised above, with a single spiked helmet and two broad scalloped outspread artificial wings. Thin taut V sling suspended below him. Make large open transparent triangular wedges between wings and sling and between sling and posts for clarity. Tiny head with two slanted cuts for eyes above V; no other figures. Cartoonish anatomy, bold angular chunky ink. Let the wings extend beyond the posts. Silhouette cut in very dark brown-black ink only, all negative space truly transparent through and around it. Hewn, asymmetric, minimal lines. Fit inside the square with a five percent clear margin. Avoid background, gradient, shading, outer frame, words, UI or glows.",
+        "referenced_image_paths": [
+          "i360.png",
+          "i361.png",
+          "i362.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Existing subject",
+        "Silhouette, ink weight and negative space at slot size",
+        "Woodcut style, ink weight and secondary details"
+      ],
+      "inputs": [
+        {
+          "file": "i360.png",
+          "internal": "ui/buildings/icons/ulu_doom_divers.png",
+          "role": "before",
+          "sha256": "ca740c03d919f19a0c90bd1b29e79f479418d3280fff6f54759292d3747a2674"
+        },
+        {
+          "file": "i361.png",
+          "internal": "ui/buildings/icons/minor_cult_assassins_hideout.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "4aebf6d4983226860451ba0042e2c1afb2fba3a063d9411b18b5d6ef5bb99063"
+        },
+        {
+          "file": "i362.png",
+          "internal": "ui/buildings/icons/hef_eagle_claw_garrison.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "de8ceb7be1075f0f290e9762be1f492f8dc711563005c71b8e9c71046b57c48e"
+        }
+      ],
+      "generation": "exec-1b5de212-8517-4fb6-a184-ae465beb3ee9.png",
+      "selected": true,
+      "batch": 4,
+      "origin": 36,
+      "master": "masters/stamps/doom_divers.png",
+      "output": "ui/buildings/icons/ulu_doom_divers.png",
+      "sha256": "e6a853fb07f80796496676efc195971e7f8856a5f2ad546f677b087404a887dd",
+      "export_sha256": "78954876ed408f90b2074b854378c149449ab962e5db2f316794514eb4d791d0",
+      "pixels": [
+        74,
+        74
+      ],
+      "crop": "transparent trim, fit 66x66, centre"
+    },
+    {
+      "id": "e41a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. Paint a single original full-bleed 16:9 campaign event picture for an existing strategy game mod, to be seen at 380 by 214 pixels. Input 1 is the current mod painting to completely redraw, keep only its subject. Inputs 2 and 3 are direct style references, do not copy their contents or trace. A Pilgrims’ Encampment. One grimy, rapturous Bretonnian peasant holds up a broken splinter of a knight's lance, still painted in weathered blue with a faded yellow lily. His other hand supports his elbow. The sliver is trivial, the crowd of ragged pilgrims gazes up at it as if it were the Grail. Tattered pennants with faded blue and ochre fleur-de-lis, dirty linen, the tops of tents and distant mist, no other colours. Echo the upward thrust and muted silhouettes of image 2, the faded cloth washes of image 3. Make this look almost like half-erased underdrawing on a filthy military map, faces only suggested, coarse shadows on the central outstretched hand. Edges of the image filled with dark mottled pigment, no pale border, no text or interface. Broad dry scumbled brush and irregular washes over a timeworn stained surface. Lost detail, evocative masses, dark edges worn through. Resist modern spectacle, crisp fantasy concept art or a polished render.",
+        "referenced_image_paths": [
+          "e410.png",
+          "e411.png",
+          "e412.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Previous composition and narrative",
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment"
+      ],
+      "inputs": [
+        {
+          "file": "e410.png",
+          "internal": "ui/eventpics/all/ulu_pilgrims.png",
+          "role": "before",
+          "sha256": "5d177b941c52c79605973fc1e90d09c54f06e20918ca8170d4be5f30e864e168"
+        },
+        {
+          "file": "e411.png",
+          "internal": "ui/eventpics/brt/errant_war.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "68150553bc519ed69daf93cc23312a8494e554c45f2d84bedd05f428f964fa4d"
+        },
+        {
+          "file": "e412.png",
+          "internal": "ui/eventpics/brt/celebration.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "40d21108613c0fe3de2ca402ddd1fc05161fc27b254fbec3cbecd134f11799e4"
+        }
+      ],
+      "generation": "exec-3e3152a4-cde3-419a-a695-6fa475d7c9ca.png",
+      "selected": true,
+      "batch": 5,
+      "origin": 41,
+      "master": "masters/paintings/pilgrims.png",
+      "output": "ui/eventpics/all/ulu_pilgrims.png",
+      "sha256": "da96b4f02e5c0c12a573d8cafa530d559bcd31f55f6d73d07c23375db0a6ed8e",
+      "export_sha256": "b4562b798c89cb8d22d0382e3dc3122d9e632bab5935763ff4daa2beadea291b",
+      "pixels": [
+        380,
+        214
+      ],
+      "crop": "cover, centre"
+    },
+    {
+      "id": "i41a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. One square transparent PNG, a strategy game woodcut icon seen at 74 x 74. First input is our mod design to redraw. Keep its subject. Input 2 guides irregular inky solids and unprinted openings, input 3 guides proportion and edging, never copy. A Pilgrims' Encampment. A broken lance gripped reverently above a large heraldic fleur-de-lis. Shaft carried diagonally above the lily with dramatically splintered end, a short ragged pennant hangs from the other end. Keep a clear gap above the central point of the fleur. Very little ornament, bold unprinted cuts, broken edges, an unbalanced outsider's heraldic device. Avoid wreath, crown, lettering and decorative border. Silhouette cut in very dark brown-black ink only, all negative space truly transparent through and around it. Hewn, asymmetric, minimal lines. Fit inside the square with a five percent clear margin. Avoid background, gradient, shading, outer frame, words, UI or glows.",
+        "referenced_image_paths": [
+          "i410.png",
+          "i411.png",
+          "i412.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Existing subject",
+        "Silhouette, ink weight and negative space at slot size",
+        "Woodcut style, ink weight and secondary details"
+      ],
+      "inputs": [
+        {
+          "file": "i410.png",
+          "internal": "ui/buildings/icons/ulu_pilgrims.png",
+          "role": "before",
+          "sha256": "99e9d648c5e6058688cfd4e11703469b07182de51c29058231f6f183e8decfba"
+        },
+        {
+          "file": "i411.png",
+          "internal": "ui/buildings/icons/minor_cult_shallya.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "d708b65374e5712062207f07d57d837bacb098455eb23059bebfbfd1199c9650"
+        },
+        {
+          "file": "i412.png",
+          "internal": "ui/buildings/icons/rogue_army_horde_encampment.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "2e2821d387ea6f799eff609d74571d803059957bc10fb1453095ad56cdf8b789"
+        }
+      ],
+      "generation": "exec-69f64422-739d-4beb-a765-6c6e931a0b60.png",
+      "selected": true,
+      "batch": 5,
+      "origin": 41,
+      "master": "masters/stamps/pilgrims.png",
+      "output": "ui/buildings/icons/ulu_pilgrims.png",
+      "sha256": "803a2d02dd15a821cb295a454d18872bf0e862eeb3d6da6f5ada84d2245a6c73",
+      "export_sha256": "e26f71c72d02e9d1762470eb7baef40a3ccb0466ad184675dfeff4144b047a50",
+      "pixels": [
+        74,
+        74
+      ],
+      "crop": "transparent trim, fit 66x66, centre"
+    },
+    {
+      "id": "e43a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. Paint a single original full-bleed 16:9 campaign event picture for an existing strategy game mod, to be seen at 380 by 214 pixels. Input 1 is the current mod painting to completely redraw, keep only its subject. Inputs 2 and 3 are direct style references, do not copy their contents or trace. A Greenskin Fightin’ Pit. Two huge tusked Orcs in dented iron helms are clashing head on in a low round timber ring. One has dropped his cleaver and lunges for the other’s waist. Broad black armour plates on mustard-olive skin, rusty red rags. Their roar has stirred the crowd of dirty little silhouettes, but only the two fighters have sharp details. Close to us, a heavy rough-hewn rail cuts diagonally across the lower left with two clusters of five white tally notches deeply cut into the wood by a discarded knife. Use input 2 as a guide for ferocity, rough outline and loss of detail, input 3 for the sepia stains and dusty hatching. Very narrow earthy palette, flat graphic near-monochrome. No readable writing. Edges of the image filled with dark mottled pigment, no pale border, no text or interface. Broad dry scumbled brush and irregular washes over a timeworn stained surface. Lost detail, evocative masses, dark edges worn through. Resist modern spectacle, crisp fantasy concept art or a polished render.",
+        "referenced_image_paths": [
+          "e430.png",
+          "e431.png",
+          "e432.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Previous composition and narrative",
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment"
+      ],
+      "inputs": [
+        {
+          "file": "e430.png",
+          "internal": "ui/eventpics/all/ulu_pit.png",
+          "role": "before",
+          "sha256": "1bcdad187fbf4376af240e68256f22cf82397f4fabff5e01c57bc147e857eb1d"
+        },
+        {
+          "file": "e431.png",
+          "internal": "ui/eventpics/grn/diplomacy.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "7b513ef98440f035f0885300c63b4d90f6e8506dd2bc97c17c2ee323c49e10fa"
+        },
+        {
+          "file": "e432.png",
+          "internal": "ui/eventpics/grn/celebration.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "38d545aaf29c2720a7ac7348d93f4d90392ff53b3ca8f0570695a6de6ccee0e9"
+        }
+      ],
+      "generation": "exec-f1dace9e-65bc-4e13-8b4c-2ea228858f90.png",
+      "selected": false,
+      "batch": 5,
+      "origin": 43,
+      "master": "studies/e43a-source.png",
+      "output": "studies/e43a.png",
+      "sha256": "79d336f8096f433a37b812e50b1a3cc0e2a7390e7c65baa5b3039087f2e2eeae",
+      "rejected": "Heavy shadow joined the backs of the fighters to the enclosing ring. The tally needs a paler background.",
+      "export_sha256": "bf32c35e0c5bd15957644756c252a5def704d9ffdcc82defd2baf73537f81975"
+    },
+    {
+      "id": "e43b",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "One original wide 16:9 event picture for a strategy game mod, at tiny 380 x 214 size. Style comes directly from the FIRST TWO pictures. Draw in the exact same media as those aged, faded paintings. Notice the density of pigment, dry abrasion, fine scratches and dark cracked edges, the broad expanses of coarse tan grey brown stained leather with only a hint of paint applied, the very dark thin sharp shapes, the uneven pale ink wash and the very sparse muted coloured pigment. The THIRD picture shows the subject matter and rough composition. It is too heavy, cinematic, uniform, dark and polished. Repaint it from scratch in the weathered and fragmentary technique of examples one and two. Two stocky tusked green Orcs grapple in an open fighting pit taking swings, one from either side. Prioritise their expressive faces, underbites, fists and the patchy angular brown, black and faded crimson scraps of armour in a style very close to image one. Waist-high rail across near edge, two or three groups of hand cut tally marks in its dark timber, no numerals. A faint hint of crude stakes, pennants and crowd behind. Image two shows how solid limbs and knuckles fade into the bare parchment. Show fists, a few teeth and some jumbled metal planes in sharp dark focus. Let the rest be very largely mottled light worn parchment. No blood. The scene reads at once. Break up the subject with patches of worn surface, a couple of oblique creases and marks where the thinner paint has rubbed away. Small bold near-black brush accents to focus the eye, with much of the scene in grey umber midtones. Restrained palette. Full bleed, corners darkened by wear. Single finished illustration. No border or text or watermark, no cinematic lighting, no UI, no glows, no lens effects or photo-real rendering.",
+        "referenced_image_paths": [
+          "e431.png",
+          "e432.png",
+          "../studies/e43a.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment",
+        "Composition and subject of the preceding study"
+      ],
+      "inputs": [
+        {
+          "file": "e431.png",
+          "internal": "ui/eventpics/grn/diplomacy.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "7b513ef98440f035f0885300c63b4d90f6e8506dd2bc97c17c2ee323c49e10fa"
+        },
+        {
+          "file": "e432.png",
+          "internal": "ui/eventpics/grn/celebration.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "38d545aaf29c2720a7ac7348d93f4d90392ff53b3ca8f0570695a6de6ccee0e9"
+        },
+        {
+          "role": "study",
+          "internal": "studies/e43a.png",
+          "file": "../studies/e43a.png",
+          "sha256": "bf32c35e0c5bd15957644756c252a5def704d9ffdcc82defd2baf73537f81975"
+        }
+      ],
+      "generation": "exec-96257aca-46d0-4af8-97b4-3b23ee99ea4c.png",
+      "selected": true,
+      "batch": 5,
+      "origin": 43,
+      "master": "masters/paintings/pit.png",
+      "output": "ui/eventpics/all/ulu_pit.png",
+      "sha256": "2bd883364e306f37b4131cd8b74ec3aab38a5bb6574340291f33513eb6a2c64f",
+      "export_sha256": "5bb7239331e3815ea82f735dbfd9ff0e91b59793bdcaaf359a4439bfef8b1269",
+      "pixels": [
+        380,
+        214
+      ],
+      "crop": "cover, centre"
+    },
+    {
+      "id": "i43a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. One square transparent PNG, a strategy game woodcut icon seen at 74 x 74. First input is our mod design to redraw. Keep its subject. Input 2 guides irregular inky solids and unprinted openings, input 3 guides proportion and edging, never copy. A Greenskin Fightin’ Pit. Two huge ugly ORC meat cleavers crossed in an X inside a rough wooden ring. Show off the blunt square ends, scalloped bite marks, prominent single hole punched through each blade, thick stumpy bound handles. The chunky broken ring has a few snapped wooden stakes and only a few bold cross-cuts, no border other than ring itself. Heraldry cut fast and deep in an old block of oak. Leave real breathing room around the blades. Silhouette cut in very dark brown-black ink only, all negative space truly transparent through and around it. Hewn, asymmetric, minimal lines. Fit inside the square with a five percent clear margin. Avoid background, gradient, shading, outer frame, words, UI or glows.",
+        "referenced_image_paths": [
+          "i430.png",
+          "i431.png",
+          "i432.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Existing subject",
+        "Silhouette, ink weight and negative space at slot size",
+        "Woodcut style, ink weight and secondary details"
+      ],
+      "inputs": [
+        {
+          "file": "i430.png",
+          "internal": "ui/buildings/icons/ulu_pit.png",
+          "role": "before",
+          "sha256": "569f93e15a28e2a9fab7072cdcac45ed5de8771c57e14f4e5262edd7cf502a07"
+        },
+        {
+          "file": "i431.png",
+          "internal": "ui/buildings/icons/minor_cult_assassins_hideout.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "4aebf6d4983226860451ba0042e2c1afb2fba3a063d9411b18b5d6ef5bb99063"
+        },
+        {
+          "file": "i432.png",
+          "internal": "ui/buildings/icons/beastmen_weapons.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "17a9ba4f46508c3f2e9f2b52fd74f59a8e7b1d11fdaf646d368da46ba67690b2"
+        }
+      ],
+      "generation": "exec-2abd5dc4-5e35-406f-8317-6f95953effe8.png",
+      "selected": true,
+      "batch": 5,
+      "origin": 43,
+      "master": "masters/stamps/pit.png",
+      "output": "ui/buildings/icons/ulu_pit.png",
+      "sha256": "d8d82f6b03c2f814c8e358f47262ca0f9bb37e964aa81fe73ed4335eb34e9530",
+      "export_sha256": "8bbb4e514ba6146b4e002ba5a4236ca528a01bf37b67916d80a334bca1130fb5",
+      "pixels": [
+        74,
+        74
+      ],
+      "crop": "transparent trim, fit 66x66, centre"
+    },
+    {
+      "id": "e46a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. Paint a single original full-bleed 16:9 campaign event picture for an existing strategy game mod, to be seen at 380 by 214 pixels. Input 1 is the current mod painting to completely redraw, keep only its subject. Inputs 2 and 3 are direct style references, do not copy their contents or trace. The Refugee Quarter. A foreground cluster of dark oversized old iron door keys on cords hung on the wooden town gate upper right. Just below a careworn woman with bundles and her small family, backs turned to us, one uplifted hand reaching for a key. A hint of other refugees. In the distance across the road lower left the horizon is alight with the roof fires of a ruined city, greasy smoke. A sombre and sympathetic scene. Input 2's wintry dull blue-grey haze and small amber rim of fire, ragged shadowy peasants and the gatehouse disappearing into a bleak, weathered sky as in input 3. Soft edges, aged ink, strong shapes. Nothing cute. Make the keys unmistakable. Edges of the image filled with dark mottled pigment, no pale border, no text or interface. Broad dry scumbled brush and irregular washes over a timeworn stained surface. Lost detail, evocative masses, dark edges worn through. Resist modern spectacle, crisp fantasy concept art or a polished render.",
+        "referenced_image_paths": [
+          "e460.png",
+          "e461.png",
+          "e462.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Previous composition and narrative",
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment"
+      ],
+      "inputs": [
+        {
+          "file": "e460.png",
+          "internal": "ui/eventpics/all/ulu_refugees.png",
+          "role": "before",
+          "sha256": "73677c10e8081c68e7f9a75eaece8a0336c5785e9b22f6e1cb6cce067fddcd46"
+        },
+        {
+          "file": "e461.png",
+          "internal": "ui/eventpics/def/settlement_lost.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "ff3636e6358a9bbcfa70c9724a103b020848c24dd15b85669fd257f07fdf15e3"
+        },
+        {
+          "file": "e462.png",
+          "internal": "ui/eventpics/ksl/besieged.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "9e02c0073dcbfac3d9279c26402844cd300ade89b95ce8e6db6dd88231bb9f53"
+        }
+      ],
+      "generation": "exec-4d935d90-a97e-4f24-b905-34e03da907fd.png",
+      "selected": true,
+      "batch": 5,
+      "origin": 46,
+      "master": "masters/paintings/refugees.png",
+      "output": "ui/eventpics/all/ulu_refugees.png",
+      "sha256": "e32c757d47b02e4192a62bd32480a13ff7ac9af44ff1544ccf104c27541b6e2f",
+      "export_sha256": "4e80486d8b8956d9254b33563bc956db72d26a82ed7f645351f8ba6741583b80",
+      "pixels": [
+        380,
+        214
+      ],
+      "crop": "cover, centre"
+    },
+    {
+      "id": "i46a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. One square transparent PNG, a strategy game woodcut icon seen at 74 x 74. First input is our mod design to redraw. Keep its subject. Input 2 guides irregular inky solids and unprinted openings, input 3 guides proportion and edging, never copy. A Refugee Quarter. Three different great iron door keys on a single loop, clearly fanned apart with square teeth visible and two big holes. Hang them from the keystone beneath a round medieval city gate arch. The negative gaps between each key are paramount. A few carved block notches in thick rough masonry, tumbled asymmetrical ends. Simple impactful silhouette for a tiny UI slot. Silhouette cut in very dark brown-black ink only, all negative space truly transparent through and around it. Hewn, asymmetric, minimal lines. Fit inside the square with a five percent clear margin. Avoid background, gradient, shading, outer frame, words, UI or glows.",
+        "referenced_image_paths": [
+          "i460.png",
+          "i461.png",
+          "i462.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Existing subject",
+        "Silhouette, ink weight and negative space at slot size",
+        "Woodcut style, ink weight and secondary details"
+      ],
+      "inputs": [
+        {
+          "file": "i460.png",
+          "internal": "ui/buildings/icons/ulu_refugees.png",
+          "role": "before",
+          "sha256": "9eabc3cf1c59314653feaac5764c9184d52b97124dd9eb9bcd7add4cbd53a4a7"
+        },
+        {
+          "file": "i461.png",
+          "internal": "ui/buildings/icons/minor_cult_dwarf_rangers.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "8d9b65871202da2492eb68694b7b466d9c76dfbd6cb2b4a37da6f20459ab6c44"
+        },
+        {
+          "file": "i462.png",
+          "internal": "ui/buildings/icons/minor_cult_peg_street_pawnbroker.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "6d5ecf945e500e97f0c77509f21c30e453814077d6c047d365bbee385583159c"
+        }
+      ],
+      "generation": "exec-1d4d1439-2f99-4b81-b325-423555dbfe26.png",
+      "selected": true,
+      "batch": 5,
+      "origin": 46,
+      "master": "masters/stamps/refugees.png",
+      "output": "ui/buildings/icons/ulu_refugees.png",
+      "sha256": "435c1872d140eb0f499c2d84b56df646473e77455a1273757bb37d1db149530a",
+      "export_sha256": "07d7dc030d23af5bf9d45572db3c5d5fc5b113b02a44404be236bc0bb98f50de",
+      "pixels": [
+        74,
+        74
+      ],
+      "crop": "transparent trim, fit 66x66, centre"
+    },
+    {
+      "id": "e55a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. Paint a single original full-bleed 16:9 campaign event picture for an existing strategy game mod, to be seen at 380 by 214 pixels. Input 1 is the current mod painting to completely redraw, keep only its subject. Inputs 2 and 3 are direct style references, do not copy their contents or trace. The Anvil That Hammers Itself. An empty, shadowed forge. A huge square-headed old two-handed smith's hammer with a rough long wooden handle floats unaided in empty air, both ends completely clear of any support, above an incandescent iron billet on a large anvil. Both the handle's tip AND the whole head visible with a wide strip of open, smoky, hot yellow light beneath the flat face of the hammer. A few flecks of cinder, a single chain against the left edge in shadow as in input 2. No machinery, no hands, no smith, no people in this image. Input 3 guides reflected fiery glow, rough shadows around margins. Make the entire scene read as a barely surviving grisaille fresco in stained sienna, brown and glints of orange. The billet is the only source of light. Edges of the image filled with dark mottled pigment, no pale border, no text or interface. Broad dry scumbled brush and irregular washes over a timeworn stained surface. Lost detail, evocative masses, dark edges worn through. Resist modern spectacle, crisp fantasy concept art or a polished render.",
+        "referenced_image_paths": [
+          "e550.png",
+          "e551.png",
+          "e552.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Previous composition and narrative",
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment"
+      ],
+      "inputs": [
+        {
+          "file": "e550.png",
+          "internal": "ui/eventpics/all/ulu_anvil.png",
+          "role": "before",
+          "sha256": "dc380fb5d0c3a9468db93c238708afd8b17d53709a571e412bc404a018d8c8cc"
+        },
+        {
+          "file": "e551.png",
+          "internal": "ui/eventpics/dwf/civilisation_up.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "0e6d11c886c857ba6948ee0174befe50b7ba33fe0d9c9ab629e7bae77ce91012"
+        },
+        {
+          "file": "e552.png",
+          "internal": "ui/eventpics/chd/hell_forge.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "8158a94a2f26e147b113e2b3d7b316c2f91782dae22f4277a7e0b3e84da0d2aa"
+        }
+      ],
+      "generation": "exec-df9601b8-dd12-4100-9a15-2890742f8d36.png",
+      "selected": false,
+      "batch": 6,
+      "origin": 55,
+      "master": "studies/e55a-source.png",
+      "output": "studies/e55a.png",
+      "sha256": "911d9e98dc48c40f2ebb6d03c7a8c88c85f13c8cffd03dc3592bb6d8f3e235f9",
+      "rejected": "Too much incandescent orange against a very dark, uniformly painted ground.",
+      "export_sha256": "76be9870a590df891edd880fccdbc65964841ba02dc909830041488ab6a76f90"
+    },
+    {
+      "id": "e55b",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Make one new and original wide 16:9 painted illustration for a historical fantasy game mod. The first two images are the direct visual style targets. Carefully study their paleness, coarse linen tooth, thin broken outlines, and the way big bare areas of stained grey-tan ochre parchment show THROUGH the sketch, even within the figures. Match those two material surfaces and their quiet hand, faded paint, lightness and graphic treatment very closely. Draw different subject matter. The THIRD image is a small working sketch of WHAT to depict. Keep its clear visual idea, completely repaint its shapes and background from scratch in the style of references one and two. An empty old Dwarfen forge. Show a huge squared iron hammer FLOATING unheld above the weathered anvil. Its head and long wooden handle are entirely inside the frame, suspended at a slight angle, no moving streaks. Leave a broad area of parchment and smoky pale warm haze between the hammer and the small dull golden yellow billet on the anvil. A large hanging chain at the extreme left. No hands or people, no smith. Indicate the old timbers on the same parchment with only a few washes light enough for faded yellow paper to shine through. Very little orange, almost no shadows. Use image one for the composition and its scratchy industrial drawing, image two for the way the metal and dully glowing workpiece are painted. Make it look like an indistinct surviving fragment of a painted miniature on a heavily flecked, abraded leather binding. A few decisive hard dark accents, thin drying tempera and airy areas of light warm mottled vellum. No digital lighting, smooth gradients, vignette, black corners, dramatic render, crisp detail, letters, frame, text, collage or interface. Paint to all four edges. The end result will be read as a very small panorama at 380x214 pixels. ",
+        "referenced_image_paths": [
+          "e551.png",
+          "e552.png",
+          "../studies/e55a.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment",
+        "Composition and subject of the preceding study"
+      ],
+      "inputs": [
+        {
+          "file": "e551.png",
+          "internal": "ui/eventpics/dwf/civilisation_up.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "0e6d11c886c857ba6948ee0174befe50b7ba33fe0d9c9ab629e7bae77ce91012"
+        },
+        {
+          "file": "e552.png",
+          "internal": "ui/eventpics/chd/hell_forge.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "8158a94a2f26e147b113e2b3d7b316c2f91782dae22f4277a7e0b3e84da0d2aa"
+        },
+        {
+          "role": "study",
+          "internal": "studies/e55a.png",
+          "file": "../studies/e55a.png",
+          "sha256": "76be9870a590df891edd880fccdbc65964841ba02dc909830041488ab6a76f90"
+        }
+      ],
+      "generation": "exec-8851f85a-e33e-42e1-bd17-8b1ef071ef55.png",
+      "selected": false,
+      "batch": 6,
+      "origin": 55,
+      "master": "studies/e55b-source.png",
+      "output": "studies/e55b.png",
+      "sha256": "682f5a0fbe91ad849494d6795c8597a21687b413f47b4093443f6f52ac38a63c",
+      "rejected": "Chalky, uniform image. The shape of the hammer was almost lost in the scuffed wall.",
+      "export_sha256": "1fbd2bd500c58a47ae9d6e134bbe56dffa4bbe5e8d221ac13ba75e633cf9944d"
+    },
+    {
+      "id": "e55c",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Produce ONE wide 16:9 original artwork in the exact old media of the first two campaign paintings, a third picture for that series. Follow the roughness of the FIRST image for the coarse textured midtone ground, scratch marks, density of paint, irregular vignetting and palette. Follow the SECOND image for bold near-black accents, thin etched marks and dramatic grouping of subjects. Take only the subject matter from the THIRD reference, which is much too washed out, pale and uniform. Bring back those jagged dark silhouettes with sharp ink edges, scuffed black outlines and grey stains. An empty Dwarfen smithy haunted by its tools. No people. The big blackened, chipped block of a hammer with long dark wooden handle floats in mid air above a much smaller piece of glowing yellow hot iron on top of an anvil. An unmistakable gap separates hammer from metal. Hammer head tilted slightly down, the entire handle finishes within the right of the image. Faint roof timbers. Dark unfocused chains in the foreground at the left and right edges as in image one, and the blackest slivers under the anvil. Focus the very few yellow highlights on the billet and the bottom plane of the hammer. Make a convincing weathered and distressed fresco on mottled parchment, shadow masses deep brown to near-black, thin areas of tan-grey paint rubbed back to bare leather, flecks of dull orange highlights. Intended to be readable at 380x214 pixels. Full bleed, no text, no watermark, no frame, no interface, no modern smooth painterly rendering.",
+        "referenced_image_paths": [
+          "e551.png",
+          "e552.png",
+          "../studies/e55b.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment",
+        "Composition and subject of the preceding study"
+      ],
+      "inputs": [
+        {
+          "file": "e551.png",
+          "internal": "ui/eventpics/dwf/civilisation_up.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "0e6d11c886c857ba6948ee0174befe50b7ba33fe0d9c9ab629e7bae77ce91012"
+        },
+        {
+          "file": "e552.png",
+          "internal": "ui/eventpics/chd/hell_forge.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "8158a94a2f26e147b113e2b3d7b316c2f91782dae22f4277a7e0b3e84da0d2aa"
+        },
+        {
+          "role": "study",
+          "internal": "studies/e55b.png",
+          "file": "../studies/e55b.png",
+          "sha256": "1fbd2bd500c58a47ae9d6e134bbe56dffa4bbe5e8d221ac13ba75e633cf9944d"
+        }
+      ],
+      "generation": "exec-36506f49-a322-4831-9892-083c34285d15.png",
+      "selected": true,
+      "batch": 6,
+      "origin": 55,
+      "master": "masters/paintings/anvil.png",
+      "output": "ui/eventpics/all/ulu_anvil.png",
+      "sha256": "dc3db591876787248a49e330c2e0714ae34504de7c7cbd535a73f39fdf092050",
+      "export_sha256": "5bbd09aff2f26e6c4ecb93e6e960c64a1873b46ad480a1f1b73869d93be196d6",
+      "pixels": [
+        380,
+        214
+      ],
+      "crop": "cover, centre"
+    },
+    {
+      "id": "i55a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. One square transparent PNG, a strategy game woodcut icon seen at 74 x 74. First input is our mod design to redraw. Keep its subject. Input 2 guides irregular inky solids and unprinted openings, input 3 guides proportion and edging, never copy. The Anvil That Hammers Itself. Clearly separated jet-black handmade shapes. A massive square smith's hammer with short handle, tilted and suspended in the air over an anvil with a single horn tapering left; nothing holding the hammer. Make the air between them wide, almost a quarter of image height, crossed only by three bold tapering hot sparks. Squat uneven plinth under the heavy anvil. One or two bright cuts in each shape. Weathered and grim. Match weight to second and chiselled openings to third. Silhouette cut in very dark brown-black ink only, all negative space truly transparent through and around it. Hewn, asymmetric, minimal lines. Fit inside the square with a five percent clear margin. Avoid background, gradient, shading, outer frame, words, UI or glows.",
+        "referenced_image_paths": [
+          "i550.png",
+          "i551.png",
+          "i552.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Existing subject",
+        "Silhouette, ink weight and negative space at slot size",
+        "Woodcut style, ink weight and secondary details"
+      ],
+      "inputs": [
+        {
+          "file": "i550.png",
+          "internal": "ui/buildings/icons/ulu_anvil.png",
+          "role": "before",
+          "sha256": "3074211f86d2602676e9403a94cf5c77d0f2a258dd3984edaf5582e9f7d9833c"
+        },
+        {
+          "file": "i551.png",
+          "internal": "ui/buildings/icons/minor_cult_order_vaul.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "ada5541d2fca706812dfb7b343cd67b0b3ff2074125fc019f2743c05e24dbe27"
+        },
+        {
+          "file": "i552.png",
+          "internal": "ui/buildings/icons/dwarf_smithery.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "6d3d502459246e19547aee883f336878a1a8c49530739885117d2e6abbe9d202"
+        }
+      ],
+      "generation": "exec-8c2df523-5d1c-42fd-a595-3e5ba324e17c.png",
+      "selected": true,
+      "batch": 6,
+      "origin": 55,
+      "master": "masters/stamps/anvil.png",
+      "output": "ui/buildings/icons/ulu_anvil.png",
+      "sha256": "c5a0f3e7e36f2158068603c4f49ef90277396914bc86384d7b222bde1bd72307",
+      "export_sha256": "ec93e45413ac4109c3a31ea565bc849562ec6a67cd0b5145849ddd0cffe8ee4f",
+      "pixels": [
+        74,
+        74
+      ],
+      "crop": "transparent trim, fit 66x66, centre"
+    },
+    {
+      "id": "e63a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. Paint a single original full-bleed 16:9 campaign event picture for an existing strategy game mod, to be seen at 380 by 214 pixels. Input 1 is the current mod painting to completely redraw, keep only its subject. Inputs 2 and 3 are direct style references, do not copy their contents or trace. Da Great Snotling Derby. Chaotic race through a bakery, a miniature ramshackle wooden Greenskin pump wagon with a huge spiked wooden roller barrels towards us through the flour cloud and broken wheel of the previous contestant. A grinning runty olive green Snotling driver in a red rag pulls the lever. A dirty chequered pennant whips from a pole. The bakery's ruined oven in silhouette on the right and one disintegrating loaf in the foreground. Heavy dust dissolves the details, preserve the dark silhouette of the wagon, grinning face and flag. Borrow the strong oblique gestural shapes and faded red of input 2, and the weathered wooden structures fading into parchment of input 3. Filthy, comic sense of impending disaster, low saturated earth tones. Edges of the image filled with dark mottled pigment, no pale border, no text or interface. Broad dry scumbled brush and irregular washes over a timeworn stained surface. Lost detail, evocative masses, dark edges worn through. Resist modern spectacle, crisp fantasy concept art or a polished render.",
+        "referenced_image_paths": [
+          "e630.png",
+          "e631.png",
+          "e632.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Previous composition and narrative",
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment"
+      ],
+      "inputs": [
+        {
+          "file": "e630.png",
+          "internal": "ui/eventpics/all/ulu_derby.png",
+          "role": "before",
+          "sha256": "249fa20f58497eb72fbaf31fcda6343eaf0b55fd3a6e9b4198e8a16e5aa3512a"
+        },
+        {
+          "file": "e631.png",
+          "internal": "ui/eventpics/grn/gorbad_good.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "5da0c72e24a6726e7c67288bbac24b9f653708af0ec337ec065a5bf7f71ae5b3"
+        },
+        {
+          "file": "e632.png",
+          "internal": "ui/eventpics/grn/besieged.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "7c5d366263435f8810ad91b3aa3c2b9a7b207b488d69f204df09d0df1897ef08"
+        }
+      ],
+      "generation": "exec-2ce29978-50e3-42f8-9257-71a35f3405ef.png",
+      "selected": false,
+      "batch": 7,
+      "origin": 63,
+      "master": "studies/e63a-source.png",
+      "output": "studies/e63a.png",
+      "sha256": "2bddf0300403dd8a4a1ea4cfdd74d334d738df019a576c9f18e226bf4f3741d5",
+      "rejected": "The solid arena wall and heavy shadows read as a finished scene even through the flour.",
+      "export_sha256": "d0707b5e2d5048f1342353054d1ed4ef523f8c3d90e8615d11319f9b6e935c06"
+    },
+    {
+      "id": "e63b",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "One original wide 16:9 event picture for a strategy game mod, at tiny 380 x 214 size. Style comes directly from the FIRST TWO pictures. Draw in the exact same media as those aged, faded paintings. Notice the density of pigment, dry abrasion, fine scratches and dark cracked edges, the broad expanses of coarse tan grey brown stained leather with only a hint of paint applied, the very dark thin sharp shapes, the uneven pale ink wash and the very sparse muted coloured pigment. The THIRD picture shows the subject matter and rough composition. It is too heavy, cinematic, uniform, dark and polished. Repaint it from scratch in the weathered and fragmentary technique of examples one and two. A single squat Snotling leans forward urging his lurching spiked pump wagon on, bursting through a cloud of flour and the splintered wheels of another wagon. The driver, front roller and a ragged chequered flag are the legible forms. Concentrate the nearly black ink in the shape of the roller's spikes, the flag and the Snotling's grin, with very little of the roller itself remaining. The cart is a few strokes of madder-tinged red. Energetic, clumsy, coarse and funny. The foreground and sky are near bare parchment under atmospheric streaky ash-coloured washes like the vanilla art. No background besides a few faintly implied dark stakes in the dirt. Large negative shapes around driver, pennant and wheels. The scene reads at once. Break up the subject with patches of worn surface, a couple of oblique creases and marks where the thinner paint has rubbed away. Small bold near-black brush accents to focus the eye, with much of the scene in grey umber midtones. Restrained palette. Full bleed, corners darkened by wear. Single finished illustration. No border or text or watermark, no cinematic lighting, no UI, no glows, no lens effects or photo-real rendering.",
+        "referenced_image_paths": [
+          "e631.png",
+          "e632.png",
+          "../studies/e63a.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment",
+        "Composition and subject of the preceding study"
+      ],
+      "inputs": [
+        {
+          "file": "e631.png",
+          "internal": "ui/eventpics/grn/gorbad_good.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "5da0c72e24a6726e7c67288bbac24b9f653708af0ec337ec065a5bf7f71ae5b3"
+        },
+        {
+          "file": "e632.png",
+          "internal": "ui/eventpics/grn/besieged.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "7c5d366263435f8810ad91b3aa3c2b9a7b207b488d69f204df09d0df1897ef08"
+        },
+        {
+          "role": "study",
+          "internal": "studies/e63a.png",
+          "file": "../studies/e63a.png",
+          "sha256": "d0707b5e2d5048f1342353054d1ed4ef523f8c3d90e8615d11319f9b6e935c06"
+        }
+      ],
+      "generation": "exec-07936765-107a-418c-89e4-acc382a249f8.png",
+      "selected": false,
+      "batch": 7,
+      "origin": 63,
+      "master": "studies/e63b-source.png",
+      "output": "studies/e63b.png",
+      "sha256": "a0a70177f98026d9690a872eeb1f73ff463ef459a960d67fb0294368dcfeb003",
+      "rejected": "The driver is too small to see the expression. The banner and the spikes lack contrast.",
+      "export_sha256": "b5d8fbaca66e95377fc4dfe664bd79fa0b8601430cdcd142e4064598f758482c"
+    },
+    {
+      "id": "e63c",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Paint a single wide aspect 16:9 strategy game event picture, to be easily legible at only 380x214 pixels. Study the first reference for the broken textured brown-black strokes, assertive violent silhouettes, grotesque appearance of greenskins, colour, brushwork and ink. Study the second for those big sharp irregular edges of black, red wood and warm smoky palette with cool blue-grey accents. The third shows the composition and subject to use, but the little driver is too cute, the details cartoonish and the contrast is much too low. A mean little Snotling leans forward on his lurching wooden pump wagon, madly steering straight at the viewer with a mouthful of broken fangs open. The cart is bursting through a cloud of flour and the splintered wheels of a rival. On top is a tattered badly-sewn chequered flag. Use rich near-black ink slivers with very sharp edges for the spikes on the spiked wooden roller, around the eyes, under earlobes and the driver's grin, in the folds of the chequered flag and in the foreground splinters. Sumptuous accents of earthy red, dull blue green. A hint of a crowded broken timber palisade in the distance at left behind the smoke. Hand-made, hurried, nasty, fierce, funny, heavily scored and scratched into a soft scruffy mottled brown smoke-stained leather surface. Unevenly worn scumbled paint. Edges darker with age. No smooth rendering, no depth of field, framing, words, border or UI. One original full bleed illustration.",
+        "referenced_image_paths": [
+          "e631.png",
+          "e632.png",
+          "../studies/e63b.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment",
+        "Composition and subject of the preceding study"
+      ],
+      "inputs": [
+        {
+          "file": "e631.png",
+          "internal": "ui/eventpics/grn/gorbad_good.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "5da0c72e24a6726e7c67288bbac24b9f653708af0ec337ec065a5bf7f71ae5b3"
+        },
+        {
+          "file": "e632.png",
+          "internal": "ui/eventpics/grn/besieged.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "7c5d366263435f8810ad91b3aa3c2b9a7b207b488d69f204df09d0df1897ef08"
+        },
+        {
+          "role": "study",
+          "internal": "studies/e63b.png",
+          "file": "../studies/e63b.png",
+          "sha256": "b5d8fbaca66e95377fc4dfe664bd79fa0b8601430cdcd142e4064598f758482c"
+        }
+      ],
+      "generation": "exec-f95cf2f4-77bc-400b-96f3-0b62581f61c6.png",
+      "selected": false,
+      "batch": 7,
+      "origin": 63,
+      "master": "studies/e63c-source.png",
+      "output": "studies/e63c.png",
+      "sha256": "7439d2565ae71b52a34856ebe8c028aee0d3ee1888d97a64591c6e32f6c14fea",
+      "rejected": "Strong movement but every detail of the cart is as sharp as the driver. Too much white pigment.",
+      "export_sha256": "bf9af9c822f2b47dd45f2fa6ee6d87d3f01c51defc148878fb7a612372473486"
+    },
+    {
+      "id": "e63d",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Create ONE 16:9 artwork of a weathered WH3 event on grungy old smoky leather. Follow the FIRST and SECOND images as closely as possible for faded paint style and medium. Notice their hazy worn-away forms in the bottom third, with occasional bits of razor sharp almost black detail, the olive grey/brown ground visible everywhere, the yellow wisps of fire and the sharp, misaligned ink lines. Redo the THIRD composition from scratch as if smoke and age had erased half of the painting and the scattered flashes of bright light come only from the seams in the underlying medium. It has too much going on, too much bright white colour and too much solid outline, so match the atmospheric washed inks and fragmentary scraped leather surface of the first two instead. Keep the basic action of the Snotling driver and the flag in the same positions. Those two elements should be sharp as in the first image, and a few of the spikes of the roller stand out with pitch black edges in the foreground. The rest of the wagon, shattered wheel, attendant dust cloud and other objects fade into the bare, abraded grey brown ground in broad hazy unpainted masses. Very limited colour accents, a little dark rust red and grey green. No smooth transitions. Dramatic, fierce and funny. No borders, words or UI, no other figures, modern comics rendering, too much detail or white space. Full bleed.",
+        "referenced_image_paths": [
+          "e631.png",
+          "e632.png",
+          "../studies/e63c.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment",
+        "Composition and subject of the preceding study"
+      ],
+      "inputs": [
+        {
+          "file": "e631.png",
+          "internal": "ui/eventpics/grn/gorbad_good.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "5da0c72e24a6726e7c67288bbac24b9f653708af0ec337ec065a5bf7f71ae5b3"
+        },
+        {
+          "file": "e632.png",
+          "internal": "ui/eventpics/grn/besieged.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "7c5d366263435f8810ad91b3aa3c2b9a7b207b488d69f204df09d0df1897ef08"
+        },
+        {
+          "role": "study",
+          "internal": "studies/e63c.png",
+          "file": "../studies/e63c.png",
+          "sha256": "bf9af9c822f2b47dd45f2fa6ee6d87d3f01c51defc148878fb7a612372473486"
+        }
+      ],
+      "generation": "exec-382421b0-cab8-4a08-a13f-575d6f6591f6.png",
+      "selected": true,
+      "batch": 7,
+      "origin": 63,
+      "master": "masters/paintings/derby.png",
+      "output": "ui/eventpics/all/ulu_derby.png",
+      "sha256": "1ec4806a0b23327ba18629607e11723e3284a90a0a698eed26c5e983ed220b00",
+      "export_sha256": "e353b3dfe22ee992d65c50cb6a58324760db08497315dde14d63eccf7728680f",
+      "pixels": [
+        380,
+        214
+      ],
+      "crop": "cover, centre"
+    },
+    {
+      "id": "i63a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. One square transparent PNG, a strategy game woodcut icon seen at 74 x 74. First input is our mod design to redraw. Keep its subject. Input 2 guides irregular inky solids and unprinted openings, input 3 guides proportion and edging, never copy. Da Great Snotling Derby. A SINGLE thick crude solid wagon wheel as if seen in profile. Six irregular fat wooden spokes, sharp spikes on its rim, clearly open triangular holes between spokes. A ragged chequered racing flag flapping to the right on a leaning stick above it. Only three rows of squares alternating with transparent gaps. Very few other marks. Blunt shapes and cart structure inspired by input 2, tatty flag and balance inspired by input 3. Nothing else in the image. Silhouette cut in very dark brown-black ink only, all negative space truly transparent through and around it. Hewn, asymmetric, minimal lines. Fit inside the square with a five percent clear margin. Avoid background, gradient, shading, outer frame, words, UI or glows.",
+        "referenced_image_paths": [
+          "i630.png",
+          "i631.png",
+          "i632.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Existing subject",
+        "Silhouette, ink weight and negative space at slot size",
+        "Woodcut style, ink weight and secondary details"
+      ],
+      "inputs": [
+        {
+          "file": "i630.png",
+          "internal": "ui/buildings/icons/ulu_derby.png",
+          "role": "before",
+          "sha256": "db4076896f0a36373031f6a02d851cfa7a40ca69fdb05323cf9554da72e0df52"
+        },
+        {
+          "file": "i631.png",
+          "internal": "ui/buildings/icons/minor_cult_cathayan_caravan.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "2a360a106802c9ef154e7f806b14a46143ce72710ec6136f6c060a8861628be1"
+        },
+        {
+          "file": "i632.png",
+          "internal": "ui/buildings/icons/skaven_under_empire_thieving_den.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "2a6ead971a3ced393aece037ed1d94a5130daaf00d2eb36b3a4a3eff7db8e818"
+        }
+      ],
+      "generation": "exec-634702f4-b569-41fd-b282-efb94556674f.png",
+      "selected": true,
+      "batch": 7,
+      "origin": 63,
+      "master": "masters/stamps/derby.png",
+      "output": "ui/buildings/icons/ulu_derby.png",
+      "sha256": "ab450048263f1cdea79ca8bf2ae274c5c3a44b942767177d53b52f9159b37f07",
+      "export_sha256": "88edb5ae57c506f8e640637d7da9be6cc14ac1b83c1e13ccdf7c40514882a273",
+      "pixels": [
+        74,
+        74
+      ],
+      "crop": "transparent trim, fit 66x66, centre"
+    },
+    {
+      "id": "e69a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. Paint a single original full-bleed 16:9 campaign event picture for an existing strategy game mod, to be seen at 380 by 214 pixels. Input 1 is the current mod painting to completely redraw, keep only its subject. Inputs 2 and 3 are direct style references, do not copy their contents or trace. Show a crowded medieval market built INSIDE the ribs of some impossibly huge creature. Strong vanishing point to the right. Eight gigantic irregular weathered rib arches rising from the earth, arching high over the steep crooked roofs, receding into a storm. Show a single pale zigzag of lightning leaping along the tips. No visible monster or skull. Very small traders, mule and barrow under the first rib at lower left give scale. From input 2 borrow eerie scale, quiet brown silhouettes in ochre haze and soft shadows. Input 3 guides the distant black pinnacles and bruised grey lightning sky. One small glint on wet cobbles. Chilled umber palette. No bright blue, electricity or saturated fantasy glow. Edges of the image filled with dark mottled pigment, no pale border, no text or interface. Broad dry scumbled brush and irregular washes over a timeworn stained surface. Lost detail, evocative masses, dark edges worn through. Resist modern spectacle, crisp fantasy concept art or a polished render.",
+        "referenced_image_paths": [
+          "e690.png",
+          "e691.png",
+          "e692.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Previous composition and narrative",
+        "Panel composition, value grouping and painterly finish",
+        "Palette, brushwork and edge treatment"
+      ],
+      "inputs": [
+        {
+          "file": "e690.png",
+          "internal": "ui/eventpics/all/ulu_ribs.png",
+          "role": "before",
+          "sha256": "2a573f506e5595cd132db6d13ba4c69673e1b4e5b210e8ee41829b083c7a5c00"
+        },
+        {
+          "file": "e691.png",
+          "internal": "ui/eventpics/tmb/civilisation_up.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "eeceb06db30cc9f6aed5ddb71bd918afda9d6991f606a4bc10a2716e4fe3e7ea"
+        },
+        {
+          "file": "e692.png",
+          "internal": "ui/eventpics/all/winds_of_magic_change.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "sha256": "fca9530366246881bce7edaa14566630544f2cc6e13422a5ad37f7ef90adee7a"
+        }
+      ],
+      "generation": "exec-f200bc24-9cef-4dec-aa5b-20d1f1f3d9f3.png",
+      "selected": true,
+      "batch": 7,
+      "origin": 69,
+      "master": "masters/paintings/ribs.png",
+      "output": "ui/eventpics/all/ulu_ribs.png",
+      "sha256": "b131226053486a91e170562c1be750e7d97ab0d4f5011d5bbe5ce2b9d2e87e70",
+      "export_sha256": "4f6f4dd8f1f64c3afe5ed42a6a12cf6322d83126fd86c847eb5e28b1adeba9f4",
+      "pixels": [
+        380,
+        214
+      ],
+      "crop": "cover, centre"
+    },
+    {
+      "id": "i69a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Style transfer. One square transparent PNG, a strategy game woodcut icon seen at 74 x 74. First input is our mod design to redraw. Keep its subject. Input 2 guides irregular inky solids and unprinted openings, input 3 guides proportion and edging, never copy. A cavern of enormous, tapering ribs arching over three tiny, steep-roofed houses. Use just three strong receding arches and cut a jagged fork of lightning through their upper halves. Emphasise irregular bone curves and a tiny skyline. Keep generous open spaces between the ribs for legibility. Ignore the magenta ink of input 3. Silhouette cut in very dark brown-black ink only, all negative space truly transparent through and around it. Hewn, asymmetric, minimal lines. Fit inside the square with a five percent clear margin. Avoid background, gradient, shading, outer frame, words, UI or glows.",
+        "referenced_image_paths": [
+          "i690.png",
+          "i691.png",
+          "i692.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Existing subject",
+        "Silhouette, ink weight and negative space at slot size",
+        "Woodcut style, ink weight and secondary details"
+      ],
+      "inputs": [
+        {
+          "file": "i690.png",
+          "internal": "ui/buildings/icons/ulu_ribs.png",
+          "role": "before",
+          "sha256": "ad2a005c9935473d46ae134ae757707cca4a8ba05318acd628353054218bfd29"
+        },
+        {
+          "file": "i691.png",
+          "internal": "ui/buildings/icons/minor_cult_ancient_ruins.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "3d44847e133503826e4cbd54bd2b114a39a9c28c12bf8622dbb025793e8cdba8"
+        },
+        {
+          "file": "i692.png",
+          "internal": "ui/buildings/icons/wh3_dlc24_special_pillar_of_bone.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "db6fd1e64c33c28775868e8fdbbce27c98df5b87fa92a307339afadf5f2a1a54"
+        }
+      ],
+      "generation": "exec-9fcb0dd5-2bba-4743-b0b2-dd7f7766ea39.png",
+      "selected": true,
+      "batch": 7,
+      "origin": 69,
+      "master": "masters/stamps/ribs.png",
+      "output": "ui/buildings/icons/ulu_ribs.png",
+      "sha256": "53e940e1787b354edf185d0b4777f81cc25fca50a01e569e2eae582275b8f4cc",
+      "export_sha256": "62f7512d8a455bc20467c3fa623d598ec98f734d2aa511b8dc0c29a81eb6c94c",
+      "pixels": [
+        74,
+        74
+      ],
+      "crop": "transparent trim, fit 66x66, centre"
+    },
+    {
+      "id": "u09a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Paint an original tiny Empire regiment card for the Keepers of the Pyre. One slender vertical painting edge-to-edge, exact 6:13 aspect, no border, letters, ornament or UI. Study attached genuine game cards 1 and 2 directly. Use 1's low angle, loose gouache, blue-green fog and blocky darks, and 2's bold cropped portrait, brushed highlights on a broad hat brim and warm translucent face. 3 shows the actual equipment of my in-game regiment for costume only. Match the painter of those first two small cards. An apprentice witch hunter runs towards us, waist up, shoulders twisting. His battered broad black buckled high-crown hat and stern moustached face occupy the upper central third below a little smoky sky. Red quilted shoulder, blackened leather, a silver hammer amulet hanging from a chain. In the near hand foreshorten a flintlock pistol with one bold, readable round muzzle projecting toward the lower left. In the other hand he holds aloft a copper torch with a broad cup like image 3, bright yellow-orange fire drawn up next to the dark hat, inside the upper right, clear of the corners. Fire grazes the brim and lights one cheek. Behind tumble the loose dark wedge shapes of his fellows with their torches, distant blue smoke. Broad, blunt brush dabs, broken selective edges, dull flat areas, boldly simplified shapes. Muddy weathered colours cut with sparks of bright yellow and a mint rim of sky. It needs to read as one hat, one pistol, one brand when reduced to 60 pixels wide. Let the bottom sixth dissolve in dark movement so a game badge can cover it. No badges in art. No photoreal detail, no lens effects, no polished illustration, no repeating the crowded screenshot. Make it feel as if cards 1 and 2 had a third companion in the same army tray.",
+        "referenced_image_paths": [
+          "wh_dlc04_emp_free_company_militia.png",
+          "emp_witch_hunter_hertwig_ror_0.png",
+          "preview/evidence/native/art/keepers-model.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Free Company movement, blue-green fog and dark masses",
+        "Witch Hunter framing and light on hat and face",
+        "Keepers in battle with weapons, hat, hammer and brand"
+      ],
+      "inputs": [
+        {
+          "file": "wh_dlc04_emp_free_company_militia.png",
+          "internal": "ui/units/icons/wh_dlc04_emp_free_company_militia.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "f38e2e79891caf683eb7b523128fef47fe034753eb6dd842978c548ad4b800c8"
+        },
+        {
+          "file": "emp_witch_hunter_hertwig_ror_0.png",
+          "internal": "ui/units/icons/emp_witch_hunter_hertwig_ror_0.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "5f0add146a377629b0263dbe9044d034ef670c23507eeb705327375623088164"
+        },
+        {
+          "file": "preview/evidence/native/art/keepers-model.png",
+          "internal": "preview/evidence/native/art/keepers-model.png",
+          "role": "model",
+          "sha256": "5b742d290737e12a0502513a6ef04f55f17b90152668c8b095acf205d1d6ada2"
+        }
+      ],
+      "generation": "exec-70ed1c11-00d8-44bd-8d97-a17ba217cc73.png",
+      "selected": true,
+      "batch": 7,
+      "origin": 9,
+      "master": "masters/cards/keepers.png",
+      "output": "ui/units/icons/ulu_emp_inf_keepers_of_the_pyre.png",
+      "sha256": "ff25305a6b975e6de5fd975c45400b2ee6407223484b982258c85681c46d741e",
+      "export_sha256": "32f3b28bd75b4d45a1366ac77f258dbd78411def53f67bf3f23e76bb4ce365d3",
+      "pixels": [
+        60,
+        130
+      ],
+      "crop": "cover, centre"
+    },
+    {
+      "id": "u33a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Create a single ORIGINAL, very tall slim 6:13 strategy-game portrait painting. It will be reduced to a mere 60 pixels wide. Fill every edge. Image 1 is the old card; replace it entirely. Images 2 and 3 are matching game unit card references, for visual language only. Use the vigorous large shade blocks and hot pale backdrop of the second, the fierce action pose and olive greens of the third. Last image is our actual game unit in battle, use it for anatomy and coloration only. Paint The Crag-Eater, a riderless, two-legged flying wyvern with rough dark moss-green crocodile scales, wicked teeth, curved lower-jaw tusks, ragged ash-grey wings and bright eyes. In tight foreshortened action from below, the huge face at the upper centre is snarling just over its two open hind claws, which have just released one massive angular chipped limestone boulder. The separate rock falls towards the viewer, small chips coming loose. Blurred quarry cliffs far below. Keep the face and talons between 24% and 65% down, the lighter boulder centred at 70%. Wing tips crop out of frame. Warm grey-yellow bleak sky behind, a few dark scraps of dust. Strongly painted with broad hard-edged broken planar brush strokes, looser along edges, black shadows and dirty cream highlights. Aim for an instant fierce silhouette, no fine detail or photorealistic rendering. Two wings, two feet only, no saddle, no rider. Neither text nor UI, border, badges, cards or game elements of any kind.",
+        "referenced_image_paths": [
+          "u330.png",
+          "u331.png",
+          "u332.png",
+          "preview/evidence/batch-07/battles/ulu-ror-33.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Original regiment design",
+        "Unit silhouette, palette and crop",
+        "Action and paint handling",
+        "In-game subject, equipment and pose"
+      ],
+      "inputs": [
+        {
+          "file": "u330.png",
+          "internal": "ui/units/icons/ulu_grn_mon_crag_eater.png",
+          "role": "before",
+          "sha256": "8ee43673f3b6baba31d9d45e2448c1170c38c0278a48189ca42834e751971ec1"
+        },
+        {
+          "file": "u331.png",
+          "internal": "ui/units/icons/wh2_dlc15_grn_mon_wyvern_waaagh.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "87ed6756c14bcec2057a591d0efd712a309db4075c00d9c16d05a6739721e799"
+        },
+        {
+          "file": "u332.png",
+          "internal": "ui/units/icons/wh2_main_lzd_mon_terradon_fireleech.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "aaad793f2bd90ca4a7ded40d5877048781ed38063dafc0896cb2e7c3be05be4e"
+        },
+        {
+          "file": "preview/evidence/batch-07/battles/ulu-ror-33.png",
+          "internal": "preview/evidence/batch-07/battles/ulu-ror-33.png",
+          "role": "model",
+          "sha256": "94b8ee2e502c1b552a52eb546c7090f3f5733abe6df5189aaf2fe23df53852eb"
+        }
+      ],
+      "generation": "exec-48283c3c-e08f-45e4-beea-ada5b837afe2.png",
+      "selected": true,
+      "batch": 7,
+      "origin": 33,
+      "master": "masters/cards/crag.png",
+      "output": "ui/units/icons/ulu_grn_mon_crag_eater.png",
+      "sha256": "7bb6acd20a17831ff6d8e3c91f54e0d9f1f170bf719478066e1f3f2b216bee16",
+      "export_sha256": "232e98e48f62bc32c3f787e9c7b73192107e6f260393e1ad1d50cf6c17302842",
+      "pixels": [
+        60,
+        130
+      ],
+      "crop": "cover, centre"
+    },
+    {
+      "id": "u63a",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Paint one ORIGINAL vertical artwork in the visual language of a strategy-game regiment card. Slim portrait aspect 6:13. Full bleed vibrant action. First input the old mod design for theme only. Replace it. Input 2 and 3: actual vanilla cards, use their graphic painterly forms, weight and framing; 2 for foreshortening of the roller coming right at us, 3 for contrast and greenskin colours. Image 4 is a screenshot of the actual model for identifying its equipment only. Da Last Lap Ladz. Show a manic yellow-green Snotling with long ears and toothy grin yanking a wooden lever in a slapdash wooden pump wagon. Two tiny green companions cling on, one holding a red mushroom. A ragged black and ivory chequered flag streams above the driver in the centre top quarter. They hurtle down towards us. An enormous spiked steel roller in two rusty drum sections dominates the lower middle, stones leaping before it. Splinters, ochre and olive dust, the vaguest silhouette of another wrecked racer in the distance. Keep the flag away from the top left corner to avoid in-game badges -- place the face and flag around the centre line of the picture. At 60 pixels wide the driver, chequered race flag and spiked roller must be obvious. Dark gritty shadows and slashes of bright light in the style of the references. Limited shapes, no glossy rendering. Just the painting all the way to the edge. No UI, cards within the image, text, labels, numbers, borders, insignias or watermarks.",
+        "referenced_image_paths": [
+          "u630.png",
+          "u631.png",
+          "u632.png",
+          "preview/evidence/batch-07/battles/ulu-ror-63.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Original regiment design",
+        "Unit silhouette, palette and crop",
+        "Action and paint handling",
+        "In-game subject, equipment and pose"
+      ],
+      "inputs": [
+        {
+          "file": "u630.png",
+          "internal": "ui/units/icons/ulu_grn_veh_last_lap.png",
+          "role": "before",
+          "sha256": "92a9e889c977f578239ef90ac96ebc34b1c0ec7bdda24c256865801f36ad7a95"
+        },
+        {
+          "file": "u631.png",
+          "internal": "ui/units/icons/wh2_dlc15_grn_veh_snotling_pump_wagon_roller.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "0290d941163367af0a13c27f870cc47333abece3647585cd997c41f2d1f9d0d5"
+        },
+        {
+          "file": "u632.png",
+          "internal": "ui/units/icons/wh2_dlc15_grn_veh_snotling_pump_wagon_ror.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "sha256": "72d3969b55756828d3319e98849d76cc7ed5c478e49d08f959956b32dbe9652a"
+        },
+        {
+          "file": "preview/evidence/batch-07/battles/ulu-ror-63.png",
+          "internal": "preview/evidence/batch-07/battles/ulu-ror-63.png",
+          "role": "model",
+          "sha256": "e9959f20d4a9b56edb4ff594c9057682ec6db2f9e3d5cb5e7d2433e844a30d21"
+        }
+      ],
+      "generation": "exec-b0f826f2-9cb8-4a2f-92d2-f1e2ce9ada84.png",
+      "selected": true,
+      "batch": 7,
+      "origin": 63,
+      "master": "masters/cards/lap.png",
+      "output": "ui/units/icons/ulu_grn_veh_last_lap.png",
+      "sha256": "c19caa2ee4a4a00f97adf2f329c27e34fc3acfe8b8368a764795c5728f8b1612",
+      "export_sha256": "7b970a7fe20d51e33d5b4992f9f5997c1e3e025140497f967f9673c7bc48c0f0",
+      "pixels": [
+        60,
+        130
+      ],
+      "crop": "cover, centre"
+    }
+  ]
+}

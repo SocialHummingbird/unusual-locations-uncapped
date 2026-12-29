@@ -1,0 +1,15 @@
+ICON 621 929 73 64
+PANEL 695 657 400 366
+TEXT dy_title 695 658 400 47 A Deserted Chaos Warshrine 0
+TEXT dy_secondary_title 695 697 400 31 It Knows Your Name 0
+TEXT description_window 695 728 400 71 The bearers are dead. Whatever they were talking to is still answering prayers. 0
+FX effects_list 695 799 400 197
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+tooltip_docker 1739 1080 245 36 NewState
+effect_bundle_tooltip_hover 1183 7 24 24 default
+tooltip_default 948 805 359 88 NewState [[img:ui/campaign ui/effect_bundles/diplomacy.png]][[/img]] Each field army destroyed earns one Favo
+description_window 695 728 400 71 MainState The bearers are dead. Whatever they were talking to is still answering prayers.
+
+CROP 912x499+788+834

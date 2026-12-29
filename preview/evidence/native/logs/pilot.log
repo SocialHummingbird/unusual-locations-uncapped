@@ -1,0 +1,570 @@
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 1 wh3_main_combi_region_altdorf 16569 trial
+served 468
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+QUEUE 1 1 0 16569
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+ok
+GAME wh_main_emp_empire 1 wh3_main_combi_region_altdorf 16569 trial
+served 468
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+false
+button_end_turn 2017 1050 95 95 active
+ok
+QueuedLandUnit 0 1308 1022 60 130 queued
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ok
+wh_main_emp_inf_swordsmen_recruitable 789 714 87 184 active
+wh_main_emp_inf_spearmen_1_recruitable 870 714 87 184 active
+wh_main_emp_inf_spearmen_0_recruitable 951 714 87 184 active
+wh2_dlc13_emp_inf_archers_0_recruitable 1032 714 87 184 active
+QueuedLandUnit 0 1308 1022 60 130 queued
+ok
+CLICK queuedlandunit 1 QueuedLandUnit 0 queued 1308 1022
+QUEUE 1 1 0 26569
+ok
+QUEUE 1 0 0 27000
+wh_main_emp_inf_swordsmen_recruitable 789 714 87 184 active
+wh_main_emp_inf_spearmen_1_recruitable 870 714 87 184 active
+wh_main_emp_inf_spearmen_0_recruitable 951 714 87 184 active
+wh2_dlc13_emp_inf_archers_0_recruitable 1032 714 87 184 active
+ok
+HOVER 30,32,32,60,-,14,28,-,-,-,- 8 617
+ok
+QUEUE 1 1 0 26625
+SITE wh3_main_combi_region_altdorf ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_altdorf
+QueuedLandUnit 0 1308 1022 60 130 queued
+ok
+GAME wh_main_emp_empire 1 wh3_main_combi_region_altdorf 26625 trial
+served 468
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+ok
+HOVER 30,32,32,60,-,14,28,-,-,-,- 8 617
+ok
+QUEUE 1 2 0 26250
+QueuedLandUnit 0 1298 1022 60 130 queued
+QueuedLandUnit 1 1358 1022 60 130 queued
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+ok
+HOVER 30,32,32,60,-,14,28,-,-,-,- 8 617
+ok
+HOVER 30,32,32,60,-,14,28,-,-,-,- 8 617
+ok
+pilot bones bones
+CLEARED bones true
+SITE wh3_main_combi_region_altdorf ice ice 0
+PHASE ice thaw wh3_main_combi_region_altdorf
+QUEUE 1 2 0 26250
+ok
+HOVER 30,32,32,60,-,14,28,-,-,-,- 8 617
+ok
+QUEUE 1 3 0 25875
+QueuedLandUnit 0 1268 1022 60 130 queued
+QueuedLandUnit 1 1328 1022 60 130 queued
+QueuedLandUnit 2 1388 1022 60 130 queued
+wh_main_emp_inf_swordsmen_recruitable 789 714 87 184 active
+ok
+HOVER 30,32,32,60,-,14,28,-,-,-,- 8 617
+ok
+QueuedLandUnit 0 1268 1022 60 130 4
+QueuedLandUnit 1 1328 1022 60 130 4
+QueuedLandUnit 2 1388 1022 60 130 4
+button_recruitment 1003 1163 55 55 8
+ok
+button_create_army 1119 1163 55 55 active
+ERROR [string "local log=......"]:383: attempt to index local 'unit' (a nil value)
+CLICK ^button_create_army$ 1 button_create_army active 1119 1163
+ok
+tx_recruit 948 459 280 30 recruit_general Recruit Lord
+recruitment_cost_holder 1270 667 70 29 NewState
+recruitment_cost 1294 673 37 18 Normal 600
+recruitment_cost_holder 1270 796 70 29 NewState
+recruitment_cost 1294 802 37 18 Normal 600
+ok
+JOIN 1061 3527 wh_main_emp_lord wh3_main_combi_region_altdorf true
+Recruited wh_main_emp_karl_franz 122 124 wh3_main_combi_region_altdorf false
+Recruited wh_main_emp_lord 1061 3527 wh3_main_combi_region_altdorf true
+QUEUE 1 3 0 25275
+ok
+ACCEPT
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 1061 8056 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+button_recruitment 1003 1163 55 55 active
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ok
+wh_main_emp_inf_swordsmen_recruitable 789 714 87 184 active
+wh_main_emp_inf_spearmen_1_recruitable 870 714 87 184 active
+wh_main_emp_inf_spearmen_0_recruitable 951 714 87 184 active
+wh2_dlc13_emp_inf_archers_0_recruitable 1032 714 87 184 active
+wh_main_emp_inf_swordsmen_recruitable 789 714 87 184 active
+ok
+HOVER 20,14,17,60,-,4,24,-,20,-,- 8 617
+ok
+CcoUnitAbilityDetailsRecruitmentUnit_wh2_dlc13_emp_inf_archers_0_946_0_89_350immune_to_psychology_0 37 904 28 28 passive
+ok
+CLICK archers_0_recruitable$ 1 wh2_dlc13_emp_inf_archers_0_recruitable hover 1032 714
+ok
+QUEUE 1 1 0 24925
+QueuedLandUnit 0 888 1022 60 130 4
+ok
+CLEARED thaw true
+SITE wh3_main_combi_region_altdorf ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_altdorf
+QUEUE 1 1 0 24925
+ok
+ERROR [string "local log=......"]:369: ^button_recruitment$
+HOVER 20,14,17,60,-,4,24,-,20,-,- 8 617
+ok
+ERROR [string "local log=......"]:369: spearmen_1_recruitable$
+QUEUE 1 1 0 24925
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 1061 8056 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+ok
+end_turn_docker 2020 1050 252 288 NewState
+button_end_turn 2017 1050 95 95 active
+GAME wh_main_emp_empire 1 wh3_main_combi_region_altdorf 24925 trial
+served 469
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+1061 wh_main_emp_lord wh3_main_combi_region_altdorf false 524 650
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ok
+HOVER 30,20,42,70,-,4,25,-,-,-,- 8 617
+ok
+CLICK spearmen_1_recruitable$ 1 wh_main_emp_inf_spearmen_1_recruitable hover 870 714
+ok
+QUEUE 1 3 0 24575
+QUEUE 1 2 0 24575
+ok
+GAME wh_main_emp_empire 1 wh3_main_combi_region_altdorf 24575 trial
+served 469
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+1061 wh_main_emp_lord wh3_main_combi_region_altdorf false 524 650
+SOURCE bones
+QueuedLandUnit 0 888 1022 60 130 queued
+QueuedLandUnit 1 948 1022 60 130 queued
+ok
+Pilot saved
+CLEARED bones true
+QUEUE 1 3 0 24575
+QUEUE 1 2 0 24575
+CLICK ^button_end_turn$ 1 button_end_turn active 2017 1050
+ok
+ok
+button_end_turn 2017 1050 95 95 active
+button_skip_frame 2095 1060 57 75 5
+button_skip 2099 1060 56 80 5
+ok
+button_skip 1088 120 38 38 selected
+ok
+1 true
+QUEUE 1 3 0 24575
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 1061 8056 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+ok
+JOIN 1315 16977 wh3_dlc25_emp_gold_wizard wh3_main_combi_region_altdorf false
+GAME wh_main_emp_empire 2 wh3_main_combi_region_altdorf 25974 trial
+served 559
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+1061 wh_main_emp_lord wh3_main_combi_region_altdorf false 524 650
+QUEUE 2 1 0 25974
+QUEUE 2 2 0 25974
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 9184 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 9185 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 1061 8056 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+button_end_turn 2017 1050 95 95 4
+seen true
+ok
+ACCEPT
+wh_main_emp_inf_swordsmen 565 armour 30 owned 0
+wh_main_emp_inf_swordsmen 566 armour 30 owned 0
+wh_main_emp_inf_swordsmen 9184 armour 30 owned 0
+wh_main_emp_inf_swordsmen 9185 armour 30 owned 0
+wh_main_emp_inf_swordsmen 8056 armour 30 owned 0
+active nil
+ok
+ACCEPT
+SITE wh3_main_combi_region_altdorf ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_altdorf
+after wh3_main_combi_region_altdorf
+ERROR [string "local log=......"]:472: attempt to call method 'select_character' (a nil value)
+QUEUE 2 1 0 25974
+ok
+TEST-BUNDLE ulu_kit wh_main_effect_unit_recruitment_points 9 true
+ok
+ERROR [string "local log=......"]:369: ^button_recruitment$
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ok
+wh_main_emp_inf_swordsmen_recruitable 789 714 87 184 active
+wh_main_emp_inf_spearmen_1_recruitable 870 714 87 184 active
+wh_main_emp_inf_spearmen_0_recruitable 951 714 87 184 active
+wh2_dlc13_emp_inf_archers_0_recruitable 1032 714 87 184 active
+QueuedLandUnit 0 1388 1022 60 130 4
+ok
+HOVER 30,20,34,60,-,4,25,-,-,-,- 8 617
+ok
+trial bones
+CLICK spearmen_0_recruitable$ 1 wh_main_emp_inf_spearmen_0_recruitable active 951 714
+ok
+QUEUE 2 2 0 25674
+QueuedLandUnit 0 1358 1022 60 130 4
+QueuedLandUnit 1 1418 1022 60 130 4
+TEST-BUNDLE ulu_dark table: 00000000D89DC098 nil true
+ok
+HOVER 30,32,32,60,-,14,28,-,-,-,- 8 617
+ok
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable hover 789 714
+ok
+QUEUE 2 3 0 25261
+QueuedLandUnit 0 1328 1022 60 130 queued
+QueuedLandUnit 1 1388 1022 60 130 queued
+QueuedLandUnit 2 1448 1022 60 130 queued
+wh_main_emp_inf_swordsmen_recruitable 789 714 87 184 active
+wh_main_emp_inf_spearmen_1_recruitable 870 714 87 184 active
+wh_main_emp_inf_spearmen_0_recruitable 951 714 87 184 active
+wh2_dlc13_emp_inf_archers_0_recruitable 1032 714 87 184 active
+ok
+HOVER 30,32,32,60,-,14,28,-,-,-,- 8 617
+ok
+removed ulu_dark
+active bones
+CLEARED bones true
+TEST-BUNDLE ulu_arrears table: 00000000D7622060 nil true
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 789 714
+ok
+QueuedLandUnit 0 1298 1022 60 130 4
+QueuedLandUnit 1 1358 1022 60 130 4
+QueuedLandUnit 2 1418 1022 60 130 4
+QueuedLandUnit 3 1478 1022 60 130 4
+QUEUE 2 4 0 24867
+ok
+HOVER 30,32,32,60,-,14,28,-,-,-,- 8 617
+ok
+CcoUnitAbilityDetailsRecruitmentUnit_wh_main_emp_inf_swordsmen_66_0_101_394hide_forest_0 8 829 28 28 11
+QueuedLandUnit 0 1298 1022 60 130 4
+QueuedLandUnit 1 1358 1022 60 130 4
+QueuedLandUnit 2 1418 1022 60 130 4
+QueuedLandUnit 3 1478 1022 60 130 4
+ok
+removed ulu_arrears
+TEST-REGION ulu_crowmen table: 00000000D74578E0 nil true
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 789 714
+ok
+QUEUE 2 5 0 24447
+QueuedLandUnit 0 1268 1022 60 130 queued
+QueuedLandUnit 1 1328 1022 60 130 queued
+QueuedLandUnit 2 1388 1022 60 130 queued
+QueuedLandUnit 3 1448 1022 60 130 queued
+QueuedLandUnit 4 1508 1022 60 130 queued
+ulu_crowmen wh3_dlc24_unit_stat_bonus_armour=24 wh_main_effect_force_all_campaign_recruitment_cost_all=12
+ok
+HOVER 54,32,32,60,-,14,28,-,-,-,- 8 617
+ok
+CcoUnitAbilityDetailsRecruitmentUnit_wh_main_emp_inf_swordsmen_66_0_101_420hide_forest_0 8 829 28 28 11
+ok
+removed ulu_crowmen
+wh3_main_combi_province_reikland wh3_main_combi_province_reikland
+TEST-REGION ulu_crowmen table: 00000000D71CBD90 nil true
+wh_main_emp_inf_swordsmen_recruitable 789 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 789 714
+ok
+QueuedLandUnit 0 1238 1022 60 130 4
+QueuedLandUnit 1 1298 1022 60 130 4
+QueuedLandUnit 2 1358 1022 60 130 4
+QueuedLandUnit 3 1418 1022 60 130 4
+QueuedLandUnit 4 1478 1022 60 130 4
+QueuedLandUnit 5 1538 1022 60 130 4
+QUEUE 2 6 0 24042
+ok
+HOVER 54,32,32,70,-,14,28,-,-,-,- 8 617
+ok
+CcoUnitAbilityDetailsRecruitmentUnit_wh_main_emp_inf_swordsmen_66_0_101_405hide_forest_0 8 829 28 28 11
+ok
+removed ulu_crowmen
+TEST-REGION ulu_crowmen table: 00000000D70125B0 nil true
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 789 714
+ok
+QUEUE 2 7 0 23644
+QueuedLandUnit 0 1208 1022 60 130 4
+QueuedLandUnit 1 1268 1022 60 130 4
+QueuedLandUnit 2 1328 1022 60 130 4
+QueuedLandUnit 3 1388 1022 60 130 4
+QueuedLandUnit 4 1448 1022 60 130 4
+QueuedLandUnit 5 1508 1022 60 130 4
+QueuedLandUnit 6 1568 1022 60 130 4
+ok
+HOVER 30,32,32,70,-,14,28,-,-,-,- 8 617
+ok
+removed ulu_crowmen
+QUEUE 2 7 0 23644
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 9184 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 9185 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 1061 8056 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+ok
+GAME wh_main_emp_empire 2 wh3_main_combi_region_altdorf 23644 trial
+served 584
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+1061 wh_main_emp_lord wh3_main_combi_region_altdorf false 524 650
+QUEUE 2 7 0 23644
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 9184 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 9185 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 1061 8056 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+ok
+GAME wh_main_emp_empire 3 wh3_main_combi_region_altdorf 24644 trial
+served 588
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+1061 wh_main_emp_lord wh3_main_combi_region_altdorf false 524 650
+QUEUE 3 0 0 24644
+QUEUE 3 0 0 24644
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 9184 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 9185 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 10112 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 10114 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 10115 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 10116 wh_main_emp_inf_swordsmen province_recruitment 0 54,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 10117 wh_main_emp_inf_swordsmen province_recruitment 0 54,32,32,70,-,14,28,-,-,-,- 0
+UNIT 122 10118 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,70,-,14,28,-,-,-,- 0
+UNIT 1061 8056 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 10113 wh_main_emp_inf_spearmen_0 province_recruitment 0 30,20,34,60,-,4,25,-,-,-,- 0
+UNIT 1061 10120 wh_main_emp_inf_spearmen_1 province_recruitment 0 30,20,42,60,-,4,25,-,-,-,- 0
+UNIT 1061 10119 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,60,-,4,24,-,20,-,- 0
+button_end_turn 2017 1050 95 95 active
+ok
+GAME wh_main_emp_empire 3 wh3_main_combi_region_altdorf 24644 trial
+served 588
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+1061 wh_main_emp_lord wh3_main_combi_region_altdorf false 524 650
+altdorf wh_main_emp_empire wh3_main_combi_province_reikland 2
+grunburg wh_main_emp_empire wh3_main_combi_province_reikland 2
+eilhart wh_main_emp_empire_separatists wh3_main_combi_province_reikland 2
+ubersreik wh_main_emp_empire_separatists wh3_main_combi_province_reikland 2
+button_end_turn 2017 1050 95 95 4
+ok
+TEST-REGION ulu_crowmen wh3_dlc24_unit_stat_bonus_armour 24 true
+TEST-REGION ulu_crowmen wh3_dlc24_unit_stat_bonus_armour 24 true
+GAME wh_main_emp_empire 3 wh3_main_combi_region_altdorf 24644 trial
+served 588
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+1061 wh_main_emp_lord wh3_main_combi_region_altdorf false 524 650
+ok
+button_recruitment 1003 1163 55 55 active
+LandUnit 0 548 1024 60 130 active
+LandUnit 1 608 1024 60 130 active
+LandUnit 2 668 1024 60 130 active
+LandUnit 3 728 1024 60 130 active
+LandUnit 4 788 1024 60 130 active
+LandUnit 5 848 1024 60 130 active
+LandUnit 6 908 1024 60 130 active
+LandUnit 7 968 1024 60 130 active
+LandUnit 8 1028 1024 60 130 active
+LandUnit 9 1088 1024 60 130 active
+LandUnit 10 1148 1024 60 130 active
+LandUnit 11 1208 1024 60 130 active
+LandUnit 12 1268 1024 60 130 active
+LandUnit 13 1328 1024 60 130 active
+LandUnit 14 1388 1024 60 130 active
+LandUnit 15 1448 1024 60 130 active
+LandUnit 16 1508 1024 60 130 active
+LandUnit 17 1568 1024 60 130 active
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ok
+HOVER 20,14,17,50,-,4,24,-,20,-,- 8 617
+ok
+CLICK archers_0_recruitable$ 1 wh2_dlc13_emp_inf_archers_0_recruitable hover 1032 714
+ok
+QUEUE 3 1 0 24294
+QueuedLandUnit 0 1598 1022 60 130 4
+ulu_crowmen wh3_dlc24_unit_stat_bonus_armour=24
+ulu_crowmen wh3_dlc24_unit_stat_bonus_armour=24
+ok
+HOVER 20,14,17,50,-,4,24,-,20,-,- 8 617
+ok
+removed ulu_crowmen
+removed ulu_crowmen
+TEST-REGION ulu_aviation table: 00000000D9308048 nil true
+TEST-REGION ulu_aviation table: 00000000D92EBFA0 nil true
+CLICK archers_0_recruitable$ 1 wh2_dlc13_emp_inf_archers_0_recruitable active 1032 714
+ok
+QUEUE 3 2 0 23874
+QueuedLandUnit 0 1568 1022 60 130 queued
+QueuedLandUnit 1 1628 1022 60 130 queued
+wh2_dlc13_emp_inf_archers_0_recruitable 1032 714 87 184 inactive
+ok
+HOVER 44,14,17,50,-,4,24,-,20,-,- 8 617
+ok
+removed ulu_aviation
+removed ulu_aviation
+ok
+Pilot repeated
+TEST-REGION ulu_crowmen table: 00000000D0334450 nil true
+ok
+CLICK ^button_create_army$ 1 button_create_army active 1119 1163
+ok
+tx_recruit 948 459 280 30 recruit_general Recruit Lord
+ok
+JOIN 1388 3528 wh_main_emp_lord wh3_main_combi_region_grunburg false
+GAME wh_main_emp_empire 3 wh3_main_combi_region_altdorf 73274 trial
+served 589
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+1061 wh_main_emp_lord wh3_main_combi_region_altdorf false 524 650
+1388 wh_main_emp_lord wh3_main_combi_region_grunburg false 546 625
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ok
+wh_main_emp_inf_swordsmen_recruitable 789 714 87 184 active
+wh_main_emp_inf_spearmen_1_recruitable 870 714 87 184 active
+wh_main_emp_inf_spearmen_0_recruitable 951 714 87 184 active
+wh2_dlc13_emp_inf_archers_0_recruitable 1032 714 87 184 active
+ok
+HOVER 54,32,32,70,-,14,28,-,-,-,- 8 617
+ok
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable hover 789 714
+ok
+removed ulu_crowmen
+TEST-REGION ulu_crowmen table: 00000000D2437530 nil true
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 789 714
+ok
+removed ulu_crowmen
+TEST-REGION ulu_crowmen table: 00000000D239ED10 nil true
+TEST-REGION ulu_aviation table: 00000000D239BFB0 nil true
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 789 714
+ok
+QUEUE 3 3 0 72048
+QueuedLandUnit 0 828 1022 60 130 queued
+QueuedLandUnit 1 888 1022 60 130 queued
+QueuedLandUnit 2 948 1022 60 130 queued
+ok
+HOVER 54,32,32,70,-,14,28,-,-,-,- 8 617
+ok
+removed ulu_crowmen
+removed ulu_aviation
+QUEUE 3 3 0 72048
+ok
+GAME wh_main_emp_empire 3 wh3_main_combi_region_altdorf 72048 trial
+served 653
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+1061 wh_main_emp_lord wh3_main_combi_region_altdorf false 524 650
+1388 wh_main_emp_lord wh3_main_combi_region_grunburg false 546 625
+QUEUE 3 2 0 72048
+QUEUE 3 3 0 72048
+UNIT 1061 10119 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,60,-,4,24,-,20,-,- 0
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 9184 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 9185 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 10112 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 10114 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 10115 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 10116 wh_main_emp_inf_swordsmen province_recruitment 0 54,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 10117 wh_main_emp_inf_swordsmen province_recruitment 0 54,32,32,70,-,14,28,-,-,-,- 0
+UNIT 122 10118 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,70,-,14,28,-,-,-,- 0
+UNIT 1061 8056 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+ok
+button_retreat 1130 1163 55 55 active
+button_menu 18 2 38 38 active
+button_show_advice 56 2 38 38 inactive
+button_help_panel 94 2 38 38 active
+button_spell_browser 132 2 38 38 inactive
+button_settings 170 2 38 38 inactive
+button_search_panel 208 2 38 38 active
+button_info 1329 927 30 30 active
+button_docker 991 1163 194 55 default
+button_parent_when_no_countdown_active 991 1163 425 304 default
+button_set_attack 991 1163 263 80 NewState
+button_autoresolve 991 1163 55 55 active
+button_attack_container 1048 1138 80 80 NewState
+button_attack 1048 1138 80 80 active
+button_retreat 1130 1163 55 55 active
+button_preview_map 844 1184 38 38 active
+button_save 1295 1184 38 38 active
+ok
+CLICK ^button_retreat$ 1 button_retreat active 1130 1163
+ok
+button_retreat 1130 1163 55 55 9
+button_autoresolve 991 1163 55 55 9
+QUEUE 3 2 0 73274
+ok
+CLICK ^button_autoresolve$ 1 button_autoresolve active 991 1163
+siege 3
+ok
+3
+QUEUE 3 2 0 73274
+QUEUE 3 0 0 73274
+ok
+GAME wh_main_emp_empire 3 wh3_main_combi_region_altdorf 73274 trial
+served 653
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+1061 wh_main_emp_lord wh3_main_combi_region_altdorf false 524 650
+1388 wh_main_emp_lord wh3_main_combi_region_grunburg false 536 620
+QUEUE 3 2 0 73274
+UNIT 1061 10119 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,60,-,4,24,-,20,-,- 0
+ok
+3
+ok
+GAME wh_main_emp_empire 3 wh3_main_combi_region_altdorf 73274 trial
+served 653
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+1061 wh_main_emp_lord wh3_main_combi_region_altdorf false 524 650
+1388 wh_main_emp_lord wh3_main_combi_region_grunburg false 536 620
+QUEUE 3 2 0 73274
+UNIT 1061 10119 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,60,-,4,24,-,20,-,- 0
+button_retreat 1130 1163 55 55 9
+button_autoresolve 991 1163 55 55 active
+ok
+CLICK ^button_autoresolve$ 1 button_autoresolve active 991 1163
+ok
+ok
+3
+QUEUE 3 2 0 73274
+UNIT 1061 10119 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,60,-,4,24,-,20,-,- 0
+ok
+GAME wh_main_emp_empire 4 wh3_main_combi_region_altdorf 73381 trial
+served 667
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+1061 wh_main_emp_lord wh3_main_combi_region_altdorf false 524 650
+QUEUE 4 0 0 73381
+UNIT 122 11109 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 44,14,17,50,-,4,24,-,20,-,- 0
+UNIT 122 11110 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 44,14,17,50,-,4,24,-,20,-,- 0
+UNIT 1061 10119 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,60,-,4,24,-,20,-,- 0
+button_end_turn 2017 1050 95 95 4
+button_accept 1673 521 56 56 active
+ACCEPT
+ok
+UNIT 122 565 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 566 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 9184 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 9185 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 10112 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 10114 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 10115 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 10116 wh_main_emp_inf_swordsmen province_recruitment 0 54,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 10117 wh_main_emp_inf_swordsmen province_recruitment 0 54,32,32,70,-,14,28,-,-,-,- 0
+UNIT 122 10118 wh_main_emp_inf_swordsmen province_recruitment 0 30,32,32,70,-,14,28,-,-,-,- 0
+UNIT 1061 8056 wh_main_emp_inf_swordsmen  0 30,32,32,60,-,14,28,-,-,-,- 0
+UNIT 122 11109 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 44,14,17,50,-,4,24,-,20,-,- 0
+UNIT 122 11110 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 44,14,17,50,-,4,24,-,20,-,- 0
+UNIT 1061 10119 wh2_dlc13_emp_inf_archers_0 province_recruitment 0 20,14,17,60,-,4,24,-,20,-,- 0
+GAME wh_main_emp_empire 4 wh3_main_combi_region_altdorf 73381 trial
+served 667
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+1061 wh_main_emp_lord wh3_main_combi_region_altdorf false 524 650
+trait retained true
+removed ulu_kit
+ok
+TRAINED SAVE DONE

@@ -1,0 +1,389 @@
+first tick wh_dlc05_wef_argwylon
+GAME wh_dlc05_wef_argwylon 1 wh3_main_combi_region_waterfall_palace 51000 trial
+served 467
+191 wh_dlc05_wef_durthu wh3_main_combi_region_waterfall_palace false 512 559
+TEST-REGION ulu_kit wh_main_effect_force_army_campaign_recruitment_points 4 true
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 972 1163
+ok
+uncapped_recruitment_reserve 615 620 36 36 active
+ok
+CLICK ^uncapped_recruitment_reserve$ 1 uncapped_recruitment_reserve active 615 620
+ok
+CLICK ^uncapped_recruitment_reserve$ 1 uncapped_recruitment_reserve active 615 614
+ok
+uncapped_recruitment_stat_cost_value 611 675 69 23 active [[col:red]]+8%[[/col]]
+uncapped_recruitment_stat_melee_value 680 675 63 23 active [[col:green]]+2%[[/col]]
+uncapped_recruitment_stat_defence_value 743 675 63 23 active [[col:green]]+2%[[/col]]
+uncapped_recruitment_stat_leadership_value 806 675 63 23 inactive —
+uncapped_recruitment_stat_damage_value 611 702 69 23 active [[col:green]]+2%[[/col]]
+uncapped_recruitment_stat_missile_value 680 702 63 23 active [[col:green]]+2%[[/col]]
+uncapped_recruitment_stat_reload_value 743 702 63 23 active [[col:green]]−1%[[/col]]
+uncapped_recruitment_stat_charge_value 806 702 63 23 inactive —
+uncapped_recruitment_reset_caption 654 614 170 36 Label [[img:ui/skins/default/uncapped_recruitment_open.png]][[/img]] 4   [[img:ui/skins/default/uncapped_r
+uncapped_recruitment_slot_1 1191 689 17 17 Band
+uncapped_recruitment_slot_2 1208 689 17 17 Band
+uncapped_recruitment_slot_3 1225 689 17 17 Band
+uncapped_recruitment_slot_4 1242 689 17 17 Band
+uncapped_recruitment_slot_5 1282 689 17 17 Band
+uncapped_recruitment_slot_6 1299 689 17 17 Band
+ok
+wh_dlc05_wef_inf_dryads_0_recruitable 925 714 87 184 active
+ok
+wh_dlc05_wef_inf_dryads_0_recruitable 925 714 87 184 hover
+CLICK dryads_0_recruitable$ 1 wh_dlc05_wef_inf_dryads_0_recruitable hover 925 714
+ok
+QUEUE 1 1 0 50406
+QueuedLandUnit 0 1248 1022 60 130 queued
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 942 1163
+SITE wh3_main_combi_region_waterfall_palace ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_waterfall_palace
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 942 1163
+ok
+wh_dlc05_wef_inf_dryads_0_recruitable 925 714 87 184 active
+ok
+wh_dlc05_wef_inf_dryads_0_recruitable 925 714 87 184 hover
+CLICK dryads_0_recruitable$ 1 wh_dlc05_wef_inf_dryads_0_recruitable hover 925 714
+ok
+QUEUE 1 2 0 49812
+QueuedLandUnit 0 1248 1022 60 130 queued
+QueuedLandUnit 1 1308 1022 60 130 queued
+ok
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 942 1163
+ok
+ok
+SAVED wef-ru-orders
+player wh_dlc05_wef_argwylon 1
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 1 wh_dlc05_wef_argwylon
+COMPLETED 2 wh_dlc05_wef_inf_dryads_0 9187 province_recruitment 0
+COMPLETED 2 wh_dlc05_wef_inf_dryads_0 9188 province_recruitment 0
+LOCALTURN 2 wh_dlc05_wef_argwylon
+REVIEW wh3_main_combi_region_waterfall_palace wh_dlc05_wef_argwylon ribs bones nil nil 0 nil 51339
+ok
+ACCEPT
+UNIT 191 886 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 892 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 9187 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 60,36,26,65,43,18,41,-,-,-,-,-,- 1 uncapped_recruitment_weapons_2
+UNIT 191 9188 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 84,36,26,65,43,18,41,-,-,-,-,-,- 1 uncapped_recruitment_weapons_2
+QUEUE 2 0 0 51339
+ok
+LandUnit 0 768 1022 wh_dlc05_wef_cha_durthu_0 nil
+LandUnit 1 828 1022 wh_dlc05_wef_inf_dryads_0 nil
+LandUnit 2 888 1022 wh_dlc05_wef_inf_dryads_0 nil
+LandUnit 3 948 1022 wh_dlc05_wef_inf_dryads_0 nil
+LandUnit 4 1008 1022 wh_dlc05_wef_inf_dryads_0 nil
+LandUnit 5 1068 1022 wh_dlc05_wef_inf_glade_guard_0 nil
+LandUnit 6 1128 1022 wh_dlc05_wef_inf_glade_guard_0 nil
+LandUnit 7 1188 1022 wh_dlc05_wef_mon_treeman_0 nil
+LandUnit 8 1248 1022 wh_dlc05_wef_mon_treekin_0 nil
+LandUnit 9 1308 1022 wh_dlc05_wef_mon_treekin_0 nil
+ok
+CLICK ^button_purchase_unit_upgrades$ 1 button_purchase_unit_upgrades active 1060 1163
+ok
+scrap_upgrades_frame 828 1022 60 130 available
+scrap_upgrades_frame 888 1022 60 130 available
+scrap_upgrades_frame 948 1022 60 130 selected
+scrap_upgrades_frame 1008 1020 60 130 selected
+scrap_upgrades_frame 1188 1022 60 130 available
+scrap_upgrades_frame 1248 1022 60 130 available
+scrap_upgrades_frame 1308 1022 60 130 available
+CcoUnitPurchasableEffectRecordwh2_dlc16_wef_upgrade_aspect_birch_dryad 974 505 506 226 active
+CcoUnitPurchasableEffectRecordwh2_dlc16_wef_upgrade_aspect_oak_dryad 974 743 506 246 active
+CcoUnitPurchasableEffectRecordwh2_dlc16_wef_upgrade_aspect_willow_dryad 974 1001 506 246 active
+ok
+BALANCE 51339
+UNIT 191 886 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 892 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 9187 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 60,36,26,65,43,18,41,-,-,-,-,-,- 1 uncapped_recruitment_weapons_2
+UNIT 191 9188 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 84,36,26,65,43,18,41,-,-,-,-,-,- 1 uncapped_recruitment_weapons_2
+CLICK aspect_birch_dryad$ 1 CcoUnitPurchasableEffectRecordwh2_dlc16_wef_upgrade_aspect_birch_dryad active 974 505
+ok
+button_upgrade_we 690 847 274 51 active
+ok
+BALANCE 51039
+UNIT 191 886 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 892 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 9187 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 60,36,26,65,47.300003051758,18,49,-,-,-,-,-,- 2 uncapped_recruitment_weapons_2,wh2_dlc16_wef_upgrade_aspect_birch_dryad
+UNIT 191 9188 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 84,36,26,65,47.300003051758,18,49,-,-,-,-,-,- 2 uncapped_recruitment_weapons_2,wh2_dlc16_wef_upgrade_aspect_birch_dryad
+scrap_upgrades_frame 828 1022 60 130 available
+scrap_upgrades_frame 888 1022 60 130 available
+scrap_upgrades_frame 948 1022 60 130 selected
+scrap_upgrades_frame 1008 1022 60 130 selected
+scrap_upgrades_frame 1188 1022 60 130 available
+scrap_upgrades_frame 1248 1022 60 130 available
+scrap_upgrades_frame 1308 1022 60 130 available
+ok
+CLICK aspect_oak_dryad$ 1 CcoUnitPurchasableEffectRecordwh2_dlc16_wef_upgrade_aspect_oak_dryad active 974 743
+ok
+BALANCE 50739
+UNIT 191 886 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 892 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 9187 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 80,36,26,65,38.700000762939,18,41,-,-,-,-,-,- 2 uncapped_recruitment_weapons_2,wh2_dlc16_wef_upgrade_aspect_oak_dryad
+UNIT 191 9188 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 104,36,26,65,38.700000762939,18,41,-,-,-,-,-,- 2 uncapped_recruitment_weapons_2,wh2_dlc16_wef_upgrade_aspect_oak_dryad
+scrap_upgrades_frame 828 1022 60 130 available
+scrap_upgrades_frame 888 1022 60 130 available
+scrap_upgrades_frame 948 1022 60 130 selected
+scrap_upgrades_frame 1008 1022 60 130 selected
+scrap_upgrades_frame 1188 1022 60 130 available
+scrap_upgrades_frame 1248 1022 60 130 available
+scrap_upgrades_frame 1308 1022 60 130 available
+ok
+CLICK ^button_purchase_unit_upgrades$ 1 button_purchase_unit_upgrades selected 1060 1163
+AI_ASPECTS 16 8 75 nil
+GARRISON_OPTION uncapped_recruitment_armour_55 68
+GARRISON_OPTION uncapped_recruitment_levy_15 68
+GARRISON_OPTION uncapped_recruitment_drill_19 68
+GARRISON_OPTION uncapped_recruitment_fatigue_20 68
+GARRISON_OPTION uncapped_recruitment_levy_26 68
+GARRISON_OPTION uncapped_recruitment_armour_23 68
+GARRISON_OPTION uncapped_recruitment_weapons_18 68
+GARRISON_OPTION uncapped_recruitment_equipment_4 68
+GARRISON_OPTION uncapped_recruitment_equipment_10 68
+GARRISON_OPTION uncapped_recruitment_drill_2 68
+GARRISON_OPTION uncapped_recruitment_weapons_11 68
+GARRISON_OPTION uncapped_recruitment_mobilisation_1_4 68
+GARRISON_OPTION uncapped_recruitment_levy_12 68
+GARRISON_OPTION uncapped_recruitment_training_9 68
+GARRISON_OPTION uncapped_recruitment_drill_17 68
+GARRISON_OPTION uncapped_recruitment_drill_4 68
+GARRISON_OPTION uncapped_recruitment_mobilisation_1_1 68
+GARRISON_OPTION uncapped_recruitment_fatigue_10 68
+GARRISON_OPTION uncapped_recruitment_weapons_1 68
+GARRISON_OPTION uncapped_recruitment_armour_68 68
+GARRISON_OPTION wh2_dlc16_wef_upgrade_aspect_willow_treekin 2
+GARRISON_OPTION uncapped_recruitment_armour_60 68
+GARRISON_OPTION uncapped_recruitment_selection_1 68
+GARRISON_OPTION uncapped_recruitment_levy_17 68
+GARRISON_OPTION uncapped_recruitment_terms_5 68
+GARRISON_OPTION uncapped_recruitment_armour_65 68
+GARRISON_OPTION uncapped_recruitment_selection_5 68
+GARRISON_OPTION uncapped_recruitment_weapons_5 68
+GARRISON_OPTION uncapped_recruitment_fatigue_45 68
+GARRISON_OPTION uncapped_recruitment_equipment_14 68
+GARRISON_OPTION uncapped_recruitment_equipment_18 68
+GARRISON_OPTION uncapped_recruitment_weapons_22 68
+GARRISON_OPTION wh2_dlc16_wef_upgrade_aspect_oak_dryad 2
+GARRISON_OPTION wh2_dlc16_wef_upgrade_aspect_willow_dryad 2
+GARRISON_OPTION uncapped_recruitment_armour_70 68
+GARRISON_OPTION uncapped_recruitment_weapons_9 68
+GARRISON_OPTION uncapped_recruitment_mobilisation_1_7 68
+GARRISON_OPTION uncapped_recruitment_training_8 68
+GARRISON_OPTION uncapped_recruitment_weapons_8 68
+GARRISON_OPTION uncapped_recruitment_weapons_7 68
+GARRISON_OPTION uncapped_recruitment_fatigue_25 68
+GARRISON_OPTION uncapped_recruitment_weapons_6 68
+GARRISON_OPTION uncapped_recruitment_drill_3 68
+GARRISON_OPTION uncapped_recruitment_weapons_19 68
+GARRISON_OPTION uncapped_recruitment_equipment_28 68
+GARRISON_OPTION uncapped_recruitment_mobilisation_1_8 68
+GARRISON_OPTION uncapped_recruitment_weapons_4 68
+GARRISON_OPTION uncapped_recruitment_levy_3 68
+GARRISON_OPTION uncapped_recruitment_drill_8 68
+GARRISON_OPTION uncapped_recruitment_terms_9 68
+GARRISON_OPTION uncapped_recruitment_weapons_3 68
+GARRISON_OPTION uncapped_recruitment_armour_43 68
+GARRISON_OPTION uncapped_recruitment_weapons_29 68
+GARRISON_OPTION uncapped_recruitment_weapons_14 68
+GARRISON_OPTION uncapped_recruitment_levy_14 68
+GARRISON_OPTION uncapped_recruitment_drill_28 68
+GARRISON_OPTION uncapped_recruitment_selective_1 68
+GARRISON_OPTION uncapped_recruitment_training_17 68
+GARRISON_OPTION uncapped_recruitment_selection_2 68
+GARRISON_OPTION uncapped_recruitment_weapons_24 68
+GARRISON_OPTION uncapped_recruitment_weapons_23 68
+GARRISON_OPTION uncapped_recruitment_selection_8 68
+GARRISON_OPTION uncapped_recruitment_drill_27 68
+GARRISON_OPTION wh2_dlc16_wef_upgrade_aspect_birch_dryad 2
+GARRISON_OPTION uncapped_recruitment_weapons_21 68
+GARRISON_OPTION uncapped_recruitment_mobilisation_1_6 68
+GARRISON_OPTION uncapped_recruitment_levy_19 68
+GARRISON_OPTION uncapped_recruitment_weapons_17 68
+GARRISON_OPTION uncapped_recruitment_armour_5 68
+GARRISON_OPTION uncapped_recruitment_training_12 68
+GARRISON_OPTION uncapped_recruitment_armour_53 68
+GARRISON_OPTION uncapped_recruitment_armour_15 68
+GARRISON_OPTION uncapped_recruitment_training_16 68
+GARRISON_OPTION uncapped_recruitment_weapons_15 68
+GARRISON_OPTION uncapped_recruitment_weapons_28 68
+GARRISON_OPTION uncapped_recruitment_weapons_13 68
+GARRISON_OPTION uncapped_recruitment_weapons_12 68
+GARRISON_OPTION uncapped_recruitment_equipment_8 68
+GARRISON_OPTION uncapped_recruitment_armour_25 68
+GARRISON_OPTION uncapped_recruitment_training_7 68
+GARRISON_OPTION uncapped_recruitment_selection_7 68
+GARRISON_OPTION uncapped_recruitment_terms_4 68
+GARRISON_OPTION uncapped_recruitment_training_5 68
+GARRISON_OPTION uncapped_recruitment_drill_13 68
+GARRISON_OPTION uncapped_recruitment_training_4 68
+GARRISON_OPTION uncapped_recruitment_training_29 68
+GARRISON_OPTION uncapped_recruitment_levy_13 68
+GARRISON_OPTION uncapped_recruitment_training_28 68
+GARRISON_OPTION uncapped_recruitment_training_27 68
+GARRISON_OPTION uncapped_recruitment_selective_6 68
+GARRISON_OPTION uncapped_recruitment_fatigue_30 68
+GARRISON_OPTION uncapped_recruitment_training_26 68
+GARRISON_OPTION uncapped_recruitment_training_25 68
+GARRISON_OPTION uncapped_recruitment_training_24 68
+GARRISON_OPTION uncapped_recruitment_drill_21 68
+GARRISON_OPTION uncapped_recruitment_fatigue_85 68
+GARRISON_OPTION uncapped_recruitment_training_23 68
+GARRISON_OPTION uncapped_recruitment_training_22 68
+GARRISON_OPTION uncapped_recruitment_training_21 68
+GARRISON_OPTION uncapped_recruitment_training_20 68
+GARRISON_OPTION uncapped_recruitment_training_19 68
+GARRISON_OPTION uncapped_recruitment_levy_28 68
+GARRISON_OPTION uncapped_recruitment_armour_63 68
+GARRISON_OPTION uncapped_recruitment_fatigue_90 68
+GARRISON_OPTION uncapped_recruitment_mobilisation_1_2 68
+GARRISON_OPTION uncapped_recruitment_training_18 68
+GARRISON_OPTION uncapped_recruitment_weapons_25 68
+GARRISON_OPTION uncapped_recruitment_weapons_16 68
+GARRISON_OPTION uncapped_recruitment_drill_6 68
+GARRISON_OPTION uncapped_recruitment_training_15 68
+GARRISON_OPTION uncapped_recruitment_training_14 68
+GARRISON_OPTION uncapped_recruitment_training_13 68
+GARRISON_OPTION uncapped_recruitment_equipment_2 68
+GARRISON_OPTION uncapped_recruitment_training_11 68
+GARRISON_OPTION uncapped_recruitment_endurance_30 68
+GARRISON_OPTION uncapped_recruitment_levy_1 68
+GARRISON_OPTION uncapped_recruitment_terms_8 68
+GARRISON_OPTION uncapped_recruitment_levy_18 68
+GARRISON_OPTION uncapped_recruitment_drill_29 68
+GARRISON_OPTION uncapped_recruitment_terms_3 68
+GARRISON_OPTION uncapped_recruitment_equipment_29 68
+GARRISON_OPTION uncapped_recruitment_drill_23 68
+GARRISON_OPTION uncapped_recruitment_training_6 68
+GARRISON_OPTION uncapped_recruitment_equipment_27 68
+GARRISON_OPTION uncapped_recruitment_drill_20 68
+GARRISON_OPTION uncapped_recruitment_terms_7 68
+GARRISON_OPTION uncapped_recruitment_terms_2 68
+GARRISON_OPTION uncapped_recruitment_fatigue_120 68
+GARRISON_OPTION uncapped_recruitment_mobilisation_1_5 68
+GARRISON_OPTION uncapped_recruitment_fatigue_55 68
+GARRISON_OPTION uncapped_recruitment_selective_8 68
+GARRISON_OPTION uncapped_recruitment_selective_9 68
+GARRISON_OPTION uncapped_recruitment_equipment_5 68
+GARRISON_OPTION uncapped_recruitment_selective_7 68
+GARRISON_OPTION uncapped_recruitment_selective_5 68
+GARRISON_OPTION uncapped_recruitment_selective_4 68
+GARRISON_OPTION uncapped_recruitment_levy_5 68
+GARRISON_OPTION uncapped_recruitment_levy_10 68
+GARRISON_OPTION uncapped_recruitment_selective_3 68
+GARRISON_OPTION uncapped_recruitment_fatigue_15 68
+GARRISON_OPTION uncapped_recruitment_equipment_26 68
+GARRISON_OPTION uncapped_recruitment_terms_1 68
+GARRISON_OPTION uncapped_recruitment_weapons_26 68
+GARRISON_OPTION uncapped_recruitment_selection_9 68
+GARRISON_OPTION uncapped_recruitment_fatigue_95 68
+GARRISON_OPTION uncapped_recruitment_selection_4 68
+GARRISON_OPTION uncapped_recruitment_damage_7 68
+GARRISON_OPTION uncapped_recruitment_levy_7 68
+GARRISON_OPTION uncapped_recruitment_equipment_23 68
+GARRISON_OPTION uncapped_recruitment_levy_22 68
+GARRISON_OPTION uncapped_recruitment_mobilisation_1_9 68
+GARRISON_OPTION uncapped_recruitment_equipment_9 68
+GARRISON_OPTION uncapped_recruitment_weapons_20 68
+GARRISON_OPTION uncapped_recruitment_equipment_12 68
+GARRISON_OPTION uncapped_recruitment_levy_16 68
+GARRISON_OPTION uncapped_recruitment_levy_9 68
+GARRISON_OPTION uncapped_recruitment_levy_8 68
+GARRISON_OPTION uncapped_recruitment_selection_3 68
+GARRISON_OPTION uncapped_recruitment_levy_6 68
+GARRISON_OPTION uncapped_recruitment_equipment_11 68
+GARRISON_OPTION uncapped_recruitment_levy_4 68
+GARRISON_OPTION uncapped_recruitment_selection_6 68
+GARRISON_OPTION uncapped_recruitment_levy_27 68
+GARRISON_OPTION uncapped_recruitment_levy_25 68
+GARRISON_OPTION uncapped_recruitment_levy_24 68
+GARRISON_OPTION uncapped_recruitment_fatigue_50 68
+GARRISON_OPTION uncapped_recruitment_weapons_2 68
+GARRISON_OPTION uncapped_recruitment_drill_12 68
+GARRISON_OPTION uncapped_recruitment_armour_35 68
+GARRISON_OPTION uncapped_recruitment_drill_1 68
+GARRISON_OPTION uncapped_recruitment_endurance_15 68
+GARRISON_OPTION uncapped_recruitment_levy_2 68
+GARRISON_OPTION uncapped_recruitment_levy_23 68
+GARRISON_OPTION uncapped_recruitment_drill_15 68
+GARRISON_OPTION uncapped_recruitment_drill_5 68
+GARRISON_OPTION uncapped_recruitment_equipment_25 68
+GARRISON_OPTION uncapped_recruitment_fatigue_105 68
+GARRISON_OPTION uncapped_recruitment_drill_9 68
+GARRISON_OPTION uncapped_recruitment_equipment_17 68
+GARRISON_OPTION uncapped_recruitment_mobilisation_1_3 68
+GARRISON_OPTION uncapped_recruitment_damage_5 68
+GARRISON_OPTION uncapped_recruitment_fatigue_100 68
+GARRISON_OPTION uncapped_recruitment_levy_21 68
+GARRISON_OPTION uncapped_recruitment_equipment_7 68
+GARRISON_OPTION uncapped_recruitment_armour_73 68
+GARRISON_OPTION uncapped_recruitment_endurance_20 68
+GARRISON_OPTION uncapped_recruitment_endurance_55 68
+GARRISON_OPTION uncapped_recruitment_damage_4 68
+GARRISON_OPTION uncapped_recruitment_endurance_5 68
+GARRISON_OPTION uncapped_recruitment_equipment_16 68
+GARRISON_OPTION uncapped_recruitment_levy_29 68
+GARRISON_OPTION uncapped_recruitment_endurance_35 68
+GARRISON_OPTION uncapped_recruitment_endurance_25 68
+GARRISON_OPTION uncapped_recruitment_damage_6 68
+GARRISON_OPTION uncapped_recruitment_equipment_6 68
+GARRISON_OPTION uncapped_recruitment_equipment_19 68
+GARRISON_OPTION uncapped_recruitment_equipment_24 68
+GARRISON_OPTION uncapped_recruitment_equipment_13 68
+GARRISON_OPTION uncapped_recruitment_fatigue_70 68
+GARRISON_OPTION uncapped_recruitment_weapons_27 68
+GARRISON_OPTION uncapped_recruitment_fatigue_40 68
+GARRISON_OPTION uncapped_recruitment_fatigue_60 68
+GARRISON_OPTION uncapped_recruitment_fatigue_75 68
+GARRISON_OPTION uncapped_recruitment_drill_11 68
+GARRISON_OPTION uncapped_recruitment_fatigue_130 68
+GARRISON_OPTION uncapped_recruitment_armour_45 68
+GARRISON_OPTION uncapped_recruitment_drill_24 68
+GARRISON_OPTION uncapped_recruitment_equipment_21 68
+GARRISON_OPTION uncapped_recruitment_fatigue_5 68
+GARRISON_OPTION wh2_dlc16_wef_upgrade_aspect_oak_treekin 2
+GARRISON_OPTION uncapped_recruitment_fatigue_35 68
+GARRISON_OPTION uncapped_recruitment_endurance_50 68
+GARRISON_OPTION uncapped_recruitment_fatigue_125 68
+GARRISON_OPTION wh2_dlc16_wef_upgrade_aspect_birch_treekin 2
+GARRISON_OPTION uncapped_recruitment_fatigue_65 68
+GARRISON_OPTION uncapped_recruitment_selective_2 68
+GARRISON_OPTION uncapped_recruitment_drill_18 68
+GARRISON_OPTION uncapped_recruitment_levy_11 68
+GARRISON_OPTION uncapped_recruitment_equipment_15 68
+GARRISON_OPTION uncapped_recruitment_armour_13 68
+GARRISON_OPTION uncapped_recruitment_equipment_1 68
+GARRISON_OPTION uncapped_recruitment_fatigue_115 68
+GARRISON_OPTION uncapped_recruitment_drill_22 68
+GARRISON_OPTION uncapped_recruitment_fatigue_110 68
+GARRISON_OPTION uncapped_recruitment_armour_33 68
+GARRISON_OPTION uncapped_recruitment_endurance_10 68
+GARRISON_OPTION uncapped_recruitment_fatigue_80 68
+GARRISON_OPTION uncapped_recruitment_drill_7 68
+GARRISON_OPTION uncapped_recruitment_weapons_10 68
+GARRISON_OPTION uncapped_recruitment_equipment_3 68
+GARRISON_OPTION uncapped_recruitment_drill_16 68
+GARRISON_OPTION uncapped_recruitment_terms_6 68
+GARRISON_OPTION uncapped_recruitment_drill_25 68
+GARRISON_OPTION uncapped_recruitment_equipment_22 68
+GARRISON_OPTION uncapped_recruitment_equipment_20 68
+GARRISON_OPTION uncapped_recruitment_drill_26 68
+GARRISON_OPTION uncapped_recruitment_drill_14 68
+GARRISON_OPTION uncapped_recruitment_endurance_45 68
+GARRISON_OPTION uncapped_recruitment_endurance_40 68
+GARRISON_OPTION uncapped_recruitment_training_10 68
+GARRISON_OPTION uncapped_recruitment_drill_10 68
+GARRISON_OPTION uncapped_recruitment_levy_20 68
+ok
+ok
+SAVED wef-ru-oak
+CLEARED bones true
+UNIT 191 886 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 892 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 9187 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 80,36,26,65,38.700000762939,18,41,-,-,-,-,-,- 2 uncapped_recruitment_weapons_2,wh2_dlc16_wef_upgrade_aspect_oak_dryad
+UNIT 191 9188 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 104,36,26,65,38.700000762939,18,41,-,-,-,-,-,- 2 uncapped_recruitment_weapons_2,wh2_dlc16_wef_upgrade_aspect_oak_dryad
+ok

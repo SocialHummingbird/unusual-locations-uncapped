@@ -1,0 +1,42 @@
+ICON 717 1037 73 64
+PANEL 791 792 400 339
+TEXT dy_title 791 793 400 46 The Cairn of Lost Colours 0
+TEXT dy_secondary_title 791 831 400 32 The Last Muster 0
+TEXT description_window 791 863 400 95 No two of these standards flew over the same field. Each has been brought home by the last man of his company. 0
+FX effects_list 791 958 400 146
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+building_information 791 792 400 339
+ building_info_holder 791 792 400 339
+  building_information_holder 791 792 400 339
+   smoke_holder 791 792 400 221
+    panel_smoke_t 797 797 390 216
+   dy_title 791 793 400 46 The Cairn of Lost Colours
+    hbar 801 825 380 14
+   dy_secondary_title 791 831 400 32 The Last Muster
+   description_window 791 863 400 95 No two of these standards flew over the same field. Each has been brought home by the last man of his company.
+   effects_list 791 958 400 146
+    building_info_generic_entry0 791 958 400 73 [[col:green]][[col:green]]+10 Leadership when defending in this province. Units garrisoned here gain 150 experience each turn.[[/col]][[/col]]
+    building_info_generic_entry1 791 1031 400 73 [[col:yellow]]Defeated field armies anywhere add standards. Standards 0/5. Provincial recruit rank +0[[/col]]
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 953 1120 74 3
+      in_progress_comp 953 1120 74 3
+ROW dy_title The Cairn of Lost Colours
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+ROW dy_title Under-City Discovered! Altdorf
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire colours colours nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 580x421+832+921

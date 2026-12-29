@@ -1,0 +1,43 @@
+ICON 621 929 73 64
+PANEL 695 590 400 433
+TEXT dy_title 695 591 400 47 Gork’s Footprint 0
+TEXT dy_secondary_title 695 630 400 31 A Very Large Boot 0
+TEXT description_window 695 661 400 71 The surveyor has found the missing road. It runs the length of the big toe. 0
+FX effects_list 695 732 400 264
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+building_information 695 590 400 433
+ building_info_holder 695 590 400 433
+  building_information_holder 695 590 400 433
+   smoke_holder 695 590 400 221
+    panel_smoke_t 701 595 390 216
+   dy_title 695 591 400 47 Gork’s Footprint
+    hbar 705 624 380 14
+   dy_secondary_title 695 630 400 31 A Very Large Boot
+   description_window 695 661 400 71 The surveyor has found the missing road. It runs the length of the big toe.
+   effects_list 695 732 400 264
+    building_info_generic_entry0 695 732 400 49 [[col:green]][[col:green]]Foot of Gork once per battle for your armies in this province[[/col]][[/col]]
+    building_info_generic_entry1 695 781 400 68 [[col:green]][[col:red]]Each turn, 3% chance of 50% building damage or 1% chance of a tier-zero ruin and the loss of other buildings.[[/col]][[/col]]
+    building_info_generic_entry2 695 849 400 49 [[col:green]][[col:red]]Either stamp costs every army in this region 25% strength. The gods stamp only once.[[/col]][[/col]]
+    building_info_generic_entry3 695 898 400 49 [[col:green]]Diplomatic relations: +15 with Greenskins (settlement owner)[[/col]]
+    building_info_generic_entry4 695 947 400 49 [[col:red]]Growth: -30 (local province)[[/col]]
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 806 1012 177 3
+      in_progress_comp 806 1012 177 3
+ROW dy_title Gork’s Footprint
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire footprint footprint nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 636x583+789+749

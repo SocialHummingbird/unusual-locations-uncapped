@@ -1,0 +1,50 @@
+ITEM events 898 599 435 133 none
+ITEM event_layouts 898 599 380 1285 none
+ITEM dilemma_active 898 599 1080 661 NewState
+ITEM dilemma 548 286 1080 661 NewState
+ITEM background 558 286 1292 1138 NewState
+ITEM main_holder 788 286 1447 702 NewState
+ITEM title_holder 788 286 1060 249 NewState
+ITEM panel_smoke_t 558 294 1060 216 default
+ITEM panel_title 738 261 700 59 NewState
+ITEM button_txt 878 265 420 51 active A Street of Their Own
+ITEM pic_holder 818 326 540 216 NewState
+ITEM dy_event_picture 898 325 380 214 NewState
+ITEM dy_movie_frame 898 325 380 214 NewState
+ITEM pic_frame 897 324 382 216 NewState
+ITEM spacer 788 537 600 12 default
+ITEM details_holder 838 549 810 227 NewState
+ITEM dy_details_text 838 555 500 180 MainState
+ITEM dy_description 838 585 500 110 MainState The Dark Elf families have hung their colours over the lane. Their elders ask for a charter. The younger ones have brought their weapons. Either decision ends the housing payments.
+ITEM stroke_wh3 838 550 500 180 default
+ITEM dilemma_list 568 721 1040 226 NewState
+ITEM CcoCdirEventsDilemmaChoiceDetailRecordulu_refugees_defFIRST 588 736 500 135 wh3
+ITEM choice_button 638 746 400 51 active
+ITEM button_txt 675 746 325 51 active Raise a relief company
+ITEM payload_list 638 787 400 79 NewState
+ITEM CcoCampaignPayloadInfoEntry3394928608 638 787 418 79 default [[col:green]]Clear the site. Gain 2 population surplus, up to the cap, and one permanent recruitment slot for The Bolt-fiends. Normal costs apply.[[/col]]
+ITEM CcoCdirEventsDilemmaChoiceDetailRecordulu_refugees_defSECOND 1088 736 500 196 wh3
+ITEM choice_button 1138 746 400 51 active
+ITEM button_txt 1175 746 325 51 active Give them a charter
+ITEM payload_list 1138 787 400 140 NewState
+ITEM CcoCampaignPayloadInfoEntry3401175152 1138 787 418 140 default [[col:green]]Keep +80 growth and gain 2 Darkshards in the garrison. In this province local missile infantry gain +20% base missile damage. Heroes recruited here grant Poison Attacks to missile infantry in their army while embedded.[[/col]]
+
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_def ulu_refugees_def 0 nil 63500
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+
+CROP 1290x827+635+297
+
+CHOICE 2
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_def nil nil 0 nil 63500
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil def 0 nil nil

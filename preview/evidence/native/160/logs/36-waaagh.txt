@@ -1,0 +1,84 @@
+ICON 621 929 73 64
+PANEL 695 313 400 710
+TEXT dy_title 695 314 400 47 Long Range Waaagh! 0
+TEXT dy_secondary_title 695 353 400 31 Da Test Pilots 0
+TEXT description_window 695 384 400 71 Both batteries have agreed a range. Nobody has thought to tell the village in between. 0
+FX effects_list 695 455 404 541
+FX building_info_garrison_effects 691 844 350 152
+FX effect_icon 701 844 24 24
+building_information 695 313 400 710
+ building_info_holder 695 313 400 710
+  building_information_holder 695 313 400 710
+   smoke_holder 695 313 400 221
+    panel_smoke_t 701 318 390 216
+   dy_title 695 314 400 47 Long Range Waaagh!
+    hbar 705 347 380 14
+   dy_secondary_title 695 353 400 31 Da Test Pilots
+   description_window 695 384 400 71 Both batteries have agreed a range. Nobody has thought to tell the village in between.
+   effects_list 695 455 404 541
+    building_info_generic_entry0 695 455 400 49 [[col:green]][[col:green]]Ammunition: +20% (artillery units recruited locally in this province)[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry1 695 504 400 68 [[col:green]][[col:green]]Lords recruited in this province grant +5% range, +10% missile damage and +30% explosive damage to artillery in their army[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry2 695 572 400 49 [[col:green]][[col:red]]Attrition 4% per turn for all field armies in this province, even if immune[[/col]][[/col]]
+    building_info_generic_entry3 695 621 400 49 [[col:green]]Doom Diver Strikes ×2 per battle for your armies in this province[[/col]]
+    building_info_generic_entry4 695 670 400 31 [[col:red]]Control: -10[[/col]]
+    building_info_generic_entry5 695 701 400 49 [[col:green]]Diplomatic relations: +30 with Greenskins (settlement owner)[[/col]]
+    building_info_generic_entry6 695 750 400 49 [[col:red]]Growth: -20 (local province)[[/col]]
+    building_info_generic_entry7 695 799 400 49 [[col:red]]Income from all buildings: -5% (local province)[[/col]]
+    building_info_garrison_effects 691 844 350 152
+     title_parent 691 844 388 24
+      tx_enables 729 844 350 24 Provides garrison:
+      effect_icon 701 844 24 24
+     entry_parent 691 868 350 128
+      unit_1 691 868 360 40
+       unit_name 743 868 308 32 Goblin Rock Lobbers
+       unit_cat_frame 715 872 26 26
+        unit_category_icon 717 874 22 22
+       garrison_size 701 875 20 20 1
+      unit_2 691 900 360 40
+       unit_name 743 900 308 32 Doom Diver Catapults
+       unit_cat_frame 715 904 26 26
+        unit_category_icon 717 906 22 22
+       garrison_size 701 907 20 20 1
+      unit_3 691 932 360 40
+       unit_name 743 932 308 32 Organ Guns
+       unit_cat_frame 715 936 26 26
+        unit_category_icon 717 938 22 22
+       garrison_size 701 939 20 20 1
+      unit_4 691 964 360 40
+       unit_name 743 964 308 32 Helstorm Rocket Battery
+       unit_cat_frame 715 968 26 26
+        unit_category_icon 717 970 22 22
+       garrison_size 701 971 20 20 1
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 832 1012 124 3
+      in_progress_comp 832 1012 124 3
+ROW dy_title Long Range Waaagh!
+ROW unit_name Goblin Rock Lobbers
+ROW garrison_size 1
+ROW unit_name Doom Diver Catapults
+ROW garrison_size 1
+ROW unit_name Organ Guns
+ROW garrison_size 1
+ROW unit_name Helstorm Rocket Battery
+ROW garrison_size 1
+ROW dy_title Path to Victory Reikland
+ROW dy_title Mission Issued! Engage the Enemy
+ROW dy_title The Black Coach Altdorf
+ROW dy_title A Dwarfen Engineers’ Workshop Karaz-a-Karak
+ROW dy_title A Blood Dragon’s Challenge Helmgart
+ROW dy_title A Wyvern’s Nest Bloodpeak
+ROW dy_title The Frozen Mammoth Troll Fjord
+ROW dy_title A Doom Diver Proving Ground Gnashrak's Lair
+ROW dy_title A Pilgrims’ Encampment Montfort
+ROW dy_title A Greenskin Fightin’ Pit Barak Varr
+ROW dy_title A Refugee Quarter Essen
+ROW dy_title The Anvil That Hammers Itself Nuln
+ROW dy_title Da Great Snotling Derby Grunburg
+ROW dy_title The Ribcage of Something Enormous Weismund
+UNITS wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_dwf_art_organ_gun,wh_main_emp_art_mortar,wh_main_grn_art_goblin_rock_lobber,wh_main_emp_art_helstorm_rocket_battery,wh_main_grn_art_doom_diver_catapult
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire range waaagh nil nil 0 nil 67000
+
+ISSUES []
+CROP 636x940+789+392

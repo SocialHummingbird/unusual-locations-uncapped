@@ -1,0 +1,438 @@
+first tick wh_main_brt_bretonnia
+GAME wh_main_brt_bretonnia 1 wh3_main_combi_region_couronne 6000 trial
+served 467
+197 wh_main_brt_louen_leoncouer wh3_main_combi_region_languille false 402 671
+GAME wh_main_brt_bretonnia 1 wh3_main_combi_region_couronne 6000 trial
+served 467
+197 wh_main_brt_louen_leoncouer wh3_main_combi_region_languille false 402 671
+OWN wh3_main_combi_region_couronne wh_main_brt_bretonnia
+0 wh_main_special_settlement_couronne_1_brt
+1 wh_main_brt_barracks_1
+2 empty
+3 empty
+4 empty
+5 empty
+6 empty
+7 empty
+8 empty
+9 empty
+START wh3_main_combi_region_languille 197
+province wh3_main_combi_region_couronne wh_main_brt_bretonnia
+province wh3_main_combi_region_languille wh_main_vmp_mousillon
+CURRENCY brt_chivalry 98
+CURRENCY brt_chivalry 98
+UNIT 197 916 wh_main_brt_cav_pegasus_knights  0 80,36,32,77,105,75,56,-,-,-,-,-,- 0
+ok
+BRETONNIA 1 98 6000
+units 197 wh_main_brt_bretonnia wh3_main_combi_region_languille 103 9 402 671 false
+units 419 wh_main_vmp_mousillon wh3_main_combi_region_languille 312 10 392 666 false
+OWN wh3_main_combi_region_languille wh_main_vmp_mousillon
+0 wh_main_vmp_settlement_minor_1
+1 wh_main_vmp_port_1
+2 empty
+3 empty
+ok
+ok
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ACCEPT
+ok
+SAVED brt-start
+TEST-REGION ulu_kit table: 00000000CD6B47C8 nil true
+OWN wh3_main_combi_region_couronne wh_main_brt_bretonnia
+0 wh_main_special_settlement_couronne_5_brt
+1 wh_main_brt_barracks_1
+2 empty
+3 empty
+4 empty
+5 empty
+6 empty
+7 empty
+8 empty
+9 empty
+OWN wh3_main_combi_region_languille wh_main_brt_bretonnia
+0 wh_main_brt_settlement_minor_1
+1 wh_main_brt_port_1
+2 empty
+3 empty
+ok
+TOWN wh_main_brt_louen_leoncouer wh3_main_combi_region_couronne false
+OWN wh3_main_combi_region_couronne wh_main_brt_bretonnia
+0 wh_main_special_settlement_couronne_5_brt
+1 wh_main_brt_barracks_1
+2 wh_main_brt_stables_5
+3 wh_main_brt_smiths_2
+4 wh_main_brt_worship_3
+5 empty
+6 empty
+7 empty
+8 empty
+9 empty
+BRETONNIA 1 98 56000
+ok
+ACCEPT
+ACCEPT
+SITE wh3_main_combi_region_couronne pilgrims pilgrims 0
+PHASE pilgrims pilgrims wh3_main_combi_region_couronne
+REVIEW wh3_main_combi_region_couronne wh_main_brt_bretonnia pilgrims pilgrims nil nil 0 nil 56000
+UNIT 197 916 wh_main_brt_cav_pegasus_knights  0 82,36,32,77,105,75,56,-,-,-,-,-,- 0
+ok
+button_recruitment 1031 1163 55 55 active
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 1031 1163
+ok
+wh_dlc07_brt_cav_royal_pegasus_knights_0_recruitable 1275 714 87 184 active
+wh_main_brt_cav_pegasus_knights_recruitable 1356 714 87 184 active
+wh_main_brt_cav_grail_knights_recruitable 1194 714 87 184 active
+wh_main_brt_cav_mounted_yeomen_0_recruitable 1761 714 87 184 active
+wh_main_brt_cav_knights_of_the_realm_recruitable 1518 714 87 184 active
+ok
+HOVER 82,36,32,77,105,75,56,-,-,-,-,-,- 8 617
+ok
+INFO off
+wh_main_brt_cav_pegasus_knights_recruitable 1356 714 87 184 hover
+CLICK cav_pegasus_knights_recruitable$ 1 wh_main_brt_cav_pegasus_knights_recruitable hover 1356 714
+ok
+wh_main_brt_cav_grail_knights_recruitable 1194 714 87 184 active
+CLICK cav_grail_knights_recruitable$ 1 wh_main_brt_cav_grail_knights_recruitable active 1194 714
+ok
+wh_main_brt_cav_knights_of_the_realm_recruitable 1518 714 87 184 active
+CLICK cav_knights_of_the_realm_recruitable$ 1 wh_main_brt_cav_knights_of_the_realm_recruitable active 1518 714
+ok
+QUEUE 1 3 0 52100
+SITE wh3_main_combi_region_languille nest nest 0
+PHASE nest eyrie wh3_main_combi_region_languille
+SITE pilgrims pilgrims 0 nil
+SITE nest eyrie 0 nil
+BONES true
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 1031 1163
+ok
+wh_main_brt_cav_pegasus_knights_recruitable 1356 714 87 184 active
+wh_main_brt_cav_knights_of_the_realm_recruitable 1518 714 87 184 active
+QUEUE 1 3 0 52100
+ok
+HOVER 82,36,32,77,105,75,56,-,-,-,-,-,- 8 617
+ok
+INFO 873 409 430 88 The Wyvern Eyrie Charge bonus: +25%
+wh_main_brt_cav_pegasus_knights_recruitable 1356 714 87 184 hover
+CLICK cav_pegasus_knights_recruitable$ 1 wh_main_brt_cav_pegasus_knights_recruitable hover 1356 714
+ok
+HOVER 82,42,36,82,105,75,61,-,-,-,-,-,- 8 617
+ok
+INFO 873 409 430 88 The Wyvern Eyrie Charge bonus: +25%
+wh_dlc07_brt_cav_royal_pegasus_knights_0_recruitable 1275 714 87 184 hover
+CLICK royal_pegasus_knights_0_recruitable$ 1 wh_dlc07_brt_cav_royal_pegasus_knights_0_recruitable hover 1275 714
+ok
+wh_main_brt_cav_knights_of_the_realm_recruitable 1518 714 87 184 active
+CLICK cav_knights_of_the_realm_recruitable$ 1 wh_main_brt_cav_knights_of_the_realm_recruitable active 1518 714
+ok
+QUEUE 1 6 0 48450
+QueuedLandUnit 0 1178 1022 60 130 queued
+QueuedLandUnit 1 1238 1022 60 130 queued
+QueuedLandUnit 2 1298 1022 60 130 queued
+QueuedLandUnit 3 1358 1022 60 130 queued
+QueuedLandUnit 4 1418 1022 60 130 queued
+QueuedLandUnit 5 1478 1022 60 130 queued
+BRETONNIA 1 98 48450
+ok
+ok
+SAVED brt-orders
+player wh_main_brt_bretonnia 1
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 1 wh_main_brt_bretonnia
+T 1
+ok
+BRETONNIA 1 98 48450
+ok
+COMPLETED 2 wh_main_brt_cav_pegasus_knights 9300 province_recruitment 0
+COMPLETED 2 wh_main_brt_cav_grail_knights 9301 province_recruitment 0
+COMPLETED 2 wh_main_brt_cav_knights_of_the_realm 9302 province_recruitment 0
+COMPLETED 2 wh_main_brt_cav_pegasus_knights 9303 province_recruitment 0
+COMPLETED 2 wh_dlc07_brt_cav_royal_pegasus_knights_0 9304 province_recruitment 0
+COMPLETED 2 wh_main_brt_cav_knights_of_the_realm 9305 province_recruitment 0
+LOCALTURN 2 wh_main_brt_bretonnia
+REVIEW wh3_main_combi_region_couronne wh_main_brt_bretonnia pilgrims pilgrims nil nil 0 nil 49743
+ok
+ACCEPT
+ACCEPT
+BRETONNIA 2 122 49743
+ok
+BRETONNIA 2 122 49743
+REVIEW wh3_main_combi_region_couronne wh_main_brt_bretonnia pilgrims pilgrims nil nil 0 nil 49743
+EYRIE eyrie wh3_main_combi_region_languille
+KNIGHT 5 9301 wh_main_brt_cav_grail_knights 0 province_recruitment
+KNIGHT 6 910 wh_main_brt_cav_knights_of_the_realm 0
+KNIGHT 7 917 wh_main_brt_cav_knights_of_the_realm 0
+KNIGHT 8 9302 wh_main_brt_cav_knights_of_the_realm 0 province_recruitment
+KNIGHT 9 9305 wh_main_brt_cav_knights_of_the_realm 0 province_recruitment
+KNIGHT 10 911 wh_dlc07_brt_cav_knights_errant_0 0
+KNIGHT 11 912 wh_dlc07_brt_cav_knights_errant_0 0
+KNIGHT 12 9304 wh_dlc07_brt_cav_royal_pegasus_knights_0 0 province_recruitment
+KNIGHT 13 916 wh_main_brt_cav_pegasus_knights 0
+KNIGHT 14 9300 wh_main_brt_cav_pegasus_knights 0 province_recruitment
+KNIGHT 15 9303 wh_main_brt_cav_pegasus_knights 0 province_recruitment
+TROOPS 197 2 false
+ROW 5 9301 wh_main_brt_cav_grail_knights 0 122,38,34,82,84,75,46,-,-,-,-,-,- fatigue_immune=yes,immune_to_psychology=yes,knight=yes,wh_main_lord_passive_the_blessing_of_the_lady=yes,wh_dlc07_unit_formation_lance=yes 18 28 - - - - -
+ROW 6 910 wh_main_brt_cav_knights_of_the_realm 0 102,32,28,77,84,65,40,-,-,-,-,-,- knight=yes,wh_dlc07_unit_formation_lance=yes 30 10 - - - - -
+ROW 7 917 wh_main_brt_cav_knights_of_the_realm 0 102,32,28,77,84,65,40,-,-,-,-,-,- knight=yes,wh_dlc07_unit_formation_lance=yes 30 10 - - - - -
+ROW 8 9302 wh_main_brt_cav_knights_of_the_realm 0 102,32,28,77,84,65,40,-,-,-,-,-,- knight=yes,wh_dlc07_unit_formation_lance=yes 30 10 - - - - -
+ROW 9 9305 wh_main_brt_cav_knights_of_the_realm 0 102,32,28,77,84,65,40,-,-,-,-,-,- knight=yes,wh_dlc07_unit_formation_lance=yes 30 10 - - - - -
+ROW 10 911 wh_dlc07_brt_cav_knights_errant_0 0 82,28,28,62,84,55,30,-,-,-,-,-,- knight=yes,wh_dlc07_unit_passive_impetuous=yes,wh_dlc07_unit_formation_lance=yes 21 9 - - - - -
+ROW 11 912 wh_dlc07_brt_cav_knights_errant_0 0 82,28,28,62,84,55,30,-,-,-,-,-,- knight=yes,wh_dlc07_unit_passive_impetuous=yes,wh_dlc07_unit_formation_lance=yes 21 9 - - - - -
+ROW 12 9304 wh_dlc07_brt_cav_royal_pegasus_knights_0 0 82,42,36,82,105,94,61,-,-,-,-,-,- fatigue_immune=yes,guerrilla_deploy=yes,immune_to_psychology=yes,flying=yes,knight=yes,wh_main_lord_passive_the_blessing_of_the_lady=yes 42 19 - - - - -
+ROW 13 916 wh_main_brt_cav_pegasus_knights 0 82,36,32,77,105,75,56,-,-,-,-,-,- guerrilla_deploy=yes,flying=yes,knight=yes 42 14 - - - - -
+ROW 14 9300 wh_main_brt_cav_pegasus_knights 0 82,36,32,77,105,75,56,-,-,-,-,-,- guerrilla_deploy=yes,flying=yes,knight=yes 42 14 - - - - -
+ROW 15 9303 wh_main_brt_cav_pegasus_knights 0 82,36,32,77,105,94,56,-,-,-,-,-,- guerrilla_deploy=yes,flying=yes,knight=yes 42 14 - - - - -
+ok
+ok
+LandUnit 0 638 1022 wh_main_brt_cha_king_louen_leoncoeur_2 nil
+LandUnit 1 698 1022 wh_dlc07_brt_inf_spearmen_at_arms_1 nil
+LandUnit 2 758 1022 wh_dlc07_brt_inf_spearmen_at_arms_1 nil
+LandUnit 3 818 1022 wh_main_brt_inf_peasant_bowmen nil
+LandUnit 4 878 1022 wh_main_brt_cav_grail_knights nil
+LandUnit 5 938 1022 wh_main_brt_cav_knights_of_the_realm nil
+LandUnit 6 998 1022 wh_main_brt_cav_knights_of_the_realm nil
+LandUnit 7 1058 1022 wh_main_brt_cav_knights_of_the_realm nil
+LandUnit 8 1118 1022 wh_main_brt_cav_knights_of_the_realm nil
+LandUnit 9 1178 1022 wh_dlc07_brt_cav_knights_errant_0 nil
+LandUnit 10 1238 1022 wh_dlc07_brt_cav_knights_errant_0 nil
+LandUnit 11 1298 1022 wh_dlc07_brt_cav_royal_pegasus_knights_0 nil
+LandUnit 12 1358 1022 wh_main_brt_cav_pegasus_knights nil
+LandUnit 13 1418 1022 wh_main_brt_cav_pegasus_knights nil
+LandUnit 14 1478 1022 wh_main_brt_cav_pegasus_knights nil
+ok
+HOVER 82,36,32,77,105,75,56,-,-,-,-,-,- 8 617
+ok
+HOVER 82,36,32,77,105,94,56,-,-,-,-,-,- 8 617
+ok
+HOVER 82,42,36,82,105,94,61,-,-,-,-,-,- 8 617
+ok
+REVIEW wh3_main_combi_region_couronne wh_main_brt_bretonnia pilgrims pilgrims nil nil 0 nil 49743
+BRETONNIA 2 122 49743
+GAME wh_main_brt_bretonnia 2 wh3_main_combi_region_couronne 49743 trial
+served 561
+197 wh_main_brt_louen_leoncouer wh3_main_combi_region_couronne false 408 677
+ok
+ok
+SAVED brt-flight
+player wh_main_brt_bretonnia 2
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 2 wh_main_brt_bretonnia
+BRETONNIA 2 122 49743
+REVIEW wh3_main_combi_region_couronne wh_main_brt_bretonnia pilgrims chapel nil nil 0 nil 49743
+ok
+CHIVALRY 3 buildings 2 146 148
+LOCALTURN 3 wh_main_brt_bretonnia
+REVIEW wh3_main_combi_region_couronne wh_main_brt_bretonnia pilgrims chapel nil nil 0 nil 49148
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+BRETONNIA 3 148 49148
+REVIEW wh3_main_combi_region_couronne wh_main_brt_bretonnia pilgrims chapel nil nil 0 nil 49148
+button_end_turn 2017 1050 95 95 active
+ok
+ok
+CLICK ^button_create_army$ 1 button_create_army active 1119 1163
+ok
+ok
+PERSON 197 200 wh_main_brt_louen_leoncouer wh3_main_combi_region_couronne false false
+PERSON 198 201 wh_main_brt_damsel_heavens wh3_main_combi_region_couronne false false
+PERSON 1065 16866 wh_main_brt_lord wh3_main_combi_region_languille false false
+PERSON 1327 16983 wh_main_brt_lord wh3_main_combi_region_couronne false false
+PERSON 1407 4461 wh_main_brt_lord wh3_main_combi_region_couronne false false ulu_raised_amongst_wyverns/ulu_blessed_lances
+CITY 410 675 273.89367675781 520.68048095703
+C 197 408 677 272.5576171875 522.22320556641 false
+C 198 405 670 270.55349731445 517.20922851563 false
+C 1065 384 661 256.52481079102 509.88116455078 true
+C 1327 410 675 273.89367675781 520.68048095703 true
+C 1407 411 672 274.56170654297 518.75201416016 false
+ok
+ACCEPT
+ok
+ACCEPT
+ok
+PERSON 197 200 wh_main_brt_louen_leoncouer wh3_main_combi_region_couronne false false
+PERSON 198 201 wh_main_brt_damsel_heavens wh3_main_combi_region_couronne false false
+PERSON 1065 16866 wh_main_brt_lord wh3_main_combi_region_languille false false
+PERSON 1327 16983 wh_main_brt_lord wh3_main_combi_region_couronne false false
+PERSON 1407 4461 wh_main_brt_lord wh3_main_combi_region_couronne false false ulu_raised_amongst_wyverns/ulu_blessed_lances
+ok
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 1031 1163
+ok
+wh_main_brt_cav_pegasus_knights_recruitable 1356 714 87 184 active
+wh_main_brt_cav_knights_of_the_realm_recruitable 1518 714 87 184 active
+wh_dlc07_brt_inf_spearmen_at_arms_1_recruitable 870 714 87 184 active
+LEARN 1407 4461 raised_amongst_wyverns true 1
+LEARN 1407 4461 blessed_lances true 1
+ok
+HOVER 82,36,32,77,126,116,56,-,-,-,-,-,- 8 617
+ok
+INFO 873 347 430 150 Local training Grail Chapel / Charge bonus: +30% / The Wyvern Eyrie / Charge bonus: +25%
+wh_main_brt_cav_pegasus_knights_recruitable 1356 714 87 184 hover
+CLICK cav_pegasus_knights_recruitable$ 1 wh_main_brt_cav_pegasus_knights_recruitable hover 1356 714
+ok
+wh_main_brt_cav_knights_of_the_realm_recruitable 1518 714 87 184 active
+CLICK cav_knights_of_the_realm_recruitable$ 1 wh_main_brt_cav_knights_of_the_realm_recruitable active 1518 714
+ok
+HOVER 32,18,30,47,30,4,22,-,-,-,-,-,- 8 617
+ok
+INFO off
+wh_dlc07_brt_inf_spearmen_at_arms_1_recruitable 870 714 87 184 hover
+CLICK inf_spearmen_at_arms_1_recruitable$ 1 wh_dlc07_brt_inf_spearmen_at_arms_1_recruitable hover 870 714
+ok
+QUEUE 3 3 0 46248
+ok
+CLEARED eyrie true
+SITE wh3_main_combi_region_languille nest nest 0
+PHASE nest nest wh3_main_combi_region_languille
+REVIEW wh3_main_combi_region_languille wh_main_brt_bretonnia nest pair hatch ulu_hatch 3 nil 46248
+ok
+choice_button 638 766 400 51 active
+choice_button 1138 766 400 51 active
+PRIZE nest ulu_grn_mon_crag_eater nil nil nil
+ok
+PRIZE nest ulu_grn_mon_crag_eater true false 0
+POOL ENTRY nest ulu_grn_mon_crag_eater
+REVIEW wh3_main_combi_region_languille wh_main_brt_bretonnia nest roosted nil nil 3 nil 46248
+RIGHT nest false 0 true
+POOL nest ulu_grn_mon_crag_eater
+OFFER false
+ok
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 1031 1163
+ok
+HOVER 82,36,32,77,126,116,56,-,-,-,-,-,- 8 617
+ok
+INFO 873 409 430 88 Grail Chapel Charge bonus: +30%
+wh_main_brt_cav_pegasus_knights_recruitable 1356 714 87 184 hover
+CLICK cav_pegasus_knights_recruitable$ 1 wh_main_brt_cav_pegasus_knights_recruitable hover 1356 714
+ok
+QUEUE 3 4 0 45148
+SITE pilgrims chapel 0 nil
+SITE nest roosted 3 nil
+ok
+ok
+SAVED brt-both
+player wh_main_brt_bretonnia 3
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 3 wh_main_brt_bretonnia
+DEFENDER wh3_main_combi_region_couronne wh_dlc07_brt_inf_grail_reliquae_0 1
+DEFENDER wh3_main_combi_region_couronne wh_main_brt_cav_grail_knights 3
+DEFENDER wh3_main_combi_region_languille wh2_dlc15_grn_mon_wyvern_waaagh_0 2
+DEFENDER wh3_main_combi_region_couronne wh_dlc07_brt_inf_battle_pilgrims_0 3
+DEFENDER wh3_main_combi_region_couronne wh_dlc07_brt_inf_grail_reliquae_0 1
+BRETONNIA 3 148 45148
+ok
+T 3
+ok
+COMPLETED 4 wh_main_brt_cav_pegasus_knights 11163 province_recruitment 0
+COMPLETED 4 wh_main_brt_cav_knights_of_the_realm 11164 province_recruitment 0
+COMPLETED 4 wh_dlc07_brt_inf_spearmen_at_arms_1 11165 province_recruitment 0
+COMPLETED 4 wh_main_brt_cav_pegasus_knights 11166 province_recruitment 0
+CHIVALRY 4 buildings 2 175 177
+LOCALTURN 4 wh_main_brt_bretonnia
+REVIEW wh3_main_combi_region_couronne wh_main_brt_bretonnia pilgrims chapel nil nil 0 nil 44253
+RIGHT nest false 0 true
+POOL nest ulu_grn_mon_crag_eater
+ok
+ACCEPT
+ACCEPT
+BRETONNIA 4 177 44253
+REVIEW wh3_main_combi_region_couronne wh_main_brt_bretonnia pilgrims chapel nil nil 0 nil 44253
+RIGHT nest false 0 true
+POOL nest ulu_grn_mon_crag_eater
+EYRIE roosted wh3_main_combi_region_languille
+KNIGHT 3 11164 wh_main_brt_cav_knights_of_the_realm 0 province_recruitment
+KNIGHT 4 11163 wh_main_brt_cav_pegasus_knights 0 province_recruitment
+KNIGHT 5 11166 wh_main_brt_cav_pegasus_knights 0 province_recruitment
+TROOPS 1407 4 false
+ROW 3 11164 wh_main_brt_cav_knights_of_the_realm 0 102,32,28,77,84,85,40,-,-,-,-,-,- knight=yes,wh_dlc07_unit_formation_lance=yes 30 10 - - - - -
+ROW 4 11163 wh_main_brt_cav_pegasus_knights 0 82,36,32,77,126,116,56,-,-,-,-,-,- guerrilla_deploy=yes,flying=yes,knight=yes 42 14 - - - - -
+ROW 5 11166 wh_main_brt_cav_pegasus_knights 0 82,36,32,77,126,98,56,-,-,-,-,-,- guerrilla_deploy=yes,flying=yes,knight=yes 42 14 - - - - -
+TROOPS 1407 4 false
+ROW 2 11165 wh_dlc07_brt_inf_spearmen_at_arms_1 0 32,18,30,47,30,4,22,-,-,-,-,-,- charge_defense_vs_large=yes,charge_reflection=yes,peasant=yes,wh_dlc07_unit_passive_the_peasants_duty=yes 17 5 - - - - -
+ATTR 3 11164 wh_main_brt_cav_knights_of_the_realm knight=yes,wh_dlc07_unit_formation_lance=yes melee_attack=Magical Attacks,weapon_damage=Bonus vs. Large,Bonus vs. Large: 12,armour=Shielded
+ATTR 4 11163 wh_main_brt_cav_pegasus_knights guerrilla_deploy=yes,flying=yes,knight=yes melee_attack=Magical Attacks,weapon_damage=Bonus vs. Large,Bonus vs. Large: 15,armour=Shielded
+ATTR 5 11166 wh_main_brt_cav_pegasus_knights guerrilla_deploy=yes,flying=yes,knight=yes melee_attack=Magical Attacks,weapon_damage=Bonus vs. Large,Bonus vs. Large: 15,armour=Shielded
+PRIZE nest ulu_grn_mon_crag_eater true false 0
+POOL ENTRY nest ulu_grn_mon_crag_eater
+ok
+ok
+LandUnit 0 768 1022 wh_main_brt_cha_lord_4 nil
+LandUnit 1 828 1022 wh_dlc07_brt_inf_spearmen_at_arms_1 nil
+LandUnit 2 888 1022 wh_main_brt_cav_knights_of_the_realm nil
+LandUnit 3 948 1022 wh_main_brt_cav_pegasus_knights nil
+LandUnit 4 1008 1022 wh_main_brt_cav_pegasus_knights nil
+ok
+HOVER 82,36,32,77,126,116,56,-,-,-,-,-,- 8 617
+ok
+HOVER 82,36,32,77,126,98,56,-,-,-,-,-,- 8 617
+ok
+HOVER 102,32,28,77,84,85,40,-,-,-,-,-,- 8 617
+ok
+CLICK button_mercenary_recruit_renown 1 button_mercenary_recruit_renown active 1090 1163
+ok
+ulu_grn_mon_crag_eater_mercenary 797 566 87 184 active
+PRIZE nest ulu_grn_mon_crag_eater true false 0
+POOL ENTRY nest ulu_grn_mon_crag_eater
+DEFENDER wh3_main_combi_region_languille wh2_dlc15_grn_mon_wyvern_waaagh_0 2
+DEFENDER wh3_main_combi_region_couronne wh_dlc07_brt_inf_grail_reliquae_0 1
+DEFENDER wh3_main_combi_region_couronne wh_main_brt_cav_grail_knights 3
+ok
+HOVER 92,52,36,72,132,80,450,-,-,-,-,-,- 8 617
+ok
+CLICK crag_eater_mercenary 1 ulu_grn_mon_crag_eater_mercenary hover 797 566
+ok
+COMPLETED 4 ulu_grn_mon_crag_eater 11167  0
+TROOPS 1407 4 false
+ROW 6 11167 ulu_grn_mon_crag_eater 0 92,52,36,72,132,80,450,-,-,-,-,-,- resistance_missile=+25%,can_siege=yes,causes_fear=yes,causes_terror=yes,flying=yes,ulu_power_quarry=yes 150 300 - - - - -
+REVIEW wh3_main_combi_region_couronne wh_main_brt_bretonnia pilgrims chapel nil nil 0 nil 42953
+RIGHT nest false 0 true
+POOL nest ulu_grn_mon_crag_eater
+PRIZE nest ulu_grn_mon_crag_eater true false 0
+POOL ENTRY nest ulu_grn_mon_crag_eater
+LandUnit 0 768 1022 wh_main_brt_cha_lord_4 nil
+LandUnit 1 828 1022 wh_dlc07_brt_inf_spearmen_at_arms_1 nil
+LandUnit 2 888 1022 wh_main_brt_cav_knights_of_the_realm nil
+LandUnit 3 948 1022 wh_main_brt_cav_pegasus_knights nil
+LandUnit 4 1008 1022 wh_main_brt_cav_pegasus_knights nil
+LandUnit 5 1068 1022 ulu_grn_mon_crag_eater nil
+ok
+ok
+SAVED brt-trained
+CLEARED chapel true
+CLEARED roosted true
+ok
+DEFENDER wh3_main_combi_region_couronne wh_main_brt_cav_grail_knights 2
+LEARN 1407 4461 raised_amongst_wyverns true 1
+LEARN 1407 4461 blessed_lances true 1
+PRIZE nest ulu_grn_mon_crag_eater true false 0
+POOL ENTRY nest ulu_grn_mon_crag_eater
+TROOPS 1407 4 false
+ROW 4 11163 wh_main_brt_cav_pegasus_knights 0 82,36,32,77,126,116,56,-,-,-,-,-,- guerrilla_deploy=yes,flying=yes,knight=yes 42 14 - - - - -
+ROW 5 11166 wh_main_brt_cav_pegasus_knights 0 82,36,32,77,126,98,56,-,-,-,-,-,- guerrilla_deploy=yes,flying=yes,knight=yes 42 14 - - - - -
+ATTR 3 11164 wh_main_brt_cav_knights_of_the_realm knight=yes,wh_dlc07_unit_formation_lance=yes melee_attack=Magical Attacks,weapon_damage=Bonus vs. Large,Bonus vs. Large: 12,armour=Shielded
+ATTR 4 11163 wh_main_brt_cav_pegasus_knights guerrilla_deploy=yes,flying=yes,knight=yes melee_attack=Magical Attacks,weapon_damage=Bonus vs. Large,Bonus vs. Large: 15,armour=Shielded
+ATTR 5 11166 wh_main_brt_cav_pegasus_knights guerrilla_deploy=yes,flying=yes,knight=yes melee_attack=Magical Attacks,weapon_damage=Bonus vs. Large,Bonus vs. Large: 15,armour=Shielded
+ok
+HOVER 92,52,36,72,132,80,450,-,-,-,-,-,- 8 617
+ok
+PRIZE nest ulu_grn_mon_crag_eater true false 0
+POOL ENTRY nest ulu_grn_mon_crag_eater
+DEFENDER wh3_main_combi_region_couronne wh_main_brt_cav_grail_knights 2
+GAME wh_main_brt_bretonnia 4 wh3_main_combi_region_couronne 42953 trial
+served 667
+197 wh_main_brt_louen_leoncouer wh3_main_combi_region_couronne false 408 677
+1407 wh_main_brt_lord wh3_main_combi_region_couronne false 411 672
+ok

@@ -1,0 +1,70 @@
+
+selected 1017 ulu_emp_veh_last_tram 269.85000610352 522.22473144531 -99.619995117188 0
+ui 1001 487 1019 60 130 active
+ui unit_cat_frame 499 1113 36 36 default
+ui 1002 547 1019 60 130 active
+ui unit_cat_frame 559 1113 36 36 default
+ui 1003 607 1019 60 130 active
+ui unit_cat_frame 619 1113 36 36 default
+ui 1004 667 1019 60 130 active
+ui unit_cat_frame 679 1113 36 36 default
+ui 1005 727 1019 60 130 active
+ui unit_cat_frame 739 1113 36 36 default
+ui 1006 787 1019 60 130 active
+ui unit_cat_frame 799 1113 36 36 renown
+ui 1007 847 1019 60 130 active
+ui unit_cat_frame 859 1113 36 36 default
+ui 1008 907 1019 60 130 active
+ui unit_cat_frame 919 1113 36 36 default
+ui 1009 967 1019 60 130 active
+ui unit_cat_frame 979 1113 36 36 default
+ui 1010 1027 1019 60 130 active
+ui unit_cat_frame 1039 1113 36 36 elector_counts
+ui 1011 1087 1019 60 130 active
+ui unit_cat_frame 1099 1113 36 36 renown
+ui 1012 1147 1019 60 130 active
+ui unit_cat_frame 1159 1113 36 36 default
+ui 1013 1207 1019 60 130 active
+ui unit_cat_frame 1219 1113 36 36 default
+ui 1014 1267 1019 60 130 active
+ui unit_cat_frame 1279 1113 36 36 default
+ui 1015 1327 1019 60 130 active
+ui unit_cat_frame 1339 1113 36 36 default
+ui 1016 1387 1019 60 130 active
+ui unit_cat_frame 1399 1113 36 36 renown
+ui 1017 1447 1019 60 130 selected
+ui unit_cat_frame 1459 1113 36 36 renown
+ui 1018 1507 1019 60 130 active
+ui unit_cat_frame 1519 1113 36 36 renown
+ui 1019 1567 1019 60 130 active
+ui unit_cat_frame 1579 1113 36 36 default
+ui 1038 1627 1019 60 130 active
+ui unit_cat_frame 1639 1113 36 36 default
+ui info_panel_parent 10 350 267 574 NewState
+ui tx_unit-type -1 347 290 30 default The Last Tram to Nuln
+ui custom_name_display 11 387 240 30 NewState War Machine
+ui unit_cat_frame 11 385 34 34 renown
+ui dy_men 32 535 100 24 large 1 (1)
+ui dy_title 8 560 275 34 NewState Stats
+ui stat_name 37 595 143 24 default  Armour
+ui dy_value 196 595 31 24 green 180
+ui stat_name 37 620 158 24 default  Leadership
+ui dy_value 196 620 31 24 default 100
+ui stat_name 37 645 168 24 default  Speed
+ui dy_value 206 645 21 24 default 40
+ui stat_name 37 670 168 24 default  Melee Attack
+ui dy_value 206 670 21 24 default 36
+ui stat_name 37 695 168 24 default  Melee Defence
+ui dy_value 206 695 21 24 default 25
+ui stat_name 37 720 127 24 default  Weapon Strength
+ui dy_value 196 720 31 24 default 275
+ui stat_name 37 745 168 24 default  Charge Bonus
+ui dy_value 206 745 21 24 default 80
+ui stat_name 37 770 168 24 default  Ammunition
+ui dy_value 206 770 21 24 default 40
+ui stat_name 37 795 158 24 default  Range
+ui dy_value 196 795 31 24 default 380
+ui stat_name 37 820 143 24 default  Missile Strength
+ui dy_value 196 820 31 24 default 465
+ui dy_title 8 847 275 34 NewState Abilities
+ui ability_list 9 882 290 69 NewState

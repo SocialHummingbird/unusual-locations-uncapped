@@ -1,0 +1,54 @@
+ITEM events 802 545 435 133 none
+ITEM event_layouts 802 545 380 1284 none
+ITEM dilemma_active 802 545 1080 614 NewState
+ITEM dilemma 452 256 1080 614 NewState
+ITEM background 462 256 1292 1138 NewState
+ITEM main_holder 692 256 1447 702 NewState
+ITEM title_holder 692 256 1060 249 NewState
+ITEM panel_smoke_t 462 264 1060 216 default
+ITEM panel_title 642 231 700 59 NewState
+ITEM button_txt 782 235 420 51 active A Street of Their Own
+ITEM pic_holder 722 296 540 216 NewState
+ITEM dy_event_picture 802 295 380 214 NewState
+ITEM dy_movie_frame 802 295 380 214 NewState
+ITEM pic_frame 801 294 382 216 NewState
+ITEM spacer 692 507 600 12 default
+ITEM details_holder 742 519 810 227 NewState
+ITEM dy_details_text 742 525 500 180 MainState
+ITEM dy_description 742 568 500 84 MainState The High Elf families have hung their colours over the lane. Their elders ask for a charter. The younger ones have brought their weapons. Either decision ends the housing payments.
+ITEM stroke_wh3 742 520 500 180 default
+ITEM dilemma_list 472 691 1040 217 NewState
+ITEM CcoCdirEventsDilemmaChoiceDetailRecordulu_refugees_hefFIRST 492 706 500 130 wh3
+ITEM choice_button 542 716 400 51 active
+ITEM button_txt 579 716 325 51 active Raise a relief company
+ITEM payload_list 542 757 400 74 NewState
+ITEM CcoCampaignPayloadInfoEntry3116593232 542 757 418 74 default [[col:green]]Clear the site. Gain 2 population surplus, up to the cap, and one permanent recruitment slot for The Storm Riders. Normal costs apply.[[/col]]
+ITEM CcoCdirEventsDilemmaChoiceDetailRecordulu_refugees_hefSECOND 992 706 500 149 wh3
+ITEM choice_button 1042 716 400 51 active
+ITEM button_txt 1079 716 325 51 active Give them a charter
+ITEM payload_list 1042 757 400 93 NewState
+ITEM CcoCampaignPayloadInfoEntry3423461200 1042 757 418 93 default [[col:green]]Keep +80 growth and gain 2 Lothern Sea Guard in the garrison. In this province +30 Winds of Magic reserve capacity and +5 spellcaster recruit ranks.[[/col]]
+
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees refugees refugees_hef ulu_refugees_hef 0 nil 63500
+RIGHT coach false 0 true
+RIGHT nest false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+
+CROP 1416x846+572+287
+
+CHOICE 2
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_hef nil nil 0 nil 63500
+RIGHT coach false 0 true
+RIGHT nest false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil hef 0 nil nil

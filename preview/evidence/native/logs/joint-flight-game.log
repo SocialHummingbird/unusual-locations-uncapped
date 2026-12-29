@@ -1,0 +1,70 @@
+
+****************************
+Loading Mods
+Loading mod file [script\_lib\mod\debugging_helpers.lua]
+Mod [script\_lib\mod\debugging_helpers.lua] loaded successfully
+Loading mod file [script\_lib\mod\qa_console.lua]
+Mod [script\_lib\mod\qa_console.lua] loaded successfully
+Loading mod file [script\_lib\mod\test_script_here.lua]
+Mod [script\_lib\mod\test_script_here.lua] loaded successfully
+Loading mod file [script\campaign\mod\battle_logging.lua]
+Mod [script\campaign\mod\battle_logging.lua] loaded successfully
+Loading mod file [script\campaign\mod\building_logging.lua]
+Mod [script\campaign\mod\building_logging.lua] loaded successfully
+Loading mod file [script\campaign\mod\can_equip_ancillary_test.lua]
+Mod [script\campaign\mod\can_equip_ancillary_test.lua] loaded successfully
+Loading mod file [script\campaign\mod\show_realms_of_chaos.lua]
+Mod [script\campaign\mod\show_realms_of_chaos.lua] loaded successfully
+Loading mod file [script\campaign\mod\siege_logging.lua]
+Mod [script\campaign\mod\siege_logging.lua] loaded successfully
+Loading mod file [script\campaign\mod\spawn_characters_for_animators.lua]
+Mod [script\campaign\mod\spawn_characters_for_animators.lua] loaded successfully
+Loading mod file [script\campaign\mod\uncapped_recruitment.lua]
+Mod [script\campaign\mod\uncapped_recruitment.lua] loaded successfully
+Loading mod file [script\campaign\mod\uncapped_unusual_locations.lua]
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+Loading mod file [script\campaign\mod\waaagh_logging.lua]
+Mod [script\campaign\mod\waaagh_logging.lua] loaded successfully
+Loading mod file [script\campaign\mod\zz_ulu_paths_trial.lua]
+Mod [script\campaign\mod\zz_ulu_paths_trial.lua] loaded successfully
+****************************
+
+
+****************************
+Executing Mods
+debugging_helpers() not found, continuing
+qa_console() not found, continuing
+Executing mod function test_script_here()
+test_script_here() executed successfully
+Executing mod function battle_logging()
+battle_logging() executed successfully
+Executing mod function building_logging()
+building_logging() executed successfully
+can_equip_ancillary_test() not found, continuing
+Executing mod function show_realms_of_chaos()
+show_realms_of_chaos() executed successfully
+Executing mod function siege_logging()
+siege_logging() executed successfully
+Executing mod function spawn_characters_for_animators()
+spawn_characters_for_animators() executed successfully
+uncapped_recruitment() not found, continuing
+uncapped_unusual_locations() not found, continuing
+Executing mod function waaagh_logging()
+waaagh_logging() executed successfully
+zz_ulu_paths_trial() not found, continuing
+****************************
+
+[Recruitment Uncapped] ready build=11483d90246b
+[Recruitment Uncapped] wh_main_brt_bretonnia|wh3_main_combi_province_marches_of_couronne normal=12 active=11 previous=12 delta=-1 queued=0 grade=-1 price=4 pool_reduction=0
+[Recruitment Uncapped] wh_main_brt_bretonnia|wh3_main_combi_province_marches_of_couronne normal=12 active=10 previous=11 delta=-2 queued=0 grade=-2 price=8 pool_reduction=0
+[Recruitment Uncapped] army #103 queued wh_main_brt_cav_pegasus_knights natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #103 queued wh_main_brt_cav_pegasus_knights natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #103 queued wh_main_brt_cav_pegasus_knights natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #103 queued wh_main_brt_cav_pegasus_knights natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #103 queued wh_main_brt_cav_pegasus_knights natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] wh_main_brt_cav_pegasus_knights #10276 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_brt_cav_pegasus_knights #10277 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_brt_cav_pegasus_knights #10278 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_brt_cav_pegasus_knights #10279 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_brt_cav_pegasus_knights #10280 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_brt_bretonnia|wh3_main_combi_province_marches_of_couronne normal=12 active=12 previous=10 delta=0 queued=0 grade=0 price=0 pool_reduction=0

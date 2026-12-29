@@ -1,0 +1,42 @@
+ICON 621 929 73 64
+PANEL 695 656 400 367
+TEXT dy_title 695 657 400 47 A Burnt-out Witch Hunter’s Residence 0
+TEXT dy_secondary_title 695 696 400 31 The Last Three Names 0
+TEXT description_window 695 727 400 90 Under the floorboards a clerk finds the Witch Hunter’s register. The last entry is in a different hand. It names the Witch Hunter. 0
+FX effects_list 695 817 400 179
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+building_information 695 656 400 367
+ building_info_holder 695 656 400 367
+  building_information_holder 695 656 400 367
+   smoke_holder 695 656 400 221
+    panel_smoke_t 701 661 390 216
+   dy_title 695 657 400 47 A Burnt-out Witch Hunter’s Residence
+    hbar 705 690 380 14
+   dy_secondary_title 695 696 400 31 The Last Three Names
+   description_window 695 727 400 90 Under the floorboards a clerk finds the Witch Hunter’s register. The last entry is in a different hand. It names the Witch Hunter.
+   effects_list 695 817 400 179
+    building_info_generic_entry0 695 817 400 68 [[col:green]][[col:yellow]]End a turn here with a Hero outside an army to trigger a dilemma next turn. The Hero gains 4,000 experience once and can earn a permanent trait.[[/col]][[/col]]
+    building_info_generic_entry1 695 885 400 31 [[col:red]]Tzeentch corruption +5 per turn[[/col]]
+    building_info_generic_entry2 695 916 400 49 [[col:green]][[col:green]]Enemy Hero action success chance −30% in this province[[/col]][[/col]]
+    building_info_generic_entry3 695 965 400 31 [[col:green]][[col:red]]Stealth −1 for all armies in this province[[/col]][[/col]]
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 840 1012 109 3
+      in_progress_comp 840 1012 109 3
+ROW dy_title A Burnt-out Witch Hunter’s Residence
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire residence residence nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 636x498+789+834

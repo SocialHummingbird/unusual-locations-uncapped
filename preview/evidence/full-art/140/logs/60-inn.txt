@@ -1,0 +1,65 @@
+ICON 717 1037 73 64
+PANEL 791 640 400 491
+TEXT dy_title 791 641 400 46 The Storyteller and the Daemon 0
+TEXT dy_secondary_title 791 679 400 32 Another Round 0
+TEXT description_window 791 711 400 95 Judy and Luna are still swapping tales. The Witch Hunter has gone home with a headache and the inn refuses to catch fire. 0
+FX effects_list 791 806 404 298
+FX building_info_garrison_effects 787 1014 350 90
+FX effect_icon 797 1014 24 24
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+building_information 791 640 400 491
+ building_info_holder 791 640 400 491
+  building_information_holder 791 640 400 491
+   smoke_holder 791 640 400 221
+    panel_smoke_t 797 645 390 216
+   dy_title 791 641 400 46 The Storyteller and the Daemon
+    hbar 801 673 380 14
+   dy_secondary_title 791 679 400 32 Another Round
+   description_window 791 711 400 95 Judy and Luna are still swapping tales. The Witch Hunter has gone home with a headache and the inn refuses to catch fire.
+   effects_list 791 806 404 298
+    building_info_generic_entry0 791 806 400 53 [[col:green]]Somebody bought another round.  Control +4[[/col]]
+    building_info_generic_entry1 791 859 400 53 [[col:green]][[col:yellow]]Control changes each turn. Every value from −15 to +15 is equally likely.[[/col]][[/col]]
+    building_info_generic_entry2 791 912 400 53 [[col:green]]Research rate: +5 (settlement owner)[[/col]]
+    building_info_generic_entry3 791 965 400 53 [[col:green]]Income from all buildings: +5% (local province)[[/col]]
+    building_info_garrison_effects 787 1014 350 90
+     title_parent 787 1014 388 24
+      tx_enables 825 1014 350 24 Provides garrison:
+      effect_icon 797 1014 24 24
+     entry_parent 787 1038 350 66
+      unit_1 787 1038 360 40
+       unit_name 839 1038 308 33 Judy
+       unit_cat_frame 811 1042 26 26
+        unit_category_icon 813 1044 22 22
+       garrison_size 797 1045 20 20 1
+      unit_2 787 1071 360 40
+       unit_name 839 1071 308 33 Luna
+       unit_cat_frame 811 1075 26 26
+        unit_category_icon 813 1077 22 22
+       garrison_size 797 1078 20 20 1
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 926 1120 128 3
+      in_progress_comp 926 1120 128 3
+ROW dy_title The Storyteller and the Daemon
+ROW unit_name Judy
+ROW garrison_size 1
+ROW unit_name Luna
+ROW garrison_size 1
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+ROW dy_title Under-City Discovered! Altdorf
+UNITS ulu_luna,wh_main_emp_cha_wizard_fire_0,ulu_judy,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire inn inn nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 580x600+832+742

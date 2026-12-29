@@ -1,0 +1,164 @@
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 2 wh3_main_combi_region_altdorf 64428 trial
+served 560
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 518 646
+SITE workshop workshop 0 nil
+SITE pit pit 2 nil
+SITE pilgrims chapel 0 nil
+SITE range waaagh 0 nil
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 819 1055
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 325 87 184 hover
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+uncapped_recruitment_reserve 519 512 36 36 active
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 325 87 184 hover
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+ok
+HOVER 30,34,39,67,30,14,28,-,-,-,-,-,- 8 510
+ok
+INFO off
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 325 87 184 hover
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+ok
+HOVER 35,34,39,67,30,14,28,-,-,-,-,-,- 8 510
+ok
+INFO 913 69 430 124 A Greenskin Fightin’ Pit Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 2/3
+ok
+CLEARED pit true
+CLEARED workshop true
+CLEARED waaagh true
+CLEARED chapel true
+SITE wh3_main_combi_region_altdorf pit pit 0
+PHASE pit pit wh3_main_combi_region_altdorf
+SITE wh3_main_combi_region_grunburg ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_grunburg
+SITE wh3_main_combi_region_eilhart anvil anvil 0
+PHASE anvil smiths wh3_main_combi_region_eilhart
+SITE wh3_main_combi_region_ubersreik dragon dragon 0
+PHASE dragon keep wh3_main_combi_region_ubersreik
+SITE ribs bones 0 nil
+SITE pit pit 0 nil
+SITE dragon keep 0 nil
+SITE anvil smiths 0 nil
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 325 87 184 active
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 hover
+ok
+HOVER 35,34,39,67,30,14,28,-,-,-,-,-,- 8 510
+ok
+INFO 1493 221 430 254 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24 / A Greenskin Fightin’ Pit / Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 0/3
+ok
+wh_main_emp_inf_greatswords_recruitable 829 325 87 184 active
+wh_main_emp_inf_greatswords_recruitable 829 606 87 184 active
+ok
+HOVER 100,34,37,82,28,18,35,-,-,-,-,-,- 8 510
+ok
+INFO 1493 221 430 254 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24 / A Greenskin Fightin’ Pit / Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 0/3
+ok
+wh_main_emp_inf_spearmen_1_recruitable 1072 325 87 184 active
+wh_main_emp_inf_spearmen_1_recruitable 1072 606 87 184 active
+ok
+HOVER 35,21,49,67,30,4,25,-,-,-,-,-,- 8 510
+ok
+INFO 1493 221 430 254 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24 / A Greenskin Fightin’ Pit / Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 0/3
+ok
+wh_main_emp_inf_spearmen_0_recruitable 1153 325 87 184 active
+wh_main_emp_inf_spearmen_0_recruitable 1153 606 87 184 active
+ok
+HOVER 35,21,41,67,30,4,25,-,-,-,-,-,- 8 510
+ok
+INFO 1493 221 430 254 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24 / A Greenskin Fightin’ Pit / Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 0/3
+ok
+wh2_dlc13_emp_inf_huntsmen_0_recruitable 1234 325 87 184 active
+wh2_dlc13_emp_inf_huntsmen_0_recruitable 1234 606 87 184 active
+ok
+HOVER 30,17,23,62,36,4,24,18.939393997192,22,160,-,-,- 8 510
+ok
+INFO 1493 221 430 180 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24
+ok
+wh_main_emp_inf_crossbowmen_recruitable 1315 325 87 184 active
+wh_main_emp_inf_crossbowmen_recruitable 1315 606 87 184 active
+ok
+HOVER 25,15,23,57,33,4,24,19.230770111084,22,160,-,-,- 8 510
+ok
+INFO 1493 221 430 180 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24
+ok
+wh2_dlc13_emp_inf_archers_0_recruitable 1396 325 87 184 active
+wh2_dlc13_emp_inf_archers_0_recruitable 1396 606 87 184 active
+ok
+HOVER 25,15,23,57,33,4,24,19.791667938232,20,130,-,-,- 8 510
+ok
+INFO 1493 221 430 180 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24
+ok
+wh_main_emp_inf_halberdiers_recruitable 910 325 87 184 active
+wh_main_emp_inf_halberdiers_recruitable 910 606 87 184 active
+ok
+HOVER 35,28,49,77,30,8,28,-,-,-,-,-,- 8 510
+ok
+INFO 1493 221 430 254 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24 / A Greenskin Fightin’ Pit / Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 0/3
+ok
+wh_main_emp_inf_greatswords_recruitable 829 325 87 184 active
+wh_main_emp_inf_greatswords_recruitable 829 606 87 184 active
+ok
+HOVER 95,34,37,82,28,18,35,-,-,-,-,-,- 8 510
+ok
+INFO off
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 325 87 184 active
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+ok
+HOVER 35,34,39,67,30,14,28,-,-,-,-,-,- 8 510
+ok
+INFO 1493 221 430 254 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24 / A Greenskin Fightin’ Pit / Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 0/3
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 325 87 184 active
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 hover
+CLICK swordsmen_recruitable$ 2 wh_main_emp_inf_swordsmen_recruitable hover 991 606
+ok
+QUEUE 2 1 0 64015
+QueuedLandUnit 0 1532 914 60 130 queued
+INFO off
+CLICK queuedlandunit 1 QueuedLandUnit 0 queued 1532 914
+ok
+QUEUE 2 0 0 64428
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 325 87 184 active
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 active
+ok
+HOVER 35,34,39,67,30,14,28,-,-,-,-,-,- 8 510
+ok
+INFO 1493 221 430 254 Local training The Chartered Anvil / Armour: +10 and base weapon damage: +10% / Blood Dragon Keep / Melee attack and melee defence: +10% / The Bones of the Storm / Armour: +24 / A Greenskin Fightin’ Pit / Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 0/3
+ok
+wh_main_emp_inf_swordsmen_recruitable 991 325 87 184 active
+wh_main_emp_inf_swordsmen_recruitable 991 606 87 184 hover
+CLICK swordsmen_recruitable$ 2 wh_main_emp_inf_swordsmen_recruitable hover 991 606
+ok
+QUEUE 2 1 0 64053
+QueuedLandUnit 0 1532 914 60 130 queued
+INFO off
+CLICK queuedlandunit 1 QueuedLandUnit 0 queued 1532 914
+ok
+QUEUE 2 0 0 64428
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 819 1055
+CLEARED pit true
+CLEARED bones true
+CLEARED smiths true
+CLEARED keep true
+SITE wh3_main_combi_region_altdorf pit pit 0
+PHASE pit pit wh3_main_combi_region_altdorf
+SITE wh3_main_combi_region_grunburg workshop workshop 0
+PHASE workshop workshop wh3_main_combi_region_grunburg
+SITE wh3_main_combi_region_eilhart range range 0
+PHASE range waaagh wh3_main_combi_region_eilhart
+SITE wh3_main_combi_region_ubersreik pilgrims pilgrims 0
+PHASE pilgrims chapel wh3_main_combi_region_ubersreik
+SITE workshop workshop 0 nil
+SITE pit pit 2 nil
+SITE pilgrims chapel 0 nil
+SITE range waaagh 0 nil
+TEST-REGION ulu_kit wh_main_effect_force_army_campaign_recruitment_points 14 true
+ok

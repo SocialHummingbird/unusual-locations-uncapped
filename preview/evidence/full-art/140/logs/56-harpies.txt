@@ -1,0 +1,57 @@
+ICON 717 1037 73 64
+PANEL 791 726 400 405
+TEXT dy_title 791 727 400 46 The Harpy Roost 0
+TEXT dy_secondary_title 791 765 400 32 A Growing Flock 0
+TEXT description_window 791 797 400 95 The watch can tell how long a siege will last by counting the nests. They no longer bother counting the enemy. 0
+FX effects_list 791 892 404 212
+FX building_info_garrison_effects 787 1047 350 57
+FX effect_icon 797 1047 24 24
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+building_information 791 726 400 405
+ building_info_holder 791 726 400 405
+  building_information_holder 791 726 400 405
+   smoke_holder 791 726 400 221
+    panel_smoke_t 797 731 390 216
+   dy_title 791 727 400 46 The Harpy Roost
+    hbar 801 759 380 14
+   dy_secondary_title 791 765 400 32 A Growing Flock
+   description_window 791 797 400 95 The watch can tell how long a siege will last by counting the nests. They no longer bother counting the enemy.
+   effects_list 791 892 404 212
+    building_info_generic_entry0 791 892 400 53 [[col:green]][[col:red]]Besiegers suffer 8% attrition per turn, even with attrition immunity[[/col]][[/col]]
+    building_info_generic_entry1 791 945 400 53 [[col:green]][[col:yellow]]Each successful defence of this settlement adds one more unit of Harpies, up to six[[/col]][[/col]]
+    building_info_generic_entry2 791 998 400 53 [[col:red]]Income from all buildings: -10% (local region)[[/col]]
+    building_info_garrison_effects 787 1047 350 57
+     title_parent 787 1047 388 24
+      tx_enables 825 1047 350 24 Provides garrison:
+      effect_icon 797 1047 24 24
+     entry_parent 787 1071 350 33
+      unit_1 787 1071 360 40
+       unit_name 839 1071 308 33 Harpies
+       unit_cat_frame 811 1075 26 26
+        unit_category_icon 813 1077 22 22
+       garrison_size 797 1078 20 20 3
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 909 1120 163 3
+      in_progress_comp 909 1120 163 3
+ROW dy_title The Harpy Roost
+ROW unit_name Harpies
+ROW garrison_size 3
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+ROW dy_title Under-City Discovered! Altdorf
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh2_main_def_inf_harpies,wh2_main_def_inf_harpies,wh2_main_def_inf_harpies,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire harpies harpies nil nil 3 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 580x499+832+843

@@ -170,7 +170,49 @@ local function challenge(s, region)
     return true
 end
 
-local function resolve(s, region, event, choice)
+-- The remaining digits are both the visible button order and the save data.
+-- Including them in the dilemma key makes a duplicate click from the
+-- preceding menu harmless, even when that button now names a different item.
+local function exchange_menu(s)
+    return "exchange_" .. s.count .. "_" .. (s.standards or "123")
+end
+
+local offer
+local function trade(s, region, choice, key)
+    local remaining = s.standards or "123"
+    local legacy = key == "ulu_exchange_" .. s.count and not s.standards
+    if s.count < 1 or s.count > #remaining then return false end
+    if not legacy and key ~= "ulu_" .. exchange_menu(s) then return false end
+    if choice == (legacy and 0 or #remaining) then
+        if not close(s) then return false end
+        cm:treasury_mod(s.owner, s.count * batch.wagon_price)
+        return true
+    end
+    if legacy then
+        if choice ~= 1 then return false end
+    else
+        local index = choice + 1
+        if index < 1 or index > #remaining then return false end
+        local item = batch.standards[tonumber(remaining:sub(index, index))]
+        local faction = region:owning_faction()
+        if not item or (s.count == 1 and not close(s)) then return false end
+        s.standards = remaining:sub(1, index - 1) .. remaining:sub(index + 1)
+        s.count = s.count - 1
+        cm:add_ancillary_to_faction(faction, item, true)
+        if s.count == 0 then return true end
+        progress(s, region)
+    end
+    -- Keep the site locked against extra victories until the menu closes.
+    -- Wait for the old panel to be dismissed before opening its successor.
+    s.request = "exchange"
+    cm:callback(function()
+        local home = active(s)
+        if home and s.request == "exchange" then offer(s, home, "exchange") end
+    end, 0.2)
+    return true
+end
+
+local function resolve(s, region, event, choice, key)
     local first, faction = choice == 0, region:owning_faction()
     if sixth.choices[event] then return sixth.choose(s,region,event,choice) end
     if seventh.choices[event] then return seventh.choose(s,region,event,choice) end
@@ -193,14 +235,7 @@ local function resolve(s, region, event, choice)
         if not transform(s, "free") then return false end
         s.due = cm:turn_number() + cm:random_number(20, 10)
     elseif event == "exchange" then
-        if not close(s) then return false end
-        if first then
-            cm:treasury_mod(s.owner, s.count * 1500)
-        else
-            region_effect(region, "kit", 5, {
-                {"wh_main_effect_force_all_campaign_experience_base_all", "region_to_province_own", s.count},
-                {"wh_main_effect_force_all_campaign_recruitment_cost", "region_to_province_own", -15 * s.count}})
-        end
+        return trade(s, region, choice, key)
     elseif event == "lanterns" then
         s.decided = true
         if first then
@@ -216,17 +251,47 @@ local function resolve(s, region, event, choice)
             refresh_province(region)
         end
     elseif event == "muster" then
+        if s.phase ~= "muster" or (choice ~= 0 and choice ~= 1) then return false end
         if first then
+            if key ~= "ulu_muster" then
+                if faction:treasury() >= 2000 then return false end
+                if (s.arrears or 0) < 2 then
+                    s.arrears = (s.arrears or 0) + 1
+                    apply_arrears(s, region)
+                else
+                    -- The raid callback closes the site only after a hostile
+                    -- army exists. A blocked spawn must leave the offer intact.
+                    fourth.deploy(s, region)
+                end
+                if active(s) then
+                    s.request, s.retry = "muster", cm:turn_number() + 1
+                end
+                return true
+            end
             if faction:treasury() < 2000 or not transform(s, "company") then return false end
             cm:treasury_mod(s.owner, -2000)
+            refresh_province(region)
         else
             if not close(s) then return false end
             cm:set_public_order_of_province_for_region(s.key, math.min(100, region:public_order() + 25))
             cm:change_corruption_in_province_by(region:province_name(), "wh3_main_corruption_vampiric", -20, "events")
+            local data = state()
+            if not data.ledger_awarded then
+                data.ledger_awarded = true
+                cm:add_ancillary_to_faction(faction, "ulu_quartermasters_ledger", true)
+            end
         end
     elseif event == "coach" then
+        if s.phase ~= "coach" or s.count < 3 then return true end
         if not transform(s, first and "retinue" or "remains") then return false end
-        if first then companions(s) end
+        if first then
+            companions(s)
+        else
+            -- Only the faction which burned the coach earns the regiment.
+            -- The other rewards belong to the building, whoever owns it.
+            cm:change_corruption_in_province_by(region:province_name(), "wh3_main_corruption_vampiric", -100, "events")
+            fourth.award(s)
+        end
     elseif event == "investigate" then
         if not first then return extend(s, region, false) end
         if faction:treasury() < raid_price or not close(s) then return false end
@@ -240,11 +305,15 @@ end
 
 -- At most one outstanding copy of a given dilemma per faction. Keep the
 -- specific destination and branch in the save so a stale click cannot move it.
-local function offer(s, region, event)
+offer = function(s, region, event)
     if s.pending or s.retry and s.retry > cm:turn_number() then return end
     s.request = event
     local faction, id = region:owning_faction(), event
     if not faction:is_factions_turn() then return end
+    -- A request arriving after FactionTurnEnd can otherwise be queued
+    -- twice. The next tick would treat the first popup as a lost one.
+    local ended = state().ended_on
+    if ended and ended[s.owner] == cm:turn_number() then return end
     for _, other in pairs(state().sites) do
         if other.owner == s.owner and other.pending and other.request == event then return end
     end
@@ -267,9 +336,9 @@ local function offer(s, region, event)
     elseif event == "dragon" and faction:treasury() < tithe then
         id = event .. "_no1"
     elseif event == "muster" and faction:treasury() < 2000 then
-        id = event .. "_no0"
+        id = s.arrears == 2 and "muster_last" or s.arrears == 1 and "muster_late" or "muster_no0"
     elseif event == "exchange" then
-        id = event .. "_" .. s.count
+        id = exchange_menu(s)
     end
     s.pending, s.offered = "ulu_" .. id, cm:turn_number()
     cm:trigger_dilemma_with_targets(faction:command_queue_index(), s.pending, 0, 0, 0, 0, region:cqi(), 0)
@@ -282,7 +351,7 @@ local function chosen(context)
             local region, event = active(s), s.request
             s.pending, s.request = nil, nil
             if not region then forget(s) return end
-            if key:match("_no" .. choice .. "$") or not resolve(s, region, event, choice) then
+            if (event ~= "muster" and key:match("_no" .. choice .. "$")) or not resolve(s, region, event, choice, key) then
                 s.retry, s.request = cm:turn_number() + 1, event
             end
             return

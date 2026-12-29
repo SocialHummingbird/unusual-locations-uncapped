@@ -1,0 +1,241 @@
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 2 wh3_main_combi_region_altdorf 64428 trial
+served 560
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 518 646
+ALLY wh_main_emp_talabecland wh3_main_combi_region_talabheim wh_main_emp_talabecland false
+SITE wh3_main_combi_region_altdorf ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_altdorf
+ok
+ALLY wh_main_emp_talabecland wh3_main_combi_region_talabheim wh_main_emp_talabecland true
+CLICK ^button_recruitment$ 1 button_recruitment active 974 1163
+ok
+ALLY wh_main_emp_talabecland wh3_main_combi_region_talabheim wh_main_emp_talabecland true
+OUTPOST false false
+TIP wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active Swordsmen
+
+Left-click to recruit this unit, right-click for further information.
+recruitment_options 735 525 706 1185 NewState
+ok
+HOVER 44,14,17,50,33,4,24,19,20,130,-,-,- 8 617
+ok
+TIP wh2_dlc13_emp_inf_archers_0_recruitable 1356 714 87 184 hover Archers
+
+Left-click to recruit this unit, right-click for further information.
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+QUEUE 2 0 0 64428
+ok
+QUEUE 2 1 0 64053
+TIP wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 inactive Swordsmen
+
+[[col:red]][[col:red]]Cannot recruit unit.[[/col]][[/col]]
+
+[[col:red]]You have recruited the maximum number of units into this army.[[/col]]
+
+QueuedLandUnit 0 1628 1022 60 130 queued
+CLICK queuedlandunit 1 QueuedLandUnit 0 queued 1628 1022
+ok
+HOVER 54,32,32,60,30,14,28,-,-,-,-,-,- 8 617
+ok
+TIP wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 hover Swordsmen
+
+Left-click to recruit this unit, right-click for further information.
+QUEUE 2 0 0 64428
+ok
+created true ulu_demo
+ulu_demo 871 743 430 211
+dy_title 881 753 410 30
+dy_text 881 783 410 161
+ok
+ulu_demo 1006 810 430 88 NewState
+recruitment_options 735 525 706 1185 NewState
+size 430 88
+ok
+size 430 88
+ulu_demo 1006 810 430 88 NewState
+ulu_demo 1006 810 430 88
+dy_title 1016 820 410 30
+dy_text 1016 850 410 38
+ok
+ulu_offer 873 429 430 88 NewState
+ok
+ulu_offer 873 429 430 88 NewState
+recruitment_options 735 525 706 1185 NewState
+ok
+anvil The Anvil That Hammers Itself Armour: +10 and base weapon damage: +10%
+derby Da Great Snotling Derby Charge bonus: +25%
+workshop A Dwarfen Engineers’ Workshop Recruit rank: +4
+pit A Greenskin Fightin’ Pit Recruit rank: +2 on completion, +5 for every third unit.
+Melee infantry trained: %d/3
+charter_def Dark Elf Quarter Base missile damage: +20%
+racing Da Never-Endin’ Derby Charge bonus: +25%
+smiths The Chartered Anvil Armour: +10 and base weapon damage: +10%
+thaw Mammoth Graveyard Leadership: +10
+bones The Bones of the Storm Armour: +24
+keep Blood Dragon Keep Melee attack and melee defence: +10%
+charter_wef Wood Elf Quarter Ammunition: +20%
+circuit A Proper Circuit Charge bonus: +50%
+eyrie The Wyvern Eyrie Charge bonus: +25%
+guild A Dwarfen Engineers’ Workshop Recruit rank: +4
+waaagh Long Range Waaagh! Ammunition: +20%
+chapel Grail Chapel Charge bonus: +30%
+local1 754 667 670 295 local
+ok
+ok
+ulu_training_details 873 409 430 88 NewState
+ok
+ERROR [string "local log=......"]:369: ^button_recruitment$
+HOVER 54,32,32,60,30,14,28,-,-,-,-,-,- 8 617
+ok
+ok
+HOVER 54,32,32,60,30,14,28,-,-,-,-,-,- 8 617
+ok
+ERROR [string "local log=......"]:369: swordsmen_recruitable$
+QUEUE 2 0 0 64428
+ERROR [string "local log=......"]:369: queuedlandunit
+HOVER 54,32,32,60,30,14,28,-,-,-,-,-,- 8 617
+ok
+QUEUE 2 0 0 64428
+ok
+ALLY wh_main_emp_talabecland wh3_main_combi_region_talabheim wh_main_emp_talabecland true
+OUTPOST true wh3_main_emp_allied_outpost_1
+CLEARED bones true
+SITE wh3_main_combi_region_altdorf pit pit 0
+PHASE pit pit wh3_main_combi_region_altdorf
+SITE wh3_main_combi_region_grunburg workshop workshop 0
+PHASE workshop workshop wh3_main_combi_region_grunburg
+SITE wh3_main_combi_region_eilhart range range 0
+PHASE range waaagh wh3_main_combi_region_eilhart
+SITE wh3_main_combi_region_ubersreik pilgrims pilgrims 0
+PHASE pilgrims chapel wh3_main_combi_region_ubersreik
+SITE workshop workshop 0 nil
+SITE range waaagh 0 nil
+SITE pilgrims chapel 0 nil
+SITE pit pit 2 nil
+ok
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 974 1163
+ok
+HOVER 54,32,32,60,30,14,28,-,-,-,-,-,- 8 617
+ok
+ulu_training_details 873 368 430 129 NewState
+ok
+HOVER 44,14,17,50,33,4,24,19,20,130,-,-,- 8 617
+ok
+TIP wh2_dlc13_emp_inf_archers_0_recruitable 1356 714 87 184 hover Archers
+
+Left-click to recruit this unit, right-click for further information.
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+QUEUE 2 0 0 64428
+ok
+QUEUE 2 1 0 64053
+TIP wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 inactive Swordsmen
+
+[[col:red]][[col:red]]Cannot recruit unit.[[/col]][[/col]]
+
+[[col:red]]You have recruited the maximum number of units into this army.[[/col]]
+
+QueuedLandUnit 0 1628 1022 60 130 queued
+CLICK queuedlandunit 1 QueuedLandUnit 0 queued 1628 1022
+ok
+HOVER 54,32,32,60,30,14,28,-,-,-,-,-,- 8 617
+ok
+TIP wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 hover Swordsmen
+
+Left-click to recruit this unit, right-click for further information.
+QUEUE 2 0 0 64428
+ok
+ulu_training_details 873 368 430 129 NewState
+ok
+TIP wh_main_emp_art_mortar_recruitable 1308 714 87 184 active Mortars
+
+Left-click to recruit this unit, right-click for further information.
+ok
+HOVER 20,12,7,54,20,5,24,117.84897613525,26,380,-,-,- 8 617
+ok
+ulu_training_details 873 347 430 150 NewState
+dy_text 883 387 410 100 NewState [[col:yellow]]Long Range Waaagh![[/col]] [[col:green]]Ammunition: +20%[[/col]] [[col:yellow]]A Dwarf
+ok
+ALLY wh_main_emp_talabecland wh3_main_combi_region_talabheim wh_main_emp_talabecland true
+OUTPOST true wh3_main_emp_allied_outpost_1
+OWN wh3_main_combi_region_grunburg wh_main_emp_empire
+0 wh_main_emp_settlement_minor_1
+1 empty
+2 empty
+3 empty
+ok
+recruitment_options 735 525 706 1185 NewState
+wh_main_emp_cav_empire_knights_recruitable 579 714 87 184 active
+ok
+TIP wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active Swordsmen
+
+Left-click to recruit this unit, right-click for further information.
+ok
+HOVER 54,32,32,60,30,14,28,-,-,-,-,-,- 8 617
+ok
+INFO 873 368 430 129 A Greenskin Fightin’ Pit Recruit rank: +2 on completion, +5 for every third unit. / Melee infantry trained: 2/3
+ok
+INFO off
+QUEUE 2 1 0 64053
+ok
+INFO off
+QUEUE 2 0 0 64428
+ok
+INFO 873 368 430 129 A Greenskin Fightin’ Pit Recruit rank: +2 on completion, +5 for every third unit. / Melee infantry trained: 2/3
+ok
+INFO off
+QUEUE 2 1 0 64053
+ok
+INFO off
+QUEUE 2 0 0 64428
+ok
+INFO 873 368 430 129 A Greenskin Fightin’ Pit Recruit rank: +2 on completion, +5 for every third unit. / Melee infantry trained: 2/3
+ok
+INFO off
+QUEUE 2 1 0 64053
+ok
+INFO off
+QUEUE 2 0 0 64428
+ok
+INFO 873 368 430 129 A Greenskin Fightin’ Pit Recruit rank: +2 on completion, +5 for every third unit. / Melee infantry trained: 2/3
+ok
+INFO off
+ALLY wh_main_emp_talabecland wh3_main_combi_region_talabheim wh_main_emp_talabecland true
+OUTPOST true wh3_main_emp_allied_outpost_1
+ok
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 974 1163
+ok
+INFO off
+TIP wh_main_emp_inf_swordsmen_recruitable 951 433 87 184 active Swordsmen
+
+Left-click to recruit this unit, right-click for further information.
+TIP wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active Swordsmen
+
+Left-click to recruit this unit, right-click for further information.
+recruitment_options 735 329 706 1185 NewState
+OWN wh3_main_combi_region_altdorf wh_main_emp_empire
+0 wh_main_special_settlement_altdorf_5_emp
+1 wh_main_emp_port_1
+2 wh_main_emp_barracks_3
+3 wh_main_emp_stables_2
+4 wh_main_emp_forges_3
+5 wh_main_emp_worship_3
+6 wh_main_emp_wizards_2
+7 empty
+8 empty
+9 empty
+ok
+HOVER 30,32,37,65,30,14,28,-,-,-,-,-,- 8 617
+ok
+INFO off
+ok
+HOVER 54,32,37,65,30,14,28,-,-,-,-,-,- 8 617
+ok
+INFO 873 172 430 129 A Greenskin Fightin’ Pit Recruit rank: +2 on completion, +5 for every third unit. / Melee infantry trained: 2/3
+ok
+INFO off
+ok
+ok
+SAVED academy

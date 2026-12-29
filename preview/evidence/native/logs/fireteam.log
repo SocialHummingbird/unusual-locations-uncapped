@@ -1,0 +1,406 @@
+battle boot table table table
+request x view
+
+layout 1 1 wh_main_emp_cha_general_0 189 -30 1 270 0
+layout 1 2 wh_main_emp_cha_captain_0 189 -26 1 270 0
+layout 1 3 wh_main_emp_cha_captain_0 189 -23 1 270 0
+layout 1 4 wh_main_emp_cha_captain_0 189 -20 1 270 0
+layout 1 5 wh_main_emp_inf_halberdiers 145 -28 29 272 0
+layout 1 6 wh_main_emp_inf_swordsmen 145 7 29 272 0
+layout 1 7 wh_main_emp_inf_swordsmen 145 39 29 272 0
+layout 1 8 wh_main_emp_inf_swordsmen 145 69 29 272 0
+layout 1 9 wh2_dlc13_emp_inf_huntsmen_0 121 -70 41 272 160
+layout 1 10 wh2_dlc13_emp_inf_archers_0 120 26 41 272 130
+layout 1 11 wh2_dlc13_emp_inf_archers_0 119 -27 41 272 130
+layout 1 12 wh_main_emp_inf_handgunners 117 69 41 272 145
+layout 1 13 wh_main_emp_cav_empire_knights 178 -75 40 272 0
+layout 1 14 wh_main_emp_cav_empire_knights 178 74 40 272 0
+layout 1 15 wh_main_emp_cav_empire_knights 178 -31 40 272 0
+layout 1 16 wh_main_emp_art_mortar 190 -3 20 272 418
+layout 1 17 wh_main_emp_art_mortar 190 20 20 272 418
+layout 1 18 wh_main_emp_art_mortar 190 43 20 272 418
+layout 1 19 wh_main_emp_art_mortar 190 66 20 272 418
+layout 2 1 wh_main_grn_cha_orc_warboss_0 -166 1 1 91 0
+layout 2 2 wh_main_grn_inf_goblin_spearmen -139 -58 29 92 0
+layout 2 3 wh_main_grn_inf_goblin_spearmen -137 -26 29 92 0
+layout 2 4 wh_main_grn_inf_orc_boyz -138 11 40 92 0
+layout 2 5 wh_main_grn_inf_orc_boyz -137 53 40 92 0
+layout 2 6 wh_main_grn_mon_giant -168 24 4 91 0
+layout 2 7 wh_main_grn_mon_giant -169 -68 4 91 0
+layout 2 8 wh_main_grn_mon_trolls -171 59 32 92 0
+layout 2 9 wh_main_grn_mon_trolls -173 -33 32 92 0
+finished
+request x action
+
+ACADEMY Deployment 8200
+D 1 1 1 wh_main_emp_cha_general_0 1001 1 1 4068 85 57 45 72 40 430 - - - - - - - resistance_missile=+15%,encourages=yes,wh3_main_unit_passive_single_entity=yes,wh3_main_lord_passive_strategist=yes 290 140 - - - - -
+T 1 wh_main_emp_cha_general_0 0 34 nil armour=Shielded
+CHECK 1  wh3_main_lord_passive_strategist,wh3_main_unit_passive_single_entity
+D 1 1 2 wh_main_emp_cha_captain_0 1002 2 1 3688 85 52 40 67 40 375 - - - - - - - resistance_missile=+15%,encourages=yes,wh3_main_unit_passive_single_entity=yes,wh_main_unit_passive_frenzy=yes,wh2_dlc25_hero_passive_tools_of_judgement=yes 250 125 - - - - -
+T 2 wh_main_emp_cha_captain_0 0 34 nil melee_attack=Flaming Attacks,melee_attack=Magical Attacks,armour=Shielded
+CHECK 2  wh_main_unit_passive_frenzy,wh2_dlc25_hero_passive_tools_of_judgement,wh3_main_unit_passive_single_entity
+D 1 1 3 wh_main_emp_cha_captain_0 1003 3 1 3688 85 52 40 67 40 375 - - - - - - - resistance_missile=+15%,encourages=yes,wh3_main_unit_passive_single_entity=yes,wh_main_unit_passive_frenzy=yes 250 125 - - - - -
+T 3 wh_main_emp_cha_captain_0 0 34 nil melee_attack=Flaming Attacks,melee_attack=Magical Attacks,armour=Shielded
+CHECK 3  wh_main_unit_passive_frenzy,wh3_main_unit_passive_single_entity
+D 1 1 4 wh_main_emp_cha_captain_0 1004 4 1 3688 85 60 48 67 40 375 - - - - - - - resistance_missile=+15%,encourages=yes,wh3_main_unit_passive_single_entity=yes,wh_main_unit_passive_frenzy=yes 250 125 - - - - -
+T 4 wh_main_emp_cha_captain_0 0 34 nil melee_attack=Flaming Attacks,melee_attack=Magical Attacks,armour=Shielded
+CHECK 4  wh_main_unit_passive_frenzy,wh3_main_unit_passive_single_entity
+D 1 1 5 wh_main_emp_inf_halberdiers 1005 5 120 8760 30 28 42 72 8 28 - - - - - - - charge_defense_vs_large=yes,charge_reflection=yes,wh_main_unit_passive_frenzy=yes 8 20 - - - - -
+T 5 wh_main_emp_inf_halberdiers 0 30 nil weapon_damage=Armour Piercing,weapon_damage=Bonus vs. Large,Bonus vs. Large: 16
+CHECK 5  wh_main_unit_passive_frenzy
+D 1 1 6 wh_main_emp_inf_swordsmen 1006 6 120 8280 30 34 32 62 14 28 - - - - - - - wh_main_unit_passive_frenzy=yes 21 7 - - - - -
+T 6 wh_main_emp_inf_swordsmen 0 30 nil armour=Shielded
+CHECK 6  wh_main_unit_passive_frenzy
+D 1 1 7 wh_main_emp_inf_swordsmen 1007 7 120 8280 30 34 32 62 14 28 - - - - - - - wh_main_unit_passive_frenzy=yes 21 7 - - - - -
+T 7 wh_main_emp_inf_swordsmen 0 30 nil armour=Shielded
+CHECK 7  wh_main_unit_passive_frenzy
+D 1 1 8 wh_main_emp_inf_swordsmen 1008 8 120 8280 54 34 32 72 14 28 - - - - - - - wh_main_unit_passive_frenzy=yes 21 7 - - - - -
+T 8 wh_main_emp_inf_swordsmen 0 30 nil armour=Shielded
+CHECK 8  wh_main_unit_passive_frenzy
+D 1 1 9 wh2_dlc13_emp_inf_huntsmen_0 1009 9 90 6210 49 18 17 57 4 24 26 18.181818008423 - - - - - guerrilla_deploy=yes,mounted_fire_move=yes,stalk=yes,ignore_trees=yes 21 3 16 4 - - 11.0
+T 9 wh2_dlc13_emp_inf_huntsmen_0 160 36 160 melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=Bonus vs. Large,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,Bonus vs. Large: 8
+CHECK 9 guerrilla_deploy,stalk
+D 1 1 10 wh2_dlc13_emp_inf_archers_0 1010 10 90 6210 44 16 17 52 4 24 20 22.400001525879 - - - - - guerrilla_deploy=yes,stalk=yes 21 3 20 2 - - 10.0
+T 10 wh2_dlc13_emp_inf_archers_0 130 33 130 melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+CHECK 10 guerrilla_deploy,stalk
+D 1 1 11 wh2_dlc13_emp_inf_archers_0 1011 11 90 6210 44 16 17 52 4 24 24 19 - - - - - guerrilla_deploy=yes,stalk=yes 21 3 17 2 - - 10.0
+T 11 wh2_dlc13_emp_inf_archers_0 130 33 130 melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+CHECK 11 guerrilla_deploy,stalk
+D 1 1 12 wh_main_emp_inf_handgunners 1012 12 90 6210 20 18 17 52 4 24 22 16.923076629639 - - - - - guerrilla_deploy=yes,stalk=yes 21 3 5 17 - - 13.0
+T 12 wh_main_emp_inf_handgunners 145 33 145 melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=Armour Piercing,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+CHECK 12 guerrilla_deploy,stalk
+D 1 1 13 wh_main_emp_cav_empire_knights 1013 13 60 6480 134 30 32 84 62 30 - - - - - - - - 21 9 - - - - -
+T 13 wh_main_emp_cav_empire_knights 0 78 nil melee_attack=Magical Attacks,armour=Shielded
+CHECK 13
+D 1 1 14 wh_main_emp_cav_empire_knights 1014 14 60 6480 110 30 32 74 48 30 - - - - - - - - 21 9 - - - - -
+T 14 wh_main_emp_cav_empire_knights 0 78 nil melee_attack=Magical Attacks,armour=Shielded
+CHECK 14
+D 1 1 15 wh_main_emp_cav_empire_knights 1015 15 60 6480 134 30 32 84 72 30 - - - - - - - - 21 9 - - - - -
+T 15 wh_main_emp_cav_empire_knights 0 78 nil melee_attack=Magical Attacks,armour=Shielded
+CHECK 15
+D 1 1 16 wh_main_emp_art_mortar 1016 16 44 4356 20 12 6 52 5 24 22 141.40350341797 - - - - - can_siege=yes,cant_run=yes 21 3 110 33 78 20 17.1
+T 16 wh_main_emp_art_mortar 418 20 418
+CHECK 16
+D 1 1 17 wh_main_emp_art_mortar 1017 17 44 4356 44 12 6 62 5 24 26 141.40350341797 - - - - - can_siege=yes,cant_run=yes 21 3 110 33 78 20 17.1
+T 17 wh_main_emp_art_mortar 418 20 418
+CHECK 17
+D 1 1 18 wh_main_emp_art_mortar 1018 18 44 4356 20 12 6 52 5 24 22 141.40350341797 - - - - - can_siege=yes,cant_run=yes 21 3 110 33 78 20 17.1
+T 18 wh_main_emp_art_mortar 418 20 418
+CHECK 18
+D 1 1 19 wh_main_emp_art_mortar 1019 19 44 4356 44 12 6 62 5 24 26 141.40350341797 - - - - - can_siege=yes,cant_run=yes 21 3 110 33 78 20 17.1
+T 19 wh_main_emp_art_mortar 418 20 418
+CHECK 19
+1 is_hidden
+1 is_visible_to_alliance
+4 deploy_reinforcement is_deployed is_deploying is_valid_for_deployment
+0
+0
+finished
+request x attrs 10 stalk guerrilla_deploy
+
+stalk true
+guerrilla_deploy true
+finished
+request x view
+
+layout 1 1 wh_main_emp_cha_general_0 189 -30 1 270 0
+layout 1 2 wh_main_emp_cha_captain_0 189 -26 1 270 0
+layout 1 3 wh_main_emp_cha_captain_0 189 -23 1 270 0
+layout 1 4 wh_main_emp_cha_captain_0 189 -20 1 270 0
+layout 1 5 wh_main_emp_inf_halberdiers 145 -28 29 272 0
+layout 1 6 wh_main_emp_inf_swordsmen 145 7 29 272 0
+layout 1 7 wh_main_emp_inf_swordsmen 145 39 29 272 0
+layout 1 8 wh_main_emp_inf_swordsmen 145 69 29 272 0
+layout 1 9 wh2_dlc13_emp_inf_huntsmen_0 121 -70 41 272 160
+layout 1 10 wh2_dlc13_emp_inf_archers_0 28 -34 41 272 130
+layout 1 11 wh2_dlc13_emp_inf_archers_0 119 -27 41 272 130
+layout 1 12 wh_main_emp_inf_handgunners 117 69 41 272 145
+layout 1 13 wh_main_emp_cav_empire_knights 178 -75 40 272 0
+layout 1 14 wh_main_emp_cav_empire_knights 178 74 40 272 0
+layout 1 15 wh_main_emp_cav_empire_knights 178 -31 40 272 0
+layout 1 16 wh_main_emp_art_mortar 190 -3 20 272 418
+layout 1 17 wh_main_emp_art_mortar 190 20 20 272 418
+layout 1 18 wh_main_emp_art_mortar 190 43 20 272 418
+layout 1 19 wh_main_emp_art_mortar 190 66 20 272 418
+layout 2 1 wh_main_grn_cha_orc_warboss_0 -166 1 1 91 0
+layout 2 2 wh_main_grn_inf_goblin_spearmen -139 -58 29 92 0
+layout 2 3 wh_main_grn_inf_goblin_spearmen -137 -26 29 92 0
+layout 2 4 wh_main_grn_inf_orc_boyz -138 11 40 92 0
+layout 2 5 wh_main_grn_inf_orc_boyz -137 53 40 92 0
+layout 2 6 wh_main_grn_mon_giant -168 24 4 91 0
+layout 2 7 wh_main_grn_mon_giant -169 -68 4 91 0
+layout 2 8 wh_main_grn_mon_trolls -171 59 32 92 0
+layout 2 9 wh_main_grn_mon_trolls -173 -33 32 92 0
+finished
+request x view
+
+layout 1 1 wh_main_emp_cha_general_0 189 -30 1 270 0
+layout 1 2 wh_main_emp_cha_captain_0 189 -26 1 270 0
+layout 1 3 wh_main_emp_cha_captain_0 189 -23 1 270 0
+layout 1 4 wh_main_emp_cha_captain_0 189 -20 1 270 0
+layout 1 5 wh_main_emp_inf_halberdiers 145 -28 29 272 0
+layout 1 6 wh_main_emp_inf_swordsmen 145 7 29 272 0
+layout 1 7 wh_main_emp_inf_swordsmen 145 39 29 272 0
+layout 1 8 wh_main_emp_inf_swordsmen 145 69 29 272 0
+layout 1 9 wh2_dlc13_emp_inf_huntsmen_0 121 -70 41 272 160
+layout 1 10 wh2_dlc13_emp_inf_archers_0 28 -34 41 272 130
+layout 1 11 wh2_dlc13_emp_inf_archers_0 119 -27 41 272 130
+layout 1 12 wh_main_emp_inf_handgunners 117 69 41 272 145
+layout 1 13 wh_main_emp_cav_empire_knights 178 -75 40 272 0
+layout 1 14 wh_main_emp_cav_empire_knights 178 74 40 272 0
+layout 1 15 wh_main_emp_cav_empire_knights 178 -31 40 272 0
+layout 1 16 wh_main_emp_art_mortar 190 -3 20 272 418
+layout 1 17 wh_main_emp_art_mortar 190 20 20 272 418
+layout 1 18 wh_main_emp_art_mortar 190 43 20 272 418
+layout 1 19 wh_main_emp_art_mortar 190 66 20 272 418
+layout 2 1 wh_main_grn_cha_orc_warboss_0 -166 1 1 91 0
+layout 2 2 wh_main_grn_inf_goblin_spearmen -139 -58 29 92 0
+layout 2 3 wh_main_grn_inf_goblin_spearmen -137 -26 29 92 0
+layout 2 4 wh_main_grn_inf_orc_boyz -138 11 40 92 0
+layout 2 5 wh_main_grn_inf_orc_boyz -137 53 40 92 0
+layout 2 6 wh_main_grn_mon_giant -168 24 4 91 0
+layout 2 7 wh_main_grn_mon_giant -169 -68 4 91 0
+layout 2 8 wh_main_grn_mon_trolls -171 59 32 92 0
+layout 2 9 wh_main_grn_mon_trolls -173 -33 32 92 0
+finished
+request x freeze
+
+held 1 2 function
+finished
+request x view
+
+layout 1 1 wh_main_emp_cha_general_0 189 -30 1 270 0
+layout 1 2 wh_main_emp_cha_captain_0 189 -26 1 270 0
+layout 1 3 wh_main_emp_cha_captain_0 189 -23 1 270 0
+layout 1 4 wh_main_emp_cha_captain_0 189 -20 1 270 0
+layout 1 5 wh_main_emp_inf_halberdiers 145 -28 29 272 0
+layout 1 6 wh_main_emp_inf_swordsmen 145 7 29 272 0
+layout 1 7 wh_main_emp_inf_swordsmen 145 39 29 272 0
+layout 1 8 wh_main_emp_inf_swordsmen 145 69 29 272 0
+layout 1 9 wh2_dlc13_emp_inf_huntsmen_0 120 -70 41 271 160
+layout 1 10 wh2_dlc13_emp_inf_archers_0 28 -34 41 272 130
+layout 1 11 wh2_dlc13_emp_inf_archers_0 119 -27 41 271 130
+layout 1 12 wh_main_emp_inf_handgunners 116 69 41 272 145
+layout 1 13 wh_main_emp_cav_empire_knights 178 -72 40 272 0
+layout 1 14 wh_main_emp_cav_empire_knights 178 74 40 272 0
+layout 1 15 wh_main_emp_cav_empire_knights 178 -28 40 272 0
+layout 1 16 wh_main_emp_art_mortar 190 -3 20 272 418
+layout 1 17 wh_main_emp_art_mortar 190 20 20 272 418
+layout 1 18 wh_main_emp_art_mortar 190 43 20 272 418
+layout 1 19 wh_main_emp_art_mortar 190 66 20 272 418
+layout 2 1 wh_main_grn_cha_orc_warboss_0 -166 1 1 91 0
+layout 2 2 wh_main_grn_inf_goblin_spearmen -139 -58 29 92 0
+layout 2 3 wh_main_grn_inf_goblin_spearmen -137 -26 29 92 0
+layout 2 4 wh_main_grn_inf_orc_boyz -138 11 40 92 0
+layout 2 5 wh_main_grn_inf_orc_boyz -137 53 40 92 0
+layout 2 6 wh_main_grn_mon_giant -168 24 4 91 0
+layout 2 7 wh_main_grn_mon_giant -169 -68 4 91 0
+layout 2 8 wh_main_grn_mon_trolls -171 59 32 92 0
+layout 2 9 wh_main_grn_mon_trolls -173 -33 32 92 0
+finished
+request x action
+
+VIS 43800 5 wh_main_emp_inf_halberdiers false false - 0 145.42393493652 -27.363925933838
+VIS 43800 6 wh_main_emp_inf_swordsmen false false - 0 145.40000915527 7.0497431755066
+VIS 43800 8 wh_main_emp_inf_swordsmen false false - 0 145.39999389648 69.88973236084
+VIS 43800 9 wh2_dlc13_emp_inf_huntsmen_0 true true - 2340 120.67524719238 -69.002838134766
+VIS 43800 10 wh2_dlc13_emp_inf_archers_0 true true - 1800 28.893287658691 -33.450012207031
+VIS 43800 11 wh2_dlc13_emp_inf_archers_0 true true - 2160 119.99791717529 -26.218420028687
+VIS 43800 12 wh_main_emp_inf_handgunners true true - 1980 116.81484985352 69.224456787109
+VIS 43800 13 wh_main_emp_cav_empire_knights false false - 0 178.96020507813 -71.664215087891
+VIS 43800 16 wh_main_emp_art_mortar false false - 88 190.74998474121 -2.3502426147461
+finished
+request x action
+
+GOB 52800 2 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+GOB 52800 3 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+D 1 1 6 wh_main_emp_inf_swordsmen 1006 6 120 8280 30 44 32 75 15 31 - - - - - - - immune_to_psychology=yes,wh_main_unit_passive_frenzy=yes 23 8 - - - - -
+D 1 1 8 wh_main_emp_inf_swordsmen 1008 8 120 8280 54 44 32 85 15 31 - - - - - - - immune_to_psychology=yes,wh_main_unit_passive_frenzy=yes 23 8 - - - - -
+D 1 1 10 wh2_dlc13_emp_inf_archers_0 1010 10 90 6210 44 16 17 61 4 24 20 22.400001525879 - - - - - guerrilla_deploy=yes,stalk=yes 21 3 20 2 - - 10.0
+D 1 1 11 wh2_dlc13_emp_inf_archers_0 1011 11 90 6210 44 16 17 65 4 24 24 19 - - - - - guerrilla_deploy=yes,stalk=yes 21 3 17 2 - - 10.0
+D 1 1 12 wh_main_emp_inf_handgunners 1012 12 90 6210 20 18 17 65 4 24 22 16.923076629639 - - - - - guerrilla_deploy=yes,stalk=yes 21 3 5 17 - - 13.0
+D 1 1 14 wh_main_emp_cav_empire_knights 1014 14 60 6480 110 30 32 87 48 30 - - - - - - - - 21 9 - - - - -
+D 1 1 16 wh_main_emp_art_mortar 1016 16 44 4356 20 12 11 65 5 24 22 149.72135925293 - - - - - can_siege=yes,cant_run=yes 21 3 110 33 78 20 16.1
+D 1 1 17 wh_main_emp_art_mortar 1017 17 44 4356 44 12 11 75 5 24 26 149.72135925293 - - - - - can_siege=yes,cant_run=yes 21 3 110 33 78 20 16.1
+finished
+request x action
+
+SHOOT true 1800 true
+finished
+CHEM 61200 true 1800
+GOB 61200 2 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+GOB 61200 3 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 61700 false 1800
+GOB 61700 2 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 62200 false 1800
+GOB 62200 2 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 62700 false 1800
+GOB 62700 2 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 63200 false 1789
+GOB 63200 2 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+GOB 63200 3 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 63700 false 1773
+GOB 63700 2 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 64200 false 1763
+GOB 64200 2 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 64700 false 1752
+GOB 64700 2 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 65200 false 1740
+GOB 65200 2 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+GOB 65200 3 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 65700 false 1736
+GOB 65700 2 33 160 8786 4 2.8050000667572 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 66200 false 1732
+GOB 66200 2 28.050001144409 160 8675 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 66700 false 1726
+GOB 66700 2 28.050001144409 160 8561 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 67200 false 1718
+GOB 67200 2 28.050001144409 160 8424 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+GOB 67200 3 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 67700 false 1713
+GOB 67700 2 28.050001144409 160 8365 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 68200 false 1710
+GOB 68200 2 28.050001144409 160 8329 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 68700 false 1710
+GOB 68700 2 28.050001144409 160 8309 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 69200 false 1710
+GOB 69200 2 28.050001144409 160 8253 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+GOB 69200 3 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 69700 false 1710
+GOB 69700 2 28.050001144409 160 8174 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 70200 false 1710
+GOB 70200 2 28.050001144409 160 8174 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 70700 false 1710
+GOB 70700 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 71200 false 1710
+GOB 71200 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+GOB 71200 3 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 71700 false 1710
+GOB 71700 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 72200 false 1710
+GOB 72200 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 72700 false 1710
+GOB 72700 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+request x action
+
+GOB 72700 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+GOB 72700 3 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+cease 72700 1710
+finished
+CHEM 73200 false 1710
+GOB 73200 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+GOB 73200 3 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 73700 false 1710
+GOB 73700 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+GOB 73700 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 74200 false 1710
+GOB 74200 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 74700 false 1710
+GOB 74700 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+GOB 74700 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 75200 false 1710
+GOB 75200 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+GOB 75200 3 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 75700 false 1710
+GOB 75700 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+GOB 75700 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 76200 false 1710
+GOB 76200 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 76700 false 1710
+GOB 76700 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+GOB 76700 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 77200 false 1710
+GOB 77200 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+GOB 77200 3 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 77700 false 1710
+GOB 77700 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+GOB 77700 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 78200 false 1710
+GOB 78200 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 78700 false 1710
+GOB 78700 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+GOB 78700 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 79200 false 1710
+GOB 79200 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+GOB 79200 3 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 79700 false 1710
+GOB 79700 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+GOB 79700 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 80200 false 1710
+GOB 80200 2 28.050001144409 160 8155 4 2.8050000667572 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 80700 false 1710
+GOB 80700 2 28.050001144409 160 8155 4 3.2999999523163 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+GOB 80700 2 28.050001144409 160 8155 4 3.2999999523163 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+CHEM 81200 false 1710
+GOB 81200 2 28.050001144409 160 8155 4 3.2999999523163 false 25 18 28 100 8 19 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 14 5 - - - - -
+GOB 81200 3 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+request x action
+
+MOVED 81400
+D 1 1 2 wh_main_emp_cha_captain_0 1002 2 1 3688 85 62 45 80 44 413 - - - - - - - resistance_missile=+15%,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes,wh_main_unit_passive_frenzy=yes,wh2_dlc25_hero_passive_tools_of_judgement=yes 275 138 - - - - -
+D 1 1 5 wh_main_emp_inf_halberdiers 1005 5 120 8760 30 38 47 85 9 31 - - - - - - - charge_defense_vs_large=yes,immune_to_psychology=yes,charge_reflection=yes,wh_main_unit_passive_frenzy=yes 9 22 - - - - -
+D 1 1 6 wh_main_emp_inf_swordsmen 1006 6 120 8280 30 44 32 75 15 31 - - - - - - - immune_to_psychology=yes,wh_main_unit_passive_frenzy=yes 23 8 - - - - -
+D 1 1 8 wh_main_emp_inf_swordsmen 1008 8 120 8280 54 44 32 85 15 31 - - - - - - - immune_to_psychology=yes,wh_main_unit_passive_frenzy=yes 23 8 - - - - -
+D 1 1 12 wh_main_emp_inf_handgunners 1012 12 90 6210 20 18 17 65 4 24 22 16.923076629639 - - - - - guerrilla_deploy=yes,stalk=yes 21 3 5 17 - - 13.0
+D 1 1 13 wh_main_emp_cav_empire_knights 1013 13 60 6480 134 30 37 97 62 30 - - - - - - - - 21 9 - - - - -
+D 1 1 16 wh_main_emp_art_mortar 1016 16 44 4356 20 12 11 65 5 24 22 149.72135925293 - - - - - can_siege=yes,cant_run=yes 21 3 110 33 78 20 16.1
+D 1 1 19 wh_main_emp_art_mortar 1019 19 44 4356 44 12 6 75 5 24 26 141.40350341797 - - - - - can_siege=yes,cant_run=yes 21 3 110 33 78 20 17.1
+finished
+CHEM 81700 false 1710
+GOB 81700 2 33 160 8155 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+GOB 81700 2 33 160 8155 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 82200 false 1710
+GOB 82200 2 33 160 8155 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 82700 false 1710
+GOB 82700 2 33 160 8155 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+GOB 82700 2 33 160 8155 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 83200 false 1710
+GOB 83200 2 33 160 8155 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+GOB 83200 3 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 83700 false 1710
+GOB 83700 2 33 160 8155 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+GOB 83700 2 33 160 8155 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 84200 false 1710
+GOB 84200 2 33 160 8155 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+CHEM 84700 false 1710
+GOB 84700 2 33 160 8155 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+GOB 84700 2 33 160 8155 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+GOB 85700 2 33 160 8155 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+request x action
+
+D 1 1 16 wh_main_emp_art_mortar 1016 16 44 4356 20 12 6 57 5 24 22 141.40350341797 - - - - - can_siege=yes,cant_run=yes 21 3 110 33 78 20 17.1
+D 1 1 17 wh_main_emp_art_mortar 1017 17 44 4356 44 12 11 75 5 24 26 149.72135925293 - - - - - can_siege=yes,cant_run=yes 21 3 110 33 78 20 16.1
+D 1 1 18 wh_main_emp_art_mortar 1018 18 44 4356 20 12 6 65 5 24 22 141.40350341797 - - - - - can_siege=yes,cant_run=yes 21 3 110 33 78 20 17.1
+D 1 1 19 wh_main_emp_art_mortar 1019 19 44 4356 44 12 6 75 5 24 26 141.40350341797 - - - - - can_siege=yes,cant_run=yes 21 3 110 33 78 20 17.1
+GOB 86200 2 33 160 8155 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+GOB 86200 3 33 160 8960 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+HIDE 86200 false
+finished
+GOB 86700 2 33 160 8155 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+GOB 87700 2 33 160 8155 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+GOB 88700 2 33 160 8155 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+request x action
+
+ACTIVE 101800 2 true false false melee_attack=Flaming Attacks,melee_attack=Magical Attacks,armour=Shielded
+ACTIVE 101800 5 true false false weapon_damage=Armour Piercing,weapon_damage=Bonus vs. Large,Bonus vs. Large: 16
+ACTIVE 101800 6 true false false armour=Shielded
+ACTIVE 101800 8 true false false armour=Shielded
+ACTIVE 101800 10 false true false melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+ACTIVE 101800 11 false true true melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,missile_damage_over_time=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png
+ACTIVE 101800 13 false false false melee_attack=Magical Attacks,armour=Shielded
+ACTIVE 101800 16 false false false
+finished
+request x action
+
+REST 108700 false 1710
+GOB 108700 2 33 160 8155 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+Close true false
+finished
+request x action
+
+MOVING 116400 false 1710 45.467357635498 -43.734878540039
+GOB 116400 2 33 160 8155 4 3.2999999523163 false 25 18 28 100 8 23 - - - - - - - charge_defense_vs_large=yes,expendable=yes,charge_reflection=yes 17 6 - - - - -
+finished
+request x route
+
+finished

@@ -1,0 +1,33 @@
+garrison_list 469 888 368 110 5
+garrison_list 909 888 161 60 5
+garrison_list 1135 888 161 110 5
+garrison_list 1361 888 161 110 5
+ROW dy_title Path to Victory Reikland
+ROW dy_title Mission Issued! Engage the Enemy
+ROW dy_title A Knock from Inside
+ROW dy_title Unit Recruited Keepers of the Pyre Emperor Karl Franz
+ROW dy_title Province Secured Province: Reikland
+ROW dy_title What’s on the Other Side?
+UNITS ulu_luna,ulu_judy,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_main_emp_inf_crossbowmen
+REVIEW wh3_main_combi_region_grunburg wh_main_emp_empire inn inn nil nil 0 nil 65800
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+TROOP 1135 898 23 50 CcoCampaignUnit8093
+TROOP 1158 898 23 50 CcoCampaignUnit8081
+TROOP 1181 898 23 50 CcoCampaignUnit8082
+TROOP 1204 898 23 50 CcoCampaignUnit8083
+TROOP 1227 898 23 50 CcoCampaignUnit8078
+TROOP 1250 898 23 50 CcoCampaignUnit8079
+TROOP 1273 898 23 50 CcoCampaignUnit8080
+TROOP 1135 948 23 50 CcoCampaignUnit8077
+TROOP 1361 898 23 50 CcoCampaignUnit8092
+TROOP 1384 898 23 50 CcoCampaignUnit8091
+TROOP 1407 898 23 50 CcoCampaignUnit8074
+TROOP 1430 898 23 50 CcoCampaignUnit8075
+TROOP 1453 898 23 50 CcoCampaignUnit8076
+TROOP 1476 898 23 50 CcoCampaignUnit8071
+TROOP 1499 898 23 50 CcoCampaignUnit8072
+TROOP 1361 948 23 50 CcoCampaignUnit8073
+TROOP 1384 948 23 50 CcoCampaignUnit8070
+
+CROP 240x198+1741+1095

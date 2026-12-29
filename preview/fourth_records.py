@@ -1,7 +1,8 @@
 """Resolve the campaign's faction set and unit references against the installed game."""
-from locations import TRAM, LAPS, WITNESSES, PATRONS, FERAL, WYVERN, COMMUNITIES
+from locations import KEEPERS, TRAM, LAPS, WITNESSES, PATRONS, FERAL, WYVERN, COMMUNITIES
 
 PRIZES = {
+    "coach": (KEEPERS, "Keepers of the Pyre"),
     "tram": (TRAM, "The Last Tram to Nuln"),
     "derby": (LAPS, "Da Last Lap Ladz"),
     "altar": (WITNESSES, "The Witnesses"),

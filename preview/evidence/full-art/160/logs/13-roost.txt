@@ -1,0 +1,50 @@
+ICON 621 929 73 64
+PANEL 695 301 400 722
+TEXT dy_title 695 302 400 47 The Moon Empress’s Roost 0
+TEXT dy_secondary_title 695 341 400 31 Onyx Crowmen 0
+TEXT description_window 695 372 400 71 The gargoyles on the roof of the governor’s house have begun changing places. 0
+FX effects_list 695 443 400 553
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+building_information 695 301 400 722
+ building_info_holder 695 301 400 722
+  building_information_holder 695 301 400 722
+   smoke_holder 695 301 400 221
+    panel_smoke_t 701 306 390 216
+   dy_title 695 302 400 47 The Moon Empress’s Roost
+    hbar 705 335 380 14
+   dy_secondary_title 695 341 400 31 Onyx Crowmen
+   description_window 695 372 400 71 The gargoyles on the roof of the governor’s house have begun changing places.
+   effects_list 695 443 400 553
+    building_info_generic_entry0 695 443 400 31 [[col:green]][[col:red]]Factions of Grand Cathay can see armies here[[/col]][[/col]]
+    building_info_generic_entry1 695 474 400 31 [[col:green]][[col:green]]Enemy Hero action success chance −40% here[[/col]][[/col]]
+    building_info_generic_entry2 695 505 400 68 [[col:green]][[col:yellow]]1% chance per turn to assassinate one random enemy Hero in your lands. Immortal Heroes are wounded for five turns.[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry3 695 573 400 31 [[col:green]][[col:red]]The Crowmen leave if the settlement is sacked[[/col]][[/col]]
+    building_info_generic_entry4 695 604 400 49 [[col:green]]Diplomatic relations: +5 with Grand Cathay (settlement owner)[[/col]]
+    building_info_generic_entry5 695 653 400 49 [[col:red]]Chaos Undivided corruption: +2 (local region)[[/col]]
+    building_info_generic_entry6 695 702 400 49 [[col:red]]Khorne corruption: +2 (local region)[[/col]]
+    building_info_generic_entry7 695 751 400 49 [[col:red]]Nurgle corruption: +2 (local region)[[/col]]
+    building_info_generic_entry8 695 800 400 49 [[col:red]]Skaven corruption: +2 (local region)[[/col]]
+    building_info_generic_entry9 695 849 400 49 [[col:red]]Slaanesh corruption: +2 (local region)[[/col]]
+    building_info_generic_entry10 695 898 400 49 [[col:red]]Tzeentch corruption: +2 (local region)[[/col]]
+    building_info_generic_entry11 695 947 400 49 [[col:red]]Vampiric corruption: +2 (local region)[[/col]]
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 814 1012 160 3
+      in_progress_comp 814 1012 160 3
+ROW dy_title The Moon Empress’s Roost
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire roost roost nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 636x956+789+376

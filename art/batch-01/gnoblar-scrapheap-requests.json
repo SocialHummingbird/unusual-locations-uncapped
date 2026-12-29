@@ -1,0 +1,101 @@
+{
+  "baseline": "r2.8",
+  "attempts": [
+    {
+      "key": "e08",
+      "id": "e08-01",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Use case: style-transfer. Repaint the first image as a single wide 16:9 dark, painterly fantasy campaign event illustration that reads at 380 × 214 pixels.\nImage 1 — Target, the current Gnoblar Scrapheap. Keep the essential arrangement and the gag, replace the bright pen outlines and creamy edges with the handling in the two other images.\nImage 2 — Vanilla Ogre Camp Deployed. Direct reference for the broad swathes of dusty light, ragged hide tents dissolving into smoky ochre shadows, coarse uneven brush texture, and the soft lost edges of the figures.\nImage 3 — Vanilla Ogre Kingdoms. Direct reference for the silhouettes of hunched figures, their scale and earthy colouring, deep umber foreground, smoke swallowing the background and very restrained firelight. These two reference paintings set the finish, mood and contrast.\nA ragged group of small, wiry, hook-nosed Gnoblars with long ears, dull olive green skin and grimy brown rags are tipping up a rough iron-rimmed handcart on top of a great scrapheap on the left. The little cart pitches forward at a steep angle. A cascade of broken swords tumbles from its lip into the deep, crude iron throwing spoon of an enormous wooden catapult at centre-right. A small sharp glimmer of pale steel against the dark bowl makes the joke legible. Two of the little figures strain to tip their burden together. The timber arm runs off to the right edge. End the foreground in deep heaps of discarded weapons. Suggest tattered hide tents and smoke in the distance with very little detail. A dim, earthy, worn oil painting with chipped and scumbled brush marks over the whole image. Make this feel like the missing third painting from the same series as references 2 and 3. Full bleed in all four corners, no parchment frame, outline drawing, bright white sky, castle, cartoon, text, logo or UI.",
+        "referenced_image_paths": [
+          "r28/e08.png",
+          "camp_deployed.png",
+          "faction.png"
+        ],
+        "transparent_background": false
+      },
+      "roles": [
+        "Target, the current Gnoblar Scrapheap",
+        "Vanilla Ogre Camp Deployed",
+        "Vanilla Ogre Kingdoms"
+      ],
+      "output": "ui/eventpics/all/ulu_gnoblar_scrapheap.png",
+      "wh": 380,
+      "inputs": [
+        {
+          "file": "r28/e08.png",
+          "role": "r28",
+          "internal": "ui/eventpics/all/ulu_gnoblar_scrapheap.png",
+          "sha256": "6c02a80a67ca645399ee955ea0bda4bef5a438d1d34318d6573aa0120a676f8e"
+        },
+        {
+          "file": "camp_deployed.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/ogr/camp_deployed.png",
+          "sha256": "e72266e84d0a3d48272f3dac0bb16d24bd639b54bc4a901ae8606a98e53655cf"
+        },
+        {
+          "file": "faction.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/ogr/faction.png",
+          "sha256": "f2d1e300a350301b17615cc6453d36f723ba5d09348b73bc24d902d783f386b1"
+        }
+      ],
+      "master": "masters/paintings/gnoblar_scrapheap.png",
+      "generation": "exec-fe054f09-2db1-40da-9311-022f7db898ad.png",
+      "sha256": "c880a20fcd423c9ac26ed9f2ee0d7381966edaa1ccc9bf402e099152f364aa25",
+      "selected": true,
+      "export_sha256": "8ed21cd1f665aa971a7cf9ac339a99dc186192faca5a2d57affce04209fc1069"
+    },
+    {
+      "key": "i08",
+      "id": "i08-01",
+      "tool": "image_gen.imagegen",
+      "args": {
+        "prompt": "Use case: style-transfer. Make one square transparent ink stamp for a game building slot, readable at 74 × 74 pixels.\nImage 1 — Target, the current Gnoblar Scrapheap building icon. Keep the diagonal ladle with its hanging loop rising to upper right and the broken weapons in its bowl. Redraw the cuts and edge treatment by hand, keeping the silhouette clear.\nImage 2 — Vanilla Dwarf Miners. Direct style reference for ink weight, delicate uneven outlines, negative spaces, half-open details, spare and economical woodcut marks.\nImage 3 — Vanilla Skaven Salvage. Direct style reference for the arrangement of blades, thin angular scratches, varied sharp edges and slivers of light cut into a dark bundle of scrap.\nDraw a single rough near-black ink emblem, a large shallow catapult spoon with three pieces of scrap iron sticking out like fans, a distinctive snapped sword with a knob and crossguard, a chipped blade and a bent spearhead. Leave generous transparent wedges separating each item. One long handle with an open small oval loop rises diagonally from the bowl to the upper right. Keep the handle clearly separate from the sword. Use the fine irregular hand-cut line treatment of images 2 and 3, a few bold areas of fractured black ink to anchor the shape. All highlights and gaps are completely transparent. Centre the entire object with a little clear margin on every side. Single flat near-black ink only on genuine transparency. No backdrop, white fill, coloured tile, frame, shadow, gradient, font, letters, glow or extra symbols.",
+        "referenced_image_paths": [
+          "r28/i08.png",
+          "minor_cult_dwarf_miners.png",
+          "skaven_salvage.png"
+        ],
+        "transparent_background": true
+      },
+      "roles": [
+        "Target, the current Gnoblar Scrapheap building icon",
+        "Vanilla Dwarf Miners",
+        "Vanilla Skaven Salvage"
+      ],
+      "output": "ui/buildings/icons/ulu_gnoblar_scrapheap.png",
+      "wh": 74,
+      "inputs": [
+        {
+          "file": "r28/i08.png",
+          "role": "r28",
+          "internal": "ui/buildings/icons/ulu_gnoblar_scrapheap.png",
+          "sha256": "b1ea2a159d14e3677c64130c24fc3144927187f6dbe6dc7e3d8df63efd2674fe"
+        },
+        {
+          "file": "minor_cult_dwarf_miners.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/minor_cult_dwarf_miners.png",
+          "sha256": "e6eaf8fc528f36f3699f41b656fa86ebf8ed6cc10bafa4fe021a86f7ccd5fd37"
+        },
+        {
+          "file": "skaven_salvage.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/skaven_salvage.png",
+          "sha256": "8e3598ccdeec76dd89aa4491ae2fc3820ba7e4bbf0d3218d81aa4b927129049f"
+        }
+      ],
+      "master": "masters/stamps/gnoblar_scrapheap.png",
+      "generation": "exec-9d700ad0-71ab-43fd-9512-13e210de7356.png",
+      "sha256": "a1e00f950233e02a383e952287c17bbfa96f755d55491929c6d97047a0d0ef07",
+      "selected": true,
+      "export_sha256": "f11034b285a5cf201abeb2098a36236d496461c32133aa0d6c90e78ee1d208b5"
+    }
+  ]
+}

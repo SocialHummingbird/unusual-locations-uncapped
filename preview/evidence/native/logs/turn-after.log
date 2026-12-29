@@ -1,0 +1,262 @@
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 9 wh3_main_combi_region_altdorf 22162 trial
+served 882
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 518 646
+1330 wh_main_emp_lord wh3_main_combi_region_marienburg false 444 668
+1358 wh_dlc04_emp_arch_lector wh3_main_combi_region_marienburg false 443 658
+1563 wh_main_emp_lord wh3_main_combi_region_altdorf false 526 646
+TRACE start - 9 9 9 true 9 nil refugees nil nil nil 1 nil
+SITE pit pit 0 nil
+SITE refugees refugees 0 nil
+SITE workshop workshop 0 nil
+REVIEW wh3_main_combi_region_ubersreik wh_main_emp_empire refugees refugees nil nil 0 nil 22162
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+QUEUE 9 0 2 22162
+GROWTH 2
+ok
+player wh_main_emp_empire 9
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+TRACE FactionTurnEnd - 9 9 9 true 9 nil refugees nil nil nil 1 nil
+ENDTURN 9 wh_main_emp_empire
+ok
+ok
+ok
+ok
+button_cancel 1119 1156 56 56 active
+ok
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE BuildingCompleted - 9 9 9 true 9 nil refugees refugees_wef nil nil 1 nil
+TRACE WorldStartRound - 10 10 9 true 9 nil refugees refugees_wef nil nil 1 nil
+COMPLETED 10 wh_main_emp_art_mortar 16003 faction_recruitment 0
+COMPLETED 10 wh_main_emp_inf_swordsmen 16004 faction_recruitment 0
+TRACE CALLED ulu_refugees_wef 10 10 10 true 9 10 refugees refugees_wef ulu_refugees_wef 10 1 nil
+TRACE-STACK stack traceback:
+	[string "local log=......"]:993: in function 'trigger_dilemma_with_targets'
+	[string "script\campaign\mod\uncapped_unusual_locations.lua"]:2800: in function <[string "script\campaign\mod\uncapped_unusual_locations.lua"]:2764>
+	(tail call): ?
+	[string "script\campaign\mod\uncapped_unusual_locations.lua"]:6087: in function 'fn'
+	[string "script\campaign\mod\uncapped_unusual_locations.lua"]:339: in function 'visit'
+	[string "script\campaign\mod\uncapped_unusual_locations.lua"]:6085: in function <[string "script\campaign\mod\uncapped_unusual_locations.lua"]:6072>
+	(tail call): ?
+	[string "script\_lib\lib_core.lua"]:2007: in function 'event_callback'
+	[string "script\_lib\lib_core.lua"]:2067: in function <[string "script\_lib\lib_core.lua"]:2067>
+TRACE FactionTurnStart - 10 10 10 true 9 10 refugees refugees_wef ulu_refugees_wef 10 1 nil
+LOCALTURN 10 wh_main_emp_empire
+TRACE DilemmaIssuedEvent wh2_dlc13_emp_elector_politics_14 10 10 10 true 9 10 refugees refugees_wef ulu_refugees_wef 10 1 nil
+choice_button 638 688 400 51 active
+choice_button 1138 688 400 51 active
+now 10
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire pit pit nil nil 0 nil 17394
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+TRACE DilemmaChoiceMadeEvent wh2_dlc13_emp_elector_politics_14 10 10 10 true 9 10 refugees refugees_wef ulu_refugees_wef 10 1 nil
+TRACE DilemmaIssuedEvent ulu_refugees_wef 10 10 10 true 9 10 refugees refugees_wef ulu_refugees_wef 10 1 nil
+REVIEW wh3_main_combi_region_ubersreik wh_main_emp_empire refugees refugees refugees_wef ulu_refugees_wef 0 nil 17394
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+GROWTH 2
+choice_button 638 746 400 51 active
+choice_button 1138 746 400 51 active
+ok
+TRACE DilemmaChoiceMadeEvent ulu_refugees_wef 10 10 10 true 5 10 pit nil nil nil nil nil
+REVIEW wh3_main_combi_region_ubersreik wh_main_emp_empire nil nil nil nil nil nil 17394
+RIGHT coach false 0 true
+RIGHT company_wef false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+GROWTH 4
+WORK 10 nil nil workshop
+SITE pit pit 0 nil
+SITE workshop workshop 0 nil
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+ok
+CLICK button_mercenary_recruit_renown 1 button_mercenary_recruit_renown active 1088 1163
+ok
+wh_pro04_wef_inf_eternal_guard_ror_0_mercenary 843 557 87 184 active
+CLICK eternal_guard_ror_0_mercenary 1 wh_pro04_wef_inf_eternal_guard_ror_0_mercenary active 843 557
+ok
+COMPLETED 10 wh_pro04_wef_inf_eternal_guard_ror_0 16005  0
+UNIT 1563 16005 wh_pro04_wef_inf_eternal_guard_ror_0  0 40,34,54,100,33,6,24,-,-,-,-,-,- 0
+REVIEW wh3_main_combi_region_ubersreik wh_main_emp_empire nil nil nil nil nil nil 16544
+RIGHT coach false 0 true
+RIGHT company_wef false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+SITE pit pit 0 nil
+SITE workshop workshop 0 nil
+SURPLUS 4
+ok
+ok
+SAVED relief-fixed

@@ -1,0 +1,43 @@
+dy_name 1200 366 283 28 Otter von Sowterhoffen
+dy_name 1339 515 139 30 Altdorf
+dy_name 1408 276 231 30 Basic Armour
+dy_name 1408 346 231 30 Dragon Tooth
+dy_name 1408 416 231 30 None
+dy_name 1408 486 231 30 None
+general_ancillaries_equipped 1378 602 320 480
+CcoCampaignAncillary57 1408 638 260 50
+dy_name 1408 638 231 50 Road Warden
+CcoCampaignAncillary168 1408 708 260 50
+dy_name 1408 708 231 50 The Quartermaster’s Ledger
+CcoCampaignAncillary165 1408 778 260 50
+dy_name 1408 778 231 50 The Standard of the Last Stand
+CcoCampaignAncillary166 1408 848 260 50
+dy_name 1408 848 231 50 The Butcher’s Colours
+CcoCampaignAncillary167 1408 918 260 50
+dy_name 1408 918 231 50 The Marksman’s Pennant
+edict_tooltip 1668 713 392 255
+dy_heading_textbox_copy_0 1668 717 392 35 The Marksman’s Pennant (Uncommon)
+dy_description_textbox_copy_2 1668 753 392 66 Recovered from a position some considerable distance behind the battlefield. Its previous owners appear to have left in rather a hurry.
+dy_textbox_copy_3 1668 819 392 25 Left-click or drag to unequip
+dy_name 1408 988 243 50 None
+general_ancillaries_panel 1715 352 294 418
+CcoCampaignAncillary168 1715 360 294 50
+dy_name 1749 360 231 50 The Quartermaster’s Ledger
+CcoCampaignAncillary166 1715 420 294 50
+dy_name 1749 420 231 50 The Butcher’s Colours
+CcoCampaignAncillary167 1715 480 294 50
+dy_name 1749 480 231 50 The Marksman’s Pennant
+CcoCampaignAncillary165 1715 540 294 50
+dy_name 1749 540 231 50 The Standard of the Last Stand
+CcoCampaignAncillary56 1715 600 294 50
+dy_name 1749 600 231 50 Camp Follower
+CcoCampaignAncillary58 1715 660 294 50
+dy_name 1749 660 231 50 Camp Follower
+CcoCampaignAncillary57 1715 720 294 50
+dy_name 1749 720 231 50 Road Warden
+HELD ulu_quartermasters_ledger true true
+HELD ulu_last_stand true true
+HELD ulu_butchers_colours true true
+HELD ulu_marksman true true
+
+CROP 825x587+1610+697

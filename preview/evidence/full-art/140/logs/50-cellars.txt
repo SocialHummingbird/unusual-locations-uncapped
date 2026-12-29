@@ -1,0 +1,57 @@
+ICON 717 1037 73 64
+PANEL 791 705 400 426
+TEXT dy_title 791 706 400 46 Blackpowder Cellars 0
+TEXT dy_secondary_title 791 744 400 32 A Particularly Loud Goodbye 0
+TEXT description_window 791 776 400 75 The powder runs the full length of the high street. So, unfortunately, does the fuse. 0
+FX effects_list 791 851 404 253
+FX building_info_garrison_effects 787 1047 350 57
+FX effect_icon 797 1047 24 24
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+building_information 791 705 400 426
+ building_info_holder 791 705 400 426
+  building_information_holder 791 705 400 426
+   smoke_holder 791 705 400 221
+    panel_smoke_t 797 710 390 216
+   dy_title 791 706 400 46 Blackpowder Cellars
+    hbar 801 738 380 14
+   dy_secondary_title 791 744 400 32 A Particularly Loud Goodbye
+   description_window 791 776 400 75 The powder runs the full length of the high street. So, unfortunately, does the fuse.
+   effects_list 791 851 404 253
+    building_info_generic_entry0 791 851 400 53 [[col:green]][[col:green]]Ammunition +100% for armies defending this settlement[[/col]][[/col]]
+    building_info_generic_entry1 791 904 400 94 [[col:green]][[col:red]]Sacking destroys the Cellars, damages surviving buildings by 50% and costs the looters 25% of their strength. Razing destroys the entire razing army.[[/col]][[/col]]
+    building_info_generic_entry2 791 998 400 53 [[col:red]]Recruitment cost: +5% (local province)[[/col]]
+    building_info_garrison_effects 787 1047 350 57
+     title_parent 787 1047 388 24
+      tx_enables 825 1047 350 24 Provides garrison:
+      effect_icon 797 1047 24 24
+     entry_parent 787 1071 350 33
+      unit_1 787 1071 360 40
+       unit_name 839 1071 308 33 Great Cannons
+       unit_cat_frame 811 1075 26 26
+        unit_category_icon 813 1077 22 22
+       garrison_size 797 1078 20 20 2
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 934 1120 112 3
+      in_progress_comp 934 1120 112 3
+ROW dy_title Blackpowder Cellars
+ROW unit_name Great Cannons
+ROW garrison_size 2
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+ROW dy_title Under-City Discovered! Altdorf
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_great_cannon,wh_main_emp_art_great_cannon,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire cellars cellars nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 580x524+832+818

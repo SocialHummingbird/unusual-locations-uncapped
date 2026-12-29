@@ -397,7 +397,6 @@ do
             local id=tostring(u:command_queue_index())
             if s.trained[id] then return end
             s.trained[id]=true
-            batch.upgrade(u,"ulu_anvil")
             if s.phase=="anvil" and s.count<10 then
                 s.count=s.count+1
                 if s.count==10 then offer(s,r,"anvil") end

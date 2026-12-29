@@ -7,7 +7,8 @@ local lord_scope = "force_to_general_own"
 local field_bonuses = {
     camp = {{ambush, 10}, {stealth, 1, lord_scope}},
     light = {{ambush, -30}, {stealth, -5, lord_scope}},
-    salvage = {{loot, 50, lord_scope}}
+    salvage = {{loot, 50, lord_scope}},
+    company_winds = {{"wh3_main_effect_winds_of_magic_pool_cap", 10}}
 }
 
 local function refresh_lord(lord)
@@ -29,7 +30,10 @@ local function refresh_lord(lord)
             end
         end
         for _, s in pairs(data.sites) do
-            if s.phase == "crown" or s.phase == "exchange" and faction:name() == s.owner then
+            if s.phase == "company" and faction:subculture() == "wh_main_sc_vmp_vampire_counts" then
+                local home = active(s)
+                if home and home:province_name() == province then bonuses.company_winds = 0 end
+            elseif s.phase == "crown" or s.phase == "exchange" and faction:name() == s.owner then
                 local home = active(s)
                 if home and home:province_name() == province then
                     bonuses[s.phase == "crown" and "camp" or "salvage"] = 0
@@ -37,7 +41,7 @@ local function refresh_lord(lord)
             end
         end
     end
-    for _, key in ipairs({"camp", "light", "salvage"}) do
+    for _, key in ipairs({"camp", "light", "salvage", "company_winds"}) do
         local applied = force:has_effect_bundle("ulu_" .. key)
         if bonuses[key] and not applied then
             force_effect(lord, key, bonuses[key], field_bonuses[key])

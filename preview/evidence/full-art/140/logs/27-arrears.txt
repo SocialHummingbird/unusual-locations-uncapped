@@ -1,0 +1,44 @@
+ICON 717 1037 73 64
+PANEL 791 673 400 458
+TEXT dy_title 791 674 400 46 The Unpaid Toll 0
+TEXT dy_secondary_title 791 712 400 32 The Bridge Account 0
+TEXT description_window 791 744 400 116 The bridge was built eight centuries ago. The Dwarfs have brought the original invoice, a set of scales and a very long calculation of the interest. 0
+FX effects_list 791 860 400 244
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+building_information 791 673 400 458
+ building_info_holder 791 673 400 458
+  building_information_holder 791 673 400 458
+   smoke_holder 791 673 400 221
+    panel_smoke_t 797 678 390 216
+   dy_title 791 674 400 46 The Unpaid Toll
+    hbar 801 706 380 14
+   dy_secondary_title 791 712 400 32 The Bridge Account
+   description_window 791 744 400 116 The bridge was built eight centuries ago. The Dwarfs have brought the original invoice, a set of scales and a very long calculation of the interest.
+   effects_list 791 860 400 244
+    building_info_generic_entry0 791 860 400 53 [[col:green]][[col:red]]The collectors take 40% of this region’s building income per turn[[/col]][[/col]]
+    building_info_generic_entry1 791 913 400 32 [[col:yellow]]Gold collected 0/2,000[[/col]]
+    building_info_generic_entry2 791 945 400 53 [[col:green]][[col:yellow]]A dilemma follows when the collectors have taken 2,000 gold[[/col]][[/col]]
+    building_info_generic_entry3 791 998 400 53 [[col:green]][[col:yellow]]If the last Dwarf faction you know dies out, the collectors leave and return your gold[[/col]][[/col]]
+    building_info_generic_entry4 791 1051 400 53 [[col:green]][[col:green]]Movement range −50% for enemy armies starting here[[/col]][[/col]]
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 910 1120 160 3
+      in_progress_comp 910 1120 160 3
+ROW dy_title The Unpaid Toll
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire arrears arrears nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 580x561+832+781

@@ -1,0 +1,48 @@
+ITEM events 898 599 435 133 none
+ITEM event_layouts 898 599 380 1285 none
+ITEM dilemma_active 898 599 1080 723 NewState
+ITEM dilemma 548 255 1080 723 NewState
+ITEM background 558 255 1292 1138 NewState
+ITEM main_holder 788 255 1447 702 NewState
+ITEM title_holder 788 255 1060 249 NewState
+ITEM panel_smoke_t 558 263 1060 216 default
+ITEM panel_title 738 230 700 59 NewState
+ITEM button_txt 878 234 420 51 active A Knock from Inside
+ITEM pic_holder 818 295 540 216 NewState
+ITEM dy_event_picture 898 294 380 214 NewState
+ITEM dy_movie_frame 898 294 380 214 NewState
+ITEM pic_frame 897 293 382 216 NewState
+ITEM spacer 788 506 600 12 default
+ITEM details_holder 838 518 810 227 NewState
+ITEM dy_details_text 838 524 500 180 MainState
+ITEM dy_description 838 574 500 69 MainState The footman empties the third flask. From inside the coach come three sharp knocks. He hands you the key.
+ITEM stroke_wh3 838 519 500 180 default
+ITEM dilemma_list 568 690 1040 288 NewState
+ITEM CcoCdirEventsDilemmaChoiceDetailRecordulu_coachFIRST 588 705 500 217 wh3
+ITEM choice_button 638 715 400 51 active
+ITEM button_txt 675 715 325 51 active Open the door
+ITEM payload_list 638 756 400 161 NewState
+ITEM CcoCampaignPayloadInfoEntry3337967120 638 756 418 161 default [[col:green]]Gain three Heroes: a Vampire (Death), a Wight King and a Banshee.  The Black Coach stays in the garrison. Vampiric corruption rises to +10 per turn. Control: −5. Diplomatic relations: −5 with all Order factions.[[/col]]
+ITEM CcoCdirEventsDilemmaChoiceDetailRecordulu_coachSECOND 1088 705 500 258 wh3
+ITEM choice_button 1138 715 400 51 active
+ITEM button_txt 1175 715 325 51 active Burn the coach
+ITEM payload_list 1138 756 400 202 NewState
+ITEM CcoCampaignPayloadInfoEntry2820869632 1138 756 418 202 default [[col:green]]Remove 100 Vampiric corruption across the province. Unlock one regiment of Keepers of the Pyre for recruitment.  The Remains give −5 Corruption and +5 Control. A Witch Hunter and priests of Sigmar and Ulric replace the Coach in the garrison. New Lords and Heroes here gain Keepers of the Vigil.[[/col]]
+
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach coach ulu_coach 3 nil 67000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+
+CROP 1290x899+635+261
+
+CHOICE 2
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach remains nil nil 3 nil 67000
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+CURRENT nil nil nil 3 nil nil

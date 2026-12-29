@@ -1,0 +1,64 @@
+
+selected 1002 ulu_luna 243.69999694824 519.77355957031 -100.14999389648 0
+ui 1001 487 1019 60 130 active
+ui unit_cat_frame 499 1113 36 36 default
+ui 1002 547 1019 60 130 selected
+ui unit_cat_frame 559 1113 36 36 default
+ui 1003 607 1019 60 130 active
+ui unit_cat_frame 619 1113 36 36 default
+ui 1004 667 1019 60 130 active
+ui unit_cat_frame 679 1113 36 36 default
+ui 1005 727 1019 60 130 active
+ui unit_cat_frame 739 1113 36 36 default
+ui 1006 787 1019 60 130 active
+ui unit_cat_frame 799 1113 36 36 renown
+ui 1007 847 1019 60 130 active
+ui unit_cat_frame 859 1113 36 36 default
+ui 1008 907 1019 60 130 active
+ui unit_cat_frame 919 1113 36 36 default
+ui 1009 967 1019 60 130 active
+ui unit_cat_frame 979 1113 36 36 default
+ui 1010 1027 1019 60 130 active
+ui unit_cat_frame 1039 1113 36 36 elector_counts
+ui 1011 1087 1019 60 130 active
+ui unit_cat_frame 1099 1113 36 36 renown
+ui 1012 1147 1019 60 130 active
+ui unit_cat_frame 1159 1113 36 36 default
+ui 1013 1207 1019 60 130 active
+ui unit_cat_frame 1219 1113 36 36 default
+ui 1014 1267 1019 60 130 active
+ui unit_cat_frame 1279 1113 36 36 default
+ui 1015 1327 1019 60 130 active
+ui unit_cat_frame 1339 1113 36 36 default
+ui 1016 1387 1019 60 130 active
+ui unit_cat_frame 1399 1113 36 36 renown
+ui 1017 1447 1019 60 130 active
+ui unit_cat_frame 1459 1113 36 36 renown
+ui 1018 1507 1019 60 130 active
+ui unit_cat_frame 1519 1113 36 36 renown
+ui 1019 1567 1019 60 130 active
+ui unit_cat_frame 1579 1113 36 36 default
+ui 1038 1627 1019 60 130 active
+ui unit_cat_frame 1639 1113 36 36 default
+ui info_panel_parent 10 350 267 574 NewState
+ui tx_unit-type -1 347 290 30 default Luna
+ui custom_name_display 11 387 240 30 NewState Wizard
+ui unit_cat_frame 11 385 34 34 default
+ui dy_men 8 535 100 24 small 1 (1)
+ui dy_title 8 560 275 34 NewState Stats
+ui stat_name 37 595 168 24 default  Armour
+ui dy_value 206 595 21 24 green 35
+ui stat_name 37 620 168 24 default  Leadership
+ui dy_value 206 620 21 24 green 79
+ui stat_name 37 645 168 24 default  Speed
+ui dy_value 206 645 21 24 green 71
+ui stat_name 37 670 153 24 default  Melee Attack
+ui dy_value 206 670 21 24 default 55
+ui stat_name 37 695 168 24 default  Melee Defence
+ui dy_value 206 695 21 24 default 55
+ui stat_name 37 720 143 24 default  Weapon Strength
+ui dy_value 196 720 31 24 default 413
+ui stat_name 37 745 168 24 default  Charge Bonus
+ui dy_value 206 745 21 24 green 60
+ui dy_title 8 772 275 34 NewState Abilities
+ui ability_list 9 807 290 69 NewState

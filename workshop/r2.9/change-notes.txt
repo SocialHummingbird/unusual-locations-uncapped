@@ -1,0 +1,9 @@
+r2.9 · Keepers of the Pyre
+
+Keep a copy of your save before upgrading. Loading an r2.8 campaign removes the old training upgrades from Unusual Locations. Your regiments keep their ranks and faction upgrades. Existing units and characters won’t gain the new training retrospectively.
+
+The province supplying a local recruitment order now determines the regiment’s training. Some locations also teach newly recruited Lords and Heroes traits that benefit the armies they serve.
+
+Burn the Black Coach and you can hire the Keepers of the Pyre, even if you subsequently lose the town. The Carrion Exchange offers a choice of three Magic Standards. You can still sell as many of the wagons as you like. Dismissing the Second Muster earns you the Quartermaster’s Ledger.
+
+There are new discovery paintings and building icons for 66 locations, four new or revised unit cards and new pictures for all 70 locations in the gallery. Each of the five Regiments of Renown follows the location where you can earn it.

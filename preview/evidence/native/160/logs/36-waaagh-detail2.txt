@@ -1,0 +1,14 @@
+ICON 621 929 73 64
+PANEL 695 313 400 710
+TEXT dy_title 695 314 400 47 Long Range Waaagh! 0
+TEXT dy_secondary_title 695 353 400 31 Da Test Pilots 0
+TEXT description_window 695 384 400 71 Both batteries have agreed a range. Nobody has thought to tell the village in between. 0
+FX effects_list 695 455 404 541
+FX building_info_garrison_effects 691 844 350 152
+FX effect_icon 701 844 24 24
+tooltip_docker 1739 1080 245 36 NewState
+effect_bundle_tooltip_hover 1190 7 24 24 default
+tooltip_default 948 573 424 88 NewState [[img:ui/campaign ui/effect_bundles/general_ability.png]][[/img]] Trait gained: Goblinoid Ballistics
+description_window 695 384 400 71 MainState Both batteries have agreed a range. Nobody has thought to tell the village in between.
+
+CROP 996x943+788+390

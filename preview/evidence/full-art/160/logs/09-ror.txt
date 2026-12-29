@@ -1,0 +1,25 @@
+HOVER 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 8 510
+unit_information -2 255 293 601 NewState
+tx_unit-type -2 261 290 31 default Keepers of the Pyre
+mercenary_display 651 422 680 482 NewState
+ulu_bst_inf_witnesses_mercenary 666 449 87 184 active
+ulu_grn_mon_crag_eater_mercenary 747 449 87 184 active
+ulu_emp_veh_last_tram_mercenary 828 449 87 184 active
+ulu_grn_veh_last_lap_mercenary 909 449 87 184 active
+ulu_emp_inf_keepers_of_the_pyre_mercenary 990 449 87 184 inactive
+ulu_strike_diver 612 868 40 47 NewState
+tooltip_default 1061 551 383 115 NewState Keepers of the Pyre [[col:red]]Cannot recruit unit.[[/col]] [[col:red]]This unit has already been re
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 64428
+RIGHT tram false 0 true
+RIGHT derby false 0 true
+RIGHT nest false 0 true
+RIGHT coach false 0 true
+RIGHT altar false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+POOL tram ulu_emp_veh_last_tram
+POOL derby ulu_grn_veh_last_lap
+POOL altar ulu_bst_inf_witnesses
+UNIT 122 8098 ulu_emp_inf_keepers_of_the_pyre  0 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 0
+
+CROP 2560x1440+0+0

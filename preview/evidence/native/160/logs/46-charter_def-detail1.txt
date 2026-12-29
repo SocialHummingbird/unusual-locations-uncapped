@@ -1,0 +1,14 @@
+ICON 621 929 73 64
+PANEL 695 617 400 406
+TEXT dy_title 695 618 400 47 Dark Elf Quarter 0
+TEXT dy_secondary_title 695 657 400 31 A Street of Their Own 0
+TEXT description_window 695 688 400 71 The fletchers have asked for a lock on the well. They have supplied their own key. 0
+FX effects_list 695 759 404 237
+FX building_info_garrison_effects 691 940 350 56
+FX effect_icon 701 940 24 24
+tooltip_docker 1739 1080 245 36 NewState
+effect_bundle_tooltip_hover 1190 7 24 24 default
+tooltip_default 948 828 382 88 NewState [[img:ui/campaign ui/effect_bundles/army.png]][[/img]] Training is fixed when the order is placed. T
+description_window 695 688 400 71 MainState The fletchers have asked for a lock on the well. They have supplied their own key.
+
+CROP 942x550+788+783

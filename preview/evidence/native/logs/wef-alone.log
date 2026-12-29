@@ -1,0 +1,218 @@
+first tick wh_dlc05_wef_argwylon
+GAME wh_dlc05_wef_argwylon 1 wh3_main_combi_region_waterfall_palace 6000 trial
+served 467
+191 wh_dlc05_wef_durthu wh3_main_combi_region_karak_norn false 525 584
+OWN wh3_main_combi_region_waterfall_palace wh_dlc05_wef_argwylon
+0 wh_dlc05_wef_settlement_major_main_1
+1 wh_dlc16_wef_tree_spirits_drycha_1
+2 empty
+3 empty
+4 empty
+5 empty
+6 empty
+7 empty
+8 empty
+9 empty
+START wh3_main_combi_region_karak_norn 191
+province wh3_main_combi_region_waterfall_palace wh_dlc05_wef_argwylon
+UNIT 191 886 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 892 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+ok
+UNIT 191 886 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+OFFER 886 wh2_dlc16_wef_upgrade_aspect_birch_dryad true
+OFFER 886 wh2_dlc16_wef_upgrade_aspect_oak_dryad true
+OFFER 886 wh2_dlc16_wef_upgrade_aspect_willow_dryad true
+UNIT 191 892 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+OFFER 892 wh2_dlc16_wef_upgrade_aspect_birch_dryad true
+OFFER 892 wh2_dlc16_wef_upgrade_aspect_oak_dryad true
+OFFER 892 wh2_dlc16_wef_upgrade_aspect_willow_dryad true
+ok
+ACCEPT
+ACCEPT
+destination 191 512 559
+ok
+191 wh_dlc05_wef_durthu wh3_main_combi_region_waterfall_palace false 512 559
+ok
+button_recruitment 1027 1163 55 55 active
+ok
+ok
+SAVED wef-start
+CLICK ^button_recruitment$ 1 button_recruitment active 1001 1163
+ok
+wh_dlc05_wef_inf_dryads_0_recruitable 789 714 87 184 active
+wh_dlc05_wef_inf_glade_guard_0_recruitable 870 714 87 184 active
+QUEUE 1 0 0 51000
+ok
+wh_dlc05_wef_inf_dryads_0_recruitable 789 714 87 184 active
+ok
+wh_dlc05_wef_inf_dryads_0_recruitable 789 714 87 184 hover
+CLICK dryads_0_recruitable$ 1 wh_dlc05_wef_inf_dryads_0_recruitable hover 789 714
+ok
+QUEUE 1 1 0 50450
+QueuedLandUnit 0 1248 1022 60 130 queued
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 1001 1163
+SITE wh3_main_combi_region_waterfall_palace ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_waterfall_palace
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 1001 1163
+ok
+wh_dlc05_wef_inf_dryads_0_recruitable 789 714 87 184 active
+ok
+wh_dlc05_wef_inf_dryads_0_recruitable 789 714 87 184 hover
+CLICK dryads_0_recruitable$ 1 wh_dlc05_wef_inf_dryads_0_recruitable hover 789 714
+ok
+QUEUE 1 2 0 49900
+QueuedLandUnit 0 1248 1022 60 130 queued
+QueuedLandUnit 1 1308 1022 60 130 queued
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 1001 1163
+ok
+ok
+SAVED wef-orders
+player wh_dlc05_wef_argwylon 1
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 1 wh_dlc05_wef_argwylon
+COMPLETED 2 wh_dlc05_wef_inf_dryads_0 9242 province_recruitment 0
+COMPLETED 2 wh_dlc05_wef_inf_dryads_0 9243 province_recruitment 0
+LOCALTURN 2 wh_dlc05_wef_argwylon
+REVIEW wh3_main_combi_region_waterfall_palace wh_dlc05_wef_argwylon ribs bones nil nil 0 nil 51427
+ok
+UNIT 191 886 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 892 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 9242 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 9243 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 84,35,25,65,43,18,40,-,-,-,-,-,- 0
+QUEUE 2 0 0 51427
+ok
+ok
+ACCEPT
+LandUnit 0 768 1022 wh_dlc05_wef_cha_durthu_0 nil
+LandUnit 1 828 1022 wh_dlc05_wef_inf_dryads_0 nil
+LandUnit 2 888 1022 wh_dlc05_wef_inf_dryads_0 nil
+LandUnit 3 948 1022 wh_dlc05_wef_inf_dryads_0 nil
+LandUnit 4 1008 1022 wh_dlc05_wef_inf_dryads_0 nil
+LandUnit 5 1068 1022 wh_dlc05_wef_inf_glade_guard_0 nil
+LandUnit 6 1128 1022 wh_dlc05_wef_inf_glade_guard_0 nil
+LandUnit 7 1188 1022 wh_dlc05_wef_mon_treeman_0 nil
+LandUnit 8 1248 1022 wh_dlc05_wef_mon_treekin_0 nil
+LandUnit 9 1308 1022 wh_dlc05_wef_mon_treekin_0 nil
+button_purchase_unit_upgrades 1119 1163 55 55 active
+ok
+ok
+SAVED wef-pre-aspects
+CLICK ^button_purchase_unit_upgrades$ 1 button_purchase_unit_upgrades active 1119 1163
+ok
+CcoUnitPurchasableEffectRecordwh2_dlc16_wef_upgrade_aspect_birch_dryad 974 505 506 226 active
+CcoUnitPurchasableEffectRecordwh2_dlc16_wef_upgrade_aspect_oak_dryad 974 743 506 246 active
+CcoUnitPurchasableEffectRecordwh2_dlc16_wef_upgrade_aspect_willow_dryad 974 1001 506 246 active
+tx_aspects_disclaimer 696 896 260 46 default
+scrap_upgrades 449 537 1278 508 NewState
+units_panel_scrap_upgrades 672 452 832 508 NewState
+tx_scrap_upgrades 1047 443 81 30 default
+scrap_upgrades_list_box 678 494 820 460 NewState
+scrap_upgrades_parent 956 494 538 444 NewState
+CcoUnitPurchasableEffectRecordwh2_dlc16_wef_upgrade_aspect_birch_dryad 974 505 506 226 active
+CcoUnitPurchasableEffectRecordwh2_dlc16_wef_upgrade_aspect_oak_dryad 974 743 506 246 active
+CcoUnitPurchasableEffectRecordwh2_dlc16_wef_upgrade_aspect_willow_dryad 974 1001 506 246 active
+button_upgrade_we 690 847 274 51 inactive
+warband_upgrades_docker 805 959 566 1 NewState
+upgrade_effect_icon 832 1106 27 22 available
+scrap_upgrades_frame 828 1022 60 130 available
+upgrade_effect_icon 892 1106 27 22 available
+scrap_upgrades_frame 888 1022 60 130 available
+upgrade_effect_icon 952 1106 27 22 available
+scrap_upgrades_frame 948 1022 60 130 selected
+upgrade_effect_icon 1012 1106 27 22 available
+scrap_upgrades_frame 1008 1022 60 130 selected
+upgrade_effect_icon 1192 1106 27 22 available
+scrap_upgrades_frame 1188 1022 60 130 available
+upgrade_effect_icon 1252 1106 27 22 available
+scrap_upgrades_frame 1248 1022 60 130 available
+upgrade_effect_icon 1312 1106 27 22 available
+scrap_upgrades_frame 1308 1022 60 130 available
+button_purchase_unit_upgrades 1119 1163 55 55 selected
+ok
+BALANCE 51427
+UNIT 191 886 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 892 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 9242 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 9243 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 84,35,25,65,43,18,40,-,-,-,-,-,- 0
+scrap_upgrades_frame 828 1022 60 130 available
+scrap_upgrades_frame 888 1022 60 130 available
+scrap_upgrades_frame 948 1022 60 130 selected
+scrap_upgrades_frame 1008 1022 60 130 selected
+scrap_upgrades_frame 1188 1022 60 130 available
+scrap_upgrades_frame 1248 1022 60 130 available
+scrap_upgrades_frame 1308 1022 60 130 available
+ok
+CLICK aspect_birch_dryad$ 1 CcoUnitPurchasableEffectRecordwh2_dlc16_wef_upgrade_aspect_birch_dryad active 974 505
+ok
+button_upgrade_we 690 847 274 51 active
+CLICK ^button_upgrade_we$ 1 button_upgrade_we active 690 847
+ok
+BALANCE 51127
+UNIT 191 886 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 892 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 9242 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 60,35,25,65,47.300003051758,18,48,-,-,-,-,-,- 1 wh2_dlc16_wef_upgrade_aspect_birch_dryad
+UNIT 191 9243 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 84,35,25,65,47.300003051758,18,48,-,-,-,-,-,- 1 wh2_dlc16_wef_upgrade_aspect_birch_dryad
+scrap_upgrades_frame 828 1022 60 130 available
+scrap_upgrades_frame 888 1022 60 130 available
+scrap_upgrades_frame 948 1022 60 130 selected
+scrap_upgrades_frame 1008 1022 60 130 selected
+scrap_upgrades_frame 1188 1022 60 130 available
+scrap_upgrades_frame 1248 1022 60 130 available
+scrap_upgrades_frame 1308 1022 60 130 available
+ok
+CLICK aspect_oak_dryad$ 1 CcoUnitPurchasableEffectRecordwh2_dlc16_wef_upgrade_aspect_oak_dryad active 974 743
+ok
+button_upgrade_we 690 847 274 51 active
+CLICK ^button_upgrade_we$ 1 button_upgrade_we active 690 847
+ok
+BALANCE 50827
+UNIT 191 886 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 892 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 9242 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 80,35,25,65,38.700000762939,18,40,-,-,-,-,-,- 1 wh2_dlc16_wef_upgrade_aspect_oak_dryad
+UNIT 191 9243 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 104,35,25,65,38.700000762939,18,40,-,-,-,-,-,- 1 wh2_dlc16_wef_upgrade_aspect_oak_dryad
+scrap_upgrades_frame 828 1022 60 130 available
+scrap_upgrades_frame 888 1022 60 130 available
+scrap_upgrades_frame 948 1022 60 130 selected
+scrap_upgrades_frame 1008 1022 60 130 selected
+scrap_upgrades_frame 1188 1022 60 130 available
+scrap_upgrades_frame 1248 1022 60 130 available
+scrap_upgrades_frame 1308 1022 60 130 available
+ok
+CLICK ^button_purchase_unit_upgrades$ 1 button_purchase_unit_upgrades selected 1119 1163
+UNIT 191 886 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+OFFER 886 wh2_dlc16_wef_upgrade_aspect_birch_dryad true
+OFFER 886 wh2_dlc16_wef_upgrade_aspect_oak_dryad true
+OFFER 886 wh2_dlc16_wef_upgrade_aspect_willow_dryad true
+UNIT 191 892 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+OFFER 892 wh2_dlc16_wef_upgrade_aspect_birch_dryad true
+OFFER 892 wh2_dlc16_wef_upgrade_aspect_oak_dryad true
+OFFER 892 wh2_dlc16_wef_upgrade_aspect_willow_dryad true
+UNIT 191 9242 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 80,35,25,65,38.700000762939,18,40,-,-,-,-,-,- 1 wh2_dlc16_wef_upgrade_aspect_oak_dryad
+OFFER 9242 wh2_dlc16_wef_upgrade_aspect_birch_dryad true
+OFFER 9242 wh2_dlc16_wef_upgrade_aspect_oak_dryad false
+OFFER 9242 wh2_dlc16_wef_upgrade_aspect_willow_dryad true
+UNIT 191 9243 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 104,35,25,65,38.700000762939,18,40,-,-,-,-,-,- 1 wh2_dlc16_wef_upgrade_aspect_oak_dryad
+OFFER 9243 wh2_dlc16_wef_upgrade_aspect_birch_dryad true
+OFFER 9243 wh2_dlc16_wef_upgrade_aspect_oak_dryad false
+OFFER 9243 wh2_dlc16_wef_upgrade_aspect_willow_dryad true
+ok
+ok
+SAVED wef-oak
+AI_ASPECTS 16 8 73 nil
+GARRISON_OPTION wh2_dlc16_wef_upgrade_aspect_willow_treekin 2
+GARRISON_OPTION wh2_dlc16_wef_upgrade_aspect_birch_treekin 2
+GARRISON_OPTION wh2_dlc16_wef_upgrade_aspect_oak_treekin 2
+GARRISON_OPTION wh2_dlc16_wef_upgrade_aspect_oak_dryad 2
+GARRISON_OPTION wh2_dlc16_wef_upgrade_aspect_birch_dryad 2
+GARRISON_OPTION wh2_dlc16_wef_upgrade_aspect_willow_dryad 2
+CLEARED bones true
+UNIT 191 886 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 892 wh_dlc05_wef_inf_dryads_0  0 60,35,25,65,43,18,40,-,-,-,-,-,- 0
+UNIT 191 9242 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 80,35,25,65,38.700000762939,18,40,-,-,-,-,-,- 1 wh2_dlc16_wef_upgrade_aspect_oak_dryad
+UNIT 191 9243 wh_dlc05_wef_inf_dryads_0 province_recruitment 0 104,35,25,65,38.700000762939,18,40,-,-,-,-,-,- 1 wh2_dlc16_wef_upgrade_aspect_oak_dryad
+ok

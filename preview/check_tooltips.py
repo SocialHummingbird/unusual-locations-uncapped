@@ -4,10 +4,13 @@ from hashlib import sha256
 import json
 import re
 
-from locations import ALIGNMENT, EFFECTS, LOCATIONS, OUTCOMES, TRAINING
+from locations import ALIGNMENT, ATTRITION, EFFECTS, LOCATIONS, OUTCOMES, TRAINING
 from records import read_table
 from tooltips import EXPENSIVE, SCOPE
 from events import DILEMMAS
+from exchange import STANDARDS
+import check_native as native
+import ledger
 
 
 # Earlier releases used the native chance notice even for guaranteed events.
@@ -15,6 +18,122 @@ EVENT = "wh3_main_minor_cults_chance_of_event_dummy"
 # The native effect is signed. Its amount is added to each corruption type.
 REDUCTION = "wh3_main_effect_corruption_reduction_buildings"
 CORRECTIONS = {"ulu_pilgrims_1": 2, "ulu_chapel_1": 2, "ulu_charter_lzd_1": 8}
+
+
+def check_location_review(root, files, scripts, read_text):
+    """Keep each location's editorial changes separate from gameplay and the other sites."""
+    release = root / "dist-preview/r2.8/uncapped_unusual_locations.pack"
+    pilot = json.loads((root / "art/pilot/exports.json").read_text())
+    assert sha256(release.read_bytes()).hexdigest() == pilot["pack_sha256"]
+    baseline = dict(scripts(release, 3, re.compile(".*")))
+    loc = "text/db/uncapped_unusual_locations.loc"
+    changes = {"ancillaries", "ancillary_info", "ancillary_types", "effect_bundles", "ancillary_to_effects",
+               "armed_citizenry_units_to_unit_groups_junctions", "units_to_groupings_military_permissions",
+               "effect_bundles_to_effects_junctions", "building_effects_junction", "effects", "effects_additional_tooltip_details",
+               "campaign_payload_ui_details", "cdir_events_dilemma_choice_details",
+               "cdir_events_dilemma_option_junctions", "cdir_events_dilemma_payloads", "dilemmas"}
+    def table(name):
+        return f"db/{name}_tables/uncapped_unusual_locations"
+    from keepers import files as equipment
+    from locations import KEEPERS, LAPS, WYVERN
+    changes.update(native.CHANGED)
+    assert {k for k in baseline if k not in files} == set(map(table, native.RETIRED))
+    added = {path for path, data in equipment()} | {f"ui/units/icons/{KEEPERS}.png"}
+    assert files.keys() == baseline.keys() - set(map(table, native.RETIRED)) | added | set(map(table, native.NEW_TABLES)) | {x.icon for x in STANDARDS} | {ledger.ICON,
+        table("ancillary_to_included_agents"), table("banners"), table("banners_permitted_unit_sets")}
+    art = {f"ui/{folder}/{site.icon}.png" for site in LOCATIONS if site.key in native.SITES
+           for folder in ("buildings/icons", "eventpics/all")}
+    art.update(f"ui/units/icons/{key}.png" for key in (WYVERN, LAPS))
+    assert len(art) == 26
+    assert {k for k in baseline.keys() & files.keys() if baseline[k] != files[k]} == art | {
+        loc, "ui/eventpics/all/ulu_last_loaf.png", "ui/buildings/icons/ulu_last_loaf.png",
+        "ui/eventpics/all/ulu_carrion_exchange.png", "ui/buildings/icons/ulu_carrion_exchange.png",
+        "ui/eventpics/all/ulu_crooked_observatory.png", "ui/buildings/icons/ulu_crooked_observatory.png",
+        "ui/eventpics/all/ulu_second_muster.png", "ui/buildings/icons/ulu_second_muster.png",
+        "ui/eventpics/all/ulu_shrine_of_stromfels.png", "ui/buildings/icons/ulu_shrine_of_stromfels.png",
+        "ui/eventpics/all/ulu_gnoblar_scrapheap.png", "ui/buildings/icons/ulu_gnoblar_scrapheap.png",
+        "script/campaign/mod/uncapped_unusual_locations.lua", *map(table, changes),
+    }
+    # Preserve all other records, including the payload IDs of later sites.
+    def related(row):
+        if row == ("wh_main_vmp_cha_wight_king_0", "wh3_main_rogue_minor_cults"):
+            return True
+        if any(isinstance(x, str) and x.startswith(("ulu_muster", "ulu_company_", ledger.KEY, "ulu_arrears",
+                                                   "ulu_tip_company_winds")) for x in row):
+            return True
+        return any(isinstance(x, str) and x.startswith(("ulu_exchange_", "ulu_tip_exchange_", "ulu_tip_wagons", "ulu_tip_decision_exchange",
+                   "ulu_last_stand", "ulu_butchers_colours", "ulu_marksman")) for x in row)
+    for name in changes:
+        def unchanged(pack):
+            return Counter(r for r in read_table(pack[table(name)], name)
+                           if not related(r) and not native.touched_row(name, r))
+        before, after = unchanged(baseline), unchanged(files)
+        # The Scrapheap loses its early outcome row and gains an eye on the battle rule.
+        if name in ("effects", "building_effects_junction"):
+            idx = 0 if name == "effects" else 1
+            removed, = (row for row in before if row[idx] == "ulu_tip_finished")
+            assert name == "effects" or removed[0] == "ulu_scrap_1"
+            before[removed] -= 1
+        if name == "effects_additional_tooltip_details":
+            added, = (row for row in after if row[0] == "ulu_tip_scrap_battle")
+            after[added] -= 1
+        assert before == after, (name, list(before - after)[:2], list(after - before)[:2])
+    old, new = read_text(baseline[loc]), read_text(files[loc])
+    assert old.keys() - new.keys() == native.REMOVED | {"effects_description_ulu_tip_finished"}
+    def revised_text(k):
+        if native.touched_text(k):
+            return True
+        if any(key in k for key in ("ulu_muster", "ulu_intro_muster", "ulu_tip_decision_muster", ledger.KEY,
+                                     "ulu_company", "ulu_arrears", "ulu_tip_company_winds")):
+            return True
+        return "ulu_exchange" in k or "ulu_intro_exchange" in k or "ulu_tip_exchange_" in k or k in {
+            "effects_description_ulu_tip_wagons", "effects_description_ulu_tip_decision_exchange"
+        } or any("ulu_" + item.key in k for item in STANDARDS)
+    assert {k for k in new.keys() - old.keys() if not revised_text(k)} == {
+        "effects_additional_tooltip_details_localised_description_ulu_tip_scrap_battle"}
+    changed = {k for k in old.keys() & new.keys() if old[k] != new[k] and not revised_text(k)}
+    assert new["building_short_description_texts_short_description_ulu_muster_1"] == old["building_short_description_texts_short_description_ulu_muster_1"]
+    assert new["building_chains_chain_tooltip_ulu_company"] == "Undead Mercenaries"
+    assert "headstones" in new["incidents_localised_description_ulu_intro_muster"]
+    assert "2,000 gold" in new["effects_description_ulu_tip_decision_muster"]
+    assert "third" in new["cdir_events_dilemma_choice_details_localised_choice_label_ulu_muster_lastFIRST"]
+    flavour = "building_short_description_texts_short_description_ulu_beacon_1"
+    encyclopedia = "building_chains_encyclopedia_description_ulu_beacon"
+    discovery = "incidents_localised_description_ulu_intro_beacon"
+    effect = "effects_description_ulu_tip_wrecks"
+    detail = "effects_additional_tooltip_details_localised_description_ulu_tip_wrecks"
+    loaf = "incidents_localised_description_ulu_intro_loaf"
+    offer = "effects_description_ulu_tip_decision_loaf"
+    later = "effects_description_ulu_tip_follow_up"
+    observatory = "incidents_localised_description_ulu_intro_observatory"
+    alignment_detail = "effects_additional_tooltip_details_localised_description_ulu_tip_alignment"
+    expected = {flavour, encyclopedia, discovery, effect, detail, loaf, offer, later,
+                observatory, alignment_detail, "effects_description_ulu_tip_alignment", "effects_description_ulu_tip_winds"}
+    expected.update({"incidents_localised_description_ulu_intro_stromfels",
+                     "incidents_localised_description_ulu_stromfels", "effects_description_ulu_tip_blessing",
+                     "effects_description_ulu_tip_departure", "effects_additional_tooltip_details_localised_description_ulu_tip_blessing"})
+    expected.update({"incidents_localised_description_ulu_intro_scrap", "incidents_localised_description_ulu_launcher",
+                     "effects_description_ulu_tip_scrap", "effects_description_ulu_tip_scrap_battle",
+                     "effects_description_ulu_progress_chance"})
+    for phase in ("loaf", "free"):
+        short = f"building_short_description_texts_short_description_ulu_{phase}_1"
+        chain = f"building_chains_encyclopedia_description_ulu_{phase}"
+        expected.update((short, chain))
+        assert new[short] == new[chain] and new[short] not in new[loaf]
+    assert changed == expected, sorted(changed ^ expected)
+    assert len(new[loaf].split("\n\n")) == 2 and "watch" in new[loaf] and "first bill" in new[loaf]
+    assert "10–20 turns after the offer is accepted" in new[later]
+    assert new[flavour] == new[encyclopedia] and new[flavour] not in new[discovery]
+    assert len(new[discovery].split("\n\n")) == 3 and "%" not in new[discovery]
+    assert f"{ATTRITION}%% attrition per turn" in new[effect]
+    assert "all armies in the neighbouring sea region (excluding armies in port)" in new[effect]
+    assert "faction’s turn" in new[detail] and "Temple of Manann" in new[detail]
+    assert len(new[observatory].split("\n\n")) == 2 and new[observatory].endswith("the discovery appears to be mutual.")
+    assert "%" not in new[observatory] and new["building_short_description_texts_short_description_ulu_observatory_1"] not in new[observatory]
+    assert all(term in new[alignment_detail] for term in ("single roll", "0 Tzeentch corruption", "Warriors of Chaos",
+               "Norsca", "Beastmen", "Daemons of Chaos", "Tzeentch and Chaos Dwarfs"))
+    print("PASS  r2.8 differences confined to the reviewed sites, twelve training sites and Keepers.")
+    return baseline
 
 
 def check_main_notices(effects, texts, tables, script):
@@ -49,7 +168,19 @@ def check_main_notices(effects, texts, tables, script):
     main("sawbones","operation","50%","ten","permanent")
     main("footprint","stamp","3%","1%","tier-zero")
     main("chains","break_chains","5%","ten turns","immunity")
-    assert automatic.keys() | choices.keys() | seven == {row[0] for row in tables["character_traits"]}
+    teaching = {"ulu_" + trait for trait in native.LESSONS}
+    assert automatic.keys() | choices.keys() | seven | teaching == {row[0] for row in tables["character_traits"]}
+    for kind, phase, lord, hero in native.TEACHERS:
+        keys = {"coach": "vigil_training", "workshop": "range", "nest": "wyvern_training",
+                "ice": "mammoth_training", "range": "gun_damage", "pilgrims": "chapel_training",
+                "pit": "pit_training", "refugees": "poison" if phase == "charter_def" else "stalk",
+                "derby": "race_training_40" if phase == "circuit" else "race_training_20"}
+        key = keys[kind]
+        row = main(phase, key, "recruited", "province")
+        eye = texts["effects_additional_tooltip_details_localised_description_ulu_tip_" + key]
+        for role, lesson in (("Lord", lord), ("Hero", hero)):
+            if lesson:
+                assert role in row and native.LESSONS[lesson].title in row + eye, (phase, lesson)
     for trait, (place, key, *terms) in automatic.items():
         name = texts["character_trait_levels_onscreen_name_" + trait]
         main(place, key, name, "trait", *terms, condition="SkavenCorruption100" if place == "burrow" else "")
@@ -71,13 +202,47 @@ def check_main_notices(effects, texts, tables, script):
     main("blackgrave","lady_grave","The Blessing of the Lady","trait","75 Control","5%","20%","Bretonnian")
     main("cellars","fuse","Razing","entire","50%","25%")
     main("inn","yarn","−15","+15","each turn")
-    main("stromfels", "blessing", "trait", "Seafarer", "Master & Commander", "province")
+    main("stromfels", "blessing", "start of your turn", "one of your Lords", "this province", "traits associated with this location")
+    main("stromfels", "departure", "This location will then be removed")
     main("akshina", "training", "trait", "Assassin Training", *(f"{p}%" for p in TRAINING))
-    warning = main("observatory", "alignment", f"{ALIGNMENT}%", "turn", "+100 Tzeentch corruption",
-                   "one turn", "susceptible Lords", "armies", "this region", "trait",
-                   "Corrupted by Tzeentch", "enemies")
+    warning = main("observatory", "alignment", "An Unfortunate Alignment", f"{ALIGNMENT}% chance at the start of your turn",
+                   "Tzeentch corruption to surge", "Lords in this region", "negative trait")
     assert warning.count("%") == 1 and "province" not in warning and "50" not in warning
-    main("observatory", "winds", "+30", "five turns", condition="TzeentchCorruption50")
+    main("observatory", "winds", "+30 for 5 turns", "your armies starting their turn in this region",
+         condition="TzeentchCorruption50")
+    # Check every pre-event surface, including the eye and the discovery popup.
+    for place in ("stromfels", "observatory"):
+        early = [texts["incidents_localised_description_ulu_intro_" + place],
+                 texts["building_short_description_texts_short_description_ulu_" + place + "_1"]]
+        for key in effects(place):
+            early.extend(texts.get(prefix + "ulu_tip_" + key, "") for prefix in (
+                "effects_description_", "effects_additional_tooltip_details_localised_description_"))
+        for phrase in ("Seafarer", "Master & Commander", "movement range", "leadership", "melee attack",
+                       "Corrupted by Tzeentch", "100 Tzeentch", "+100", "for 1 turn"):
+            assert phrase.lower() not in "\n".join(early).lower(), (place, phrase)
+    assert "due in on Thursday" in texts["incidents_localised_description_ulu_intro_stromfels"]
+    blessing = texts["incidents_localised_description_ulu_stromfels"]
+    assert all(x in blessing for x in ("{{CcoCampaignEventIncident:FirstTargetName}}", "Seafarer", "Master & Commander", "full rank"))
+    eye = "effects_additional_tooltip_details_localised_description_ulu_tip_"
+    assert all(x in texts[eye + "blessing"] for x in ("leading an army", "at random", "full rank", "will wait"))
+    assert all(x in texts[eye + "alignment"] for x in ("leading armies", "friend or foe", "0 Tzeentch corruption"))
+    print("PASS  Stromfels and Observatory keep trait outcomes out of both tooltips and discovery notices")
+    intro = texts["incidents_localised_description_ulu_intro_scrap"]
+    assert "pacing out the distance" in intro and "broken sword" not in intro
+    chance = main("scrap", "scrap", "contraption", "start of your turn")
+    battle = main("scrap", "scrap_battle", "Each battle fought in this province", "1 percentage point")
+    detail = texts[eye + "scrap_battle"]
+    assert "any faction" in detail and "100%" in detail
+    progress = texts["effects_description_ulu_progress_chance"]
+    assert "%n% per turn" in progress
+    assert not re.search(r"Scraplauncher|garrison|Control|first shot", "\n".join(
+        [intro, chance, battle, detail, progress, texts["building_short_description_texts_short_description_ulu_scrap_1"]]), re.I)
+    assert effects("scrap") == {k: "" for k in ("scrap", "scrap_battle", EFFECTS["price"][0], EFFECTS["rank"][0])}
+    assert effects("launcher") == {EFFECTS["control"][0]: ""}
+    finish = texts["incidents_localised_description_ulu_launcher"]
+    assert all(s in finish for s in ("first shot", "for the second.", "recruit rank return to normal",
+                                     "One Gnoblar Scraplauncher", "garrison", "−3 Control"))
+    print("PASS  Scrapheap hides the outcome until Mind the Spoon and keeps the battle rule on the building")
     print("PASS  Main building rows cover all custom traits and the three vanilla trait sources")
 
 
@@ -96,7 +261,24 @@ def check_tooltips(tables, texts, vanilla, mod):
     assert len(added) == len(display)
     for key in display:
         label = texts["effects_description_" + key]
-        assert re.fullmatch(r"\[\[col:(green|yellow|red)\]\][^\[\]\n]+\[\[/col\]\]", label), label
+        if key == "ulu_tip_exchange_loot":
+            assert label == "[[col:green]]Income from post-battle loot: +50%%\n(your armies in this province)[[/col]]"
+            continue
+        if key == "ulu_tip_alignment":
+            assert label.startswith("[[col:yellow]]An Unfortunate Alignment[[/col]]\n[[col:red]]")
+            assert label.endswith("[[/col]]") and label.count("[[") == 4 and label.count("\n") == 1
+            assert label.count("%") == 2 and "%%" in label
+            continue
+        if key == "ulu_tip_company_winds":
+            assert label == "[[col:green]]Winds of Magic reserve capacity: +10\n(all Vampire Counts armies in this province, including enemies)[[/col]]"
+            continue
+        if key == "ulu_tip_winds":
+            assert label == "[[col:green]]Winds of Magic reserve capacity: +30 for 5 turns\n(your armies starting their turn in this region)[[/col]]"
+            continue
+        if key in native.TIPS and "\n" in label:
+            assert re.fullmatch(r"\[\[col:green\]\][^\[\]\n]+\n\([^\[\]\n]+in this province\)\[\[/col\]\]", label), label
+        else:
+            assert re.fullmatch(r"\[\[col:(green|yellow|red)\]\][^\[\]\n]+\[\[/col\]\]", label), label
         assert "%" not in label.replace("%%", ""), label
     for name, data in tables.items():
         if name in ("building_effects_junction", "effects", "effects_additional_tooltip_details"):
@@ -195,7 +377,15 @@ def check_tooltips(tables, texts, vanilla, mod):
         expected = special.get(base, {"decision_" + base}) if base in decisions else set()
         assert prompts == expected, (item.key, prompts, expected)
         for key in prompts:
-            assert "dilemma" in texts["effects_description_ulu_tip_" + key].lower(), (item.key, key)
+            line = texts["effects_description_ulu_tip_" + key]
+            if key == "decision_loaf":
+                assert line == "[[col:yellow]]At the start of your turn, the master baker will make you an offer[[/col]]", line
+            elif key == "decision_exchange":
+                assert "offer you their spoils" in line
+            elif key == "decision_muster":
+                assert "Pay Parade" in line and "2,000 gold" in line
+            else:
+                assert "dilemma" in line.lower(), (item.key, key)
     for k,v in texts.items():
         if any(x in k for x in ("ulu_loaf", "ulu_intro_loaf", "ulu_free")):
             assert not re.search(r"cult|benefactor|patron|10.{1,5}20|takeover|replaced", v, re.I), v
@@ -203,7 +393,9 @@ def check_tooltips(tables, texts, vanilla, mod):
         "decision_muster": ("5 turns", "defend"), "decision_workshop": ("5 turns", "artillery", "province"),
         "training": ("5%%", "20%%", "turn", "settlement"), "follow_up": ("10–20", "offer"),
         "decision_tank": ("two", "one army"), "decision_range": ("artillery", "garrison"),
-        "decision_exchange": ("province", "wagon", "ruin", "empty"), "decision_coach": ("battle", "third"),
+        "decision_exchange": ("province", "three wagons", "ruin", "colonised"),
+        "exchange_price": ("magic standard", "1,500 gold"), "exchange_empty": ("first victory", "empty-handed"),
+        "decision_coach": ("battle", "third"),
         "decision_plaque": ("third", "technology"), "decision_arrears": ("2,000",),
         "vigil": ("defend", "grail knights", "consecrate"), "roll_call": ("next turn", "fourth"),
         "dinner": ("third", "wounded"), "pilot": ("repairs", "artillery"),

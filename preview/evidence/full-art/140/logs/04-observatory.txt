@@ -1,0 +1,51 @@
+ICON 717 1037 73 64
+PANEL 791 647 400 484
+TEXT dy_title 791 648 400 46 The Crooked Observatory 0
+TEXT dy_secondary_title 791 686 400 32 Astronomers of the Ninth House 0
+TEXT description_window 791 718 400 95 The roof turns to follow the stars. On a clear night you can see the stars turn to follow the roof. 0
+FX effects_list 791 813 400 291
+FX building_info_contextual_effect_entry0 791 1013 410 91
+FX tx_effect_requirement 801 1013 400 18
+FX effect_list 801 1031 400 73
+FX entry_effect0 801 1031 400 73
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+building_information 791 647 400 484
+ building_info_holder 791 647 400 484
+  building_information_holder 791 647 400 484
+   smoke_holder 791 647 400 221
+    panel_smoke_t 797 652 390 216
+   dy_title 791 648 400 46 The Crooked Observatory
+    hbar 801 680 380 14
+   dy_secondary_title 791 686 400 32 Astronomers of the Ninth House
+   description_window 791 718 400 95 The roof turns to follow the stars. On a clear night you can see the stars turn to follow the roof.
+   effects_list 791 813 400 291
+    building_info_generic_entry0 791 813 400 94 [[col:green]][[col:yellow]]An Unfortunate Alignment[[/col]] [[col:red]]3% chance at the start of your turn for Tzeentch corruption to surge and Lords in this region to gain a negative trait.[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry1 791 907 400 53 [[col:green]]Research rate: +25 (settlement owner)[[/col]]
+    building_info_generic_entry2 791 960 400 53 [[col:red]]Tzeentch corruption: +6 (local region)[[/col]]
+    building_info_contextual_effect_entry0 791 1013 410 91
+     tx_effect_requirement 801 1013 400 18 When [[img:icon_corruption_tze]][[/img]]Tzeentch corruption is 50 or more:
+     effect_list 801 1031 400 73
+      entry_effect0 801 1031 400 73 [[col:green]][[col:green]]Winds of Magic reserve capacity: +30 for 5 turns (your armies starting their turn in this region)[[/col]][[/col]]
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 930 1120 121 3
+      in_progress_comp 930 1120 121 3
+ROW dy_title The Crooked Observatory
+ROW entry_effect0 [[col:green]][[col:green]]Winds of Magic reserve capacity: +30 for 5 turns (your armies starting their turn in this region)[[/col]][[/col]]
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire observatory observatory nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 580x592+832+750

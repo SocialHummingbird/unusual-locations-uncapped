@@ -1,0 +1,46 @@
+first tick wh3_dlc29_nag_host_of_nagash
+GAME wh3_dlc29_nag_host_of_nagash 1 wh3_main_combi_region_black_pyramid_of_nagash 5900 trial
+served 466
+1 wh3_dlc29_nag_nagash wh3_main_combi_region_black_pyramid_of_nagash false 581 276
+QUEUE 1 1 0 5900
+wh_dlc05_wef_inf_dryads_0 886 armour 60 owned 0
+wh_dlc05_wef_inf_dryads_0 892 armour 60 owned 0
+wh_main_grn_inf_orc_boyz 666 armour 30 owned 1 wh2_dlc15_grn_upgrade_padded_shield
+available scrap 10 can buy false
+wh2_dlc09_tmb_inf_skeleton_spearmen_0 1 armour 20 owned 0
+wh2_dlc09_tmb_inf_skeleton_spearmen_0 10 armour 20 owned 0
+cost per upgrade 30
+wh2_dlc15_grn_upgrade_padded_shield
+wh2_dlc15_grn_upgrade_reinforced_weapon 60
+ok
+GAME wh3_dlc29_nag_host_of_nagash 1 wh3_main_combi_region_black_pyramid_of_nagash 5900 trial
+served 529
+1 wh3_dlc29_nag_nagash wh3_main_combi_region_black_pyramid_of_nagash false 581 276
+QUEUE 1 1 0 5900
+wh_dlc05_wef_inf_dryads_0 886 armour 60 owned 0
+wh_dlc05_wef_inf_dryads_0 892 armour 60 owned 0
+wh_main_grn_inf_orc_boyz 666 armour 30 owned 1 wh2_dlc15_grn_upgrade_padded_shield
+available scrap 49 can buy false
+wh2_dlc09_tmb_inf_skeleton_spearmen_0 1 armour 20 owned 0
+wh2_dlc09_tmb_inf_skeleton_spearmen_0 10 armour 20 owned 0
+wh2_dlc11_cst_inf_zombie_gunnery_mob_0 3 armour 15 owned 0
+wh2_dlc11_cst_inf_zombie_gunnery_mob_0 4 armour 15 owned 0
+cost per upgrade 30
+wh2_dlc15_grn_upgrade_padded_shield
+wh2_dlc15_grn_upgrade_reinforced_weapon 60
+ok
+GAME wh3_dlc29_nag_host_of_nagash 2 wh3_main_combi_region_black_pyramid_of_nagash 6789 trial
+served 557
+1 wh3_dlc29_nag_nagash wh3_main_combi_region_black_pyramid_of_nagash false 581 276
+QUEUE 2 0 0 6789
+wh_main_vmp_inf_zombie 9253 armour 0 owned 0
+wh2_dlc11_cst_inf_zombie_gunnery_mob_0 3 armour 15 owned 0
+wh2_dlc11_cst_inf_zombie_gunnery_mob_0 4 armour 15 owned 0
+ok
+wh_dlc05_wef_inf_dryads_0 886 armour 60 owned 0
+wh_dlc05_wef_inf_dryads_0 892 armour 60 owned 0
+wh_main_grn_inf_orc_boyz 666 armour 30 owned 1 wh2_dlc15_grn_upgrade_padded_shield
+wh2_dlc09_tmb_inf_skeleton_spearmen_0 1 armour 20 owned 0
+wh2_dlc09_tmb_inf_skeleton_spearmen_0 10 armour 20 owned 0
+QUEUE 2 0 0 6789
+ok

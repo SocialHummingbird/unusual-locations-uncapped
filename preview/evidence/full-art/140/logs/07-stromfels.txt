@@ -1,0 +1,41 @@
+ICON 717 1037 73 64
+PANEL 791 833 400 298
+TEXT dy_title 791 834 400 46 Shrine of Stromfels 0
+TEXT dy_secondary_title 791 872 400 32 Wreckers of the Shark God 0
+TEXT description_window 791 904 400 95 The priest promises safe passage. He won’t say what happened to the last man who refused to pay. 0
+FX effects_list 791 999 400 105
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+building_information 791 833 400 298
+ building_info_holder 791 833 400 298
+  building_information_holder 791 833 400 298
+   smoke_holder 791 833 400 221
+    panel_smoke_t 797 838 390 216
+   dy_title 791 834 400 46 Shrine of Stromfels
+    hbar 801 866 380 14
+   dy_secondary_title 791 872 400 32 Wreckers of the Shark God
+   description_window 791 904 400 95 The priest promises safe passage. He won’t say what happened to the last man who refused to pay.
+   effects_list 791 999 400 105
+    building_info_generic_entry0 791 999 400 73 [[col:green]][[col:yellow]]At the start of your turn, one of your Lords in this province will gain traits associated with this location.[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry1 791 1072 400 32 [[col:green]][[col:yellow]]This location will then be removed.[[/col]][[/col]]
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 886 1120 209 3
+      in_progress_comp 886 1120 209 3
+ROW dy_title Shrine of Stromfels
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The Lantern Road Altdorf
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire stromfels stromfels nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+ISSUES []
+CROP 580x373+832+969

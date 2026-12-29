@@ -1,0 +1,50 @@
+ITEM events 898 599 435 133 none
+ITEM event_layouts 898 599 380 1285 none
+ITEM dilemma_active 898 599 1080 621 NewState
+ITEM dilemma 548 306 1080 621 NewState
+ITEM background 558 306 1292 1138 NewState
+ITEM main_holder 788 306 1447 702 NewState
+ITEM title_holder 788 306 1060 249 NewState
+ITEM panel_smoke_t 558 314 1060 216 default
+ITEM panel_title 738 281 700 59 NewState
+ITEM button_txt 878 285 420 51 active The Last Ladle
+ITEM pic_holder 818 346 540 216 NewState
+ITEM dy_event_picture 898 345 380 214 NewState
+ITEM dy_movie_frame 898 345 380 214 NewState
+ITEM pic_frame 897 344 382 216 NewState
+ITEM spacer 788 557 600 12 default
+ITEM details_holder 838 569 810 227 NewState
+ITEM dy_details_text 838 575 500 180 MainState
+ITEM dy_description 838 625 500 69 MainState The physician claims a spoonful saved his life. He will not explain what happened to his assistants.
+ITEM stroke_wh3 838 570 500 180 default
+ITEM dilemma_list 568 741 1040 220 NewState
+ITEM CcoCdirEventsDilemmaChoiceDetailRecordulu_ladleFIRST 588 756 500 156 wh3
+ITEM choice_button 638 766 400 51 active
+ITEM button_txt 675 766 325 51 active Distil a cure
+ITEM payload_list 638 807 400 100 NewState
+ITEM CcoCampaignPayloadInfoEntry3425487552 638 807 418 100 default [[col:green]]Remove 50 Nurgle corruption. A Plague Hospital protects your armies and settlements in the province. End the growth penalty, Infections and extra return risk.[[/col]]
+ITEM CcoCdirEventsDilemmaChoiceDetailRecordulu_ladleSECOND 1088 756 500 156 wh3
+ITEM choice_button 1138 766 400 51 active
+ITEM button_txt 1175 766 325 51 active Cultivate the strain
+ITEM payload_list 1138 807 400 100 NewState
+ITEM CcoCampaignPayloadInfoEntry3524788112 1138 807 418 100 default [[col:green]]Keep the brewing effects and triple Nurgle return weight. Enemy armies suffer 10% disease attrition in the province. Nurgle receives 200 Infections a turn in total.[[/col]]
+
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire cauldron cauldron ladle ulu_ladle 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 11
+
+CROP 1290x779+635+321
+
+CHOICE 1
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire cauldron hospital nil nil 0 nil 64428
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 0 T 11
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 11
+CURRENT nil nil nil 0 nil nil

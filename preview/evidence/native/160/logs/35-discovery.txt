@@ -1,0 +1,6 @@
+dy_title 1319 290 400 218 The Frozen Mammoth
+description_background 1329 363 360 193
+pic_frame 1318 50 382 216
+button_accept 1433 505 56 56
+
+CROP 530x787+1681+43

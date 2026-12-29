@@ -1,0 +1,21 @@
+HOVER 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 8 510
+unit_information -2 255 293 601 NewState
+tx_unit-type -2 261 290 31 default Keepers of the Pyre
+tooltip_default 1037 873 269 79 NewState Keepers of the Pyre
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach remains nil nil 3 nil 65800
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+UNIT 122 8069 ulu_emp_inf_keepers_of_the_pyre  0 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 0
+
+CROP 2560x1440+0+0
+
+LandUnit 0 672 914 wh_main_emp_cha_karl_franz_0 nil
+LandUnit 1 732 914 wh_main_emp_inf_halberdiers nil
+LandUnit 2 792 914 wh_main_emp_inf_swordsmen nil
+LandUnit 3 852 914 wh_main_emp_inf_swordsmen nil
+LandUnit 4 912 914 wh2_dlc13_emp_inf_greatswords_ror_0 nil
+LandUnit 5 972 914 ulu_emp_inf_keepers_of_the_pyre nil
+LandUnit 6 1032 914 wh_main_emp_inf_handgunners nil
+LandUnit 7 1092 914 wh_main_emp_inf_handgunners nil
+LandUnit 8 1152 914 wh_main_emp_cav_reiksguard nil
+LandUnit 9 1212 914 wh_main_emp_art_mortar nil

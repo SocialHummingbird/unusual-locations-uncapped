@@ -1,0 +1,193 @@
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 9 wh3_main_combi_region_altdorf 22162 trial
+served 882
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 518 646
+1330 wh_main_emp_lord wh3_main_combi_region_marienburg false 444 668
+1358 wh_dlc04_emp_arch_lector wh3_main_combi_region_marienburg false 443 658
+1563 wh_main_emp_lord wh3_main_combi_region_altdorf false 526 646
+SITE pit pit 0 nil
+SITE refugees refugees 0 nil
+SITE workshop workshop 0 nil
+REVIEW wh3_main_combi_region_ubersreik wh_main_emp_empire refugees refugees nil nil 0 nil 22162
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+QUEUE 9 0 2 22162
+GROWTH 2
+ok
+player wh_main_emp_empire 9
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 9 wh_main_emp_empire
+button_cancel 1119 1156 56 56 active
+TURN 9
+ok
+TURN 9
+ok
+SITE pit pit 0 nil
+SITE refugees refugees 0 nil
+SITE workshop workshop 0 nil
+TURN 9
+WORK 5 nil nil workshop
+REVIEW wh3_main_combi_region_ubersreik wh_main_emp_empire refugees refugees nil nil 0 nil 22133
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+GROWTH 2
+ok
+COMPLETED 10 wh_main_emp_art_mortar 16003 faction_recruitment 0
+COMPLETED 10 wh_main_emp_inf_swordsmen 16004 faction_recruitment 0
+LOCALTURN 10 wh_main_emp_empire
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire pit pit nil nil 0 nil 17394
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+TROOPS 1563 10 false
+ROW 17 11253 wh_main_emp_art_mortar 0 20,10,11,55,20,5,24,108.42105102539,22,380,-,-,- can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+ROW 18 16003 wh_main_emp_art_mortar 0 20,10,11,55,20,5,24,108.42105102539,22,380,-,-,- can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+TROOPS 1563 10 false
+ROW 5 11247 wh_main_emp_inf_swordsmen 0 30,32,37,65,30,14,28,-,-,-,-,-,- - 21 7 - - - - -
+ROW 6 12962 wh_main_emp_inf_swordsmen 9 30,41,46,75,30,14,28,-,-,-,-,-,- - 21 7 - - - - -
+ROW 7 14593 wh_main_emp_inf_swordsmen 2 40,34,39,67,30,14,30,-,-,-,-,-,- - 23 7 - - - - -
+ROW 8 15299 wh_main_emp_inf_swordsmen 2 40,34,39,67,30,14,30,-,-,-,-,-,- - 23 7 - - - - -
+ROW 9 15300 wh_main_emp_inf_swordsmen 5 30,37,42,70,30,14,28,-,-,-,-,-,- - 21 7 - - - - -
+ROW 10 16004 wh_main_emp_inf_swordsmen 0 30,32,37,65,30,14,28,-,-,-,-,-,- - 21 7 - - - - -
+REVIEW wh3_main_combi_region_ubersreik wh_main_emp_empire refugees refugees refugees_wef ulu_refugees_wef 0 nil 17394
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+GROWTH 2
+WORK 10 nil nil workshop
+choice_button 638 746 400 51 active
+choice_button 1138 746 400 51 active
+ok
+SITE pit pit 0 nil
+SITE refugees refugees 0 nil
+SITE workshop workshop 0 nil
+REVIEW wh3_main_combi_region_ubersreik wh_main_emp_empire refugees refugees refugees_wef ulu_refugees_wef 0 nil 17394
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+choice_button 638 746 400 51 active
+choice_button 1138 746 400 51 active
+ok
+REVIEW wh3_main_combi_region_ubersreik wh_main_emp_empire nil nil nil nil nil nil 17394
+RIGHT coach false 0 true
+RIGHT company_wef false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+GROWTH 4
+ok
+ok
+ok
+choice_button 638 688 400 51 active
+choice_button 1138 688 400 51 active
+ok
+ALL ROR company_emp wh_dlc04_emp_inf_sigmars_sons_0
+ALL ROR pit wh_dlc06_grn_inf_krimson_killerz_0
+ALL ROR market wh_dlc04_emp_inf_stirlands_revenge_0
+ALL ROR coach ulu_emp_inf_keepers_of_the_pyre
+ALL ROR tank wh2_dlc13_emp_veh_steam_tank_ror_0
+ALL ROR company_wef wh_pro04_wef_inf_eternal_guard_ror_0
+ok
+choice_button 638 746 400 51 active
+choice_button 1138 746 400 51 active
+ok
+REVIEW wh3_main_combi_region_ubersreik wh_main_emp_empire nil nil nil nil nil nil 17394
+RIGHT coach false 0 true
+RIGHT company_wef false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+GROWTH 4
+choice_button 638 746 400 51 active
+choice_button 1138 746 400 51 active
+ok
+Sites nil
+wh3_main_combi_region_couronne ribs nil nil wh_main_brt_bretonnia
+wh3_main_combi_region_altdorf pit nil nil wh_main_emp_empire
+wh3_main_combi_region_grunburg workshop nil nil wh_main_emp_empire
+ok
+REVIEW wh3_main_combi_region_ubersreik wh_main_emp_empire nil nil nil nil nil nil 17394
+RIGHT coach false 0 true
+RIGHT company_wef false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+GROWTH 4 false
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+ok
+button_recruitment 974 1163 55 55 active
+button_mercenary_recruit_imperial_supply 1033 1163 55 55 active
+button_mercenary_recruit_renown 1088 1163 55 55 active
+button_allied_recruitment 1147 1163 55 55 active
+button_mercenary_recruit_renown 1088 1163 55 55 active
+LandUnit 0 548 1022 wh_main_emp_cha_general_0 nil
+LandUnit 1 608 1022 wh_dlc07_brt_inf_spearmen_at_arms_1 nil
+LandUnit 2 668 1022 wh_dlc07_brt_inf_spearmen_at_arms_1 nil
+LandUnit 3 728 1022 wh_main_emp_inf_halberdiers nil
+LandUnit 4 788 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 5 848 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 6 908 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 7 968 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 8 1028 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 9 1088 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 10 1148 1022 wh_dlc07_brt_inf_men_at_arms_1 nil
+LandUnit 11 1208 1022 wh_dlc07_brt_inf_men_at_arms_1 nil
+LandUnit 12 1268 1022 wh_main_chs_cav_chaos_chariot nil
+LandUnit 13 1328 1022 wh_main_emp_cav_empire_knights nil
+LandUnit 14 1388 1022 wh_main_brt_cav_pegasus_knights nil
+LandUnit 15 1448 1022 wh_main_vmp_mon_fell_bats nil
+LandUnit 16 1508 1022 wh_main_emp_art_mortar nil
+LandUnit 17 1568 1022 wh_main_emp_art_mortar nil
+ok
+CLICK button_mercenary_recruit_renown 1 button_mercenary_recruit_renown active 1088 1163
+ok
+wh_pro04_wef_inf_eternal_guard_ror_0_mercenary 843 557 87 184 active
+wh_dlc06_grn_inf_krimson_killerz_0_mercenary 762 557 87 184 active
+ok
+HOVER 40,34,54,100,33,6,24,-,-,-,-,-,- 8 638
+ok
+CLICK eternal_guard_ror_0_mercenary 1 wh_pro04_wef_inf_eternal_guard_ror_0_mercenary hover 843 557
+ok
+COMPLETED 10 wh_pro04_wef_inf_eternal_guard_ror_0 16005  0
+TROOPS 1563 10 false
+ROW 13 16005 wh_pro04_wef_inf_eternal_guard_ror_0 0 40,34,54,100,33,6,24,-,-,-,-,-,- attrition_immunity=yes,charge_defense=yes,encourages=yes,unbreakable=yes,ignore_trees=yes,charge_reflection=yes 4 20 - - - - -
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire pit pit nil nil 0 nil 16544
+RIGHT coach false 0 true
+RIGHT company_wef false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+SITE pit pit 0 nil
+SITE workshop workshop 0 nil
+LandUnit 0 518 1022 wh_main_emp_cha_general_0 nil
+LandUnit 1 578 1022 wh_dlc07_brt_inf_spearmen_at_arms_1 nil
+LandUnit 2 638 1022 wh_dlc07_brt_inf_spearmen_at_arms_1 nil
+LandUnit 3 698 1022 wh_main_emp_inf_halberdiers nil
+LandUnit 4 758 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 5 818 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 6 878 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 7 938 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 8 998 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 9 1058 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 10 1118 1022 wh_dlc07_brt_inf_men_at_arms_1 nil
+LandUnit 11 1178 1022 wh_dlc07_brt_inf_men_at_arms_1 nil
+LandUnit 12 1238 1022 wh_pro04_wef_inf_eternal_guard_ror_0 nil
+LandUnit 13 1298 1022 wh_main_chs_cav_chaos_chariot nil
+LandUnit 14 1358 1022 wh_main_emp_cav_empire_knights nil
+LandUnit 15 1418 1022 wh_main_brt_cav_pegasus_knights nil
+LandUnit 16 1478 1022 wh_main_vmp_mon_fell_bats nil
+LandUnit 17 1538 1022 wh_main_emp_art_mortar nil
+LandUnit 18 1598 1022 wh_main_emp_art_mortar nil
+ok
+UNIT 1563 16005 wh_pro04_wef_inf_eternal_guard_ror_0  0 40,34,54,100,33,6,24,-,-,-,-,-,- 0
+SITE pit pit 0 nil
+SITE workshop workshop 0 nil
+FE 10 10 table function
+WORK 10 nil nil workshop
+ok
+ok
+SAVED relief

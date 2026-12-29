@@ -1,0 +1,251 @@
+
+****************************
+Loading Mods
+Loading mod file [script\_lib\mod\debugging_helpers.lua]
+Mod [script\_lib\mod\debugging_helpers.lua] loaded successfully
+Loading mod file [script\_lib\mod\qa_console.lua]
+Mod [script\_lib\mod\qa_console.lua] loaded successfully
+Loading mod file [script\_lib\mod\test_script_here.lua]
+Mod [script\_lib\mod\test_script_here.lua] loaded successfully
+Loading mod file [script\campaign\mod\battle_logging.lua]
+Mod [script\campaign\mod\battle_logging.lua] loaded successfully
+Loading mod file [script\campaign\mod\building_logging.lua]
+Mod [script\campaign\mod\building_logging.lua] loaded successfully
+Loading mod file [script\campaign\mod\can_equip_ancillary_test.lua]
+Mod [script\campaign\mod\can_equip_ancillary_test.lua] loaded successfully
+Loading mod file [script\campaign\mod\show_realms_of_chaos.lua]
+Mod [script\campaign\mod\show_realms_of_chaos.lua] loaded successfully
+Loading mod file [script\campaign\mod\siege_logging.lua]
+Mod [script\campaign\mod\siege_logging.lua] loaded successfully
+Loading mod file [script\campaign\mod\spawn_characters_for_animators.lua]
+Mod [script\campaign\mod\spawn_characters_for_animators.lua] loaded successfully
+Loading mod file [script\campaign\mod\uncapped_recruitment.lua]
+Mod [script\campaign\mod\uncapped_recruitment.lua] loaded successfully
+Loading mod file [script\campaign\mod\uncapped_unusual_locations.lua]
+Mod [script\campaign\mod\uncapped_unusual_locations.lua] loaded successfully
+Loading mod file [script\campaign\mod\waaagh_logging.lua]
+Mod [script\campaign\mod\waaagh_logging.lua] loaded successfully
+Loading mod file [script\campaign\mod\zz_ulu_paths_trial.lua]
+Mod [script\campaign\mod\zz_ulu_paths_trial.lua] loaded successfully
+****************************
+
+
+****************************
+Executing Mods
+debugging_helpers() not found, continuing
+qa_console() not found, continuing
+Executing mod function test_script_here()
+test_script_here() executed successfully
+Executing mod function battle_logging()
+battle_logging() executed successfully
+Executing mod function building_logging()
+building_logging() executed successfully
+can_equip_ancillary_test() not found, continuing
+Executing mod function show_realms_of_chaos()
+show_realms_of_chaos() executed successfully
+Executing mod function siege_logging()
+siege_logging() executed successfully
+Executing mod function spawn_characters_for_animators()
+spawn_characters_for_animators() executed successfully
+uncapped_recruitment() not found, continuing
+uncapped_unusual_locations() not found, continuing
+Executing mod function waaagh_logging()
+waaagh_logging() executed successfully
+zz_ulu_paths_trial() not found, continuing
+****************************
+
+[Recruitment Uncapped] ready build=11483d90246b
+[Recruitment Uncapped] army #66 queued wh_main_emp_inf_swordsmen natural=2 excess=0 spend=0 retain=2
+[Recruitment Uncapped] army #66 queued wh_main_emp_inf_swordsmen natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] wh_main_emp_empire|wh3_main_combi_province_reikland normal=28 active=27 previous=28 delta=-1 queued=0 grade=-1 price=4 pool_reduction=0
+[Recruitment Uncapped] wh_main_emp_empire|wh3_main_combi_province_reikland normal=28 active=26 previous=27 delta=-2 queued=0 grade=-2 price=8 pool_reduction=0
+[Recruitment Uncapped] army #1103 queued wh_main_emp_inf_swordsmen natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1103 queued wh_main_emp_art_mortar natural=4 excess=0 spend=0 retain=4
+[Recruitment Uncapped] army #1103 queued wh_main_emp_cav_empire_knights natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1103 queued wh_main_emp_inf_swordsmen natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1103 queued wh_main_emp_inf_swordsmen natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1103 queued wh_main_emp_inf_swordsmen natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1103 queued wh_main_emp_inf_swordsmen natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1103 queued wh_main_emp_inf_swordsmen natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1103 queued wh_main_emp_art_mortar natural=4 excess=0 spend=0 retain=4
+[Recruitment Uncapped] army #1103 queued wh_main_emp_cav_empire_knights natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1103 queued wh2_dlc13_emp_inf_archers_0 natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1103 queued wh2_dlc13_emp_inf_archers_0 natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1103 queued wh2_dlc13_emp_inf_archers_0 natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1103 queued wh_main_emp_cav_empire_knights natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1103 queued wh_main_emp_inf_swordsmen natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1103 queued wh_main_emp_cav_empire_knights natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1103 queued wh_main_emp_inf_swordsmen natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] wh_main_emp_inf_swordsmen #10247 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_emp_art_mortar #10248 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_emp_cav_empire_knights #10249 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_emp_inf_swordsmen #10250 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_emp_inf_swordsmen #10251 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_emp_inf_swordsmen #10252 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_emp_inf_swordsmen #10253 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_emp_inf_swordsmen #10254 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_emp_art_mortar #10255 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_emp_cav_empire_knights #10256 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh2_dlc13_emp_inf_archers_0 #10257 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh2_dlc13_emp_inf_archers_0 #10258 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh2_dlc13_emp_inf_archers_0 #10259 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_emp_cav_empire_knights #10260 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_emp_inf_swordsmen #10261 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_emp_cav_empire_knights #10262 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_emp_inf_swordsmen #10263 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_emp_empire|wh3_main_combi_province_reikland normal=28 active=28 previous=26 delta=0 queued=0 grade=0 price=0 pool_reduction=0
+[Recruitment Uncapped] wh_main_emp_empire|wh3_main_combi_province_reikland normal=28 active=27 previous=28 delta=-1 queued=0 grade=-1 price=4 pool_reduction=0
+[Recruitment Uncapped] wh_main_emp_empire|wh3_main_combi_province_reikland normal=28 active=26 previous=27 delta=-2 queued=0 grade=-2 price=8 pool_reduction=0
+[Recruitment Uncapped] army #1161 queued wh_main_emp_cav_empire_knights natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1161 queued wh_main_emp_inf_swordsmen natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1161 queued wh_main_emp_cav_empire_knights natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1161 queued wh2_dlc13_emp_inf_archers_0 natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1161 queued wh2_dlc13_emp_inf_archers_0 natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] wh2_dlc11_cst_inf_zombie_deckhands_mob_0 #10287 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_dlc11_cst_inf_zombie_deckhands_mob_0 #10541 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_dlc04_emp_inf_flagellants_0 #10569 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_dlc13_emp_inf_archers_0 #10570 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh3_dlc25_dwf_inf_slayer_pirates #10593 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_dwf_inf_miners_0 #10594 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_grn_inf_savage_orcs #10626 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_dlc06_grn_inf_squig_herd_0 #10627 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_dlc07_brt_inf_spearmen_at_arms_1 #10736 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_dlc07_brt_inf_men_at_arms_1 #10737 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_dlc07_brt_inf_men_at_arms_1 #10738 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_dlc07_brt_inf_men_at_arms_1 #10744 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_dlc07_brt_inf_spearmen_at_arms_1 #10745 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_dlc07_brt_inf_men_at_arms_1 #10746 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh3_main_kho_inf_bloodletters_0 #10786 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_hef_inf_archers_0 #10852 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_hef_inf_archers_0 #10853 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_hef_inf_archers_0 #10854 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_hef_inf_spearmen_0 #10855 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_hef_inf_archers_0 #10859 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_hef_inf_archers_0 #10860 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_def_inf_dreadspears_0 #10887 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_def_inf_darkshards_0 #10890 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_def_inf_darkshards_0 #10891 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_dlc14_skv_inf_warp_grinder_0 #10907 uncapped_recruitment_drill_3 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_warpfire_thrower #10908 uncapped_recruitment_drill_3 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_skavenslave_spearmen_0 #10915 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_skavenslave_spearmen_0 #10916 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_skavenslave_slingers_0 #10917 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_skavenslaves_0 #10924 uncapped_recruitment_training_4 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_skavenslaves_0 #10925 uncapped_recruitment_training_4 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_night_runners_0 #10936 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_clanrat_spearmen_0 #10937 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh3_dlc29_skv_inf_pusbags #10938 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_main_emp_inf_spearmen_1 #10958 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_main_dwf_inf_dwarf_warrior_1 #10977 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_dwf_inf_dwarf_warrior_1 #10978 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_grn_inf_orc_arrer_boyz #11014 uncapped_recruitment_drill_3 purchased
+[Recruitment Uncapped] wh2_dlc15_grn_veh_snotling_pump_wagon_0 #11015 uncapped_recruitment_drill_3 purchased
+[Recruitment Uncapped] wh_main_grn_inf_savage_orcs #11020 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_grn_inf_orc_boyz #11023 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_grn_inf_orc_boyz #11030 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_dlc06_grn_inf_squig_herd_0 #11031 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_grn_inf_orc_big_uns #11041 uncapped_recruitment_drill_3 purchased
+[Recruitment Uncapped] wh_main_grn_inf_savage_orcs #11042 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_dlc06_grn_inf_squig_herd_0 #11043 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_brt_cav_mounted_yeomen_0 #11122 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_brt_cav_mounted_yeomen_0 #11123 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_nor_inf_chaos_marauders_0 #11135 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_dlc08_nor_inf_marauder_hunters_0 #11146 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_dlc08_nor_inf_marauder_hunters_0 #11147 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_dlc08_nor_inf_marauder_hunters_0 #11148 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_nor_inf_chaos_marauders_0 #11149 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_nor_inf_chaos_marauders_0 #11151 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_nor_inf_chaos_marauders_0 #11152 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_nor_inf_chaos_marauders_0 #11153 uncapped_recruitment_drill_3 purchased
+[Recruitment Uncapped] wh_main_emp_cav_empire_knights #11246 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_emp_inf_swordsmen #11247 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_emp_cav_empire_knights #11248 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh2_dlc13_emp_inf_archers_0 #11249 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh2_dlc13_emp_inf_archers_0 #11250 uncapped_recruitment_weapons_2 purchased
+[Recruitment Uncapped] wh_main_emp_empire|wh3_main_combi_province_reikland normal=28 active=28 previous=26 delta=0 queued=0 grade=0 price=0 pool_reduction=0
+[Recruitment Uncapped] army #1161 queued wh_main_emp_inf_swordsmen natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] army #1161 queued wh_main_emp_inf_swordsmen natural=0 excess=0 spend=0 retain=0
+[Recruitment Uncapped] wh3_main_kho_inf_bloodletters_0 #11269 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_hef_inf_spearmen_0 #11387 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_hef_inf_archers_1 #11388 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_def_inf_darkshards_0 #11480 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_night_runners_1 #11496 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_night_runners_0 #11497 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_skavenslave_slingers_0 #11498 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_skavenslave_slingers_0 #11499 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_clanrat_spearmen_0 #11508 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_skavenslave_slingers_0 #11509 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_skavenslaves_0 #11510 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_dlc16_skv_mon_wolf_rats_1 #11532 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_dlc16_skv_mon_wolf_rats_0 #11533 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_dlc16_skv_mon_wolf_rats_0 #11534 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_skavenslaves_0 #11535 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_dlc11_cst_mon_fell_bats #11562 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_dlc11_cst_inf_sartosa_militia_0 #11563 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_dlc11_cst_inf_zombie_deckhands_mob_0 #11564 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_dwf_inf_miners_1 #11590 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_dwf_inf_dwarf_warrior_1 #11591 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_dlc05_wef_inf_glade_guard_0 #11707 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_brt_inf_peasant_bowmen #11737 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_dlc07_brt_cav_knights_errant_0 #11738 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_dlc07_brt_inf_men_at_arms_2 #11739 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_dlc08_nor_inf_marauder_hunters_0 #11745 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_main_nor_mon_chaos_warhounds_0 #11746 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_main_nor_cav_marauder_horsemen_0 #11747 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_main_nor_cav_marauder_horsemen_0 #11750 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_dlc08_nor_inf_marauder_spearman_0 #11751 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh3_main_kho_inf_flesh_hounds_of_khorne_0 #11772 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh3_main_tze_inf_chaos_furies_0 #11778 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh3_dlc24_ksl_inf_akshina_ambushers #11779 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh3_main_ksl_inf_kossars_1 #11784 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh3_main_cth_inf_peasant_archers_0 #11821 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh3_main_cth_inf_peasant_spearmen_1 #11824 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh3_main_cth_inf_peasant_archers_0 #11834 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh2_dlc15_hef_inf_rangers_0 #11844 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_dlc15_hef_inf_rangers_0 #11845 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_dlc15_hef_inf_rangers_0 #11846 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_hef_inf_lothern_sea_guard_0 #11847 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_def_inf_dreadspears_0 #11875 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_clanrats_0 #11894 uncapped_recruitment_drill_3 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_skavenslaves_0 #11895 uncapped_recruitment_drill_3 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_skavenslave_slingers_0 #11896 uncapped_recruitment_drill_3 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_skavenslave_slingers_0 #11897 uncapped_recruitment_drill_3 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_skavenslave_spearmen_0 #11898 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_skavenslave_slingers_0 #11903 uncapped_recruitment_drill_3 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_skavenslave_slingers_0 #11904 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_dlc14_skv_inf_warp_grinder_0 #11905 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_skavenslave_slingers_0 #11906 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_main_skv_inf_skavenslave_slingers_0 #11907 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_emp_cav_empire_knights #11918 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_dlc13_emp_inf_archers_0 #11919 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_dlc13_emp_inf_archers_0 #11920 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_emp_inf_swordsmen #11931 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_main_emp_inf_swordsmen #11932 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_main_emp_inf_spearmen_0 #11934 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_dlc13_emp_inf_archers_0 #11936 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_main_dwf_inf_miners_1 #11959 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_dwf_inf_miners_0 #11962 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_dwf_inf_miners_0 #11963 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh3_main_grn_inf_goblins_sword_shield #11969 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_grn_inf_savage_orcs #11970 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_grn_inf_goblin_archers #11976 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh3_main_grn_inf_goblins_sword_shield #11977 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh2_dlc15_grn_veh_snotling_pump_wagon_0 #11978 uncapped_recruitment_drill_3 purchased
+[Recruitment Uncapped] wh_dlc06_grn_inf_squig_herd_0 #11979 uncapped_recruitment_drill_3 purchased
+[Recruitment Uncapped] wh_main_grn_inf_savage_orcs #11980 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_dlc06_grn_inf_squig_herd_0 #11986 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_emp_inf_swordsmen #12014 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_dlc07_brt_cav_knights_errant_0 #12025 uncapped_recruitment_drill_2 purchased
+[Recruitment Uncapped] wh_dlc07_brt_inf_men_at_arms_1 #12032 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_dlc07_brt_inf_men_at_arms_1 #12033 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_dlc07_brt_cav_knights_errant_0 #12034 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_brt_cav_mounted_yeomen_1 #12035 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_nor_inf_chaos_marauders_0 #12038 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_nor_inf_chaos_marauders_0 #12046 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_nor_cav_chaos_chariot #12049 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_nor_inf_chaos_marauders_0 #12050 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_nor_cav_chaos_chariot #12052 uncapped_recruitment_training_4 purchased
+[Recruitment Uncapped] wh_dlc08_nor_inf_marauder_berserkers_0 #12053 uncapped_recruitment_training_4 purchased
+[Recruitment Uncapped] wh_main_nor_cav_marauder_horsemen_0 #12054 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_nor_cav_marauder_horsemen_0 #12055 uncapped_recruitment_weapons_1 purchased
+[Recruitment Uncapped] wh_main_nor_inf_chaos_marauders_0 #12061 uncapped_recruitment_weapons_1 purchased

@@ -22,6 +22,6 @@ python -B art/check_pilot_captures.py
 node art/pilot/review.cjs
 ```
 
-On the generation machine, `python -B art/pilot.py --verify-local` also compares all the original argument lists, inputs, requests, receipts and returned PNGs to the portable ledger. The extracted game originals, rejected takes, local argument lists, frozen r2.7 snapshot and mixed sheets stay under the ignored `dist-preview/vanilla-pilot/` directory. The separately built pilot pack matches the [r2.8 pack](../../dist-preview/uncapped_unusual_locations.pack) byte for byte.
+On the generation machine, `python -B art/pilot.py --verify-local` also compares all the original argument lists, inputs, requests, receipts and returned PNGs to the portable ledger. The extracted game originals, rejected takes, local argument lists, frozen r2.7 snapshot and mixed sheets stay under the ignored `dist-preview/vanilla-pilot/` directory. The separately built pilot pack matches the [r2.8 pack](../../dist-preview/r2.8/uncapped_unusual_locations.pack) byte for byte.
 
 This pass changes 15 PNGs and adds one campaign card path. The clean r2.7 comparison showed a Goblin replacing the Goat in the campaign Hero row. The extra path uses the same 60 × 130 card as the unit. The two portrait paths still use the separate 128 × 128 painting. The released pack has 151 artwork paths for 149 designs. The other 135 designs retain their r2.7 artwork.

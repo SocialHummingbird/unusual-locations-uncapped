@@ -1,0 +1,807 @@
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 2 wh3_main_combi_region_altdorf 64428 trial
+served 560
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 518 646
+CLEARED pit true
+CLEARED workshop true
+CLEARED waaagh true
+CLEARED chapel true
+SITE wh3_main_combi_region_grunburg coach coach 0
+PHASE coach remains wh3_main_combi_region_grunburg
+SITE wh3_main_combi_region_eilhart pit pit 0
+PHASE pit pit wh3_main_combi_region_eilhart
+SITE wh3_main_combi_region_ubersreik ribs ribs 0
+PHASE ribs bones wh3_main_combi_region_ubersreik
+SITE wh3_main_combi_region_altdorf refugees refugees 0
+PHASE refugees charter_wef wh3_main_combi_region_altdorf
+SITE coach remains 0 nil
+SITE refugees charter_wef 0 nil
+SITE ribs bones 0 nil
+SITE pit pit 0 nil
+PROVINCE wh3_main_combi_province_the_wasteland wh3_main_combi_province_reikland
+OWN wh3_main_combi_region_marienburg wh_main_emp_empire
+0 wh_main_emp_settlement_major_3
+1 wh_main_special_marienburg_port_1
+2 wh_main_emp_resource_dyes_1
+3 wh_main_emp_stables_2
+4 empty
+5 empty
+6 empty
+7 empty
+ok
+OWN wh3_main_combi_region_marienburg wh_main_emp_empire
+0 wh_main_emp_settlement_major_4
+1 wh_main_special_marienburg_port_1
+2 wh_main_emp_resource_dyes_1
+3 wh_main_emp_barracks_3
+4 empty
+5 empty
+6 empty
+7 empty
+ok
+ok
+CLICK ^button_agents$ 1 button_agents active 1178 1163
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1329 16988 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1330 16989 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1331 16990 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1332 16991 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1333 3520 wh_main_emp_captain wh3_main_combi_region_marienburg false false
+CITY 527 648 352.05358886719 500.23892211914
+C 122 518 646 346.0412902832 498.31048583984 false
+C 541 487 603 325.33224487305 465.52688598633 true
+C 1063 505 614 337.35684204102 474.01205444336 true
+C 1327 524 648 350.04946899414 499.8532409668 false
+C 1329 527 648 352.05358886719 500.23892211914 true
+C 1330 548 623 366.08227539063 480.56878662109 true
+C 1331 482 639 321.99206542969 492.91082763672 true
+C 1332 452 657 301.95108032227 506.79565429688 true
+C 1333 453 654 302.61911010742 504.8671875 false
+ok
+ok
+CLICK ^button_create_army$ 1 button_create_army active 1119 1163
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1329 16988 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1330 16989 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1331 16990 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1332 16991 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1333 3520 wh_main_emp_captain wh3_main_combi_region_marienburg false false
+PERSON 1334 3527 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+CITY 527 648 352.05358886719 500.23892211914
+C 122 518 646 346.0412902832 498.31048583984 false
+C 541 487 603 325.33224487305 465.52688598633 true
+C 1063 505 614 337.35684204102 474.01205444336 true
+C 1327 524 648 350.04946899414 499.8532409668 false
+C 1329 527 648 352.05358886719 500.23892211914 true
+C 1330 548 623 366.08227539063 480.56878662109 true
+C 1331 482 639 321.99206542969 492.91082763672 true
+C 1332 452 657 301.95108032227 506.79565429688 true
+C 1333 453 654 302.61911010742 504.8671875 false
+C 1334 449 656 299.9469909668 506.40994262695 false
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1329 16988 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1330 16989 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1331 16990 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1332 16991 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1333 3520 wh_main_emp_captain wh3_main_combi_region_marienburg false false
+PERSON 1334 3527 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+SITE coach remains 0 nil
+SITE refugees charter_wef 0 nil
+SITE ribs bones 0 nil
+SITE pit pit 0 nil
+CITY 527 648 352.05358886719 500.23892211914
+C 122 518 646 346.0412902832 498.31048583984 false
+C 541 487 603 325.33224487305 465.52688598633 true
+C 1063 505 614 337.35684204102 474.01205444336 true
+C 1327 524 648 350.04946899414 499.8532409668 false
+C 1329 527 648 352.05358886719 500.23892211914 true
+C 1330 548 623 366.08227539063 480.56878662109 true
+C 1331 482 639 321.99206542969 492.91082763672 true
+C 1332 452 657 301.95108032227 506.79565429688 true
+C 1333 453 654 302.61911010742 504.8671875 false
+C 1334 449 656 299.9469909668 506.40994262695 false
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1329 16988 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1330 16989 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1331 16990 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1332 16991 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1333 3520 wh_main_emp_captain wh3_main_combi_region_marienburg false false
+PERSON 1334 3527 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+SITE coach remains 0 nil
+SITE refugees charter_wef 0 nil
+SITE ribs bones 0 nil
+SITE pit pit 0 nil
+ok
+LEARN 1333 3520 vigil_hero false 0
+LEARN 1333 3520 pit_fighter_hero false 0
+LEARN 1333 3520 forest_ways false 0
+LEARN 1334 3527 vigil false 0
+LEARN 1334 3527 pit_fighter false 0
+selected 1334
+CLICK ^button_recruitment$ 1 button_recruitment active 974 1163
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+wh2_dlc13_emp_inf_archers_0_recruitable 1356 714 87 184 active
+wh_main_emp_inf_crossbowmen_recruitable 1275 714 87 184 active
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+ok
+HOVER 30,32,32,60,30,14,28,-,-,-,-,-,- 8 617
+ok
+INFO off
+ok
+wh_main_emp_inf_crossbowmen_recruitable 1275 714 87 184 active
+ok
+HOVER 20,14,17,50,33,4,24,18.461538314819,22,160,-,-,- 8 617
+ok
+INFO off
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+ok
+QUEUE 2 1 0 63103
+ok
+wh_main_emp_inf_crossbowmen_recruitable 1275 714 87 184 active
+CLICK crossbowmen_recruitable$ 1 wh_main_emp_inf_crossbowmen_recruitable active 1275 714
+ok
+QUEUE 2 2 0 62628
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 974 1163
+ok
+ok
+CLICK ^button_agents$ 1 button_agents active 1178 1163
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1329 16988 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1330 16989 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1331 16990 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1332 16991 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1333 3520 wh_main_emp_captain wh3_main_combi_region_marienburg false false
+PERSON 1334 3527 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1335 3521 wh_main_emp_captain wh3_main_combi_region_altdorf false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+CITY 527 648 352.05358886719 500.23892211914
+C 122 518 646 346.0412902832 498.31048583984 false
+C 541 487 603 325.33224487305 465.52688598633 true
+C 1063 505 614 337.35684204102 474.01205444336 true
+C 1327 524 648 350.04946899414 499.8532409668 false
+C 1329 527 648 352.05358886719 500.23892211914 true
+C 1330 548 623 366.08227539063 480.56878662109 true
+C 1331 482 639 321.99206542969 492.91082763672 true
+C 1332 452 657 301.95108032227 506.79565429688 true
+C 1333 453 654 302.61911010742 504.8671875 false
+C 1334 449 656 299.9469909668 506.40994262695 false
+C 1335 524 650 350.04946899414 501.39599609375 false
+ok
+ACCEPT
+ok
+ACCEPT
+ok
+ACCEPT
+ok
+ok
+CLICK ^button_create_army$ 1 button_create_army active 1119 1163
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1329 16988 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1330 16989 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1331 16990 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1332 16991 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1333 3520 wh_main_emp_captain wh3_main_combi_region_marienburg false false
+PERSON 1334 3527 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1335 3521 wh_main_emp_captain wh3_main_combi_region_altdorf false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1336 3528 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil/ulu_pit_fighter
+CITY 527 648 352.05358886719 500.23892211914
+C 122 518 646 346.0412902832 498.31048583984 false
+C 541 487 603 325.33224487305 465.52688598633 true
+C 1063 505 614 337.35684204102 474.01205444336 true
+C 1327 524 648 350.04946899414 499.8532409668 false
+C 1329 527 648 352.05358886719 500.23892211914 true
+C 1330 548 623 366.08227539063 480.56878662109 true
+C 1331 482 639 321.99206542969 492.91082763672 true
+C 1332 452 657 301.95108032227 506.79565429688 true
+C 1333 453 654 302.61911010742 504.8671875 false
+C 1334 449 656 299.9469909668 506.40994262695 false
+C 1335 524 650 350.04946899414 501.39599609375 false
+C 1336 526 646 351.38555908203 498.31048583984 false
+ok
+ACCEPT
+ok
+ACCEPT
+ok
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1329 16988 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1330 16989 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1331 16990 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1332 16991 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1333 3520 wh_main_emp_captain wh3_main_combi_region_marienburg false false
+PERSON 1334 3527 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1335 3521 wh_main_emp_captain wh3_main_combi_region_altdorf false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1336 3528 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil/ulu_pit_fighter
+CITY 527 648 352.05358886719 500.23892211914
+C 122 518 646 346.0412902832 498.31048583984 false
+C 541 487 603 325.33224487305 465.52688598633 true
+C 1063 505 614 337.35684204102 474.01205444336 true
+C 1327 524 648 350.04946899414 499.8532409668 false
+C 1329 527 648 352.05358886719 500.23892211914 true
+C 1330 548 623 366.08227539063 480.56878662109 true
+C 1331 482 639 321.99206542969 492.91082763672 true
+C 1332 452 657 301.95108032227 506.79565429688 true
+C 1333 453 654 302.61911010742 504.8671875 false
+C 1334 449 656 299.9469909668 506.40994262695 false
+C 1335 524 650 350.04946899414 501.39599609375 false
+C 1336 526 646 351.38555908203 498.31048583984 false
+ok
+LEARN 1335 3521 vigil_hero true 1
+LEARN 1335 3521 pit_fighter_hero true 1
+LEARN 1335 3521 forest_ways true 1
+LEARN 1336 3528 vigil true 1
+LEARN 1336 3528 pit_fighter true 1
+selected 1336
+CLICK ^button_recruitment$ 1 button_recruitment active 974 1163
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+ok
+HOVER 54,32,32,60,30,14,28,-,-,-,-,-,- 8 617
+ok
+INFO 873 307 430 190 Local training A Greenskin Fightin’ Pit / Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 0/3 / The Bones of the Storm / Armour: +24
+ok
+wh_main_emp_inf_crossbowmen_recruitable 1275 714 87 184 active
+ok
+HOVER 44,14,17,50,33,4,24,18.461538314819,26,160,-,-,- 8 617
+ok
+INFO 873 347 430 150 Local training The Bones of the Storm / Armour: +24 / Wood Elf Quarter / Ammunition: +20%
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+ok
+QUEUE 2 1 0 61303
+ok
+wh_main_emp_inf_crossbowmen_recruitable 1275 714 87 184 active
+CLICK crossbowmen_recruitable$ 1 wh_main_emp_inf_crossbowmen_recruitable active 1275 714
+ok
+QUEUE 2 2 0 60828
+ok
+QUEUE 2 2 0 60828
+QUEUE 2 2 0 60828
+CLICK ^button_recruitment$ 1 button_recruitment selected 974 1163
+ok
+ok
+SAVED same-turn-pairs
+player wh_main_emp_empire 2
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 2 wh_main_emp_empire
+COMPLETED 3 wh_main_emp_inf_swordsmen 10219 province_recruitment 2
+COMPLETED 3 wh_main_emp_inf_crossbowmen 10220 province_recruitment 0
+COMPLETED 3 wh_main_emp_inf_swordsmen 10221 province_recruitment 0
+COMPLETED 3 wh_main_emp_inf_crossbowmen 10222 province_recruitment 0
+LOCALTURN 3 wh_main_emp_empire
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_wef nil nil 0 nil 60609
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+TROOPS 1334 3 false
+ROW 1 9277 wh_main_emp_cha_general_0 0 85,55,45,70,34,40,430,-,-,-,-,-,- resistance_missile=+15%,encourages=yes,wh3_main_unit_passive_single_entity=yes,wh3_main_lord_passive_strategist=yes 290 140 - - - - -
+ROW 2 10221 wh_main_emp_inf_swordsmen 0 30,32,32,60,30,14,28,-,-,-,-,-,- - 21 7 - - - - -
+ROW 3 10222 wh_main_emp_inf_crossbowmen 0 20,14,17,50,33,4,24,18.461538314819,22,160,-,-,- - 21 3 18 6 - - 13.0
+TROOPS 1336 3 false
+ROW 1 9278 wh_main_emp_cha_general_0 0 85,55,55,70,34,40,430,-,-,-,-,-,- resistance_missile=+15%,resistance_magic=+15%,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes 290 140 - - - - -
+ROW 2 10219 wh_main_emp_inf_swordsmen 2 54,34,34,62,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes,wh_main_unit_passive_frenzy=yes 21 7 - - - - -
+ROW 3 10220 wh_main_emp_inf_crossbowmen 0 44,14,17,50,33,4,24,18.461538314819,26,160,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 3 18 6 - - 13.0
+pit last 3
+pit started 2
+pit phase pit
+pit owner wh_main_emp_empire
+pit count 1
+pit recruit_turn 3
+pit kind pit
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_eilhart
+SITE coach remains 0 nil
+SITE refugees charter_wef 0 nil
+SITE ribs bones 0 nil
+SITE pit pit 1 nil
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1329 16988 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1330 16989 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1331 16990 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1332 16991 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1333 3520 wh_main_emp_captain wh3_main_combi_region_marienburg false false
+PERSON 1334 3527 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1335 3521 wh_main_emp_captain wh3_main_combi_region_altdorf false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1336 3528 wh_main_emp_lord wh3_main_combi_region_altdorf false false ulu_vigil/ulu_pit_fighter
+ok
+ok
+SAVED same-turn-arrival
+ok
+selected -1
+ok
+ok
+selected 1336
+LandUnit 0 768 1022 wh_main_emp_cha_general_0 nil
+LandUnit 1 828 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 2 888 1022 wh_main_emp_inf_crossbowmen nil
+ok
+ERROR [string "local log=......"]:1115: attempt to call method 'unit_list' (a nil value)
+HOVER 54,34,34,62,30,14,28,-,-,-,-,-,- 8 617
+ok
+HOVER 44,14,17,50,33,4,24,18.461538314819,26,160,-,-,- 8 617
+ok
+ATTR 1 9278 wh_main_emp_cha_general_0 resistance_missile=+15%,resistance_magic=+15%,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes melee_attack=Flaming Attacks,melee_attack=Magical Attacks,melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,armour=Shielded
+CLICK ^button_recruitment$ 1 button_recruitment active 974 1163
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+ok
+QUEUE 3 1 0 60234
+ok
+wh_main_emp_inf_crossbowmen_recruitable 1275 714 87 184 active
+CLICK crossbowmen_recruitable$ 1 wh_main_emp_inf_crossbowmen_recruitable active 1275 714
+ok
+QUEUE 3 2 0 59759
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 974 1163
+pit last 3
+pit started 2
+pit phase pit
+pit owner wh_main_emp_empire
+pit count 1
+pit recruit_turn 3
+pit kind pit
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_eilhart
+ok
+QUEUE 3 2 0 59759
+button_recruitment 974 1163 55 55 active
+ok
+QUEUE 3 2 0 59759
+CITY 527 648 352.05358886719 500.23892211914
+C 122 518 646 346.0412902832 498.31048583984 false
+C 541 487 603 325.33224487305 465.52688598633 true
+C 1063 505 614 337.35684204102 474.01205444336 true
+C 1327 524 648 350.04946899414 499.8532409668 false
+C 1329 527 648 352.05358886719 500.23892211914 true
+C 1330 548 623 366.08227539063 480.56878662109 true
+C 1331 482 639 321.99206542969 492.91082763672 true
+C 1332 452 657 301.95108032227 506.79565429688 true
+C 1333 453 654 302.61911010742 504.8671875 false
+C 1334 449 656 299.9469909668 506.40994262695 false
+C 1335 524 650 350.04946899414 501.39599609375 false
+C 1336 526 646 351.38555908203 498.31048583984 false
+ok
+ERROR [string "local log=......"]:1158: attempt to call method 'is_movable' (a nil value)
+MOVE available 0
+QUEUE 3 2 0 59759
+CITY 527 648 352.05358886719 500.23892211914
+C 122 518 646 346.0412902832 498.31048583984 false
+C 541 487 603 325.33224487305 465.52688598633 true
+C 1063 505 614 337.35684204102 474.01205444336 true
+C 1327 524 648 350.04946899414 499.8532409668 false
+C 1329 527 648 352.05358886719 500.23892211914 true
+C 1330 548 623 366.08227539063 480.56878662109 true
+C 1331 482 639 321.99206542969 492.91082763672 true
+C 1332 452 657 301.95108032227 506.79565429688 true
+C 1333 453 654 302.61911010742 504.8671875 false
+C 1334 449 656 299.9469909668 506.40994262695 false
+C 1335 524 650 350.04946899414 501.39599609375 false
+C 1336 526 646 351.38555908203 498.31048583984 false
+ok
+ok
+selected 1334
+LandUnit 0 768 1022 wh_main_emp_cha_general_0 nil
+LandUnit 1 828 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 2 888 1022 wh_main_emp_inf_crossbowmen nil
+ok
+HOVER 30,32,32,60,30,14,28,-,-,-,-,-,- 8 617
+ok
+HOVER 20,14,17,50,33,4,24,18.461538314819,22,160,-,-,- 8 617
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 974 1163
+MOVE 100
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+ok
+QUEUE 3 1 0 59384
+ok
+wh_main_emp_inf_crossbowmen_recruitable 1275 714 87 184 active
+CLICK crossbowmen_recruitable$ 1 wh_main_emp_inf_crossbowmen_recruitable active 1275 714
+ok
+QUEUE 3 2 0 58909
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 974 1163
+MOVE 0
+QUEUE 3 2 0 58909
+QUEUE 3 2 0 58909
+pit last 3
+pit started 2
+pit phase pit
+pit owner wh_main_emp_empire
+pit count 1
+pit recruit_turn 3
+pit kind pit
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_eilhart
+ok
+ok
+SAVED before-march
+destination 1336 443 658
+destination 1334 550 615
+destination 1335 444 662
+destination 1333 543 616
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1329 16988 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1330 16989 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1331 16990 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1332 16991 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1333 3520 wh_main_emp_captain wh3_main_combi_region_grunburg false false
+PERSON 1334 3527 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1335 3521 wh_main_emp_captain wh3_main_combi_region_marienburg false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1336 3528 wh_main_emp_lord wh3_main_combi_region_marienburg false false ulu_vigil/ulu_pit_fighter
+QUEUE 3 2 0 58909
+QUEUE 3 2 0 58909
+ok
+QUEUE 3 2 0 58909
+QUEUE 3 2 0 58909
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1329 16988 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1330 16989 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1331 16990 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1332 16991 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1333 3520 wh_main_emp_captain wh3_main_combi_region_grunburg false false
+PERSON 1334 3527 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1335 3521 wh_main_emp_captain wh3_main_combi_region_marienburg false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1336 3528 wh_main_emp_lord wh3_main_combi_region_marienburg false false ulu_vigil/ulu_pit_fighter
+pit last 3
+pit started 2
+pit phase pit
+pit owner wh_main_emp_empire
+pit count 1
+pit recruit_turn 3
+pit kind pit
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_eilhart
+ok
+QUEUE 3 2 0 58909
+TROOPS 1334 3 false
+ROW 3 10222 wh_main_emp_inf_crossbowmen 0 20,14,17,50,33,4,24,18.461538314819,22,160,-,-,- - 21 3 18 6 - - 13.0
+TROOPS 1336 3 false
+ROW 3 10220 wh_main_emp_inf_crossbowmen 0 44,14,17,50,33,4,24,18.461538314819,26,160,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 3 18 6 - - 13.0
+ok
+ok
+SAVED after-march
+player wh_main_emp_empire 3
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 3 wh_main_emp_empire
+COMPLETED 4 wh_main_emp_inf_swordsmen 11177 province_recruitment 0
+COMPLETED 4 wh_main_emp_inf_crossbowmen 11178 province_recruitment 0
+COMPLETED 4 wh_main_emp_inf_swordsmen 11179 province_recruitment 2
+COMPLETED 4 wh_main_emp_inf_crossbowmen 11180 province_recruitment 0
+LOCALTURN 4 wh_main_emp_empire
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_wef nil nil 0 nil 58244
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+ACCEPT
+TROOPS 1334 4 false
+ROW 1 9277 wh_main_emp_cha_general_0 0 85,55,45,70,34,40,430,-,-,-,-,-,- resistance_missile=+15%,encourages=yes,wh3_main_unit_passive_single_entity=yes,wh3_main_lord_passive_strategist=yes 290 140 - - - - -
+ROW 2 10221 wh_main_emp_inf_swordsmen 0 30,32,32,60,30,14,28,-,-,-,-,-,- - 21 7 - - - - -
+ROW 3 11179 wh_main_emp_inf_swordsmen 2 30,34,34,62,30,14,28,-,-,-,-,-,- - 21 7 - - - - -
+ROW 4 10222 wh_main_emp_inf_crossbowmen 0 20,14,17,50,33,4,24,18.461538314819,22,160,-,-,- - 21 3 18 6 - - 13.0
+ROW 5 11180 wh_main_emp_inf_crossbowmen 0 20,14,17,50,33,4,24,18.461538314819,22,160,-,-,- - 21 3 18 6 - - 13.0
+TROOPS 1336 4 false
+ROW 1 9278 wh_main_emp_cha_general_0 0 85,55,55,70,34,40,430,-,-,-,-,-,- resistance_missile=+15%,resistance_magic=+15%,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes 290 140 - - - - -
+ROW 2 10219 wh_main_emp_inf_swordsmen 2 54,34,34,62,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes,wh_main_unit_passive_frenzy=yes 21 7 - - - - -
+ROW 3 11177 wh_main_emp_inf_swordsmen 0 54,32,32,60,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes,wh_main_unit_passive_frenzy=yes 21 7 - - - - -
+ROW 4 10220 wh_main_emp_inf_crossbowmen 0 44,14,17,50,33,4,24,18.461538314819,26,160,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 3 18 6 - - 13.0
+ROW 5 11178 wh_main_emp_inf_crossbowmen 0 44,14,17,50,33,4,24,18.461538314819,26,160,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 3 18 6 - - 13.0
+pit last 4
+pit started 2
+pit phase pit
+pit owner wh_main_emp_empire
+pit count 2
+pit recruit_turn 4
+pit kind pit
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_eilhart
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1329 16988 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1330 16989 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1331 16990 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1332 16991 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1333 3520 wh_main_emp_captain wh3_main_combi_region_grunburg false false
+PERSON 1334 3527 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1335 3521 wh_main_emp_captain wh3_main_combi_region_marienburg false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1336 3528 wh_main_emp_lord wh3_main_combi_region_marienburg false false ulu_vigil/ulu_pit_fighter
+ok
+TROOPS 1334 4 false
+ROW 1 9277 wh_main_emp_cha_general_0 0 85,55,45,70,34,40,430,-,-,-,-,-,- resistance_missile=+15%,encourages=yes,wh3_main_unit_passive_single_entity=yes,wh3_main_lord_passive_strategist=yes 290 140 - - - - -
+ROW 2 10221 wh_main_emp_inf_swordsmen 0 30,32,32,60,30,14,28,-,-,-,-,-,- - 21 7 - - - - -
+ROW 3 11179 wh_main_emp_inf_swordsmen 2 30,34,34,62,30,14,28,-,-,-,-,-,- - 21 7 - - - - -
+ROW 4 10222 wh_main_emp_inf_crossbowmen 0 20,14,17,50,33,4,24,18.461538314819,22,160,-,-,- - 21 3 18 6 - - 13.0
+ROW 5 11180 wh_main_emp_inf_crossbowmen 0 20,14,17,50,33,4,24,18.461538314819,22,160,-,-,- - 21 3 18 6 - - 13.0
+TROOPS 1336 4 false
+ROW 1 9278 wh_main_emp_cha_general_0 0 85,55,55,70,34,40,430,-,-,-,-,-,- resistance_missile=+15%,resistance_magic=+15%,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes 290 140 - - - - -
+ROW 2 10219 wh_main_emp_inf_swordsmen 2 54,34,34,62,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes,wh_main_unit_passive_frenzy=yes 21 7 - - - - -
+ROW 3 11177 wh_main_emp_inf_swordsmen 0 54,32,32,60,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes,wh_main_unit_passive_frenzy=yes 21 7 - - - - -
+ROW 4 10220 wh_main_emp_inf_crossbowmen 0 44,14,17,50,33,4,24,18.461538314819,26,160,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 3 18 6 - - 13.0
+ROW 5 11178 wh_main_emp_inf_crossbowmen 0 44,14,17,50,33,4,24,18.461538314819,26,160,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 3 18 6 - - 13.0
+pit last 4
+pit started 2
+pit phase pit
+pit owner wh_main_emp_empire
+pit count 2
+pit recruit_turn 4
+pit kind pit
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_eilhart
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1329 16988 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1330 16989 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1331 16990 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1332 16991 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1333 3520 wh_main_emp_captain wh3_main_combi_region_grunburg false false
+PERSON 1334 3527 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1335 3521 wh_main_emp_captain wh3_main_combi_region_marienburg false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1336 3528 wh_main_emp_lord wh3_main_combi_region_marienburg false false ulu_vigil/ulu_pit_fighter
+ok
+meta table nil
+keys can_recruit_agent_at_force,can_recruit_unit,can_recruit_unit_category,can_recruit_unit_class,recruitment_item_count,recruitment_items
+meta table nil
+keys origin_character,origin_faction,recruitment_source_key
+ok
+ok
+SAVED moved-result
+associated_character,banner_ancillary,can_purchase_effect,can_unpurchase_effect,can_upgrade_unit,can_upgrade_unit_equipment,command_queue_index,experience_level,faction,force_commander,get_unit_custom_battle_cost,get_unit_purchasable_effects,get_unit_purchased_effects,get_upgrades,has_banner_ancillary,has_force_commander,has_unit_commander,is_land_unit,is_naval_unit,is_null_interface,is_unit_in_set,land_unit_key,military_force,model,new,origin_character,origin_faction,percentage_proportion_of_full_strength,recruitment_source_key,unit_caste,unit_category,unit_class,unit_commander,unit_key,unit_record_melee_cp,unit_record_missile_cp,uses_hitpoints_in_campaign
+
+ok
+OWN wh3_main_combi_region_grunburg wh_main_emp_empire
+0 wh_main_emp_settlement_minor_1
+1 empty
+2 empty
+3 empty
+OWN wh3_main_combi_region_marienburg wh_main_emp_empire
+0 wh_main_emp_settlement_major_4
+1 wh_main_special_marienburg_port_1
+2 wh_main_emp_resource_dyes_1
+3 wh_main_emp_barracks_3
+4 empty
+5 empty
+6 empty
+7 empty
+recruitment_items table 0
+CITY 527 648 352.05358886719 500.23892211914
+C 122 518 646 346.0412902832 498.31048583984 false
+C 541 487 603 325.33224487305 465.52688598633 true
+C 1063 505 614 337.35684204102 474.01205444336 true
+C 1327 524 648 350.04946899414 499.8532409668 false
+C 1329 527 648 352.05358886719 500.23892211914 true
+C 1330 548 623 366.08227539063 480.56878662109 true
+C 1331 482 639 321.99206542969 492.91082763672 true
+C 1332 452 657 301.95108032227 506.79565429688 true
+C 1333 543 616 362.74212646484 475.55480957031 false
+C 1334 550 615 367.41833496094 474.39776611328 false
+C 1335 444 662 296.60681152344 510.65252685547 false
+C 1336 443 658 295.93878173828 507.95269775391 false
+SITE coach remains 0 nil
+SITE refugees charter_wef 0 nil
+SITE ribs bones 0 nil
+SITE pit pit 2 nil
+ok
+ok
+selected 1334
+LandUnit 0 768 1022 wh_main_emp_cha_general_0 nil
+LandUnit 1 828 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 2 888 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 3 948 1022 wh_main_emp_inf_crossbowmen nil
+LandUnit 4 1008 1022 wh_main_emp_inf_crossbowmen nil
+ok
+HOVER 30,34,34,62,30,14,28,-,-,-,-,-,- 8 617
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 974 1163
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+wh_main_emp_inf_crossbowmen_recruitable 1275 714 87 184 active
+ok
+ok
+SAVED moved-result
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+ok
+HOVER 30,32,32,60,30,14,28,-,-,-,-,-,- 8 617
+ok
+INFO 873 307 430 190 Local training A Greenskin Fightin’ Pit / Recruit rank: +2 on completion / Every third unit gains +5 instead. / Melee infantry trained: 2/3 / The Bones of the Storm / Armour: +24
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+ok
+QUEUE 4 1 0 57869
+ok
+wh_main_emp_inf_crossbowmen_recruitable 1275 714 87 184 active
+CLICK crossbowmen_recruitable$ 1 wh_main_emp_inf_crossbowmen_recruitable active 1275 714
+ok
+QUEUE 4 2 0 57394
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 974 1163
+ok
+recruitment_items table
+REC 1 string wh_main_emp_inf_swordsmen
+REC 2 string wh_main_emp_inf_crossbowmen
+ok
+ok
+selected 1336
+LandUnit 0 768 1022 wh_main_emp_cha_general_0 nil
+LandUnit 1 828 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 2 888 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 3 948 1022 wh_main_emp_inf_crossbowmen nil
+LandUnit 4 1008 1022 wh_main_emp_inf_crossbowmen nil
+ok
+HOVER 54,32,32,60,30,14,28,-,-,-,-,-,- 8 617
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 974 1163
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+ok
+HOVER 54,32,32,60,30,14,28,-,-,-,-,-,- 8 617
+ok
+INFO off
+ok
+wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active
+CLICK swordsmen_recruitable$ 1 wh_main_emp_inf_swordsmen_recruitable active 951 714
+ok
+QUEUE 4 1 0 57019
+ok
+wh_main_emp_inf_crossbowmen_recruitable 1275 714 87 184 active
+CLICK crossbowmen_recruitable$ 1 wh_main_emp_inf_crossbowmen_recruitable active 1275 714
+ok
+QUEUE 4 2 0 56544
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 974 1163
+ok
+pit last 4
+pit started 2
+pit phase pit
+pit owner wh_main_emp_empire
+pit count 2
+pit recruit_turn 4
+pit kind pit
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_eilhart
+ok
+player wh_main_emp_empire 4
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 4 wh_main_emp_empire
+COMPLETED 5 wh_main_emp_inf_swordsmen 12054 province_recruitment 5
+__eq,__index,__tostring,type
+COMPLETED 5 wh_main_emp_inf_crossbowmen 12055 province_recruitment 0
+COMPLETED 5 wh_main_emp_inf_swordsmen 12056 province_recruitment 0
+COMPLETED 5 wh_main_emp_inf_crossbowmen 12057 province_recruitment 0
+LOCALTURN 5 wh_main_emp_empire
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_wef nil nil 0 nil 55434
+RIGHT coach false 0 true
+RIGHT pit false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+TROOPS 1334 5 false
+ROW 1 9277 wh_main_emp_cha_general_0 0 85,55,45,70,34,40,430,-,-,-,-,-,- resistance_missile=+15%,encourages=yes,wh3_main_unit_passive_single_entity=yes,wh3_main_lord_passive_strategist=yes 290 140 - - - - -
+ROW 2 10221 wh_main_emp_inf_swordsmen 0 30,32,32,60,30,14,28,-,-,-,-,-,- - 21 7 - - - - -
+ROW 3 11179 wh_main_emp_inf_swordsmen 2 30,34,34,62,30,14,28,-,-,-,-,-,- - 21 7 - - - - -
+ROW 4 12054 wh_main_emp_inf_swordsmen 5 54,37,37,65,30,14,28,-,-,-,-,-,- - 21 7 - - - - -
+ROW 5 10222 wh_main_emp_inf_crossbowmen 0 20,14,17,50,33,4,24,18.461538314819,22,160,-,-,- - 21 3 18 6 - - 13.0
+ROW 6 11180 wh_main_emp_inf_crossbowmen 0 20,14,17,50,33,4,24,18.461538314819,22,160,-,-,- - 21 3 18 6 - - 13.0
+ROW 7 12055 wh_main_emp_inf_crossbowmen 0 44,14,17,50,33,4,24,18.461538314819,26,160,-,-,- - 21 3 18 6 - - 13.0
+TROOPS 1336 5 false
+ROW 1 9278 wh_main_emp_cha_general_0 0 85,55,55,70,34,40,430,-,-,-,-,-,- resistance_missile=+15%,resistance_magic=+15%,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes 290 140 - - - - -
+ROW 2 10219 wh_main_emp_inf_swordsmen 2 54,34,34,62,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes,wh_main_unit_passive_frenzy=yes 21 7 - - - - -
+ROW 3 11177 wh_main_emp_inf_swordsmen 0 54,32,32,60,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes,wh_main_unit_passive_frenzy=yes 21 7 - - - - -
+ROW 4 12056 wh_main_emp_inf_swordsmen 0 30,32,32,60,30,14,28,-,-,-,-,-,- resistance_magic=+15%,immune_to_psychology=yes,wh_main_unit_passive_frenzy=yes 21 7 - - - - -
+ROW 5 10220 wh_main_emp_inf_crossbowmen 0 44,14,17,50,33,4,24,18.461538314819,26,160,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 3 18 6 - - 13.0
+ROW 6 11178 wh_main_emp_inf_crossbowmen 0 44,14,17,50,33,4,24,18.461538314819,26,160,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 3 18 6 - - 13.0
+ROW 7 12057 wh_main_emp_inf_crossbowmen 0 20,14,17,50,33,4,24,18.461538314819,22,160,-,-,- resistance_magic=+15%,immune_to_psychology=yes 21 3 18 6 - - 13.0
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1063 16865 wh_main_emp_lord wh3_main_combi_region_ubersreik false false
+PERSON 1327 16986 wh_dlc05_emp_grey_wizard wh3_main_combi_region_altdorf false false
+PERSON 1330 16989 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1331 16990 wh_main_emp_lord wh3_main_combi_region_eilhart false false
+PERSON 1332 16991 wh_main_emp_lord wh3_main_combi_region_marienburg false false
+PERSON 1333 3520 wh_main_emp_captain wh3_main_combi_region_grunburg false false
+PERSON 1334 3527 wh_main_emp_lord wh3_main_combi_region_grunburg false false
+PERSON 1335 3521 wh_main_emp_captain wh3_main_combi_region_marienburg false false ulu_vigil_hero/ulu_pit_fighter_hero/ulu_forest_ways
+PERSON 1336 3528 wh_main_emp_lord wh3_main_combi_region_marienburg false false ulu_vigil/ulu_pit_fighter
+PERSON 1638 17275 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+pit last 5
+pit started 2
+pit phase pit
+pit owner wh_main_emp_empire
+pit winner true
+pit count 0
+pit recruit_turn 5
+pit kind pit
+pit marker mc_ulu_pit
+pit key wh3_main_combi_region_eilhart
+PRIZE pit wh_dlc06_grn_inf_krimson_killerz_0 true false 0
+POOL ENTRY pit wh_dlc06_grn_inf_krimson_killerz_0
+ok
+ok
+LandUnit 0 768 1022 wh_main_emp_cha_general_0 nil
+LandUnit 1 828 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 2 888 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 3 948 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 4 1008 1022 wh_main_emp_inf_crossbowmen nil
+LandUnit 5 1068 1022 wh_main_emp_inf_crossbowmen nil
+LandUnit 6 1128 1022 wh_main_emp_inf_crossbowmen nil
+ok
+HOVER 54,37,37,65,30,14,28,-,-,-,-,-,- 8 617
+ok
+HOVER 44,14,17,50,33,4,24,18.461538314819,26,160,-,-,- 8 617
+ok
+ok
+LandUnit 0 768 1022 wh_main_emp_cha_general_0 nil
+LandUnit 1 828 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 2 888 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 3 948 1022 wh_main_emp_inf_swordsmen nil
+LandUnit 4 1008 1022 wh_main_emp_inf_crossbowmen nil
+LandUnit 5 1068 1022 wh_main_emp_inf_crossbowmen nil
+LandUnit 6 1128 1022 wh_main_emp_inf_crossbowmen nil
+ok
+HOVER 30,32,32,60,30,14,28,-,-,-,-,-,- 8 617
+ok
+HOVER 20,14,17,50,33,4,24,18.461538314819,22,160,-,-,- 8 617
+ok
+ok
+SAVED border-complete

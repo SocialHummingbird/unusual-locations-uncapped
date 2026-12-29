@@ -1,0 +1,47 @@
+140 events
+PASS 01-beacon-pilot 0.9550 closest 01-beacon-pilot second 0.2917
+PASS 34-tank-pilot 0.9614 closest 34-tank-pilot second 0.3281
+PASS 60-inn-pilot 0.9654 closest 60-inn-pilot second 0.3385
+PASS 68-altar-pilot 0.9658 closest 68-altar-pilot second 0.3522
+Total 4 candidates 74 minimum 0.9550
+140 png
+PASS 01-beacon-pilot 0.7846 closest 01-beacon-pilot second 0.4180
+PASS 34-tank-pilot 0.7246 closest 34-tank-pilot second 0.2722
+PASS 60-inn-pilot 0.7772 closest 60-inn-pilot second 0.1771
+PASS 68-altar-pilot 0.7928 closest 68-altar-pilot second 0.3289
+Total 4 candidates 74 minimum 0.7246
+160 events
+PASS 01-beacon-pilot 0.9500 closest 01-beacon-pilot second 0.2957
+PASS 34-tank-pilot 0.9667 closest 34-tank-pilot second 0.3307
+PASS 60-inn-pilot 0.9697 closest 60-inn-pilot second 0.3432
+PASS 68-altar-pilot 0.9736 closest 68-altar-pilot second 0.3517
+Total 4 candidates 74 minimum 0.9500
+160 png
+PASS 01-beacon-pilot 0.8710 closest 01-beacon-pilot second 0.4388
+PASS 34-tank-pilot 0.8174 closest 34-tank-pilot second 0.2998
+PASS 60-inn-pilot 0.8962 closest 60-inn-pilot second 0.1915
+PASS 68-altar-pilot 0.8872 closest 68-altar-pilot second 0.3284
+Total 4 candidates 74 minimum 0.8174
+140/garrison/60-inn.png luna 0.653 runner-up 0.467 closest luna
+140/garrison/60-inn.png judy 0.843 runner-up 0.392 closest judy
+cards/recruitment-140.png witness 0.892 runner-up 0.276 closest witness
+cards/recruitment-140.png tram 0.909 runner-up 0.413 closest tram
+cards/roster-140.png goat 0.891 runner-up 0.247 closest goat
+cards/roster-140.png witness 0.726 runner-up 0.356 closest witness
+cards/roster-140.png tram 0.73 runner-up 0.408 closest tram
+cards/goat-140.png goat 0.922 runner-up 0.271 closest goat
+160/garrison/60-inn.png luna 0.672 runner-up 0.46 closest luna
+160/garrison/60-inn.png judy 0.863 runner-up 0.372 closest judy
+cards/recruitment-160.png witness 0.926 runner-up 0.264 closest witness
+cards/recruitment-160.png tram 0.92 runner-up 0.419 closest tram
+cards/roster-160.png goat 0.935 runner-up 0.262 closest goat
+cards/roster-160.png witness 0.765 runner-up 0.345 closest witness
+cards/roster-160.png tram 0.813 runner-up 0.416 closest tram
+cards/goat-160.png goat 0.922 runner-up 0.274 closest goat
+cards/upgrade-140.png goat 0.922 runner-up 0.271 closest goat
+battles/ulu-ror-34.png tram 0.823 runner-up 0.397 closest tram
+battles/ulu-ror-68.png witness 0.853 runner-up 0.306 closest witness
+battles/goat.png goat 0.93 runner-up 0.268 closest goat
+cards/portrait-140.png portrait 0.925 runner-up 0.353 closest portrait
+cards/portrait-160.png portrait 0.93 runner-up 0.368 closest portrait
+battles/goat.png portrait 0.607 runner-up 0.37 closest portrait

@@ -1,0 +1,17 @@
+ICON 717 1037 73 64
+PANEL 791 738 400 393
+TEXT dy_title 791 739 400 46 A Slayer’s Last Stand 0
+TEXT dy_secondary_title 791 777 400 32 The Unfinished Oath 0
+TEXT description_window 791 809 400 116 It took six oxen to shift the Ghorgon. Underneath was a single Dwarf, still holding his axe. A second set of hoofprints leads into the hills. 0
+FX effects_list 791 925 404 179
+FX building_info_garrison_effects 787 1047 350 57
+FX effect_icon 797 1047 24 24
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+tooltip_docker 1931 1188 245 36 NewState
+effect_bundle_tooltip_hover 1285 7 24 24 default
+tooltip_default 1045 951 398 88 NewState [[img:ui/campaign ui/effect_bundles/experience.png]][[/img]] Keep the cairn until your Lord has dest
+description_window 791 809 400 116 MainState It took six oxen to shift the Ghorgon. Underneath was a single Dwarf, still holding his axe. A secon
+
+CROP 879x487+831+856

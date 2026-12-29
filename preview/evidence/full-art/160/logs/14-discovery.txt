@@ -1,0 +1,29 @@
+TARGET wh3_main_combi_region_middenheim 136
+ITEM events 1319 51 435 638 none
+ITEM event_layouts 1319 51 380 1284 none
+ITEM incident 1319 51 380 530 NewState
+ITEM list 1319 280 380 328 NewState
+ITEM dy_title 1319 290 400 218 NewState A Garden of Morr
+ITEM panel_smoke_t 1323 292 372 216 default
+ITEM hbar 1309 321 400 19 NewState
+ITEM dy_subtitle 1319 340 380 23 NewState Middenheim
+ITEM description_background 1329 363 360 232 NewState
+ITEM dy_details_slider 1329 376 360 213 NewState
+ITEM vslider 1661 401 21 178 active
+ITEM frame_top 1662 377 20 24 NewState
+ITEM frame_bottom 1661 531 19 24 NewState
+ITEM handle 1663 401 18 104 active
+ITEM top 1664 378 15 22 inactive
+ITEM bottom 1664 530 15 22 active
+ITEM description_view 1329 376 340 213 NewState The priests of Morr have recorded the name, age and resting place of every soul in the garden. Someone has asked for a copy.  Knights of Morr stand watch. The priests seal the local graves against Raise Dead and battle casualties. Vampire Counts instead gain 100 corpses per turn, +4 Vampiric corruption, +1 spread, 3 Grave Guard and −10 relations with the Empire, Kislev and Bretonnia.
+ITEM picture_holder 1319 51 382 216 NewState
+ITEM dy_event_picture 1319 51 380 214 NewState
+ITEM dy_movie_frame 1319 51 380 214 NewState
+ITEM pic_frame 1318 50 382 216 NewState
+ITEM button_set 1413 579 288 55 NewState
+ITEM accept_holder 1413 579 96 56 NewState
+ITEM button_accept 1433 578 56 56 active
+ITEM zoom_holder 1509 579 96 56 NewState
+ITEM button_zoom 1529 578 56 56 active
+
+CROP 549x785+1685+49

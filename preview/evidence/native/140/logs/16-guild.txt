@@ -1,0 +1,44 @@
+ICON 717 1037 73 64
+PANEL 791 779 400 352
+TEXT dy_title 791 780 400 46 A Dwarfen Engineers’ Workshop 0
+TEXT dy_secondary_title 791 818 400 32 Guild of Engineers 0
+TEXT description_window 791 850 400 75 A guild seal hangs above the door. The prototype has acquired a second barrel. 0
+FX effects_list 791 925 400 179
+building_information 791 779 400 352
+ building_info_holder 791 779 400 352
+  building_information_holder 791 779 400 352
+   smoke_holder 791 779 400 221
+    panel_smoke_t 797 784 390 216
+   dy_title 791 780 400 46 A Dwarfen Engineers’ Workshop
+    hbar 801 812 380 14
+   dy_secondary_title 791 818 400 32 Guild of Engineers
+   description_window 791 850 400 75 A guild seal hangs above the door. The prototype has acquired a second barrel.
+   effects_list 791 925 400 179
+    building_info_generic_entry0 791 925 400 53 [[col:green]]Recruit rank: +4 for artillery (local province)[[/col]]
+    building_info_generic_entry1 791 978 400 73 [[col:green]][[col:green]]Lords recruited in this province grant +5% range and +10% reload skill to artillery in their army[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry2 791 1051 400 53 [[col:green]][[col:green]]Artillery ammunition +100% when defending this settlement[[/col]][[/col]]
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 931 1120 118 3
+      in_progress_comp 931 1120 118 3
+ROW dy_title A Dwarfen Engineers’ Workshop
+ROW dy_title Path to Victory Reikland
+ROW dy_title Mission Issued! Engage the Enemy
+ROW dy_title The Black Coach Altdorf
+ROW dy_title A Dwarfen Engineers’ Workshop Karaz-a-Karak
+ROW dy_title A Blood Dragon’s Challenge Helmgart
+ROW dy_title A Wyvern’s Nest Bloodpeak
+ROW dy_title The Frozen Mammoth Troll Fjord
+ROW dy_title A Doom Diver Proving Ground Gnashrak's Lair
+ROW dy_title A Pilgrims’ Encampment Montfort
+ROW dy_title A Greenskin Fightin’ Pit Barak Varr
+ROW dy_title A Refugee Quarter Essen
+ROW dy_title The Anvil That Hammers Itself Nuln
+ROW dy_title Da Great Snotling Derby Grunburg
+ROW dy_title The Ribcage of Something Enormous Weismund
+UNITS wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire workshop guild nil nil 0 nil 67000
+
+ISSUES []
+CROP 580x437+832+905

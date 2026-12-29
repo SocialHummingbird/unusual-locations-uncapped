@@ -1,0 +1,29 @@
+TARGET wh3_main_combi_region_grunburg 540
+ITEM events 1511 51 435 637 none
+ITEM event_layouts 1511 51 380 1285 none
+ITEM incident 1511 51 380 529 NewState
+ITEM list 1511 280 380 328 NewState
+ITEM dy_title 1511 290 400 218 NewState The Lantern Road
+ITEM panel_smoke_t 1515 292 372 216 default
+ITEM hbar 1501 321 400 19 NewState
+ITEM dy_subtitle 1511 340 380 22 NewState Grunburg
+ITEM description_background 1521 362 360 231 NewState
+ITEM dy_details_slider 1521 375 360 232 NewState
+ITEM vslider 1853 400 21 178 active
+ITEM frame_top 1854 376 20 24 NewState
+ITEM frame_bottom 1853 530 19 24 NewState
+ITEM handle 1855 437 18 93 active
+ITEM top 1856 377 15 22 active
+ITEM bottom 1856 529 15 22 inactive
+ITEM description_view 1521 323 340 232 NewState The locals pay for fresh oil at every milepost. They’re beginning to wonder why the army gets to use the road for free.  Your armies starting here gain +30% movement and, at 50 Control, +50 ambush defence. An enemy’s arrival gives you a choice. After two consecutive turns below 0 Control the lamplighters leave.
+ITEM picture_holder 1511 51 382 216 NewState
+ITEM dy_event_picture 1511 51 380 214 NewState
+ITEM dy_movie_frame 1511 51 380 214 NewState
+ITEM pic_frame 1510 50 382 216 NewState
+ITEM button_set 1605 578 288 55 NewState
+ITEM accept_holder 1605 578 96 56 NewState
+ITEM button_accept 1625 577 56 56 active
+ITEM zoom_holder 1701 578 96 56 NewState
+ITEM button_zoom 1721 577 56 56 active
+
+CROP 501x715+1762+44

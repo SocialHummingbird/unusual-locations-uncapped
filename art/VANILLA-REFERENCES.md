@@ -2,7 +2,16 @@
 
 [Artwork goal](../GOAL-VANILLA-ART.md) · [Location catalogue](../LOCATIONS.md) · [r2.7 gallery](../workshop/r2.7/preview.html)
 
-These are **candidate inputs** from the installed Warhammer III assets in Steam build `27229048`. The seven export lists contain 149 designs. Each has two choices below, giving 298 uses of 218 distinct vanilla PNGs. All 218 opened successfully from the game archives. Check the selection again when making each image and record the files actually attached to every request.
+These are **candidate inputs** from the installed Warhammer III assets in Steam build `27229048`. The seven export lists contain 150 designs, including the Keepers of the Pyre. The standards and Ledger have four further records. The [full review](full-requests.json) identifies which files were actually attached to each new request and points to the selected requests for the earlier 57 designs. See the [in-game checks](../preview/evidence/full-art/README.md) for the results.
+
+The four additional designs used the following files from `ui/campaign ui/ancillaries/` in `ui.pack`. The [Carrion Exchange](batch-01/carrion-exchange-requests.json) and [Second Muster](batch-01/second-muster-requests.json) records include the original prompts.
+
+| Item | First reference | Second reference |
+| --- | --- | --- |
+| The Standard of the Last Stand | `wh2_dlc14_anc_banner_rene_de_cartes.png` | `wh_main_anc_magic_standard_standard_of_discipline.png` |
+| The Butcher’s Colours | `wh2_main_anc_magic_standard_the_blood_banner.png` | `wh_main_anc_magic_standard_razor_standard.png` |
+| The Marksman’s Pennant | `wh3_main_anc_magic_standard_banner_of_the_empress_eye.png` | `wh2_dlc11_anc_magic_standard_holed_banner_of_militia.png` |
+| The Quartermaster’s Ledger | `wh2_dlc11_anc_magic_standard_dead_mans_chest.png` | `wh2_dlc09_anc_magic_standard_standard_of_the_undying_legion.png` |
 
 ## How to read the choices
 
@@ -125,6 +134,7 @@ Read these alongside the [defender assemblies](../preview/sixth_records.py), [re
 
 | Origin and design | Direct vanilla inputs from `ui.pack` | At final size |
 | --- | --- | --- |
+| 09 · Keepers of the Pyre | `ui/units/icons/wh_dlc04_emp_free_company_militia.png`<br>`ui/units/icons/emp_witch_hunter_hertwig_ror_0.png` | Use the Free Company’s movement and fog, the Witch Hunter’s brim and rim lighting, and the Keepers’ own battle equipment. Leave the muzzle and fire clear of the badges. |
 | 33 · The Crag-Eater | `ui/units/icons/wh2_dlc15_grn_mon_wyvern_waaagh.png`<br>`ui/units/icons/wh2_main_lzd_mon_terradon_fireleech.png` | Take the Wyvern’s looming jaws and wing scale from the first. Use the second for the weight carried beneath a flier. Keep the Wyvern riderless with a single quarry stone coming free. |
 | 34 · The Last Tram to Nuln | `ui/units/icons/wh_main_emp_steamtank.png`<br>`ui/units/icons/wh2_dlc13_emp_steam_tank_ror.png` | Give the armoured bow and low hull gun enough space to identify an Empire Steam Tank. Keep deep shadow under the hull. Use a crew detail to distinguish the Tram. |
 | 58 · The Black Grail Knight | `ui/portraits/units/no_culture/brt_ch_green_knight_0.png`<br>`ui/units/icons/wh2_dlc13_emp_empire_knights_morr_ror.png` | Use the Hero’s close framing and the second example’s dark plate. Keep the Bretonnian crest and the defender’s sword and shield wherever visible. |

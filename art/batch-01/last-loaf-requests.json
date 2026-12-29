@@ -1,0 +1,186 @@
+{
+  "baseline": "r2.8",
+  "attempts": [
+    {
+      "key": "e02",
+      "id": "e02-01",
+      "roles": [
+        "Edit target, our earlier painting of The Last Loaf. Keep the essential raised loaf, baker on the left and the hungry outstretched hands to the right. Completely repaint the scene. Discard this painting’s bright colour, beaming smiles, white ragged border and detailed storybook rendering.",
+        "Vanilla Empire Civilisation Up, direct visual reference for the entire surface, palette and handling of ordinary people. Study the pale paint worn back to a mottled brown ground, incomplete contours, shadowy doorway, faces barely indicated with broken marks, soft ochre, dark umber and parchment highlights.",
+        "Vanilla Bretonnia Army Morale Down, direct visual reference for the angular broken shapes of cloth, gesture, broad shadows, dry dark scratches and loss of detail into the ground. Use its degree of abstraction. Do not use its subjects."
+      ],
+      "parent": null,
+      "args": {
+        "prompt": "Use case: style-transfer. One original wide 16:9 landscape illustration for an in-game campaign incident.\nImage 1 — Edit target, our earlier painting of The Last Loaf. Keep the essential raised loaf, baker on the left and the hungry outstretched hands to the right. Completely repaint the scene. Discard this painting’s bright colour, beaming smiles, white ragged border and detailed storybook rendering.\nImage 2 — Vanilla Empire Civilisation Up, direct visual reference for the entire surface, palette and handling of ordinary people. Study the pale paint worn back to a mottled brown ground, incomplete contours, shadowy doorway, faces barely indicated with broken marks, soft ochre, dark umber and parchment highlights.\nImage 3 — Vanilla Bretonnia Army Morale Down, direct visual reference for the angular broken shapes of cloth, gesture, broad shadows, dry dark scratches and loss of detail into the ground. Use its degree of abstraction. Do not use its subjects.\nTreat images 2 and 3 as the standard for how this should actually be painted at 380 × 214. Make the painting look like a small surviving section of an Old World wall painting. A weary baker wearing a plain linen cap and apron stands in the gloom beneath a crumbling bakehouse arch at dawn. Seen waist up, he holds the one last round loaf aloft in his upturned hand above three or four desperately reaching hands. The crust with two slashes catches the strongest scraped ochre light. In the shadows a gaunt upturned profile and worn hoods suggest townsfolk, the queue trailing off through an opening on the right, lost in dawn haze. No glee. The peril is starvation. Group the near-black accents, leave whole patches of clothing and stone barely described. Keep an irregular, powdery and weathered surface edge to edge with the same restrained range of colours as the supplied vanilla art. No blue sky, no saturated colour, no smooth lighting, no glossy finish, no photographic skin, no intricate digital etching, no modern bakery. Invent a fresh composition. No text, borders, vignette frame, icons, UI, watermark or panels.",
+        "referenced_image_paths": [
+          "r28/ulu_last_loaf-scene.png",
+          "civilisation_up.png",
+          "army_morale_down.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T08:43:03.594986+00:00",
+      "inputs": [
+        {
+          "file": "r28/ulu_last_loaf-scene.png",
+          "role": "r28",
+          "pack": "uncapped_unusual_locations.pack",
+          "internal": "ui/eventpics/all/ulu_last_loaf.png",
+          "sha256": "866c61a32182cfa2fa364d5b9a7ab83a47ed79e15d15f97c9e5d95ac3ca81606"
+        },
+        {
+          "file": "civilisation_up.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/emp/civilisation_up.png",
+          "sha256": "ba08a9764960b2e4427c4893697c4181a42a2bf85219dd645256fba8208373e9"
+        },
+        {
+          "file": "army_morale_down.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/brt/army_morale_down.png",
+          "sha256": "8a669299ec7afce08bf209410b33f995e15b66aba517dcbc46e4cc5c1538b537"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/eventpics/all/ulu_last_loaf.png",
+      "received": "2026-12-28T08:43:58.729575+00:00",
+      "generation": "exec-46b047a0-f7f7-4be3-8527-ea0d8b2737f4.png",
+      "sha256": "fe2e20d69b05261a6f89498bf04bbae03040292b8eadee889a52e7ce3e5511b5",
+      "pixels": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "selected": true,
+      "decision": "The upturned faces and the three hands are distinct at 380 × 214. The line of townsfolk remains visible in the dawn light behind the loaf.",
+      "master": "masters/paintings/last_loaf.png",
+      "export_sha256": "a83b5739a6dc5bdde4a41a2ffb2b970b597907843a7249b4d6fd64d2e5e3ee51",
+      "comparison": "dist-preview/location-review/02-last-loaf.html",
+      "captures": [
+        "preview/evidence/location-review/140/events/02-loaf.png",
+        "preview/evidence/location-review/160/events/02-loaf.png"
+      ]
+    },
+    {
+      "key": "i02",
+      "id": "i02-01",
+      "roles": [
+        "Edit target, our existing Last Loaf building mark. Keep the scored round loaf on a flat wooden bread peel. Redraw it in a diagonal composition with a LONG wooden handle rather than a short handle and loop.",
+        "Vanilla Peg Street Pawnbroker, direct building icon reference for distressed ink, broken blocky contour with open cuts and the spare hierarchy of flat shapes.",
+        "Vanilla Empire Farm, direct building icon reference for the varying line weight, carved negative spaces between stalks and slightly imperfect fine detail."
+      ],
+      "parent": null,
+      "args": {
+        "prompt": "Use case: style-transfer. One original square building icon on transparency.\nImage 1 — Edit target, our existing Last Loaf building mark. Keep the scored round loaf on a flat wooden bread peel. Redraw it in a diagonal composition with a LONG wooden handle rather than a short handle and loop.\nImage 2 — Vanilla Peg Street Pawnbroker, direct building icon reference for distressed ink, broken blocky contour with open cuts and the spare hierarchy of flat shapes.\nImage 3 — Vanilla Empire Farm, direct building icon reference for the varying line weight, carved negative spaces between stalks and slightly imperfect fine detail.\nDraw one original, tiny Old World bakehouse device for a 74 × 74 pixel campaign slot. A large plump round rustic loaf with three bold curved slash cuts sits on the flat square blade of a wooden baker's peel seen in a slight three-quarter view. The bread fills the upper-left two-thirds. The underside of the flat board is clearly visible below the loaf. The long handle tapers diagonally down towards the lower right and ends in a plain grip, with no hole and no loop. The board is a flat wooden paddle, no rim. Single colour, warm near-black woodcut ink with a few sturdy long gouges on the wooden blade, a lively irregular broken contour and open transparent highlights on the crust. Aim for the weight of the two supplied vanilla icons when tiny. Transparent negative spaces throughout, no opaque light fills. No gradients, no shadows, no white paint, no backdrop, no paper, no frame, no writing, no UI, no lettering, no crop. Just the complete hand-carved ink mark centred within a clear margin.",
+        "referenced_image_paths": [
+          "r28/ulu_last_loaf-icon.png",
+          "minor_cult_peg_street_pawnbroker.png",
+          "empire_farm.png"
+        ],
+        "transparent_background": true
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T08:44:11.639406+00:00",
+      "inputs": [
+        {
+          "file": "r28/ulu_last_loaf-icon.png",
+          "role": "r28",
+          "pack": "uncapped_unusual_locations.pack",
+          "internal": "ui/buildings/icons/ulu_last_loaf.png",
+          "sha256": "02222a33f2c9c221b9a4408382d3a7677d39523eb87b69a8bc34837b13f821d0"
+        },
+        {
+          "file": "minor_cult_peg_street_pawnbroker.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/minor_cult_peg_street_pawnbroker.png",
+          "sha256": "6d5ecf945e500e97f0c77509f21c30e453814077d6c047d365bbee385583159c"
+        },
+        {
+          "file": "empire_farm.png",
+          "role": "vanilla",
+          "pack": "ui.pack",
+          "internal": "ui/buildings/icons/empire_farm.png",
+          "sha256": "7df0a6950d22feda01e5c2e99bcce47986d53acd0944ff137caa3ab045ad1bad"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/buildings/icons/ulu_last_loaf.png",
+      "received": "2026-12-28T08:44:52.032902+00:00",
+      "generation": "exec-75797d59-24ca-4704-ad55-8ab1131dbb6e.png",
+      "sha256": "ce2c7b61ed0ccaab99342bf1a4c432900408d829c49cccc55c6641a89f673d91",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "selected": true,
+      "decision": "At 74 × 74 the scored crust, flat board and long handle remain separate and legible. The open cuts let the slot parchment show through.",
+      "master": "masters/stamps/last_loaf.png",
+      "export_sha256": "c1ec890f438bcb238b4755a98fb9b625594c9f7766c9475ca8cab630362819da",
+      "comparison": "dist-preview/location-review/02-last-loaf.html",
+      "captures": [
+        "preview/evidence/location-review/140/png/02-loaf.png",
+        "preview/evidence/location-review/160/png/02-loaf.png"
+      ]
+    },
+    {
+      "key": "e02",
+      "id": "e02-02",
+      "roles": [
+        "Our first Last Loaf study, the edit target. Preserve the placement and proportions of the old baker, loaf lifted on his open palm, hungry hands, stone arch and receding queue. Preserve the expressions. Rework the marks and degree of finish.",
+        "Vanilla Empire Civilisation Up, direct visual reference for the entire surface, palette and handling of ordinary people. Study the pale paint worn back to a mottled brown ground, incomplete contours, shadowy doorway, faces barely indicated with broken marks, soft ochre, dark umber and parchment highlights.",
+        "Vanilla Bretonnia Army Morale Down, direct visual reference for the angular broken shapes of cloth, gesture, broad shadows, dry dark scratches and loss of detail into the ground. Use its degree of abstraction. Do not use its subjects."
+      ],
+      "parent": "e02-01",
+      "args": {
+        "prompt": "Use case: style-transfer. One original wide 16:9 landscape illustration for an in-game campaign incident.\nImage 1 — Our first Last Loaf study, the edit target. Preserve the placement and proportions of the old baker, loaf lifted on his open palm, hungry hands, stone arch and receding queue. Preserve the expressions. Rework the marks and degree of finish.\nImage 2 — Vanilla Empire Civilisation Up, direct visual reference for the entire surface, palette and handling of ordinary people. Study the pale paint worn back to a mottled brown ground, incomplete contours, shadowy doorway, faces barely indicated with broken marks, soft ochre, dark umber and parchment highlights.\nImage 3 — Vanilla Bretonnia Army Morale Down, direct visual reference for the angular broken shapes of cloth, gesture, broad shadows, dry dark scratches and loss of detail into the ground. Use its degree of abstraction. Do not use its subjects.\nAt final size image 1 still has clean angular planes, a continuous chocolate-brown tone and crisp regular outlines. Make one controlled pass to bring the surface into line with images 2 and 3. Let the worn ground visibly interrupt the baker's sleeve, apron, foreground hoods and stone, with a scatter of much smaller desaturated grey ochre abrasions, scratches and ink stains across all depth planes. Break a few areas into chalky light and dry, almost black umber overdrawn pen accents like the vanilla originals. Vary the pressure. Stop most contours halfway. The loaf remains the one small, palest warm note, with the raised palm directly underneath it. Let the distant buildings and lower figures almost vanish, the baker and gaunt hands remain legible. Unvarnished, roughly sketched, printed very small. No tile pattern or coarse cracked plaster peeling away in slabs. No bright colours, no extra objects, no border, no typography and no pasted elements from the references. Full bleed from edge to edge. ",
+        "referenced_image_paths": [
+          "attempts/e02-01/image.png",
+          "civilisation_up.png",
+          "army_morale_down.png"
+        ],
+        "transparent_background": false
+      },
+      "build": 27229048,
+      "submitted": "2026-12-28T08:45:49.899120+00:00",
+      "inputs": [
+        {
+          "file": "attempts/e02-01/image.png",
+          "role": "draft",
+          "parent": "e02-01",
+          "sha256": "fe2e20d69b05261a6f89498bf04bbae03040292b8eadee889a52e7ce3e5511b5"
+        },
+        {
+          "file": "civilisation_up.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/emp/civilisation_up.png",
+          "sha256": "ba08a9764960b2e4427c4893697c4181a42a2bf85219dd645256fba8208373e9"
+        },
+        {
+          "file": "army_morale_down.png",
+          "role": "vanilla",
+          "pack": "ui2.pack",
+          "internal": "ui/eventpics/brt/army_morale_down.png",
+          "sha256": "8a669299ec7afce08bf209410b33f995e15b66aba517dcbc46e4cc5c1538b537"
+        }
+      ],
+      "tool": "image_gen.imagegen",
+      "output": "ui/eventpics/all/ulu_last_loaf.png",
+      "received": "2026-12-28T08:46:41.220117+00:00",
+      "generation": "exec-b20a955a-6a8c-4f0a-9cae-1e55a21a48b7.png",
+      "sha256": "fbefa53df46d2113a77b30eede63025d6610b761456c89803ce5ffb48a59e231",
+      "pixels": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "selected": false,
+      "decision": "A second pass breaks some of the outlines. The queue and the opening to the street merge into the wall at campaign size. Retain the first painting."
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 1 wh3_main_combi_region_altdorf 58379 trial
+served 470
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 520 647
+GAME wh_main_emp_empire 1 wh3_main_combi_region_altdorf 58379 trial
+served 470
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 520 647
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ok
+TIP wh_main_emp_art_mortar_recruitable 2328 714 87 184 active Mortars
+
+Left-click to recruit this unit, right-click for further information.
+TIP wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active Swordsmen
+
+Left-click to recruit this unit, right-click for further information.
+UNIT 122 564 wh_main_emp_art_mortar  0 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,- 0
+ok
+ok
+HOVER 30,32,32,60,30,14,28,-,-,-,-,-,- 8 617
+ok
+N 20
+0 wh_main_emp_inf_greatswords_recruitable true false 789 714 active
+1 wh_main_emp_inf_halberdiers_recruitable true false 870 714 active
+2 wh_main_emp_inf_swordsmen_recruitable true false 951 714 active
+3 wh_main_emp_inf_spearmen_1_recruitable true false 1032 714 active
+4 wh_main_emp_inf_spearmen_0_recruitable true false 1113 714 active
+5 wh2_dlc13_emp_inf_huntsmen_0_recruitable true false 1194 714 active
+6 wh_main_emp_inf_crossbowmen_recruitable true false 1275 714 active
+7 wh2_dlc13_emp_inf_archers_0_recruitable true false 1356 714 active
+8 wh3_dlc29_emp_cav_knights_panther_recruitable true false 1437 714 active
+9 wh_main_emp_cav_reiksguard_recruitable true false 1518 714 active
+10 wh_main_emp_cav_empire_knights_recruitable true false 1599 714 active
+11 wh3_dlc25_emp_cav_knights_of_the_black_rose_recruitable true false 1680 714 active
+12 wh_dlc04_emp_cav_knights_blazing_sun_0_recruitable true false 1761 714 active
+13 wh2_dlc13_emp_veh_war_wagon_1_recruitable true false 1842 714 active
+14 wh2_dlc13_emp_veh_war_wagon_0_recruitable true false 1923 714 active
+15 wh3_dlc25_emp_veh_marienburg_land_ship_recruitable true false 2004 714 active
+16 wh_main_emp_art_helstorm_rocket_battery_recruitable true false 2085 714 active
+17 wh_main_emp_art_helblaster_volley_gun_recruitable true false 2166 714 active
+18 wh_main_emp_art_great_cannon_recruitable true false 2247 714 active
+19 wh_main_emp_art_mortar_recruitable true false 2328 714 active
+ok
+TIP wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 hover Swordsmen
+
+Left-click to recruit this unit, right-click for further information.
+TIP wh2_dlc13_emp_inf_archers_0_recruitable 1356 714 87 184 active Archers
+
+Left-click to recruit this unit, right-click for further information.
+loc Armour: +24 The Bones of the Storm
+mouse nil nil
+ok
+NEW 2 wh_main_emp_inf_swordsmen_recruitable Swordsmen
+
+Left-click to recruit this unit, right-click for further information.  hover
+FIN 2 Swordsmen
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+ok
+TIP wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 hover Swordsmen
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+ok
+NEW 7 wh2_dlc13_emp_inf_archers_0_recruitable Archers
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 7 Archers
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 19 wh_main_emp_art_mortar_recruitable Mortars
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 19 Mortars
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+ok
+ok
+NEW 0 wh_main_emp_inf_greatswords_recruitable Greatswords
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 0 Greatswords
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 1 wh_main_emp_inf_halberdiers_recruitable Halberdiers
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 1 Halberdiers
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 2 wh_main_emp_inf_swordsmen_recruitable Swordsmen
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]  active
+FIN 2 Swordsmen
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 3 wh_main_emp_inf_spearmen_1_recruitable Spearmen (Shields)
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 3 Spearmen (Shields)
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 4 wh_main_emp_inf_spearmen_0_recruitable Spearmen
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 4 Spearmen
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 5 wh2_dlc13_emp_inf_huntsmen_0_recruitable Huntsmen
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 5 Huntsmen
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 6 wh_main_emp_inf_crossbowmen_recruitable Crossbowmen
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 6 Crossbowmen
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 7 wh2_dlc13_emp_inf_archers_0_recruitable Archers
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]  active
+FIN 7 Archers
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 8 wh3_dlc29_emp_cav_knights_panther_recruitable Knights Panther
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 8 Knights Panther
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 9 wh_main_emp_cav_reiksguard_recruitable Reiksguard
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 9 Reiksguard
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 10 wh_main_emp_cav_empire_knights_recruitable Empire Knights
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 10 Empire Knights
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 11 wh3_dlc25_emp_cav_knights_of_the_black_rose_recruitable Knights of the Black Rose
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 11 Knights of the Black Rose
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 12 wh_dlc04_emp_cav_knights_blazing_sun_0_recruitable Knights of the Blazing Sun
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 12 Knights of the Blazing Sun
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 13 wh2_dlc13_emp_veh_war_wagon_1_recruitable War Wagons (Mortars)
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 13 War Wagons (Mortars)
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 14 wh2_dlc13_emp_veh_war_wagon_0_recruitable War Wagons
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 14 War Wagons
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 15 wh3_dlc25_emp_veh_marienburg_land_ship_recruitable Land Ship
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 15 Land Ship
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 16 wh_main_emp_art_helstorm_rocket_battery_recruitable Helstorm Rocket Battery
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 16 Helstorm Rocket Battery
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 17 wh_main_emp_art_helblaster_volley_gun_recruitable Helblaster Volley Guns
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 17 Helblaster Volley Guns
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 18 wh_main_emp_art_great_cannon_recruitable Great Cannons
+
+Left-click to recruit this unit, right-click for further information.  active
+FIN 18 Great Cannons
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+NEW 19 wh_main_emp_art_mortar_recruitable Mortars
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]  active
+FIN 19 Mortars
+
+Left-click to recruit this unit, right-click for further information.
+
+[[col:yellow]]The Bones of the Storm[[/col]]
+[[col:green]]Armour: +24[[/col]]
+CLICK ^button_recruitment$ 1 button_recruitment selected 1003 1163
+ok
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ok
+TIP wh_main_emp_inf_swordsmen_recruitable 951 714 87 184 active Swordsmen
+
+Left-click to recruit this unit, right-click for further information.
+ok
+SITE wh3_main_combi_region_altdorf anvil anvil 0
+PHASE anvil anvil wh3_main_combi_region_altdorf
+TEST-REGION ulu_dark wh_main_effect_unit_recruitment_points 12 true
+PRE 9
+QUEUE 1 0 0 58379
+ok
+wh_main_emp_art_mortar_recruitable 2328 714 87 184 active
+CLICK mortar_recruitable$ 1 wh_main_emp_art_mortar_recruitable active 2328 714
+ok
+QUEUE 1 1 0 57729
+CLEARED anvil true
+anvil gone
+TIP wh_main_emp_art_mortar_recruitable 2328 714 87 184 active Mortars
+
+Left-click to recruit this unit, right-click for further information.
+ok
+TEST-REGION ulu_kit table: 00000000C7AA7310 nil true
+TEST 1 ulu_local_trial_calibre -30
+ok
+wh_main_emp_art_mortar_recruitable 2328 714 87 184 active
+CLICK mortar_recruitable$ 1 wh_main_emp_art_mortar_recruitable active 2328 714
+ok
+QUEUE 1 2 0 57079
+TIP wh_main_emp_art_mortar_recruitable 2328 714 87 184 active Mortars
+
+Left-click to recruit this unit, right-click for further information.
+ok
+TEST-REGION ulu_kit table: 00000000C7BCFBE0 nil true
+TEST 2 ulu_local_trial_calibre 90
+ok
+wh_main_emp_art_mortar_recruitable 2328 714 87 184 active
+CLICK mortar_recruitable$ 1 wh_main_emp_art_mortar_recruitable active 2328 714
+ok
+QUEUE 1 3 0 56429
+TIP wh_main_emp_art_mortar_recruitable 2328 714 87 184 active Mortars
+
+Left-click to recruit this unit, right-click for further information.
+ok
+TEST-REGION ulu_kit table: 00000000C7CF63A0 nil true
+TEST 3 wh3_main_effect_force_stat_accuracy -30
+ok
+wh_main_emp_art_mortar_recruitable 2328 714 87 184 active
+CLICK mortar_recruitable$ 1 wh_main_emp_art_mortar_recruitable active 2328 714
+ok
+QUEUE 1 4 0 55779
+TIP wh_main_emp_art_mortar_recruitable 2328 714 87 184 active Mortars
+
+Left-click to recruit this unit, right-click for further information.
+ok
+TEST-REGION ulu_kit table: 00000000CD2729F8 nil true
+TEST 4 wh3_main_effect_force_stat_accuracy 90
+ok
+wh_main_emp_art_mortar_recruitable 2328 714 87 184 active
+CLICK mortar_recruitable$ 1 wh_main_emp_art_mortar_recruitable active 2328 714
+ok
+QUEUE 1 5 0 55129
+TIP wh_main_emp_art_mortar_recruitable 2328 714 87 184 active Mortars
+
+Left-click to recruit this unit, right-click for further information.
+ok
+removed ulu_kit
+ok
+wh_main_emp_art_mortar_recruitable 2328 714 87 184 active
+CLICK mortar_recruitable$ 1 wh_main_emp_art_mortar_recruitable active 2328 714
+ok
+QUEUE 1 6 0 54479
+TIP wh_main_emp_art_mortar_recruitable 2328 714 87 184 active Mortars
+
+Left-click to recruit this unit, right-click for further information.
+ok
+SITE wh3_main_combi_region_altdorf anvil anvil 0
+PHASE anvil anvil wh3_main_combi_region_altdorf
+WORK 9
+QUEUE 1 6 0 54479
+UNIT 122 564 wh_main_emp_art_mortar  0 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,- 0
+ok
+ok
+SAVED paired-orders
+GAME wh_main_emp_empire 1 wh3_main_combi_region_altdorf 54479 trial
+served 470
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 520 647
+QUEUE 1 6 0 54479
+marker mc_ulu_anvil
+key wh3_main_combi_region_altdorf
+started 1
+phase anvil
+kind anvil
+count 9
+owner wh_main_emp_empire
+ok
+ENDTURN 1 wh_main_emp_empire
+COMPLETED 2 wh_main_emp_art_mortar 9374 province_recruitment 0
+COMPLETED 2 wh_main_emp_art_mortar 9375 province_recruitment 0
+COMPLETED 2 wh_main_emp_art_mortar 9376 province_recruitment 0
+COMPLETED 2 wh_main_emp_art_mortar 9377 province_recruitment 0
+COMPLETED 2 wh_main_emp_art_mortar 9378 province_recruitment 0
+COMPLETED 2 wh_main_emp_art_mortar 9379 province_recruitment 0
+LOCALTURN 2 wh_main_emp_empire
+QUEUE 2 0 0 54953
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire anvil anvil anvil ulu_anvil 10 nil 54953
+RIGHT coach false 0 true
+RIGHT derby false 0 true
+RIGHT nest false 0 true
+RIGHT company_wef false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+POOL derby ulu_grn_veh_last_lap
+UNIT 122 564 wh_main_emp_art_mortar  0 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,- 0
+UNIT 122 9374 wh_main_emp_art_mortar province_recruitment 0 30,10,6,50,20,5,26,108.42105102539,22,380,-,-,- 0
+UNIT 122 9375 wh_main_emp_art_mortar province_recruitment 0 40,10,6,50,20,5,24,108.42105102539,22,380,-,-,- 0
+UNIT 122 9376 wh_main_emp_art_mortar province_recruitment 0 50,10,6,50,20,5,24,155.7894744873,22,380,-,-,- 0
+UNIT 122 9377 wh_main_emp_art_mortar province_recruitment 0 60,10,6,50,20,5,24,108.42105102539,22,380,-,-,- 0
+UNIT 122 9378 wh_main_emp_art_mortar province_recruitment 0 70,10,6,50,20,5,24,155.7894744873,22,380,-,-,- 0
+UNIT 122 9379 wh_main_emp_art_mortar province_recruitment 0 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,- 0
+choice_button 638 766 400 51 active
+choice_button 1138 766 400 51 active
+ok
+CLICK ^choice_button$ 2 choice_button active 1138 766
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 54953
+RIGHT coach false 0 true
+RIGHT derby false 0 true
+RIGHT nest false 0 true
+RIGHT company_wef false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+POOL derby ulu_grn_veh_last_lap
+removed ulu_dark
+spawn wh3_main_combi_region_altdorf 526 642
+enemy 1356
+UNIT 122 564 wh_main_emp_art_mortar  0 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,- 0
+UNIT 122 9374 wh_main_emp_art_mortar province_recruitment 0 30,10,6,50,20,5,26,108.42105102539,22,380,-,-,- 0
+UNIT 122 9375 wh_main_emp_art_mortar province_recruitment 0 40,10,6,50,20,5,24,108.42105102539,22,380,-,-,- 0
+UNIT 122 9376 wh_main_emp_art_mortar province_recruitment 0 50,10,6,50,20,5,24,155.7894744873,22,380,-,-,- 0
+UNIT 122 9377 wh_main_emp_art_mortar province_recruitment 0 60,10,6,50,20,5,24,108.42105102539,22,380,-,-,- 0
+UNIT 122 9378 wh_main_emp_art_mortar province_recruitment 0 70,10,6,50,20,5,24,155.7894744873,22,380,-,-,- 0
+UNIT 122 9379 wh_main_emp_art_mortar province_recruitment 0 20,10,6,50,20,5,24,108.42105102539,22,380,-,-,- 0
+ok
+ACCEPT
+ACCEPT
+ACCEPT
+opp 1356
+duel character_cqi:122 character_cqi:1356
+ok
+ACCEPT
+GAME wh_main_emp_empire 2 wh3_main_combi_region_altdorf 54953 trial
+served 561
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 526 642
+enemy false wh2_dlc09_tmb_dune_kingdoms true wh3_main_combi_region_altdorf 530 634
+ok
+duel character_cqi:122 character_cqi:1356
+ok
+ok

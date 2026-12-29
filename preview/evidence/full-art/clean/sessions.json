@@ -1,0 +1,122 @@
+{
+  "clean-fresh": {
+    "scale": 160,
+    "portrait": "3D",
+    "pack": "d5948e067576e4bc46192b1fa16880f111689725417aa3de5ff3f992fe1817c2",
+    "launch": [
+      "game_startup_mode campaign \"wh3_main_combi\" \"wh_main_emp_empire\";",
+      "mod \"uncapped_unusual_locations.pack\";"
+    ],
+    "save": {
+      "file": "ulu-fresh-test.save",
+      "sha256": "6d64c7471a622852cfbb6c2b8ab2662b8ab90d078f64587b800f618447a671a7"
+    },
+    "captures": {
+      "fresh-start.png": "c527c679469fef5674711f68ee36b067b1e9d839eba270dcb5e9f2d0a3a4f554",
+      "fresh-save.png": "a53e70c063cbc3fbc80d259795e32b406701eb0b63172093ec3a4919a06b4923"
+    }
+  },
+  "clean-reload": {
+    "scale": 160,
+    "portrait": "3D",
+    "pack": "d5948e067576e4bc46192b1fa16880f111689725417aa3de5ff3f992fe1817c2",
+    "launch": [
+      "game_startup_mode campaign_load \"ulu-fresh-test.save\";",
+      "mod \"uncapped_unusual_locations.pack\";"
+    ],
+    "input": {
+      "file": "ulu-fresh-test.save",
+      "sha256": "6d64c7471a622852cfbb6c2b8ab2662b8ab90d078f64587b800f618447a671a7"
+    },
+    "captures": {
+      "fresh-reload.png": "5e9c787e4e4b7d15171f6a8831ee464f73acafc7debb7b97b312ad80531cc957",
+      "fresh-turn.png": "d36050443bb9be10ad01dc8af7d7a99479f04ea025e7179bb1c7e4522a35258f"
+    }
+  },
+  "prior-140": {
+    "scale": 140,
+    "portrait": "2D",
+    "pack": "f8447fbb0432180f77cc7134f7a7edd2c1aeccb8f7120a3ae91a8a19b2245281",
+    "launch": [
+      "game_startup_mode campaign_load \"ulu-academy.save\";",
+      "mod \"uncapped_unusual_locations.pack\";"
+    ],
+    "input": {
+      "file": "ulu-academy.save",
+      "sha256": "6b6261f8aa677ab56b31f99ba294b4bf52f1008dc0c8fbb36154c3ce8e9596d5"
+    },
+    "save": {
+      "file": "ulu-prior-140.save",
+      "sha256": "70b432d5489225882b94721b00654e400c4c85c8d0dd3cbe58e3a2719b4368d1"
+    },
+    "captures": {
+      "prior-pit.png": "bbfbaed832d2e8506f809d8887e2ed03589f7d92a72c2ee3fca73f75d9fdbfd4",
+      "prior-waaagh.png": "a78d132075cc214b68e88c0b2f94ec480050598b71a13c4ddce692b5b94994b2"
+    }
+  },
+  "clean-140": {
+    "scale": 140,
+    "portrait": "2D",
+    "pack": "d5948e067576e4bc46192b1fa16880f111689725417aa3de5ff3f992fe1817c2",
+    "launch": [
+      "game_startup_mode campaign_load \"ulu-prior-140.save\";",
+      "mod \"uncapped_unusual_locations.pack\";"
+    ],
+    "input": {
+      "file": "ulu-prior-140.save",
+      "sha256": "70b432d5489225882b94721b00654e400c4c85c8d0dd3cbe58e3a2719b4368d1"
+    },
+    "captures": {
+      "clean-pit.png": "3d0d5f19d2e638a0da3387b1c3f30d5c42995a520af52a6106503175c9b373bc",
+      "clean-waaagh.png": "43e359e38147c2f8ab788793aac860c16b64f1953fb5fb31ddabbb30658b9f6b",
+      "clean-hire.png": "bde1c4a211d14f17f65ca5d4e60a78a159462581ff3acbaa4d00654b72a4b042",
+      "clean-halberdiers.png": "d896f3233dc8b7eca2218eb719ddc0bbf9187b69fee4f413901e4f05d8b93553",
+      "clean-champion.png": "84d52dee1e0753742f760c885c5ab6375f948ebeafe295e339b09891da9601a0",
+      "clean-count.png": "fceaf22f0b41e5ef95de8049723be6e2660dc9c2ebc21ee4344393622b80abd3"
+    }
+  },
+  "prior-160": {
+    "scale": 160,
+    "portrait": "2D",
+    "pack": "f8447fbb0432180f77cc7134f7a7edd2c1aeccb8f7120a3ae91a8a19b2245281",
+    "launch": [
+      "game_startup_mode campaign_load \"ulu-rework-handoff.save\";",
+      "mod \"uncapped_unusual_locations.pack\";"
+    ],
+    "input": {
+      "file": "ulu-rework-handoff.save",
+      "sha256": "32e0d670302ebaeb56465aaa714fcad4710da9b20522ac0056ed16566359d1db"
+    },
+    "save": {
+      "file": "ulu-prior-160.save",
+      "sha256": "e2bd63d459ba8a64941ecd8e630d3b95882fdfae9feb01abef3d096fc910fda7"
+    },
+    "captures": {
+      "prior-coach.png": "bb722ae8e051c9d4f08a49004a81dacb98892efed3b0b6538b1d6d73c1336edc",
+      "prior-door.png": "e3a36ea52050ebeeca5c53eab13dfc50e6530ffb057e9e1d64fd38831edbc6f5",
+      "prior-knight.png": "3059d3e104c0eca9919e500b92693cfb62292909e2906f22381f58c1d3fde761",
+      "prior-inn.png": "a28670dbcbfad9d53c6212e71caf46e6164d072c1beec8a699e43535a2822251",
+      "prior-garrison.png": "4da72a698d2ae4ad2a10201b490e1e18c45bdc3f5977ec89886b2eaa6aa2193f"
+    }
+  },
+  "clean-160": {
+    "scale": 160,
+    "portrait": "2D",
+    "pack": "d5948e067576e4bc46192b1fa16880f111689725417aa3de5ff3f992fe1817c2",
+    "launch": [
+      "game_startup_mode campaign_load \"ulu-prior-160.save\";",
+      "mod \"uncapped_unusual_locations.pack\";"
+    ],
+    "input": {
+      "file": "ulu-prior-160.save",
+      "sha256": "e2bd63d459ba8a64941ecd8e630d3b95882fdfae9feb01abef3d096fc910fda7"
+    },
+    "captures": {
+      "clean-coach.png": "afda7c87203707bd55299fba901aa970654a6122777784457d76d640227f32f0",
+      "clean-door.png": "a15185b2d8a94ee8aacced66c00b6069409d55a7581de01b5aa85ffae3171cee",
+      "clean-knight.png": "92557fdb9aaaca1048a81de50894df6445b6c783962d5721f200900c0acd7c52",
+      "clean-inn.png": "24852af4a86f6f459955d024688a7f705b72686efa3cfbcffae1124a05281b15",
+      "clean-garrison.png": "1b644a6a4ac9e68c70b2787c76d9e37bfda78673f1cf8cca8a10ac913805a525"
+    }
+  }
+}

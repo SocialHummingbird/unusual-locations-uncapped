@@ -1,0 +1,544 @@
+SAVED relief-fixed
+button_end_turn 2017 1050 95 95 active
+ok
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 1 wh3_main_combi_region_altdorf 67000 trial
+served 468
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+ok
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 0
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 67000
+SITE wh3_main_combi_region_altdorf coach coach 0
+PHASE coach coach wh3_main_combi_region_altdorf
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 0 nil 67000
+ok
+ok
+SAVED coach-initial
+COACH 1 nil 0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 0 nil 67000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+units 122 wh_main_emp_empire wh3_main_combi_region_altdorf 66 9 524 648 false
+units 350 wh_main_emp_empire_separatists wh3_main_combi_region_altdorf 243 6 535 630 false
+ok
+first tick wh_main_emp_empire
+loading_screen_common 0 0 2176 1224 NewState
+loading_bar_parent 835 1173 531 47 NewState
+loading_bar 860 1173 506 47 NewState
+load_screen_info_panel 703 849 770 320 default
+ok
+GAME wh_main_emp_empire 1 wh3_main_combi_region_altdorf 67000 trial
+served 468
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+ok
+COACH 1 nil 0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 0 nil 67000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+TRACE start - 1 1 nil true 1 nil coach nil nil nil nil nil
+spawn wh3_main_combi_region_altdorf 520 647
+enemy 1062
+ok
+units 122 wh_main_emp_empire wh3_main_combi_region_altdorf 66 9 524 648 false
+units 350 wh_main_emp_empire_separatists wh3_main_combi_region_altdorf 243 6 535 630 false
+units 1062 wh2_dlc09_tmb_dune_kingdoms wh3_main_combi_region_altdorf 946 2 520 647 false
+attacking wh_main_emp_empire_separatists wh2_dlc09_tmb_dune_kingdoms true wh3_main_combi_region_altdorf
+ok
+COACH 1 nil 0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 0 nil 67000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+ok
+COACH 1 1 0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 1 nil 67000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+units 122 wh_main_emp_empire wh3_main_combi_region_altdorf 66 9 524 648 false
+units 350 wh_main_emp_empire_separatists wh3_main_combi_region_altdorf 243 6 535 630 false
+battle true wh3_main_combi_region_altdorf land_ambush false false false
+CHECK duplicate 1
+spawn wh3_main_combi_region_altdorf 520 647
+enemy 1064
+ok
+attacking wh_main_emp_empire_separatists wh2_dlc09_tmb_dune_kingdoms true wh3_main_combi_region_altdorf
+ok
+COACH 1 1 0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 1 nil 67000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+ok
+battle true wh3_main_combi_region_altdorf land_ambush false false false
+CHECK duplicate 2
+COACH 1 1 0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 2 nil 67000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+ok
+ok
+SAVED coach-second
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 1 wh3_main_combi_region_altdorf 67000 trial
+served 470
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+ok
+COACH 1 1 0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach nil nil 2 nil 67000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+TRACE start - 1 1 nil true 1 nil coach nil nil nil nil nil
+spawn wh3_main_combi_region_altdorf 520 647
+enemy 1066
+ok
+attacking wh_main_emp_empire_separatists wh2_dlc09_tmb_dune_kingdoms true wh3_main_combi_region_altdorf
+ok
+TRACE CALLED ulu_coach 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE-STACK stack traceback:
+	[string "local log=......"]:993: in function 'trigger_dilemma_with_targets'
+	[string "script\campaign\mod\uncapped_unusual_locations.lua"]:2800: in function 'offer'
+	[string "script\campaign\mod\uncapped_unusual_locations.lua"]:6145: in function 'fn'
+	[string "script\campaign\mod\uncapped_unusual_locations.lua"]:339: in function 'visit'
+	[string "script\campaign\mod\uncapped_unusual_locations.lua"]:6132: in function <[string "script\campaign\mod\uncapped_unusual_locations.lua"]:6116>
+	(tail call): ?
+	[string "script\_lib\lib_core.lua"]:2007: in function 'event_callback'
+	[string "script\_lib\lib_core.lua"]:2067: in function <[string "script\_lib\lib_core.lua"]:2067>
+INTERRUPT coach 3 ulu_coach coach
+SAVED third-awaiting
+COACH 1 1 0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach coach ulu_coach 3 nil 67000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+ok
+TRACE DilemmaIssuedEvent ulu_coach 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+COACH 1 1 0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach coach ulu_coach 3 nil 67000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+choice_button 638 715 400 51 active
+choice_button 1138 715 400 51 active
+PB false
+ok
+TRACE DilemmaChoiceMadeEvent ulu_coach 1 1 nil true 1 nil coach nil nil 1 nil nil
+RETAINER wh_main_vmp_vampire_death 1068 16867 wh3_main_combi_region_altdorf false
+RETAINER wh_main_vmp_wight_king 1069 16868 wh3_main_combi_region_altdorf false
+RETAINER wh_main_vmp_banshee 1070 16869 wh3_main_combi_region_altdorf false
+COACH 1 1 0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach retinue nil nil 3 3 67000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+PERSON 122 124 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false false
+PERSON 541 550 wh_main_emp_lord wh3_main_combi_region_helmgart false false
+PERSON 1061 16863 wh_main_emp_lord wh3_main_combi_region_altdorf false false
+PERSON 1068 16867 wh_main_vmp_vampire_death wh3_main_combi_region_altdorf false false
+PERSON 1069 16868 wh_main_vmp_wight_king wh3_main_combi_region_altdorf false false
+PERSON 1070 16869 wh_main_vmp_banshee wh3_main_combi_region_altdorf false false
+ok
+ACCEPT
+ok
+SAVED coach-retinue
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 1 wh3_main_combi_region_altdorf 67000 trial
+served 474
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+ok
+TRACE start - 1 1 nil true 1 nil coach nil nil 1 nil nil
+RETAINER wh_main_vmp_vampire_death 1068 16867 wh3_main_combi_region_altdorf false
+RETAINER wh_main_vmp_wight_king 1069 16868 wh3_main_combi_region_altdorf false
+RETAINER wh_main_vmp_banshee 1070 16869 wh3_main_combi_region_altdorf false
+COACH 1 1 0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach retinue nil nil 3 3 67000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+PB false
+ok
+RETAINER wh_main_vmp_vampire_death 1068 16867 wh3_main_combi_region_altdorf false
+RETAINER wh_main_vmp_wight_king 1069 16868 wh3_main_combi_region_altdorf false
+RETAINER wh_main_vmp_banshee 1070 16869 wh3_main_combi_region_altdorf false
+COACH 1 1 0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach retinue nil nil 3 3 67000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+STATUS true nil
+ok
+RETAINER wh_main_vmp_vampire_death 1068 16867 wh3_main_combi_region_altdorf false
+RETAINER wh_main_vmp_wight_king 1069 16868 wh3_main_combi_region_altdorf false
+RETAINER wh_main_vmp_banshee 1070 16869 wh3_main_combi_region_altdorf false
+COACH 1 1 0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach retinue nil nil 3 3 67000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+ok
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 1 wh3_main_combi_region_altdorf 67000 trial
+served 471
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+ok
+TRACE start - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+COACH 1 1 0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach coach ulu_coach 3 nil 67000
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 55 T 18
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 55 T 18
+PB true
+ok
+PENDING true true coach ulu_coach 1 1 true
+button_end_turn 2017 1050 95 95 active
+units 122 wh_main_emp_empire wh3_main_combi_region_altdorf 66 9 524 648 false
+units 350 wh_main_emp_empire_separatists wh3_main_combi_region_altdorf 243 2 535 630 false
+ok
+TURN 1
+PENDING true false false
+ok
+player wh_main_emp_empire 1
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+TRACE FactionTurnEnd - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+ENDTURN 1 wh_main_emp_empire
+turn 1
+pb false
+ok
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE BuildingCompleted - 1 1 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE WorldStartRound - 2 2 nil true 1 nil coach coach ulu_coach 1 nil nil
+TRACE CALLED ulu_coach 2 2 2 true 1 2 coach coach ulu_coach 2 nil nil
+TRACE-STACK stack traceback:
+	[string "local log=......"]:993: in function 'trigger_dilemma_with_targets'
+	[string "script\campaign\mod\uncapped_unusual_locations.lua"]:2800: in function <[string "script\campaign\mod\uncapped_unusual_locations.lua"]:2764>
+	(tail call): ?
+	[string "script\campaign\mod\uncapped_unusual_locations.lua"]:6087: in function 'fn'
+	[string "script\campaign\mod\uncapped_unusual_locations.lua"]:339: in function 'visit'
+	[string "script\campaign\mod\uncapped_unusual_locations.lua"]:6085: in function <[string "script\campaign\mod\uncapped_unusual_locations.lua"]:6072>
+	(tail call): ?
+	[string "script\_lib\lib_core.lua"]:2007: in function 'event_callback'
+	[string "script\_lib\lib_core.lua"]:2067: in function <[string "script\_lib\lib_core.lua"]:2067>
+TRACE FactionTurnStart - 2 2 2 true 1 2 coach coach ulu_coach 2 nil nil
+LOCALTURN 2 wh_main_emp_empire
+TRACE DilemmaIssuedEvent ulu_coach 2 2 2 true 1 2 coach coach ulu_coach 2 nil nil
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach coach ulu_coach 3 nil 68972
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach coach coach ulu_coach 3 nil 68972
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 51 T 6
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 51 T 6
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 51 T 6
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 51 T 6
+choice_button 638 715 400 51 active
+choice_button 1138 715 400 51 active
+L 2 false
+ok
+TRACE DilemmaChoiceMadeEvent ulu_coach 2 2 2 true 1 2 coach nil nil 2 nil nil
+COACH 2 1 1
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach remains nil nil 3 nil 68972
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 0 T 6
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 0 T 6
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 0 T 6
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 0 T 6
+PROGRESS false
+ok
+ACCEPT
+ACCEPT
+COACH 2 1 1
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach remains nil nil 3 nil 68972
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 28 T 6
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 28 T 6
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 28 T 6
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 28 T 6
+RESOLVED remains nil nil
+ok
+ok
+SAVED coach-vigil
+first tick wh_main_emp_empire
+GAME wh_main_emp_empire 2 wh3_main_combi_region_altdorf 68972 trial
+served 559
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+ok
+TRACE start - 2 2 2 true 1 2 coach nil nil 2 nil nil
+COACH 2 1 1
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach remains nil nil 3 nil 68972
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 28 T 6
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 28 T 6
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 28 T 6
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 28 T 6
+FLASKS false
+RECOVERY false
+ok
+COACH 2 1 1
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach remains nil nil 3 nil 68972
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 28 T 6
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 28 T 6
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 28 T 6
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 28 T 6
+ok
+COACH 2 1 1
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach remains nil nil 3 nil 68972
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 28 T 6
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 28 T 6
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire_separatists V 28 T 6
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 28 T 6
+ok
+SPARE wh_main_emp_empire
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_middenland nil nil nil nil nil nil 68972
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+CAPTURE wh_main_emp_middenland false true
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 28 T 6
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 28 T 6
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 28 T 6
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_middenland V 28 T 6
+ok
+NEW OWNER wh_main_emp_middenland 0 nil
+ok
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil 68972
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+PROVINCE wh3_main_combi_region_eilhart wh_main_emp_empire_separatists V 28 T 6
+PROVINCE wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists V 28 T 6
+PROVINCE wh3_main_combi_region_grunburg wh_main_emp_empire V 28 T 6
+PROVINCE wh3_main_combi_region_altdorf wh_main_emp_empire V 28 T 6
+ok

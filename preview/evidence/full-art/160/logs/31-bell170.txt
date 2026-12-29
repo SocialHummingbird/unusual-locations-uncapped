@@ -1,0 +1,129 @@
+ICON 621 929 73 64
+PANEL 695 497 400 526
+TEXT dy_title 695 498 400 47 The Thirteenth Bell 0
+TEXT dy_secondary_title 695 537 400 31 The Bellringers 0
+TEXT description_window 695 568 400 71 The bellringer has locked the tower and cut the rope. Tonight the bell rang again. 0
+FX effects_list 695 639 400 357
+ICON 958 929 73 64
+ICON 1184 929 73 64
+ICON 1410 929 73 64
+building_information 695 497 400 526
+ building_info_holder 695 497 400 526
+  building_information_holder 695 497 400 526
+   smoke_holder 695 497 400 221
+    panel_smoke_t 701 502 390 216
+   dy_title 695 498 400 47 The Thirteenth Bell
+    hbar 705 531 380 14
+   dy_secondary_title 695 537 400 31 The Bellringers
+   description_window 695 568 400 71 The bellringer has locked the tower and cut the rope. Tonight the bell rang again.
+   effects_list 695 639 400 357
+    building_info_generic_entry0 695 639 400 31 [[col:yellow]]Tolls 10/13   Skaven corruption 70[[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry1 695 670 400 49 [[col:green]][[col:yellow]]Each turn, Skaven corruption has a 2 in 3 chance of rising by 13. Otherwise it falls by 13.[[/col]][[/col]]
+    building_info_generic_entry2 695 719 400 68 [[col:green]][[col:yellow]]Up to three rolls per turn. Each has a chance to ring equal to the Skaven corruption percentage. The first twelve tolls each add 5 corruption.[[/col]][[/col]]
+    building_info_generic_entry3 695 787 400 31 [[col:green]]+910 gold per turn[[/col]][[img:icon_tooltip_available]][[/img]]
+    building_info_generic_entry4 695 818 400 49 [[col:green]][[col:green]]Winds of Magic reserve capacity +13 for your armies in this province[[/col]][[/col]]
+    building_info_generic_entry5 695 867 400 49 [[col:green]][[col:yellow]]At zero Skaven corruption the Bell falls silent and disappears[[/col]][[/col]]
+    building_info_generic_entry6 695 916 400 49 [[col:green]][[col:red]]At 100 Skaven corruption the thirteenth toll hands this settlement to the Skaven![[/col]][[/col]]
+    building_info_generic_entry7 695 965 400 31 [[col:green]][[col:red]]Demolition costs 9,800 gold[[/col]][[/col]]
+   bottom_padding 695 996 100 17
+   stick_progress_bar 695 1013 394 11
+    bar_extents_and_pos 700 1012 389 3
+     auto_resizing_comp 835 1012 119 3
+      in_progress_comp 835 1012 119 3
+ROW dy_title The Thirteenth Bell
+ROW dy_title War Declared The Maneaters  Nordland
+ROW dy_title Raiding! Altdorf, Reikland
+ROW dy_title The Colleges' Endorsement  Altdorf
+ROW dy_title Hero Recruited Otter von Sowterhoffen, Grey Wizard
+ROW dy_title Mission Issued! Perform a Hero Action
+ROW dy_title Military Alliance Negotiated Reikland  Talabecland
+ROW dy_title The False Beacon Marienburg
+ROW dy_title The Last Loaf Grunburg
+ROW dy_title The Carrion Exchange Helmgart
+ROW dy_title The Crooked Observatory Altdorf
+ROW dy_title The Lantern Road Grunburg
+ROW dy_title The Second Muster Ubersreik
+ROW dy_title Shrine of Stromfels Marienburg
+ROW dy_title A Gnoblar Scrapheap Karak Ungor
+ROW dy_title The Black Coach Altdorf
+ROW dy_title Red Crown Encampment Middenheim
+ROW dy_title Clan Moulder Breeding Pits Hell Pit
+ROW dy_title Mad Cap Mushroom Caverns Karak Ungor
+ROW dy_title The Moon Empress’s Roost Nan-Gau
+ROW dy_title A Garden of Morr Middenheim
+ROW dy_title A Cult of Sotek Sacrificial Pit Itza
+ROW dy_title A Dwarfen Engineers’ Workshop Karaz-a-Karak
+ROW dy_title An Akshina Safe House Kislev
+ROW dy_title A Temple of Manann Marienburg
+ROW dy_title A Blood Dragon’s Challenge Helmgart
+ROW dy_title A Troupe of Wardancers Laurelorn Forest
+ROW dy_title A Forgotten Cask of Bugman’s XXXXXX Karaz-a-Karak
+ROW dy_title A Slayer’s Last Stand Kraka Drak
+ROW dy_title A Stranded Dwarfen Gyrocopter Zhufbar
+ROW dy_title The Abandoned Menagerie Altdorf
+ROW dy_title The Pigeon Loft Nuln
+ROW dy_title The Halfling’s Kitchen Altdorf
+ROW dy_title The Unpaid Toll Marienburg
+ROW dy_title A Misplaced Plaque of the Old Ones Itza
+ROW dy_title The Sleeping Guardians Khemri
+ROW dy_title A Squig Infestation Karak Eight Peaks
+ROW dy_title The Thirteenth Bell Tobaro
+ROW dy_title The Prophet of Doom Nuln
+ROW dy_title A Wyvern’s Nest Bloodpeak
+ROW dy_title A Stranded Steam Tank Nuln
+ROW dy_title The Frozen Mammoth Troll Fjord
+ROW dy_title A Doom Diver Proving Ground Gnashrak's Lair
+ROW dy_title The Relic of Saint Someone Middenheim
+ROW dy_title A Field of the Restless Dead Essen
+ROW dy_title A Shrine to the Great Maw Flayed Rock
+ROW dy_title A Deserted Slave Market Marienburg
+ROW dy_title A Pilgrims’ Encampment Montfort
+ROW dy_title An Abandoned Plague Cauldron Essen
+ROW dy_title A Greenskin Fightin’ Pit Barak Varr
+ROW dy_title A Burnt-out Witch Hunter’s Residence Kislev
+ROW dy_title A Skaven Burrow Collapse Miragliano
+ROW dy_title A Refugee Quarter Essen
+ROW dy_title A Deserted Chaos Warshrine Praag
+ROW dy_title The Sleeping Giant Altdorf
+ROW dy_title The Troll-Fat Renderers Altdorf
+ROW dy_title Blackpowder Cellars Altdorf
+ROW dy_title A Cracked Waystone Altdorf
+ROW dy_title The Gnoblar Curiosity Market Altdorf
+ROW dy_title The Gallows Tree Altdorf
+ROW dy_title A Runaway Hellcannon Altdorf
+ROW dy_title The Anvil That Hammers Itself Nuln
+ROW dy_title The Harpy Roost Altdorf
+ROW dy_title Door Without a Wall Altdorf
+ROW dy_title The Black Grail Knight Altdorf
+ROW dy_title A Bickering of Horrors Altdorf
+ROW dy_title The Storyteller and the Daemon Altdorf
+ROW dy_title Gork’s Footprint Altdorf
+ROW dy_title A Pocket of Stolen Time Altdorf
+ROW dy_title Da Great Snotling Derby Grunburg
+ROW dy_title The Black Glass of Ulgu Altdorf
+ROW dy_title The Insatiable Strongbox Altdorf
+ROW dy_title The Cairn of Lost Colours Altdorf
+ROW dy_title The Wandering Ogre Sawbones Altdorf
+ROW dy_title The Altar of the Unslain Goat Altdorf
+ROW dy_title The Ribcage of Something Enormous Weismund
+ROW dy_title A Tempest in Chains Altdorf
+ROW dy_title What’s on the Other Side?
+ROW dy_title The Last Round
+ROW dy_title The Last Ladle
+ROW dy_title One Cap Too Many
+ROW dy_title Oh! We Know This One!
+ROW dy_title Let Sleeping Giants Lie
+ROW dy_title The Great Vortex
+ROW dy_title Still Warm
+ROW dy_title A Knock from Inside
+ROW dy_title Artillery War
+ROW dy_title Count the Strokes Altdorf
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire bell bell170 nil nil 10 nil 64428
+RIGHT coach false 0 true
+RIGHT nest false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+POOL nest ulu_grn_mon_crag_eater
+
+ISSUES []
+CROP 636x703+789+629

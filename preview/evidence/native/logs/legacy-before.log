@@ -1,0 +1,72 @@
+first tick wh3_dlc29_nag_host_of_nagash
+wh3_dlc29_nag_host_of_nagash wh3_main_combi_region_black_pyramid_of_nagash 1
+1 wh3_dlc29_nag_nagash wh3_main_combi_region_black_pyramid_of_nagash false 581 276
+ok
+1 wh3_dlc29_nag_nagash wh3_main_combi_region_black_pyramid_of_nagash false 581 276
+UNIT 1 11 wh3_dlc29_vmp_cha_nagash  0 100,60,46,85,-,30,520,-,-,-,- 0
+UNIT 1 6 wh2_dlc09_tmb_inf_tomb_guard_0  0 55,32,41,65,-,8,42,-,-,-,- 0
+UNIT 1 5 wh3_dlc29_vmp_inf_spirit_host  0 0,20,8,45,-,10,18,-,-,-,- 0
+UNIT 1 8 wh3_dlc29_vmp_inf_spirit_host  0 0,20,8,45,-,10,18,-,-,-,- 0
+UNIT 1 1 wh2_dlc09_tmb_inf_skeleton_spearmen_0  0 20,14,30,35,-,3,24,-,-,-,- 0
+UNIT 1 10 wh2_dlc09_tmb_inf_skeleton_spearmen_0  0 20,14,30,35,-,3,24,-,-,-,- 0
+UNIT 1 3 wh2_dlc11_cst_inf_zombie_gunnery_mob_0  0 15,14,6,35,-,7,15,-,22,-,- 0
+UNIT 1 4 wh2_dlc11_cst_inf_zombie_gunnery_mob_0  0 15,14,6,35,-,7,15,-,22,-,- 0
+UNIT 1 2 wh_main_vmp_cav_black_knights_0  0 80,30,36,50,-,34,42,-,-,-,- 0
+UNIT 1 9 wh3_dlc29_vmp_mon_morghast_harbingers  0 80,45,35,60,-,45,120,-,-,-,- 0
+UNIT 1 7 wh2_dlc11_cst_art_mortar  0 20,10,6,40,-,5,18,-,22,-,- 0
+ok
+advisor_movie_docker 8 51 1 1 2
+movie_overlay_intro_movie 0 0 2176 1224 1
+movie_overlay_player 0 0 2176 1224 3
+1
+ok
+advisor_movie_docker 8 235 1 1 2
+ok
+true
+ok
+ACCEPT
+6000
+ok
+Legacy wh3_dlc29_nag_host_of_nagash 2 1
+available scrap 30 can buy true
+wh_dlc05_wef_inf_dryads_0 886 armour 60 owned 0
+wh_dlc05_wef_inf_dryads_0 892 armour 60 owned 0
+UNIT 144 666 wh_main_grn_inf_orc_boyz  0 30,28,25,62,-,20,34,-,-,-,- 0
+faction_leader_model_campaign_parent 19 66 152 152 default
+faction_leader_model_campaign 19 66 164 164 NewState
+ok
+order wh2_dlc15_grn_upgrade_padded_shield 666 can true
+UNIT 144 666 wh_main_grn_inf_orc_boyz  0 30,28,25,62,-,20,34,-,-,-,- 1 wh2_dlc15_grn_upgrade_padded_shield
+UNIT 144 666 wh_main_grn_inf_orc_boyz  0 30,28,25,62,-,20,34,-,-,-,- 2 ulu_tusk,wh2_dlc15_grn_upgrade_padded_shield
+available scrap 10 can buy false
+wh_dlc05_wef_inf_dryads_0 886 armour 84 owned 1 ulu_bones
+wh_dlc05_wef_inf_dryads_0 892 armour 60 owned 0
+wh2_dlc09_tmb_inf_skeleton_spearmen_0 1 armour 44 owned 1 ulu_bones
+wh2_dlc09_tmb_inf_skeleton_spearmen_0 10 armour 20 owned 0
+ok
+ok
+ACCEPT
+ok
+recruitment_docker 735 290 706 1207 3
+ogre_camp_recruitment_panel_docker 805 974 820 666 3
+button_recruitment 1003 1163 55 55 8
+mercenary_recruitment_button_container 1062 1163 827 478 8
+button_mercenary_recruit_nag_raise_dead_faction 1062 1163 55 55 9
+button_mercenary_recruit_renown 1117 1163 55 55 9
+ok
+ACCEPT
+CLICK ^button_recruitment$ 1 button_recruitment active 1003 1163
+ok
+wh2_dlc09_tmb_inf_nehekhara_warriors_0_recruitable 789 152 87 184 active
+wh2_dlc09_tmb_inf_skeleton_warriors_0_recruitable 870 152 87 184 active
+wh2_dlc11_cst_inf_zombie_deckhands_mob_0_recruitable 789 433 87 184 active
+wh_main_vmp_inf_skeleton_warriors_0_recruitable 789 714 87 184 active
+wh_main_vmp_inf_zombie_recruitable 870 714 87 184 active
+ok
+CLICK ^wh_main_vmp_inf_zombie_recruitable$ 1 wh_main_vmp_inf_zombie_recruitable active 870 714
+ACCEPT
+ok
+QUEUE 1 0
+QueuedLandUnit 0 1388 1022 60 130 4
+ok
+R28 SAVED

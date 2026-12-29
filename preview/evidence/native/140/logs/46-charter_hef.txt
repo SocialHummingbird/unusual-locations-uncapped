@@ -1,0 +1,58 @@
+ICON 717 1037 73 64
+PANEL 791 767 400 364
+TEXT dy_title 791 768 400 46 High Elf Quarter 0
+TEXT dy_secondary_title 791 806 400 32 A Street of Their Own 0
+TEXT description_window 791 838 400 75 The keys still hang by the gate. One by one they are finding new doors. 0
+FX effects_list 791 913 404 191
+FX building_info_garrison_effects 787 1047 350 57
+FX effect_icon 797 1047 24 24
+building_information 791 767 400 364
+ building_info_holder 791 767 400 364
+  building_information_holder 791 767 400 364
+   smoke_holder 791 767 400 221
+    panel_smoke_t 797 772 390 216
+   dy_title 791 768 400 46 High Elf Quarter
+    hbar 801 800 380 14
+   dy_secondary_title 791 806 400 32 A Street of Their Own
+   description_window 791 838 400 75 The keys still hang by the gate. One by one they are finding new doors.
+   effects_list 791 913 404 191
+    building_info_generic_entry0 791 913 400 53 [[col:green]][[col:green]]Winds of Magic reserve capacity +30 in this province[[/col]][[/col]]
+    building_info_generic_entry1 791 966 400 32 [[col:green]][[col:green]]Spellcaster recruit rank +5 in this province[[/col]][[/col]]
+    building_info_generic_entry2 791 998 400 53 [[col:green]]Growth: +80 (local province)[[/col]]
+    building_info_garrison_effects 787 1047 350 57
+     title_parent 787 1047 388 24
+      tx_enables 825 1047 350 24 Provides garrison:
+      effect_icon 797 1047 24 24
+     entry_parent 787 1071 350 33
+      unit_1 787 1071 360 40
+       unit_name 839 1071 308 33 Lothern Sea Guard
+       unit_cat_frame 811 1075 26 26
+        unit_category_icon 813 1077 22 22
+       garrison_size 797 1078 20 20 2
+   bottom_padding 791 1104 100 17
+   stick_progress_bar 791 1121 394 11
+    bar_extents_and_pos 796 1120 389 3
+     auto_resizing_comp 929 1120 122 3
+      in_progress_comp 929 1120 122 3
+ROW dy_title High Elf Quarter
+ROW unit_name Lothern Sea Guard
+ROW garrison_size 2
+ROW dy_title Path to Victory Reikland
+ROW dy_title Mission Issued! Engage the Enemy
+ROW dy_title The Black Coach Altdorf
+ROW dy_title A Dwarfen Engineers’ Workshop Karaz-a-Karak
+ROW dy_title A Blood Dragon’s Challenge Helmgart
+ROW dy_title A Wyvern’s Nest Bloodpeak
+ROW dy_title The Frozen Mammoth Troll Fjord
+ROW dy_title A Doom Diver Proving Ground Gnashrak's Lair
+ROW dy_title A Pilgrims’ Encampment Montfort
+ROW dy_title A Greenskin Fightin’ Pit Barak Varr
+ROW dy_title A Refugee Quarter Essen
+ROW dy_title The Anvil That Hammers Itself Nuln
+ROW dy_title Da Great Snotling Derby Grunburg
+ROW dy_title The Ribcage of Something Enormous Weismund
+UNITS wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh2_main_hef_inf_lothern_sea_guard_0,wh2_main_hef_inf_lothern_sea_guard_0,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire refugees charter_hef nil nil 0 nil 67000
+
+ISSUES []
+CROP 580x451+832+891

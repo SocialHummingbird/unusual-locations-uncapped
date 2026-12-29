@@ -1,0 +1,13 @@
+{
+  "site": 6,
+  "name": "The Quartermaster’s Ledger",
+  "source": "masters/ancillaries/quartermasters_ledger.png",
+  "source_sha256": "8197e9c136aa2282843e9286a35eaaa3d5d71673cede68f13f17f8ba5a75980a",
+  "path": "ui/campaign ui/ancillaries/ulu_quartermasters_ledger.png",
+  "sha256": "bff2cd916acb1d16d35f8c0150a9b1ed7a8f5d71dc50c2ed32c978dd2d57cfdd",
+  "pixels": [
+    59,
+    59
+  ],
+  "crop": "transparent roundel, cover, centre"
+}

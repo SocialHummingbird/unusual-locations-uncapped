@@ -1,0 +1,15 @@
+ICON 717 1037 73 64
+PANEL 791 536 400 595
+TEXT dy_title 791 537 400 46 The Thirteenth Bell 0
+TEXT dy_secondary_title 791 575 400 32 The Bellringers 0
+TEXT description_window 791 607 400 75 The bellringer has locked the tower and cut the rope. Tonight the bell rang again. 0
+FX effects_list 791 682 400 422
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+tooltip_docker 1931 1188 245 36 NewState
+effect_bundle_tooltip_hover 1285 7 24 24 default
+tooltip_default 1045 932 387 88 NewState [[img:ui/campaign ui/effect_bundles/income.png]][[/img]] Gain 13 gold each turn per point of Skaven
+description_window 791 607 400 75 MainState The bellringer has locked the tower and cut the rope. Tonight the bell rang again.
+
+CROP 866x725+831+618

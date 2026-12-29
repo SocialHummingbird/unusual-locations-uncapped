@@ -1,0 +1,11 @@
+HOVER 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 8 617
+unit_information -2 363 293 601 NewState
+tx_unit-type -2 369 290 30 default Keepers of the Pyre
+mercenary_display 747 530 680 482 NewState
+ulu_emp_inf_keepers_of_the_pyre_mercenary 762 557 87 184 hover
+tooltip_default 832 659 411 88 NewState Keepers of the Pyre Left-click to add this unit to the queue, right-click for further information.
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire coach remains nil nil 3 nil 67000
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+CROP 2560x1440+0+0

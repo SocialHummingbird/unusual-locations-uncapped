@@ -267,25 +267,10 @@ do
         else return false end
         return true
     end
-    function seventh.train(ctx)
-        if not state().worldwide then return end
-        local unit=ctx:unit()
-        if not unit:has_force_commander() then return end
-        local c=unit:force_commander()
-        if not c:has_region() or unit:military_force():is_armed_citizenry() then return end
-        for _,kind in ipairs({"derby","ribs"}) do
-            local s=current(kind)
-            if s and s.owner==c:faction():name() and inside(c,s) then
-                if s.phase=="bones" then batch.upgrade(unit,"ulu_bones")
-                elseif kind=="derby" then batch.upgrade(unit,s.phase=="circuit" and "ulu_circuit" or "ulu_derby") end
-            end
-        end
-    end
     function seventh.listen()
         core:add_listener("ulu_mirror_orders","FactionBeginTurnPhaseNormal",true,function(ctx)
             if state().hunters then seventh.pursue(ctx:faction()) end
         end,true)
-        core:add_listener("ulu_seven_recruits","UnitTrained",true,seventh.train,true)
         core:add_listener("ulu_seven_rank","CharacterRankUp",true,function(ctx)
             if state().goats then seventh.officer(ctx:character():faction()) end
         end,true)

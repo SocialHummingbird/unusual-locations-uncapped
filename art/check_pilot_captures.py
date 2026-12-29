@@ -1,6 +1,10 @@
 """Verify pilot UI capture identities at both scales, including masks and battle cards."""
 
-from pilot import LOCAL, PILOT, WORKS, SITES, read_json, require, digest, build_preview, unpack
+from io import BytesIO
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+from pilot import FROZEN, PILOT, WORKS, SITES, read_json, require, digest, unpack
 from pilot_review import PROOF
 from check_captures import openrgb, check
 import numpy as np
@@ -44,23 +48,32 @@ def find(refs, src, name, cx, cy, width, height):
 
 def verify():
     ledger = read_json(PILOT / "exports.json")
-    path = LOCAL / "build" / build_preview.OUTPUT.name
+    # Compare the releases that produced the pictures, including on a fresh checkout.
+    path = FROZEN.parent.parent / "r2.8" / FROZEN.name
     require(digest(path) == ledger["pack_sha256"], "Pilot pack changed")
+    require(digest(FROZEN) == ledger["baseline_sha256"], "Pre-pilot pack changed")
     payload = unpack(path)
-    for row in ledger["exports"]:
-        require((LOCAL / "build" / row["path"]).read_bytes() == payload[row["path"]], row["attempt"])
-        for shot in row["evidence"]:
-            require((PROOF / shot).is_file(), shot)
-    for scale in (140, 160):
-        for part in ("events", "png"):
-            print(scale, part)
-            check(scale, part, evidence=PROOF, pilot=LOCAL / "build", sites=SITES)
+    previous = unpack(FROZEN)
+    with TemporaryDirectory() as folder:
+        pilot = Path(folder)
+        for row in ledger["exports"]:
+            require(row["path"] in WORKS, row["attempt"])
+            output = pilot / row["path"]
+            output.parent.mkdir(parents=True, exist_ok=True)
+            output.write_bytes(payload[row["path"]])
+            require(digest(output) == row["sha256"], row["attempt"])
+            for shot in row["evidence"]:
+                require((PROOF / shot).is_file(), shot)
+        for scale in (140, 160):
+            for part in ("events", "png"):
+                print(scale, part)
+                check(scale, part, evidence=PROOF, pilot=pilot, sites=SITES)
     # Coordinates use each saved screenshot's frame, in pixels.
     book = read_json(PILOT / "requests.json")["attempts"]
     for dim in [60, 128]:
         targets = [r for r in book if r["selected"] and WORKS[r["output"]].width == dim]
-        refs = {r["key"]: openrgb(LOCAL / "build" / r["output"]) for r in targets}
-        refs.update({"old-" + r["key"]: openrgb(LOCAL / "r27" / r["output"]) for r in targets})
+        refs = {r["key"]: openrgb(BytesIO(payload[r["output"]])) for r in targets}
+        refs.update({"old-" + r["key"]: openrgb(BytesIO(previous[r["output"]])) for r in targets})
         if dim == 128:
             find(refs, "cards/portrait-140.png", "portrait", 133, 151, 205, 205)
             find(refs, "cards/portrait-160.png", "portrait", 147, 169, 224, 224)

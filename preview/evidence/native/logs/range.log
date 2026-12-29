@@ -1,0 +1,2450 @@
+battle boot table table table
+request x view
+
+layout 1 1 wh_main_emp_cha_karl_franz_0 195 -102 1 270 0
+layout 1 2 wh_main_emp_inf_halberdiers 143 -65 24 272 0
+layout 1 3 wh_main_emp_inf_swordsmen 145 -37 22 272 0
+layout 1 4 wh_main_emp_inf_swordsmen 143 -13 23 272 0
+layout 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 144 18 33 272 0
+layout 1 6 ulu_emp_inf_keepers_of_the_pyre 119 -3 31 272 110
+layout 1 7 wh_main_emp_inf_handgunners 172 -44 41 272 145
+layout 1 8 wh_main_emp_inf_handgunners 172 1 41 272 145
+layout 1 9 wh_main_brt_cav_grail_knights 179 -123 34 272 0
+layout 1 10 wh_main_emp_cav_reiksguard 179 74 40 272 0
+layout 1 11 ulu_grn_mon_crag_eater 174 -96 4 270 0
+layout 1 12 ulu_grn_veh_last_lap 187 119 38 272 0
+layout 1 13 wh_main_emp_art_mortar 196 -85 20 272 380
+layout 1 14 wh_main_emp_art_mortar 196 -62 20 272 380
+layout 1 15 wh_main_emp_art_mortar 196 -39 20 272 380
+layout 1 16 wh_main_emp_art_mortar 196 -16 20 272 380
+layout 1 17 wh_main_emp_art_mortar 196 7 20 272 380
+layout 1 18 wh_main_emp_art_mortar 196 30 20 272 380
+layout 1 19 wh_main_emp_art_mortar 196 53 20 272 380
+layout 2 1 wh2_dlc09_tmb_cha_tomb_king_0 -164 0 1 90 0
+layout 2 2 wh2_dlc09_tmb_inf_skeleton_warriors_0 -136 -1 29 92 0
+finished
+request x freeze
+
+held 1 2 function
+finished
+request x stats 1
+
+D 1 1 1 wh_main_emp_cha_karl_franz_0 1001 1 1 4288 100 77 45 80 85 498 - - - - - - - resistance_missile=+15%,can_siege=yes,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes 148 350 - - - - -
+D 1 1 2 wh_main_emp_inf_halberdiers 1002 2 97 7081 30 26 42 70 8 28 - - - - - - - charge_defense_vs_large=yes,charge_reflection=yes 8 20 - - - - -
+D 1 1 3 wh_main_emp_inf_swordsmen 1003 3 90 6210 30 32 32 60 14 28 - - - - - - - - 21 7 - - - - -
+D 1 1 4 wh_main_emp_inf_swordsmen 1004 4 94 6486 30 32 32 60 14 28 - - - - - - - - 21 7 - - - - -
+D 1 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 1005 5 120 9120 95 33 31 100 18 37 - - - - - - - unbreakable=yes,wh2_dlc13_unit_abilities_bathed_in_blood=yes 11 26 - - - - -
+D 1 1 6 ulu_emp_inf_keepers_of_the_pyre 1006 6 120 7320 40 42 36 100 14 32 24 15.555555343628 - - - - - resistance_magic=+30%,guerrilla_deploy=yes,mounted_fire_move=yes,unbreakable=yes,ulu_light_the_pyre=yes 24 8 12 2 - - 9.0
+D 1 1 7 wh_main_emp_inf_handgunners 1007 7 90 6210 20 16 17 50 4 24 22 16.923076629639 - - - - - - 21 3 5 17 - - 13.0
+D 1 1 8 wh_main_emp_inf_handgunners 1008 8 90 6210 20 16 17 50 4 24 22 16.923076629639 - - - - - - 21 3 5 17 - - 13.0
+D 1 1 9 wh_main_brt_cav_grail_knights 1009 9 48 7296 120 39 35 81 75 46 - - - - - - - fatigue_immune=yes,immune_to_psychology=yes,knight=yes,wh_main_lord_passive_the_blessing_of_the_lady=yes,wh_dlc07_unit_formation_lance=yes 18 28 - - - - -
+D 1 1 10 wh_main_emp_cav_reiksguard 1010 10 60 6960 120 34 31 75 62 40 - - - - - - - - 28 12 - - - - -
+D 1 1 11 ulu_grn_mon_crag_eater 1011 11 1 6640 90 52 36 70 80 450 - - - - - - - resistance_missile=+25%,can_siege=yes,causes_fear=yes,causes_terror=yes,flying=yes,ulu_power_quarry=yes 150 300 - - - - -
+D 1 1 12 ulu_grn_veh_last_lap 1012 12 24 6288 65 30 22 60 100 35 20 26.666666030884 - - - - - resistance_physical=+15%,resistance_missile=+25%,causes_fear=yes,expendable=yes,wh2_dlc15_unit_passive_pump_harder_ladz=yes,ulu_power_spectators=yes,ulu_power_red=yes,ulu_power_laps=yes 12 23 1 0 10 5 6.0
+D 1 1 13 wh_main_emp_art_mortar 1013 13 44 4356 20 10 6 50 5 24 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+D 1 1 14 wh_main_emp_art_mortar 1014 14 44 4356 30 10 6 50 5 26 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 23 3 100 30 60 16 19.0
+D 1 1 15 wh_main_emp_art_mortar 1015 15 44 4356 40 10 6 50 5 24 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+D 1 1 16 wh_main_emp_art_mortar 1016 16 44 4356 50 10 6 50 5 24 22 155.7894744873 - - - - - can_siege=yes,cant_run=yes 21 3 190 30 60 16 19.0
+D 1 1 17 wh_main_emp_art_mortar 1017 17 44 4356 60 10 6 50 5 24 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+D 1 1 18 wh_main_emp_art_mortar 1018 18 44 4356 70 10 6 50 5 24 22 155.7894744873 - - - - - can_siege=yes,cant_run=yes 21 3 190 30 60 16 19.0
+D 1 1 19 wh_main_emp_art_mortar 1019 19 44 4356 20 10 6 50 5 24 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+finished
+request x action
+
+1 get_terrain_height
+3 get_terrain_height start_terrain_composite_scene stop_terrain_composite_scene
+1 trigger_projectile_launch
+failed [string "local cmd,log,bm=......"]:12: bad argument #1 to 'pairs' (table expected, got function)
+finished
+request x action
+
+1 position
+8 attack_building attack_building_q attack_line attack_line_q attack_location attack_location_q attack_unit attack_unit_q
+Y 530.84539794922 - 511.33316040039
+finished
+request x action
+
+View xyz 0 515.06707763672 0
+-120 515.9,513.7,514.3,515.3,512.5,512.7,515.5,520.6,531.3
+-80 513.5,513.1,514.4,513.3,511.3,513.3,517.1,522.2,537.7
+-40 513.0,511.9,511.6,513.3,513.3,515.1,518.6,528.9,548.1
+0 516.1,514.8,511.6,513.5,515.1,516.9,520.1,535.7,546.6
+40 516.0,512.3,512.4,515.2,516.1,520.8,540.9,542.3,546.0
+80 513.5,513.7,516.5,518.5,518.5,524.9,535.0,541.4,539.4
+finished
+request x action
+
+pos 1 615.34576416016 0
+20 add_shake allow_user_to_skip_ambush_intro change_depth_of_field change_height_range disable_anchor_to_army disable_shake enable_anchor_to_army enable_functionality enable_shake fade is_ambush_controller_executing is_playing look_at move_to new play position stop target teleport_defender_when_ambush_intro_skipped
+finished
+request x action
+
+View xyz 0 511.51620483398 -76
+finished
+request x action
+
+1 612.30926513672 -76
+-145.5008392334 358.56234741211 -76
+-80 517,514,513,514,513,512,516,522
+-40 523,514,512,511,513,514,516,530
+0 526,519,515,511,514,515,518,536
+40 519,517,514,512,515,517,537,542
+80 519,515,513,516,518,520,532,541
+120 517,514,518,520,520,524,535,536
+160 518,516,522,527,524,531,535,534
+200 519,520,528,531,530,537,533,531
+240 522,525,534,541,544,545,533,532
+finished
+request x freeze
+
+held 1 2 function
+finished
+request x action
+
+View xyz 0 511.57110595703 -80
+finished
+request x action
+
+1 766.57110595703 -80
+-126.5009765625 545.73291015625 -80
+54100
+finished
+request x action
+
+CAL 13 204 -213 -70 518.91540527344 515.57727050781
+CAL 14 204 -167 -70 523.18920898438 513.49523925781
+CAL 15 204 -121 -70 531.64764404297 512.48175048828
+CAL 16 204 -75 -70 531.96795654297 514.05578613281
+CAL 17 204 -29 -70 531.91076660156 512.50982666016
+CAL 18 204 17 -70 538.65783691406 512.63403320313
+CAL 19 204 63 -70 533.89672851563 515.27069091797
+finished
+request x action
+
+74.339996337891 762 -75
+-69.999938964844 512 -75
+T 72100 1 13 1013 threshold_fresh 88 44 204 -213 false false false 0 1
+T 72100 1 14 1014 threshold_fresh 88 44 204 -167 false false false 0 1
+T 72100 1 15 1015 threshold_fresh 88 44 204 -121 false false false 0 1
+T 72100 1 16 1016 threshold_fresh 88 44 204 -75 false false false 0 1
+T 72100 1 17 1017 threshold_fresh 88 44 204 -29 false false false 0 1
+T 72100 1 18 1018 threshold_fresh 88 44 203 17 false false false 0 1
+T 72100 1 19 1019 threshold_fresh 88 44 203 62 false false false 0 1
+f false [string "for _,p in ipairs({bm:camera():position(),bm:camera():target()}) do log(p:get_x(),p:get_y(),p:get_z()) end;for k=13,19 do line(by(side,k),side,k) end;local uc,u=ctrl(side,13);log("f",pcall(function()uc:attack_location(pt(-70,-213),true,tr..."]:1: calling 'attack_location' on bad self (expecting at most 2 arguments)
+finished
+request x action
+
+T 77500 1 13 1013 threshold_fresh 88 44 204 -213 false false false 0 1
+T 77500 1 14 1014 threshold_fresh 88 44 204 -167 false false false 0 1
+T 77500 1 15 1015 threshold_fresh 88 44 204 -121 false false false 0 1
+T 77500 1 16 1016 threshold_fresh 88 44 204 -75 false false false 0 1
+T 77500 1 17 1017 threshold_fresh 88 44 204 -29 false false false 0 1
+T 77500 1 18 1018 threshold_fresh 88 44 203 16 false false false 0 1
+T 77500 1 19 1019 threshold_fresh 88 44 203 62 false false false 0 1
+finished
+request x action
+
+guns 82800 88,88,88,88,88,87,87
+finished
+request x action
+
+guns 86700 88,88,88,88,88,85,85
+finished
+request x action
+
+0
+2 current_target is_valid_target
+3 ordered_bearing ordered_position ordered_width
+2 is_under_missile_attack missile_range
+4 can_reach_position ordered_position position position_of_officer
+guns 91900 88,85,88,88,88,84,85
+finished
+request x view
+
+layout 1 1 wh_main_emp_cha_karl_franz_0 195 -102 1 270 0
+layout 1 2 wh_main_emp_inf_halberdiers 143 -65 24 272 0
+layout 1 3 wh_main_emp_inf_swordsmen 145 -37 22 272 0
+layout 1 4 wh_main_emp_inf_swordsmen 143 -13 23 272 0
+layout 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 144 18 33 272 0
+layout 1 6 ulu_emp_inf_keepers_of_the_pyre 118 -4 31 272 110
+layout 1 7 wh_main_emp_inf_handgunners 171 -42 41 272 145
+layout 1 8 wh_main_emp_inf_handgunners 172 0 41 272 145
+layout 1 9 wh_main_brt_cav_grail_knights 179 -125 34 272 0
+layout 1 10 wh_main_emp_cav_reiksguard 179 74 40 272 0
+layout 1 11 ulu_grn_mon_crag_eater 174 -96 4 270 0
+layout 1 12 ulu_grn_veh_last_lap 187 119 38 272 0
+layout 1 13 wh_main_emp_art_mortar 203 -213 14 272 380
+layout 1 14 wh_main_emp_art_mortar 203 -168 14 272 380
+layout 1 15 wh_main_emp_art_mortar 198 -121 14 251 380
+layout 1 16 wh_main_emp_art_mortar 200 -76 14 267 380
+layout 1 17 wh_main_emp_art_mortar 191 -29 14 272 380
+layout 1 18 wh_main_emp_art_mortar 203 16 14 272 380
+layout 1 19 wh_main_emp_art_mortar 204 62 14 272 380
+layout 1 20 ulu_grn_inf_spectators 186 114 14 1 0
+layout 2 1 wh2_dlc09_tmb_cha_tomb_king_0 -340 235 1 90 0
+layout 2 2 wh2_dlc09_tmb_inf_skeleton_warriors_0 -345 274 29 92 0
+finished
+request x action
+
+guns 101300 85,84,84,84,88,84,84
+finished
+request x action
+
+guns 108400 84,84,84,84,88,83,84
+finished
+guns 110400 84,84,84,84,88,82,83
+guns 112400 84,84,84,84,88,81,83
+guns 114400 84,84,84,84,88,81,81
+guns 116400 84,84,84,84,88,81,81
+guns 118400 84,82,84,84,88,80,81
+guns 120400 84,80,84,84,88,80,80
+guns 122400 83,80,83,84,88,80,80
+guns 124400 81,80,83,84,88,80,80
+guns 126400 81,80,82,83,88,80,80
+guns 128400 81,80,80,80,88,80,80
+guns 130400 80,80,80,80,88,80,80
+guns 132400 80,80,80,80,88,80,80
+guns 134400 80,80,80,80,88,80,80
+request x view
+
+layout 1 1 wh_main_emp_cha_karl_franz_0 195 -102 1 270 0
+layout 1 2 wh_main_emp_inf_halberdiers 143 -65 24 272 0
+layout 1 3 wh_main_emp_inf_swordsmen 145 -37 22 272 0
+layout 1 4 wh_main_emp_inf_swordsmen 143 -13 23 272 0
+layout 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 144 18 33 272 0
+layout 1 6 ulu_emp_inf_keepers_of_the_pyre 118 -4 31 272 110
+layout 1 7 wh_main_emp_inf_handgunners 171 -42 41 272 145
+layout 1 8 wh_main_emp_inf_handgunners 172 0 41 272 145
+layout 1 9 wh_main_brt_cav_grail_knights 179 -125 34 272 0
+layout 1 10 wh_main_emp_cav_reiksguard 179 74 40 272 0
+layout 1 11 ulu_grn_mon_crag_eater 174 -96 4 270 0
+layout 1 12 ulu_grn_veh_last_lap 187 119 38 272 0
+layout 1 13 wh_main_emp_art_mortar 203 -214 14 272 380
+layout 1 14 wh_main_emp_art_mortar 203 -168 14 272 380
+layout 1 15 wh_main_emp_art_mortar 195 -121 14 250 380
+layout 1 16 wh_main_emp_art_mortar 195 -75 14 275 380
+layout 1 17 wh_main_emp_art_mortar 112 -29 14 267 380
+layout 1 18 wh_main_emp_art_mortar 203 16 14 272 380
+layout 1 19 wh_main_emp_art_mortar 204 62 14 272 380
+layout 1 20 ulu_grn_inf_spectators 186 114 14 2 0
+layout 2 1 wh2_dlc09_tmb_cha_tomb_king_0 -340 235 1 90 0
+layout 2 2 wh2_dlc09_tmb_inf_skeleton_warriors_0 -345 274 29 92 0
+finished
+guns 136400 80,80,80,80,88,78,79
+guns 138400 80,80,80,80,88,77,79
+guns 140400 80,80,80,80,88,77,77
+guns 142400 80,80,80,80,88,77,77
+guns 144400 80,77,80,80,88,76,77
+request x action
+
+guns 145000 80,77,80,80,88,76,77
+finished
+guns 146400 80,76,80,80,88,76,77
+guns 148400 79,76,80,80,88,76,76
+guns 150400 79,76,79,80,88,76,76
+guns 152400 77,76,77,78,88,76,76
+guns 154400 77,76,77,76,88,76,76
+request x view
+
+layout 1 1 wh_main_emp_cha_karl_franz_0 295 170 1 270 0
+layout 1 2 wh_main_emp_inf_halberdiers 258 170 24 272 0
+layout 1 3 wh_main_emp_inf_swordsmen 339 230 22 272 0
+layout 1 4 wh_main_emp_inf_swordsmen 298 229 23 272 0
+layout 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 260 230 33 272 0
+layout 1 6 ulu_emp_inf_keepers_of_the_pyre 338 288 31 272 110
+layout 1 7 wh_main_emp_inf_handgunners 296 290 41 272 145
+layout 1 8 wh_main_emp_inf_handgunners 256 289 41 272 145
+layout 1 9 wh_main_brt_cav_grail_knights 339 351 34 272 0
+layout 1 10 wh_main_emp_cav_reiksguard 303 351 40 272 0
+layout 1 11 ulu_grn_mon_crag_eater 255 350 4 270 0
+layout 1 12 ulu_grn_veh_last_lap 346 409 38 272 0
+layout 1 13 wh_main_emp_art_mortar 203 -214 14 272 380
+layout 1 14 wh_main_emp_art_mortar 203 -168 14 272 380
+layout 1 15 wh_main_emp_art_mortar 195 -121 14 250 380
+layout 1 16 wh_main_emp_art_mortar 195 -75 14 275 380
+layout 1 17 wh_main_emp_art_mortar 64 -29 14 267 380
+layout 1 18 wh_main_emp_art_mortar 203 16 14 272 380
+layout 1 19 wh_main_emp_art_mortar 204 62 14 272 380
+layout 1 20 ulu_grn_inf_spectators 186 114 14 1 0
+layout 2 1 wh2_dlc09_tmb_cha_tomb_king_0 -340 235 1 90 0
+layout 2 2 wh2_dlc09_tmb_inf_skeleton_warriors_0 -345 274 29 92 0
+finished
+request x speed
+
+speed 2 nil
+finished
+guns 156400 76,76,76,76,88,76,76
+guns 158400 76,76,76,76,88,76,76
+guns 160400 76,76,76,76,88,75,75
+guns 162400 76,76,76,76,88,75,75
+request x action
+
+T 163900 1 15 1015 threshold_fresh 76 44 195 -121 false false false 0 1
+T 163900 1 16 1016 threshold_fresh 76 44 195 -75 false false false 0 1
+T 163900 1 17 1017 threshold_fresh 88 44 53 -29 false false false 0 1
+guns 163900 76,76,76,76,88,73,75
+finished
+guns 164400 76,76,76,76,88,73,73
+guns 166400 76,76,76,76,88,73,73
+guns 168400 76,76,76,76,88,72,73
+request x action
+
+T 170200 1 15 1015 threshold_fresh 76 44 204 -124 false false false 0 1
+T 170200 1 16 1016 threshold_fresh 76 44 204 -79 false false false 0 1
+T 170200 1 17 1017 threshold_fresh 88 44 204 -26 false false false 0 1
+guns 170200 76,73,76,76,88,72,73
+finished
+guns 170400 76,73,76,76,88,72,73
+guns 172400 76,73,76,76,88,72,73
+guns 174400 75,72,76,76,88,72,72
+guns 176400 75,72,76,76,88,72,72
+guns 178400 73,72,76,76,88,72,72
+request x view
+
+layout 1 1 wh_main_emp_cha_karl_franz_0 295 170 1 270 0
+layout 1 2 wh_main_emp_inf_halberdiers 258 170 24 272 0
+layout 1 3 wh_main_emp_inf_swordsmen 339 230 22 272 0
+layout 1 4 wh_main_emp_inf_swordsmen 298 229 23 272 0
+layout 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 260 230 33 272 0
+layout 1 6 ulu_emp_inf_keepers_of_the_pyre 338 288 31 272 110
+layout 1 7 wh_main_emp_inf_handgunners 296 290 41 272 145
+layout 1 8 wh_main_emp_inf_handgunners 256 289 41 272 145
+layout 1 9 wh_main_brt_cav_grail_knights 339 351 34 272 0
+layout 1 10 wh_main_emp_cav_reiksguard 303 351 40 272 0
+layout 1 11 ulu_grn_mon_crag_eater 255 350 4 270 0
+layout 1 12 ulu_grn_veh_last_lap 346 409 38 272 0
+layout 1 13 wh_main_emp_art_mortar 203 -214 14 272 380
+layout 1 14 wh_main_emp_art_mortar 203 -168 14 272 380
+layout 1 15 wh_main_emp_art_mortar 205 -124 20 272 380
+layout 1 16 wh_main_emp_art_mortar 204 -79 20 272 380
+layout 1 17 wh_main_emp_art_mortar 188 -32 20 272 380
+layout 1 18 wh_main_emp_art_mortar 203 16 14 272 380
+layout 1 19 wh_main_emp_art_mortar 204 62 14 272 380
+layout 1 20 ulu_grn_inf_spectators 186 114 14 358 0
+layout 2 1 wh2_dlc09_tmb_cha_tomb_king_0 -340 235 1 90 0
+layout 2 2 wh2_dlc09_tmb_inf_skeleton_warriors_0 -345 274 29 92 0
+finished
+guns 180400 73,72,74,74,88,72,72
+guns 182400 73,72,74,74,88,72,72
+guns 184400 72,72,73,73,88,72,72
+guns 186400 72,72,73,72,88,71,71
+guns 188400 72,72,72,72,88,70,71
+guns 190400 72,72,72,72,88,69,69
+guns 192400 72,72,72,72,88,69,69
+request x view
+
+layout 1 1 wh_main_emp_cha_karl_franz_0 295 170 1 270 0
+layout 1 2 wh_main_emp_inf_halberdiers 258 170 24 272 0
+layout 1 3 wh_main_emp_inf_swordsmen 339 230 22 272 0
+layout 1 4 wh_main_emp_inf_swordsmen 298 229 23 272 0
+layout 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 260 230 33 272 0
+layout 1 6 ulu_emp_inf_keepers_of_the_pyre 338 288 31 272 110
+layout 1 7 wh_main_emp_inf_handgunners 296 290 41 272 145
+layout 1 8 wh_main_emp_inf_handgunners 256 289 41 272 145
+layout 1 9 wh_main_brt_cav_grail_knights 339 351 34 272 0
+layout 1 10 wh_main_emp_cav_reiksguard 303 351 40 272 0
+layout 1 11 ulu_grn_mon_crag_eater 255 350 4 270 0
+layout 1 12 ulu_grn_veh_last_lap 346 409 38 272 0
+layout 1 13 wh_main_emp_art_mortar 203 -214 14 272 380
+layout 1 14 wh_main_emp_art_mortar 203 -168 14 272 380
+layout 1 15 wh_main_emp_art_mortar 205 -124 20 272 380
+layout 1 16 wh_main_emp_art_mortar 204 -79 20 272 380
+layout 1 17 wh_main_emp_art_mortar 159 -32 20 267 380
+layout 1 18 wh_main_emp_art_mortar 203 16 14 272 380
+layout 1 19 wh_main_emp_art_mortar 204 62 14 272 380
+layout 1 20 ulu_grn_inf_spectators 186 114 14 357 0
+layout 2 1 wh2_dlc09_tmb_cha_tomb_king_0 -340 235 1 90 0
+layout 2 2 wh2_dlc09_tmb_inf_skeleton_warriors_0 -345 274 29 92 0
+finished
+guns 194400 72,72,72,72,88,68,69
+guns 196400 72,69,72,72,88,68,69
+guns 198400 72,69,72,72,88,68,69
+guns 200400 71,69,72,72,88,68,69
+guns 202400 70,68,72,72,88,68,68
+guns 204400 69,68,72,72,88,68,68
+guns 206400 69,68,70,71,88,68,68
+request x action
+
+guns 207400 69,68,70,70,88,68,68
+finished
+guns 208400 69,68,70,70,88,68,68
+guns 210400 68,68,69,68,88,68,68
+guns 212400 68,68,69,68,88,67,67
+guns 214400 68,68,68,68,88,66,67
+guns 216400 68,68,68,68,88,65,65
+request x speed
+
+speed 4 function
+finished
+guns 218400 68,68,68,68,88,65,65
+request x view
+
+layout 1 1 wh_main_emp_cha_karl_franz_0 295 170 1 270 0
+layout 1 2 wh_main_emp_inf_halberdiers 258 170 24 272 0
+layout 1 3 wh_main_emp_inf_swordsmen 339 230 22 272 0
+layout 1 4 wh_main_emp_inf_swordsmen 298 229 23 272 0
+layout 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 260 230 33 272 0
+layout 1 6 ulu_emp_inf_keepers_of_the_pyre 338 288 31 272 110
+layout 1 7 wh_main_emp_inf_handgunners 296 290 41 272 145
+layout 1 8 wh_main_emp_inf_handgunners 256 289 41 272 145
+layout 1 9 wh_main_brt_cav_grail_knights 339 351 34 272 0
+layout 1 10 wh_main_emp_cav_reiksguard 303 351 40 272 0
+layout 1 11 ulu_grn_mon_crag_eater 255 350 4 270 0
+layout 1 12 ulu_grn_veh_last_lap 346 409 38 272 0
+layout 1 13 wh_main_emp_art_mortar 203 -214 14 272 380
+layout 1 14 wh_main_emp_art_mortar 203 -168 14 272 380
+layout 1 15 wh_main_emp_art_mortar 205 -124 20 272 380
+layout 1 16 wh_main_emp_art_mortar 204 -79 20 272 380
+layout 1 17 wh_main_emp_art_mortar 260 -275 14 272 380
+layout 1 18 wh_main_emp_art_mortar 203 16 14 272 380
+layout 1 19 wh_main_emp_art_mortar 204 62 14 272 380
+layout 1 20 ulu_grn_inf_spectators 187 114 14 0 0
+layout 2 1 wh2_dlc09_tmb_cha_tomb_king_0 -340 235 1 90 0
+layout 2 2 wh2_dlc09_tmb_inf_skeleton_warriors_0 -345 274 29 92 0
+finished
+guns 220400 68,67,68,68,88,64,65
+guns 222400 68,65,68,68,88,64,65
+guns 224400 67,65,68,68,88,64,65
+guns 226400 67,65,68,68,88,64,65
+guns 228400 65,65,68,68,88,64,65
+guns 230400 65,65,67,68,88,64,64
+guns 232400 65,64,67,67,88,64,64
+guns 234400 65,64,67,66,88,64,64
+guns 236400 65,64,65,65,88,64,64
+guns 238400 64,64,65,65,88,63,63
+guns 240400 64,64,64,64,88,62,63
+guns 242400 64,64,64,64,88,62,61
+guns 244400 64,64,64,64,88,62,61
+guns 246400 64,61,64,64,88,60,61
+guns 248400 64,61,64,64,88,60,61
+guns 250400 63,61,64,64,88,60,61
+guns 252400 63,61,64,64,88,60,61
+guns 254400 61,61,64,64,88,60,61
+guns 256400 61,61,63,64,88,60,61
+guns 258400 61,61,63,62,88,60,60
+guns 260400 61,60,62,62,88,60,60
+guns 262400 61,60,62,61,88,59,59
+guns 264400 61,60,61,61,88,59,59
+guns 266400 60,60,60,61,88,58,57
+guns 268400 60,60,60,60,88,58,57
+guns 270400 60,60,60,60,88,57,57
+guns 272400 60,57,60,60,88,56,57
+guns 274400 60,57,60,60,88,56,57
+guns 276400 59,57,60,60,88,56,57
+request x view
+
+layout 1 1 wh_main_emp_cha_karl_franz_0 295 170 1 270 0
+layout 1 2 wh_main_emp_inf_halberdiers 258 170 24 272 0
+layout 1 3 wh_main_emp_inf_swordsmen 339 230 22 272 0
+layout 1 4 wh_main_emp_inf_swordsmen 298 229 23 272 0
+layout 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 260 230 33 272 0
+layout 1 6 ulu_emp_inf_keepers_of_the_pyre 338 288 31 272 110
+layout 1 7 wh_main_emp_inf_handgunners 296 290 41 272 145
+layout 1 8 wh_main_emp_inf_handgunners 256 289 41 272 145
+layout 1 9 wh_main_brt_cav_grail_knights 339 351 34 272 0
+layout 1 10 wh_main_emp_cav_reiksguard 303 351 40 272 0
+layout 1 11 ulu_grn_mon_crag_eater 255 350 4 270 0
+layout 1 12 ulu_grn_veh_last_lap 346 409 38 272 0
+layout 1 13 wh_main_emp_art_mortar 203 -214 14 272 380
+layout 1 14 wh_main_emp_art_mortar 203 -168 14 272 380
+layout 1 15 wh_main_emp_art_mortar 205 -124 20 272 380
+layout 1 16 wh_main_emp_art_mortar 204 -79 20 272 380
+layout 1 17 wh_main_emp_art_mortar 260 -275 14 272 380
+layout 1 18 wh_main_emp_art_mortar 203 16 14 272 380
+layout 1 19 wh_main_emp_art_mortar 204 62 14 272 380
+layout 1 20 ulu_grn_inf_spectators 187 114 14 1 0
+layout 2 1 wh2_dlc09_tmb_cha_tomb_king_0 -340 235 1 90 0
+layout 2 2 wh2_dlc09_tmb_inf_skeleton_warriors_0 -345 274 29 92 0
+finished
+guns 278400 59,57,60,60,88,56,57
+guns 280400 57,57,60,60,88,56,57
+guns 282400 57,57,59,60,88,56,57
+guns 284400 57,57,59,58,88,56,56
+guns 286400 57,57,58,58,88,56,56
+guns 288400 57,56,58,57,88,55,55
+guns 290400 57,56,58,57,88,54,55
+guns 292400 57,56,56,57,88,54,53
+guns 294400 56,56,56,57,88,54,53
+guns 296400 56,56,56,56,88,53,53
+guns 298400 56,53,56,56,88,53,53
+guns 300400 56,53,56,56,88,52,53
+guns 302400 55,53,56,56,88,52,53
+guns 304400 54,53,56,56,88,52,53
+guns 306400 53,53,56,56,88,52,53
+guns 308400 53,53,55,55,88,52,53
+guns 310400 53,53,55,54,88,52,53
+guns 312400 53,53,54,53,88,52,52
+guns 314400 53,53,54,53,88,51,51
+guns 316400 53,52,53,53,88,50,51
+guns 318400 53,52,53,53,88,50,49
+guns 320400 53,52,52,53,88,50,49
+guns 322400 52,51,52,53,88,49,49
+guns 324400 52,49,52,52,88,49,49
+guns 326400 51,49,52,52,88,48,49
+guns 328400 51,49,52,52,88,48,49
+guns 330400 49,49,52,52,88,48,49
+guns 332400 49,49,51,52,88,48,49
+request x action
+
+0
+3 ammo_left set_current_ammo_unary starting_ammo
+guns 333700 49,49,51,51,88,48,49
+finished
+guns 334400 49,49,51,51,88,48,49
+guns 336400 49,49,51,50,88,48,49
+guns 338400 49,49,50,49,88,48,48
+guns 340400 49,49,50,49,88,47,47
+guns 342400 49,49,49,49,88,46,47
+guns 344400 49,48,49,49,88,46,45
+guns 346400 49,48,49,49,88,46,45
+guns 348400 48,45,48,49,88,45,45
+guns 350400 48,45,48,49,88,45,45
+guns 352400 47,45,48,48,88,44,45
+guns 354400 47,45,48,48,88,44,45
+guns 356400 45,45,48,48,88,44,45
+guns 358400 45,45,47,48,88,44,45
+guns 360400 45,45,47,46,88,44,45
+guns 362400 45,45,46,46,88,44,45
+guns 364400 45,45,46,45,88,43,44
+request x action
+
+Hold pilot
+guns 365200 45,45,46,45,88,43,44
+finished
+guns 366400 45,45,46,45,88,43,43
+guns 368400 45,45,46,45,88,43,43
+guns 370400 45,45,46,45,88,43,43
+guns 372400 45,45,46,45,88,43,43
+guns 374400 45,45,46,45,88,43,43
+guns 376400 45,45,46,45,88,43,43
+guns 378400 45,45,46,45,88,43,43
+guns 380400 45,45,46,45,88,43,43
+guns 382400 45,45,46,45,88,43,43
+guns 384400 45,45,46,45,88,43,43
+guns 386400 45,45,46,45,88,43,43
+guns 388400 45,45,46,45,88,43,43
+guns 390400 45,45,46,45,88,43,43
+guns 392400 45,45,46,45,88,43,43
+request x action
+
+T 393000 1 13 1013 threshold_fresh 45 44 195 -213 false false false 0 1
+T 393000 1 15 1015 threshold_fresh 46 44 195 -118 false false false 0 1
+T 393000 1 19 1019 threshold_fresh 43 44 203 62 false false false 0 1
+T 393000 1 16 1016 threshold_fresh 45 44 204 -73 false false false 0 1
+T 393000 1 17 1017 threshold_fresh 88 44 259 -275 false false false 0 1
+T 393000 1 18 1018 threshold_fresh 43 44 203 17 false false false 0 1
+finished
+guns 394400 88,45,88,88,88,88,88
+guns 396400 88,45,88,88,88,88,88
+guns 398400 88,45,88,88,88,88,88
+request x view
+
+layout 1 1 wh_main_emp_cha_karl_franz_0 295 170 1 270 0
+layout 1 2 wh_main_emp_inf_halberdiers 258 170 24 272 0
+layout 1 3 wh_main_emp_inf_swordsmen 339 230 22 272 0
+layout 1 4 wh_main_emp_inf_swordsmen 298 229 23 272 0
+layout 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 260 230 33 272 0
+layout 1 6 ulu_emp_inf_keepers_of_the_pyre 338 288 31 272 110
+layout 1 7 wh_main_emp_inf_handgunners 295 289 41 272 145
+layout 1 8 wh_main_emp_inf_handgunners 256 289 41 272 145
+layout 1 9 wh_main_brt_cav_grail_knights 339 351 34 272 0
+layout 1 10 wh_main_emp_cav_reiksguard 303 351 40 272 0
+layout 1 11 ulu_grn_mon_crag_eater 255 350 4 270 0
+layout 1 12 ulu_grn_veh_last_lap 346 409 38 272 0
+layout 1 13 wh_main_emp_art_mortar 204 -237 14 272 380
+layout 1 14 wh_main_emp_art_mortar 290 300 14 272 380
+layout 1 15 wh_main_emp_art_mortar 204 -170 14 272 380
+layout 1 16 wh_main_emp_art_mortar 204 -51 14 272 380
+layout 1 17 wh_main_emp_art_mortar 204 20 14 272 380
+layout 1 18 wh_main_emp_art_mortar 204 87 14 272 380
+layout 1 19 wh_main_emp_art_mortar 204 -103 14 272 380
+layout 1 20 ulu_grn_inf_spectators 187 114 14 0 0
+layout 2 1 wh2_dlc09_tmb_cha_tomb_king_0 -340 235 1 90 0
+layout 2 2 wh2_dlc09_tmb_inf_skeleton_warriors_0 -345 274 29 92 0
+finished
+guns 400400 88,45,88,88,88,88,88
+guns 402400 88,45,88,88,88,88,88
+guns 404400 88,45,88,88,88,88,88
+guns 406400 88,45,88,88,88,88,88
+guns 408400 88,45,88,88,88,88,88
+request x action
+
+Crossover A 408400
+T 408400 1 13 1013 threshold_fresh 88 44 204 -237 false false false 0 1
+T 408400 1 15 1015 threshold_fresh 88 44 204 -170 false false false 0 1
+T 408400 1 19 1019 threshold_fresh 88 44 204 -103 false false false 0 1
+T 408400 1 16 1016 threshold_fresh 88 44 204 -51 false false false 0 1
+T 408400 1 17 1017 threshold_fresh 88 44 204 20 false false false 0 1
+T 408400 1 18 1018 threshold_fresh 88 44 204 87 false false false 0 1
+finished
+guns 410400 88,45,85,86,86,86,87
+guns 412400 88,45,85,86,86,86,87
+guns 414400 88,45,85,86,86,86,87
+guns 416400 88,45,85,86,86,86,87
+guns 418400 88,45,85,86,86,86,87
+request x view
+
+layout 1 1 wh_main_emp_cha_karl_franz_0 295 170 1 270 0
+layout 1 2 wh_main_emp_inf_halberdiers 258 170 24 272 0
+layout 1 3 wh_main_emp_inf_swordsmen 339 230 22 272 0
+layout 1 4 wh_main_emp_inf_swordsmen 298 229 23 272 0
+layout 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 260 230 33 272 0
+layout 1 6 ulu_emp_inf_keepers_of_the_pyre 338 288 31 272 110
+layout 1 7 wh_main_emp_inf_handgunners 296 290 41 272 145
+layout 1 8 wh_main_emp_inf_handgunners 256 289 41 272 145
+layout 1 9 wh_main_brt_cav_grail_knights 339 351 34 272 0
+layout 1 10 wh_main_emp_cav_reiksguard 303 351 40 272 0
+layout 1 11 ulu_grn_mon_crag_eater 255 350 4 270 0
+layout 1 12 ulu_grn_veh_last_lap 346 409 38 272 0
+layout 1 13 wh_main_emp_art_mortar 204 -237 14 272 380
+layout 1 14 wh_main_emp_art_mortar 290 300 14 272 380
+layout 1 15 wh_main_emp_art_mortar 204 -170 14 272 380
+layout 1 16 wh_main_emp_art_mortar 204 -51 14 272 380
+layout 1 17 wh_main_emp_art_mortar 204 20 14 272 380
+layout 1 18 wh_main_emp_art_mortar 204 87 14 272 380
+layout 1 19 wh_main_emp_art_mortar 204 -103 14 272 380
+layout 1 20 ulu_grn_inf_spectators 186 114 14 1 0
+layout 2 1 wh2_dlc09_tmb_cha_tomb_king_0 -340 235 1 90 0
+layout 2 2 wh2_dlc09_tmb_inf_skeleton_warriors_0 -345 274 29 92 0
+finished
+guns 420400 88,45,85,86,86,86,87
+guns 422400 88,45,85,85,86,86,87
+guns 424400 87,45,85,85,86,86,87
+guns 426400 84,45,84,85,86,84,87
+guns 428400 84,45,84,85,86,84,87
+guns 430400 84,45,84,84,84,84,84
+guns 432400 84,45,84,84,84,84,84
+guns 434400 84,45,84,84,84,84,84
+guns 436400 84,45,82,82,82,82,83
+guns 438400 84,45,81,82,82,82,83
+guns 440400 84,45,81,82,82,82,83
+guns 442400 84,45,81,82,82,82,83
+guns 444400 84,45,81,82,82,82,83
+guns 446400 84,45,81,82,82,82,83
+guns 448400 84,45,81,81,82,82,83
+guns 450400 82,45,80,81,82,82,83
+guns 452400 80,45,80,81,82,80,83
+guns 454400 80,45,80,81,81,80,80
+guns 456400 80,45,80,80,80,80,80
+guns 458400 80,45,80,80,80,80,80
+guns 460400 80,45,80,80,80,80,80
+guns 462400 80,45,78,78,78,78,79
+guns 464400 80,45,78,78,78,78,79
+guns 466400 80,45,77,78,78,78,79
+guns 468400 80,45,77,78,78,78,79
+guns 470400 80,45,77,78,78,78,79
+guns 472400 80,45,77,78,78,78,79
+guns 474400 80,45,77,77,78,78,79
+guns 476400 78,45,76,77,78,78,79
+guns 478400 76,45,76,77,78,77,79
+guns 480400 76,45,76,77,78,76,76
+guns 482400 76,45,76,77,76,76,76
+guns 484400 76,45,76,76,76,76,76
+request x view
+
+layout 1 1 wh_main_emp_cha_karl_franz_0 295 170 1 270 0
+layout 1 2 wh_main_emp_inf_halberdiers 258 170 24 272 0
+layout 1 3 wh_main_emp_inf_swordsmen 339 230 22 272 0
+layout 1 4 wh_main_emp_inf_swordsmen 298 229 23 272 0
+layout 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 260 230 33 272 0
+layout 1 6 ulu_emp_inf_keepers_of_the_pyre 338 288 31 272 110
+layout 1 7 wh_main_emp_inf_handgunners 296 290 41 272 145
+layout 1 8 wh_main_emp_inf_handgunners 256 289 41 272 145
+layout 1 9 wh_main_brt_cav_grail_knights 339 351 34 272 0
+layout 1 10 wh_main_emp_cav_reiksguard 303 351 40 272 0
+layout 1 11 ulu_grn_mon_crag_eater 255 350 4 270 0
+layout 1 12 ulu_grn_veh_last_lap 346 409 38 272 0
+layout 1 13 wh_main_emp_art_mortar 204 -237 14 272 380
+layout 1 14 wh_main_emp_art_mortar 290 300 14 272 380
+layout 1 15 wh_main_emp_art_mortar 204 -170 14 272 380
+layout 1 16 wh_main_emp_art_mortar 204 -51 14 272 380
+layout 1 17 wh_main_emp_art_mortar 204 20 14 272 380
+layout 1 18 wh_main_emp_art_mortar 204 87 14 272 380
+layout 1 19 wh_main_emp_art_mortar 204 -103 14 272 380
+layout 1 20 ulu_grn_inf_spectators 186 114 14 1 0
+layout 2 1 wh2_dlc09_tmb_cha_tomb_king_0 -340 235 1 90 0
+layout 2 2 wh2_dlc09_tmb_inf_skeleton_warriors_0 -345 274 29 92 0
+finished
+guns 486400 76,45,74,74,74,74,76
+guns 488400 76,45,74,74,74,74,76
+guns 490400 76,45,74,74,74,74,75
+guns 492400 76,45,74,74,74,74,75
+guns 494400 76,45,73,74,74,74,75
+guns 496400 76,45,73,74,74,74,75
+guns 498400 76,45,73,74,74,74,75
+guns 500400 76,45,73,73,74,74,75
+guns 502400 74,45,72,73,74,74,75
+guns 504400 73,45,72,73,74,73,75
+guns 506400 72,45,72,73,74,73,72
+guns 508400 72,45,72,73,72,72,72
+guns 510400 72,45,72,73,72,72,72
+guns 512400 72,45,70,70,70,70,72
+guns 514400 72,45,70,70,70,70,72
+guns 516400 72,45,70,70,70,70,72
+guns 518400 72,45,70,70,70,70,72
+guns 520400 72,45,70,70,70,70,71
+guns 522400 72,45,69,70,70,70,71
+guns 524400 72,45,69,69,70,70,71
+guns 526400 71,45,69,69,70,70,71
+guns 528400 69,45,68,69,70,69,71
+guns 530400 69,45,68,69,70,69,71
+guns 532400 69,45,68,69,69,69,68
+guns 534400 68,45,68,69,69,69,68
+guns 536400 68,45,68,69,68,68,68
+guns 538400 68,45,66,67,66,66,68
+guns 540400 68,45,66,66,66,66,68
+guns 542400 68,45,66,66,66,66,68
+guns 544400 68,45,66,66,66,66,68
+guns 546400 68,45,66,66,66,66,68
+guns 548400 68,45,66,66,66,66,67
+guns 550400 68,45,65,65,66,66,67
+guns 552400 66,45,64,65,66,66,67
+guns 554400 65,45,64,65,66,65,67
+guns 556400 65,45,64,65,66,65,64
+guns 558400 65,45,64,65,65,65,64
+guns 560400 65,45,64,65,65,65,64
+guns 562400 64,45,64,65,64,65,64
+guns 564400 64,45,62,63,62,62,64
+guns 566400 64,45,62,63,62,62,64
+guns 568400 64,45,62,62,62,62,64
+guns 570400 64,45,62,62,62,62,64
+guns 572400 64,45,62,62,62,62,64
+guns 574400 64,45,62,62,62,62,63
+guns 576400 64,45,62,61,62,62,63
+guns 578400 62,45,60,61,62,62,63
+guns 580400 61,45,60,61,62,61,63
+guns 582400 61,45,60,61,62,61,60
+guns 584400 61,45,60,61,61,61,60
+guns 586400 61,45,60,61,61,61,60
+guns 588400 61,45,58,59,58,59,60
+guns 590400 60,45,58,59,58,59,60
+guns 592400 60,45,58,59,58,58,60
+guns 594400 60,45,58,58,58,58,60
+guns 596400 60,45,58,58,58,58,60
+guns 598400 60,45,58,58,58,58,60
+guns 600400 60,45,58,58,58,58,60
+guns 602400 60,45,58,57,58,58,59
+guns 604400 58,45,56,57,58,58,59
+guns 606400 57,45,56,57,58,57,59
+guns 608400 57,45,56,57,58,57,56
+guns 610400 57,45,56,57,57,57,56
+guns 612400 57,45,56,57,57,57,56
+guns 614400 57,45,54,55,55,55,56
+guns 616400 57,45,54,55,54,55,56
+guns 618400 56,45,54,55,54,55,56
+guns 620400 56,45,54,55,54,54,56
+guns 622400 56,45,54,54,54,54,56
+guns 624400 56,45,54,54,54,54,56
+guns 626400 56,45,54,53,54,54,56
+guns 628400 55,45,54,53,54,54,56
+guns 630400 53,45,53,53,54,53,55
+guns 632400 53,45,52,53,54,53,55
+guns 634400 53,45,52,53,53,53,52
+guns 636400 53,45,52,53,53,53,52
+guns 638400 53,45,52,53,53,53,52
+guns 640400 53,45,50,51,51,51,52
+guns 642400 53,45,50,51,50,51,52
+guns 644400 53,45,50,51,50,51,52
+guns 646400 52,45,50,51,50,50,52
+guns 648400 52,45,50,51,50,50,52
+guns 650400 52,45,50,50,50,50,52
+guns 652400 52,45,50,49,50,50,52
+guns 654400 50,45,49,49,50,50,52
+guns 656400 49,45,49,49,50,49,52
+guns 658400 49,45,49,49,50,49,48
+guns 660400 49,45,48,49,49,49,48
+guns 662400 49,45,48,49,49,49,48
+guns 664400 49,45,48,49,49,49,48
+guns 666400 49,45,46,47,47,47,48
+guns 668400 49,45,46,47,46,47,48
+guns 670400 49,45,46,47,46,47,48
+guns 672400 49,45,46,47,46,47,48
+guns 674400 48,45,46,47,46,47,48
+guns 676400 48,45,46,47,46,46,48
+guns 678400 48,45,46,45,46,46,48
+guns 680400 46,45,45,45,46,46,48
+guns 682400 45,45,45,45,46,45,48
+guns 684400 45,45,45,45,46,45,45
+guns 686400 45,45,44,45,45,45,44
+guns 688400 45,45,44,45,45,45,44
+guns 690400 45,45,42,43,43,43,44
+guns 692400 45,45,42,43,43,43,44
+guns 694400 45,45,42,43,42,43,44
+guns 696400 45,45,42,43,42,43,44
+guns 698400 45,45,42,43,42,43,44
+guns 700400 44,45,42,43,42,43,44
+guns 702400 44,45,42,43,42,43,44
+guns 704400 44,45,42,42,42,42,44
+guns 706400 42,45,41,41,42,42,44
+guns 708400 41,45,41,41,42,41,44
+guns 710400 41,45,41,41,42,41,41
+guns 712400 41,45,41,41,41,41,41
+guns 714400 41,45,40,41,41,41,40
+guns 716400 41,45,38,39,39,39,40
+guns 718400 41,45,38,39,39,39,40
+guns 720400 41,45,38,39,39,39,40
+guns 722400 41,45,38,39,38,39,40
+guns 724400 41,45,38,39,38,39,40
+guns 726400 41,45,38,39,38,39,40
+guns 728400 41,45,38,38,38,39,40
+guns 730400 39,45,38,38,38,38,40
+guns 732400 37,45,37,38,38,37,40
+guns 734400 37,45,37,37,38,37,40
+guns 736400 37,45,37,37,37,37,37
+guns 738400 37,45,37,37,37,37,37
+guns 740400 37,45,36,37,37,37,36
+guns 742400 37,45,34,35,35,35,36
+guns 744400 37,45,34,35,35,35,36
+guns 746400 37,45,34,35,35,35,36
+guns 748400 37,45,34,35,34,35,36
+guns 750400 37,45,34,35,34,35,36
+guns 752400 37,45,34,35,34,35,36
+guns 754400 37,45,34,34,34,35,36
+guns 756400 35,45,33,34,34,35,36
+guns 758400 33,45,33,34,34,33,36
+guns 760400 33,45,33,34,34,33,33
+guns 762400 33,45,33,33,33,33,33
+guns 764400 33,45,33,33,33,33,33
+guns 766400 33,45,33,33,33,33,33
+guns 768400 33,45,30,31,31,31,32
+guns 770400 33,45,30,31,31,31,32
+guns 772400 33,45,30,31,31,31,32
+guns 774400 33,45,30,31,30,31,32
+guns 776400 33,45,30,31,30,31,32
+guns 778400 33,45,30,31,30,31,32
+guns 780400 33,45,30,30,30,31,32
+guns 782400 31,45,29,30,30,31,32
+guns 784400 30,45,29,30,30,30,32
+guns 786400 29,45,29,30,30,29,29
+guns 788400 29,45,29,30,29,29,29
+guns 790400 29,45,29,29,29,29,29
+guns 792400 29,45,27,27,27,27,29
+guns 794400 29,45,27,27,27,27,28
+guns 796400 29,45,26,27,27,27,28
+guns 798400 29,45,26,27,27,27,28
+guns 800400 29,45,26,27,27,27,28
+guns 802400 29,45,26,27,26,27,28
+guns 804400 29,45,26,27,26,27,28
+guns 806400 29,45,26,26,26,27,28
+guns 808400 27,45,25,26,26,27,28
+guns 810400 26,45,25,26,26,26,28
+guns 812400 26,45,25,26,26,26,25
+guns 814400 25,45,25,26,25,25,25
+guns 816400 25,45,25,26,25,25,25
+guns 818400 25,45,23,23,23,23,25
+guns 820400 25,45,23,23,23,23,25
+guns 822400 25,45,23,23,23,23,24
+guns 824400 25,45,22,23,23,23,24
+guns 826400 25,45,22,23,23,23,24
+guns 828400 25,45,22,23,22,23,24
+guns 830400 25,45,22,22,22,23,24
+guns 832400 24,45,22,22,22,23,24
+guns 834400 22,45,21,22,22,22,24
+guns 836400 22,45,21,22,22,22,24
+guns 838400 22,45,21,22,21,22,21
+guns 840400 22,45,21,22,21,22,21
+guns 842400 21,45,21,21,21,22,21
+guns 844400 21,45,19,19,19,19,21
+guns 846400 21,45,19,19,19,19,21
+guns 848400 21,45,19,19,19,19,20
+guns 850400 21,45,19,19,19,19,20
+guns 852400 21,45,18,19,19,19,20
+guns 854400 21,45,18,19,19,19,20
+guns 856400 21,45,18,18,19,19,20
+guns 858400 19,45,17,18,19,19,20
+guns 860400 18,45,17,18,18,18,20
+guns 862400 18,45,17,18,18,18,17
+guns 864400 18,45,17,18,17,18,17
+request x view
+
+layout 1 1 wh_main_emp_cha_karl_franz_0 295 170 1 270 0
+layout 1 2 wh_main_emp_inf_halberdiers 258 170 24 272 0
+layout 1 3 wh_main_emp_inf_swordsmen 339 230 22 272 0
+layout 1 4 wh_main_emp_inf_swordsmen 298 229 23 272 0
+layout 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 260 230 33 272 0
+layout 1 6 ulu_emp_inf_keepers_of_the_pyre 338 288 31 272 110
+layout 1 7 wh_main_emp_inf_handgunners 296 290 41 272 145
+layout 1 8 wh_main_emp_inf_handgunners 256 289 41 272 145
+layout 1 9 wh_main_brt_cav_grail_knights 339 351 34 272 0
+layout 1 10 wh_main_emp_cav_reiksguard 303 351 40 272 0
+layout 1 11 ulu_grn_mon_crag_eater 255 350 4 270 0
+layout 1 12 ulu_grn_veh_last_lap 346 409 38 272 0
+layout 1 13 wh_main_emp_art_mortar 204 -237 14 272 380
+layout 1 14 wh_main_emp_art_mortar 290 300 14 272 380
+layout 1 15 wh_main_emp_art_mortar 204 -170 14 272 380
+layout 1 16 wh_main_emp_art_mortar 204 -51 14 272 380
+layout 1 17 wh_main_emp_art_mortar 204 20 14 272 380
+layout 1 18 wh_main_emp_art_mortar 204 87 14 272 380
+layout 1 19 wh_main_emp_art_mortar 204 -103 14 272 380
+layout 1 20 ulu_grn_inf_spectators 187 114 14 1 0
+layout 2 1 wh2_dlc09_tmb_cha_tomb_king_0 -340 235 1 90 0
+layout 2 2 wh2_dlc09_tmb_inf_skeleton_warriors_0 -345 274 29 92 0
+finished
+guns 866400 18,45,17,18,17,18,17
+guns 868400 18,45,17,17,17,18,17
+guns 870400 17,45,15,15,15,16,17
+guns 872400 17,45,15,15,15,15,17
+guns 874400 17,45,15,15,15,15,17
+guns 876400 17,45,15,15,15,15,16
+guns 878400 17,45,15,15,15,15,16
+guns 880400 17,45,14,15,15,15,16
+guns 882400 17,45,14,14,15,15,16
+guns 884400 15,45,13,14,15,15,16
+guns 886400 14,45,13,14,15,14,16
+guns 888400 14,45,13,14,14,14,13
+guns 890400 14,45,13,14,13,14,13
+guns 892400 14,45,13,14,13,14,13
+guns 894400 14,45,11,11,11,12,13
+guns 896400 13,45,11,11,11,12,13
+guns 898400 13,45,11,11,11,12,13
+guns 900400 13,45,11,11,11,11,13
+guns 902400 13,45,11,11,11,11,13
+guns 904400 13,45,11,11,11,11,12
+guns 906400 13,45,11,11,11,11,12
+guns 908400 13,45,10,10,11,11,12
+guns 910400 11,45,9,10,11,11,12
+guns 912400 10,45,9,10,11,10,12
+guns 914400 10,45,9,10,11,10,9
+guns 916400 10,45,9,10,9,10,9
+guns 918400 10,45,9,10,9,10,9
+guns 920400 10,45,7,7,7,8,9
+guns 922400 10,45,7,7,7,8,9
+guns 924400 9,45,7,7,7,8,9
+guns 926400 9,45,7,7,7,8,9
+guns 928400 9,45,7,7,7,7,9
+guns 930400 9,45,7,7,7,7,9
+guns 932400 9,45,7,6,7,7,8
+guns 934400 8,45,7,6,7,7,8
+guns 936400 6,45,5,6,7,6,8
+guns 938400 6,45,5,6,7,6,8
+guns 940400 6,45,5,6,6,6,5
+guns 942400 6,45,5,6,5,6,5
+guns 944400 6,45,5,5,5,6,5
+guns 946400 6,45,3,3,3,4,5
+guns 948400 6,45,3,3,3,4,5
+guns 950400 6,45,3,3,3,4,5
+guns 952400 5,45,3,3,3,4,5
+guns 954400 5,45,3,3,3,4,5
+request x action
+
+LANE 1 13 204 519.27001953125 -237 14.10000038147 -70 516.94091796875 -237 5
+LANE 2 15 204 522.79113769531 -170 14.10000038147 -70 513.60278320313 -170 3
+LANE 3 19 204 532.06860351563 -103 14.10000038147 -70 512.69451904297 -103 5
+LANE 4 16 204 531.40747070313 -51 14.10000038147 -70 514.76672363281 -51 3
+LANE 5 17 204 538.71960449219 20 14.10000038147 -70 512.33532714844 20 3
+LANE 6 18 204 532.12585449219 87 14.10000038147 -70 518.21527099609 87 3
+finished
+guns 956400 5,45,3,3,3,3,5
+guns 958400 5,45,3,2,3,3,4
+guns 960400 3,45,2,2,3,3,4
+guns 962400 2,45,2,2,3,2,4
+guns 964400 2,45,1,2,3,2,1
+guns 966400 2,45,1,2,2,2,1
+guns 968400 2,45,1,2,2,2,1
+guns 970400 2,45,1,1,1,2,1
+guns 972400 2,45,0,0,0,0,1
+guns 974400 2,45,0,0,0,0,1
+guns 976400 2,45,0,0,0,0,1
+guns 978400 2,45,0,0,0,0,1
+guns 980400 2,45,0,0,0,0,1
+guns 982400 2,45,0,0,0,0,1
+guns 984400 1,45,0,0,0,0,1
+guns 986400 0,45,0,0,0,0,0
+guns 988400 0,45,0,0,0,0,0
+request x action
+
+T 988900 1 13 1013 threshold_fresh 0 44 215 -239 false false false 0 1
+T 988900 1 14 1014 threshold_fresh 45 44 290 300 false false false 0 1
+T 988900 1 15 1015 threshold_fresh 0 44 222 -171 false false false 0 1
+T 988900 1 16 1016 threshold_fresh 0 44 221 -52 false false false 0 1
+T 988900 1 17 1017 threshold_fresh 0 44 221 19 false false false 0 1
+T 988900 1 18 1018 threshold_fresh 0 44 221 86 false false false 0 1
+T 988900 1 19 1019 threshold_fresh 0 44 212 -105 false false false 0 1
+endA 988900
+finished
+guns 990400 0,45,0,0,0,0,0
+guns 992400 0,45,0,0,0,0,0
+guns 994400 0,45,0,0,0,0,0
+request x action
+
+5 is_artillery is_fixed_artillery is_limbered_artillery is_unlimbered_artillery starting_ammo
+2 start_celebrating start_taunting
+RESET
+T 995800 1 15 1015 threshold_fresh 0 44 222 -171 false false false 0 1
+T 995800 1 13 1013 threshold_fresh 0 44 221 -238 false false false 0 1
+T 995800 1 16 1016 threshold_fresh 0 44 221 -52 false false false 0 1
+T 995800 1 19 1019 threshold_fresh 0 44 221 -104 false false false 0 1
+T 995800 1 18 1018 threshold_fresh 0 44 221 86 false false false 0 1
+T 995800 1 17 1017 threshold_fresh 0 44 221 19 false false false 0 1
+finished
+guns 996400 88,45,88,88,88,88,88
+guns 998400 88,45,88,88,88,88,88
+guns 1000400 88,45,88,88,88,88,88
+guns 1002400 88,45,88,88,88,88,88
+guns 1004400 88,45,88,88,88,88,88
+request x action
+
+LANE 1 15 208 519.53765869141 -238 18.64999961853 -70 516.94091796875 -237 88
+LANE 2 13 208 523.13885498047 -171 18.64999961853 -70 513.60278320313 -170 88
+LANE 3 16 208 533.02728271484 -104 18.64999961853 -70 512.69451904297 -103 88
+LANE 4 19 208 532.05718994141 -52 18.64999961853 -70 514.76672363281 -51 88
+LANE 5 18 208 539.47692871094 19 18.64999961853 -70 512.33532714844 20 88
+LANE 6 17 208 532.21734619141 86 18.64999961853 -70 518.21527099609 87 88
+gun false false false
+finished
+guns 1006400 88,45,88,88,88,88,88
+guns 1008400 88,45,88,88,88,88,88
+guns 1010400 88,45,88,88,88,88,88
+guns 1012400 88,45,88,88,88,88,88
+guns 1014400 88,45,88,88,88,88,88
+request x action
+
+78 add_all_units add_animated_selection_proxy add_group add_units attack_building attack_building_q attack_line attack_line_q attack_location attack_location_q attack_unit attack_unit_q besiege_building besiege_building_q change_behaviour_active change_current_walk_speed change_enabled change_fatigue_amount change_group_formation change_group_formation_q change_move_speed change_shot_type change_shot_type_q clear_all decrement_formation_width defend_building defend_building_q fire_at_will goto_location goto_location_angle_width goto_location_angle_width_q goto_location_q halt hide_unbreakable_in_ui hide_unit_card highlight increment_formation_width interact_with_deployable interact_with_deployable_q kill leave_building melee morale_behavior_default morale_behavior_fearless morale_behavior_rout new occupy_vehicle occupy_vehicle_q occupy_zone occupy_zone_q perform_special_ability perform_special_ability_ground perform_special_ability_q release_control remove_animated_selection_proxy reset_ability_cooldown reset_ability_number_of_uses rotate rotate_q set_always_visible_no_hidden_no_leave_battle_to_all set_always_visible_no_hidden_to_all set_always_visible_no_leave_battle_to_all set_always_visible_to_all set_contributes_to_army_strength set_invincible set_invisible_to_all set_matched_combat_chance start_celebrating start_taunting step_backward step_forward take_control teleport_to_location teleport_withdraw_unit trigger_sound_vo update_card_existance_on_HUD withdraw withdraw_q
+0
+0
+instr true
+finished
+guns 1016400 88,45,88,88,88,88,88
+guns 1018400 88,45,88,88,88,88,88
+guns 1020400 88,45,88,88,88,88,88
+request x speed
+
+speed 4 function
+finished
+guns 1022400 88,45,88,88,88,88,88
+request x route
+
+finished
+guns 1024400 88,45,88,88,88,88,88
+guns 1026400 88,45,88,88,88,88,88
+guns 1028400 88,45,88,88,88,88,88
+guns 1030400 88,45,88,88,88,88,88
+guns 1032400 88,45,88,88,88,88,88
+request x view
+
+layout 1 1 wh_main_emp_cha_karl_franz_0 295 170 1 270 0
+layout 1 2 wh_main_emp_inf_halberdiers 258 170 24 272 0
+layout 1 3 wh_main_emp_inf_swordsmen 339 230 22 272 0
+layout 1 4 wh_main_emp_inf_swordsmen 298 229 23 272 0
+layout 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 260 230 33 272 0
+layout 1 6 ulu_emp_inf_keepers_of_the_pyre 338 288 31 272 110
+layout 1 7 wh_main_emp_inf_handgunners 296 290 41 272 145
+layout 1 8 wh_main_emp_inf_handgunners 256 289 41 272 145
+layout 1 9 wh_main_brt_cav_grail_knights 339 351 34 272 0
+layout 1 10 wh_main_emp_cav_reiksguard 303 351 40 272 0
+layout 1 11 ulu_grn_mon_crag_eater 255 350 4 270 0
+layout 1 12 ulu_grn_veh_last_lap 346 409 38 272 0
+layout 1 13 wh_main_emp_art_mortar 208 -171 18 272 0
+layout 1 14 wh_main_emp_art_mortar 290 300 14 272 380
+layout 1 15 wh_main_emp_art_mortar 208 -238 18 272 0
+layout 1 16 wh_main_emp_art_mortar 208 -104 18 272 0
+layout 1 17 wh_main_emp_art_mortar 208 86 18 272 0
+layout 1 18 wh_main_emp_art_mortar 208 19 18 272 0
+layout 1 19 wh_main_emp_art_mortar 208 -52 18 272 0
+layout 1 20 ulu_grn_inf_spectators 187 114 14 1 0
+layout 2 1 wh2_dlc09_tmb_cha_tomb_king_0 -340 235 1 90 0
+finished
+guns 1034400 88,45,88,88,88,88,88
+guns 1036400 88,45,88,88,88,88,88
+request x speed
+
+speed 1 nil
+finished
+battle boot table table table
+request x stats 1
+
+D 1 1 1 wh_main_emp_cha_karl_franz_0 1001 1 1 4288 100 77 45 80 85 498 - - - - - - - resistance_missile=+15%,can_siege=yes,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes 148 350 - - - - -
+D 1 1 2 wh_main_emp_inf_halberdiers 1002 2 97 7081 30 26 42 70 8 28 - - - - - - - charge_defense_vs_large=yes,charge_reflection=yes 8 20 - - - - -
+D 1 1 3 wh_main_emp_inf_swordsmen 1003 3 90 6210 30 32 32 60 14 28 - - - - - - - - 21 7 - - - - -
+D 1 1 4 wh_main_emp_inf_swordsmen 1004 4 94 6486 30 32 32 60 14 28 - - - - - - - - 21 7 - - - - -
+D 1 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 1005 5 120 9120 95 33 31 100 18 37 - - - - - - - unbreakable=yes,wh2_dlc13_unit_abilities_bathed_in_blood=yes 11 26 - - - - -
+D 1 1 6 ulu_emp_inf_keepers_of_the_pyre 1006 6 120 7320 40 42 36 100 14 32 24 15.555555343628 - - - - - resistance_magic=+30%,guerrilla_deploy=yes,mounted_fire_move=yes,unbreakable=yes,ulu_light_the_pyre=yes 24 8 12 2 - - 9.0
+D 1 1 7 wh_main_emp_inf_handgunners 1007 7 90 6210 20 16 17 50 4 24 22 16.923076629639 - - - - - - 21 3 5 17 - - 13.0
+D 1 1 8 wh_main_emp_inf_handgunners 1008 8 90 6210 20 16 17 50 4 24 22 16.923076629639 - - - - - - 21 3 5 17 - - 13.0
+D 1 1 9 wh_main_brt_cav_grail_knights 1009 9 48 7296 120 39 35 81 75 46 - - - - - - - fatigue_immune=yes,immune_to_psychology=yes,knight=yes,wh_main_lord_passive_the_blessing_of_the_lady=yes,wh_dlc07_unit_formation_lance=yes 18 28 - - - - -
+D 1 1 10 wh_main_emp_cav_reiksguard 1010 10 60 6960 120 34 31 75 62 40 - - - - - - - - 28 12 - - - - -
+D 1 1 11 ulu_grn_mon_crag_eater 1011 11 1 6640 90 52 36 70 80 450 - - - - - - - resistance_missile=+25%,can_siege=yes,causes_fear=yes,causes_terror=yes,flying=yes,ulu_power_quarry=yes 150 300 - - - - -
+D 1 1 12 ulu_grn_veh_last_lap 1012 12 24 6288 65 30 22 60 100 35 20 26.666666030884 - - - - - resistance_physical=+15%,resistance_missile=+25%,causes_fear=yes,expendable=yes,wh2_dlc15_unit_passive_pump_harder_ladz=yes,ulu_power_spectators=yes,ulu_power_red=yes,ulu_power_laps=yes 12 23 1 0 10 5 6.0
+D 1 1 13 wh_main_emp_art_mortar 1013 13 44 4356 20 10 6 50 5 24 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+D 1 1 14 wh_main_emp_art_mortar 1014 14 44 4356 30 10 6 50 5 26 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 23 3 100 30 60 16 19.0
+D 1 1 15 wh_main_emp_art_mortar 1015 15 44 4356 40 10 6 50 5 24 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+D 1 1 16 wh_main_emp_art_mortar 1016 16 44 4356 50 10 6 50 5 24 22 155.7894744873 - - - - - can_siege=yes,cant_run=yes 21 3 190 30 60 16 19.0
+D 1 1 17 wh_main_emp_art_mortar 1017 17 44 4356 60 10 6 50 5 24 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+D 1 1 18 wh_main_emp_art_mortar 1018 18 44 4356 70 10 6 50 5 24 22 155.7894744873 - - - - - can_siege=yes,cant_run=yes 21 3 190 30 60 16 19.0
+D 1 1 19 wh_main_emp_art_mortar 1019 19 44 4356 20 10 6 50 5 24 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+finished
+request x freeze
+
+held 1 2 nil
+finished
+request x freeze
+
+held 1 2 function
+finished
+request x action
+
+T 10600 1 15 1015 threshold_fresh 88 44 196 -39 false false false 0 1
+T 10600 1 13 1013 threshold_fresh 88 44 196 -85 false false false 0 1
+T 10600 1 16 1016 threshold_fresh 88 44 196 -16 false false false 0 1
+T 10600 1 19 1019 threshold_fresh 88 44 196 53 false false false 0 1
+T 10600 1 18 1018 threshold_fresh 88 44 196 30 false false false 0 1
+T 10600 1 17 1017 threshold_fresh 88 44 196 7 false false false 0 1
+finished
+guns 12600 88,88,88,88,88,88,88
+guns 14600 88,88,88,88,88,88,88
+request x action
+
+LANE 1 15 204 519.27001953125 -237 14.10000038147 -70 516.94091796875 -237 88
+LANE 2 13 204 522.79113769531 -170 14.10000038147 -70 513.60278320313 -170 88
+LANE 3 16 204 532.06860351563 -103 14.10000038147 -70 512.69451904297 -103 88
+LANE 4 19 204 531.40747070313 -51 14.10000038147 -70 514.76672363281 -51 88
+LANE 5 18 203.99855041504 538.71936035156 20.000802993774 14.10000038147 -70 512.33532714844 20 88
+LANE 6 17 204 532.12585449219 87 14.10000038147 -70 518.21527099609 87 88
+finished
+guns 16600 88,88,88,88,88,88,88
+guns 18600 88,88,88,88,88,88,88
+request x action
+
+Crossover B 18700
+T 18700 1 15 1015 threshold_fresh 88 44 204 -237 false false false 0 1
+T 18700 1 13 1013 threshold_fresh 88 44 204 -170 false false false 0 1
+T 18700 1 16 1016 threshold_fresh 88 44 204 -103 false false false 0 1
+T 18700 1 19 1019 threshold_fresh 88 44 204 -51 false false false 0 1
+T 18700 1 18 1018 threshold_fresh 88 44 203 19 false false false 0 1
+T 18700 1 17 1017 threshold_fresh 88 44 204 87 false false false 0 1
+finished
+guns 20600 88,88,88,88,88,88,88
+guns 22600 88,88,88,88,88,88,88
+guns 24600 86,88,88,88,87,88,88
+guns 26600 84,88,84,84,84,84,84
+guns 28600 84,88,84,84,84,84,84
+guns 30600 84,88,84,84,84,84,84
+guns 32600 84,88,84,84,84,84,84
+guns 34600 84,88,84,84,84,84,84
+guns 36600 84,88,84,84,84,84,84
+guns 38600 84,88,84,84,84,84,84
+guns 40600 84,88,84,84,84,84,84
+guns 42600 84,88,84,84,84,84,84
+guns 44600 84,88,84,84,84,84,84
+guns 46600 84,88,84,84,84,84,84
+guns 48600 84,88,84,84,84,84,84
+guns 50600 83,88,81,82,81,84,82
+guns 52600 80,88,80,80,80,81,80
+guns 54600 80,88,80,80,80,80,80
+guns 56600 80,88,80,80,80,80,80
+guns 58600 80,88,80,80,80,80,80
+guns 60600 80,88,80,80,80,80,80
+guns 62600 80,88,80,80,80,80,80
+guns 64600 80,88,80,80,80,80,80
+guns 66600 80,88,80,80,80,80,80
+guns 68600 80,88,80,80,80,80,80
+guns 70600 80,88,80,80,80,80,80
+guns 72600 80,88,80,80,80,80,80
+guns 74600 80,88,80,80,80,80,80
+guns 76600 78,88,77,78,77,79,77
+guns 78600 77,88,77,76,77,78,77
+guns 80600 76,88,76,76,76,76,76
+guns 82600 76,88,76,76,76,76,76
+guns 84600 76,88,76,76,76,76,76
+guns 86600 76,88,76,76,76,76,76
+guns 88600 76,88,76,76,76,76,76
+guns 90600 76,88,76,76,76,76,76
+guns 92600 76,88,76,76,76,76,76
+guns 94600 76,88,76,76,76,76,76
+guns 96600 76,88,76,76,76,76,76
+guns 98600 76,88,76,76,76,76,76
+guns 100600 76,88,76,76,76,76,76
+guns 102600 73,88,73,73,73,75,73
+guns 104600 73,88,73,73,73,74,73
+guns 106600 73,88,73,72,73,73,73
+guns 108600 72,88,72,72,72,72,72
+guns 110600 72,88,72,72,72,72,72
+guns 112600 72,88,72,72,72,72,72
+guns 114600 72,88,72,72,72,72,72
+guns 116600 72,88,72,72,72,72,72
+guns 118600 72,88,72,72,72,72,72
+guns 120600 72,88,72,72,72,72,72
+guns 122600 72,88,72,72,72,72,72
+guns 124600 72,88,72,72,72,72,72
+guns 126600 71,88,72,72,70,72,72
+guns 128600 69,88,69,69,69,71,69
+guns 130600 69,88,69,69,69,69,69
+guns 132600 69,88,69,69,69,69,69
+guns 134600 68,88,69,68,69,69,68
+guns 136600 68,88,68,68,68,68,68
+guns 138600 68,88,68,68,68,68,68
+guns 140600 68,88,68,68,68,68,68
+guns 142600 68,88,68,68,68,68,68
+guns 144600 68,88,68,68,68,68,68
+guns 146600 68,88,68,68,68,68,68
+guns 148600 68,88,68,68,68,68,68
+guns 150600 68,88,68,68,68,68,68
+guns 152600 67,88,65,66,65,68,66
+guns 154600 65,88,65,65,65,66,65
+guns 156600 65,88,65,65,65,65,65
+guns 158600 65,88,65,65,65,65,65
+guns 160600 65,88,65,65,65,65,65
+guns 162600 64,88,65,64,64,64,64
+guns 164600 64,88,64,64,64,64,64
+guns 166600 64,88,64,64,64,64,64
+guns 168600 64,88,64,64,64,64,64
+guns 170600 64,88,64,64,64,64,64
+guns 172600 64,88,64,64,64,64,64
+guns 174600 64,88,64,64,64,64,64
+guns 176600 64,88,64,64,64,64,64
+guns 178600 62,88,61,62,61,63,61
+guns 180600 61,88,61,61,61,62,61
+guns 182600 61,88,61,61,61,61,61
+guns 184600 61,88,61,61,61,61,61
+guns 186600 61,88,61,61,61,61,61
+guns 188600 61,88,61,60,61,60,60
+guns 190600 60,88,61,60,60,60,60
+guns 192600 60,88,60,60,60,60,60
+guns 194600 60,88,60,60,60,60,60
+guns 196600 60,88,60,60,60,60,60
+guns 198600 60,88,60,60,60,60,60
+guns 200600 60,88,60,60,60,60,60
+guns 202600 60,88,60,60,60,60,60
+guns 204600 57,88,57,57,57,59,60
+guns 206600 57,88,57,57,57,58,58
+guns 208600 57,88,57,57,57,57,57
+guns 210600 57,88,57,57,57,57,57
+guns 212600 57,88,57,57,57,57,57
+guns 214600 57,88,57,57,57,57,57
+guns 216600 57,88,57,57,57,56,56
+guns 218600 56,88,57,56,56,56,56
+guns 220600 56,88,56,56,56,56,56
+guns 222600 56,88,56,56,56,56,56
+guns 224600 56,88,56,56,56,56,56
+guns 226600 56,88,56,56,56,56,56
+guns 228600 55,88,56,56,54,56,56
+guns 230600 53,88,53,53,53,55,56
+guns 232600 53,88,53,53,53,53,56
+guns 234600 53,88,53,53,53,53,53
+guns 236600 53,88,53,53,53,53,53
+guns 238600 53,88,53,53,53,53,53
+guns 240600 53,88,53,53,53,53,53
+guns 242600 53,88,53,53,53,52,53
+guns 244600 53,88,53,53,53,52,52
+guns 246600 52,88,53,52,52,52,52
+guns 248600 52,88,52,52,52,52,52
+guns 250600 52,88,52,52,52,52,52
+guns 252600 52,88,52,52,52,52,52
+guns 254600 51,88,49,50,49,52,52
+guns 256600 49,88,49,49,49,50,52
+guns 258600 49,88,49,49,49,49,51
+guns 260600 49,88,49,49,49,49,50
+guns 262600 49,88,49,49,49,49,49
+guns 264600 49,88,49,49,49,49,49
+guns 266600 49,88,49,49,49,49,49
+guns 268600 49,88,49,49,49,48,49
+guns 270600 49,88,49,49,49,48,49
+guns 272600 49,88,49,49,49,48,48
+guns 274600 48,88,48,48,48,48,48
+guns 276600 48,88,48,48,48,48,48
+guns 278600 48,88,48,48,48,48,48
+guns 280600 46,88,45,46,45,47,48
+guns 282600 45,88,45,45,45,46,48
+guns 284600 45,88,45,45,45,45,46
+guns 286600 45,88,45,45,45,45,46
+guns 288600 45,88,45,45,45,45,46
+guns 290600 45,88,45,45,45,45,45
+guns 292600 45,88,45,45,45,45,45
+guns 294600 45,88,45,45,45,45,45
+guns 296600 45,88,45,45,45,44,45
+guns 298600 45,88,45,45,45,44,44
+guns 300600 45,88,45,45,45,44,44
+guns 302600 44,88,44,44,45,44,44
+guns 304600 44,88,44,44,44,44,44
+guns 306600 41,88,41,41,41,43,44
+guns 308600 41,88,41,41,41,42,44
+guns 310600 41,88,41,41,41,41,42
+guns 312600 41,88,41,41,41,41,42
+guns 314600 41,88,41,41,41,41,42
+guns 316600 41,88,41,41,41,41,42
+guns 318600 41,88,41,41,41,41,41
+guns 320600 41,88,41,41,41,41,41
+guns 322600 41,88,41,41,41,40,41
+guns 324600 41,88,41,41,41,40,41
+guns 326600 41,88,41,40,41,40,40
+guns 328600 40,88,41,40,41,40,40
+guns 330600 39,88,40,40,39,40,40
+guns 332600 37,88,37,37,37,39,40
+guns 334600 37,88,37,37,37,37,40
+guns 336600 37,88,37,37,37,37,38
+guns 338600 37,88,37,37,37,37,38
+guns 340600 37,88,37,37,37,37,38
+guns 342600 37,88,37,37,37,37,38
+guns 344600 37,88,37,37,37,37,38
+guns 346600 37,88,37,37,37,37,37
+guns 348600 37,88,37,37,37,36,37
+guns 350600 37,88,37,37,37,36,37
+guns 352600 37,88,37,36,37,36,37
+guns 354600 37,88,37,36,37,36,36
+guns 356600 35,88,34,34,34,36,36
+guns 358600 33,88,33,33,34,34,36
+guns 360600 33,88,33,33,33,33,35
+guns 362600 33,88,33,33,33,33,34
+guns 364600 33,88,33,33,33,33,34
+guns 366600 33,88,33,33,33,33,34
+guns 368600 33,88,33,33,33,33,34
+guns 370600 33,88,33,33,33,33,34
+guns 372600 33,88,33,33,33,33,34
+guns 374600 33,88,33,33,33,33,33
+guns 376600 33,88,33,33,33,32,33
+guns 378600 33,88,33,32,33,32,33
+guns 380600 33,88,33,32,33,32,33
+guns 382600 31,88,30,30,30,31,32
+guns 384600 29,88,30,29,30,30,32
+guns 386600 29,88,30,29,30,29,30
+guns 388600 29,88,30,29,29,29,30
+guns 390600 29,88,30,29,29,29,30
+guns 392600 29,88,29,29,29,29,30
+guns 394600 29,88,29,29,29,29,30
+guns 396600 29,88,29,29,29,29,30
+guns 398600 29,88,29,29,29,29,30
+guns 400600 29,88,29,29,29,29,29
+guns 402600 29,88,29,29,29,29,29
+guns 404600 29,88,29,28,29,28,29
+guns 406600 29,88,29,28,29,28,29
+guns 408600 26,88,26,25,26,27,29
+guns 410600 26,88,26,25,26,26,28
+guns 412600 25,88,26,25,26,25,26
+guns 414600 25,88,26,25,26,25,26
+guns 416600 25,88,26,25,25,25,26
+guns 418600 25,88,26,25,25,25,26
+guns 420600 25,88,25,25,25,25,26
+guns 422600 25,88,25,25,25,25,26
+guns 424600 25,88,25,25,25,25,26
+guns 426600 25,88,25,25,25,25,25
+guns 428600 25,88,25,24,25,25,25
+guns 430600 25,88,25,24,25,25,25
+guns 432600 24,88,25,24,23,24,25
+guns 434600 22,88,22,21,22,23,25
+guns 436600 22,88,22,21,22,21,25
+guns 438600 22,88,22,21,22,21,22
+guns 440600 21,88,22,21,22,21,22
+guns 442600 21,88,22,21,21,21,22
+guns 444600 21,88,22,21,21,21,22
+guns 446600 21,88,22,21,21,21,22
+guns 448600 21,88,21,21,21,21,22
+guns 450600 21,88,21,21,21,21,22
+guns 452600 21,88,21,21,21,21,22
+guns 454600 21,88,21,20,21,21,21
+guns 456600 21,88,21,20,21,21,21
+guns 458600 20,88,18,18,18,21,21
+guns 460600 18,88,18,17,18,18,21
+guns 462600 18,88,18,17,18,17,20
+guns 464600 18,88,18,17,18,17,19
+guns 466600 18,88,18,17,18,17,19
+guns 468600 17,88,18,17,18,17,18
+guns 470600 17,88,18,17,17,17,18
+guns 472600 17,88,18,17,17,17,18
+guns 474600 17,88,18,17,17,17,18
+guns 476600 17,88,17,17,17,17,18
+guns 478600 17,88,17,17,17,17,18
+guns 480600 17,88,17,16,17,17,18
+guns 482600 17,88,17,16,17,17,17
+guns 484600 15,88,14,14,14,16,17
+guns 486600 14,88,14,13,14,15,17
+guns 488600 14,88,14,13,14,13,15
+guns 490600 14,88,14,13,14,13,15
+guns 492600 14,88,14,13,14,13,15
+guns 494600 14,88,14,13,14,13,15
+guns 496600 13,88,14,13,14,13,14
+guns 498600 13,88,14,13,14,13,14
+guns 500600 13,88,14,13,14,13,14
+guns 502600 13,88,14,13,13,13,14
+guns 504600 13,88,13,13,13,13,14
+guns 506600 13,88,13,12,13,13,14
+guns 508600 13,88,13,12,13,13,14
+guns 510600 10,88,10,9,10,12,13
+guns 512600 10,88,10,9,10,11,13
+guns 514600 10,88,10,9,10,10,11
+guns 516600 10,88,10,9,10,9,11
+guns 518600 10,88,10,9,10,9,11
+guns 520600 10,88,10,9,10,9,11
+guns 522600 10,88,10,9,10,9,11
+guns 524600 9,88,10,9,10,9,10
+guns 526600 9,88,10,9,10,9,10
+guns 528600 9,88,10,9,10,9,10
+guns 530600 9,88,10,8,9,9,10
+guns 532600 9,88,9,8,9,9,10
+guns 534600 8,88,9,8,7,9,10
+guns 536600 6,88,6,5,6,8,10
+guns 538600 6,88,6,5,6,6,9
+guns 540600 6,88,6,5,6,6,7
+guns 542600 6,88,6,5,6,6,7
+guns 544600 6,88,6,5,6,5,7
+guns 546600 6,88,6,5,6,5,7
+guns 548600 6,88,6,5,6,5,7
+guns 550600 6,88,6,5,6,5,7
+guns 552600 5,88,6,5,6,5,6
+guns 554600 5,88,6,5,6,5,6
+guns 556600 5,88,6,4,6,5,6
+guns 558600 5,88,6,4,5,5,6
+guns 560600 4,88,2,2,2,5,6
+guns 562600 2,88,2,1,2,3,6
+guns 564600 2,88,2,1,2,2,5
+guns 566600 2,88,2,1,2,2,3
+guns 568600 2,88,2,1,2,2,3
+guns 570600 2,88,2,1,2,2,3
+guns 572600 2,88,2,1,2,1,3
+guns 574600 2,88,2,1,2,1,3
+guns 576600 2,88,2,1,2,1,3
+guns 578600 2,88,2,1,2,1,3
+guns 580600 1,88,2,1,2,1,2
+guns 582600 1,88,2,0,2,1,2
+request x action
+
+LANE 1 15 204 519.27001953125 -237 14.10000038147 -70 516.94091796875 -237 2
+LANE 2 13 204 522.79113769531 -170 14.10000038147 -70 513.60278320313 -170 1
+LANE 3 16 211.62875366211 533.86584472656 -101.71691894531 16.64999961853 -70 512.69451904297 -103 0
+LANE 4 19 203.99543762207 531.40686035156 -51.003158569336 14.10000038147 -70 514.76672363281 -51 2
+LANE 5 18 203.9605255127 538.71154785156 19.985280990601 14.10000038147 -70 512.33532714844 20 1
+LANE 6 17 204 532.12585449219 87 14.10000038147 -70 518.21527099609 87 2
+Guns B 582700
+finished
+guns 584600 1,88,2,0,1,1,2
+guns 586600 0,88,0,0,0,0,2
+guns 588600 0,88,0,0,0,0,2
+guns 590600 0,88,0,0,0,0,0
+guns 592600 0,88,0,0,0,0,0
+guns 594600 0,88,0,0,0,0,0
+guns 596600 0,88,0,0,0,0,0
+guns 598600 0,88,0,0,0,0,0
+guns 600600 0,88,0,0,0,0,0
+request x action
+
+guns 602200 0,88,0,0,0,0,0
+finished
+guns 602600 0,88,0,0,0,0,0
+guns 604600 0,88,0,0,0,0,0
+guns 606600 0,88,0,0,0,0,0
+guns 608600 0,88,0,0,0,0,0
+guns 610600 0,88,0,0,0,0,0
+request x route
+
+finished
+guns 612600 0,88,0,0,0,0,0
+guns 614600 0,88,0,0,0,0,0
+guns 616600 0,88,0,0,0,0,0
+guns 618600 0,88,0,0,0,0,0
+guns 620600 0,88,0,0,0,0,0
+guns 622600 0,88,0,0,0,0,0
+guns 624600 0,88,0,0,0,0,0
+battle boot table table table
+request x stats 1
+
+D 1 1 1 wh_main_emp_cha_karl_franz_0 1001 1 1 4288 100 77 45 80 85 498 - - - - - - - resistance_missile=+15%,can_siege=yes,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes 148 350 - - - - -
+D 1 1 2 wh_main_emp_inf_halberdiers 1002 2 97 7081 30 26 42 70 8 28 - - - - - - - charge_defense_vs_large=yes,charge_reflection=yes 8 20 - - - - -
+D 1 1 3 wh_main_emp_inf_swordsmen 1003 3 90 6210 30 32 32 60 14 28 - - - - - - - - 21 7 - - - - -
+D 1 1 4 wh_main_emp_inf_swordsmen 1004 4 94 6486 30 32 32 60 14 28 - - - - - - - - 21 7 - - - - -
+D 1 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 1005 5 120 9120 95 33 31 100 18 37 - - - - - - - unbreakable=yes,wh2_dlc13_unit_abilities_bathed_in_blood=yes 11 26 - - - - -
+D 1 1 6 ulu_emp_inf_keepers_of_the_pyre 1006 6 120 7320 40 42 36 100 14 32 24 15.555555343628 - - - - - resistance_magic=+30%,guerrilla_deploy=yes,mounted_fire_move=yes,unbreakable=yes,ulu_light_the_pyre=yes 24 8 12 2 - - 9.0
+D 1 1 7 wh_main_emp_inf_handgunners 1007 7 90 6210 20 16 17 50 4 24 22 16.923076629639 - - - - - - 21 3 5 17 - - 13.0
+D 1 1 8 wh_main_emp_inf_handgunners 1008 8 90 6210 20 16 17 50 4 24 22 16.923076629639 - - - - - - 21 3 5 17 - - 13.0
+D 1 1 9 wh_main_brt_cav_grail_knights 1009 9 48 7296 120 39 35 81 75 46 - - - - - - - fatigue_immune=yes,immune_to_psychology=yes,knight=yes,wh_main_lord_passive_the_blessing_of_the_lady=yes,wh_dlc07_unit_formation_lance=yes 18 28 - - - - -
+D 1 1 10 wh_main_emp_cav_reiksguard 1010 10 60 6960 120 34 31 75 62 40 - - - - - - - - 28 12 - - - - -
+D 1 1 11 ulu_grn_mon_crag_eater 1011 11 1 6640 90 52 36 70 80 450 - - - - - - - resistance_missile=+25%,can_siege=yes,causes_fear=yes,causes_terror=yes,flying=yes,ulu_power_quarry=yes 150 300 - - - - -
+D 1 1 12 ulu_grn_veh_last_lap 1012 12 24 6288 65 30 22 60 100 35 20 26.666666030884 - - - - - resistance_physical=+15%,resistance_missile=+25%,causes_fear=yes,expendable=yes,wh2_dlc15_unit_passive_pump_harder_ladz=yes,ulu_power_spectators=yes,ulu_power_red=yes,ulu_power_laps=yes 12 23 1 0 10 5 6.0
+D 1 1 13 wh_main_emp_art_mortar 1013 13 44 4356 20 10 6 50 5 24 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+D 1 1 14 wh_main_emp_art_mortar 1014 14 44 4356 30 10 6 50 5 26 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 23 3 100 30 60 16 19.0
+D 1 1 15 wh_main_emp_art_mortar 1015 15 44 4356 40 10 6 50 5 24 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+D 1 1 16 wh_main_emp_art_mortar 1016 16 44 4356 50 10 6 50 5 24 22 155.7894744873 - - - - - can_siege=yes,cant_run=yes 21 3 190 30 60 16 19.0
+D 1 1 17 wh_main_emp_art_mortar 1017 17 44 4356 60 10 6 50 5 24 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+D 1 1 18 wh_main_emp_art_mortar 1018 18 44 4356 70 10 6 50 5 24 22 155.7894744873 - - - - - can_siege=yes,cant_run=yes 21 3 190 30 60 16 19.0
+D 1 1 19 wh_main_emp_art_mortar 1019 19 44 4356 20 10 6 50 5 24 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+finished
+request x freeze
+
+held 1 2 function
+finished
+request x freeze
+
+held 1 2 function
+finished
+request x speed
+
+speed 4 function
+finished
+request x action
+
+T 14200 1 15 1015 threshold_fresh 88 44 196 -39 false false false 0 1
+T 14200 1 13 1013 threshold_fresh 88 44 196 -85 false false false 0 1
+T 14200 1 16 1016 threshold_fresh 88 44 196 -16 false false false 0 1
+T 14200 1 19 1019 threshold_fresh 88 44 196 53 false false false 0 1
+T 14200 1 18 1018 threshold_fresh 88 44 196 30 false false false 0 1
+T 14200 1 17 1017 threshold_fresh 88 44 196 7 false false false 0 1
+finished
+guns 16200 88,88,88,88,88,88,88
+request x action
+
+GEOM 16600 74.339996337891 617.50793457031 -75 -69.999938964844 367.50793457031 -75
+finished
+guns 18200 88,88,88,88,88,88,88
+guns 20200 88,88,88,88,88,88,88
+guns 22200 88,88,88,88,88,88,88
+guns 24200 88,88,88,88,88,88,88
+guns 26200 88,88,88,88,88,88,88
+GEOM 26600 74.339996337891 762 -75 -69.999938964844 512 -75
+request x action
+
+LANE 1 15 204 519.27001953125 -237 14.10000038147 -70 516.94091796875 -237 88
+LANE 2 13 204 522.79113769531 -170 14.10000038147 -70 513.60278320313 -170 88
+LANE 3 16 204 532.06860351563 -103 14.10000038147 -70 512.69451904297 -103 88
+LANE 4 19 204 531.40747070313 -51 14.10000038147 -70 514.76672363281 -51 88
+LANE 5 18 203.97468566895 538.71441650391 19.992679595947 14.10000038147 -70 512.33532714844 20 88
+LANE 6 17 204 532.12585449219 87 14.10000038147 -70 518.21527099609 87 88
+finished
+guns 28200 88,88,88,88,88,88,88
+request x action
+
+Crossover B locked 29200
+T 29200 1 15 1015 threshold_fresh 88 44 204 -237 false false false 0 1
+T 29200 1 13 1013 threshold_fresh 88 44 204 -170 false false false 0 1
+T 29200 1 16 1016 threshold_fresh 88 44 204 -103 false false false 0 1
+T 29200 1 19 1019 threshold_fresh 88 44 204 -51 false false false 0 1
+T 29200 1 18 1018 threshold_fresh 88 44 203 19 false false false 0 1
+T 29200 1 17 1017 threshold_fresh 88 44 204 87 false false false 0 1
+finished
+guns 30200 88,88,88,88,88,88,88
+guns 32200 88,88,88,88,88,88,88
+guns 34200 88,88,88,88,88,88,88
+guns 36200 88,88,88,88,88,88,88
+GEOM 36600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 38200 88,88,88,88,88,87,88
+guns 40200 88,88,88,88,88,87,88
+guns 42200 85,88,88,88,88,85,88
+guns 44200 84,88,88,88,84,85,87
+guns 46200 84,88,84,85,84,84,84
+GEOM 46600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 48200 84,88,84,84,84,84,84
+guns 50200 84,88,84,84,84,84,84
+guns 52200 84,88,84,84,84,84,84
+guns 54200 84,88,84,84,84,84,84
+guns 56200 84,88,84,84,84,84,84
+GEOM 56600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 58200 84,88,84,84,84,84,84
+guns 60200 84,88,84,84,84,84,84
+guns 62200 84,88,84,84,84,84,84
+guns 64200 84,88,84,84,84,83,84
+guns 66200 84,88,84,84,84,83,84
+GEOM 66600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 68200 82,88,84,84,84,82,84
+guns 70200 80,88,83,84,80,81,84
+guns 72200 80,88,80,81,80,81,82
+guns 74200 80,88,80,80,80,80,80
+guns 76200 80,88,80,80,80,80,80
+GEOM 76600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 78200 80,88,80,80,80,80,80
+guns 80200 80,88,80,80,80,80,80
+guns 82200 80,88,80,80,80,80,80
+guns 84200 80,88,80,80,80,80,80
+guns 86200 80,88,80,80,80,80,80
+GEOM 86600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 88200 80,88,80,80,80,80,80
+guns 90200 80,88,80,80,80,79,80
+guns 92200 80,88,80,80,80,79,80
+guns 94200 78,88,80,80,79,77,80
+guns 96200 77,88,78,79,76,77,79
+GEOM 96600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 98200 76,88,77,78,76,77,77
+guns 100200 76,88,76,76,76,77,76
+guns 102200 76,88,76,76,76,76,76
+guns 104200 76,88,76,76,76,76,76
+guns 106200 76,88,76,76,76,76,76
+GEOM 106600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 108200 76,88,76,76,76,76,76
+guns 110200 76,88,76,76,76,76,76
+guns 112200 76,88,76,76,76,76,76
+guns 114200 76,88,76,76,76,76,76
+guns 116200 76,88,76,76,76,75,76
+GEOM 116600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 118200 75,88,76,76,76,74,76
+guns 120200 73,88,76,76,73,73,76
+guns 122200 73,88,73,74,73,73,75
+guns 124200 73,88,73,73,72,73,74
+guns 126200 72,88,73,73,72,73,72
+GEOM 126600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 128200 72,88,72,72,72,73,72
+guns 130200 72,88,72,72,72,73,72
+guns 132200 72,88,72,72,72,72,72
+guns 134200 72,88,72,72,72,72,72
+guns 136200 72,88,72,72,72,72,72
+GEOM 136600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 138200 72,88,72,72,72,72,72
+guns 140200 72,88,72,72,72,71,72
+guns 142200 72,88,72,72,72,71,72
+guns 144200 70,88,72,72,72,70,72
+guns 146200 69,88,72,72,69,69,72
+GEOM 146600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 148200 69,88,69,70,69,69,71
+guns 150200 69,88,69,69,69,69,69
+guns 152200 68,88,69,69,68,69,68
+guns 154200 68,88,68,69,68,69,68
+guns 156200 68,88,68,68,68,69,68
+GEOM 156600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 158200 68,88,68,68,68,69,68
+guns 160200 68,88,68,68,68,68,68
+guns 162200 68,88,68,68,68,68,68
+guns 164200 68,88,68,68,68,68,68
+guns 166200 68,88,68,68,68,67,68
+GEOM 166600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 168200 68,88,68,68,68,67,68
+guns 170200 66,88,68,68,68,66,68
+guns 172200 65,88,67,68,65,65,68
+request x action
+
+9 can_perform_special_ability disable_non_passive_special_abilities disable_passive_special_abilities disable_special_ability num_special_abilities owned_non_passive_special_abilities owned_passive_special_abilities owned_special_abilities set_special_abilities_flags
+0
+9 can_perform_special_ability disable_non_passive_special_abilities disable_passive_special_abilities disable_special_ability num_special_abilities owned_non_passive_special_abilities owned_passive_special_abilities owned_special_abilities set_special_abilities_flags
+AbilityList.Size 1
+ActiveAbilities.Size
+UnitAbilityList.Size
+OwnedAbilities.Size
+SpecialAbilities.Size
+ActiveAbilityList.Size
+AbilityDetailsList.Size
+UnitDetailsContext.AbilityDetailsList.Size 6
+finished
+guns 174200 65,88,65,66,65,65,67
+guns 176200 65,88,65,65,65,65,65
+GEOM 176600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 178200 64,88,65,65,65,65,65
+guns 180200 64,88,65,65,64,65,64
+guns 182200 64,88,64,65,64,65,64
+guns 184200 64,88,64,64,64,65,64
+guns 186200 64,88,64,64,64,65,64
+GEOM 186600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 188200 64,88,64,64,64,64,64
+guns 190200 64,88,64,64,64,64,64
+request x action
+
+RecordKey ulu_light_the_pyre
+Name Light the Pyre
+RechargeTime 90
+finished
+guns 192200 64,88,64,64,64,63,64
+guns 194200 64,88,64,64,64,63,64
+guns 196200 62,88,64,64,63,61,64
+GEOM 196600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 198200 61,88,62,63,61,61,64
+guns 200200 61,88,61,62,61,61,63
+guns 202200 61,88,61,61,61,61,61
+guns 204200 61,88,61,61,61,61,61
+guns 206200 60,88,61,61,61,61,60
+GEOM 206600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 208200 60,88,61,61,60,61,60
+guns 210200 60,88,61,60,60,61,60
+guns 212200 60,88,60,60,60,61,60
+guns 214200 60,88,60,60,60,61,60
+guns 216200 60,88,60,60,60,61,60
+GEOM 216600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 218200 60,88,60,60,60,59,60
+guns 220200 59,88,60,60,60,58,60
+guns 222200 57,88,60,60,57,57,60
+guns 224200 57,88,57,58,57,57,60
+guns 226200 57,88,57,57,57,57,60
+GEOM 226600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 228200 57,88,57,57,57,57,59
+guns 230200 57,88,57,57,57,57,57
+guns 232200 57,88,57,57,57,57,57
+guns 234200 56,88,57,57,57,57,56
+guns 236200 56,88,57,57,56,57,56
+GEOM 236600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 238200 56,88,57,56,56,57,56
+guns 240200 56,88,56,56,56,57,56
+guns 242200 56,88,56,56,56,56,56
+guns 244200 56,88,56,56,56,56,56
+guns 246200 54,88,56,56,56,54,56
+GEOM 246600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 248200 53,88,56,56,53,53,56
+guns 250200 53,88,53,54,53,53,56
+guns 252200 53,88,53,53,53,53,55
+guns 254200 53,88,53,53,53,53,55
+guns 256200 53,88,53,53,53,53,53
+GEOM 256600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 258200 53,88,53,53,53,53,53
+guns 260200 53,88,53,53,53,53,53
+guns 262200 52,88,53,53,52,53,52
+guns 264200 52,88,53,53,52,53,52
+guns 266200 52,88,53,52,52,53,52
+GEOM 266600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 268200 52,88,52,52,52,52,52
+guns 270200 52,88,52,52,52,52,52
+guns 272200 50,88,52,52,52,51,52
+guns 274200 49,88,51,52,49,49,52
+guns 276200 49,88,49,50,49,49,52
+GEOM 276600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 278200 49,88,49,49,49,49,51
+guns 280200 49,88,49,49,49,49,50
+guns 282200 49,88,49,49,49,49,49
+guns 284200 49,88,49,49,49,49,49
+request x action
+
+PYRE 284800 RecordKey=ulu_light_the_pyre Name=Light the Pyre RechargeTime=90 NumUses=2 BattleRoot=cco (00000000C7E50E10) ActiveTime=30
+PYRE 284800 RecordKey=ulu_light_the_pyre Name=Light the Pyre RechargeTime=90 NumUses=2 BattleRoot=cco (00000000C7E50E38) ActiveTime=30
+finished
+guns 286200 49,88,49,49,49,49,49
+GEOM 286600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 288200 49,88,49,49,49,49,49
+guns 290200 48,88,49,49,48,49,48
+guns 292200 48,88,49,49,48,49,48
+guns 294200 48,88,49,48,48,48,48
+guns 296200 48,88,48,48,48,48,48
+GEOM 296600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 298200 46,88,48,48,47,46,48
+guns 300200 45,88,46,47,45,46,48
+guns 302200 45,88,45,46,45,45,48
+guns 304200 45,88,45,45,45,45,47
+guns 306200 45,88,45,45,45,45,46
+GEOM 306600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 308200 45,88,45,45,45,45,46
+guns 310200 45,88,45,45,45,45,45
+guns 312200 45,88,45,45,45,45,45
+guns 314200 45,88,45,45,45,45,45
+guns 316200 45,88,45,45,45,45,45
+GEOM 316600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 318200 44,88,45,45,44,45,44
+request x action
+
+PYRE-TIMER 318700
+finished
+guns 320200 44,88,45,45,44,44,44
+PYRE-TRY 320200 1500 true nil
+PYRE-EDGE 320400 1700 true 30 32 32 69 14 28 - - - - - - - resistance_ward_save=+15%,immune_to_psychology=yes 21 7 - - - - -
+guns 322200 43,88,45,44,44,43,44
+guns 324200 41,88,44,44,41,42,44
+guns 326200 41,88,41,42,41,42,44
+GEOM 326600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 328200 41,88,41,41,41,42,44
+guns 330200 41,88,41,41,41,41,43
+guns 332200 41,88,41,41,41,41,42
+guns 334200 41,88,41,41,41,41,42
+guns 336200 41,88,41,41,41,41,42
+GEOM 336600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 338200 41,88,41,41,41,41,41
+guns 340200 41,88,41,41,41,41,41
+guns 342200 41,88,41,41,41,41,41
+guns 344200 41,88,41,41,41,40,41
+guns 346200 40,88,41,41,40,40,40
+GEOM 346600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 348200 38,88,41,41,40,39,40
+guns 350200 37,88,41,40,37,38,40
+PYRE-EDGE 350500 31800 false 30 32 32 69 14 28 - - - - - - - - 21 7 - - - - -
+guns 352200 37,88,37,38,37,38,40
+guns 354200 37,88,37,37,37,38,39
+PYRE-TRY 355300 36600 false [string "local uc,u=ctrl(side,6); local a=by(side,3); local g=ctrl(side,3)..."]:4: calling 'perform_special_ability' on bad self (error: unit '6' does not support this special ability)
+guns 356200 37,88,37,37,37,38,39
+GEOM 356600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 358200 37,88,37,37,37,37,38
+guns 360200 37,88,37,37,37,37,38
+guns 362200 37,88,37,37,37,37,38
+guns 364200 37,88,37,37,37,37,38
+guns 366200 37,88,37,37,37,37,37
+GEOM 366600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 368200 37,88,37,37,37,37,37
+guns 370200 37,88,37,37,37,36,37
+guns 372200 37,88,37,37,37,36,37
+guns 374200 35,88,37,37,36,35,36
+guns 376200 34,88,36,37,33,34,36
+GEOM 376600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 378200 33,88,34,34,33,34,36
+guns 380200 33,88,33,33,33,34,35
+guns 382200 33,88,33,33,33,34,34
+guns 384200 33,88,33,33,33,34,34
+guns 386200 33,88,33,33,33,33,34
+GEOM 386600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 388200 33,88,33,33,33,33,34
+guns 390200 33,88,33,33,33,33,34
+guns 392200 33,88,33,33,33,33,34
+guns 394200 33,88,33,33,33,33,33
+guns 396200 33,88,33,33,33,32,33
+GEOM 396600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 398200 33,88,33,33,33,32,33
+guns 400200 31,88,33,33,32,30,33
+guns 402200 30,88,31,32,29,30,32
+guns 404200 30,88,30,31,29,30,32
+guns 406200 29,88,30,29,29,30,31
+GEOM 406600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 408200 29,88,29,29,29,30,30
+PYRE-TRY 408700 90000 false [string "local uc,u=ctrl(side,6); local a=by(side,3); local g=ctrl(side,3)..."]:4: calling 'perform_special_ability' on bad self (error: unit '6' does not support this special ability)
+guns 410200 29,88,29,29,29,30,30
+PYRE-TRY 410800 92100 false [string "local uc,u=ctrl(side,6); local a=by(side,3); local g=ctrl(side,3)..."]:4: calling 'perform_special_ability' on bad self (error: unit '6' does not support this special ability)
+guns 412200 29,88,29,29,29,29,30
+PYRE-TRY 413700 95000 false [string "local uc,u=ctrl(side,6); local a=by(side,3); local g=ctrl(side,3)..."]:4: calling 'perform_special_ability' on bad self (error: unit '6' does not support this special ability)
+guns 414200 29,88,29,29,29,29,30
+guns 416200 29,88,29,29,29,29,30
+GEOM 416600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 418200 29,88,29,29,29,29,30
+guns 420200 29,88,29,29,29,29,30
+guns 422200 29,88,29,29,29,28,29
+guns 424200 28,88,29,29,29,27,29
+guns 426200 26,88,29,29,26,26,29
+GEOM 426600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 428200 26,88,26,27,26,26,29
+guns 430200 26,88,26,26,25,26,28
+guns 432200 26,88,26,26,25,26,27
+guns 434200 25,88,26,25,25,26,26
+guns 436200 25,88,25,25,25,26,26
+GEOM 436600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 438200 25,88,25,25,25,26,26
+guns 440200 25,88,25,25,25,25,26
+PYRE-TRY 440600 121900 true nil
+PYRE-EDGE 440800 122100 true 30 32 32 69 14 28 - - - - - - - resistance_ward_save=+15%,immune_to_psychology=yes 21 7 - - - - -
+guns 442200 25,88,25,25,25,25,26
+PYRE-TRY 442700 124000 false [string "local uc,u=ctrl(side,6); local a=by(side,3); local g=ctrl(side,3)..."]:4: calling 'perform_special_ability' on bad self (error: unit '6' does not support this special ability)
+guns 444200 25,88,25,25,25,25,26
+guns 446200 25,88,25,25,25,24,26
+GEOM 446600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 448200 25,88,25,25,25,24,26
+guns 450200 23,88,25,25,25,23,25
+guns 452200 22,88,25,25,22,22,25
+guns 454200 22,88,22,23,22,22,25
+guns 456200 22,88,22,22,22,22,24
+GEOM 456600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 458200 22,88,22,21,21,22,23
+guns 460200 22,88,22,21,21,22,22
+guns 462200 21,88,22,21,21,22,22
+guns 464200 21,88,21,21,21,22,22
+guns 466200 21,88,21,21,21,22,22
+GEOM 466600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 468200 21,88,21,21,21,21,22
+guns 470200 21,88,21,21,21,21,22
+PYRE-EDGE 470900 152200 false 30 32 32 69 14 28 - - - - - - - - 21 7 - - - - -
+guns 472200 21,88,21,21,21,20,22
+guns 474200 21,88,21,21,21,20,22
+guns 476200 19,88,21,21,21,19,22
+GEOM 476600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 478200 18,88,20,21,18,18,21
+guns 480200 18,88,18,19,18,18,21
+guns 482200 18,88,18,18,18,18,20
+guns 484200 18,88,18,17,18,18,18
+guns 486200 18,88,18,17,17,18,18
+GEOM 486600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 488200 18,88,18,17,17,18,18
+guns 490200 17,88,18,17,17,18,18
+guns 492200 17,88,17,17,17,18,18
+guns 494200 17,88,17,17,17,18,18
+guns 496200 17,88,17,17,17,17,18
+GEOM 496600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 498200 17,88,17,17,17,16,18
+guns 500200 17,88,17,17,17,16,18
+guns 502200 15,88,17,17,16,14,18
+guns 504200 14,88,15,16,14,14,18
+guns 506200 14,88,14,15,14,14,17
+GEOM 506600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 508200 14,88,14,14,14,14,16
+guns 510200 14,88,14,13,14,14,15
+guns 512200 14,88,14,13,14,14,14
+guns 514200 14,88,14,13,13,14,14
+guns 516200 14,88,14,13,13,14,14
+GEOM 516600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 518200 13,88,14,13,13,14,14
+guns 520200 13,88,13,13,13,14,14
+guns 522200 13,88,13,13,13,14,14
+guns 524200 13,88,13,13,13,12,14
+guns 526200 12,88,13,13,13,11,14
+GEOM 526600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 528200 10,88,13,13,10,10,14
+guns 530200 10,88,10,11,10,10,14
+guns 532200 10,88,10,10,10,10,14
+guns 534200 10,88,10,10,10,10,12
+guns 536200 10,88,10,9,10,10,11
+GEOM 536600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 538200 10,88,10,9,10,10,11
+guns 540200 10,88,10,9,9,10,10
+guns 542200 10,88,10,9,9,10,10
+guns 544200 9,88,10,9,9,10,10
+guns 546200 9,88,10,9,9,10,10
+GEOM 546600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 548200 9,88,9,9,9,9,10
+guns 550200 9,88,9,9,9,9,10
+guns 552200 7,88,9,9,9,7,10
+guns 554200 6,88,9,9,6,6,10
+guns 556200 6,88,6,7,6,6,10
+GEOM 556600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 558200 6,88,6,6,6,6,9
+guns 560200 6,88,6,5,6,6,9
+guns 562200 6,88,6,5,6,6,7
+guns 564200 6,88,6,5,6,6,7
+PYRE-TRY 564700 246000 false [string "local uc,u=ctrl(side,6); local a=by(side,3); local g=ctrl(side,3)..."]:4: calling 'perform_special_ability' on bad self (error: unit '6' does not support this special ability)
+guns 566200 6,88,6,5,6,6,7
+GEOM 566600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 568200 6,88,6,5,5,6,6
+guns 570200 6,88,6,5,5,6,6
+guns 572200 5,88,6,5,5,6,6
+guns 574200 5,88,6,5,5,5,6
+guns 576200 5,88,6,5,5,5,6
+GEOM 576600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 578200 3,88,5,5,5,4,6
+guns 580200 2,88,4,5,2,2,6
+guns 582200 2,88,2,3,2,2,6
+guns 584200 2,88,2,2,2,2,5
+guns 586200 2,88,2,1,2,2,4
+GEOM 586600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 588200 2,88,2,1,2,2,4
+guns 590200 2,88,2,1,2,2,3
+guns 592200 2,88,2,1,2,2,3
+guns 594200 2,88,2,1,2,2,3
+guns 596200 2,88,2,1,1,2,2
+GEOM 596600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 598200 1,88,2,1,1,2,2
+guns 600200 1,88,2,1,1,1,2
+guns 602200 1,88,2,1,1,1,2
+guns 604200 0,88,2,1,0,0,2
+guns 606200 0,88,0,0,0,0,2
+GEOM 606600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 608200 0,88,0,0,0,0,2
+guns 610200 0,88,0,0,0,0,1
+guns 612200 0,88,0,0,0,0,0
+guns 614200 0,88,0,0,0,0,0
+guns 616200 0,88,0,0,0,0,0
+GEOM 616600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 618200 0,88,0,0,0,0,0
+guns 620200 0,88,0,0,0,0,0
+guns 622200 0,88,0,0,0,0,0
+guns 624200 0,88,0,0,0,0,0
+guns 626200 0,88,0,0,0,0,0
+GEOM 626600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 628200 0,88,0,0,0,0,0
+request x action
+
+guns 629200 0,88,0,0,0,0,0
+Finish B 629200
+finished
+guns 630200 0,88,0,0,0,0,0
+guns 632200 0,88,0,0,0,0,0
+guns 634200 0,88,0,0,0,0,0
+guns 636200 0,88,0,0,0,0,0
+GEOM 636600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 638200 0,88,0,0,0,0,0
+guns 640200 0,88,0,0,0,0,0
+request x route
+
+finished
+guns 642200 0,88,0,0,0,0,0
+guns 644200 0,88,0,0,0,0,0
+guns 646200 0,88,0,0,0,0,0
+GEOM 646600 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 648200 0,88,0,0,0,0,0
+guns 650200 0,88,0,0,0,0,0
+guns 652200 0,88,0,0,0,0,0
+battle boot table table table
+request x stats 1
+
+D 1 1 1 wh_main_emp_cha_karl_franz_0 1001 1 1 4288 100 77 45 80 85 498 - - - - - - - resistance_missile=+15%,can_siege=yes,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes 148 350 - - - - -
+D 1 1 2 wh_main_emp_inf_halberdiers 1002 2 97 7081 30 26 42 70 8 28 - - - - - - - charge_defense_vs_large=yes,charge_reflection=yes 8 20 - - - - -
+D 1 1 3 wh_main_emp_inf_swordsmen 1003 3 90 6210 30 32 32 60 14 28 - - - - - - - - 21 7 - - - - -
+D 1 1 4 wh_main_emp_inf_swordsmen 1004 4 94 6486 30 32 32 60 14 28 - - - - - - - - 21 7 - - - - -
+D 1 1 5 wh2_dlc13_emp_inf_greatswords_ror_0 1005 5 120 9120 95 33 31 100 18 37 - - - - - - - unbreakable=yes,wh2_dlc13_unit_abilities_bathed_in_blood=yes 11 26 - - - - -
+D 1 1 6 ulu_emp_inf_keepers_of_the_pyre 1006 6 120 7320 40 42 36 100 14 32 24 15.555555343628 - - - - - resistance_magic=+30%,guerrilla_deploy=yes,mounted_fire_move=yes,unbreakable=yes,ulu_light_the_pyre=yes 24 8 12 2 - - 9.0
+D 1 1 7 wh_main_emp_inf_handgunners 1007 7 90 6210 20 16 17 50 4 24 22 16.923076629639 - - - - - - 21 3 5 17 - - 13.0
+D 1 1 8 wh_main_emp_inf_handgunners 1008 8 90 6210 20 16 17 50 4 24 22 16.923076629639 - - - - - - 21 3 5 17 - - 13.0
+D 1 1 9 wh_main_brt_cav_grail_knights 1009 9 48 7296 120 39 35 81 75 46 - - - - - - - fatigue_immune=yes,immune_to_psychology=yes,knight=yes,wh_main_lord_passive_the_blessing_of_the_lady=yes,wh_dlc07_unit_formation_lance=yes 18 28 - - - - -
+D 1 1 10 wh_main_emp_cav_reiksguard 1010 10 60 6960 120 34 31 75 62 40 - - - - - - - - 28 12 - - - - -
+D 1 1 11 ulu_grn_mon_crag_eater 1011 11 1 6640 90 52 36 70 80 450 - - - - - - - resistance_missile=+25%,can_siege=yes,causes_fear=yes,causes_terror=yes,flying=yes,ulu_power_quarry=yes 150 300 - - - - -
+D 1 1 12 ulu_grn_veh_last_lap 1012 12 24 6288 65 30 22 60 100 35 20 26.666666030884 - - - - - resistance_physical=+15%,resistance_missile=+25%,causes_fear=yes,expendable=yes,wh2_dlc15_unit_passive_pump_harder_ladz=yes,ulu_power_spectators=yes,ulu_power_red=yes,ulu_power_laps=yes 12 23 1 0 10 5 6.0
+D 1 1 13 wh_main_emp_art_mortar 1013 13 44 4356 20 10 6 50 5 24 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+D 1 1 14 wh_main_emp_art_mortar 1014 14 44 4356 30 10 6 50 5 26 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 23 3 100 30 60 16 19.0
+D 1 1 15 wh_main_emp_art_mortar 1015 15 44 4356 40 10 6 50 5 24 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+D 1 1 16 wh_main_emp_art_mortar 1016 16 44 4356 50 10 6 50 5 24 22 155.7894744873 - - - - - can_siege=yes,cant_run=yes 21 3 190 30 60 16 19.0
+D 1 1 17 wh_main_emp_art_mortar 1017 17 44 4356 60 10 6 50 5 24 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+D 1 1 18 wh_main_emp_art_mortar 1018 18 44 4356 70 10 6 50 5 24 22 155.7894744873 - - - - - can_siege=yes,cant_run=yes 21 3 190 30 60 16 19.0
+D 1 1 19 wh_main_emp_art_mortar 1019 19 44 4356 20 10 6 50 5 24 22 108.42105102539 - - - - - can_siege=yes,cant_run=yes 21 3 100 30 60 16 19.0
+finished
+request x freeze
+
+held 1 2 function
+finished
+request x freeze
+
+held 1 2 nil
+finished
+request x speed
+
+speed 4 function
+finished
+request x action
+
+T 12700 1 17 1017 threshold_fresh 88 44 196 7 false false false 0 1
+T 12700 1 18 1018 threshold_fresh 88 44 196 30 false false false 0 1
+T 12700 1 15 1015 threshold_fresh 88 44 196 -39 false false false 0 1
+T 12700 1 16 1016 threshold_fresh 88 44 196 -16 false false false 0 1
+T 12700 1 13 1013 threshold_fresh 88 44 196 -85 false false false 0 1
+T 12700 1 19 1019 threshold_fresh 88 44 196 53 false false false 0 1
+finished
+guns 14700 88,88,88,88,88,88,88
+request x action
+
+GEOM 15100 74.339996337891 617.50793457031 -75 -69.999938964844 367.50793457031 -75
+finished
+guns 16700 88,88,88,88,88,88,88
+request x action
+
+LANE 1 17 204 519.27001953125 -237 14.10000038147 -70 516.94091796875 -237 88
+LANE 2 18 204 522.79113769531 -170 14.10000038147 -70 513.60278320313 -170 88
+LANE 3 15 204 532.06860351563 -103 14.10000038147 -70 512.69451904297 -103 88
+LANE 4 16 204 531.40747070313 -51 14.10000038147 -70 514.76672363281 -51 88
+LANE 5 13 204 538.71960449219 20 14.10000038147 -70 512.33532714844 20 88
+LANE 6 19 204 532.12585449219 87 14.10000038147 -70 518.21527099609 87 88
+finished
+guns 18700 88,88,88,88,88,88,88
+guns 20700 88,88,88,88,88,88,88
+guns 22700 88,88,88,88,88,88,88
+guns 24700 88,88,88,88,88,88,88
+GEOM 25100 74.339996337891 762 -75 -69.999938964844 512 -75
+request x action
+
+Crossover C locked 26500
+T 26500 1 17 1017 threshold_fresh 88 44 204 -237 false false false 0 1
+T 26500 1 18 1018 threshold_fresh 88 44 204 -170 false false false 0 1
+T 26500 1 15 1015 threshold_fresh 88 44 204 -103 false false false 0 1
+T 26500 1 16 1016 threshold_fresh 88 44 204 -51 false false false 0 1
+T 26500 1 13 1013 threshold_fresh 88 44 204 20 false false false 0 1
+T 26500 1 19 1019 threshold_fresh 88 44 204 87 false false false 0 1
+finished
+guns 26700 88,88,88,88,88,88,88
+guns 28700 88,88,88,88,88,88,88
+guns 30700 88,88,88,88,88,88,88
+guns 32700 88,88,88,88,88,88,88
+guns 34700 88,88,88,88,88,88,88
+GEOM 35100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 36700 88,88,88,88,88,88,88
+guns 38700 88,88,88,88,88,85,88
+guns 40700 88,88,88,87,88,84,84
+guns 42700 86,88,85,85,84,84,84
+guns 44700 84,88,84,84,84,84,84
+GEOM 45100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 46700 84,88,84,84,84,84,84
+guns 48700 84,88,84,84,84,84,84
+guns 50700 84,88,84,84,84,84,84
+guns 52700 84,88,84,84,84,84,84
+guns 54700 84,88,84,84,84,84,84
+GEOM 55100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 56700 84,88,84,84,84,84,84
+guns 58700 84,88,84,84,84,84,84
+guns 60700 84,88,84,84,84,84,84
+guns 62700 84,88,84,84,84,84,84
+guns 64700 84,88,84,84,84,80,83
+GEOM 65100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 66700 84,88,82,84,82,80,80
+guns 68700 82,88,80,83,80,80,80
+guns 70700 80,88,80,80,80,80,80
+guns 72700 80,88,80,80,80,80,80
+guns 74700 80,88,80,80,80,80,80
+GEOM 75100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 76700 80,88,80,80,80,80,80
+guns 78700 80,88,80,80,80,80,80
+guns 80700 80,88,80,80,80,80,80
+guns 82700 80,88,80,80,80,80,80
+guns 84700 80,88,80,80,80,80,80
+GEOM 85100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 86700 80,88,80,80,80,80,80
+guns 88700 80,88,80,80,80,80,80
+guns 90700 80,88,80,80,80,76,79
+guns 92700 80,88,77,79,77,76,77
+guns 94700 78,88,77,78,77,76,76
+GEOM 95100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 96700 76,88,76,77,76,76,76
+guns 98700 76,88,76,76,76,76,76
+guns 100700 76,88,76,76,76,76,76
+guns 102700 76,88,76,76,76,76,76
+guns 104700 76,88,76,76,76,76,76
+GEOM 105100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 106700 76,88,76,76,76,76,76
+guns 108700 76,88,76,76,76,76,76
+guns 110700 76,88,76,76,76,76,76
+guns 112700 76,88,76,76,76,76,76
+guns 114700 76,88,76,76,76,74,76
+GEOM 115100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 116700 76,88,76,76,76,73,74
+guns 118700 75,88,73,75,73,72,73
+guns 120700 73,88,73,74,73,72,73
+guns 122700 72,88,73,73,72,72,72
+guns 124700 72,88,72,73,72,72,72
+GEOM 125100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 126700 72,88,72,72,72,72,72
+guns 128700 72,88,72,72,72,72,72
+guns 130700 72,88,72,72,72,72,72
+guns 132700 72,88,72,72,72,72,72
+guns 134700 72,88,72,72,72,72,72
+GEOM 135100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 136700 72,88,72,72,72,72,72
+guns 138700 72,88,72,72,72,72,72
+guns 140700 72,88,72,72,72,70,72
+guns 142700 72,88,72,72,72,69,69
+guns 144700 71,88,69,71,69,68,69
+GEOM 145100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 146700 69,88,69,69,69,68,69
+guns 148700 69,88,69,69,69,68,68
+guns 150700 68,88,69,69,68,68,68
+guns 152700 68,88,68,69,68,68,68
+guns 154700 68,88,68,68,68,68,68
+GEOM 155100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 156700 68,88,68,68,68,68,68
+guns 158700 68,88,68,68,68,68,68
+guns 160700 68,88,68,68,68,68,68
+guns 162700 68,88,68,68,68,68,68
+guns 164700 68,88,68,68,68,68,68
+GEOM 165100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 166700 68,88,68,68,68,65,67
+guns 168700 68,88,66,68,66,65,65
+guns 170700 67,88,65,67,65,64,65
+guns 172700 65,88,65,65,65,64,65
+guns 174700 65,88,65,65,65,64,65
+GEOM 175100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 176700 65,88,65,65,65,64,64
+guns 178700 65,88,65,65,64,64,64
+guns 180700 64,88,64,65,64,64,64
+guns 182700 64,88,64,64,64,64,64
+guns 184700 64,88,64,64,64,64,64
+GEOM 185100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 186700 64,88,64,64,64,64,64
+guns 188700 64,88,64,64,64,64,64
+guns 190700 64,88,64,64,64,64,64
+guns 192700 64,88,64,64,64,61,63
+guns 194700 64,88,61,64,61,61,61
+GEOM 195100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 196700 62,88,61,63,61,61,61
+guns 198700 61,88,61,61,61,60,61
+guns 200700 61,88,61,61,61,60,61
+guns 202700 61,88,61,61,61,60,60
+guns 204700 61,88,61,61,61,60,60
+GEOM 205100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 206700 61,88,61,61,60,60,60
+guns 208700 60,88,60,61,60,60,60
+guns 210700 60,88,60,60,60,60,60
+guns 212700 60,88,60,60,60,60,60
+guns 214700 60,88,60,60,60,60,60
+GEOM 215100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 216700 60,88,60,60,60,58,60
+guns 218700 60,88,60,60,60,57,58
+guns 220700 59,88,57,60,57,57,57
+guns 222700 57,88,57,59,57,57,57
+guns 224700 57,88,57,59,57,56,57
+GEOM 225100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 226700 57,88,57,57,57,56,57
+guns 228700 57,88,57,57,57,56,57
+guns 230700 57,88,57,57,57,56,56
+guns 232700 57,88,57,57,57,56,56
+guns 234700 57,88,57,57,56,56,56
+GEOM 235100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 236700 56,88,56,57,56,56,56
+guns 238700 56,88,56,56,56,56,56
+guns 240700 56,88,56,56,56,56,56
+guns 242700 56,88,56,56,56,54,56
+guns 244700 56,88,56,56,56,53,53
+GEOM 245100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 246700 55,88,53,56,53,53,53
+guns 248700 53,88,53,55,53,53,53
+guns 250700 53,88,53,55,53,53,53
+guns 252700 53,88,53,53,53,52,53
+guns 254700 53,88,53,53,53,52,53
+GEOM 255100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 256700 53,88,53,53,53,52,52
+guns 258700 53,88,53,53,53,52,52
+guns 260700 53,88,53,53,53,52,52
+guns 262700 52,88,53,53,52,52,52
+guns 264700 52,88,52,53,52,52,52
+GEOM 265100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 266700 52,88,52,52,52,52,52
+guns 268700 52,88,52,52,52,49,51
+guns 270700 52,88,50,52,50,49,49
+guns 272700 51,88,49,52,49,49,49
+guns 274700 49,88,49,51,49,49,49
+GEOM 275100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 276700 49,88,49,50,49,49,49
+guns 278700 49,88,49,50,49,48,49
+guns 280700 49,88,49,49,49,48,49
+guns 282700 49,88,49,49,49,48,49
+guns 284700 49,88,49,49,49,48,48
+GEOM 285100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 286700 49,88,49,49,49,48,48
+guns 288700 49,88,49,49,48,48,48
+guns 290700 48,88,49,49,48,48,48
+guns 292700 48,88,48,49,48,48,48
+guns 294700 48,88,48,48,48,45,47
+GEOM 295100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 296700 48,88,45,48,45,45,45
+guns 298700 46,88,45,48,45,45,45
+guns 300700 45,88,45,47,45,45,45
+guns 302700 45,88,45,46,45,45,45
+guns 304700 45,88,45,46,45,45,45
+GEOM 305100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 306700 45,88,45,46,45,44,45
+guns 308700 45,88,45,45,45,44,45
+guns 310700 45,88,45,45,45,44,45
+guns 312700 45,88,45,45,45,44,44
+guns 314700 45,88,45,45,44,44,44
+GEOM 315100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 316700 45,88,45,45,44,44,44
+guns 318700 44,88,45,45,44,42,44
+guns 320700 44,88,44,45,44,41,42
+guns 322700 43,88,41,44,41,41,41
+guns 324700 41,88,41,43,41,41,41
+GEOM 325100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 326700 41,88,41,43,41,41,41
+guns 328700 41,88,41,42,41,41,41
+guns 330700 41,88,41,42,41,41,41
+guns 332700 41,88,41,42,41,40,41
+guns 334700 41,88,41,42,41,40,41
+GEOM 335100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 336700 41,88,41,41,41,40,41
+guns 338700 41,88,41,41,41,40,40
+guns 340700 41,88,41,41,41,40,40
+guns 342700 41,88,41,41,40,40,40
+guns 344700 41,88,41,41,40,38,40
+GEOM 345100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 346700 40,88,41,41,40,37,37
+guns 348700 39,88,37,40,37,37,37
+guns 350700 37,88,37,39,37,37,37
+guns 352700 37,88,37,39,37,37,37
+guns 354700 37,88,37,38,37,37,37
+GEOM 355100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 356700 37,88,37,38,37,37,37
+guns 358700 37,88,37,38,37,37,37
+guns 360700 37,88,37,38,37,36,37
+guns 362700 37,88,37,37,37,36,37
+guns 364700 37,88,37,37,37,36,37
+GEOM 365100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 366700 37,88,37,37,37,36,36
+guns 368700 37,88,37,37,37,36,36
+guns 370700 37,88,37,37,36,33,35
+guns 372700 37,88,35,37,34,33,33
+guns 374700 35,88,33,37,33,33,33
+GEOM 375100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 376700 33,88,33,35,33,33,33
+guns 378700 33,88,33,34,33,33,33
+guns 380700 33,88,33,34,33,33,33
+guns 382700 33,88,33,34,33,33,33
+guns 384700 33,88,33,34,33,33,33
+GEOM 385100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 386700 33,88,33,34,33,33,33
+guns 388700 33,88,33,34,33,32,33
+guns 390700 33,88,33,33,33,32,33
+guns 392700 33,88,33,33,33,32,33
+guns 394700 33,88,33,33,33,32,32
+GEOM 395100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 396700 33,88,33,33,33,29,31
+guns 398700 33,88,30,33,29,29,29
+guns 400700 31,88,30,33,29,29,29
+guns 402700 29,88,29,32,29,29,29
+guns 404700 29,88,29,30,29,29,29
+GEOM 405100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 406700 29,88,29,30,29,29,29
+guns 408700 29,88,29,30,29,29,29
+guns 410700 29,88,29,30,29,29,29
+guns 412700 29,88,29,30,29,29,29
+guns 414700 29,88,29,30,29,28,29
+GEOM 415100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 416700 29,88,29,30,29,28,29
+guns 418700 29,88,29,29,29,28,29
+guns 420700 29,88,29,29,29,26,29
+guns 422700 29,88,29,29,29,25,26
+guns 424700 28,88,26,29,26,25,25
+GEOM 425100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 426700 26,88,26,28,25,25,25
+guns 428700 26,88,26,28,25,25,25
+guns 430700 26,88,25,26,25,25,25
+guns 432700 26,88,25,26,25,25,25
+guns 434700 25,88,25,26,25,25,25
+GEOM 435100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 436700 25,88,25,26,25,25,25
+guns 438700 25,88,25,26,25,25,25
+guns 440700 25,88,25,26,25,24,25
+guns 442700 25,88,25,26,25,24,25
+guns 444700 25,88,25,26,25,24,25
+GEOM 445100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 446700 25,88,25,25,25,22,25
+guns 448700 25,88,25,25,25,21,22
+guns 450700 24,88,22,25,22,21,21
+guns 452700 22,88,22,24,22,21,21
+guns 454700 22,88,22,24,21,21,21
+GEOM 455100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 456700 22,88,22,22,21,21,21
+guns 458700 22,88,21,22,21,21,21
+guns 460700 22,88,21,22,21,21,21
+guns 462700 21,88,21,22,21,21,21
+guns 464700 21,88,21,22,21,21,21
+GEOM 465100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 466700 21,88,21,22,21,21,21
+guns 468700 21,88,21,22,21,21,21
+guns 470700 21,88,21,22,21,20,21
+guns 472700 21,88,21,22,21,17,20
+guns 474700 21,88,19,21,19,17,18
+GEOM 475100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 476700 20,88,18,21,18,17,17
+guns 478700 18,88,18,20,18,17,17
+guns 480700 18,88,18,18,17,17,17
+guns 482700 18,88,18,18,17,17,17
+guns 484700 18,88,18,18,17,17,17
+GEOM 485100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 486700 18,88,18,18,17,17,17
+guns 488700 18,88,17,18,17,17,17
+guns 490700 17,88,17,18,17,17,17
+guns 492700 17,88,17,18,17,17,17
+guns 494700 17,88,17,18,17,17,17
+GEOM 495100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 496700 17,88,17,18,17,16,17
+guns 498700 17,88,17,18,17,13,16
+guns 500700 17,88,14,17,14,13,14
+guns 502700 15,88,14,17,14,13,14
+guns 504700 14,88,14,16,14,13,13
+GEOM 505100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 506700 14,88,14,14,14,13,13
+guns 508700 14,88,14,14,13,13,13
+guns 510700 14,88,14,14,13,13,13
+guns 512700 14,88,14,14,13,13,13
+guns 514700 14,88,14,14,13,13,13
+GEOM 515100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 516700 14,88,13,14,13,13,13
+guns 518700 13,88,13,14,13,13,13
+guns 520700 13,88,13,14,13,13,13
+guns 522700 13,88,13,14,13,10,13
+guns 524700 13,88,13,14,13,9,11
+GEOM 525100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 526700 12,88,10,14,10,9,10
+guns 528700 10,88,10,12,10,9,10
+guns 530700 10,88,10,12,10,9,10
+guns 532700 10,88,10,10,10,9,9
+guns 534700 10,88,10,10,10,9,9
+GEOM 535100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 536700 10,88,10,10,9,9,9
+guns 538700 10,88,10,10,9,9,9
+guns 540700 10,88,10,10,9,9,9
+guns 542700 10,88,10,10,9,9,9
+guns 544700 9,88,9,10,9,9,9
+GEOM 545100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 546700 9,88,9,10,9,9,9
+guns 548700 9,88,9,10,9,7,9
+guns 550700 9,88,9,10,9,5,6
+guns 552700 8,88,6,10,6,5,6
+guns 554700 6,88,6,9,6,5,6
+GEOM 555100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 556700 6,88,6,8,6,5,6
+guns 558700 6,88,6,6,6,5,6
+guns 560700 6,88,6,6,6,5,5
+guns 562700 6,88,6,6,6,5,5
+guns 564700 6,88,6,6,5,5,5
+GEOM 565100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 566700 6,88,6,6,5,5,5
+guns 568700 6,88,6,6,5,5,5
+guns 570700 5,88,6,6,5,5,5
+guns 572700 5,88,5,6,5,5,5
+guns 574700 5,88,5,6,5,2,4
+GEOM 575100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 576700 5,88,3,6,3,1,2
+guns 578700 4,88,2,6,2,1,2
+guns 580700 2,88,2,5,2,1,2
+guns 582700 2,88,2,3,2,1,2
+guns 584700 2,88,2,2,2,1,2
+GEOM 585100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 586700 2,88,2,2,2,1,2
+guns 588700 2,88,2,2,2,1,1
+guns 590700 2,88,2,2,2,1,1
+guns 592700 2,88,2,2,1,1,1
+guns 594700 2,88,2,2,1,1,1
+GEOM 595100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 596700 1,88,2,2,1,1,1
+guns 598700 1,88,2,2,1,1,1
+guns 600700 1,88,1,2,1,0,0
+guns 602700 1,88,0,2,0,0,0
+guns 604700 0,88,0,2,0,0,0
+GEOM 605100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 606700 0,88,0,1,0,0,0
+guns 608700 0,88,0,0,0,0,0
+guns 610700 0,88,0,0,0,0,0
+guns 612700 0,88,0,0,0,0,0
+guns 614700 0,88,0,0,0,0,0
+GEOM 615100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 616700 0,88,0,0,0,0,0
+guns 618700 0,88,0,0,0,0,0
+guns 620700 0,88,0,0,0,0,0
+guns 622700 0,88,0,0,0,0,0
+guns 624700 0,88,0,0,0,0,0
+GEOM 625100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 626700 0,88,0,0,0,0,0
+guns 628700 0,88,0,0,0,0,0
+guns 630700 0,88,0,0,0,0,0
+guns 632700 0,88,0,0,0,0,0
+guns 634700 0,88,0,0,0,0,0
+GEOM 635100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 636700 0,88,0,0,0,0,0
+guns 638700 0,88,0,0,0,0,0
+guns 640700 0,88,0,0,0,0,0
+request x action
+
+guns 640900 0,88,0,0,0,0,0
+End C 640900
+finished
+guns 642700 0,88,0,0,0,0,0
+guns 644700 0,88,0,0,0,0,0
+GEOM 645100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 646700 0,88,0,0,0,0,0
+guns 648700 0,88,0,0,0,0,0
+guns 650700 0,88,0,0,0,0,0
+guns 652700 0,88,0,0,0,0,0
+guns 654700 0,88,0,0,0,0,0
+GEOM 655100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 656700 0,88,0,0,0,0,0
+guns 658700 0,88,0,0,0,0,0
+guns 660700 0,88,0,0,0,0,0
+guns 662700 0,88,0,0,0,0,0
+guns 664700 0,88,0,0,0,0,0
+GEOM 665100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 666700 0,88,0,0,0,0,0
+guns 668700 0,88,0,0,0,0,0
+guns 670700 0,88,0,0,0,0,0
+guns 672700 0,88,0,0,0,0,0
+guns 674700 0,88,0,0,0,0,0
+GEOM 675100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 676700 0,88,0,0,0,0,0
+guns 678700 0,88,0,0,0,0,0
+guns 680700 0,88,0,0,0,0,0
+guns 682700 0,88,0,0,0,0,0
+guns 684700 0,88,0,0,0,0,0
+GEOM 685100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 686700 0,88,0,0,0,0,0
+guns 688700 0,88,0,0,0,0,0
+guns 690700 0,88,0,0,0,0,0
+guns 692700 0,88,0,0,0,0,0
+guns 694700 0,88,0,0,0,0,0
+GEOM 695100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 696700 0,88,0,0,0,0,0
+guns 698700 0,88,0,0,0,0,0
+guns 700700 0,88,0,0,0,0,0
+guns 702700 0,88,0,0,0,0,0
+guns 704700 0,88,0,0,0,0,0
+GEOM 705100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 706700 0,88,0,0,0,0,0
+guns 708700 0,88,0,0,0,0,0
+guns 710700 0,88,0,0,0,0,0
+guns 712700 0,88,0,0,0,0,0
+guns 714700 0,88,0,0,0,0,0
+GEOM 715100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 716700 0,88,0,0,0,0,0
+guns 718700 0,88,0,0,0,0,0
+guns 720700 0,88,0,0,0,0,0
+guns 722700 0,88,0,0,0,0,0
+guns 724700 0,88,0,0,0,0,0
+GEOM 725100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 726700 0,88,0,0,0,0,0
+guns 728700 0,88,0,0,0,0,0
+guns 730700 0,88,0,0,0,0,0
+guns 732700 0,88,0,0,0,0,0
+guns 734700 0,88,0,0,0,0,0
+GEOM 735100 74.339996337891 762 -75 -69.999938964844 512 -75
+request x route
+
+finished
+guns 736700 0,88,0,0,0,0,0
+guns 738700 0,88,0,0,0,0,0
+guns 740700 0,88,0,0,0,0,0
+guns 742700 0,88,0,0,0,0,0
+guns 744700 0,88,0,0,0,0,0
+GEOM 745100 74.339996337891 762 -75 -69.999938964844 512 -75
+guns 746700 0,88,0,0,0,0,0
+guns 748700 0,88,0,0,0,0,0
+guns 750700 0,88,0,0,0,0,0

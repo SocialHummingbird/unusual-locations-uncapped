@@ -1,0 +1,15 @@
+ICON 717 1037 73 64
+PANEL 791 780 400 351
+TEXT dy_title 791 781 400 46 The False Beacon 0
+TEXT dy_secondary_title 791 819 400 32 Wreckers’ Guild 0
+TEXT description_window 791 851 400 95 The wreckers tend their beacon with all the diligence of the harbour watch, lest any richly laden merchantman pass the reef in safety. 0
+FX effects_list 791 946 400 158
+ICON 1054 1037 73 64
+ICON 1280 1037 73 64
+ICON 1506 1037 73 64
+tooltip_docker 1931 1188 245 36 NewState
+effect_bundle_tooltip_hover 1285 7 24 24 default
+tooltip_default 1045 878 393 104 NewState [[img:ui/campaign ui/effect_bundles/attrition.png]][[/img]] All armies, regardless of allegiance, su
+description_window 791 851 400 95 MainState The wreckers tend their beacon with all the diligence of the harbour watch, lest any richly laden me
+
+CROP 873x438+831+905

@@ -3,9 +3,9 @@
     "site": 11,
     "name": "Clan Moulder Breeding Pits",
     "source": "masters/paintings/moulder_pits.png",
-    "source_sha256": "fb6c03ae1671dbac1f37f9a4b37b3e7743add46d77f4a5ea0be7dafd09392283",
+    "source_sha256": "ab03935862b2cbf77b8c58079161c37768e5e349b96f95fe0f034b065215f9aa",
     "path": "ui/eventpics/all/ulu_moulder_pits.png",
-    "sha256": "40027fe1bd8996a4cd8b0e9c9e01c3582f759bd579ae96eb109a951074ef1290",
+    "sha256": "5d43c1210f42ad26ef1c68954cb26256b112d06b2db1b2931fe2e517391ace4f",
     "pixels": [
       380,
       214
@@ -16,22 +16,22 @@
     "site": 11,
     "name": "Clan Moulder Breeding Pits",
     "source": "masters/stamps/moulder_pits.png",
-    "source_sha256": "c9aab264ce0dc0e35e0d72c2c1bb2e9d4f396b2dd189ee6c251f10d24777caa1",
+    "source_sha256": "a3cfc6ebf37780c676f3dd8df94fada1bbc114863ffe6d96c6b21e4cef23cdae",
     "path": "ui/buildings/icons/ulu_moulder_pits.png",
-    "sha256": "6ecd6a531cb1e6f6239585f4c35b3b1b5563abd2ec1a65de1e9bcb27d44ae9c8",
+    "sha256": "39cabd43c15b7503ac58f1b3cf3a01d66f4a3a764e76e9abd1a1294521303927",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 12,
     "name": "Mad Cap Mushroom Caverns",
     "source": "masters/paintings/mushroom_caverns.png",
-    "source_sha256": "7c342b41bab7c69fdcddb2514501eb86267a71a35e7d5566e92847bf6297690e",
+    "source_sha256": "0cf03bf669cf0f34412cb0d7b3bedd7d2d10312657fa4bedd4593ec3ad480d94",
     "path": "ui/eventpics/all/ulu_mushroom_caverns.png",
-    "sha256": "a1b7cee1e05ff3b6e5f7cc56daa6b1b45e92e0cfdcb1d2229c57f2c39aa32178",
+    "sha256": "d1a1175aadb015d6c32302f46d63ad169a381016deef38736da7de24811f655a",
     "pixels": [
       380,
       214
@@ -42,22 +42,22 @@
     "site": 12,
     "name": "Mad Cap Mushroom Caverns",
     "source": "masters/stamps/mushroom_caverns.png",
-    "source_sha256": "9ba35b0e8ce1d80ef6df53185f9a34cfffe8a168fe89240da9ef59c6dfb64524",
+    "source_sha256": "aabacc67169a36fbe1b1296f9fc0ef755fdbe3cc8daccf45ada52c7f1a105e8d",
     "path": "ui/buildings/icons/ulu_mushroom_caverns.png",
-    "sha256": "c861cff386abb0cb24abf984f580a683d4fbc3e9bab55367695449eb37a850f0",
+    "sha256": "0f39392dd0025910e996f3665079aaaf4fa31e69952babcdde7069597a4d4221",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 13,
     "name": "The Moon Empress’s Roost",
     "source": "masters/paintings/moon_roost.png",
-    "source_sha256": "af7e9fe2edc8cf9fd9a09406bec0982a8772279b5b43c89ad03b473ebaabe486",
+    "source_sha256": "8e68373a89b1479c1c939a128a0e236dcee3dfac6227a46887dd1ecfa20281c2",
     "path": "ui/eventpics/all/ulu_moon_roost.png",
-    "sha256": "64a386155a2279ee904b41a661b172f9553f6ab093d1767a6fd07722ccf1783a",
+    "sha256": "d4fb93d8d0200322961bb59d568640ad050d2ba133e1d6255e5014648fb997fd",
     "pixels": [
       380,
       214
@@ -68,22 +68,22 @@
     "site": 13,
     "name": "The Moon Empress’s Roost",
     "source": "masters/stamps/moon_roost.png",
-    "source_sha256": "1e214338991812e8dd34a4c0c077c410e56fb8fb5eafe50eb822517c9846057d",
+    "source_sha256": "dfd135931fe49edc33334acca935a3f0e7cb7a3b757ef03dd6271b022e4f164c",
     "path": "ui/buildings/icons/ulu_moon_roost.png",
-    "sha256": "1497ed5e6e1311e3b83af841f695f9f41f9bffa389911040f12944c4a7292bcb",
+    "sha256": "57d6a1ea4722c89bcdea80aa297a61c918b3520df7530da3f49344142c89cdb3",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 14,
     "name": "A Garden of Morr",
     "source": "masters/paintings/morr_garden.png",
-    "source_sha256": "5a2ad5ca09738da0e7cb70aee192323e43a1d1b2e828807d56cbad8d2afdd128",
+    "source_sha256": "548d7f11ec2d1ec2b792430ef85a904efe4daa02ba61e72287deac123cd7fc01",
     "path": "ui/eventpics/all/ulu_morr_garden.png",
-    "sha256": "57840e466ebb3a5910031578656a7443395e83951620d0aa0a455e8684a0aba7",
+    "sha256": "660de43bab11e11a398efa51560b1bc44b41cc0aef1a010fd222b61db4af7927",
     "pixels": [
       380,
       214
@@ -94,22 +94,22 @@
     "site": 14,
     "name": "A Garden of Morr",
     "source": "masters/stamps/morr_garden.png",
-    "source_sha256": "666c81e03d2bc822afe497d07e1011a146096121eec98a28f9e16809de782876",
+    "source_sha256": "d5a2a0479ca007fcfec2b53131bcce7537a9b0b64741b915713462b551e2be9b",
     "path": "ui/buildings/icons/ulu_morr_garden.png",
-    "sha256": "31c7fa9d12ece36852c8cef2df16ca0151848b0e37c1c6f111b4a62bfbb3b45b",
+    "sha256": "2939f0dec4bd75c6fff6c2266e1955b1705e214c40bb1836a9ce1e745431d621",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 15,
     "name": "A Cult of Sotek Sacrificial Pit",
     "source": "masters/paintings/sotek_pit.png",
-    "source_sha256": "6b156630f51dbd779bfa49fb1ea974802a940f00fa5c4e347b20c9434b8c7491",
+    "source_sha256": "02e127c6ac87f70c4a2810cc0c6fef383c7c44218727ba20e18587eab5b6414c",
     "path": "ui/eventpics/all/ulu_sotek_pit.png",
-    "sha256": "b8f0b06c9e2bc21f78763209e1c7a535e69c8c8ee9e8e5d3594e579dc5f75e79",
+    "sha256": "c8192be4dd1640da4c58d106a5b3169cc486fb365044e11571070270cf68a539",
     "pixels": [
       380,
       214
@@ -120,22 +120,22 @@
     "site": 15,
     "name": "A Cult of Sotek Sacrificial Pit",
     "source": "masters/stamps/sotek_pit.png",
-    "source_sha256": "9486887e76e40ef56ece2deaec9eff0c269a114787e5f57f91326f951aa59a67",
+    "source_sha256": "d59b6ec0aa53f6793986bb8e4fb647590307ee4ab04bb72d2f84b36e5770f73b",
     "path": "ui/buildings/icons/ulu_sotek_pit.png",
-    "sha256": "77ba3ac8edd581b2216940838a7bc6d8212537ecb0cfd2b92c4490a8836f7a9c",
+    "sha256": "b648667c08069924b8b33d51e6db63b8874190365f3df0165eaa6038552af620",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 16,
     "name": "A Dwarfen Engineers’ Workshop",
     "source": "masters/paintings/engineers_workshop.png",
-    "source_sha256": "8ebf83954b9db50de40e8ab152cae621de0869dc199908c6b8ab9d7a3fc9b4e1",
+    "source_sha256": "be7cde355f6b056f31b23777f209bb7fe51375e7c4bf45e396b3d2322a149c72",
     "path": "ui/eventpics/all/ulu_engineers_workshop.png",
-    "sha256": "66fe7b97cf9cfc4c57002a4d37233556133fae7f7a87bbf62349156bd8b334d2",
+    "sha256": "e0f14dd07f12ae1ef788adfe60481fe3fcca30f0d4ff762bf46da522e3ba506d",
     "pixels": [
       380,
       214
@@ -146,9 +146,9 @@
     "site": 16,
     "name": "A Dwarfen Engineers’ Workshop",
     "source": "masters/stamps/engineers_workshop.png",
-    "source_sha256": "db195aaacbde8c78a3760a16048747a52460af2dddb9da674b4cab4f3ffd2a23",
+    "source_sha256": "fdf46d1cb90cb61f3686c0fafa4db39f42fb49923ac96eff9206331e1155584d",
     "path": "ui/buildings/icons/ulu_engineers_workshop.png",
-    "sha256": "0bec2041d7008ae305d6ce33350b0a0d578f21610cabff885b8510d71d069976",
+    "sha256": "14afa8ae48fb3de60cc5522af38306eb9b96396aef6d874bcb08a3207171341a",
     "pixels": [
       74,
       74
@@ -159,9 +159,9 @@
     "site": 17,
     "name": "An Akshina Safe House",
     "source": "masters/paintings/akshina_house.png",
-    "source_sha256": "cf75b25bcf42ae8f55797eebe7b146ebf32e0429d819845c3bcab7a03b86dc01",
+    "source_sha256": "10d336c1417511667dee627c9ef0812124276226d991ab995df17d085369ec54",
     "path": "ui/eventpics/all/ulu_akshina_house.png",
-    "sha256": "9dff0d8572440f955a8f4a0cda7046c9ebf6b4a96f977eb72d0961570b3fca7f",
+    "sha256": "b17ceef54c37724e8e893f96b2c7804ac52ff0e1c2b9a6199646f34405e5d90c",
     "pixels": [
       380,
       214
@@ -172,22 +172,22 @@
     "site": 17,
     "name": "An Akshina Safe House",
     "source": "masters/stamps/akshina_house.png",
-    "source_sha256": "64a7f2e2aba73b177a29bab3d42cb54545dffc8b797654598cf2fb8bcf23ff5f",
+    "source_sha256": "d8ca857025677818c5387dff4afbf6f624bd6df541989d80eaedc13f9c5045f7",
     "path": "ui/buildings/icons/ulu_akshina_house.png",
-    "sha256": "0c7f610e55b1ae3528da69990c53e1d1f678bdd90406acb3b5dd3ce53d43d84e",
+    "sha256": "7f2df6d335fd0fffa702e2273942c824148730deb07df4dafaa66198ad3f1f59",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 18,
     "name": "A Temple of Manann",
     "source": "masters/paintings/manann_temple.png",
-    "source_sha256": "ddeef358fbfc088e76bb8505470490ab667b4d848a7ee4b11d17465a791f2809",
+    "source_sha256": "697bb74c5b7268448639db31ef2fcb5ffcb06d9d35c9a22b23ca11f8d39c67dc",
     "path": "ui/eventpics/all/ulu_manann_temple.png",
-    "sha256": "d970e612047ef0abfcda101136f1118bf8c3f049c91cb18fd8da5c7fe90f02f9",
+    "sha256": "606f22c5d9880e645b7390996ab7246873206d64738f77374689cb831f0c40ef",
     "pixels": [
       380,
       214
@@ -198,22 +198,22 @@
     "site": 18,
     "name": "A Temple of Manann",
     "source": "masters/stamps/manann_temple.png",
-    "source_sha256": "c6175bef8805ab5718690f2146194e42312b5de560e93996a1574df67c507fc0",
+    "source_sha256": "d4458012b432ac3a5015a012dc9fcd49c5cc080c34bf993784c687656d7f57e7",
     "path": "ui/buildings/icons/ulu_manann_temple.png",
-    "sha256": "d6e842879752dc44c7a2f471bb0cc71b93d7ce47f8ef5997dceb34166eb9177a",
+    "sha256": "584bc71bb06c442ad35f7af3f2a7e6aeaa4ef8139f57e3d9ecb34d1bcc0ddb2b",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   },
   {
     "site": 19,
     "name": "A Blood Dragon’s Challenge",
     "source": "masters/paintings/dragon_challenge.png",
-    "source_sha256": "82d3d4fe777772a863be8c53c91cfcc0181fedf90b50eda0f83a982edde1fde5",
+    "source_sha256": "3db9b3195d57c1e2a4f604d29df54a75c31b13449c314f93e99a739c606a0e98",
     "path": "ui/eventpics/all/ulu_dragon_challenge.png",
-    "sha256": "d19bc1cef322766b00bdac4db1e478505041ef12e948a50a48e1b7dc79b09032",
+    "sha256": "6360c1d9e1938e384bac1a19e67cab53ac80303fe78a0c2ce8be164976c8e080",
     "pixels": [
       380,
       214
@@ -224,9 +224,9 @@
     "site": 19,
     "name": "A Blood Dragon’s Challenge",
     "source": "masters/stamps/dragon_challenge.png",
-    "source_sha256": "ea263abb3c90661c926d7e3ec56366a26424757ce3164da6a3391bbd225f8d69",
+    "source_sha256": "76f0724ebef94d71a28867c9184e25096224e9b8e5d0cb2f4f1ab93a8820aa78",
     "path": "ui/buildings/icons/ulu_dragon_challenge.png",
-    "sha256": "187e9529dcc3055f4daad0645bcc4b597a5399fda7c6ae7732dcdb432aad7db6",
+    "sha256": "19c0e20e8881060c70693c13e7679e985198e6ee187314ac24dad35d90910a3a",
     "pixels": [
       74,
       74
@@ -237,9 +237,9 @@
     "site": 20,
     "name": "A Troupe of Wardancers",
     "source": "masters/paintings/wardancers.png",
-    "source_sha256": "086701bc28b0a70522f648b5dc7891426a5760985b8361777dbfba98010a1068",
+    "source_sha256": "96417098968a0a234538babd1bf7411ea931e27eedbc7c980d5a5535deaffd09",
     "path": "ui/eventpics/all/ulu_wardancers.png",
-    "sha256": "2c1627a9c24f0a2d8ae0580f48e65fb4f8d796c9ba9e51ccb03345cf87157a47",
+    "sha256": "9cff9cc961bf4d8e1c173ee1cfda8298848caf90daf669d28b86e4f0b5c3b53d",
     "pixels": [
       380,
       214
@@ -250,13 +250,13 @@
     "site": 20,
     "name": "A Troupe of Wardancers",
     "source": "masters/stamps/wardancers.png",
-    "source_sha256": "da094a720f5c3bd32946351833b7715a145a203e1801b5275e8a905c7837a2cb",
+    "source_sha256": "df41796cc651eca2c7d6dda12152d49bde3caac71031790098e26e11a7274c04",
     "path": "ui/buildings/icons/ulu_wardancers.png",
-    "sha256": "1b5813d46521bd74a273b1579e7293e91ae850cb50e291b394e075bad85c7423",
+    "sha256": "38c81512788962d16ea8262fcd059e198abb751fd7fcf1c510b2d9772764f267",
     "pixels": [
       74,
       74
     ],
-    "crop": "transparent trim, fit 66x66, centre"
+    "crop": "open ink cuts, transparent trim, fit 66x66, centre"
   }
 ]

@@ -1,0 +1,16 @@
+garrison_list 469 888 368 110 5
+garrison_list 909 888 161 60 5
+garrison_list 1135 888 161 110 5
+garrison_list 1361 888 161 110 5
+ROW dy_title Path to Victory Reikland
+ROW dy_title Mission Issued! Engage the Enemy
+ROW dy_title A Knock from Inside
+ROW dy_title Unit Recruited Keepers of the Pyre Emperor Karl Franz
+ROW dy_title Province Secured Province: Reikland
+ROW dy_title What’s on the Other Side?
+UNITS ulu_black_grail_knight,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_main_emp_inf_crossbowmen
+REVIEW wh3_main_combi_region_ubersreik wh_main_emp_empire blackgrail blackgrail nil nil 0 nil 65800
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+
+CROP 241x198+1449+1095

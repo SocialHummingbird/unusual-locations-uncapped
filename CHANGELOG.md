@@ -1,5 +1,17 @@
 # Unusual Locations Uncapped
 
+## r2.9 · Keepers of the Pyre · 29 December 2026
+
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.9) · [Recruitment and saves](preview/evidence/native/README.md) · [Artwork checks](preview/evidence/full-art/README.md) · [Offline gallery](workshop/r2.9/preview.html)
+
+**Keep a copy of your save before upgrading.** Loading an r2.8 campaign removes the old training upgrades from Unusual Locations. Your regiments keep their ranks and faction upgrades. Existing units and characters won’t receive the new training retrospectively.
+
+- The province supplying a local order determines the regiment’s training. Some locations teach newly recruited Lords and Heroes traits that benefit their armies. The Fightin’ Pit counts completed local orders for melee infantry.
+- Burn the Black Coach to unlock the Keepers of the Pyre. You can still hire them after losing the town. The Witch Hunter and the priests of Sigmar and Ulric stay behind to defend the remains.
+- The Carrion Exchange lets you sell each wagon or take one of three Magic Standards. Dismissing the Second Muster earns you the Quartermaster’s Ledger.
+- The Last Loaf, the Crooked Observatory, the Shrine of Stromfels and the Gnoblar Scrapheap have revised events and tooltips. The [campaign guide](preview/README.md#locations-110) gives away the outcomes.
+- Compared with r2.8, 66 locations have new discovery paintings and building icons. The Black Grail Knight, the Crag-Eater, Da Last Lap Ladz and the Keepers have new or revised cards. Each of the five regiments appears in battle immediately after its location in the gallery.
+
 ## r2.8 · Four new sets of illustrations · 28 December 2026
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.8) · [In-game checks](preview/evidence/vanilla-pilot/README.md) · [Offline gallery](workshop/r2.8/preview.html) · [Artwork](art/README.md)

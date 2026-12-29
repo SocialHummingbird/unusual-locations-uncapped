@@ -1,0 +1,143 @@
+battle boot table table table
+request x view
+
+layout 1 1 wh_main_grn_cha_orc_warboss_0 175 -32 1 269 0
+layout 1 2 wh_main_grn_inf_goblin_spearmen 146 -152 29 267 0
+layout 1 3 wh_main_grn_inf_goblin_spearmen 145 -121 29 267 0
+layout 1 4 wh_main_grn_inf_goblin_spearmen 144 -89 29 267 0
+layout 1 5 wh_main_grn_inf_orc_boyz 147 -53 40 267 0
+layout 1 6 wh_main_grn_inf_orc_boyz 147 -8 40 267 0
+layout 1 7 wh_main_grn_inf_orc_boyz 146 35 40 267 0
+layout 1 8 wh_main_grn_inf_orc_boyz 146 80 40 267 0
+layout 1 9 wh_main_grn_inf_orc_boyz 182 138 40 267 0
+layout 1 10 wh_main_grn_mon_giant 177 -9 4 269 0
+layout 1 11 wh_main_grn_mon_giant 177 -155 4 269 0
+layout 1 12 wh_main_grn_mon_giant 177 9 4 269 0
+layout 1 13 wh_main_grn_mon_giant 177 -137 4 269 0
+layout 1 14 wh_main_grn_mon_giant 176 27 4 269 0
+layout 1 15 wh_main_grn_mon_trolls 180 -109 32 267 0
+layout 1 16 wh_main_grn_mon_trolls 180 60 32 267 0
+layout 1 17 wh_main_grn_mon_trolls 181 -71 32 267 0
+layout 1 18 wh_main_grn_mon_trolls 180 92 32 267 0
+layout 2 1 wh_main_emp_cha_general_0 -198 27 1 89 0
+layout 2 2 wh_main_emp_inf_halberdiers -146 127 29 87 0
+layout 2 3 wh_main_emp_inf_swordsmen -146 66 29 87 0
+layout 2 4 wh_main_emp_inf_swordsmen -146 34 29 87 0
+layout 2 5 wh_main_chs_cav_chaos_chariot -173 117 32 87 0
+layout 2 6 wh_main_emp_cav_empire_knights -181 -49 40 87 0
+layout 2 7 wh_main_emp_cav_empire_knights -181 77 40 87 0
+layout 2 8 wh_main_brt_cav_pegasus_knights -109 96 41 87 0
+layout 2 9 wh_main_vmp_mon_fell_bats -114 41 33 87 0
+layout 2 10 wh_main_emp_art_mortar -199 10 20 87 380
+layout 2 11 wh_main_emp_inf_spearmen_0 -146 -74 23 87 0
+layout 2 12 wh_main_emp_inf_spearmen_0 -146 97 23 87 0
+layout 2 13 wh_main_emp_inf_spearmen_0 -145 -99 23 87 0
+layout 2 14 wh_main_emp_inf_swordsmen -146 6 23 87 0
+layout 2 15 wh_main_emp_inf_swordsmen -146 -20 23 87 0
+layout 2 16 wh_main_emp_inf_swordsmen -146 -45 23 87 0
+layout 2 17 wh_main_emp_inf_crossbowmen -174 16 23 87 160
+finished
+request x action
+
+ACADEMY Defence-repeat 12500
+D 2 1 1 wh_main_emp_cha_general_0 1019 1 1 4068 125 55 55 70 40 430 - - - - - - - resistance_missile=+15%,resistance_magic=+15%,encourages=yes,immune_to_psychology=yes,wh3_main_unit_passive_single_entity=yes 290 140 - - - - -
+T 1 wh_main_emp_cha_general_0 0 34 nil melee_attack=Flaming Attacks,melee_attack=Magical Attacks,melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+CHECK 1 immune_to_psychology wh3_main_unit_passive_single_entity
+D 2 1 2 wh_main_emp_inf_halberdiers 1020 2 120 8760 70 26 42 70 8 28 - - - - - - - resistance_magic=+15%,charge_defense_vs_large=yes,immune_to_psychology=yes,charge_reflection=yes 8 20 - - - - -
+T 2 wh_main_emp_inf_halberdiers 0 30 nil weapon_damage=Armour Piercing,weapon_damage=Bonus vs. Large,Bonus vs. Large: 21
+CHECK 2 immune_to_psychology
+D 2 1 3 wh_main_emp_inf_swordsmen 1021 3 120 8280 70 32 32 60 14 28 - - - - - - - resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+T 3 wh_main_emp_inf_swordsmen 0 30 nil weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+CHECK 3 immune_to_psychology
+D 2 1 4 wh_main_emp_inf_swordsmen 1022 4 120 8280 70 32 32 70 14 28 - - - - - - - resistance_magic=+15%,immune_to_psychology=yes 21 7 - - - - -
+T 4 wh_main_emp_inf_swordsmen 0 30 nil weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+CHECK 4 immune_to_psychology
+D 2 1 5 wh_main_chs_cav_chaos_chariot 1023 5 8 5736 150 22 28 70 76 40 - - - - - - - resistance_magic=+15%,immune_to_psychology=yes 29 11 - - - - -
+T 5 wh_main_chs_cav_chaos_chariot 0 109.19999694824 nil weapon_damage=Bonus vs. Infantry,weapon_damage=Bonus vs. Large,Bonus vs. Infantry: 18
+CHECK 5 immune_to_psychology
+D 2 1 6 wh_main_emp_cav_empire_knights 1024 6 60 6480 150 26 30 70 48 30 - - - - - - - resistance_magic=+15%,immune_to_psychology=yes 21 9 - - - - -
+T 6 wh_main_emp_cav_empire_knights 0 109.19999694824 nil weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+CHECK 6 immune_to_psychology
+D 2 1 7 wh_main_emp_cav_empire_knights 1025 7 60 6480 150 26 30 80 72 30 - - - - - - - resistance_magic=+15%,immune_to_psychology=yes 21 9 - - - - -
+T 7 wh_main_emp_cav_empire_knights 0 109.19999694824 nil weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+CHECK 7 immune_to_psychology
+D 2 1 8 wh_main_brt_cav_pegasus_knights 1026 8 24 6264 120 36 32 75 75 56 - - - - - - - resistance_magic=+15%,guerrilla_deploy=yes,immune_to_psychology=yes,flying=yes,knight=yes 42 14 - - - - -
+T 8 wh_main_brt_cav_pegasus_knights 0 168 nil weapon_damage=Bonus vs. Large,Bonus vs. Large: 20,armour=Shielded
+CHECK 8 guerrilla_deploy,immune_to_psychology
+D 2 1 9 wh_main_vmp_mon_fell_bats 1027 9 60 4200 40 19 44 30 6 26 - - - - - - - resistance_magic=+15%,causes_fear=yes,guerrilla_deploy=yes,immune_to_psychology=yes,undead=yes,flying=yes,wh_main_unit_passive_unstable=yes,wh_main_unit_passive_unstable_mark_ii=yes 20 6 - - - - -
+T 9 wh_main_vmp_mon_fell_bats 0 132 nil weapon_damage=Bonus vs. Large,Bonus vs. Large: 5
+CHECK 9 guerrilla_deploy,immune_to_psychology wh_main_unit_passive_unstable,wh_main_unit_passive_unstable_mark_ii
+D 2 1 10 wh_main_emp_art_mortar 1028 10 44 4356 60 10 6 50 5 24 22 108.42105102539 - - - - - resistance_magic=+15%,can_siege=yes,cant_run=yes,immune_to_psychology=yes 21 3 100 30 60 16 19.0
+T 10 wh_main_emp_art_mortar 380 20 380 weapon_damage=Bonus vs. Large,Bonus vs. Large: 5
+CHECK 10 immune_to_psychology
+D 2 1 11 wh_main_emp_inf_spearmen_0 1029 11 91 6279 70 20 34 60 4 25 - - - - - - - charge_defense_vs_large=yes,charge_reflection=yes 19 6 - - - - -
+T 11 wh_main_emp_inf_spearmen_0 0 30 nil weapon_damage=Bonus vs. Large,Bonus vs. Large: 15
+CHECK 11
+D 2 1 12 wh_main_emp_inf_spearmen_0 1030 12 91 6279 70 20 34 60 4 25 - - - - - - - charge_defense_vs_large=yes,charge_reflection=yes 19 6 - - - - -
+T 12 wh_main_emp_inf_spearmen_0 0 30 nil weapon_damage=Bonus vs. Large,Bonus vs. Large: 15
+CHECK 12
+D 2 1 13 wh_main_emp_inf_spearmen_0 1031 13 91 6279 70 20 34 60 4 25 - - - - - - - charge_defense_vs_large=yes,charge_reflection=yes 19 6 - - - - -
+T 13 wh_main_emp_inf_spearmen_0 0 30 nil weapon_damage=Bonus vs. Large,Bonus vs. Large: 15
+CHECK 13
+D 2 1 14 wh_main_emp_inf_swordsmen 1032 14 91 6279 70 32 32 60 14 28 - - - - - - - - 21 7 - - - - -
+T 14 wh_main_emp_inf_swordsmen 0 30 nil armour=Shielded
+CHECK 14
+D 2 1 15 wh_main_emp_inf_swordsmen 1033 15 91 6279 70 32 32 60 14 28 - - - - - - - - 21 7 - - - - -
+T 15 wh_main_emp_inf_swordsmen 0 30 nil armour=Shielded
+CHECK 15
+D 2 1 16 wh_main_emp_inf_swordsmen 1034 16 91 6279 70 32 32 60 14 28 - - - - - - - - 21 7 - - - - -
+T 16 wh_main_emp_inf_swordsmen 0 30 nil armour=Shielded
+CHECK 16
+D 2 1 17 wh_main_emp_inf_crossbowmen 1035 17 68 4692 60 14 17 50 4 24 22 18.461538314819 - - - - - - 21 3 18 6 - - 13.0
+T 17 wh_main_emp_inf_crossbowmen 160 33 160
+CHECK 17
+finished
+request x freeze
+
+held 2 1 function
+finished
+request x action
+
+D 1 1 11 wh_main_grn_mon_giant 1011 11 1 12620 50 65 30 100 40 700 - - - - - - - resistance_missile=+15%,can_siege=yes,causes_fear=yes,causes_terror=yes,wallbreaker=yes,wh3_main_unit_passive_single_entity=yes 200 500 - - - - -
+GIANTS 11 true true
+D 1 1 12 wh_main_grn_mon_giant 1012 12 1 12620 50 65 30 100 40 700 - - - - - - - resistance_missile=+15%,can_siege=yes,causes_fear=yes,causes_terror=yes,wallbreaker=yes,wh3_main_unit_passive_single_entity=yes 200 500 - - - - -
+GIANTS 12 true true
+finished
+request x action
+
+FAR 24100
+TERROR 24100 3 true false false -16.800001144409 117.74000549316 70
+TERROR 24100 14 false false false -16.775148391724 -117.4390411377 70
+finished
+request x action
+
+NEAR 29600
+TERROR 29600 3 true false false -16.800001144409 117.74000549316 60
+TERROR 29600 14 false false false -16.733545303345 -117.32483673096 52
+GIANT 11 9 117 false
+GIANT 12 9 -117 false
+finished
+request x action
+
+STILL 52600
+TERROR 52600 3 true false false -16.800001144409 117.74000549316 60
+TERROR 52600 14 false false false -16.669403076172 -117.26105499268 52
+RIDE 1 wh_main_emp_cha_general_0 3.4000000953674 true melee_attack=Flaming Attacks,melee_attack=Magical Attacks,melee_attack=ui/Battle UI/ability_icons/wh_main_unit_contact_poison.png,weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+RIDE 3 wh_main_emp_inf_swordsmen 3 true weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+RIDE 5 wh_main_chs_cav_chaos_chariot 10.920000076294 true weapon_damage=Bonus vs. Infantry,weapon_damage=Bonus vs. Large,Bonus vs. Infantry: 18
+RIDE 6 wh_main_emp_cav_empire_knights 10.920000076294 true weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+RIDE 7 wh_main_emp_cav_empire_knights 10.920000076294 true weapon_damage=Bonus vs. Large,Bonus vs. Large: 5,armour=Shielded
+RIDE 8 wh_main_brt_cav_pegasus_knights 16.799999237061 true weapon_damage=Bonus vs. Large,Bonus vs. Large: 20,armour=Shielded
+RIDE 9 wh_main_vmp_mon_fell_bats 13.200000762939 true weapon_damage=Bonus vs. Large,Bonus vs. Large: 5
+RIDE 13 wh_main_emp_inf_spearmen_0 3 false weapon_damage=Bonus vs. Large,Bonus vs. Large: 15
+RIDE 14 wh_main_emp_inf_swordsmen 3 false armour=Shielded
+finished
+request x action
+
+WITHDRAWN 58800
+TERROR 58800 3 true false false -16.800001144409 117.74000549316 65
+TERROR 58800 14 false false false -16.668193817139 -117.27827453613 65
+finished
+request x route
+
+finished

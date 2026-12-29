@@ -426,16 +426,11 @@ do
         end
     end
     function fifth.trained(ctx)
-        if not current("pit") and not current("pilgrims") and not current("refugees") then return end
+        if not current("pit") then return end
         local u=ctx:unit()
         if not u:has_force_commander() then return end
         local c=u:force_commander()
         if not c:has_region() or u:military_force():is_armed_citizenry() then return end
-        local p=in_province("pilgrims",c)
-        if p and p.phase=="chapel" then batch.upgrade(u,"ulu_lance") end
-        local h=in_province("refugees",c)
-        if h and h.phase=="charter_def" then batch.upgrade(u,"ulu_venom")
-        elseif h and h.phase=="charter_wef" then batch.upgrade(u,"ulu_path") end
         local s,r=in_province("pit",c)
         if not s or u:recruitment_source_key()~="province_recruitment" or u:unit_caste()~="melee_infantry" then return end
         local id=tostring(u:command_queue_index())
@@ -446,7 +441,6 @@ do
         local ranks=math.min(s.count==0 and 5 or 2,9-u:experience_level())
         if ranks>0 then cm:add_experience_to_unit(u,ranks) end
         if s.count==0 then
-            batch.upgrade(u,"ulu_champion")
             if not s.winner then
                 s.winner=true
                 fourth.award(s)

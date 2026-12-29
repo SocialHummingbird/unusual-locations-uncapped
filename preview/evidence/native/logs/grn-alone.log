@@ -1,0 +1,376 @@
+first tick wh_main_grn_greenskins
+GAME wh_main_grn_greenskins 1 wh3_main_combi_region_eagle_eyries 6000 trial
+served 467
+144 wh_main_grn_grimgor_ironhide wh3_main_combi_region_eagle_eyries false 974 679
+OWN wh3_main_combi_region_eagle_eyries wh_main_grn_greenskins
+0 wh_main_grn_settlement_minor_2
+1 wh_main_grn_military_1
+2 empty
+3 empty
+START wh3_main_combi_region_eagle_eyries 144
+province wh3_main_combi_region_gorger_rock wh3_main_ogr_fulg
+province wh3_main_combi_region_black_fang wh3_main_ogr_fulg
+province wh3_main_combi_region_eagle_eyries wh_main_grn_greenskins
+province wh3_main_combi_region_karak_vrag wh3_main_ogr_fulg
+CURRENCY grn_waaagh 51
+CURRENCY grn_salvage 30
+UNIT 144 663 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+UNIT 144 664 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+UNIT 144 666 wh_main_grn_inf_orc_boyz  0 30,28,25,65,31,20,34,-,-,-,-,-,- 0
+ok
+UNIT 144 663 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 663 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 663 wh2_dlc15_grn_upgrade_reinforced_weapon false 30
+UNIT 144 664 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 664 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 664 wh2_dlc15_grn_upgrade_reinforced_weapon false 30
+ok
+ok
+CURRENCY grn_salvage 250
+ok
+ACCEPT
+button_recruitment 974 1163 55 55 active
+UNIT 144 663 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 663 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 663 wh2_dlc15_grn_upgrade_reinforced_weapon false 30
+UNIT 144 664 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 664 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 664 wh2_dlc15_grn_upgrade_reinforced_weapon false 30
+ok
+ok
+SAVED grn-start
+CLICK ^button_recruitment$ 1 button_recruitment active 974 1163
+ok
+wh3_main_grn_inf_orc_boyz_spear_shield_recruitable 789 714 87 184 active
+wh_main_grn_inf_orc_boyz_recruitable 870 714 87 184 active
+wh3_main_grn_inf_goblins_sword_shield_recruitable 951 714 87 184 active
+wh_dlc06_grn_inf_squig_herd_0_recruitable 1032 714 87 184 active
+wh2_dlc15_grn_veh_snotling_pump_wagon_0_recruitable 1113 714 87 184 active
+QUEUE 1 0 0 61000
+ok
+wh3_main_grn_inf_orc_boyz_spear_shield_recruitable 789 714 87 184 active
+CLICK spear_shield_recruitable$ 1 wh3_main_grn_inf_orc_boyz_spear_shield_recruitable active 789 714
+ok
+QUEUE 1 1 0 60572
+SITE wh3_main_combi_region_eagle_eyries ice ice 0
+PHASE ice thaw wh3_main_combi_region_eagle_eyries
+wh3_main_grn_inf_orc_boyz_spear_shield_recruitable 789 714 87 184 active
+ok
+CLICK ^button_recruitment$ 1 button_recruitment selected 974 1163
+ok
+ACCEPT
+CLICK ^button_recruitment$ 1 button_recruitment active 974 1163
+ok
+wh3_main_grn_inf_orc_boyz_spear_shield_recruitable 789 714 87 184 hover
+CLICK spear_shield_recruitable$ 1 wh3_main_grn_inf_orc_boyz_spear_shield_recruitable hover 789 714
+ok
+wh3_main_grn_inf_orc_boyz_spear_shield_recruitable 789 714 87 184 hover
+CLICK spear_shield_recruitable$ 1 wh3_main_grn_inf_orc_boyz_spear_shield_recruitable hover 789 714
+QUEUE 1 2 0 60144
+ok
+QUEUE 1 3 0 59716
+QueuedLandUnit 0 1268 1022 60 130 queued
+QueuedLandUnit 1 1328 1022 60 130 queued
+QueuedLandUnit 2 1388 1022 60 130 queued
+CLICK ^button_recruitment$ 1 button_recruitment selected 974 1163
+ok
+ok
+SAVED grn-orders
+player wh_main_grn_greenskins 1
+ok
+button_end_turn 2017 1050 95 95 active
+ok
+ENDTURN 1 wh_main_grn_greenskins
+COMPLETED 2 wh3_main_grn_inf_orc_boyz_spear_shield 9207 province_recruitment 0
+COMPLETED 2 wh3_main_grn_inf_orc_boyz_spear_shield 9208 province_recruitment 0
+LOCALTURN 2 wh_main_grn_greenskins
+REVIEW wh3_main_combi_region_eagle_eyries wh_main_grn_greenskins ice thaw nil nil 0 nil 61277
+ok
+UNIT 144 663 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 663 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 663 wh2_dlc15_grn_upgrade_reinforced_weapon false 30
+UNIT 144 664 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 664 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 664 wh2_dlc15_grn_upgrade_reinforced_weapon false 30
+UNIT 144 9207 wh3_main_grn_inf_orc_boyz_spear_shield province_recruitment 0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 9207 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 9207 wh2_dlc15_grn_upgrade_reinforced_weapon false 30
+UNIT 144 9208 wh3_main_grn_inf_orc_boyz_spear_shield province_recruitment 0 30,20,28,75,31,12,29,-,-,-,-,-,- 0
+OFFER 9208 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 9208 wh2_dlc15_grn_upgrade_reinforced_weapon false 30
+QUEUE 2 1 0 61277
+CURRENCY grn_salvage 250
+ok
+LandUnit 0 728 1022 wh_main_grn_cha_grimgor_ironhide nil
+LandUnit 1 788 1022 wh_main_grn_inf_black_orcs nil
+LandUnit 2 848 1022 wh3_main_grn_inf_orc_boyz_spear_shield nil
+LandUnit 3 908 1022 wh3_main_grn_inf_orc_boyz_spear_shield nil
+LandUnit 4 968 1022 wh3_main_grn_inf_orc_boyz_spear_shield nil
+LandUnit 5 1028 1022 wh3_main_grn_inf_orc_boyz_spear_shield nil
+LandUnit 6 1088 1022 wh_main_grn_inf_orc_boyz nil
+LandUnit 7 1148 1022 wh_main_grn_inf_goblin_archers nil
+LandUnit 8 1208 1022 wh_main_grn_inf_goblin_archers nil
+LandUnit 9 1268 1022 wh_main_grn_cav_orc_boar_boy_big_uns nil
+LandUnit 10 1328 1022 wh_main_grn_art_doom_diver_catapult nil
+warband_upgrades_docker 805 959 566 1 NewState
+button_purchase_unit_upgrades 1147 1163 55 55 active
+ok
+ok
+SAVED grn-thaw
+CLICK ^button_purchase_unit_upgrades$ 1 button_purchase_unit_upgrades active 1147 1163
+ok
+CcoUnitPurchasableEffectRecordwh2_dlc15_grn_upgrade_padded_shield 974 505 506 162 active
+CcoEffectwh2_dlc15_grn_upgrade_padded_shieldcharacter_to_character_own1.01 990 607 412 32 inactive
+button_purchase_unit_upgrades 1147 1163 55 55 selected
+ok
+scrap_upgrades 449 537 1278 508 NewState
+units_panel_scrap_upgrades 672 452 832 508 NewState
+tx_scrap_upgrades 1011 443 154 30 default
+scrap_upgrades_list_box 678 494 820 460 NewState
+scrap_upgrades_parent 956 494 538 444 NewState
+CcoUnitPurchasableEffectRecordwh2_dlc15_grn_upgrade_padded_shield 974 505 506 162 selected
+CcoEffectwh2_dlc15_grn_upgrade_padded_shieldcharacter_to_character_own1.01 990 607 412 32 inactive
+CcoUnitPurchasableEffectRecordwh2_dlc15_grn_upgrade_reinforced_weapon 974 679 506 194 inactive
+button_upgrade 690 847 274 51 active
+tx_unit_upgrades_incremental_cost 696 896 260 46 default
+warband_upgrades_docker 805 959 566 1 NewState
+scrap_upgrades_frame 788 1022 60 130 available
+scrap_upgrades_frame 848 1022 60 130 available
+scrap_upgrades_frame 908 1022 60 130 available
+scrap_upgrades_frame 968 1022 60 130 selected
+scrap_upgrades_frame 1028 1022 60 130 available
+scrap_upgrades_frame 1088 1022 60 130 available
+scrap_upgrades_frame 1148 1022 60 130 available
+scrap_upgrades_frame 1208 1022 60 130 available
+scrap_upgrades_frame 1268 1022 60 130 available
+scrap_upgrades_frame 1328 1022 60 130 available
+button_purchase_unit_upgrades 1147 1163 55 55 selected
+ok
+CURRENCY grn_salvage 230
+UNIT 144 663 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 663 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 663 wh2_dlc15_grn_upgrade_reinforced_weapon false 30
+UNIT 144 664 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 664 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 664 wh2_dlc15_grn_upgrade_reinforced_weapon false 30
+UNIT 144 9207 wh3_main_grn_inf_orc_boyz_spear_shield province_recruitment 0 30,20,28,65,31,12,29,-,-,-,-,-,- 1 wh2_dlc15_grn_upgrade_padded_shield
+OFFER 9207 wh2_dlc15_grn_upgrade_padded_shield false
+OFFER 9207 wh2_dlc15_grn_upgrade_reinforced_weapon false 60
+UNIT 144 9208 wh3_main_grn_inf_orc_boyz_spear_shield province_recruitment 0 30,20,28,75,31,12,29,-,-,-,-,-,- 0
+OFFER 9208 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 9208 wh2_dlc15_grn_upgrade_reinforced_weapon false 30
+ok
+CURRENCY grn_salvage 230
+ok
+CURRENCY grn_salvage 230
+UNIT 144 663 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 663 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 663 wh2_dlc15_grn_upgrade_reinforced_weapon false 30
+UNIT 144 664 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 664 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 664 wh2_dlc15_grn_upgrade_reinforced_weapon false 30
+UNIT 144 9207 wh3_main_grn_inf_orc_boyz_spear_shield province_recruitment 0 30,20,28,65,31,12,29,-,-,-,-,-,- 1 wh2_dlc15_grn_upgrade_padded_shield
+OFFER 9207 wh2_dlc15_grn_upgrade_padded_shield false
+OFFER 9207 wh2_dlc15_grn_upgrade_reinforced_weapon false 60
+UNIT 144 9208 wh3_main_grn_inf_orc_boyz_spear_shield province_recruitment 0 30,20,28,75,31,12,29,-,-,-,-,-,- 0
+OFFER 9208 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 9208 wh2_dlc15_grn_upgrade_reinforced_weapon false 30
+scrap_upgrades_frame 788 1022 60 130 available
+scrap_upgrades_frame 848 1022 60 130 available
+scrap_upgrades_frame 908 1022 60 130 available
+scrap_upgrades_frame 968 1022 60 130 selected
+scrap_upgrades_frame 1028 1022 60 130 selected
+scrap_upgrades_frame 1088 1022 60 130 available
+scrap_upgrades_frame 1148 1022 60 130 available
+scrap_upgrades_frame 1208 1022 60 130 available
+scrap_upgrades_frame 1268 1022 60 130 available
+scrap_upgrades_frame 1328 1022 60 130 available
+ok
+button_upgrade 690 847 274 51 inactive
+CcoUnitPurchasableEffectRecordwh2_dlc15_grn_upgrade_padded_shield 974 505 506 198 active
+CcoEffectwh2_dlc15_grn_upgrade_padded_shieldcharacter_to_character_own1.01 990 607 412 32 active
+CcoUnitAbilityDetailsCampaignUnit_9207wh2_dlc15_unit_passive_padded_shield_0 8 829 28 28 passive
+CURRENCY grn_salvage 230
+ok
+CLICK ^button_purchase_unit_upgrades$ 1 button_purchase_unit_upgrades selected 1147 1163
+ok
+CLICK ^button_purchase_unit_upgrades$ 1 button_purchase_unit_upgrades active 1147 1163
+ok
+button_upgrade 690 847 274 51 inactive
+CcoUnitPurchasableEffectRecordwh2_dlc15_grn_upgrade_padded_shield 974 505 506 198 selected
+CcoEffectwh2_dlc15_grn_upgrade_padded_shieldcharacter_to_character_own1.01 990 607 412 32 active
+CURRENCY grn_salvage 230
+ok
+button_upgrade 690 847 274 51 inactive
+scrap_upgrades_frame 788 1022 60 130 available
+scrap_upgrades_frame 848 1022 60 130 available
+scrap_upgrades_frame 908 1022 60 130 available
+scrap_upgrades_frame 1028 1022 60 130 selected
+scrap_upgrades_frame 1088 1022 60 130 available
+scrap_upgrades_frame 1148 1022 60 130 available
+scrap_upgrades_frame 1208 1022 60 130 available
+scrap_upgrades_frame 1268 1022 60 130 available
+scrap_upgrades_frame 1328 1022 60 130 available
+ok
+button_upgrade 690 847 274 51 active
+CLICK ^button_upgrade$ 1 button_upgrade active 690 847
+ok
+CURRENCY grn_salvage 210
+UNIT 144 663 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 663 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 663 wh2_dlc15_grn_upgrade_reinforced_weapon false 30
+UNIT 144 664 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 664 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 664 wh2_dlc15_grn_upgrade_reinforced_weapon false 30
+UNIT 144 9207 wh3_main_grn_inf_orc_boyz_spear_shield province_recruitment 0 30,20,28,65,31,12,29,-,-,-,-,-,- 1 wh2_dlc15_grn_upgrade_padded_shield
+OFFER 9207 wh2_dlc15_grn_upgrade_padded_shield false
+OFFER 9207 wh2_dlc15_grn_upgrade_reinforced_weapon false 60
+UNIT 144 9208 wh3_main_grn_inf_orc_boyz_spear_shield province_recruitment 0 30,20,28,75,31,12,29,-,-,-,-,-,- 1 wh2_dlc15_grn_upgrade_padded_shield
+OFFER 9208 wh2_dlc15_grn_upgrade_padded_shield false
+OFFER 9208 wh2_dlc15_grn_upgrade_reinforced_weapon false 60
+ERROR [string "local log=......"]:651: attempt to call method 'force_research_technology' (a nil value)
+UNIT 144 663 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 663 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 663 wh2_dlc15_grn_upgrade_reinforced_weapon false 30
+UNIT 144 664 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 664 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 664 wh2_dlc15_grn_upgrade_reinforced_weapon false 30
+UNIT 144 9207 wh3_main_grn_inf_orc_boyz_spear_shield province_recruitment 0 30,20,28,65,31,12,29,-,-,-,-,-,- 1 wh2_dlc15_grn_upgrade_padded_shield
+OFFER 9207 wh2_dlc15_grn_upgrade_padded_shield false
+OFFER 9207 wh2_dlc15_grn_upgrade_reinforced_weapon false 60
+UNIT 144 9208 wh3_main_grn_inf_orc_boyz_spear_shield province_recruitment 0 30,20,28,75,31,12,29,-,-,-,-,-,- 1 wh2_dlc15_grn_upgrade_padded_shield
+OFFER 9208 wh2_dlc15_grn_upgrade_padded_shield false
+OFFER 9208 wh2_dlc15_grn_upgrade_reinforced_weapon false 60
+CcoUnitPurchasableEffectRecordwh2_dlc15_grn_upgrade_reinforced_weapon 974 679 506 194 inactive
+ok
+CLICK ^button_purchase_unit_upgrades$ 1 button_purchase_unit_upgrades selected 1147 1163
+ok
+CLICK ^button_purchase_unit_upgrades$ 1 button_purchase_unit_upgrades active 1147 1163
+ok
+UNIT 144 663 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 663 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 663 wh2_dlc15_grn_upgrade_reinforced_weapon true 30
+UNIT 144 664 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 664 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 664 wh2_dlc15_grn_upgrade_reinforced_weapon true 30
+UNIT 144 9207 wh3_main_grn_inf_orc_boyz_spear_shield province_recruitment 0 30,20,28,65,31,12,29,-,-,-,-,-,- 1 wh2_dlc15_grn_upgrade_padded_shield
+OFFER 9207 wh2_dlc15_grn_upgrade_padded_shield false
+OFFER 9207 wh2_dlc15_grn_upgrade_reinforced_weapon true 60
+UNIT 144 9208 wh3_main_grn_inf_orc_boyz_spear_shield province_recruitment 0 30,20,28,75,31,12,29,-,-,-,-,-,- 1 wh2_dlc15_grn_upgrade_padded_shield
+OFFER 9208 wh2_dlc15_grn_upgrade_padded_shield false
+OFFER 9208 wh2_dlc15_grn_upgrade_reinforced_weapon true 60
+CcoUnitPurchasableEffectRecordwh2_dlc15_grn_upgrade_reinforced_weapon 974 679 506 162 active
+scrap_upgrades_frame 788 1022 60 130 available
+scrap_upgrades_frame 848 1022 60 130 available
+scrap_upgrades_frame 908 1022 60 130 available
+scrap_upgrades_frame 968 1022 60 130 available
+scrap_upgrades_frame 1028 1020 60 130 selected
+scrap_upgrades_frame 1088 1022 60 130 available
+scrap_upgrades_frame 1148 1022 60 130 available
+scrap_upgrades_frame 1208 1022 60 130 available
+scrap_upgrades_frame 1268 1022 60 130 available
+scrap_upgrades_frame 1328 1022 60 130 available
+ok
+scrap_upgrades_frame 788 1022 60 130 available
+scrap_upgrades_frame 848 1022 60 130 available
+scrap_upgrades_frame 908 1022 60 130 available
+scrap_upgrades_frame 968 1022 60 130 selected
+scrap_upgrades_frame 1028 1022 60 130 selected
+scrap_upgrades_frame 1088 1022 60 130 available
+scrap_upgrades_frame 1148 1022 60 130 available
+scrap_upgrades_frame 1208 1022 60 130 available
+scrap_upgrades_frame 1268 1022 60 130 available
+scrap_upgrades_frame 1328 1022 60 130 available
+button_upgrade 690 847 274 51 active
+ok
+CLICK ^button_upgrade$ 1 button_upgrade active 690 847
+ok
+CURRENCY grn_salvage 90
+UNIT 144 663 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 663 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 663 wh2_dlc15_grn_upgrade_reinforced_weapon true 30
+UNIT 144 664 wh3_main_grn_inf_orc_boyz_spear_shield  0 30,20,28,65,31,12,29,-,-,-,-,-,- 0
+OFFER 664 wh2_dlc15_grn_upgrade_padded_shield true 20
+OFFER 664 wh2_dlc15_grn_upgrade_reinforced_weapon true 30
+UNIT 144 9207 wh3_main_grn_inf_orc_boyz_spear_shield province_recruitment 0 30,20,28,65,31,12,33,-,-,-,-,-,- 2 wh2_dlc15_grn_upgrade_padded_shield,wh2_dlc15_grn_upgrade_reinforced_weapon
+OFFER 9207 wh2_dlc15_grn_upgrade_padded_shield false
+OFFER 9207 wh2_dlc15_grn_upgrade_reinforced_weapon false
+UNIT 144 9208 wh3_main_grn_inf_orc_boyz_spear_shield province_recruitment 0 30,20,28,75,31,12,33,-,-,-,-,-,- 2 wh2_dlc15_grn_upgrade_padded_shield,wh2_dlc15_grn_upgrade_reinforced_weapon
+OFFER 9208 wh2_dlc15_grn_upgrade_padded_shield false
+OFFER 9208 wh2_dlc15_grn_upgrade_reinforced_weapon false
+DETAIL 9208 112 attrition_immunity:Resilience,charge_defense_vs_large:Charge Defence vs. Large,hide_forest:Hide (forest),charge_reflection:Charge Reflection,wh2_dlc15_unit_passive_padded_shield:Padded Shields
+weapon_damage Base Weapon Damage: 26  Armour-Piercing Weapon Damage: 7  Bonus vs. Large: 14
+missile_damage_over_time -
+ok
+CLICK ^button_purchase_unit_upgrades$ 1 button_purchase_unit_upgrades selected 1147 1163
+ok
+ok
+SAVED grn-both
+CURRENCY grn_salvage 90
+QUEUE 2 1 0 61277
+SITE wh3_main_combi_region_eagle_eyries coach coach 0
+PHASE coach coach wh3_main_combi_region_eagle_eyries
+REVIEW wh3_main_combi_region_eagle_eyries wh_main_grn_greenskins coach coach coach ulu_coach 3 nil 61277
+ok
+ok
+REVIEW wh3_main_combi_region_eagle_eyries wh_main_grn_greenskins coach coach coach ulu_coach 3 nil 61277
+ok
+button_show_advice 56 2 38 38 active
+advice_interface 0 50 650 415 NewState
+advice_text_panel 107 63 370 160 NewState
+war.camp.advice.waaagh.info_001 15 245 378 774055424 header
+war.camp.advice.waaagh.info_002 15 293 378 774055424 default
+war.camp.advice.waaagh.info_003 15 429 378 774055424 default
+advisor_portrait_parent 0 50 230 187 NewState
+3D_advisor_portrait 16 63 158 158 NewState
+under_advisor_docker 13 465 1 2 NewState
+advisor_movie_docker 13 466 1 1 NewState
+ok
+choice_button 638 715 400 51 active
+choice_button 1138 715 400 51 active
+ok
+CLICK ^choice_button$ 2 choice_button active 1138 715
+ok
+REVIEW wh3_main_combi_region_eagle_eyries wh_main_grn_greenskins coach remains nil nil 3 nil 61277
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+CLICK ^button_mercenary_recruit_renown$ 1 button_mercenary_recruit_renown active 1033 1163
+ok
+ulu_emp_inf_keepers_of_the_pyre_mercenary 762 557 87 184 active
+ok
+CcoUnitBulletPointulu_sanctified_silver 13 463 257 20 positive
+bullet_point_parent 13 443 260 80 NewState
+CcoUnitBulletPointunbreakable 13 483 257 20 positive
+CcoUnitAbilityDetailsRecruitmentUnit_ulu_emp_inf_keepers_of_the_pyre_77_0_300_1200unbreakable_0 124 904 28 28 passive
+ok
+CLICK keepers_of_the_pyre_mercenary$ 1 ulu_emp_inf_keepers_of_the_pyre_mercenary hover 762 557
+ok
+CLICK ^button_hire_mercenary$ 1 button_hire_mercenary active 916 898
+ok
+COMPLETED 2 ulu_emp_inf_keepers_of_the_pyre 9213  0
+REVIEW wh3_main_combi_region_eagle_eyries wh_main_grn_greenskins coach remains nil nil 3 nil 60077
+RIGHT coach false 0 true
+POOL coach ulu_emp_inf_keepers_of_the_pyre
+UNIT 144 9213 ulu_emp_inf_keepers_of_the_pyre  0 40,42,36,100,36,14,32,15.555555343628,24,110,-,-,- 0
+DETAIL 9213 300 resistance_magic:Spell resistance: [[col:green]]+30%[[/col]],attrition_immunity:Resilience,guerrilla_deploy:Vanguard Deployment,hide_forest:Hide (forest),mounted_fire_move:Fire Whilst Moving,unbreakable:Unbreakable,ulu_light_the_pyre:Light the Pyre
+weapon_damage Base Weapon Damage: 24  Armour-Piercing Weapon Damage: 8
+missile_damage_over_time Base Missile Damage: 12  Armour-Piercing Missile Damage: 2  Reload Time: 9.0 seconds Damage value shown is damage over 10 seconds
+LandUnit 0 698 1022 wh_main_grn_cha_grimgor_ironhide nil
+LandUnit 1 758 1022 wh_main_grn_inf_black_orcs nil
+LandUnit 2 818 1022 wh3_main_grn_inf_orc_boyz_spear_shield nil
+LandUnit 3 878 1022 wh3_main_grn_inf_orc_boyz_spear_shield nil
+LandUnit 4 938 1022 wh3_main_grn_inf_orc_boyz_spear_shield nil
+LandUnit 5 998 1022 wh3_main_grn_inf_orc_boyz_spear_shield nil
+LandUnit 6 1058 1022 wh_main_grn_inf_orc_boyz nil
+LandUnit 7 1118 1022 wh_main_grn_inf_goblin_archers nil
+LandUnit 8 1178 1022 wh_main_grn_inf_goblin_archers nil
+LandUnit 9 1238 1022 ulu_emp_inf_keepers_of_the_pyre nil
+LandUnit 10 1298 1022 wh_main_grn_cav_orc_boar_boy_big_uns nil
+LandUnit 11 1358 1022 wh_main_grn_art_doom_diver_catapult nil
+ok
+CLICK ^button_mercenary_recruit_renown$ 1 button_mercenary_recruit_renown active 1033 1163
+ok
+ulu_emp_inf_keepers_of_the_pyre_mercenary 762 557 87 184 inactive
+ok
+ok
+SAVED grn-pyre

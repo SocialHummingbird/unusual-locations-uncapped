@@ -94,6 +94,7 @@ local function start(kind, region, marker)
     fifth.start(s, region)
     sixth.start(s, region)
     seventh.start(s, region)
+    batch.train_here(s, region)
     if kind == "crown" or kind == "exchange" then refresh_province(region) end
     return s
 end
@@ -117,8 +118,22 @@ local function active(s)
 end
 
 local function cleanup(s)
+    batch.stop_training(s)
     local label = counters[s.phase]
     if label then cm:remove_effect_bundle_from_region("ulu_" .. label, s.key) end
+    if s.arrears then
+        cm:remove_effect_bundle_from_region("ulu_arrears", s.key)
+        s.arrears = nil
+    end
+end
+
+local function apply_arrears(s, region)
+    if s.phase ~= "muster" or not s.arrears then return end
+    local effects = {{"wh_main_effect_public_order_base", "region_to_province_own", -5}}
+    if s.arrears == 2 then
+        effects[2] = {"wh3_main_effect_corruption_vampiric_buildings_bad", "region_to_region_own", 10}
+    end
+    region_effect(region, "arrears", 0, effects)
 end
 
 local changing = {}
@@ -158,7 +173,9 @@ local function forget(s)
     if (garrisons[s.phase] or fourth.garrisons[s.kind] or sixth.guards[s.phase]) and not changing[s.key] and vacant(s.key) then
         cm:callback(function() recount(s.key) end, 0.1)
     end
-    if s.kind == "crown" or s.kind == "exchange" then refresh_province(cm:get_region(s.key)) end
+    if s.kind == "crown" or s.kind == "exchange" or s.phase == "company" then
+        refresh_province(cm:get_region(s.key))
+    end
 end
 
 local function remove(region)
@@ -207,6 +224,7 @@ local function transform(s, phase)
     if ok then
         cleanup(s)
         s.phase = phase
+        batch.train_here(s, region)
     elseif vacant(s.key) then
         put(region, s.phase)
     end
