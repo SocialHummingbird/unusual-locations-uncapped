@@ -522,7 +522,7 @@
   "download_sha256": "d5948e067576e4bc46192b1fa16880f111689725417aa3de5ff3f992fe1817c2",
   "download_thumbnail_sha256": "cc64df1fc5e23a7738ebf3dac8d031d914e13ad060a2d41d42d8aeffe9e9006d",
   "download_verified_utc": "2026-12-29T07:23:49.2329644+00:00",
-  "verification_scope": "Steamworks and the public Steam API confirmed the public item, launcher tags, content manifest and collection membership. The subscribed pack and launcher thumbnail match the release. The cover and first slide are unchanged. The description identifies five regiments and explains the change to training in existing saves. The signed-out Workshop page shows 76 slides in the same order at all three display sizes. All 77 originals matched the uploaded files and all 231 display files loaded.",
+  "verification_scope": "Steamworks and the public Steam API confirmed the public item, launcher tags, content manifest and collection membership. The subscribed pack and launcher thumbnail match the release. The cover and first slide are unchanged. The description identifies five regiments and explains the change to training in existing saves. The signed-out Workshop page shows 76 slides in the same order at all three display sizes. All 77 originals matched the uploaded files and all 231 display files loaded. Public GitHub downloads matched the subscribed Steam pack and launcher thumbnail byte for byte. Both the offline gallery and the regiment screenshot archive matched the local files.",
   "steam_published_utc": "2026-12-27T09:24:20.569887+00:00",
   "public_page_verified": true,
   "public_details_api_verified": true,
@@ -631,5 +631,6 @@
       75,
       76
     ]
-  }
+  },
+  "github_verified_utc": "2026-12-29T07:30:36.314344+00:00"
 }
