@@ -1,10 +1,12 @@
 # Unusual Locations Uncapped · Campaign illustrations
 
-[Location briefs](LOCATION-BRIEFS.md) · [Card briefs](../GOAL-ART-OVERHAUL.md#all-eight-cards) · [r2.8 campaign checks](../preview/evidence/vanilla-pilot/README.md) · [r2.7 comparisons](../preview/evidence/art-overhaul/README.md) · [Workshop gallery](../workshop/r2.9/preview.html)
+[Location briefs](LOCATION-BRIEFS.md) · [Card briefs](../GOAL-ART-OVERHAUL.md#all-eight-cards) · [r2.8 campaign checks](../preview/evidence/vanilla-pilot/README.md) · [r2.7 comparisons](../preview/evidence/art-overhaul/README.md) · [Workshop gallery](../workshop/r2.10/preview.html)
 
 Each location has a discovery painting and a small black woodcut for its building slot. Select a picture in a batch index to see its full-size master. The seven batches also include nine unit cards, the Unslain Goat’s square portrait, three Magic Standard icons for The Carrion Exchange and the Ledger for The Second Muster. The Goat’s portrait and unit card each appear at two game paths, so the 154 designs below supply 156 PNGs. The pack also contains 15 skill icons and seven other ancillary icons.
 
-The [current campaign checks](../preview/evidence/full-art/README.md) show every discovery and building tooltip at 140% and 160%. Compared with r2.8, 66 locations have new paintings and woodcuts. Of those, the final review replaced 48 paintings, 48 woodcuts and the Black Grail Knight’s card. The other 57 designs passed the same review. The [r2.8 pilot](pilot/README.md) and its gallery are preserved.
+[The Locksmith](locksmith/README.md) adds a tenth unit card and five ability icons. The [full-size painting](locksmith/masters/locksmith.png) shows the hand from the Breeding Pits. In the [battle comparison](../preview/evidence/locksmith/pair.webp), The Locksmith is on the left and an ordinary Hell Pit Abomination is on the right.
+
+The [r2.9 campaign checks](../preview/evidence/full-art/README.md) show every discovery and building tooltip at 140% and 160%. Compared with r2.8, 66 locations have new paintings and woodcuts. Of those, the final review replaced 48 paintings, 48 woodcuts and the Black Grail Knight’s card. The other 57 designs passed the same review. The [r2.8 pilot](pilot/README.md) and its gallery are preserved.
 
 The pictures were made for this mod with the built-in OpenAI image generation tool. The [request record](full-requests.json) lists the actual inputs, their roles and the decisions for the redraws. It points to the earlier records for the designs we kept. Each design used two direct visual references from the installed game. Those originals, the comparisons and the discarded studies stay local. The seven archives contain the mod’s own artwork and supporting records.
 

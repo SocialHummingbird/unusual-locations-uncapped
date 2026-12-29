@@ -13,6 +13,7 @@ from locations import GOAT, JUDY, KEEPERS, KNIGHT, LAPS, LOCATIONS, LUNA, TRAM, 
 
 RELEASE = "6e2276d5a7333bb2c8b22030c6e1ba53bc9a3601fab195081deb39acbd0ce0cd"
 START = "f8447fbb0432180f77cc7134f7a7edd2c1aeccb8f7120a3ae91a8a19b2245281"
+REDRAW_PACK = "dist-preview/r2.9/uncapped_unusual_locations.pack"
 
 
 def before_redraw(root, files):

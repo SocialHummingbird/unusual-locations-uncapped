@@ -23,7 +23,7 @@ from records import SCHEMA
 from air_support import air_support
 from recruitment import DEFAULT_DATA, add_recruitment
 from fourth_records import PRIZES
-from locations import COMMUNITIES, WORKSHOP_IDLE, ENDOWMENT, TITHE, TRAINING, ABOMINATION
+from locations import COMMUNITIES, WORKSHOP_IDLE, ENDOWMENT, TITHE, TRAINING, ABOMINATION, LOCKSMITH
 
 SETTLEMENTS = (
     "wh3_dlc23_chd_factory", "wh3_dlc23_chd_outpost", "wh3_dlc23_chd_tower",
@@ -196,7 +196,7 @@ def build(folder=DEFAULT_DATA):
               f"local raid_price, pairs_of_units, recent = {INVESTIGATION_COST}, {PAIRS}, {RECENT}\n")
     config += (f"local idle_limit, endowment, tithe = {WORKSHOP_IDLE}, {ENDOWMENT}, {TITHE}\n"
                f"local field_chance, town_chance = {TRAINING[0]}, {TRAINING[1]}\n"
-               f'local prize_unit = "{ABOMINATION}"\n')
+               f'local prize_unit, legacy_prize = "{LOCKSMITH}", "{ABOMINATION}"\n')
     extra = config + "\n".join((HERE / name).read_text(encoding="utf-8")
                                for name in ("sites.lua", "coasts.lua", "batch2.lua", "training.lua", "third_sites.lua", "fourth_sites.lua", "fifth_sites.lua", "tooltips.lua", "expansion.lua", "armies.lua", "choices.lua", "batch3.lua", "muster.lua", "batch4.lua", "batch5.lua", "batch6.lua", "batch7.lua", "goat.lua", "glass.lua", "turns.lua", "campaign.lua"))
     assert extra.count("    -- CATALOGUE") == 1

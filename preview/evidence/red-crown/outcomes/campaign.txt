@@ -1,0 +1,434 @@
+--- Grunburg eligibility, staged conditions at 140% ---
+GATE crown neg wh3_main_combi_region_grunburg wh_main_sc_emp_empire climate_temperate true true 10 8
+GATE crown zero wh3_main_combi_region_grunburg wh_main_sc_emp_empire climate_temperate true false 10 8
+GATE crown tz10 wh3_main_combi_region_grunburg wh_main_sc_emp_empire climate_temperate true true 10 8
+GATE crown capital wh3_main_combi_region_altdorf wh_main_sc_emp_empire climate_temperate true false 10 8
+SEARCH crown 10 8 5 wh3_main_combi_region_grunburg
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+VALUE wh2_dlc16_effect_stealth_bonus 1
+VALUE wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+
+--- Staged campaign cases and decisions at 160% ---
+TURN 1 65800
+CAMP-STATE wh3_main_combi_region_grunburg inn false nil nil nil nil
+BUILDING wh_main_emp_settlement_minor_1 100
+CAMP-STATE wh3_main_combi_region_ubersreik blackgrail false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart untouched false nil nil nil nil
+GATE crown staged wh3_main_combi_region_grunburg wh_main_sc_emp_empire climate_temperate true true 10 8
+TEST no hero hero-count 0 request nil pending nil
+CAMP 122 wh_main_emp_empire wh3_main_combi_region_altdorf wh3_main_combi_province_reikland false true
+VALUE 122 wh2_dlc16_effect_stealth_bonus 1
+VALUE 122 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_eilhart wh3_main_combi_province_reikland true true
+VALUE 349 wh2_dlc16_effect_stealth_bonus 1
+VALUE 349 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+TURN 1 65800
+CAMP-STATE wh3_main_combi_region_grunburg crown false nil nil nil nil
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 100
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart nil false nil nil nil nil
+TURN 1 65800
+CAMP-STATE wh3_main_combi_region_grunburg crown false nil nil nil nil
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 100
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart nil false nil nil nil nil
+REMOVE dy_cost 10000 1726 985 70 29
+REMOVE button_remove  1797 971 55 55
+CAMP 122 wh_main_emp_empire wh3_main_combi_region_kemperbad wh3_main_combi_province_talabecland false true
+VALUE 122 wh2_dlc16_effect_stealth_bonus 1
+VALUE 122 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_kemperbad wh3_main_combi_province_talabecland true true
+VALUE 349 wh2_dlc16_effect_stealth_bonus 1
+VALUE 349 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+HERO 1075 wh3_main_combi_region_ubersreik false
+TEST other-region hero-count 1 request nil pending nil
+CAMP 122 wh_main_emp_empire wh3_main_combi_region_kemperbad wh3_main_combi_province_talabecland false false
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_kemperbad wh3_main_combi_province_talabecland true false
+CAMP 122 wh_main_emp_empire wh3_main_combi_region_grunburg wh3_main_combi_province_reikland false false
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_eilhart wh3_main_combi_province_reikland true false
+CAMP 122 wh_main_emp_empire wh3_main_combi_region_grunburg wh3_main_combi_province_reikland false true
+VALUE 122 wh2_dlc16_effect_stealth_bonus 1
+VALUE 122 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_eilhart wh3_main_combi_province_reikland true true
+VALUE 349 wh2_dlc16_effect_stealth_bonus 1
+VALUE 349 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+HERO 1075 wh3_main_combi_region_ubersreik true
+TEST embedded hero-count 1 request nil pending nil
+TURN 1 65800
+CAMP-STATE wh3_main_combi_region_grunburg crown false nil nil nil nil
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 100
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart nil false nil nil nil nil
+HERO 1075 wh3_main_combi_region_ubersreik true
+TEST embedded in owners army hero-count 1 request nil pending nil
+HERO 1075 wh3_main_combi_region_ubersreik true
+HERO 1076 wh3_main_combi_region_grunburg true
+TEST embedded in camp region hero-count 2 request nil pending nil
+ROLLS 5 ulu_rise rise
+TURN 1 65800
+CAMP-STATE wh3_main_combi_region_grunburg crown false ulu_rise rise wh3_main_combi_region_eilhart 1
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 100
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart nil false nil nil nil nil
+CLICK ^choice_button$ 2 choice_button active 542 725
+TURN 1 65800
+CAMP-STATE wh3_main_combi_region_grunburg crown true nil nil wh3_main_combi_region_eilhart 1
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false nil nil nil nil
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+CAMP 122 wh_main_emp_empire wh3_main_combi_region_grunburg wh3_main_combi_province_reikland false true
+VALUE 122 wh2_dlc16_effect_stealth_bonus 1
+VALUE 122 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+SAVED crown-spread
+TURN 1 65800
+CAMP-STATE wh3_main_combi_region_grunburg crown true nil nil wh3_main_combi_region_eilhart 1
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false nil nil nil nil
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+HERO 1075 wh3_main_combi_region_ubersreik true
+HERO 1076 wh3_main_combi_region_grunburg true
+TEST embedded hero-count 2 request nil pending nil
+TURN 1 65800
+CAMP-STATE wh3_main_combi_region_grunburg crown true nil nil wh3_main_combi_region_eilhart 1
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false nil nil nil nil
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+GOLD 1999
+GATE crown blocked wh3_main_combi_region_ubersreik wh_main_sc_emp_empire climate_temperate true false 10 8
+HERO 1075 wh3_main_combi_region_ubersreik true
+HERO 1076 wh3_main_combi_region_grunburg true
+HERO 1078 wh3_main_combi_region_grunburg false
+TEST trigger hero-count 3 request investigate pending nil
+TURN 1 1999
+CAMP-STATE wh3_main_combi_region_grunburg crown true nil nil nil 1
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false nil nil nil nil
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+HERO 1075 wh3_main_combi_region_ubersreik true
+HERO 1076 wh3_main_combi_region_grunburg true
+HERO 1078 wh3_main_combi_region_grunburg false
+TEST trigger hero-count 3 request investigate pending nil
+TURN 1 1999
+CAMP-STATE wh3_main_combi_region_grunburg crown true ulu_investigate_no0 investigate wh3_main_combi_region_ubersreik 1
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false nil nil nil nil
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+CLICK ^choice_button$ 2 choice_button active 1042 735
+TURN 1 1999
+CAMP-STATE wh3_main_combi_region_grunburg nil false nil nil nil nil
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik crown true nil nil nil nil
+DEFENDER wh3_main_combi_region_ubersreik wh_dlc03_bst_inf_ungor_herd_1 2
+CAMP-STATE wh3_main_combi_region_eilhart crown false nil nil nil nil
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+TURN 1 1999
+CAMP-STATE wh3_main_combi_region_grunburg nil false nil nil nil nil
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik crown true nil nil nil nil
+DEFENDER wh3_main_combi_region_ubersreik wh_dlc03_bst_inf_ungor_herd_1 2
+CAMP-STATE wh3_main_combi_region_eilhart crown false nil nil nil nil
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+GOLD 2000
+HERO 1075 wh3_main_combi_region_ubersreik true
+HERO 1076 wh3_main_combi_region_grunburg true
+HERO 1078 wh3_main_combi_region_grunburg false
+TEST trigger hero-count 3 request investigate pending nil
+TURN 1 2000
+CAMP-STATE wh3_main_combi_region_grunburg crown false ulu_investigate_no1 investigate nil 1
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart nil false nil nil nil nil
+CLICK ^choice_button$ 2 choice_button active 542 735
+TURN 1 0
+CAMP-STATE wh3_main_combi_region_grunburg nil false nil nil nil nil
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart nil false nil nil nil nil
+TURN 1 0
+CAMP-STATE wh3_main_combi_region_grunburg nil false nil nil nil nil
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart nil false nil nil nil nil
+TURN 1 0
+CAMP-STATE wh3_main_combi_region_grunburg nil false nil nil nil nil
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart nil false nil nil nil nil
+GOLD 6500
+HERO 1075 wh3_main_combi_region_ubersreik true
+HERO 1076 wh3_main_combi_region_grunburg true
+HERO 1078 wh3_main_combi_region_grunburg false
+TEST trigger hero-count 3 request investigate pending nil
+TURN 1 6500
+CAMP-STATE wh3_main_combi_region_grunburg crown false ulu_investigate investigate wh3_main_combi_region_eilhart 1
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart nil false nil nil nil nil
+CLICK ^choice_button$ 2 choice_button active 1042 735
+TURN 1 6500
+CAMP-STATE wh3_main_combi_region_grunburg nil false nil nil nil nil
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false nil nil nil nil
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+ROLLS 78 ulu_rise_no0 rise
+TURN 1 6500
+CAMP-STATE wh3_main_combi_region_grunburg crown false ulu_rise_no0 rise nil 1
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart nil false nil nil nil nil
+CLICK ^choice_button$ 2 choice_button active 1042 725
+TURN 1 6500
+CAMP-STATE wh3_main_combi_region_grunburg nil false nil nil nil nil
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart nil false nil nil nil nil
+FOE wh2_dlc13_bst_beastmen_invasion 1090 wh2_twa04_bst_great_bray_shaman_wild wh3_main_combi_region_grunburg true
+FOE UNIT wh2_twa04_bst_cha_great_bray_shaman_wild_0
+FOE UNIT wh_main_chs_inf_chaos_marauders_0
+FOE UNIT wh_main_chs_inf_chaos_marauders_0
+FOE UNIT wh_main_chs_inf_chaos_marauders_0
+FOE UNIT wh_main_chs_inf_chaos_marauders_0
+FOE UNIT wh_main_chs_inf_chaos_marauders_0
+FOE UNIT wh_main_chs_inf_chaos_marauders_0
+FOE UNIT wh_main_chs_inf_chaos_marauders_0
+FOE UNIT wh_dlc03_bst_inf_ungor_herd_1
+FOE UNIT wh_dlc03_bst_inf_ungor_herd_1
+FOE UNIT wh_dlc03_bst_inf_ungor_herd_1
+FOE UNIT wh_dlc03_bst_inf_ungor_herd_1
+FOE UNIT wh_dlc03_bst_inf_ungor_herd_1
+FOE UNIT wh_dlc03_bst_inf_ungor_herd_1
+FOE UNIT wh_dlc03_bst_inf_ungor_herd_1
+FOE UNIT wh2_dlc17_bst_mon_jabberslythe_0
+TURN 1 6500
+CAMP-STATE wh3_main_combi_region_grunburg nil false nil nil nil nil
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart nil false nil nil nil nil
+CAMP 122 wh_main_emp_empire wh3_main_combi_region_grunburg wh3_main_combi_province_reikland false false
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_eilhart wh3_main_combi_province_reikland true false
+SIEGE false
+
+--- Reload and movement at 140% ---
+TURN 1 65800
+CAMP-STATE wh3_main_combi_region_grunburg crown true nil nil wh3_main_combi_region_eilhart 1
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false nil nil nil nil
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+CAMP 122 wh_main_emp_empire wh3_main_combi_region_grunburg wh3_main_combi_province_reikland false true
+VALUE 122 wh2_dlc16_effect_stealth_bonus 1
+VALUE 122 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_eilhart wh3_main_combi_province_reikland true true
+VALUE 349 wh2_dlc16_effect_stealth_bonus 1
+VALUE 349 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+TURN 1 65800
+CAMP-STATE wh3_main_combi_region_grunburg crown true nil nil wh3_main_combi_region_eilhart 1
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false nil nil nil nil
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+REMOVE dy_cost 10000 1370 1093 70 29
+REMOVE button_remove  1441 1079 55 55
+REMOVE dy_cost 10000 1822 1093 70 29
+REMOVE button_remove  1893 1079 55 55
+ARRIVE 122
+CAMP 122 wh_main_emp_empire wh3_main_combi_region_nuln wh3_main_combi_province_wissenland false false
+CAMP 122 wh_main_emp_empire wh3_main_combi_region_nuln wh3_main_combi_province_wissenland false false
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_eilhart wh3_main_combi_province_reikland true true
+VALUE 349 wh2_dlc16_effect_stealth_bonus 1
+VALUE 349 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+ARRIVE 122
+CAMP 122 wh_main_emp_empire wh3_main_combi_region_grunburg wh3_main_combi_province_reikland false true
+VALUE 122 wh2_dlc16_effect_stealth_bonus 1
+VALUE 122 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+CAMP 122 wh_main_emp_empire wh3_main_combi_region_grunburg wh3_main_combi_province_reikland false true
+VALUE 122 wh2_dlc16_effect_stealth_bonus 1
+VALUE 122 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_eilhart wh3_main_combi_province_reikland true true
+VALUE 349 wh2_dlc16_effect_stealth_bonus 1
+VALUE 349 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+OWN END 1
+TURN 1 65800
+CAMP-STATE wh3_main_combi_region_grunburg crown true nil investigate wh3_main_combi_region_eilhart 1
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 60
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false nil nil nil nil
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+TURN 1 65800
+CAMP-STATE wh3_main_combi_region_grunburg crown true nil investigate wh3_main_combi_region_eilhart 1
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 60
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false nil nil nil nil
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+
+--- End turn and Hero decision at 160% ---
+TURN 1 65800
+CAMP-STATE wh3_main_combi_region_grunburg crown true nil nil wh3_main_combi_region_eilhart 1
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false nil nil nil nil
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+TURN 1 65800
+CAMP-STATE wh3_main_combi_region_grunburg crown true nil nil wh3_main_combi_region_eilhart 1
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 50
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false nil nil nil nil
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_eilhart wh3_main_combi_province_reikland true true
+VALUE 349 wh2_dlc16_effect_stealth_bonus 1
+VALUE 349 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+HERO 1078 wh3_main_combi_region_eilhart false
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_kemperbad wh3_main_combi_province_talabecland true true
+VALUE 349 wh2_dlc16_effect_stealth_bonus 1
+VALUE 349 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+OWN END 1
+TURN 1 65800
+CAMP-STATE wh3_main_combi_region_grunburg crown true nil nil wh3_main_combi_region_eilhart 1
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 60
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false nil investigate nil nil
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+TURN 1 65800
+CAMP-STATE wh3_main_combi_region_grunburg crown true nil nil wh3_main_combi_region_eilhart 1
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 60
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false nil investigate nil nil
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+ENEMY START 1
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_kemperbad wh3_main_combi_province_talabecland true false
+ENEMY END MOVE 1
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_grunburg wh3_main_combi_province_reikland true true
+VALUE 349 wh2_dlc16_effect_stealth_bonus 1
+VALUE 349 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+TURN 1
+TURN 1 65800
+CAMP-STATE wh3_main_combi_region_grunburg crown true nil nil wh3_main_combi_region_eilhart 1
+DEFENDER wh3_main_combi_region_grunburg wh_dlc03_bst_inf_ungor_herd_1 2
+BUILDING wh_main_emp_settlement_minor_1 60
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false nil investigate nil nil
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_grunburg wh3_main_combi_province_reikland true true
+VALUE 349 wh2_dlc16_effect_stealth_bonus 1
+VALUE 349 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+CLICK ^button_autoresolve$ 1 button_autoresolve active 895 1055
+TURN 1 65800
+CAMP-STATE wh3_main_combi_region_grunburg crown true nil nil wh3_main_combi_region_eilhart 1
+BUILDING wh_main_emp_settlement_minor_1 60
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false nil investigate nil nil
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+ENEMY END 1
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_grunburg wh3_main_combi_province_reikland true true
+VALUE 349 wh2_dlc16_effect_stealth_bonus 1
+VALUE 349 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+OWN START 2
+TURN 2 66803
+CAMP-STATE wh3_main_combi_region_grunburg nil false nil nil nil nil
+BUILDING wh_main_emp_settlement_minor_1 100
+BUILDING wh_main_emp_barracks_1 100
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false ulu_investigate_no1 investigate nil 2
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+TURN 2 66803
+CAMP-STATE wh3_main_combi_region_grunburg nil false nil nil nil nil
+BUILDING wh_main_emp_settlement_minor_1 100
+BUILDING wh_main_emp_barracks_1 100
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false ulu_investigate_no1 investigate nil 2
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+TURN 2 66803
+CAMP-STATE wh3_main_combi_region_grunburg nil false nil nil nil nil
+BUILDING wh_main_emp_settlement_minor_1 100
+BUILDING wh_main_emp_barracks_1 100
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart crown false ulu_investigate_no1 investigate nil 2
+DEFENDER wh3_main_combi_region_eilhart wh_dlc03_bst_inf_ungor_herd_1 2
+CLICK ^choice_button$ 2 choice_button active 542 735
+CHOSEN ulu_investigate_no1 0 64803
+TURN 2 64803
+CAMP-STATE wh3_main_combi_region_grunburg nil false nil nil nil nil
+BUILDING wh_main_emp_settlement_minor_1 100
+BUILDING wh_main_emp_barracks_1 100
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart nil false nil nil nil nil
+CAMP 122 wh_main_emp_empire wh3_main_combi_region_grunburg wh3_main_combi_province_reikland false false
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_grunburg wh3_main_combi_province_reikland true false
+SAVED crown-settled
+TURN 2 64803
+CAMP-STATE wh3_main_combi_region_grunburg nil false nil nil nil nil
+BUILDING wh_main_emp_settlement_minor_1 100
+BUILDING wh_main_emp_barracks_1 100
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart nil false nil nil nil nil
+CAMP 122 wh_main_emp_empire wh3_main_combi_region_grunburg wh3_main_combi_province_reikland false false
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_grunburg wh3_main_combi_province_reikland true false
+
+--- Payment reload and ordinary demolition at 160% ---
+TURN 2 64803
+CAMP-STATE wh3_main_combi_region_grunburg nil false nil nil nil nil
+BUILDING wh_main_emp_settlement_minor_1 100
+BUILDING wh_main_emp_barracks_1 100
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart nil false nil nil nil nil
+TURN 2 64803
+CAMP-STATE wh3_main_combi_region_grunburg nil false nil nil nil nil
+BUILDING wh_main_emp_settlement_minor_1 100
+BUILDING wh_main_emp_barracks_1 100
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart nil false nil nil nil nil
+CAMP 122 wh_main_emp_empire wh3_main_combi_region_grunburg wh3_main_combi_province_reikland false false
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_grunburg wh3_main_combi_province_reikland true false
+DEFENDER wh3_main_combi_region_ubersreik wh_dlc03_bst_inf_ungor_herd_1 2
+CAMP 122 wh_main_emp_empire wh3_main_combi_region_grunburg wh3_main_combi_province_reikland false true
+VALUE 122 wh2_dlc16_effect_stealth_bonus 1
+VALUE 122 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_grunburg wh3_main_combi_province_reikland true true
+VALUE 349 wh2_dlc16_effect_stealth_bonus 1
+VALUE 349 wh_main_effect_force_army_campaign_ambush_attack_success_chance 10
+REMOVE dy_cost 10000 1500 985 70 29 standard
+REMOVE button_remove  1571 971 55 55 active
+CLICK ^button_remove$ 1 button_remove active 1571 971
+TURN 2 54803
+CAMP-STATE wh3_main_combi_region_grunburg nil false nil nil nil nil
+BUILDING wh_main_emp_settlement_minor_1 100
+BUILDING wh_main_emp_barracks_1 100
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart nil false nil nil nil nil
+TURN 2 54803
+CAMP-STATE wh3_main_combi_region_grunburg nil false nil nil nil nil
+BUILDING wh_main_emp_settlement_minor_1 100
+BUILDING wh_main_emp_barracks_1 100
+CAMP-STATE wh3_main_combi_region_ubersreik nil false nil nil nil nil
+CAMP-STATE wh3_main_combi_region_eilhart nil false nil nil nil nil
+CAMP 122 wh_main_emp_empire wh3_main_combi_region_grunburg wh3_main_combi_province_reikland false false
+CAMP 349 wh_main_emp_empire_separatists wh3_main_combi_region_grunburg wh3_main_combi_province_reikland true false
+DEFENDER wh3_main_combi_region_ubersreik wh_main_emp_inf_swordsmen 3
+DEFENDER wh3_main_combi_region_ubersreik wh_main_emp_inf_crossbowmen 1
+DEFENDER wh3_main_combi_region_ubersreik wh_main_emp_inf_spearmen_0 3

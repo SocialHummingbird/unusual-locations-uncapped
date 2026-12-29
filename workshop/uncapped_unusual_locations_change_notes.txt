@@ -1,9 +1,9 @@
-r2.9 · Keepers of the Pyre
+r2.10 · The Locksmith
 
-Keep a copy of your save before upgrading. Loading an r2.8 campaign removes the old training upgrades from Unusual Locations. Your regiments keep their ranks and faction upgrades. Existing units and characters won’t gain the new training retrospectively.
+The Packmasters have abandoned all attempts to keep the creature in a cage. They have instead bolted the cage to the creature.
 
-The province supplying a local recruitment order now determines the regiment’s training. Some locations also teach newly recruited Lords and Heroes traits that benefit the armies they serve.
+Any faction with Clan Moulder Breeding Pits can hire The Locksmith from the Regiments of Renown panel. If you demolish the Pits or lose the settlement, the beast stays in your army. You’ll need the Pits if you want a replacement.
 
-Burn the Black Coach and you can hire the Keepers of the Pyre, even if you subsequently lose the town. The Carrion Exchange offers a choice of three Magic Standards. You can still sell as many of the wagons as you like. Dismissing the Second Muster earns you the Quartermaster’s Ledger.
+If you’re continuing a campaign, keep a copy of your save before upgrading. Any Thing-Things you’ve already recruited stay in their armies. The Pits stop supplying extra copies. Skaven keep their own access to The Thing-Thing.
 
-There are new discovery paintings and building icons for 66 locations, four new or revised unit cards and new pictures for all 70 locations in the gallery. Each of the five Regiments of Renown follows the location where you can earn it.
+The Red Crown Encampment now tells you the chance of an event each turn and how to investigate with a Hero. The gallery has new pictures for both locations and a battle screenshot of The Locksmith with its unit card open.

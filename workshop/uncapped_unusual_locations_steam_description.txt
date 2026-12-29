@@ -24,6 +24,8 @@ If you find a Steam Tank stuck in the mud, you can turn it into a blockhouse. Of
 
 Tow it out and you can hire The Last Tram to Nuln from the Regiments of Renown panel. You’ll still be able to recruit it if you lose the town.
 
+The same can’t be said of The Locksmith. You can demolish the Clan Moulder Breeding Pits once you’ve hired it, but if it gets killed you’ll have to do without a replacement.
+
 Then there’s the Unslain Goat. Six victories are enough to take it from regimental mascot to General. Whether you want to make a Legendary Hero of it is up to you.
 
 [h2]Making room[/h2]
@@ -32,7 +34,7 @@ You can still only have one Unusual Location in a settlement at a time. Each typ
 
 If you’re quite fond of the Healer’s Camp, bear in mind that the Counting House might never turn up anyway.
 
-The gallery shows all 70 building tooltips and the five Regiments of Renown unique to this mod. If you’d rather discover them as you go, there are spoilers from the second picture onwards.
+The gallery shows all 70 building tooltips and the six Regiments of Renown unique to this mod. If you’d rather discover them as you go, there are spoilers from the second picture onwards.
 
 [h2]Compatibility[/h2]
 

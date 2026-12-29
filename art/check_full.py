@@ -16,7 +16,7 @@ from zipfile import ZipFile
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "preview"))
-from check_art import before_redraw
+from check_art import REDRAW_PACK, before_redraw
 from events import DILEMMAS, INCIDENTS
 from locations import LOCATIONS, OUTCOMES
 from package import ART, PORTRAIT, ROOT, catalogue, digest, ledger_icon, standards
@@ -264,9 +264,17 @@ def check_rejections(attempts, refs, prior):
 def audit(data, local):
     book = read_json(ART / "full-requests.json")
     packed = unpack(PACK)
-    prior = before_redraw(ROOT, packed)
+    # The full-art comparison belongs to r2.9. Check the working UI as well.
+    redraw = unpack(ROOT / REDRAW_PACK)
+    prior = before_redraw(ROOT, redraw)
+    from locksmith import files as locksmith_files
+    extra = {k: v for k, v in locksmith_files() if k.startswith("ui/")}
+    require(len(extra) == 6 and not extra.keys() & redraw.keys(), "Locksmith artwork")
+    require({k: v for k, v in packed.items() if k.startswith("ui/")} ==
+            {k: v for k, v in redraw.items() if k.startswith("ui/")} | extra,
+            "Working artwork differs outside the Locksmith")
     check_bindings(packed)
-    designs = check_archives(packed)
+    designs = check_archives(redraw)
     if local:
         frozen = LOCAL / "full-art/baseline" / PACK.name
         require(digest(frozen) == book["baseline"] and prior == unpack(frozen), "Frozen preview")
@@ -281,7 +289,24 @@ def audit(data, local):
         (r,) = [item for item in records if item["id"] == row["id"] and item["selected"]]
         require(row["output"] == r["output"] and row["decision"], key)
         prior_records[key] = r
-    refs = originals(data, [*attempts.values(), *prior_records.values()])
+    locksmith = read_json(ART / "locksmith/requests.json")
+    checks = []
+    for request in locksmith:
+        inputs = request["inputs"]
+        prefix = "ui/units/icons/" if request["id"] == "locksmith" else "ui/battle ui/ability_icons/"
+        if request["id"] == "locksmith":
+            subject, *inputs = inputs
+            require(subject["path"] == "ui/eventpics/all/ulu_moulder_pits.png"
+                    and sha256(redraw[subject["path"]]).hexdigest() == subject["sha256"], "Pits painting")
+        require(len(inputs) == 2 and all(i["path"].startswith(prefix) for i in inputs), request["id"])
+        checks.append({"inputs": [dict(i, internal=i["path"], pack="ui.pack", role="vanilla") for i in inputs]})
+    refs = originals(data, [*attempts.values(), *prior_records.values(), *checks])
+    for design in checks:
+        for item in design["inputs"]:
+            key = (item["pack"], item["internal"])
+            require(refs.get(key) == item["sha256"], f"Locksmith source {key}")
+    require(not {sha256(b).hexdigest() for b in extra.values()}.intersection(refs.values()),
+            "Unmodified reference in Locksmith artwork")
     selected = set()
     for r in attempts.values():
         check_attempt(r, attempts, refs, prior)
@@ -291,7 +316,7 @@ def audit(data, local):
             path = r["output"]
             require(r["crop"] == designs[path]["crop"] and path not in selected, path)
             selected.add(path)
-    require(selected == {p for p in prior if packed[p] != prior[p]}, "Unexpected changes")
+    require(selected == {p for p in prior if redraw[p] != prior[p]}, "Unexpected changes in r2.9")
     unchanged = set()
     for key, r in prior_records.items():
         w = WORKS[r["output"]]

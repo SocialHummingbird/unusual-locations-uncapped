@@ -7,15 +7,16 @@ import sys
 import subprocess
 
 from build_preview import OUTPUT, ROOT, SCHEMA, SCRIPT, build, rows
-from locations import LOCATIONS, OUTCOMES, ABOMINATION, GOAT, WITNESSES
-from locations import KEEPERS
+from locations import LOCATIONS, OUTCOMES, GOAT, WITNESSES, KEEPERS, LOCKSMITH
+from check_locksmith import check_locksmith
 from training import LESSONS
 from check_native import check_training
 import exchange
 import ledger
 from seventh_records import ROSTER, CASTS, POWERS, files as seventh_files
 from check_art import before_redraw, check_art
-from check_tooltips import check_tooltips, compare_release, compare_gameplay, check_existing, check_location_review
+from check_tooltips import (check_tooltips, compare_release, compare_gameplay, check_existing,
+                            check_location_review, check_crown_review)
 from sixth_records import DEFENDERS, ABILITIES, LORES, PERMISSIONS, PHASES, SPELLS, files as defender_files
 
 sys.path.insert(0, str(ROOT / "tests"))
@@ -41,7 +42,8 @@ def check(folder):
     assert OUTPUT.read_bytes() == build(folder), "Rebuild with python -B preview/build_preview.py first"
     files = dict(scripts(OUTPUT, 3, re.compile(".*")))
     # The location and recruitment reviews predate the artwork pass.
-    released = check_location_review(ROOT, before_redraw(ROOT, files), scripts, read_text)
+    redraw = check_crown_review(ROOT, files, scripts, read_text)
+    released = check_location_review(ROOT, before_redraw(ROOT, redraw), scripts, read_text)
     previous = check_art(ROOT, files, scripts, released=released)
     archived = check_existing(ROOT, previous, scripts, SCRIPT, read_text)
     for version in ("r2.2", "r2.3"):
@@ -122,7 +124,7 @@ def check(folder):
     units = set(unit_prices) | custom
     assert {r[14] for r in tables["main_units"]} == custom
     assert all(r[5]==r[14] for r in tables["main_units"]) and tables["main_units"][0][44]
-    assert {r[0] for r in tables["variants"]} == set(DEFENDERS) | {GOAT,GOAT+"_campaign",WITNESSES,KEEPERS}
+    assert {r[0] for r in tables["variants"]} == set(DEFENDERS) | {GOAT,GOAT+"_campaign",WITNESSES,KEEPERS,LOCKSMITH}
     known = {r[0] for r in read_table(vanilla["unit_abilities"], "unit_abilities")}
     magic = {"ulu_"+spell for _, _, spells in DEFENDERS.values() for spell in spells}
     assert {a for a, enabled_by_effect, *_ in tables["unit_abilities"]
@@ -151,7 +153,7 @@ def check(folder):
         entry=next(row for row in tables["main_units"] if row[14]==key)
         assert entry[13:16] == (price,key,upkeep)
         if key!=GOAT:
-            assert entry[1]==1 and entry[32] and entry[44], key
+            assert entry[1]==1 and entry[32]==(key!=LOCKSMITH) and entry[44], key
     subprocess.run(["lua5.1", str(ROOT / "tests" / "witnesses.lua")],
                    input=files["script/battle/mod/ulu_witnesses.lua"], check=True)
     for name,data in seventh_files(folder):
@@ -199,7 +201,7 @@ def check(folder):
     payloads = {r[20] for r in read_table(vanilla["unit_special_abilities"], "unit_special_abilities")}
     assert {r[20] for r in tables["unit_special_abilities"]} <= payloads | {x[1] for x in tables["projectile_bombardments"]}
     assert {r[0] for r in tables["army_special_abilities"]} == {"ulu_strike_"+s[0] for s in STRIKES if s[0] != "bird"} | {"ulu_seven_"+s for s in CASTS}
-    assert {r[0] for r in tables["unit_abilities"]} == magic | {"ulu_light_the_pyre", "ulu_passive_sanctified_silver"} | {"ulu_strike_"+s[0] for s in STRIKES} | {"ulu_seven_"+s for s in CASTS} | {"ulu_power_"+s for s in POWERS}
+    assert {r[0] for r in tables["unit_abilities"]} == magic | {"ulu_lock_" + k for k in ("irons", "grafts", "hold", "pens", "twisted")} | {"ulu_light_the_pyre", "ulu_passive_sanctified_silver"} | {"ulu_strike_"+s[0] for s in STRIKES} | {"ulu_seven_"+s for s in CASTS} | {"ulu_power_"+s for s in POWERS}
     assert {t[0] for t in tables["trait_info"]} == set(TRAITS) | {"ulu_mad_cap_taste","ulu_seniority"} | {"ulu_"+k for k in LESSONS}
     assert {r[0]: r[3] for r in tables["unit_special_abilities"] if r[0].startswith("ulu_strike_")} == {"ulu_strike_"+s[0]: s[4] for s in STRIKES}
     assert {r[0] for r in tables["trait_info"]} == {r[0] for r in tables["character_traits"]}
@@ -216,7 +218,7 @@ def check(folder):
     assert b'"ulu_dragnet",-30' in mod
     assert {"wh_main_chs_chaos", "wh3_main_nur_poxmakers_of_nurgle"} <= chaos
     assert not {"wh2_main_skv_clan_mors", "wh3_dlc23_chd_zhatan", "wh_main_emp_empire"} & chaos
-    assert ("unit_cap", "ulu_thing", ABOMINATION) in tables["effect_bonus_value_unit_record_junctions"]
+    check_locksmith(tables, texts, mod, ROOT)
     assert {"force_to_character_own", "character_to_force_own_alt_text", "character_to_character_own"} <= available
     for _, _, unit, level in tables["armed_citizenry_units_to_unit_groups_junctions"]:
         assert unit in units, unit

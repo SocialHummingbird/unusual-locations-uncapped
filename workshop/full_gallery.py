@@ -1,4 +1,4 @@
-"""Build and check the 76-slide Workshop gallery from the in-game artwork review."""
+"""Build and check the 77-slide Workshop gallery from the in-game artwork review."""
 
 import json
 import re
@@ -22,7 +22,21 @@ LIVE = EVIDENCE / "160"
 DEST = ROOT / "dist-preview"
 GALLERY = HERE / RELEASE
 ARCHIVE = DEST / ARCHIVE_NAME
-ORIGIN = {9: "Keepers of the Pyre", **REGIMENTS}
+ORIGIN = {9: "Keepers of the Pyre", 11: "The Locksmith", **REGIMENTS}
+CROWN = EVIDENCE.parent / "red-crown/160"
+PITS = EVIDENCE.parent / "locksmith/160"
+REVISIONS = {
+    10: (CROWN / "discovery.png", CROWN / "active.png"),
+    11: (PITS / "discovery.png", PITS / "pits.png"),
+}
+
+
+def battle_image(number):
+    folder = PITS if number == 11 else LIVE / "battles"
+    return folder / f"ulu-ror-{number:02}.png"
+
+
+
 BG = "#0a1015"
 ARMY = LIVE / "cards/68-embedded.png"
 # The three defenders also appeared together in the battle test army.
@@ -38,7 +52,7 @@ CROPS = {
 }
 
 
-def sequence():
+def sequence(origin=ORIGIN):
     yield ICON, "Launcher emblem"
     for number, site in enumerate(LOCATIONS, 1):
         assert site.id % 100 == number
@@ -46,8 +60,8 @@ def sequence():
         if number in CHARACTERS:
             label += " · " + CHARACTERS[number]
         yield f"gallery/site-{number:02}.png", label
-        if number in ORIGIN:
-            yield f"gallery/ulu-ror-{number:02}.png", ORIGIN[number] + " · " + site.name
+        if number in origin:
+            yield f"gallery/ulu-ror-{number:02}.png", origin[number] + " · " + site.name
 
 
 def run(*args):
@@ -85,7 +99,10 @@ def characters(number, path):
             left += w + 10
 
 
-def sources(number, panels=None):
+def sources(number, panels=None, revisions=REVISIONS):
+    if revisions and number in revisions:
+        discovery, tooltip = revisions[number]
+        return [discovery], tooltip
     filename = f"{number:02}-{LOCATIONS[number - 1].key}.png"
     left = [LIVE / "events" / filename]
     if panels and number in panels:
@@ -93,8 +110,8 @@ def sources(number, panels=None):
     return left, LIVE / "png" / filename
 
 
-def compose(number, panels, out):
-    left, right = sources(number, panels)
+def compose(number, panels, out, revisions=REVISIONS):
+    left, right = sources(number, panels, revisions)
     run(
         "(",
         *left,
@@ -114,8 +131,8 @@ def compose(number, panels, out):
     )
 
 
-def check_pair(number, panels, src):
-    left, right = sources(number, panels)
+def check_pair(number, panels, src, revisions=REVISIONS):
+    left, right = sources(number, panels, revisions)
     sizes = []
     for path in left:
         with Image.open(path) as panel:
@@ -132,7 +149,7 @@ def check_pair(number, panels, src):
             y += h + 12
 
 
-def enlarged_region(path):
+def enlarged_region(path, revisions=REVISIONS):
     """Display part of the same photograph at reading size on narrow screens."""
     with Image.open(path) as slide:
         if path.name == ICON:
@@ -142,17 +159,17 @@ def enlarged_region(path):
             x, y, width, height = 0, 293, 401, 805
         else:
             number = int(path.stem[-2:])
-            with Image.open(sources(number)[1]) as tip:
+            with Image.open(sources(number, revisions=revisions)[1]) as tip:
                 width, height = tip.size
             x, y = slide.width - width - 6, (slide.height - height) // 2
         return f"{x},{y},{width},{height},{slide.width}"
 
 
-def html(approved):
-    entries = list(sequence())
+def html(approved, *, folder=GALLERY, origin=ORIGIN, revisions=REVISIONS, edition=RELEASE):
+    entries = list(sequence(origin))
     thumbs = []
     for i, (path, label) in enumerate(entries):
-        region = enlarged_region(GALLERY / path)
+        region = enlarged_region(folder / path, revisions)
         thumbs.append(
             f'<a href="{path}" aria-current="{str(i == 0).lower()}" data-region="{region}" '
             f'aria-label="View image {i + 1} of {len(entries)}">'
@@ -160,7 +177,7 @@ def html(approved):
         )
     template = (HERE / "preview.template.html").read_text()
     for name, value in {
-        "RELEASE": RELEASE,
+        "RELEASE": edition,
         "MAIN": ICON,
         "COUNT": str(len(entries)),
         "CAPTION": "Launcher emblem",
@@ -247,9 +264,9 @@ def build(release, panels):
         compose(number, panels, GALLERY / f"gallery/site-{number:02}.png")
         if number in ORIGIN:
             filename = f"ulu-ror-{number:02}.png"
-            shutil.copyfile(LIVE / "battles" / filename, GALLERY / "gallery" / filename)
+            shutil.copyfile(battle_image(number), GALLERY / "gallery" / filename)
     (GALLERY / "preview.html").write_text(html((HERE / OFFLINE).read_bytes()))
-    extras(DEST, GALLERY, [p for p, _ in sequence()], ORIGIN, LIVE)
+    extras(DEST, GALLERY, [p for p, _ in sequence()], ORIGIN, None)
     with ZipFile(ARCHIVE, "w") as z:
         for path in output_files():
             z.writestr(ZipInfo(path), (GALLERY / path).read_bytes())
@@ -257,35 +274,35 @@ def build(release, panels):
 
 def check(release, panels):
     order = [p for p, _ in sequence()]
-    assert len(set(order)) == len(order) == 76 and order[0] == ICON
-    assert [i + 1 for i, path in enumerate(order) if "/ulu-ror" in path] == [11, 36, 38, 68, 74]
+    assert len(set(order)) == len(order) == 77 and order[0] == ICON
+    assert [i + 1 for i, path in enumerate(order) if "/ulu-ror" in path] == [11, 14, 37, 39, 69, 75]
     assert set((GALLERY / "gallery").iterdir()) == {GALLERY / p for p in order[1:]}
     with ZipFile(ARCHIVE) as z:
         assert z.namelist() == output_files() and z.testzip() is None
         for path in z.namelist():
             assert z.read(path) == (GALLERY / path).read_bytes(), path
-        assert len({digest(z.read(path)) for path in order}) == 76
+        assert len({digest(z.read(path)) for path in order}) == 77
         page = z.read("preview.html").decode()
         assert re.findall(r'<a href="(.*?)" aria-current=', page) == order
         assert page == html(z.read(OFFLINE)) and "art-plan" not in page and "baseline/" not in page
         assert z.read(OFFLINE) == (HERE / OFFLINE).read_bytes() == (HERE / release["description"]).read_bytes()
-        assert "five Regiments of Renown" in page and "before loading it" in page
+        assert "six Regiments of Renown" in page and "before loading it" in page
         assert ICON not in z.read(OFFLINE).decode() and b"[img]" not in z.read(OFFLINE)
         assert z.read(OFFLINE) == (HERE / "uncapped_unusual_locations_description.txt").read_bytes()
         for name, key in [(ICON, "thumbnail"), ("cover.png", "cover")]:
             assert digest(z.read(name)) == release[key + "_sha256"]
     index = json.loads((EVIDENCE / "evidence.json").read_text())
-    assert digest((ROOT / "dist-preview" / release["pack"]).read_bytes()) == index["preview_sha256"]
+    assert digest((DEST / "r2.9" / release["pack"]).read_bytes()) == index["preview_sha256"]
     with ZipFile(DEST / "Unusual Locations Uncapped - RoR screenshots.zip") as shots:
         assert shots.namelist() == [f"ulu-ror-{n:02}.png" for n in ORIGIN]
         for member in shots.namelist():
-            assert shots.read(member) == (LIVE / "battles" / member).read_bytes()
+            assert shots.read(member) == battle_image(int(Path(member).stem[-2:])).read_bytes()
             display = GALLERY / "steam" / Path(member).with_suffix(".jpg")
             with Image.open(display) as frame:
                 assert frame.size == (2560, 1440) and display.stat().st_size < 1_000_000
                 frame.verify()
     if release["release"] == RELEASE:
-        assert release["sha256"] == index["preview_sha256"]
+        assert release["sha256"] == digest((DEST / release["pack"]).read_bytes())
         assert digest((HERE / OFFLINE).read_bytes()) == release["description_sha256"]
         assert digest((HERE / release["change_notes"]).read_bytes()) == release["change_notes_sha256"]
         for path, entry in zip(order, release["screenshots"], strict=True):
@@ -298,16 +315,31 @@ def check(release, panels):
     for number in range(1, 71):
         left, tip = sources(number)
         for path in [*left, tip, *(v[0] for v in CROPS.get(number, ()))]:
-            assert digest(path.read_bytes()) == files[str(path.relative_to(LIVE))]
+            if path.is_relative_to(LIVE):
+                assert digest(path.read_bytes()) == files[str(path.relative_to(LIVE))]
+            else:
+                assert path in REVISIONS[number]
         p = f"gallery/site-{number:02}.png"
         check_pair(number, panels, GALLERY / p)
         if number in ORIGIN:
             battle = order[order.index(p) + 1]
             assert battle == f"gallery/ulu-ror-{number:02}.png"
-            original = LIVE / "battles" / Path(battle).name
+            original = battle_image(number)
             assert (GALLERY / battle).read_bytes() == original.read_bytes()
-            assert digest(original.read_bytes()) == files[str(original.relative_to(LIVE))]
-    print("PASS  76 slides. Launcher first, 70 pairs, three character panels and five full battle images.")
+            if original.is_relative_to(LIVE):
+                assert digest(original.read_bytes()) == files[str(original.relative_to(LIVE))]
+            else:
+                assert original == PITS / "ulu-ror-11.png"
+    # Every unreviewed slide must stay byte-identical to the last public release.
+    with ZipFile(DEST / "r2.9" / ARCHIVE_NAME) as old:
+        previous = json.loads((HERE / "r2.9/release.json").read_text())
+        earlier = old.namelist()[3:]
+        assert earlier == [path for path in order if path != "gallery/ulu-ror-11.png"]
+        for path, record in zip(earlier, previous["screenshots"], strict=True):
+            assert digest(old.read(path)) == record["sha256"]
+        changed = [path for path in earlier if old.read(path) != (GALLERY / path).read_bytes()]
+        assert changed == ["gallery/site-10.png", "gallery/site-11.png"]
+    print("PASS  77 slides. Launcher first, 70 pairs, three character panels and six full battle images.")
     print("PASS  Verified individual crops, slide order, approved prose, cover and archive.", ARCHIVE)
 
 

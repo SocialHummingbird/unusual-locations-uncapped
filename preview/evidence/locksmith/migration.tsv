@@ -1,0 +1,71 @@
+# Skaven previous
+SAVED_STATE	wh2_main_skv_clan_moulder	1	pits	nil	nil	54000
+RIGHT	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	1
+SAVED_STATE	wh2_main_skv_clan_moulder	1	pits	nil	nil	54000
+RIGHT	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	1
+wh2_dlc16_skv_mon_hell_pit_abomination_ror_0_mercenary	1896	557	87	184	active
+SAVED_STATE	wh2_main_skv_clan_moulder	1	pits	nil	nil	51800
+RIGHT	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	1
+VETERAN	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8088	0	100
+SAVED_STATE	wh2_main_skv_clan_moulder	1	pits	nil	nil	51800
+RIGHT	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	1
+VETERAN	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8088	0	100
+wh2_dlc16_skv_mon_hell_pit_abomination_ror_0_mercenary	1896	557	87	184	active
+SAVED_STATE	wh2_main_skv_clan_moulder	1	pits	nil	nil	49600
+RIGHT	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	1
+VETERAN	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8088	0	100
+VETERAN	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8089	0	100
+# Skaven preview
+SAVED_STATE	wh2_main_skv_clan_moulder	1	pits	true	nil	49600
+RIGHT	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	0
+RIGHT	ulu_skv_mon_locksmith	0
+VETERAN	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8088	0	100
+VETERAN	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8089	0	100
+SAVED_STATE	wh2_main_skv_clan_moulder	1	pits	true	nil	49600
+RIGHT	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	0
+RIGHT	ulu_skv_mon_locksmith	0
+VETERAN	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8088	0	100
+VETERAN	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8089	0	100
+wh2_dlc16_skv_mon_hell_pit_abomination_ror_0_mercenary	2139	557	87	184	inactive
+ulu_skv_mon_locksmith_mercenary	762	557	87	184	active
+SAVED_STATE	wh2_main_skv_clan_moulder	1	pits	true	nil	49600
+RIGHT	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	0
+RIGHT	ulu_skv_mon_locksmith	0
+VETERAN	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8088	0	100
+VETERAN	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8089	0	100
+wh2_dlc16_skv_mon_hell_pit_abomination_ror_0_mercenary	2139	557	87	184	inactive
+ulu_skv_mon_locksmith_mercenary	762	557	87	184	active
+SAVED_STATE	wh2_main_skv_clan_moulder	1	pits	true	nil	47200
+RIGHT	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	0
+RIGHT	ulu_skv_mon_locksmith	0
+VETERAN	ulu_skv_mon_locksmith	8090	9	100
+VETERAN	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8088	0	100
+VETERAN	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8089	0	100
+# non-Skaven previous
+SAVED_STATE	wh3_dlc29_nag_host_of_nagash	1	pits	nil	true	66000
+RIGHT	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	0
+SAVED_STATE	wh3_dlc29_nag_host_of_nagash	1	pits	nil	true	66000
+RIGHT	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	0
+wh2_dlc16_skv_mon_hell_pit_abomination_ror_0_mercenary	666	449	87	184	active
+SAVED_STATE	wh3_dlc29_nag_host_of_nagash	1	pits	nil	true	64020
+RIGHT	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	0
+VETERAN	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8078	0	100
+SAVED_STATE	wh3_dlc29_nag_host_of_nagash	1	pits	nil	true	64020
+RIGHT	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	0
+wh2_dlc16_skv_mon_hell_pit_abomination_ror_0_mercenary	666	449	87	184	inactive
+# non-Skaven preview
+SAVED_STATE	wh3_dlc29_nag_host_of_nagash	1	pits	true	nil	64020
+RIGHT	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	-1
+RIGHT	ulu_skv_mon_locksmith	0
+SAVED_STATE	wh3_dlc29_nag_host_of_nagash	1	pits	true	nil	64020
+RIGHT	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	-1
+RIGHT	ulu_skv_mon_locksmith	0
+ulu_skv_mon_locksmith_mercenary	666	449	87	184	active
+SAVED_STATE	wh3_dlc29_nag_host_of_nagash	1	pits	true	nil	64020
+RIGHT	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	-1
+RIGHT	ulu_skv_mon_locksmith	0
+ulu_skv_mon_locksmith_mercenary	666	449	87	184	active
+SAVED_STATE	wh3_dlc29_nag_host_of_nagash	1	pits	true	nil	61860
+RIGHT	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	-1
+RIGHT	ulu_skv_mon_locksmith	0
+VETERAN	ulu_skv_mon_locksmith	8079	9	100

@@ -1,4 +1,4 @@
-"""Verify the offline release and the native crops used on the r2.8 and r2.9 slides."""
+"""Verify the offline release and the native crops used on the r2.8 to r2.10 slides."""
 
 import json
 import re

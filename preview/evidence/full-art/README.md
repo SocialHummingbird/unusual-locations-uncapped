@@ -76,7 +76,7 @@ The [session record](clean/sessions.json) includes the six single-mod launches, 
 
 ## Repeating the checks
 
-Run from the mod root with the installed game, Python, Pillow, NumPy, Lua 5.1 and ImageMagick 7. Keep the previous releases in their version directories. The gallery builder recreates the r2.9 gallery and the two screenshot archives.
+Use the [r2.9 checkout](https://github.com/SocialHummingbird/unusual-locations-uncapped/tree/r2.9) to reproduce the gallery and the two screenshot archives from this review. Run from the mod root with the installed game, Python, Pillow, NumPy, Lua 5.1 and ImageMagick 7. Keep the previous releases in their version directories.
 
 ```sh
 python -B art/package.py

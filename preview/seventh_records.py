@@ -2,7 +2,8 @@
 from pathlib import Path
 from struct import pack, unpack
 import keepers
-from locations import KEEPERS, TRAM, LAPS, WITNESSES, WYVERN, GOAT, GOR_GUARD, FERAL
+import locksmith
+from locations import LOCKSMITH, KEEPERS, TRAM, LAPS, WITNESSES, WYVERN, GOAT, GOR_GUARD, FERAL
 from goat_records import add_goat
 from sixth_records import ABILITIES, PHASES
 
@@ -14,8 +15,9 @@ ROSTER = {
     TRAM: ("wh_main_emp_veh_steam_tank","The Last Tram to Nuln","The last service of the evening carries an armed guard.",2500,625),
     WYVERN: (FERAL,"The Crag-Eater","The quarrymen have taught it to let go on command.",1300,325),
     KEEPERS: (keepers.BASE, keepers.TITLE, keepers.STORY, 1200, 300),
+    LOCKSMITH: (locksmith.BASE, locksmith.TITLE, locksmith.STORY, 2400, 600),
 }
-CULTURES={KEEPERS:"wh_main_group_empire",LAPS:"wh_main_group_greenskins",WITNESSES:"wh_dlc03_group_beastmen",TRAM:"wh_main_group_empire"}
+CULTURES={LOCKSMITH:"wh2_main_skv",KEEPERS:"wh_main_group_empire",LAPS:"wh_main_group_greenskins",WITNESSES:"wh_dlc03_group_beastmen",TRAM:"wh_main_group_empire"}
 AUX = ("land_units_to_battle_personalities_junctions", "unit_missile_weapon_junctions",
        "projectiles","missile_weapons","battle_entities","melee_weapons","unit_attributes_to_groups_junctions","campaign_character_arts","agent_subtypes",
        "building_levels","battlefield_engines","character_skills","special_ability_phases","special_ability_to_invalid_usage_flags")
@@ -91,7 +93,7 @@ def add_units(t,loc,data):
             t["unit_variants"][0]=(*t["unit_variants"][0][:4],key)
             land=list(t["land_units"][0])
         else:
-            main[1],main[5],main[13:16],main[32],main[44]=1,key,[price,key,upkeep],True,key!=GOAT
+            main[1],main[5],main[13:16],main[32],main[44]=1,key,[price,key,upkeep],key!=LOCKSMITH,key!=GOAT
             land[7]=key
             if key!=GOAT:
                 main[19],main[37]=True,1
@@ -101,7 +103,7 @@ def add_units(t,loc,data):
                 t["unit_set_to_unit_junctions"].append((False,None,None,None,key,"wh2_main_ror_units_all"))
                 t["mercenary_pool_to_groups_junctions"].append((key,0,63739100+no,"wh_dlc04_emp_units_of_renown_pool",
                                                               "wh3_main_rogue_minor_cults",None,None))
-            t["unit_variants"].append((None,key,key,key if key in (GOAT,WITNESSES,KEEPERS) else skin[3],key))
+            t["unit_variants"].append((None,key,key,key if key in (GOAT,WITNESSES,KEEPERS,LOCKSMITH) else skin[3],key))
             for a,u,scope in data[ABILITIES]:
                 if key!=GOAT and u==source and scope=="*": t[ABILITIES].append((a,key,scope))
         if key in (LAPS,TRAM):
@@ -149,6 +151,7 @@ def add_units(t,loc,data):
             land[1],land[4],land[42],land[43]="wh2_main_body_110",45,15,10
             land[10:13]=48,46,90
             t[ABILITIES].extend([(AURA,key,"*"),(FRENZY,key,"*")])
+        elif key==LOCKSMITH: locksmith.add(t, loc, data, land)
         elif key==KEEPERS: keepers.add_keepers(t,loc,data,main,land)
         elif key==WYVERN: land[1]="wh2_dlc10_bone_90"
         for col,kind in [(6,"historical"),(20,"short")]:
@@ -304,6 +307,7 @@ def files(folder=None):
     import goat_mesh
     yield from goat_mesh.files()
     yield from keepers.files(folder)
+    yield from locksmith.files()
     def label(text):
         return pack("<H",len(text))+text.encode()
     portrait=f"ui/portraits/portholes/no_culture/{GOAT}_0.png"

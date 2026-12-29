@@ -27,7 +27,7 @@ def description(copy):
             yield '<p>' + text + '</p>'
 
 
-RELEASE = "r2.9"
+RELEASE = "r2.10"
 PILOT = "r2.8"  # Last four-regiment gallery
 OVERHAUL = "r2.7"
 CAPTURES = HERE.parent / "preview/evidence/vanilla-pilot"
@@ -90,7 +90,8 @@ def extras(dist, out, images, regiments=REGIMENTS, source_folder=CAPTURES):
     """Keep the battle originals lossless and fit the Steam preview limit."""
     with ZipFile(dist / "Unusual Locations Uncapped - RoR screenshots.zip", "w") as battles:
         for number in regiments:
-            source = source_folder / "battles" / f"ulu-ror-{number:02}.png"
+            name = f"ulu-ror-{number:02}.png"
+            source = out / "gallery" / name if source_folder is None else source_folder / "battles" / name
             battles.writestr(ZipInfo(source.name), source.read_bytes())
     steam = out / "steam"
     steam.mkdir(exist_ok=True)

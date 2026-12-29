@@ -1,0 +1,171 @@
+# Moulder skaven
+FUNDS	1	wh2_main_skv_clan_moulder	54000	102	false
+POOL	wh2_dlc16_skv_mon_hell_pit_abomination_flesh_lab	0
+POOL	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	0
+FUNDS	1	wh2_main_skv_clan_moulder	54000	102	true
+POOL	ulu_skv_mon_locksmith	0
+ulu_skv_mon_locksmith_mercenary	762	557	87	184	13
+ulu_skv_mon_locksmith_mercenary	762	557	87	184	hover
+FUNDS	1	wh2_main_skv_clan_moulder	49400	102	true
+FIELD	56	ulu_skv_mon_locksmith	8088	9	100
+FIELD	56	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8089	0	100
+dy_cost	1483	1093	70	29	8
+WATCH	99	wh3_main_combi_province_black_blood_pass	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	49400
+LIVE	ulu_skv_mon_locksmith	8088	9	100
+LIVE	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8089	0	100
+WATCH	100	wh3_main_combi_province_black_blood_pass	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	49400
+LIVE	ulu_skv_mon_locksmith	8088	9	98
+LIVE	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8089	0	98
+LIVE	ulu_skv_mon_locksmith	8088	9	96
+LIVE	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8089	0	96
+dy_cost	1483	1093	70	29	standard	1000
+WATCH	100	wh3_main_combi_province_black_blood_pass	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	48400
+FUNDS	1	wh2_main_skv_clan_moulder	48400	102	true
+POOL	ulu_skv_mon_locksmith	-1
+FIELD	56	ulu_skv_mon_locksmith	8088	9	96
+FIELD	56	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8089	0	96
+# Moulder loaded
+FUNDS	1	wh2_main_skv_clan_moulder	48400	102	true
+POOL	wh2_dlc16_skv_mon_hell_pit_abomination_flesh_lab	0
+POOL	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	0
+POOL	ulu_skv_mon_locksmith	-1
+FIELD	56	ulu_skv_mon_locksmith	8088	9	96
+FIELD	56	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	8089	0	96
+# Moulder through-death
+FUNDS	1	wh2_main_skv_clan_moulder	54000	102	false
+POOL	wh2_dlc16_skv_mon_hell_pit_abomination_flesh_lab	0
+POOL	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	0
+GATE	15	5	true	0
+FUNDS	14	wh2_main_skv_clan_moulder	54000	102	false
+TURN	14	false
+TURN	15	wh3_main_combi_region_hell_pit
+WATCH	0	wh3_main_combi_province_black_blood_pass	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	54000
+ulu_skv_mon_locksmith_mercenary	762	557	87	184	13
+FUNDS	1	wh2_main_skv_clan_moulder	54000	102	true
+POOL	ulu_skv_mon_locksmith	0
+ulu_skv_mon_locksmith_mercenary	762	557	87	184	hover
+FUNDS	1	wh2_main_skv_clan_moulder	51600	102	true
+FIELD	56	ulu_skv_mon_locksmith	8088	9	100
+WATCH	0	wh3_main_combi_province_black_blood_pass	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	51600
+LIVE	ulu_skv_mon_locksmith	8088	9	100
+ulu_skv_mon_locksmith_mercenary	762	557	87	184	inactive
+AI	309	true	1
+AT	2	true	53367
+AI	303	true	2
+AT	3	true	55134
+AI	293	true	3
+AT	4	true	56901
+AI	286	true	4
+AT	5	true	58668
+AI	270	true	5
+AT	6	true	60435
+AI	267	true	6
+AT	7	true	62211
+AI	255	true	7
+AT	8	true	64004
+AI	248	true	8
+AT	9	true	65807
+AI	241	true	9
+AT	10	true	67619
+FUNDS	10	wh2_main_skv_clan_moulder	67619	102	true
+ulu_skv_mon_locksmith_mercenary	762	557	87	184	active
+FUNDS	11	wh2_main_skv_clan_moulder	67031	102	true
+FIELD	56	ulu_skv_mon_locksmith	16381	9	100
+WATCH	100	wh3_main_combi_province_black_blood_pass	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	67031
+LIVE	ulu_skv_mon_locksmith	16381	9	100
+FUNDS	11	wh2_main_skv_clan_moulder	68739	102	true
+WATCH	100	wh3_main_combi_province_black_blood_pass	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	68739
+# Moulder revoked
+FUNDS	10	wh2_main_skv_clan_moulder	67619	102	true
+POOL	wh2_dlc16_skv_mon_hell_pit_abomination_flesh_lab	0
+POOL	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	0
+POOL	ulu_skv_mon_locksmith	0
+WATCH	100	wh3_main_combi_province_black_blood_pass	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	67619
+dy_cost	1483	1093	70	29	standard	1000
+FUNDS	10	wh2_main_skv_clan_moulder	66619	102	true
+POOL	ulu_skv_mon_locksmith	-1
+FUNDS	11	wh2_main_skv_clan_moulder	68431	102	true
+# Nagash gate-foreign
+FUNDS	1	wh3_dlc29_nag_host_of_nagash	66000	1	true
+POOL	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	-1
+POOL	ulu_skv_mon_locksmith	0
+GATE	19	false	true	15	5
+GATE	20	true	true	15	5
+dy_cost	1387	985	70	29	standard	1000
+FLOOR	0	1	owner	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_SET_CAMP	100	100
+FLOOR	0	122	ally	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	100	100
+FLOOR	0	144	enemy	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	100	100
+FLOOR	0	4	neutral	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	100	100
+FLOOR	0	106	neutral	wh3_main_combi_region_khemri	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	100	100
+IMMUNE	true
+FLOOR	99	1	owner	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_SET_CAMP	100	100
+FLOOR	99	122	ally	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	100	100
+FLOOR	99	144	enemy	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	100	100
+FLOOR	99	4	neutral	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	100	100
+FLOOR	99	106	neutral	wh3_main_combi_region_khemri	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	100	100
+FLOOR	100	1	owner	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_SET_CAMP	100	97.746597290039
+FLOOR	100	122	ally	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	100	97.994407653809
+FLOOR	100	144	enemy	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	100	97.753753662109
+FLOOR	100	4	neutral	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	100	97.999580383301
+FLOOR	100	106	neutral	wh3_main_combi_region_khemri	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	100	100
+FLOOR	99	1	owner	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_SET_CAMP	97.746597290039	97.746597290039
+FLOOR	99	122	ally	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	97.994407653809	97.994407653809
+FLOOR	99	144	enemy	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	97.753753662109	97.753753662109
+FLOOR	99	4	neutral	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	97.999580383301	97.999580383301
+FLOOR	99	1	owner	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	97.746597290039	97.746597290039
+FLOOR	100	1	owner	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	97.746597290039	95.493194580078
+FLOOR	100	1	owner	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	95.493194580078	95.493194580078
+FLOOR	100	1	owner	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	95.493194580078	93.239799499512
+FLOOR	100	1	owner	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	93.239799499512	93.239799499512
+FLOOR	100	1	owner	wh3_main_combi_region_black_pyramid_of_nagash	true	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	93.239799499512	93.239799499512
+HIGHER	83.996612548828	83.996612548828
+ulu_skv_mon_locksmith_mercenary	666	449	87	184	13
+ulu_skv_mon_locksmith_mercenary	666	449	87	184	hover
+FUNDS	1	wh3_dlc29_nag_host_of_nagash	65000	1	true
+POOL	ulu_skv_mon_locksmith	-1
+FLOOR	0	1	owner	wh3_main_combi_region_black_pyramid_of_nagash	false	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	93.239799499512	93.239799499512
+ulu_skv_mon_locksmith_mercenary	666	449	87	184	inactive
+newowner	wh2_dlc09_tmb_khemri
+# Nagash legacy
+FUNDS	1	wh3_dlc29_nag_host_of_nagash	66000	1	true
+POOL	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	-1
+POOL	ulu_skv_mon_locksmith	0
+ulu_skv_mon_locksmith_mercenary	666	449	87	184	13
+ulu_skv_mon_locksmith_mercenary	666	449	87	184	hover
+FUNDS	1	wh3_dlc29_nag_host_of_nagash	63840	1	true
+FIELD	1	ulu_skv_mon_locksmith	8078	9	100
+FIELD	1	wh2_main_skv_mon_hell_pit_abomination	8079	0	100
+FIELD	1	wh2_main_skv_mon_hell_pit_abomination	8079	9	100
+# Nagash transfer
+FUNDS	1	wh3_dlc29_nag_host_of_nagash	63840	1	true
+POOL	wh2_dlc16_skv_mon_hell_pit_abomination_ror_0	-1
+POOL	ulu_skv_mon_locksmith	0
+FIELD	1	ulu_skv_mon_locksmith	8078	9	100
+FIELD	1	wh2_main_skv_mon_hell_pit_abomination	8079	0	100
+FIELD	1	wh2_main_skv_mon_hell_pit_abomination	8079	9	100
+FIELD	950	ulu_skv_mon_locksmith	8078	9	100
+newowner	wh2_dlc09_tmb_khemri
+POOL	ulu_skv_mon_locksmith	-1
+FUNDS	1	wh3_dlc29_nag_host_of_nagash	64864	1	true
+FIELD	950	ulu_skv_mon_locksmith	8078	9	36.099174499512
+# Nagash fresh
+FUNDS	1	wh3_dlc29_nag_host_of_nagash	6000	1	false
+GATE	19	false	15	5
+GATE	20	true	15	5
+TURN	14	false
+TURN	15	wh3_main_combi_region_black_pyramid_of_nagash
+FUNDS	1	wh3_dlc29_nag_host_of_nagash	6000	1	true
+POOL	ulu_skv_mon_locksmith	0
+ulu_skv_mon_locksmith_mercenary	666	449	87	184	13
+ulu_skv_mon_locksmith_mercenary	666	449	87	184	active
+FUNDS	1	wh3_dlc29_nag_host_of_nagash	3840	1	true
+FIELD	1	ulu_skv_mon_locksmith	8078	9	100
+FIELD	1	ulu_skv_mon_locksmith	8078	9	61
+FIELD	1	wh2_main_skv_mon_hell_pit_abomination	8079	0	61
+FLOOR	0	1	owner	wh3_main_combi_region_black_pyramid_of_nagash	true	false	MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT	100	100
+dy_cost	1387	985	70	29	standard	1000
+FUNDS	1	wh3_dlc29_nag_host_of_nagash	2840	1	true
+POOL	ulu_skv_mon_locksmith	-1
+FUNDS	2	wh3_dlc29_nag_host_of_nagash	12679	1	true
+FIELD	1	ulu_skv_mon_locksmith	8078	9	81
+FIELD	1	wh2_main_skv_mon_hell_pit_abomination	8079	0	81

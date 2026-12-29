@@ -4,6 +4,7 @@ from hashlib import sha256
 import json
 import re
 
+from check_art import REDRAW_PACK
 from locations import ALIGNMENT, ATTRITION, EFFECTS, LOCATIONS, OUTCOMES, TRAINING
 from records import read_table
 from tooltips import EXPENSIVE, SCOPE
@@ -18,6 +19,44 @@ EVENT = "wh3_main_minor_cults_chance_of_event_dummy"
 # The native effect is signed. Its amount is added to each corruption type.
 REDUCTION = "wh3_main_effect_corruption_reduction_buildings"
 CORRECTIONS = {"ulu_pilgrims_1": 2, "ulu_chapel_1": 2, "ulu_charter_lzd_1": 8}
+
+
+def check_crown_review(root, files, scripts, read_text):
+    """Compare the local edit to r2.9 before replaying the older art checks."""
+    pack = root / REDRAW_PACK
+    record = json.loads((root / "preview/evidence/full-art/evidence.json").read_text())
+    assert sha256(pack.read_bytes()).hexdigest() == record["preview_sha256"]
+    old = dict(scripts(pack, 3, re.compile(".*")))
+    loc = "text/db/uncapped_unusual_locations.loc"
+    effects = "db/effects_tables/uncapped_unusual_locations"
+    junctions = "db/building_effects_junction_tables/uncapped_unusual_locations"
+    from check_locksmith import compare_pits
+    compare_pits(files, old, read_text)
+    # The native warning has priority 2. It now precedes both green rows.
+    tips = ("crown_ambush", "crown_stealth", "rising", "investigate")
+    ranks = {"ulu_tip_" + k: i for i, k in enumerate(tips, 3)}
+    assert [r for r in read_table(files[effects], "effects") if r[0] not in ("ulu_grafts", "ulu_lock_rank", "ulu_tip_locksmith")] == [
+        (key, icon, ranks.get(key, rank), *rest)
+        for key, icon, rank, *rest in read_table(old[effects], "effects") if key not in ("ulu_tip_thing", "ulu_thing")]
+    def other_sites(data):
+        return Counter(r for r in read_table(data[junctions], "building_effects_junction") if r[0] != "ulu_pits_1")
+    assert other_sites(files) == other_sites(old)
+    before, after = read_text(old[loc]), read_text(files[loc])
+    changed = {k for k in before.keys() & after.keys() if before[k] != after[k]}
+    expected = {"incidents_localised_description_ulu_intro_pits", "effects_description_ulu_tip_rampage",
+                "building_short_description_texts_short_description_ulu_crown_1",
+                "building_chains_encyclopedia_description_ulu_crown",
+                "incidents_localised_description_ulu_intro_crown"}
+    expected.update("effects_description_ulu_tip_" + k for k in tips)
+    for key in ("ulu_investigateSECOND", "ulu_investigate_no0SECOND"):
+        for prefix in ("campaign_payload_ui_details_description_",
+                       "cdir_events_dilemma_choice_details_localised_choice_title_"):
+            expected.add(prefix + key)
+            assert after[prefix + key] == ("Move the camp to another eligible settlement you own. "
+                                           "Its chance of an event stays the same.")
+    assert changed == expected, changed ^ expected
+    print("PASS  r2.9 comparison, Red Crown wording and display order, Pits and The Locksmith.")
+    return old
 
 
 def check_location_review(root, files, scripts, read_text):
@@ -243,6 +282,16 @@ def check_main_notices(effects, texts, tables, script):
     assert all(s in finish for s in ("first shot", "for the second.", "recruit rank return to normal",
                                      "One Gnoblar Scraplauncher", "garrison", "−3 Control"))
     print("PASS  Scrapheap hides the outcome until Mind the Spoon and keeps the battle rule on the building")
+    assert effects("crown") == {k: "" for k in (EXPENSIVE, "crown_ambush", "crown_stealth", "rising", "investigate")}
+    assert main("crown", "crown_ambush") == "[[col:green]]Ambush success chance +10%[[/col]]"
+    assert texts["incidents_localised_description_ulu_intro_crown"] == (
+        "The new watch captain has doubled the guard.\n\n"
+        "Every man he’s posted to the north gate has come back wearing the same little red crown.")
+    for k in ("building_short_description_texts_short_description_ulu_crown_1",
+              "building_chains_encyclopedia_description_ulu_crown"):
+        assert texts[k] == "The sentries swear the antlers above the gate were smaller yesterday."
+    assert not any(eye + k in texts for k in effects("crown"))
+    print("PASS  Red Crown discovery and building keep both events secret")
     print("PASS  Main building rows cover all custom traits and the three vanilla trait sources")
 
 
@@ -274,6 +323,9 @@ def check_tooltips(tables, texts, vanilla, mod):
             continue
         if key == "ulu_tip_winds":
             assert label == "[[col:green]]Winds of Magic reserve capacity: +30 for 5 turns\n(your armies starting their turn in this region)[[/col]]"
+            continue
+        if key == "ulu_tip_crown_stealth":
+            assert label == "[[col:green]]Stealth +1\n(all armies in this province, including enemies)[[/col]]"
             continue
         if key in native.TIPS and "\n" in label:
             assert re.fullmatch(r"\[\[col:green\]\][^\[\]\n]+\n\([^\[\]\n]+in this province\)\[\[/col\]\]", label), label
@@ -384,6 +436,11 @@ def check_tooltips(tables, texts, vanilla, mod):
                 assert "offer you their spoils" in line
             elif key == "decision_muster":
                 assert "Pay Parade" in line and "2,000 gold" in line
+            elif key == "rising":
+                assert line == "[[col:yellow]]2%% chance of an event each turn.[[/col]]"
+            elif key == "investigate":
+                assert line == ("[[col:yellow]]End the turn with a Hero outside an army in this region "
+                                "to investigate the camp.[[/col]]")
             else:
                 assert "dilemma" in line.lower(), (item.key, key)
     for k,v in texts.items():

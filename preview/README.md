@@ -2,13 +2,13 @@
 
 The False Beacon can bring a good deal of money into Marienburg. It can also make the place rather difficult to govern. If you can spare the Control, keep it. If you’d sooner take your chances on the Counting House, you can have the beacon pulled down and another Unusual Location can turn up there later.
 
-[r2.9 pack](../dist-preview/uncapped_unusual_locations.pack) · [r2.8 pack](../dist-preview/r2.8/uncapped_unusual_locations.pack) · [r2.7 pack](../dist-preview/r2.7/uncapped_unusual_locations.pack) · [r2.6 pack](../dist-preview/r2.6/uncapped_unusual_locations.pack) · [r2.5 pack](../dist-preview/r2.5/uncapped_unusual_locations.pack) · [r2.4 pack](../dist-preview/r2.4/uncapped_unusual_locations.pack) · [r2.3 pack](../dist-preview/r2.3/uncapped_unusual_locations.pack) · [r2.2 pack](../dist-preview/r2.2/uncapped_unusual_locations.pack) · [r2.1 pack](../dist-preview/r2.1/uncapped_unusual_locations.pack) · [r2 pack](../dist-preview/r2/uncapped_unusual_locations.pack) · [Original settlement fix](../README.md)
+[r2.10 pack](../dist-preview/uncapped_unusual_locations.pack) · [r2.9 pack](../dist-preview/r2.9/uncapped_unusual_locations.pack) · [r2.8 pack](../dist-preview/r2.8/uncapped_unusual_locations.pack) · [r2.7 pack](../dist-preview/r2.7/uncapped_unusual_locations.pack) · [r2.6 pack](../dist-preview/r2.6/uncapped_unusual_locations.pack) · [r2.5 pack](../dist-preview/r2.5/uncapped_unusual_locations.pack) · [r2.4 pack](../dist-preview/r2.4/uncapped_unusual_locations.pack) · [r2.3 pack](../dist-preview/r2.3/uncapped_unusual_locations.pack) · [r2.2 pack](../dist-preview/r2.2/uncapped_unusual_locations.pack) · [r2.1 pack](../dist-preview/r2.1/uncapped_unusual_locations.pack) · [r2 pack](../dist-preview/r2/uncapped_unusual_locations.pack) · [Original settlement fix](../README.md)
 
 These are alternative builds of the same mod. The expanded pack includes the settlement fix. It adds buildings to the campaign database, so try it on a separate save and keep it enabled for that campaign. All builds use the same filename. Choose one and copy it into the game’s `data` directory, then enable it in the mod manager.
 
 ## Reading a location
 
-The [artwork review](evidence/full-art/README.md) shows the discoveries, buildings, characters and items in r2.9. Each location name below opens its full building tooltip. The five regiment names open their battle screenshots.
+The [artwork review](evidence/full-art/README.md) shows the discoveries, buildings, characters and items in r2.9. Each location name below opens its full building tooltip. The six regiment names open their battle screenshots.
 
 Open the settlement’s Unusual Location tab and hover over the building. The Black Coach, for instance, shows how many blood flasks you’ve filled. If you’re at **2/3**, one more battle in that region will fill the last flask and bring on a dilemma. Either side can win. You’ll find out who’s in the coach when the door opens.
 
@@ -22,7 +22,7 @@ Look under **Provides garrison** to see what this building adds. For instance, t
 
 The green −2 next to Corruption at a Pilgrims’ Encampment means +2 Untainted. It reduces every type of corruption. You can see the [three corrected tooltips](evidence/untainted-r2.2/README.md) in the campaign test.
 
-See [all 70 discoveries and tooltips in r2.9](../workshop/r2.9/preview.html), [the r2.8 artwork and Hero card checks](evidence/vanilla-pilot/README.md), [all 70 buildings and four regiment cards in r2.6](../workshop/r2.6/preview.html), [all 60 starting buildings in r2.5](../workshop/r2.5/preview.html), [the 47 starting buildings in r2.4](../workshop/r2.4/preview.html), the [r2.4 trait checks](evidence/trait-tooltips-r2.4/README.md) and the [r2.3 event checks](evidence/event-tooltips-r2.3/README.md) for examples of later forms, including a pending decision. The tables below also give away the outcomes.
+See [all 70 discoveries and tooltips in r2.10](../workshop/r2.10/preview.html), [the r2.8 artwork and Hero card checks](evidence/vanilla-pilot/README.md), [all 70 buildings and four regiment cards in r2.6](../workshop/r2.6/preview.html), [all 60 starting buildings in r2.5](../workshop/r2.5/preview.html), [the 47 starting buildings in r2.4](../workshop/r2.4/preview.html), the [r2.4 trait checks](evidence/trait-tooltips-r2.4/README.md) and the [r2.3 event checks](evidence/event-tooltips-r2.3/README.md) for examples of later forms, including a pending decision. The tables below also give away the outcomes.
 
 ## Training your troops
 
@@ -53,7 +53,7 @@ Only newly recruited characters learn a trait. They keep it after a wound, a pos
 | [Shrine of Stromfels](evidence/full-art/160/png/07-stromfels.png) | Old World port, turn 8 | At the start of your turn, the shrine picks one of your Lords leading an army in the province at random. It skips Lords with both traits at full rank and waits if nobody qualifies. The chosen Lord gains the missing ranks in Seafarer and Master & Commander. The shrine closes and [the blessing](evidence/location-review/140/png/07-blessing.png) names the Lord. |
 | [A Gnoblar Scrapheap](evidence/full-art/160/png/08-scrap.png) | Recent Ogre Kingdoms battle here, turn 8 | Local recruits cost 30% less and lose two starting ranks. Starting on your next turn, the Gnoblars have a 2% chance each turn to finish their contraption. Each new battle in the province adds one percentage point, up to 100%. [Mind the Spoon](evidence/location-review/160/png/08-completion.png) ends both recruitment effects. One Gnoblar Scraplauncher joins the garrison and the province suffers −3 Control while the building stands. |
 | [The Black Coach](evidence/full-art/160/png/09-coach.png) | Recent battle here and at least 20 Vampiric corruption, turn 20 | The Coach adds +8 local Vampiric corruption and defends the settlement. Three more battles in this region fill the flasks. Open the door for a Vampire (Death), a Wight King and a Banshee. Keep the Coach with +10 Vampiric corruption in total, −5 Control and −5 relations with Order factions. Burning it immediately removes 100 Vampiric corruption in each region of the province and unlocks [Keepers of the Pyre](#regiments-of-renown). |
-| [Red Crown Encampment](evidence/full-art/160/png/10-crown.png) | Old World minor settlement below 0 Control or at 10 Tzeentch corruption, turn 10 | All armies in the province get +10 ambush success and +1 Stealth. Two Ungor Herds defend the settlement. Pay 10,000 gold for demolition, or send a lone Hero to remove it for 2,000 or move it. Left alone, the camp has a 2% chance per turn to force a choice between spreading with 50% building damage and fighting a Great Bray-Shaman. |
+| [Red Crown Encampment](evidence/red-crown/160/active.png) | From turn 10, a minor settlement in the Empire, Bretonnia or Kislev with Control below 0 or at least 10 Tzeentch corruption | All armies in the province, including enemies, gain +10% Ambush success chance and +1 Stealth. Two Ungor Herds defend the settlement. Demolition costs 10,000 gold. End the turn with a Hero outside an army in this region to investigate the camp. Otherwise there is a 2% chance of an event each turn while the camp is active. |
 
 The Empire, Bretonnia and Kislev can find Red Crown camps in those three lands. The same races, Norsca and the Vampire Coast can find Stromfels in ports there, in the Wasteland, Tilea or Estalia. The other eight are open to all races. Recent battles include this turn and the preceding nine. Only battles after discovery count towards the wagons, flasks and construction bonus.
 
@@ -61,7 +61,7 @@ The Empire, Bretonnia and Kislev can find Red Crown camps in those three lands. 
 
 | Location | Earliest turn and setting | What to watch for |
 | --- | --- | --- |
-| [Clan Moulder Breeding Pits](evidence/full-art/160/png/11-pits.png) | 15, Skaven owner or 20 Skaven corruption | The Thing-Thing joins your Regiments of Renown. Skaven get an extra copy. At 100 Skaven corruption even an encamped army loses at least 2% a turn. Get inside a settlement. |
+| [Clan Moulder Breeding Pits](evidence/locksmith/160/pits.png) | 15, Skaven owner or 20 Skaven corruption | Hire The Locksmith while you own the Pits. At 100 Skaven corruption even an encamped army loses at least 2% a turn. Get inside a settlement. Pull down the Pits for 1,000 gold and you can keep the beast you’ve hired, but you won’t get another. |
 | [Mad Cap Mushroom Caverns](evidence/full-art/160/png/12-caps.png) | 5, mountains or the Badlands | The extra reserves come with a higher chance of miscasting. At four population surplus you can double the effects. If you’d rather have five Squig Herds, flush the growers out. You keep the surplus. |
 | [The Moon Empress’s Roost](evidence/full-art/160/png/13-roost.png) | 10, a capital in Cathay or recently visited by a Cathayan caravan | While you have enemy Heroes in your lands, the Crowmen have a 1% chance each turn to assassinate one of them. Cathay can see your armies here. A sack drives the Crowmen away. |
 | [A Garden of Morr](evidence/full-art/160/png/14-garden.png) | 5, the Empire, Wasteland, Bretonnia, Kislev or Sylvania | The living get Knights of Morr and the priests seal the graves. Vampire Counts get three Grave Guard and 100 extra corpses a turn. |
@@ -164,7 +164,7 @@ See the [campaign checks and outstanding tests](evidence/batch-06/README.md) and
 
 ## Locations 61–70
 
-All ten can appear in any settled region you own with room for an Unusual Location. They enter the existing search at different times. See the [catalogue](../LOCATIONS.md#all-70-locations) for the exact rolls and effects, the [full tooltip gallery](../workshop/r2.9/preview.html) for the in-game wording and the [playtest notes](evidence/batch-07/README.md) for outstanding issues.
+All ten can appear in any settled region you own with room for an Unusual Location. They enter the existing search at different times. See the [catalogue](../LOCATIONS.md#all-70-locations) for the exact rolls and effects, the [full tooltip gallery](../workshop/r2.10/preview.html) for the in-game wording and the [playtest notes](evidence/batch-07/README.md) for outstanding issues.
 
 | Location | First turn and chance when checked | What you can do |
 | --- | --- | --- |
@@ -199,11 +199,12 @@ Each marked path spreads +5 of its god’s corruption locally. The [equipment sc
 
 ## Regiments of Renown
 
-Use the Regiments of Renown panel. All five are in this pack. The costs below are before campaign modifiers. Select a regiment’s name to see it in battle with its stat card.
+Use the Regiments of Renown panel. All six are in this pack. The costs below are before campaign modifiers. Select a regiment’s name to see it in battle with its stat card.
 
 | Regiment | How to unlock it | Hire / upkeep | In battle |
 | --- | --- | ---: | --- |
 | [Keepers of the Pyre](evidence/full-art/160/battles/ulu-ror-09.png) | Burn the Black Coach. Your faction keeps the allowance if it loses the town. | 1,200 / 300 | Their flaming pistol shots halve healing and inflict −15% speed and −5 melee defence for ten seconds. Further hits refresh the effect. Light the Pyre twice per battle to protect allies and burn enemies within 35 metres. |
+| [The Locksmith](evidence/locksmith/160/ulu-ror-11.png) | Own the Clan Moulder Breeding Pits. Skaven can field The Thing-Thing alongside it. | 2,400 / 600 | Tears through walls and strips 40 armour on contact for 15 seconds. Can pin one large single entity within 15 metres for 15 seconds, three times per battle. Regenerates at the usual rate with a 30% lower healing cap. |
 | [The Crag-Eater](evidence/full-art/160/battles/ulu-ror-33.png) | Give the Orcs their pick at A Wyvern’s Nest after the third hatch. | 1,300 / 325 | Fly over the enemy to drop rocks twice. Both ordinary Wyverns stay in the garrison. |
 | [The Last Tram to Nuln](evidence/full-art/160/battles/ulu-ror-34.png) | Tow out A Stranded Steam Tank. | 2,500 / 625 | Disembark Handgunners once. Boiler Overpressure gives 20 seconds of extra speed, mass and charge bonus, followed by 15 seconds at half speed. |
 | [Da Last Lap Ladz](evidence/full-art/160/battles/ulu-ror-63.png) | Maintain the races. | 1,200 / 300 | Three 15-second bursts give double mass and charge bonus and 50% more speed. |
@@ -211,7 +212,9 @@ Use the Regiments of Renown panel. All five are in this pack. The costs below ar
 
 **Light the Pyre** follows the Keepers for 30 seconds. Allies in range gain Immune to Psychology and +15% Ward Save. Enemies suffer −10 Leadership. The fire hits each enemy model in the circle once every three seconds. The 90-second cooldown starts when the flames die down.
 
-If the regiment is disbanded, you can hire it again after ten turns.
+**Still in Irons** gives The Locksmith +20 armour and +25% mass at the cost of 25% speed and half its charge bonus. The first time it drops below half health in battle it sheds the restraints and loses 40 armour. For 30 seconds it Rampages with +25% speed and +30% weapon strength. Healing cannot put the irons back on.
+
+If a regiment is disbanded, its replacement normally takes ten turns. The Locksmith needs the Pits to stay open. Losing the settlement also ends recruitment.
 
 In the r2.6 [turn 11 replacement test](evidence/batch-07/README.md#replacing-all-four-on-turn-11), Intef hired all four after their original army was destroyed. The panel accepted four even though it displayed a limit of two. I’ve only seen this with the other five Uncapped mods enabled. The exact campaign rank and the limit on duplicate regiments still need checking.
 
@@ -219,7 +222,9 @@ Upgrade a copy of your save. The Crag-Eater retains its existing unit key. An ea
 
 ## Upgrading a save
 
-**Moving from r2.8 to r2.9** — Keep a separate save. The old Unusual Locations training upgrades disappear when the save loads. Existing units keep their ranks and genuine faction upgrades. They don’t receive replacement training, and your existing Lords and Heroes won’t learn traits retrospectively. See the [save test and recruitment comparisons](evidence/native/README.md).
+**Clan Moulder Breeding Pits** — Existing Pits offer The Locksmith for hire. Any Thing-Things you’ve already recruited stay in their armies. The Pits stop supplying extra copies.
+
+**Moving from r2.8 to r2.9 or later** — Keep a separate save. The old Unusual Locations training upgrades disappear when the save loads. Existing units keep their ranks and genuine faction upgrades. They don’t receive replacement training, and your existing Lords and Heroes won’t learn traits retrospectively. See the [save test and recruitment comparisons](evidence/native/README.md).
 
 **Earlier releases** — Keep a separate copy of your save. Between r2.6 and r2.8 only the artwork and the Goat’s campaign card changed. The training changes above also apply when upgrading directly to r2.9. Existing counters and decisions use the same save keys. Start with the pack alone and load only one version. The new sites join the unused pool on upgrade.
 
@@ -260,7 +265,7 @@ These estimates use the game’s eligibility scripts with the conditions held fi
 
 ## Building and testing
 
-The [individual location reviews](evidence/location-review/README.md) show the current building tooltips, discovery messages and campaign checks for The False Beacon, The Last Loaf, The Carrion Exchange, The Crooked Observatory, The Second Muster, the Shrine of Stromfels and A Gnoblar Scrapheap.
+The [individual location reviews](evidence/location-review/README.md) cover the first seven reviews. The [Red Crown Encampment review](evidence/red-crown/README.md) shows the revised discovery and building tooltips at both UI scales, with event outcomes in a separate section. The [Clan Moulder Breeding Pits review](evidence/locksmith/README.md) shows the replacement test with the Pits open and after demolition, along with The Locksmith’s battle tests.
 
 Run from the repository root with Python 3.14, Lua 5.1 and the installed game data. The builder uses the unit roster in `db.pack` for the permanent recruitment bonuses. Pass the same optional path to the game’s `data` directory to both preview commands.
 
@@ -270,7 +275,7 @@ python -B preview/check_preview.py
 python -B tests/check.py
 ```
 
-The build goes to `dist-preview/uncapped_unusual_locations.pack`. Keep the r2, r2.2, r2.3, r2.4, r2.5, r2.6, r2.7 and r2.8 packs in their version directories under `dist-preview/` for the baseline comparisons. Run `python -B art/package.py` with ImageMagick 7 to regenerate the seven [art archives](../art/README.md) from the masters before building the pack. Run `python -B workshop/full_gallery.py --build` for the 76-slide r2.9 gallery. Verify both galleries with `python -B workshop/check_gallery.py`. The launcher emblem comes first. Each of the five regiments follows its building. The [75-image r2.8 gallery](../workshop/r2.8/preview.html) remains separate.
+The build goes to `dist-preview/uncapped_unusual_locations.pack`. Keep the r2, r2.2, r2.3, r2.4, r2.5, r2.6, r2.7, r2.8 and r2.9 packs in their version directories under `dist-preview/` for the baseline comparisons. Run `python -B art/package.py` with ImageMagick 7 to regenerate the seven [art archives](../art/README.md) from the masters before building the pack. Run `python -B workshop/full_gallery.py --build` for the 77-slide r2.10 gallery. Verify the current and archived galleries with `python -B workshop/check_gallery.py`. The launcher emblem comes first. Each of the six regiments follows its building. The [76-image r2.9 gallery](../workshop/r2.9/preview.html) and [75-image r2.8 gallery](../workshop/r2.8/preview.html) remain separate.
 
 The checker decodes the packed tables and English text, compares keys and references with the installed database and runs the packaged Lua alongside the game’s original placement, removal, event and save callbacks with simulated campaign interfaces. The original pack is built and tested separately.
 

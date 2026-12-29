@@ -108,21 +108,40 @@ do
             if force:has_general() then fn(force:general_character()) end
         end)
     end
-    local function register_prize(s, faction)
+    -- Only the Pits supply this pool entry. Stock and replacement time belong to the game.
+    local function pool_entry(faction, key)
         local unit
         each(faction:mercenary_pool():mercenary_pool_units(), function(a)
-            if a:unit_record():key() == prize_unit then unit = a end
+            if a:unit_record():key() == key then unit = a end
         end)
+        return unit
+    end
+    local function retire(faction, key, foreign)
+        local u = pool_entry(faction, key)
+        if u then cm:set_mercenary_pool_unit_scripted_capacity_bonus(u, foreign and -1 or 0, "ulu_pits") end
+    end
+    local function register_prize(s, faction, upgrading)
+        if s.locksmith then return end
+        -- Old saves either created a standalone Thing-Thing pool or added one
+        -- scripted slot to an existing pool. Leave all fielded units untouched.
+        if upgrading then retire(faction, legacy_prize, s.foreign) end
+        local unit = pool_entry(faction, prize_unit)
         if unit then
-            cm:set_mercenary_pool_unit_scripted_capacity_bonus(unit, 1, "ulu_pits")
-            cm:add_units_to_faction_mercenary_pool(faction:command_queue_index(), prize_unit, 1)
+            cm:set_mercenary_pool_unit_scripted_capacity_bonus(unit, 0, "ulu_pits")
         else
-            -- The pool is the standard renown recruitment channel, even for a foreign owner.
             cm:add_unit_to_faction_mercenary_pool(faction, prize_unit, "wh_dlc04_emp_units_of_renown_pool",
                 1, 100, 1, 0.1, "", "", "", true, prize_unit)
-            s.foreign = true
         end
+        -- A unit-record modifier survives transfers between armies and demolition.
+        -- It changes the healing ceiling only for this regiment.
+        local grafts = cm:create_new_custom_effect_bundle("ulu_grafts")
+        grafts:set_duration(0)
+        grafts:add_effect("ulu_lock_rank", "faction_to_faction_own", 9)
+        grafts:add_effect("ulu_grafts", "faction_to_force_own", -30)
+        cm:apply_custom_effect_bundle_to_faction(grafts, faction)
+        s.foreign, s.locksmith = nil, true
     end
+    batch.upgrade_pits = register_prize
     local function sacrifice(s, region)
         if s.count < 3 then
             local n = s.count + 1
@@ -328,11 +347,7 @@ do
     end
     function batch.remove(s)
         if s.kind == "pits" then
-            each(cm:get_faction(s.owner):mercenary_pool():mercenary_pool_units(), function(a)
-                if a:unit_record():key() == prize_unit then
-                    cm:set_mercenary_pool_unit_scripted_capacity_bonus(a, s.foreign and -1 or 0, "ulu_pits")
-                end
-            end)
+            retire(cm:get_faction(s.owner), s.locksmith and prize_unit or legacy_prize, s.locksmith or s.foreign)
         elseif s.kind == "dragon" then lift_toll(s)
         elseif s.kind == "manann" then
             for_lords(cm:get_faction(s.owner), function(c) toggle(c, "passage") end)

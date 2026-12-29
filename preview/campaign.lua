@@ -17,6 +17,7 @@ local function restore()
         end
     end
     visit(function(s, region)
+        if s.kind == "pits" and not s.locksmith then batch.upgrade_pits(s, region:owning_faction(), true) end
         batch.sync(s, region)
         batch.train_here(s, region)
         third.sync(s, region)

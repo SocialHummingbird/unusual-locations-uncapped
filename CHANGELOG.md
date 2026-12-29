@@ -1,5 +1,15 @@
 # Unusual Locations Uncapped
 
+## r2.10 · The Locksmith · 29 December 2026
+
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.10) · [Campaign and battle tests](preview/evidence/locksmith/README.md) · [Red Crown checks](preview/evidence/red-crown/README.md) · [Offline gallery](workshop/r2.10/preview.html)
+
+- Any faction with Clan Moulder Breeding Pits can recruit The Locksmith, a rank 9 Hell Pit Abomination. Hiring it costs 2,400 gold, with 600 upkeep before modifiers. If you demolish the Pits or lose the town, you keep the beast but lose the ability to replace it.
+- If you’re continuing a campaign, keep a copy of your save. The Pits stop supplying extra copies of The Thing-Thing. All recruited Thing-Things stay in their armies and Skaven keep their own access.
+- The Locksmith can pin a Large single entity, strip armour in melee and breach walls. Its healing cap is 30% lower than an ordinary Abomination’s. The first time its health falls below half it breaks free, loses 40 armour and Rampages for 30 seconds.
+- The Red Crown Encampment shows both the 2% chance of an event each turn and how to investigate with a Hero. The location stops showing the chance when the roll no longer applies.
+- The gallery has new pictures for both locations. The Locksmith appears in battle immediately after the Pits, bringing the total to six regiments.
+
 ## r2.9 · Keepers of the Pyre · 29 December 2026
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.9) · [Recruitment and saves](preview/evidence/native/README.md) · [Artwork checks](preview/evidence/full-art/README.md) · [Offline gallery](workshop/r2.9/preview.html)

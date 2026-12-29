@@ -6,7 +6,7 @@ import sys
 
 from records import read_table
 from fourth_records import records
-from locations import ABOMINATION, MAD_RESERVE, MAD_MISCAST
+from locations import LOCKSMITH, MAD_RESERVE, MAD_MISCAST
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tests"))
 from check import scripts
@@ -41,11 +41,11 @@ def add_recruitment(tables, loc, folder):
 
     for key, icon, title in [
             ("ulu_gunners", "experience.png", "Recruit rank: %+n for artillery"),
-            ("ulu_thing", "unit_capacity.png", "Unit capacity: %+n for The Thing-Thing"),
+            ("ulu_grafts", "unit_capacity.png", "Healing cap: %+n% for The Locksmith"),
             ("ulu_sealed", "vampiric_corruption.png", "Raise Dead is forbidden here")]:
         tables["effects"].append((key, icon, 1 if key == "ulu_gunners" else 0, icon, "campaign", True))
         loc["effects_description_" + key] = title
-    tables["effect_bonus_value_unit_record_junctions"].append(("unit_cap", "ulu_thing", ABOMINATION))
+    tables["effect_bonus_value_unit_record_junctions"].append(("battle_healing_cap_mod", "ulu_grafts", LOCKSMITH))
     tables["effect_bonus_value_ids_unit_sets"].append(("unit_xp_mod", "ulu_gunners", "all_land_artillery"))
     # The force mercenary cap applies to Regiments of Renown. Raise Dead uses
     # two different pools per race, with some shared units across the four.

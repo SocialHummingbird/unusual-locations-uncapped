@@ -4,13 +4,14 @@ import re
 from collections import Counter
 
 import numpy as np
+from check_art import REDRAW_PACK
 from check_captures import alpha, logged_slot, openrgb, repo
 from events import DILEMMAS, INCIDENTS
 from locations import LOCATIONS, OUTCOMES
 from PIL import Image
 
 BASE = repo / "preview/evidence/full-art"
-PACK = repo / "dist-preview/uncapped_unusual_locations.pack"
+PACK = repo / REDRAW_PACK
 FORMS = {item.key: item for item in OUTCOMES}
 # The associated event and state are checked against the actual decision and
 # building logs. UI buttons are numbered starting at one.

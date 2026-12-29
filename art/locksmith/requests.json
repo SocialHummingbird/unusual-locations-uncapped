@@ -1,0 +1,120 @@
+[
+  {
+    "id": "locksmith",
+    "inputs": [
+      {
+        "path": "ui/eventpics/all/ulu_moulder_pits.png",
+        "sha256": "5d43c1210f42ad26ef1c68954cb26256b112d06b2db1b2931fe2e517391ace4f"
+      },
+      {
+        "path": "ui/units/icons/wh2_dlc16_skv_mon_hell_pit_abomination_ror.png",
+        "sha256": "60301da733df45764f7c7cfe9adedb143d21761cd351ded50e7e438325d7ec09"
+      },
+      {
+        "path": "ui/units/icons/wh2_main_skv_mon_hell_pit_abomination.png",
+        "sha256": "11a9bc78471c5625e39111b8296c73bc0b3c3167fec08a1234096078dbd0414f"
+      }
+    ],
+    "prompt": "Repaint image 1, the existing location art, into an original tall, full-bleed battle unit card illustration of its escaped lab creature, The Locksmith. Images 2 and 3 are direct visual references for framing, brushwork, tonal values and scale only. Match the cold cloudy slate blue, orange-pink bristling skin in broken light, green warpstone, and deep shadows of the second, the clustered serrated silhouette and small-scale brushwork of the third. Show our OWN original massive stitched pink-grey rat abomination lurching diagonally towards the left foreground, pained angular snouts, a crooked iron rib-cage bolted across its shoulders, grotesquely oversized three-clawed grafted hand wrenching apart a heavy iron manacle at centre, broken chain. Tiny sharp yellow highlights; dark legs and rubble at the bottom. Grounded and grim, like a traditional battle painting. Emphasise the hand and the cage against the sky. A vertical 6:13 portrait to fill a 60x130 card edge to edge. No lettering, borders, emblems, UI, numbers or frames. No scene from image 1 except its beast, no people. Different pose from 2 and 3.",
+    "transparent_background": false,
+    "master": "masters/locksmith.png",
+    "master_sha256": "c7965bf7daccaf86241afd103bfa74787f545bd8b3ea95c6707736eb4a805f66",
+    "export": "ui/units/icons/ulu_skv_mon_locksmith.png",
+    "export_sha256": "5a6ac861d63d9cee45cba06b05415b3542f00e906168b3d336c51f7a7b436ef9"
+  },
+  {
+    "id": "irons",
+    "inputs": [
+      {
+        "path": "ui/battle ui/ability_icons/wh2_dlc15_unit_passive_spiky_skin.png",
+        "sha256": "0c806e1651a7f8635573f7c689f852f3fe5ac40113a420a9b17b0864f976d88a"
+      },
+      {
+        "path": "ui/battle ui/ability_icons/wh3_dlc25_unit_passive_iron_resolve.png",
+        "sha256": "2504a2446ad2702d2187e67091d54ad458693c201ea3386e6385a8c78e185793"
+      }
+    ],
+    "prompt": "Rework the two supplied painted battle ability icons into one NEW matching icon for a different ability, with an original pictogram. Reference 1 sets the silhouette, scale and edges of the circular badge, reference 2 sets the chunky inked brushwork and contrast. Redraw content as a riveted dark steel manacle with two thick downward dangling chain links on an ochre yellow-green glowing circle. This is a tiny 38x38 passive battle ability icon. Square canvas. Single round graphic fills the canvas, transparent corners. Very bold simplified forms with black outlined shadows and crisp enamel highlights. No outer frame, no metallic trim, no writing, no numbers, no UI surround, no letters, no watermark. Follow the same rough tiny painterly fantasy game icons as the two visual inputs; do not duplicate their symbols.",
+    "transparent_background": true,
+    "master": "masters/irons.png",
+    "master_sha256": "54d99f5c57d7bc15817a4ac9d7be1180cedc085347c609220fe2d0d9bdf9f6cb",
+    "export": "ui/battle ui/ability_icons/ulu_lock_irons.png",
+    "export_sha256": "bbfa4a097270859249927408fe3632beb94f921473d19d3d1a8c26de327c640d"
+  },
+  {
+    "id": "grafts",
+    "inputs": [
+      {
+        "path": "ui/battle ui/ability_icons/wh3_cp1_unit_passive_aberrant_regeneration.png",
+        "sha256": "8581bd2d25ad3a6d947a85eac6928c3c31ef75a6644698272fe7cef7d8259168"
+      },
+      {
+        "path": "ui/battle ui/ability_icons/wh2_dlc17_unit_passive_horrible_regeneration.png",
+        "sha256": "4369aaa9efab354bbc0d2940e82814f00f4c9786cfb147c4c8fc62ef897dbaaf"
+      }
+    ],
+    "prompt": "Rework the two supplied painted battle ability icons into one NEW matching icon for a different ability, with an original pictogram. Reference 1 sets the silhouette, scale and edges of the circular badge, reference 2 sets the chunky inked brushwork and contrast. Redraw content as a single asymmetric green stitched-up piece of pink flesh, three crude black iron sutures pulling apart, on a deep cobalt blue circle. This is a tiny 38x38 passive battle ability icon. Square canvas. Single round graphic fills the canvas, transparent corners. Very bold simplified forms with black outlined shadows and crisp enamel highlights. No outer frame, no metallic trim, no writing, no numbers, no UI surround, no letters, no watermark. Follow the same rough tiny painterly fantasy game icons as the two visual inputs; do not duplicate their symbols.",
+    "transparent_background": true,
+    "master": "masters/grafts.png",
+    "master_sha256": "e219a4ce1947644a494fcc34ea8d416ac413267d21ac51611011dde3a40e36a4",
+    "export": "ui/battle ui/ability_icons/ulu_lock_grafts.png",
+    "export_sha256": "3fbde4e9fd78c9596ff6234135865a16983105985868dedc156c1782e137a0f9"
+  },
+  {
+    "id": "pens",
+    "inputs": [
+      {
+        "path": "ui/battle ui/ability_icons/wh2_dlc10_lord_passive_blood_frenzy.png",
+        "sha256": "d2455827ee308c145e86553e5f3b95ba8937a785b5ee4affe96c505077a6c8e8"
+      },
+      {
+        "path": "ui/battle ui/ability_icons/wh_main_unit_passive_frenzy.png",
+        "sha256": "9be07b8bce072ada93f3a4f66f738aea0a529227bfc7199841baf09245d91dfb"
+      }
+    ],
+    "prompt": "Rework the two supplied painted battle ability icons into one NEW matching icon for a different ability, with an original pictogram. Reference 1 sets the silhouette, scale and edges of the circular badge, reference 2 sets the chunky inked brushwork and contrast. Redraw content as two chunky freshly snapped iron chain ends flying apart diagonally with a flash of pale yellow light between them on a blood-red circle. This is a tiny 38x38 passive battle ability icon. Square canvas. Single round graphic fills the canvas, transparent corners. Very bold simplified forms with black outlined shadows and crisp enamel highlights. No outer frame, no metallic trim, no writing, no numbers, no UI surround, no letters, no watermark. Follow the same rough tiny painterly fantasy game icons as the two visual inputs; do not duplicate their symbols.",
+    "transparent_background": true,
+    "master": "masters/pens.png",
+    "master_sha256": "77bbf111bbf3f47d8a976af79c0a8bf645f932d388f516f06a001b6a8daf267c",
+    "export": "ui/battle ui/ability_icons/ulu_lock_pens.png",
+    "export_sha256": "ad5092eefdc960ffd5b53e0989352d3755f6452a274d70ae6366e1d8359b9af1"
+  },
+  {
+    "id": "hold",
+    "inputs": [
+      {
+        "path": "ui/battle ui/ability_icons/wh2_dlc13_lord_abilities_hunters_snare.png",
+        "sha256": "55305715e4e142f5f7b89e3b08856bf725c096d8620893114ed5ee5a6157e9d8"
+      },
+      {
+        "path": "ui/battle ui/ability_icons/wh2_dlc16_hero_abilities_warp_frenzy.png",
+        "sha256": "b8e79d9252e20a52f23f21aa86b7aab1fd26f9202462012499da69ccbc63c75f"
+      }
+    ],
+    "prompt": "Rework the two supplied painted battle ability icons into one NEW matching icon for a different ability, with an original pictogram. Reference 1 sets the silhouette, scale and edges of the circular badge, reference 2 sets the chunky inked brushwork and contrast. Redraw content as a gigantic three-fingered gnarly pink rat claw tightly grasping a writhing green tail, dark nails over a yellow-green and black burst in a circle. This is a tiny 59x59 active battle ability icon. Square canvas. Single round graphic fills the canvas, transparent corners. Very bold simplified forms with black outlined shadows and crisp enamel highlights. No outer frame, no metallic trim, no writing, no numbers, no UI surround, no letters, no watermark. Follow the same rough tiny painterly fantasy game icons as the two visual inputs; do not duplicate their symbols.",
+    "transparent_background": true,
+    "master": "masters/hold.png",
+    "master_sha256": "a16e79f5fa73661f23139ebd54a4e02ae9c5c33e816f24f2209279b8aa6ab4c4",
+    "export": "ui/battle ui/ability_icons/ulu_lock_hold.png",
+    "export_sha256": "51b3f7423fb158802769ac87b922d615f0fe95b9ecb288ac16fc5a6ce8ec476b"
+  },
+  {
+    "id": "twisted",
+    "inputs": [
+      {
+        "path": "ui/battle ui/ability_icons/wh3_main_lord_passive_warding_iron.png",
+        "sha256": "8bf54bcd1ee29bcd4aed4214fee2c072a551a347de5501055b9b085d5385b0ab"
+      },
+      {
+        "path": "ui/battle ui/ability_icons/wh2_dlc15_unit_passive_spiky_skin.png",
+        "sha256": "0c806e1651a7f8635573f7c689f852f3fe5ac40113a420a9b17b0864f976d88a"
+      }
+    ],
+    "prompt": "Rework the two supplied painted battle ability icons into one NEW matching icon for a different ability, with an original pictogram. Reference 1 sets the silhouette, scale and edges of the circular badge, reference 2 sets the chunky inked brushwork and contrast. Redraw content as a single crushed and folded shiny steel breastplate bent diagonally inwards, one bright gold fracture across it on a poisonous lime green circle. This is a tiny 38x38 passive battle ability icon. Square canvas. Single round graphic fills the canvas, transparent corners. Very bold simplified forms with black outlined shadows and crisp enamel highlights. No outer frame, no metallic trim, no writing, no numbers, no UI surround, no letters, no watermark. Follow the same rough tiny painterly fantasy game icons as the two visual inputs; do not duplicate their symbols.",
+    "transparent_background": true,
+    "master": "masters/twisted.png",
+    "master_sha256": "f2029d88d6b7a29e86b9d951eb5e0b85ee03644a108a1b7a19f098dcf69de961",
+    "export": "ui/battle ui/ability_icons/ulu_lock_twisted.png",
+    "export_sha256": "62b321df6ecfffa26fbedda981e3898749a4ac7f34bb2cb1d0cd8f9d6bcb3320"
+  }
+]

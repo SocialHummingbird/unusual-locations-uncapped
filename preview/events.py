@@ -23,7 +23,7 @@ DILEMMAS = {
     "investigate": ("crown", "Antlers in the Treeline",
                     "Your agent has found a trail through the woods. You could take the camp tonight or drive the faithful elsewhere.",
                     (f"Pay {INVESTIGATION_COST:,} gold", "Destroy the camp and free this settlement."),
-                    ("Drive them out", "Move the camp to another eligible settlement you own. Its chances of rising stay the same.")),
+                    ("Drive them out", "Move the camp to another eligible settlement you own. Its chance of an event stays the same.")),
     "rise": ("crown", "The Red Crown Rises",
              "The horn sounds again. The men at the barricade are beginning to answer it.",
              ("Let them spread", f"Every building here suffers {DAMAGE}% damage. The camp stays but will never rise again. A new camp opens elsewhere in your empire."),
@@ -59,6 +59,7 @@ INCIDENTS = {
     "blocked": ("crown", "No Way Through", "There is no vacant destination and no gold for the raid. The camp remains."),
 }
 BUNDLES = {
+    "grafts": ("faction", "Rejected Grafts"),
     "wagons": ("region", "The Carrion Exchange"),
     "flasks": ("region", "The Black Coach"),
     "chance": ("region", "A Gnoblar Scrapheap"),

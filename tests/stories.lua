@@ -119,7 +119,13 @@ local function setup()
     function cm:apply_custom_effect_bundle_to_faction(b)player.rights=b end
     function cm:faction_purchase_unit_effect()error("Location training purchased a unit effect")end
     function cm:create_new_custom_effect_bundle(k)
-        return {key=k,set_duration=function(b,d)b.duration=d end,add_effect=function(b,k,scope,n)b[k]=n end}
+        return {key=k,set_duration=function(b,d)b.duration=d end,add_effect=function(b,k,scope,n)
+            if b.key=="ulu_grafts" then
+                assert((k=="ulu_grafts" and scope=="faction_to_force_own" and n==-30)
+                       or (k=="ulu_lock_rank" and scope=="faction_to_faction_own" and n==9))
+            end
+            b[k]=n
+        end}
     end
     function cm:get_corruption_value_in_region(r,k)
         if k:match("vampiric") then return r.vamp end
@@ -290,10 +296,23 @@ assert(register("stromfels"):is_valid()=="town1")
 r.is_contained_in_region_group=no
 assert(not register("crown"):is_valid() and not register("stromfels"):is_valid())
 r.is_contained_in_region_group=yes
+r.co,r.tz,turn=-1,9,9
+assert(not register("crown"):is_valid())
+turn=10
+assert(register("crown"):is_valid()=="town1")
 r.co,r.tz=0,9
 assert(not register("crown"):is_valid())
 r.tz=10
 assert(register("crown"):is_valid())
+r.is_province_capital=yes
+assert(not register("crown"):is_valid())
+r.is_province_capital=no
+world[2].ruin,world[3].ruin=false,false
+local count_before_crown=#cases
+assert(register("crown"):is_valid())
+check("Red Crown unlocks on turn 10, one 8% check for three eligible towns",#cases==count_before_crown+1 and cases[#cases]==8)
+world[2].ruin,world[3].ruin=true,true
+turn=21
 r.owner.subculture=function()return "wh3_main_sc_ogr_ogre_kingdoms" end
 assert(not register("crown"):is_valid() and not register("stromfels"):is_valid())
 r.vamp=20
@@ -798,6 +817,17 @@ do
     next_turn()
     assert(site(1).phase=="remains" and #dialogs==1 and #r.owner.pool==1)
 end
+do
+    for _,kind in ipairs({"absent","embedded","neighbour"}) do
+        r=place("crown")
+        if kind=="absent" then r.owner.character_list=function()return list({lord})end
+        elseif kind=="embedded" then spy.is_embedded_in_military_force=yes
+        else spy.region=function()return world[2]end end
+        emit("FactionTurnEnd",{faction=function()return r.owner end})
+        next_turn()
+        check("Red Crown rolls once with Hero "..kind, #dialogs==0 and #cases==1 and cases[1]==2 and not site(1).request)
+    end
+end
 r=place("crown")
 roll=true
 emit("FactionTurnEnd",{faction=function()return r.owner end})
@@ -805,6 +835,32 @@ next_turn()
 assert(#cases==0 and dialogs[1]=="ulu_investigate")
 choose(0)
 check("investigation priority and one discounted charge",not site(1) and gold==18000)
+do
+    for _,spent in ipairs({false,true}) do
+        r=place("crown")
+        site(1).spent=spent
+        gold=1999
+        emit("FactionTurnEnd",{faction=function()return r.owner end})
+        next_turn()
+        assert(dialogs[1]=="ulu_investigate_no0" and #cases==0)
+        choose(1)
+        assert(not site(1) and site(2).spent==spent and gold==1999)
+        next_turn()
+        check("moving the Red Crown preserves its event state, spent "..tostring(spent),#cases==(spent and 0 or 1))
+    end
+    r=place("crown")
+    world[2].ruin,world[3].ruin=true,true
+    gold=1999
+    emit("FactionTurnEnd",{faction=function()return r.owner end})
+    next_turn()
+    assert(#dialogs==0 and not site(1).request and gold==1999)
+    gold=2000
+    emit("FactionTurnEnd",{faction=function()return r.owner end})
+    next_turn()
+    assert(dialogs[1]=="ulu_investigate_no1")
+    choose(0)
+    check("no destination, two blocked choices and exact payment on retry",not site(1) and gold==0 and #cases==0)
+end
 r=place("crown")
 roll=true
 next_turn()
@@ -932,6 +988,11 @@ do
     valid("pits",false)
     corruption=20 valid("pits",true)
     corruption,race=0,"wh2_main_sc_skv_skaven" valid("pits",true)
+    local pits=register("pits")
+    world[2].ruin,world[3].ruin,cases=false,false,{}
+    assert(pits.chance_if_valid==5 and pits.valid_from_turn==15 and pits:is_valid())
+    check("All eligible Pits share one 5% roll on turn 15", #cases==1 and cases[1]==5)
+    world[2].ruin,world[3].ruin=true,true
     valid("garden",false)
     race="wh_main_sc_emp_empire"
     valid("caps",false)
@@ -977,11 +1038,24 @@ local function troops(artillery)
     for i=1,2 do emit("UnitTrained",{unit=function() return unit end}) end
 end
 local function pit(r)
-    local pool={unit_record=function() return {key=function()return "wh2_dlc16_skv_mon_hell_pit_abomination_ror_0" end} end}
-    function r.owner:mercenary_pool()return {mercenary_pool_units=function()return list({pool}) end} end
+    r.pool={}
+    function r.owner:mercenary_pool()return {mercenary_pool_units=function()return list(r.pool) end} end
     function r.owner:is_dead()return false end
-    function cm:set_mercenary_pool_unit_scripted_capacity_bonus(a,n,k)assert(a==pool and k=="ulu_pits")r.limit=n end
-    function cm:add_units_to_faction_mercenary_pool(_,k,n)r.stock=(r.stock or 0)+n end
+    function cm:set_mercenary_pool_unit_scripted_capacity_bonus(a,n,k)
+        assert(k=="ulu_pits")
+        a.limit=n
+    end
+    function cm:add_unit_to_faction_mercenary_pool(f,k,group,n,_,cap,rate)
+        assert(f==r.owner and group=="wh_dlc04_emp_units_of_renown_pool" and n==1 and cap==1 and rate==.1)
+        local entry={stock=n,key=k}
+        function entry:unit_record()return {key=function()return k end} end
+        table.insert(r.pool,entry)
+    end
+    function cm:add_units_to_faction_mercenary_pool()error("Pits should never refill the pool on a reload")end
+    function cm:apply_custom_effect_bundle_to_faction(b,f)
+        assert(b.key=="ulu_grafts" and f==r.owner)
+        r.grafts=b
+    end
     function cm:get_corruption_value_in_region()return r.rats end
 end
 do
@@ -991,23 +1065,66 @@ do
         percentage_proportion_of_full_strength=function()return hp end}
     forces[1].unit_list=function()return list({unit}) end
     function cm:set_unit_hp_to_unary_of_maximum(_,v)hp=math.floor(120*v+0.5)*100/120 end
-    local function damage(n,after)
-        hp,town.rats=100,n
+    local function damage(n,after,start)
+        hp,town.rats=start or 100,n
         owner_event("FactionTurnEnd")
         hp=after or hp
         emit("EndOfRound")
         emit("EndOfRound")
         return hp
     end
-    assert(town.stock==1 and town.limit==1)
+    assert(#town.pool==1 and town.pool[1].key=="ulu_skv_mon_locksmith" and town.pool[1].stock==1)
+    assert(town.grafts.ulu_grafts==-30 and town.grafts.ulu_lock_rank==9 and town.grafts.duration==0)
+    town.pool[1].stock=0
+    restore_sites()
+    check("Pits restore neither duplicates nor refreshes the Locksmith",
+          #town.pool==1 and town.pool[1].stock==0 and site(1).locksmith)
     assert(damage(99)==100 and damage(100)<=98 and damage(100,82)==82 and damage(99)==100)
+    assert(damage(100,nil,100/120)==100/120)
+    unit.uses_hitpoints_in_campaign=yes
+    function cm:set_unit_hp_to_unary_of_maximum(_,v)hp=v*100 end
+    assert(damage(100,nil,1/121)==1/121)
+    assert(damage(100,99)==98)
     lord.in_settlement=yes
     assert(damage(100)==100)
-    lord.in_settlement=no
+    lord.in_settlement,lord.is_at_sea=no,yes
+    assert(damage(100)==100)
+    lord.is_at_sea=no
     function lord:region()return {province_name=function()return "outside" end} end
     assert(damage(100)==100)
     town.ruin=true emit("RegionFactionChangeEvent",{region=function()return town end})
-    check("Pits floor rounds to whole models, preserves higher losses and spares garrisons", not site(1) and town.limit==0)
+    check("Pits floor rounds to whole models, preserves higher losses and spares garrisons", not site(1) and town.pool[1].limit==-1)
+    assert(town.grafts.ulu_grafts==-30)
+end
+-- An older save can have unused stock, fielded units or a replacement
+-- timer. Only the scripted bonus owned by the Pits may be retired.
+for _,case in ipairs({
+    {"unused",true,1,0}, {"fielded",true,0,1}, {"cooling",true,0,0,6},
+    {"Skaven unused",false,2,0}, {"Skaven fielded",false,0,2}, {"Skaven cooling",false,0,1,5}
+}) do
+    local scenario,foreign,stock,count,cooldown=unpack(case)
+    local town=place("pits",pit)
+    site(1).locksmith,site(1).foreign=nil,foreign
+    town.pool[1]=nil
+    local legacy="wh2_dlc16_skv_mon_hell_pit_abomination_ror_0"
+    cm:add_unit_to_faction_mercenary_pool(town.owner,legacy,"wh_dlc04_emp_units_of_renown_pool",1,100,1,.1)
+    local old,field=town.pool[1],{}
+    old.stock,old.cooldown,old.limit,old.other=stock,cooldown,foreign and 0 or 1,2
+    for n=1,count do field[n]={unit_key=function()return legacy end,command_queue_index=function()return 200+n end} end
+    forces[1].unit_list=function()return list(field)end
+    function cm:remove_unit_from_character() error("Touched fielded unit during migration") end
+    function cm:grant_unit_to_character() error("Granted a free regiment") end
+    restore_sites()
+    restore_sites()
+    local new=town.pool[2]
+    assert(#town.pool==2 and new.key=="ulu_skv_mon_locksmith" and new.stock==1)
+    assert(old.limit==(foreign and -1 or 0) and site(1).locksmith)
+    assert(#field==count and old.stock==stock and old.cooldown==cooldown and old.other==2)
+    new.stock=0
+    town.ruin=true emit("RegionFactionChangeEvent",{region=function()return town end})
+    restore_sites()
+    check("Pits preserve existing units and stock on migration, "..scenario,
+          not site(1) and old.limit==(foreign and -1 or 0) and new.limit==-1 and new.stock==0)
 end
 
 r=place("caps")
@@ -3026,8 +3143,26 @@ if arg[1] == "tooltips" then
     assert(row.text:match("2%%"))
     site(1).spent=true
     draw()
-    check("spent camp drops the uprising row in place",not row.visible)
+    check("spent camp drops the event chance in place",not row.visible)
     leave()
+    row=hover("investigate")
+    assert(row.visible and row.text:find("outside an army in this region",1,true))
+    leave()
+    for _,request in ipairs({"investigate","rise"}) do
+        site(1).spent=false
+        site(1).request,site(1).pending=request,"ulu_"..request
+        for _,key in ipairs({"investigate","rising"}) do
+            row=hover(key)
+            local visible=(key=="investigate")==(request=="investigate")
+            assert(row.visible==visible)
+            if visible then
+                local text=request=="investigate" and "Your investigator awaits a decision" or "The Red Crown awaits your decision"
+                assert(row.text:gsub("%[%[.-%]%]","")==text,row.text)
+            end
+            leave()
+        end
+    end
+    check("each Red Crown decision replaces both triggers with one neutral prompt",#dialogs==0 and #cases==0)
     r=place("scrap")
     row=hover("scrap")
     local function chance(n)

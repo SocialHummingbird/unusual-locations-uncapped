@@ -65,6 +65,8 @@ STORIES = {
     "derby": "There is a prize for the first wagon home. So far the stewards have only had to pay for the wheels.",
     "ribs": "For a penny, the sexton will let you climb the smallest rib. For twopence, he will lend you a rope.",
     "coach": "Each night the coach returns to the battlefield. The passenger has been dead for some time, but the servants are hopeful.",
+    "pits": "The Packmasters buy anything that still draws breath. Every night the bars bend a little further.",
+    "crown": "The sentries swear the antlers above the gate were smaller yesterday.",
     "exchange": "The salvagers take only from the dead. The better a man’s boots, the less particular they are on this point.",
     "observatory": "The roof turns to follow the stars. On a clear night you can see the stars turn to follow the roof.",
     "beacon": "The wreckers tend their beacon with all the diligence of the harbour watch, lest any richly laden merchantman pass the reef in safety.",
@@ -129,6 +131,8 @@ DISCOVERY = {
     "loaf": "The Guild of Bakers has pledged a loaf to every household in need. "
             "The master baker sends his first bill, with his warmest thanks for your generosity.",
     "coach": "The ostler is quite certain he buried this pair yesterday.",
+    "pits": "Once to make them, and once to untie them.",
+    "crown": "Every man he’s posted to the north gate has come back wearing the same little red crown.",
     "workshop": "The youngest of the engineers suggests that you stand well back.",
     "dragon": "His squire enquires whether you have brought a purse.",
     "ice": "One of the cutters has asked if he might be excused the use of a hammer.",
@@ -212,16 +216,18 @@ NOTICES = {
         hint("departure", "This location will then be removed."),
     ],
     "crown": [
-        benefit("crown_ambush", "Ambush success +10% for all armies in this province, including enemies", "icon_effects_ambush"),
-        benefit("crown_stealth", "Stealth +1 for all armies in this province, including enemies", "cult"),
-        live("rising", "2% chance each turn of an uprising. A dilemma lets you decide how to respond.", "cult"),
-        live("investigate", "End a turn here with a Hero outside an army to investigate. A dilemma follows next turn.", "diplomacy"),
         Notice(EXPENSIVE),
+        benefit("crown_ambush", "Ambush success chance +10%", "icon_effects_ambush"),
+        benefit("crown_stealth", "Stealth +1\n(all armies in this province, including enemies)", "cult"),
+        live("rising", "2% chance of an event each turn.", "cult"),
+        live("investigate", "End the turn with a Hero outside an army in this region to investigate the camp.", "diplomacy"),
     ],
     "pits": [
-        benefit("thing", "Recruit The Thing-Thing as a Regiment of Renown. Skaven gain one extra slot.", "unit_capacity",
-                "Recruitment costs and upkeep still apply."),
-        danger("rampage", "At least 2% attrition each turn for all armies outside settlements in this province, even if immune",
+        benefit("locksmith", "Allows recruitment of The Locksmith (Hell Pit Abomination)", "unit_capacity",
+                "If you demolish the Pits or lose the settlement, The Locksmith stays in your army. "
+                "You can no longer recruit it."),
+        danger("rampage", "Minimum attrition of 2% per turn for all armies outside settlements in this province, "
+               "regardless of attrition immunity.", detail="Encamping offers no protection. Higher attrition still applies.",
                condition="SkavenCorruption100"),
     ],
     "caps": [decision("caps", "The growers will present a dilemma. Your choice can give new spellcasters in this province a permanent trait.", "ulu_surplus_four")],

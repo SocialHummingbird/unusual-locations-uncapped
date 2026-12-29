@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Unusual Locations Uncapped · Workshop preview · r2.10</title>
+<style>
+*{box-sizing:border-box}
+:root{--gold:#e4c17e;--vellum:#f6edda;--edge:#38485e;--subtle:#afbfd3;--text:#dce3ef}
+body{margin:0;color:var(--text);background:#0e1520;font:17px/1.6 system-ui,sans-serif}
+main{width:min(1050px,94%);margin:auto}
+header,nav,.controls,.actions,footer{display:flex;align-items:center;gap:1.1rem}
+header{padding:24px 0;flex-wrap:wrap}
+header img{width:84px;height:84px;border:1px solid #8b7656}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.15;margin:0;color:var(--vellum)}
+h1{font-size:clamp(1.7rem,4vw,2.8rem)}
+.eyebrow,nav,.controls,footer{font-size:.85rem}
+.subtitle{color:var(--subtle);font-family:Georgia,serif;font-style:italic;font-size:1.25rem}
+.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.15em;font-size:.71rem;font-weight:650;margin:0 0 6px}
+nav{margin-left:auto}
+a{color:var(--gold);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:white}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+img{max-width:100%;display:block}
+#full{display:block;background:#0a1019}
+#main-photo{width:100%;height:clamp(390px,65vh,850px);object-fit:contain}
+.controls{justify-content:space-between;padding:12px 0;gap:12px}
+.actions{gap:8px}
+#count{color:var(--subtle);font-variant-numeric:tabular-nums;min-width:60px;text-align:center}
+button{font:inherit;font-size:1rem;cursor:pointer;border:1px solid #6d546d;border-radius:3px;padding:2px 14px;background:#18253a;color:var(--vellum)}
+button:hover{background:#253e5f}
+#thumbs{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;padding:2px}
+#thumbs a{display:block;opacity:.74;position:relative}
+#thumbs a:hover,#thumbs a[aria-current=true]{opacity:1;outline:2px solid var(--gold);outline-offset:1px}
+#thumbs img{width:100%;aspect-ratio:16/9;object-fit:contain}
+article{margin:42px auto 62px;width:min(100%,630px);border-top:1px solid var(--edge);padding-top:30px}
+h2{font-size:clamp(1.6rem,3vw,2.05rem);margin:2.8rem 0 1rem}
+article .eyebrow+h2{margin-top:12px}
+p{margin:.9rem 0}
+strong{color:var(--vellum)}
+figure{margin:1.6rem 0 2rem}
+figure a{display:block;width:fit-content;max-width:100%;margin:auto}
+figure img{width: min(100%, 640px);margin:auto;height:auto}
+figcaption{font-size:1rem;color:#d9ced7;line-height:1.55;border-left:2px solid #af9057;padding:0 0 0 15px;margin:13px auto 0}
+figcaption em{font-style:normal}
+footer{border-top:1px solid var(--edge);padding:22px 0 48px;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:790px){
+header{gap:.8rem;padding:16px 0}header img{width:62px;height:62px}nav{margin:0;width:100%}
+#thumbs{grid-template-columns:repeat(4,1fr);gap:6px}
+body{font-size:16px}.eyebrow{font-size:.63rem}.controls{padding:10px 0}article{margin-top:28px;padding-top:22px}
+button{padding:5px 13px}h2{margin-top:2.1rem}figure{margin:1.4rem 0}
+}
+@media(max-width:375px){header img{width:48px;height:48px}h1{font-size:1.45rem}nav{gap:12px;font-size:.79rem}}
+
+.controls {flex-wrap:wrap}
+#detail {cursor:pointer;font-size:.88rem;padding:3px 10px}
+#view {position:relative;overflow:hidden;max-width:100%;margin:0 auto 18px}
+#view img {display:block;position:absolute;max-width:none}
+@media (max-width:900px) {#main-photo {height:min(68vw,65vh)}}
+@media (max-width:520px) {
+  #detail {order:3;width:100%}
+  #main-photo {height:auto;max-height:72vh}
+}
+</style>
+<main>
+<header>
+  <a href="cover.png" aria-label="View the Workshop cover"><img src="cover.png" alt=""></a>
+  <div><div class="eyebrow">Workshop preview · r2.10</div><h1>Unusual Locations Uncapped</h1><div class="subtitle">Under New Management</div></div>
+  <nav aria-label="Preview"><a href="#gallery">Gallery</a><a href="#description">Description</a><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991">Steam Workshop ↗</a></nav>
+</header>
+<section id="gallery" aria-label="Workshop gallery" tabindex="0">
+  <a id="full" href="uncapped_unusual_locations.png" target="_blank" rel="noopener"><img id="main-photo" src="uncapped_unusual_locations.png" alt="Launcher emblem"></a>
+  <div class="controls">
+    <div class="actions"><button type="button" id="prev" aria-label="Previous image">←</button>
+    <span id="count" aria-live="polite">01 / 77</span>
+    <button type="button" id="next" aria-label="Next image">→</button></div>
+    <button id="detail" type="button" hidden aria-expanded="false" aria-controls="view">Read tooltip</button>
+    <a id="original" href="uncapped_unusual_locations.png" target="_blank" rel="noopener">Full size ↗</a>
+  </div>
+  <div id="view" hidden><img alt=""></div>
+  <div id="thumbs">
+<a href="uncapped_unusual_locations.png" aria-current="true" data-region="" aria-label="View image 1 of 77"><img src="uncapped_unusual_locations.png" alt="Launcher emblem"></a>
+<a href="gallery/site-01.png" aria-current="false" data-region="511,6,636,458,1153" aria-label="View image 2 of 77"><img src="gallery/site-01.png" alt="The False Beacon · Discovery and building tooltip"></a>
+<a href="gallery/site-02.png" aria-current="false" data-region="511,6,636,517,1153" aria-label="View image 3 of 77"><img src="gallery/site-02.png" alt="The Last Loaf · Discovery and building tooltip"></a>
+<a href="gallery/site-03.png" aria-current="false" data-region="511,6,636,711,1153" aria-label="View image 4 of 77"><img src="gallery/site-03.png" alt="The Carrion Exchange · Discovery and building tooltip"></a>
+<a href="gallery/site-04.png" aria-current="false" data-region="511,6,636,566,1153" aria-label="View image 5 of 77"><img src="gallery/site-04.png" alt="The Crooked Observatory · Discovery and building tooltip"></a>
+<a href="gallery/site-05.png" aria-current="false" data-region="511,6,636,605,1153" aria-label="View image 6 of 77"><img src="gallery/site-05.png" alt="The Lantern Road · Discovery and building tooltip"></a>
+<a href="gallery/site-06.png" aria-current="false" data-region="511,6,636,611,1153" aria-label="View image 7 of 77"><img src="gallery/site-06.png" alt="The Second Muster · Discovery and building tooltip"></a>
+<a href="gallery/site-07.png" aria-current="false" data-region="511,6,636,370,1153" aria-label="View image 8 of 77"><img src="gallery/site-07.png" alt="Shrine of Stromfels · Discovery and building tooltip"></a>
+<a href="gallery/site-08.png" aria-current="false" data-region="511,6,636,520,1153" aria-label="View image 9 of 77"><img src="gallery/site-08.png" alt="A Gnoblar Scrapheap · Discovery and building tooltip"></a>
+<a href="gallery/site-09.png" aria-current="false" data-region="511,6,636,500,1153" aria-label="View image 10 of 77"><img src="gallery/site-09.png" alt="The Black Coach · Discovery and building tooltip"></a>
+<a href="gallery/ulu-ror-09.png" aria-current="false" data-region="0,293,401,805,2560" aria-label="View image 11 of 77"><img src="gallery/ulu-ror-09.png" alt="Keepers of the Pyre · The Black Coach"></a>
+<a href="gallery/site-10.png" aria-current="false" data-region="548,127,636,556,1190" aria-label="View image 12 of 77"><img src="gallery/site-10.png" alt="Red Crown Encampment · Discovery and building tooltip"></a>
+<a href="gallery/site-11.png" aria-current="false" data-region="548,60,635,690,1189" aria-label="View image 13 of 77"><img src="gallery/site-11.png" alt="Clan Moulder Breeding Pits · Discovery and building tooltip"></a>
+<a href="gallery/ulu-ror-11.png" aria-current="false" data-region="0,293,401,805,2560" aria-label="View image 14 of 77"><img src="gallery/ulu-ror-11.png" alt="The Locksmith · Clan Moulder Breeding Pits"></a>
+<a href="gallery/site-12.png" aria-current="false" data-region="511,6,636,698,1153" aria-label="View image 15 of 77"><img src="gallery/site-12.png" alt="Mad Cap Mushroom Caverns · Discovery and building tooltip"></a>
+<a href="gallery/site-13.png" aria-current="false" data-region="511,6,636,956,1153" aria-label="View image 16 of 77"><img src="gallery/site-13.png" alt="The Moon Empress’s Roost · Discovery and building tooltip"></a>
+<a href="gallery/site-14.png" aria-current="false" data-region="511,6,636,460,1153" aria-label="View image 17 of 77"><img src="gallery/site-14.png" alt="A Garden of Morr · Discovery and building tooltip"></a>
+<a href="gallery/site-15.png" aria-current="false" data-region="511,6,636,460,1153" aria-label="View image 18 of 77"><img src="gallery/site-15.png" alt="A Cult of Sotek Sacrificial Pit · Discovery and building tooltip"></a>
+<a href="gallery/site-16.png" aria-current="false" data-region="511,6,636,495,1153" aria-label="View image 19 of 77"><img src="gallery/site-16.png" alt="A Dwarfen Engineers’ Workshop · Discovery and building tooltip"></a>
+<a href="gallery/site-17.png" aria-current="false" data-region="511,6,636,521,1153" aria-label="View image 20 of 77"><img src="gallery/site-17.png" alt="An Akshina Safe House · Discovery and building tooltip"></a>
+<a href="gallery/site-18.png" aria-current="false" data-region="511,6,636,432,1153" aria-label="View image 21 of 77"><img src="gallery/site-18.png" alt="A Temple of Manann · Discovery and building tooltip"></a>
+<a href="gallery/site-19.png" aria-current="false" data-region="511,6,636,369,1153" aria-label="View image 22 of 77"><img src="gallery/site-19.png" alt="A Blood Dragon’s Challenge · Discovery and building tooltip"></a>
+<a href="gallery/site-20.png" aria-current="false" data-region="511,6,636,460,1153" aria-label="View image 23 of 77"><img src="gallery/site-20.png" alt="A Troupe of Wardancers · Discovery and building tooltip"></a>
+<a href="gallery/site-21.png" aria-current="false" data-region="511,6,636,485,1153" aria-label="View image 24 of 77"><img src="gallery/site-21.png" alt="A Forgotten Cask of Bugman’s XXXXXX · Discovery and building tooltip"></a>
+<a href="gallery/site-22.png" aria-current="false" data-region="511,6,636,485,1153" aria-label="View image 25 of 77"><img src="gallery/site-22.png" alt="A Slayer’s Last Stand · Discovery and building tooltip"></a>
+<a href="gallery/site-23.png" aria-current="false" data-region="511,6,636,521,1153" aria-label="View image 26 of 77"><img src="gallery/site-23.png" alt="A Stranded Dwarfen Gyrocopter · Discovery and building tooltip"></a>
+<a href="gallery/site-24.png" aria-current="false" data-region="511,6,636,858,1153" aria-label="View image 27 of 77"><img src="gallery/site-24.png" alt="The Abandoned Menagerie · Discovery and building tooltip"></a>
+<a href="gallery/site-25.png" aria-current="false" data-region="511,6,636,561,1153" aria-label="View image 28 of 77"><img src="gallery/site-25.png" alt="The Pigeon Loft · Discovery and building tooltip"></a>
+<a href="gallery/site-26.png" aria-current="false" data-region="511,6,636,498,1153" aria-label="View image 29 of 77"><img src="gallery/site-26.png" alt="The Halfling’s Kitchen · Discovery and building tooltip"></a>
+<a href="gallery/site-27.png" aria-current="false" data-region="511,6,636,560,1153" aria-label="View image 30 of 77"><img src="gallery/site-27.png" alt="The Unpaid Toll · Discovery and building tooltip"></a>
+<a href="gallery/site-28.png" aria-current="false" data-region="511,6,636,473,1153" aria-label="View image 31 of 77"><img src="gallery/site-28.png" alt="A Misplaced Plaque of the Old Ones · Discovery and building tooltip"></a>
+<a href="gallery/site-29.png" aria-current="false" data-region="511,6,636,454,1153" aria-label="View image 32 of 77"><img src="gallery/site-29.png" alt="The Sleeping Guardians · Discovery and building tooltip"></a>
+<a href="gallery/site-30.png" aria-current="false" data-region="511,6,636,410,1153" aria-label="View image 33 of 77"><img src="gallery/site-30.png" alt="A Squig Infestation · Discovery and building tooltip"></a>
+<a href="gallery/site-31.png" aria-current="false" data-region="511,6,636,703,1153" aria-label="View image 34 of 77"><img src="gallery/site-31.png" alt="The Thirteenth Bell · Discovery and building tooltip"></a>
+<a href="gallery/site-32.png" aria-current="false" data-region="511,6,636,624,1153" aria-label="View image 35 of 77"><img src="gallery/site-32.png" alt="The Prophet of Doom · Discovery and building tooltip"></a>
+<a href="gallery/site-33.png" aria-current="false" data-region="511,6,636,458,1153" aria-label="View image 36 of 77"><img src="gallery/site-33.png" alt="A Wyvern’s Nest · Discovery and building tooltip"></a>
+<a href="gallery/ulu-ror-33.png" aria-current="false" data-region="0,293,401,805,2560" aria-label="View image 37 of 77"><img src="gallery/ulu-ror-33.png" alt="The Crag-Eater · A Wyvern’s Nest"></a>
+<a href="gallery/site-34.png" aria-current="false" data-region="511,6,636,496,1153" aria-label="View image 38 of 77"><img src="gallery/site-34.png" alt="A Stranded Steam Tank · Discovery and building tooltip"></a>
+<a href="gallery/ulu-ror-34.png" aria-current="false" data-region="0,293,401,805,2560" aria-label="View image 39 of 77"><img src="gallery/ulu-ror-34.png" alt="The Last Tram to Nuln · A Stranded Steam Tank"></a>
+<a href="gallery/site-35.png" aria-current="false" data-region="511,6,636,600,1153" aria-label="View image 40 of 77"><img src="gallery/site-35.png" alt="The Frozen Mammoth · Discovery and building tooltip"></a>
+<a href="gallery/site-36.png" aria-current="false" data-region="511,6,636,558,1153" aria-label="View image 41 of 77"><img src="gallery/site-36.png" alt="A Doom Diver Proving Ground · Discovery and building tooltip"></a>
+<a href="gallery/site-37.png" aria-current="false" data-region="511,6,636,473,1153" aria-label="View image 42 of 77"><img src="gallery/site-37.png" alt="The Relic of Saint Someone · Discovery and building tooltip"></a>
+<a href="gallery/site-38.png" aria-current="false" data-region="511,6,636,520,1153" aria-label="View image 43 of 77"><img src="gallery/site-38.png" alt="A Field of the Restless Dead · Discovery and building tooltip"></a>
+<a href="gallery/site-39.png" aria-current="false" data-region="511,6,636,676,1153" aria-label="View image 44 of 77"><img src="gallery/site-39.png" alt="A Shrine to the Great Maw · Discovery and building tooltip"></a>
+<a href="gallery/site-40.png" aria-current="false" data-region="511,6,636,563,1153" aria-label="View image 45 of 77"><img src="gallery/site-40.png" alt="A Deserted Slave Market · Discovery and building tooltip"></a>
+<a href="gallery/site-41.png" aria-current="false" data-region="511,6,636,628,1153" aria-label="View image 46 of 77"><img src="gallery/site-41.png" alt="A Pilgrims’ Encampment · Discovery and building tooltip"></a>
+<a href="gallery/site-42.png" aria-current="false" data-region="511,6,636,534,1153" aria-label="View image 47 of 77"><img src="gallery/site-42.png" alt="An Abandoned Plague Cauldron · Discovery and building tooltip"></a>
+<a href="gallery/site-43.png" aria-current="false" data-region="511,6,636,682,1153" aria-label="View image 48 of 77"><img src="gallery/site-43.png" alt="A Greenskin Fightin’ Pit · Discovery and building tooltip"></a>
+<a href="gallery/site-44.png" aria-current="false" data-region="511,6,636,498,1153" aria-label="View image 49 of 77"><img src="gallery/site-44.png" alt="A Burnt-out Witch Hunter’s Residence · Discovery and building tooltip"></a>
+<a href="gallery/site-45.png" aria-current="false" data-region="511,6,636,671,1153" aria-label="View image 50 of 77"><img src="gallery/site-45.png" alt="A Skaven Burrow Collapse · Discovery and building tooltip"></a>
+<a href="gallery/site-46.png" aria-current="false" data-region="511,6,636,433,1153" aria-label="View image 51 of 77"><img src="gallery/site-46.png" alt="A Refugee Quarter · Discovery and building tooltip"></a>
+<a href="gallery/site-47.png" aria-current="false" data-region="511,6,636,496,1153" aria-label="View image 52 of 77"><img src="gallery/site-47.png" alt="A Deserted Chaos Warshrine · Discovery and building tooltip"></a>
+<a href="gallery/site-48.png" aria-current="false" data-region="511,6,636,499,1153" aria-label="View image 53 of 77"><img src="gallery/site-48.png" alt="The Sleeping Giant · Discovery and building tooltip"></a>
+<a href="gallery/site-49.png" aria-current="false" data-region="511,6,636,520,1153" aria-label="View image 54 of 77"><img src="gallery/site-49.png" alt="The Troll-Fat Renderers · Discovery and building tooltip"></a>
+<a href="gallery/site-50.png" aria-current="false" data-region="511,6,636,548,1153" aria-label="View image 55 of 77"><img src="gallery/site-50.png" alt="Blackpowder Cellars · Discovery and building tooltip"></a>
+<a href="gallery/site-51.png" aria-current="false" data-region="511,6,636,432,1153" aria-label="View image 56 of 77"><img src="gallery/site-51.png" alt="A Cracked Waystone · Discovery and building tooltip"></a>
+<a href="gallery/site-52.png" aria-current="false" data-region="511,6,636,409,1153" aria-label="View image 57 of 77"><img src="gallery/site-52.png" alt="The Gnoblar Curiosity Market · Discovery and building tooltip"></a>
+<a href="gallery/site-53.png" aria-current="false" data-region="511,6,636,535,1153" aria-label="View image 58 of 77"><img src="gallery/site-53.png" alt="The Gallows Tree · Discovery and building tooltip"></a>
+<a href="gallery/site-54.png" aria-current="false" data-region="511,6,636,563,1153" aria-label="View image 59 of 77"><img src="gallery/site-54.png" alt="A Runaway Hellcannon · Discovery and building tooltip"></a>
+<a href="gallery/site-55.png" aria-current="false" data-region="511,6,636,472,1153" aria-label="View image 60 of 77"><img src="gallery/site-55.png" alt="The Anvil That Hammers Itself · Discovery and building tooltip"></a>
+<a href="gallery/site-56.png" aria-current="false" data-region="511,6,636,523,1153" aria-label="View image 61 of 77"><img src="gallery/site-56.png" alt="The Harpy Roost · Discovery and building tooltip"></a>
+<a href="gallery/site-57.png" aria-current="false" data-region="511,6,636,496,1153" aria-label="View image 62 of 77"><img src="gallery/site-57.png" alt="Door Without a Wall · Discovery and building tooltip"></a>
+<a href="gallery/site-58.png" aria-current="false" data-region="511,6,636,548,1153" aria-label="View image 63 of 77"><img src="gallery/site-58.png" alt="The Black Grail Knight · Discovery and building tooltip · The Black Grail Knight"></a>
+<a href="gallery/site-59.png" aria-current="false" data-region="511,6,636,521,1153" aria-label="View image 64 of 77"><img src="gallery/site-59.png" alt="A Bickering of Horrors · Discovery and building tooltip"></a>
+<a href="gallery/site-60.png" aria-current="false" data-region="511,6,636,605,1153" aria-label="View image 65 of 77"><img src="gallery/site-60.png" alt="The Storyteller and the Daemon · Discovery and building tooltip · Judy and Luna"></a>
+<a href="gallery/site-61.png" aria-current="false" data-region="511,6,636,583,1153" aria-label="View image 66 of 77"><img src="gallery/site-61.png" alt="Gork’s Footprint · Discovery and building tooltip"></a>
+<a href="gallery/site-62.png" aria-current="false" data-region="511,6,636,607,1153" aria-label="View image 67 of 77"><img src="gallery/site-62.png" alt="A Pocket of Stolen Time · Discovery and building tooltip"></a>
+<a href="gallery/site-63.png" aria-current="false" data-region="511,6,636,667,1153" aria-label="View image 68 of 77"><img src="gallery/site-63.png" alt="Da Great Snotling Derby · Discovery and building tooltip"></a>
+<a href="gallery/ulu-ror-63.png" aria-current="false" data-region="0,293,401,805,2560" aria-label="View image 69 of 77"><img src="gallery/ulu-ror-63.png" alt="Da Last Lap Ladz · Da Great Snotling Derby"></a>
+<a href="gallery/site-64.png" aria-current="false" data-region="511,6,636,456,1153" aria-label="View image 70 of 77"><img src="gallery/site-64.png" alt="The Black Glass of Ulgu · Discovery and building tooltip"></a>
+<a href="gallery/site-65.png" aria-current="false" data-region="511,6,636,472,1153" aria-label="View image 71 of 77"><img src="gallery/site-65.png" alt="The Insatiable Strongbox · Discovery and building tooltip"></a>
+<a href="gallery/site-66.png" aria-current="false" data-region="511,6,636,418,1153" aria-label="View image 72 of 77"><img src="gallery/site-66.png" alt="The Cairn of Lost Colours · Discovery and building tooltip"></a>
+<a href="gallery/site-67.png" aria-current="false" data-region="511,6,636,628,1153" aria-label="View image 73 of 77"><img src="gallery/site-67.png" alt="The Wandering Ogre Sawbones · Discovery and building tooltip"></a>
+<a href="gallery/site-68.png" aria-current="false" data-region="511,110,636,433,1153" aria-label="View image 74 of 77"><img src="gallery/site-68.png" alt="The Altar of the Unslain Goat · Discovery and building tooltip · The Unslain Goat"></a>
+<a href="gallery/ulu-ror-68.png" aria-current="false" data-region="0,293,401,805,2560" aria-label="View image 75 of 77"><img src="gallery/ulu-ror-68.png" alt="The Witnesses · The Altar of the Unslain Goat"></a>
+<a href="gallery/site-69.png" aria-current="false" data-region="511,6,636,472,1153" aria-label="View image 76 of 77"><img src="gallery/site-69.png" alt="The Ribcage of Something Enormous · Discovery and building tooltip"></a>
+<a href="gallery/site-70.png" aria-current="false" data-region="511,6,636,505,1153" aria-label="View image 77 of 77"><img src="gallery/site-70.png" alt="A Tempest in Chains · Discovery and building tooltip"></a>
+  </div>
+</section>
+<article id="description">
+<div class="eyebrow">Workshop description</div>
+<p>The Counting House can only turn up in Marienburg. If a Healer’s Camp gets there first, you can pay to have it demolished and still spend the rest of the campaign waiting for the Counting House.</p>
+<p>As far as the game’s concerned, Marienburg has already had its Unusual Location.</p>
+<p><strong>Unusual Locations Uncapped</strong> gives the settlement another chance once the old location has gone. You can keep the camp for as long as it’s useful. If you get rid of it, Marienburg can draw the Counting House or any other Unusual Location it qualifies for.</p>
+<h2>Who’s moved in?</h2>
+<p>There are <strong>70 new Unusual Locations</strong> to discover in Immortal Empires. Twenty-three of them can turn up in any settlement you own with a free slot, whichever race you’re playing.</p>
+<p>From turn 5 onwards, the game sometimes has a second go if it hasn’t placed a location that turn. The original locations get the extra chances too.</p>
+<p>Suppose you pull down the Healer’s Camp and get the False Beacon instead. You’ll earn 40% more from Marienburg’s port at the cost of 5 Control in the province.</p>
+<p>If Wulfrik sails into the adjoining sea region, his army suffers 8% attrition a turn. If you sail out to meet him, so does yours.</p>
+<p>You’re quite safe in port.</p>
+<p>If the Ogres have been fighting in one of your regions, you may find yourself the proud owner of a Gnoblar Scrapheap. Every subsequent battle in the province improves the Gnoblars’ chances of finishing a Scraplauncher. They don’t much mind who wins.</p>
+<p>Some of the new arrivals will see out the campaign quite happily if you leave them alone. Others will eventually want a word.</p>
+<p>If you find a Steam Tank stuck in the mud, you can turn it into a blockhouse. Of course, you might have rather more use for a Steam Tank somewhere else.</p>
+<p>Tow it out and you can hire The Last Tram to Nuln from the Regiments of Renown panel. You’ll still be able to recruit it if you lose the town.</p>
+<p>The same can’t be said of The Locksmith. You can demolish the Clan Moulder Breeding Pits once you’ve hired it, but if it gets killed you’ll have to do without a replacement.</p>
+<p>Then there’s the Unslain Goat. Six victories are enough to take it from regimental mascot to General. Whether you want to make a Legendary Hero of it is up to you.</p>
+<h2>Making room</h2>
+<p>You can still only have one Unusual Location in a settlement at a time. Each type keeps its usual campaign limit. Demolishing one won’t bring it back somewhere else or prompt another search.</p>
+<p>If you’re quite fond of the Healer’s Camp, bear in mind that the Counting House might never turn up anyway.</p>
+<p>The gallery shows all 70 building tooltips and the six Regiments of Renown unique to this mod. If you’d rather discover them as you go, there are spoilers from the second picture onwards.</p>
+<h2>Compatibility</h2>
+<p>This is a standalone mod for <strong>Immortal Empires</strong>. It adds buildings to the campaign, so keep a separate save and leave the mod enabled for that campaign. If you’ve been playing with the local preview, use only one copy.</p>
+<p><strong>Continuing a campaign from r2.8?</strong> Keep a copy of your save before loading it. The old training upgrades from Unusual Locations are removed. Your regiments keep their ranks and faction upgrades. New recruits can learn from the province that trains them.</p>
+<p>Tested in single-player on Warhammer III 9.0.6. Multiplayer and other mods that change how Unusual Locations appear are untested.</p>
+<h2>The Uncapped Collection</h2>
+<p>Unusual Locations Uncapped is part of a series of standalone mods for Warhammer III. It’s been tested alongside <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841558938">Ambush Uncapped</a>, <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3854920447">Corruption Uncapped</a>, <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3854902002">Movement Uncapped</a>, <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3855439556">Public Order Uncapped</a> and <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3856573592">Recruitment Uncapped</a>.</p>
+<p><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3854847281">Browse the Uncapped Collection</a></p>
+</article>
+<footer><a href="#gallery">↑ Back to gallery</a><a href="uncapped_unusual_locations_offline_description.txt">Open Offline BBCode</a></footer>
+</main>
+<script>
+const thumbs=Array.from(document.querySelectorAll('#thumbs a'));
+const photo=document.getElementById('main-photo');
+let current=0;
+function show(index){
+  current=(index+thumbs.length)%thumbs.length;
+  thumbs.forEach((a,i)=>a.setAttribute('aria-current',String(i===current)));
+  const active=thumbs[current];
+  photo.src=active.href;
+  updateDetail(active);
+  photo.alt=active.firstElementChild.alt;
+  document.getElementById('full').href=active.href;
+  document.getElementById('original').href=active.href;
+  document.getElementById('count').textContent=String(current+1).padStart(2,'0')+' / '+String(thumbs.length).padStart(2,'0');
+}
+thumbs.forEach((a,i)=>a.addEventListener('click',event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();
+  show(i);
+}));
+document.getElementById('prev').onclick=()=>show(current-1);
+document.getElementById('next').onclick=()=>show(current+1);
+document.getElementById('gallery').addEventListener('keydown',e=>{
+  if(e.key!=='ArrowRight' && e.key!=='ArrowLeft')return;
+  e.preventDefault();
+  show(current+(e.key==='ArrowRight'?1:-1));
+  if(e.target.closest('#thumbs'))thumbs[current].focus();
+});
+
+const detail=document.getElementById('detail'),view=document.getElementById('view');
+function updateDetail(active){
+  const box=active.dataset.region;
+  detail.hidden=!box;
+  view.hidden=!box||detail.getAttribute('aria-expanded')!=='true';
+  detail.textContent=view.hidden?(active.href.includes('ulu-ror')?'Read unit stats':'Read tooltip'):'Hide detail';
+  if(view.hidden)return;
+  const [x,y,w,h,full]=box.split(',').map(Number);
+  const img=view.firstElementChild;
+  view.style.width=w+'px';
+  view.style.aspectRatio=w+'/'+h;
+  img.style.width=100*full/w+'%';
+  img.style.left=-100*x/w+'%';
+  img.style.top=-100*y/h+'%';
+  img.alt='Detail · '+active.firstElementChild.alt;
+  img.src=active.href;
+}
+detail.onclick=()=>{
+  detail.setAttribute('aria-expanded',String(view.hidden));
+  updateDetail(thumbs[current]);
+  if(!view.hidden)detail.scrollIntoView({block:'start'});
+};
+function direct(){
+  const target=location.hash.match(/^#slide-(\d+)$/);
+  if(target&&+target[1]>=1&&+target[1]<=thumbs.length)show(+target[1]-1);
+}
+addEventListener('hashchange',direct);
+direct();
+</script>
+</html>

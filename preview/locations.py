@@ -100,10 +100,11 @@ LOCATIONS = (
              "black_coach", 6000, 20, 10, "blood", (("vampiric", 8),),
              "Each battle fought in this region fills one blood flask. Filling the third triggers a dilemma.", COACH),
     Location(63732010, "crown", "Red Crown Encampment", "The Red Crown",
-             "A pair of antlers hangs over the gate. Every morning the sentries swear it was smaller the night before.",
+             "The new watch captain has doubled the guard.",
              "red_crown_encampment", CROWN_COST * 4, 10, 8, "red",
              (),
-             f"All armies in the province gain +10 ambush success and +1 Stealth, even enemies. Two Ungor Herds guard the settlement. End a turn here with an unembedded Hero to investigate. Otherwise an active camp has a 2% chance to rise each turn. Demolition costs {CROWN_COST:,} gold.",
+             "All armies in the province gain +10% Ambush success chance and +1 Stealth. Two Ungor Herds defend the settlement. "
+             "A Hero outside an army can investigate in this region. Otherwise there is a 2% chance of an event each turn.",
              ("wh_dlc03_bst_inf_ungor_herd_1",) * 2),
 )
 
@@ -137,6 +138,7 @@ WIND_CHANCE = 20
 MAD_RESERVE = 10
 MAD_MISCAST = 5
 TRAINING = (5, 20)
+LOCKSMITH = "ulu_skv_mon_locksmith"
 ABOMINATION = "wh2_dlc16_skv_mon_hell_pit_abomination_ror_0"
 
 EFFECTS.update({
@@ -148,7 +150,6 @@ EFFECTS.update({
     "bretonnia": ("wh_dlc05_faction_political_diplomacy_mod_bretonnia", FACTION),
     "morr": ("wh3_main_effect_corruption_vampiric_buildings", REGION),
     "spread": ("wh3_main_effect_corruption_vampiric_adjacent_provinces", "foreign_building_to_adjacent_province_unseen"),
-    "thing": ("ulu_thing", FACTION),
     "art_rank": ("ulu_gunners", PROVINCE),
 })
 CORRUPTIONS = ("skaven", "vampiric", "tzeentch", "chaos", "khorne", "nurgle", "slaanesh")
@@ -159,9 +160,9 @@ FANATICS = ("wh_main_grn_inf_night_goblin_fanatics",)
 SKINK = ("wh2_dlc12_lzd_inf_skink_red_crested_0",)
 LOCATIONS += (
     Location(63732011, "pits", "Clan Moulder Breeding Pits", "Clan Moulder",
-             "The Packmasters buy anything that still draws breath. Every night the bars bend a little further.",
-             "moulder_pits", 4000, 15, 5, "pits", (("skaven",6),("growth",40),("control",-10),("thing",1)),
-             "Recruit The Thing-Thing, an extra copy for Skaven. Two Rat Ogres and a Packmaster guard the pens. At 100 Skaven corruption every army outside a settlement in this province suffers at least 2% attrition per turn, even if normally immune.",
+             "The blacksmith has been paid twice for the same set of iron bars.",
+             "moulder_pits", 4000, 15, 5, "pits", (("skaven",6),("growth",40),("control",-10)),
+             "Hire The Locksmith (Hell Pit Abomination) while you own the Pits. Two Rat Ogres and a Packmaster guard the pens. At 100 Skaven corruption every army outside a settlement in this province suffers at least 2% attrition per turn, even if normally immune.",
              ("wh2_main_skv_mon_rat_ogres",)*2 + ("wh2_dlc16_skv_cha_packmaster_0",)),
     Location(63732012, "caps", "Mad Cap Mushroom Caverns", "Mad Cap Growers",
              "A Night Goblin offers the court wizard a handful of scarlet mushrooms. The wizard has already paid for a second helping.",
