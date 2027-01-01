@@ -109,8 +109,11 @@ def check_pilot():
 
 def check():
     from full_gallery import run_gallery
+    from github_gallery import INDEX, index
     check_pilot()
     run_gallery()
+    assert INDEX.read_text() == index(), "Refresh the GitHub gallery with python -B workshop/github_gallery.py"
+    print("PASS  GitHub gallery, catalogue and campaign guide match the published screenshots.")
 
 
 if __name__ == "__main__":

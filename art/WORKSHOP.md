@@ -16,6 +16,12 @@ The built-in ImageGen tool used the original campaign painting as a reference.
 
 ## Steam gallery
 
+The [current gallery](../workshop/README.md) opens with the launcher thumbnail. Select a location to see its discovery alongside the full building tooltip. Each Regiment of Renown follows its location, with its stat card open in battle.
+
+After updating the release record, run `python -B workshop/github_gallery.py` to refresh the GitHub links. Run `python -B workshop/check_gallery.py` to check the gallery and compare the catalogue and campaign guide tooltips with the published images.
+
+### Galleries from r2 to r2.4
+
 After the launcher emblem, each PNG shows one location’s building icon and full starting tooltip in catalogue order. The discovery paintings stay in the campaign.
 
 These are screenshots from the English r2 pack at 2560 × 1440. A separate test script placed the starting buildings in a disposable campaign, moved the camera and hid unrelated controls for the capture. The scenery illustrates the locations. It does not establish where a location can spawn. The game supplied the icons, wording and effect rows. Each frame includes the full height of the native tooltip.

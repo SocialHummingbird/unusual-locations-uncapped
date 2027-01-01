@@ -1,6 +1,6 @@
 # Unusual Locations Uncapped · Full artwork review
 
-[All 70 discoveries and building tooltips](locations.md) · [Source artwork](../../../art/README.md) · [Requests and decisions](../../../art/full-requests.json) · [Capture index](evidence.json) · [Clean launches](clean/sessions.json)
+[Current screenshots](../../../workshop/README.md) · [All 70 discoveries and building tooltips from r2.9](locations.md) · [Source artwork](../../../art/README.md) · [Requests and decisions](../../../art/full-requests.json) · [Capture index](evidence.json) · [Clean launches](clean/sessions.json)
 
 The final artwork pass for r2.9 replaces 48 discovery paintings, 48 building icons and the Black Grail Knight’s unit card. Look at [the Lantern Road](160/panels/05-discovery.png) and follow the lamps into the dusk, then check [the bent post](160/png/05-lanterns.png) in its settlement slot. The other 57 designs passed the same comparison and stayed in the pack.
 

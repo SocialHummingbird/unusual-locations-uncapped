@@ -1,4 +1,6 @@
-# In-game artwork by location
+# In-game artwork by location · r2.9
+
+For the latest discoveries and building tooltips, see the [current Workshop gallery](../../../workshop/README.md).
 
 [Test notes, cards and items](README.md) · [Later forms](#later-forms) · [Image and UI records](evidence.json)
 

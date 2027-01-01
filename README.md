@@ -12,7 +12,7 @@ You can still only have one at a time. Each type keeps its usual campaign limit,
 
 ## Immortal Empires
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [Download r2.11](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.11) · [Offline gallery](<dist-preview/Unusual Locations Uncapped Workshop preview.zip>) · [Changelog](CHANGELOG.md) · [Release record](workshop/uncapped_unusual_locations.json)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [Download r2.11](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.11) · [View screenshots](workshop/README.md) · [Offline gallery](<dist-preview/Unusual Locations Uncapped Workshop preview.zip>) · [Changelog](CHANGELOG.md) · [Release record](workshop/uncapped_unusual_locations.json)
 
 There are **71 new Unusual Locations** to discover in Immortal Empires. Twenty-four of them can turn up in any settlement you own with a free slot, whichever race you’re playing.
 
@@ -30,7 +30,7 @@ If the Ogres have been fighting in one of your regions, you may find yourself th
 
 At the start of your turn there’s a 2% chance of an event at the Scrapheap. Each battle in the province adds a percentage point. The Gnoblars don’t much mind who wins.
 
-![The Red Crown Encampment turns up in Grunburg. The new watch captain has doubled the guard.](https://images.steamusercontent.com/ugc/15772932168056512975/5578FE31902AC56934267978CD7EFBF82ECC9910/)
+[![The Red Crown Encampment turns up in Grunburg. The new watch captain has doubled the guard.](https://images.steamusercontent.com/ugc/15772932168056512975/5578FE31902AC56934267978CD7EFBF82ECC9910/)](workshop/r2.11/gallery/site-10.png)
 
 Over in Grunburg, the Red Crown Encampment gives Karl Franz an extra 10% Ambush success chance and a point of Stealth anywhere in Reikland.
 
@@ -46,7 +46,7 @@ You can still only have one Unusual Location in a settlement at a time. Each typ
 
 If you’re quite fond of the Healer’s Camp, bear in mind that the Counting House might never turn up anyway.
 
-The gallery shows all 71 building tooltips and the nine Regiments of Renown unique to this mod. If you’d rather discover them as you go, there are spoilers from the second picture onwards and in the [campaign guide](preview/README.md).
+The [gallery](workshop/README.md) shows all 71 building tooltips and the nine Regiments of Renown unique to this mod. If you’d rather discover them as you go, there are spoilers from the second picture onwards and in the [campaign guide](preview/README.md).
 
 Keep a separate save and leave the mod enabled for that campaign. Your recruited regiments stay in their armies. Where a location depends on something happening in your campaign, the mod can only count what it’s seen. See [upgrading a save](preview/README.md#upgrading-a-save) for the changes to existing locations.
 

@@ -1,6 +1,6 @@
 # Unusual Locations Uncapped · Campaign illustrations
 
-[Location briefs](LOCATION-BRIEFS.md) · [Card briefs](../GOAL-ART-OVERHAUL.md#all-eight-cards) · [r2.8 campaign checks](../preview/evidence/vanilla-pilot/README.md) · [r2.7 comparisons](../preview/evidence/art-overhaul/README.md) · [Workshop gallery](../workshop/r2.11/preview.html)
+[Location briefs](LOCATION-BRIEFS.md) · [Card briefs](../GOAL-ART-OVERHAUL.md#all-eight-cards) · [r2.8 campaign checks](../preview/evidence/vanilla-pilot/README.md) · [r2.7 comparisons](../preview/evidence/art-overhaul/README.md) · [Workshop gallery](../workshop/README.md)
 
 Each location has a discovery painting and a small black woodcut for its building slot. Select a picture in a batch index to see its full-size master. The first seven batches also include nine unit cards, the Unslain Goat’s square portrait, three Magic Standard icons for The Carrion Exchange and the Ledger for The Second Muster. The Goat’s portrait and unit card each appear at two game paths, so the 154 designs below supply 156 PNGs. The pack also contains 15 skill icons and seven other ancillary icons.
 
