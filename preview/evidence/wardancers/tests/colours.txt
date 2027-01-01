@@ -1,0 +1,48 @@
+SECOND20 wh_main_chs_chaos_qb2 ulu_wef_inf_last_masque 13667 0
+SECOND20 wh_main_emp_empire ulu_wef_inf_last_masque 13644 9
+BATTLE20 colour-test 7 wh3_main_combi_region_altdorf settlement_standard true true false false false
+FORCE20 colour-test attacker 1 1810 1383 wh_main_chs_chaos_qb2 12
+FORCE20 colour-test attacker 2 1811 1384 wh_main_chs_chaos_qb2 11
+FORCE20 colour-test defender 1 1065 949 wh_main_emp_empire 3
+FORCE20 colour-test defender 2 1786 434 wh_main_emp_empire 20
+FORCE20 colour-test defender 3 122 66 wh_main_emp_empire 9
+BATTLEPOWER20 costume-deploy 100 1 10 50
+MASKSIDE20 1 1 11 1011 ulu_wef_inf_last_masque true
+MASKSIDE20 2 1 3 1026 ulu_wef_inf_last_masque true
+MASKSIDE20 2 1 14 1037 wh_dlc05_wef_inf_wardancers_0 true
+MASKSIDE20 2 1 15 1038 wh_dlc05_wef_inf_wardancers_0 true
+BATTLEPOWER20 open-160 7300 1 10 50
+CHARGES20 button_ability_ulu_loec_renewal 1900 723 active 1
+CHARGES20 button_ability_ulu_loec_encore 1900 799 active 1
+BATTLEPOWER20 comparison 9300 1 10 50
+CHARGES20 button_ability_ulu_loec_renewal 1900 723 active 1
+CHARGES20 button_ability_ulu_loec_encore 1900 799 active 1
+UNIT20 9300 1026 ulu_wef_inf_last_masque 100 305.5 -460.89999389648 false 54 41 77 46 - 36 - 36 - 0
+UNIT20 9300 1037 wh_dlc05_wef_inf_wardancers_0 100 268.10000610352 -461.39999389648 false 40 38 70 46 - 24 - 36 - 0
+UNIT20 9300 1011 ulu_wef_inf_last_masque 100 365.20001220703 -463.10000610352 false 44 32 67 46 - 36 - 36 - 0
+UNIT20 15300 1026 ulu_wef_inf_last_masque 100 305.29998779297 -482.20001220703 false 54 41 77 46 - 36 - 36 - 0
+UNIT20 15300 1011 ulu_wef_inf_last_masque 100 364.5 -463.39999389648 false 44 32 67 46 - 36 - 36 - 0
+CAST20 encore 336 -471 18300 true nil
+BATTLEPOWER20 cast-siege-160 18300 1 11 49
+CHARGES20 button_ability_ulu_loec_renewal 1900 723 active 1
+CHARGES20 button_ability_ulu_loec_encore 1900 799 selected_inactive 0
+BATTLEPOWER20 cast-siege-summoned 21200 0 11 49
+CHARGES20 button_ability_ulu_loec_renewal 1900 723 active 1
+CHARGES20 button_ability_ulu_loec_encore 1900 799 selected_inactive 0
+UNIT20 21200 1056 ulu_wef_inf_spectral_wardancers 100 336.5 -484.39999389648 false 40 38 100 46 - 24 - 36 - 0
+CONTACT20 30700 true
+BATTLEPOWER20 active-dance-160 30700 0 12 48
+CHARGES20 button_ability_ulu_loec_renewal 1900 723 active 1
+CHARGES20 button_ability_ulu_loec_encore 1900 799 selected_inactive 0
+MELEE20 30700 100 true
+FINALE20 46900 12 24 12 99
+FINALE20 56000 12 24 12 99
+FINALE20 65100 12 24 12 99
+FINALE20 74200 12 24 12 95
+FINALE20 83300 12 23 12 nil
+FINALE20 92400 12 23 12 nil
+FINALE20 101500 12 23 12 nil
+FINALE20 110600 12 23 12 nil
+FINALE20 119700 12 23 12 nil
+FINALE20 128800 17 32 17 nil
+FINALE20 137900 23 32 23 nil

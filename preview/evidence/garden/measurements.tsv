@@ -1,0 +1,18 @@
+Region	Stage	Turn	Building	Garrison	Knights of Morr	Grave Guard	Vampiric corruption from buildings	Empire	Bretonnia	Kislev	Treasury
+altdorf	before	1	false	16	0	0	-2	0	0	0	67000
+altdorf	saved	1	ulu_garden_1	17	1	0	-12	0	0	0	67000
+altdorf	loaded	1	ulu_garden_1	17	1	0	-12	0	0	0	67000
+altdorf	before removal	1	ulu_garden_1	17	1	0	-12	0	0	0	67000
+altdorf	removed	1	false	16	0	0	-2	0	0	0	66375
+castle_drakenhof	before	1	false	16	0	2	2	0	0	0	6000
+castle_drakenhof	saved	1	ulu_crypt_1	19	0	5	6	-10	-10	-10	6000
+castle_drakenhof	loaded	1	ulu_crypt_1	19	0	5	6	-10	-10	-10	6000
+castle_drakenhof	before removal	2	ulu_crypt_1	19	0	5	6	-10	-10	-10	7081
+castle_drakenhof	removed	2	false	16	0	2	2	0	0	0	6456
+the_moot	before	3	false	7	0	0	-1	0	0	0	3187
+the_moot	placed	3	ulu_garden_1	8	1	0	-11	0	0	0	3187
+couronne	before	1	false	15	0	0	-2	0	0	0	5000
+couronne	placed	1	ulu_garden_1	16	1	0	-12	0	0	0	5000
+couronne	removed	1	false	15	0	0	-2	0	0	0	5000
+kislev	before	1	false	9	0	0	-2	0	0	0	5000
+kislev	placed	1	ulu_garden_1	10	1	0	-12	0	0	0	5000

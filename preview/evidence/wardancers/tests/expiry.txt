@@ -1,0 +1,78 @@
+# The same field battle with the native final damage set to zero.
+Test control. No native removal damage. Other entries unchanged.
+Changed table db/special_ability_phases_tables/uncapped_unusual_locations
+Row, column index, former value, test value (27, 10, 10000, 0)
+Changed phase ulu_loec_fade
+Identical files 372 of 373
+Same script/battle/mod/ulu_encore.lua SHA-256 0bd5a170151ff1fe57387995d2ce38f4e2f316cd5b873169f1c5561d80ef7b04
+Test control SHA-256 c229a14c2d5f2c0a303668ae1db2fcf861a000cf45f96787540465629226585b
+<19.6s><100ms> 	Loading mod file [script\battle\mod\ulu_encore.lua]
+<19.6s><100ms> 	Mod [script\battle\mod\ulu_encore.lua] loaded successfully
+# LIFE20 fields are battle time and elapsed time in milliseconds, models alive, deployed, in melee, kills.
+# UNIT20 records time, ID, key, number, x and z, melee, attack, defence, leadership, speed and other card stats.
+# GONE20 is the first observation with no living spectral dancers.
+BATTLE20 timeout-control 8 wh3_main_combi_region_lothern land_ambush false false false false false
+FORCE20 timeout-control attacker 1 1836 1387 wh_main_emp_empire 9
+FORCE20 timeout-control defender 1 1837 1388 wh_main_chs_chaos_qb3 4
+BATTLEPOWER20 deployed 200 1 10 50
+BATTLEPOWER20 field 4900 1 10 50
+CHARGES20 button_ability_ulu_loec_encore 1900 799 inactive 1
+BATTLEPOWER20 start 6600 1 10 50
+CHARGES20 button_ability_ulu_loec_encore 1900 799 active 1
+CAST20 encore -78.249069213867 73.586715698242 6900 true nil
+START20 8000 1010 ulu_wef_inf_spectral_wardancers true
+APPEARED20 8000 1010
+LIFE20 8000 0 100 true false 0
+UNIT20 10500 1010 ulu_wef_inf_spectral_wardancers 100 -78.5 62.200000762939 false 40 38 100 46 - 24 - 36 - 0
+UNIT20 10500 1013 wh_main_chs_inf_chaos_marauders_0 120 -79.099998474121 64.300003051758 false 34 28 69 35 - 18 - 28 - 0
+LIFE20 11900 3900 100 true true 0
+LIFE20 16900 8900 100 true true 4
+LIFE20 21900 13900 100 true true 15
+LIFE20 26900 18900 98 true true 32
+LIFE20 31900 23900 94 true true 55
+LIFE20 36900 28900 91 true true 74
+LIFE20 41900 33900 89 true true 93
+LIFE20 46900 38900 85 true true 112
+LIFE20 51900 43900 83 true true 129
+LIFE20 56900 48900 81 true true 143
+LIFE20 61900 53900 77 true true 159
+LIFE20 66600 58600 71 true true 176
+LIFE20 66700 58700 71 true true 176
+LIFE20 66800 58800 71 true true 176
+LIFE20 66900 58900 70 true true 177
+LIFE20 67000 59000 70 true true 178
+LIFE20 67100 59100 70 true true 178
+LIFE20 67200 59200 70 true true 179
+LIFE20 67300 59300 70 true true 179
+LIFE20 67400 59400 70 true true 180
+LIFE20 67500 59500 70 true true 180
+MEASURE20 67500 70 true
+UNIT20 67500 1011 wh_main_chs_cha_chaos_lord_0 1 -80.199996948242 65 true 60.800003051758 42 71 21.85000038147 - 34 - 490 - 0
+UNIT20 67500 1012 wh_main_chs_inf_chaos_marauders_0 63 -79.699996948242 62.599998474121 true 31.350002288818 16 7 23.750001907349 - 18 - 28 - 0
+UNIT20 67500 1013 wh_main_chs_inf_chaos_marauders_0 61 -74.199996948242 73.400001525879 true 31.350002288818 16 2 25 - 18 - 28 - 0
+UNIT20 67500 1014 wh_main_chs_inf_chaos_marauders_0 56 -69.099998474121 73.699996948242 true 31.350002288818 16 7 23.750001907349 - 18 - 28 - 0
+LIFE20 67600 59600 70 true true 180
+LIFE20 67700 59700 69 true true 180
+LIFE20 67800 59800 69 true true 180
+LIFE20 67900 59900 69 true true 180
+LIFE20 68000 60000 69 true true 180
+LIFE20 68100 60100 69 true true 180
+GONE20 68200 60200 60200
+BATTLEPOWER20 after-cutoff 68200 1 16 44
+CHARGES20 button_ability_ulu_loec_encore 1900 799 inactive 0
+MEASURE20 70800 nil nil
+UNIT20 70800 1011 wh_main_chs_cha_chaos_lord_0 1 -77.300003051758 68.199996948242 false 61.750003814697 55 80 31.350002288818 - 35 - 490 - 0
+UNIT20 70800 1012 wh_main_chs_inf_chaos_marauders_0 63 -76.800003051758 62.900001525879 true 32.300003051758 28 21 33.25 - 18 - 28 - 0
+UNIT20 70800 1013 wh_main_chs_inf_chaos_marauders_0 61 -73.099998474121 74.800003051758 false 32.300003051758 28 21 35 - 18 - 28 - 0
+UNIT20 70800 1014 wh_main_chs_inf_chaos_marauders_0 56 -68.5 75.800003051758 true 32.300003051758 28 21 33.25 - 18 - 28 - 0
+BATTLEPOWER20 post 70800 0 16 44
+CHARGES20 button_ability_ulu_loec_encore 1900 799 inactive 0
+AFTER20 wh_main_emp_cha_general_0 1
+AFTER20 wh_main_emp_inf_handgunners 90
+AFTER20 wh_main_emp_inf_handgunners 90
+AFTER20 wh_main_emp_cav_reiksguard 60
+AFTER20 wh_main_emp_cav_reiksguard 60
+AFTER20 wh_main_emp_veh_steam_tank 3
+AFTER20 wh_main_emp_veh_steam_tank 3
+AFTER20 wh_main_emp_veh_steam_tank 3
+AFTER20 wh_main_emp_veh_steam_tank 3

@@ -1,0 +1,163 @@
+# first-legacy
+TROUPE first-legacy 1 wh3_main_combi_region_altdorf wh_main_emp_empire dancers dancers 1 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_dancers_1 false false nil false false
+DEF20 434 18 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+
+# quiet-2
+TROUPE quiet-2 2 wh3_main_combi_region_altdorf wh_main_emp_empire dancers dancers 1 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_dancers_1 false false nil false false
+DEF20 434 18 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+ARMY20 122 66 524 648 false 9 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# quiet-3
+TROUPE quiet-3 3 wh3_main_combi_region_altdorf wh_main_emp_empire dancers dancers 1 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_dancers_1 false false nil false false
+DEF20 434 18 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+ARMY20 122 66 524 648 false 9 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# quiet-4
+TROUPE quiet-4 4 wh3_main_combi_region_altdorf wh_main_emp_empire dancers dancers 1 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_dancers_1 false false nil false false
+DEF20 434 18 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+ARMY20 122 66 524 648 false 9 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# quiet-5
+TROUPE quiet-5 5 wh3_main_combi_region_altdorf wh_main_emp_empire dancers dancers 1 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_dancers_1 false false nil false false
+DEF20 434 18 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+ARMY20 122 66 524 648 false 9 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# quiet-6
+TROUPE quiet-6 6 wh3_main_combi_region_altdorf wh_main_emp_empire dancers dancers 1 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_dancers_1 false false nil false false
+DEF20 434 18 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+ARMY20 122 66 524 648 false 9 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# quiet-7
+TROUPE quiet-7 7 wh3_main_combi_region_altdorf wh_main_emp_empire dancers dancers 1 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_dancers_1 false false nil false false
+DEF20 434 18 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+ARMY20 122 66 524 648 false 9 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# quiet-8
+TROUPE quiet-8 8 wh3_main_combi_region_altdorf wh_main_emp_empire dancers dancers 1 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_dancers_1 false false nil false false
+DEF20 434 18 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+ARMY20 122 66 524 648 false 9 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# 20-first-defence
+BATTLE20 first-defence 8 wh3_main_combi_region_altdorf settlement_standard true true false false false
+FORCE20 first-defence attacker 1 1070 952 wh_main_chs_chaos_qb1 3
+FORCE20 first-defence attacker 2 1071 953 wh_main_chs_chaos_qb1 3
+FORCE20 first-defence defender 1 1061 434 wh_main_emp_empire 18
+FORCE20 first-defence defender 2 122 66 wh_main_emp_empire 9
+TROUPE first-defence 8 wh3_main_combi_region_altdorf wh_main_emp_empire dancers dancers 1 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_dancers_1 false false nil true false
+DEF20 434 18 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+ARMY20 122 66 524 648 false 9 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# after-first
+TROUPE after-first 9 wh3_main_combi_region_altdorf wh_main_emp_empire dancers clearing 1 nil nil 8 nil nil mc_ulu_dancers
+SITE20 ulu_clearing_1 false false nil false false
+DEF20 434 17 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_dryads_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+
+# state-after-first
+ARMY20 122 66 524 648 false 9 -
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# turn9-missed
+ROLL20 9 1 false false
+TROUPE miss 9 wh3_main_combi_region_altdorf wh_main_emp_empire dancers clearing 1 nil nil 8 nil nil mc_ulu_dancers
+SITE20 ulu_clearing_1 false false nil false false
+DEF20 434 17 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_dryads_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+
+# turn9-repeated
+TROUPE repeat9 9 wh3_main_combi_region_altdorf wh_main_emp_empire dancers clearing 1 nil nil 8 nil nil mc_ulu_dancers
+SITE20 ulu_clearing_1 false false nil false false
+DEF20 434 17 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_dryads_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+
+# turn9-return
+ROLL20 9 1 false true
+TROUPE success 9 wh3_main_combi_region_altdorf wh_main_emp_empire dancers clearing 1 nil nil 8 9 nil mc_ulu_dancers
+SITE20 ulu_clearing_1 false false nil false false
+DEF20 434 17 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_dryads_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+
+# returned
+TROUPE returned 9 wh3_main_combi_region_altdorf wh_main_emp_empire dancers dancers 1 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_dancers_1 false false nil false false
+DEF20 434 18 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+
+# returned-pool
+ARMY20 122 66 524 648 false 9 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# 20-second-defence
+BATTLE20 second-defence 9 wh3_main_combi_region_altdorf settlement_standard true true false false false
+FORCE20 second-defence attacker 1 1076 956 wh_main_chs_chaos_qb2 2
+FORCE20 second-defence attacker 2 1077 957 wh_main_chs_chaos_qb2 2
+FORCE20 second-defence defender 1 1061 434 wh_main_emp_empire 18
+FORCE20 second-defence defender 2 122 66 wh_main_emp_empire 9
+TROUPE second-defence 9 wh3_main_combi_region_altdorf wh_main_emp_empire dancers dancers 1 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_dancers_1 false false nil true false
+DEF20 434 18 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+ARMY20 122 66 524 648 false 9 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# after-second
+TROUPE after-second 10 wh3_main_combi_region_altdorf wh_main_emp_empire dancers clearing 1 nil nil 9 nil nil mc_ulu_dancers
+SITE20 ulu_clearing_1 false false nil false false
+DEF20 434 17 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_dryads_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+
+# state-after-second
+ARMY20 122 66 524 648 false 9 -
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# turn10-return
+ROLL20 10 1 false true
+TROUPE again 10 wh3_main_combi_region_altdorf wh_main_emp_empire dancers clearing 1 nil nil 9 10 nil mc_ulu_dancers
+SITE20 ulu_clearing_1 false false nil false false
+DEF20 434 17 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_dryads_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+
+# twice
+TROUPE twice 10 wh3_main_combi_region_altdorf wh_main_emp_empire dancers dancers 1 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_dancers_1 false false nil false false
+DEF20 434 18 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+
+# returned-again-pool
+INC20 10 wh_main_emp_empire ulu_troupe_returns
+ARMY20 122 66 524 648 false 9 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -

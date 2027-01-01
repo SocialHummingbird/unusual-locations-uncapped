@@ -1,0 +1,126 @@
+STRUCTURE wh_main_dwf_barracks_1 55
+STRUCTURE wh_main_special_settlement_karaz_a_karak_1_dwf 100
+GAME repair-before turn 11 wh_main_dwf_dwarfs gold 48034 phase gyro reserve nil repaired nil activated nil
+OWNER wh_main_dwf_dwarfs old false rank false
+ulu_aviation ulu_gyro_charge=1
+COUNT 0
+LORD 130 wh3_main_combi_region_karaz_a_karak false troops 12
+REGIMENT 1066 wh_main_dwf_veh_gyrocopter_1 8078 rank 0 hp 100
+
+GAME repair-order turn 11 wh_main_dwf_dwarfs gold 47651 phase gyro reserve nil repaired nil activated nil
+OWNER wh_main_dwf_dwarfs old false rank false
+ulu_aviation ulu_gyro_charge=1
+COUNT 0
+LORD 130 wh3_main_combi_region_karaz_a_karak false troops 12
+REGIMENT 1066 wh_main_dwf_veh_gyrocopter_1 8078 rank 0 hp 100
+
+GAME repair-cancel turn 11 wh_main_dwf_dwarfs gold 48034 phase gyro reserve nil repaired nil activated nil
+OWNER wh_main_dwf_dwarfs old false rank false
+ulu_aviation ulu_gyro_charge=1
+COUNT 0
+LORD 130 wh3_main_combi_region_karaz_a_karak false troops 12
+REGIMENT 1066 wh_main_dwf_veh_gyrocopter_1 8078 rank 0 hp 100
+
+GAME repair-again turn 11 wh_main_dwf_dwarfs gold 47651 phase gyro reserve nil repaired nil activated nil
+OWNER wh_main_dwf_dwarfs old false rank false
+ulu_aviation ulu_gyro_charge=1
+COUNT 0
+LORD 130 wh3_main_combi_region_karaz_a_karak false troops 12
+REGIMENT 1066 wh_main_dwf_veh_gyrocopter_1 8078 rank 0 hp 100
+
+GAME repair-done turn 12 wh_main_dwf_dwarfs gold 46790 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_dwf_dwarfs old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 130 wh3_main_combi_region_karaz_a_karak false troops 12
+REGIMENT 1066 wh_main_dwf_veh_gyrocopter_1 8078 rank 0 hp 100
+
+LOCAL wh_main_special_settlement_karaz_a_karak_1_dwf 100
+LOCAL wh_main_dwf_barracks_1 100
+GAME dwarf-field turn 12 wh_main_dwf_dwarfs gold 46790 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_dwf_dwarfs old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 130 wh3_main_combi_region_karaz_a_karak false troops 12
+REGIMENT 1066 wh_main_dwf_veh_gyrocopter_1 8078 rank 0 hp 100
+
+GAME dwarf-pool-before turn 12 wh_main_dwf_dwarfs gold 46790 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_dwf_dwarfs old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 130 wh3_main_combi_region_karaz_a_karak false troops 12
+REGIMENT 1066 wh_main_dwf_veh_gyrocopter_1 8078 rank 0 hp 100
+ulu_dwf_veh_bellringers_mercenary 762 557 87 184 active
+
+GAME dwarf-pool-hired turn 12 wh_main_dwf_dwarfs gold 45790 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_dwf_dwarfs old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 130 wh3_main_combi_region_karaz_a_karak false troops 13
+REGIMENT 130 ulu_dwf_veh_bellringers 8081 rank 9 hp 100
+REGIMENT 1066 wh_main_dwf_veh_gyrocopter_1 8078 rank 0 hp 100
+
+TRAVEL 376 wh3_main_combi_region_worlds_edge_archway true 0
+SEEN character_cqi:376 wh_main_dwf_dwarfs 1
+TRAVEL 376 wh3_main_combi_region_varenka_hills true 1
+SEEN character_cqi:376 wh_main_dwf_dwarfs 1
+TRAVEL 376 wh3_main_combi_region_karaz_a_karak true 1
+TRAVEL 376 wh3_main_combi_region_worlds_edge_archway true 0
+GAME regions turn 12 wh_main_dwf_dwarfs gold 45790 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_dwf_dwarfs old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 130 wh3_main_combi_region_karaz_a_karak false troops 13
+REGIMENT 130 ulu_dwf_veh_bellringers 8081 rank 9 hp 100
+REGIMENT 1066 wh_main_dwf_veh_gyrocopter_1 8078 rank 0 hp 100
+
+CHARGE ulu_gyro_charge 1 region_to_force_own_provincewide
+GAME pre-transfer turn 12 wh_main_dwf_dwarfs gold 45790 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_dwf_dwarfs old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 130 wh3_main_combi_region_karaz_a_karak false troops 13
+REGIMENT 130 ulu_dwf_veh_bellringers 8081 rank 9 hp 100
+REGIMENT 1066 wh_main_dwf_veh_gyrocopter_1 8078 rank 0 hp 100
+
+HOLDER wh_main_grn_bloody_spearz
+TRAVEL 376 wh3_main_combi_region_worlds_edge_archway true 0
+GAME lost turn 12 wh_main_dwf_dwarfs gold 45790 phase nil reserve nil repaired nil activated nil
+OWNER wh_main_grn_bloody_spearz old false rank false
+RIGHTS ulu_dwf_veh_bellringers -1
+COUNT 1
+LORD 130 wh3_main_combi_region_karaz_a_karak false troops 13
+REGIMENT 130 ulu_dwf_veh_bellringers 8081 rank 9 hp 100
+REGIMENT 1066 wh_main_dwf_veh_gyrocopter_1 8078 rank 0 hp 100
+
+TRAVEL 376 wh3_main_combi_region_karaz_a_karak true 0
+FIELD wh3_main_combi_province_blood_river_valley wh3_main_combi_province_the_silver_road
+FOE wh_main_chs_chaos_qb1 703 534 1079 953 wh3_main_combi_region_varenka_hills
+GAME recaptured turn 12 wh_main_dwf_dwarfs gold 45790 phase nil reserve nil repaired nil activated nil
+OWNER wh_main_dwf_dwarfs old false rank false
+RIGHTS ulu_dwf_veh_bellringers -1
+COUNT 1
+LORD 130 wh3_main_combi_region_varenka_hills false troops 13
+REGIMENT 130 ulu_dwf_veh_bellringers 8081 rank 9 hp 100
+REGIMENT 1066 wh_main_dwf_veh_gyrocopter_1 8078 rank 0 hp 100
+
+FOE 1079
+GAME outside turn 12 wh_main_dwf_dwarfs gold 45790 phase nil reserve nil repaired nil activated nil
+OWNER wh_main_dwf_dwarfs old false rank false
+RIGHTS ulu_dwf_veh_bellringers -1
+COUNT 1
+LORD 130 wh3_main_combi_region_varenka_hills false troops 13
+REGIMENT 130 ulu_dwf_veh_bellringers 8081 rank 9 hp 100
+REGIMENT 1066 wh_main_dwf_veh_gyrocopter_1 8078 rank 0 hp 100

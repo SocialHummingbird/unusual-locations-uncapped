@@ -1,0 +1,57 @@
+[
+  {
+    "id": "e71",
+    "tool": "imagegen",
+    "build_id": "27229048",
+    "inputs": [
+      {
+        "path": "ui/eventpics/cst/civilisation_down.png",
+        "pack": "ui2.pack",
+        "sha256": "1cd68cd0dd5a40eed95f72503be7b15105ba9424f92df154ba5588555476094b"
+      },
+      {
+        "path": "ui/eventpics/def/black_ark_destroyed.png",
+        "pack": "ui2.pack",
+        "sha256": "b7e17a685005575f672504f1f5607a596d1fcc8d882602b5e8ceb3d2747fb353"
+      }
+    ],
+    "prompt": "Use case: stylized-concept. Create ONE original in-game discovery illustration for an unusual inland location, The Wretched Wreck. Wide 16:9 horizontal full bleed painting to be printed at 380 by 214 pixels. Use the two original attached event pictures strictly as visual style references: image 1 for its spectral atmosphere, spare storyteller composition and scale of the figures, image 2 for the scratched pigment, brushwork and way a wreck reads against the air. Do not reproduce either scene or copy the ship. A hulk stranded halfway up a steep, forested hillside on dry land, miles inland. An enormous listing undead pirate galleon in three-quarter view from below, pronounced bulging bow and tall, crooked, carved stern galleries, worm-eaten planks, lines of small gun ports, barnacles on the exposed keel. Rooted in a muddy cart road across sloping grass, shattered trees on either side, clear cart ruts lead from foreground right up to the hull. Snapped leaning masts and shreds of ragged sail, a heavy dark iron anchor on a sagging chain dangling in a pine tree at the left. Tiny undead sailors hauling ropes. Far ridge of wooded mountains behind. Wet ground under the hull. No sea, no shore, no beach, no river, no waves, no open water, no town, no fire. Like the references, painterly historical fantasy illustration on weathered scuffed and stained vellum. Rubbed out edges and rough dark brown dry brush, smoky grey-green hillside, muted ochre timber, deep umber shadows, a little cold pale light in the ship's lantern. Faded, restrained colour. One clear ship silhouette occupies the centre, leave cropping room within the painted scene. No decorative vignette border, type, UI, labels, panels or signatures.",
+    "transparent_background": false,
+    "master": "masters/paintings/wretched_wreck.png",
+    "master_sha256": "adacedd61448e80b1efe972c468e0f56df231e60d4644302bd8f769e9c3d4d93",
+    "export": "ui/eventpics/all/ulu_wretched_wreck.png",
+    "export_sha256": "bbde51c81158d4796f6ed00427398d368bc090268adae83697e97a6a4f5e12f4",
+    "outcome": "select",
+    "decision": "The road stops at the hull. The muted mountain backdrop, wet ruts and small crew keep the ship on land at discovery size."
+  },
+  {
+    "id": "i71",
+    "tool": "imagegen",
+    "build_id": "27229048",
+    "inputs": [
+      {
+        "path": "ui/buildings/icons/special_ship_wreck.png",
+        "pack": "ui.pack",
+        "sha256": "40a570311facd58959d9e32c62afe82e62c87f85edbac561130f0bed19fb9a58"
+      },
+      {
+        "path": "ui/buildings/icons/cst_ship_anchor.png",
+        "pack": "ui.pack",
+        "sha256": "f6b46c2f2f29a8bed42d9990082097523943582370bfc1a6ea289f970a8b0947"
+      },
+      {
+        "path": "ui/buildings/icons/minor_cult_black_ark.png",
+        "pack": "ui.pack",
+        "sha256": "24b2ebc26c74a615266a2d428c126b10ac46e1e2aa05b0bb3d84f87b0120b2d6"
+      }
+    ],
+    "prompt": "Use case: stylized-concept. Make a single isolated transparent square game building icon at large master resolution, to read at only 74x74 pixels. Use the three original attached tiny building glyphs as direct style guides. Image 1 shows broken wooden timbers as rough shapes. Image 2 shows a simple anchor cut. Image 3 shows the dark neutral ink and bold silhouette weight wanted in the final. Draw a NEW side view of a broken high-stern galleon aground and listing to the right with its prow pointed right, a single snapped mast with a slanted cross spar, tattered pennant, a few large open-cut gun ports, and one clearly legible anchor hanging from the bowsprit at right. Small jagged rocks under one end. No sea, water or waves. Reduce to a few bold expressive irregular polygonal ink shapes with generous clear areas cut through them; only a few broken strokes and one or two loose ropes. Readable like an antique little black woodblock stamp. Only one flat nearly black charcoal ink, similar to #211d1a or the third attachment, no other colours, no gradient, no shadow, no paper, no backdrop, no smooth vectors, no border, badges, type or frame. All spaces between ink strokes must be transparent, including cutouts. Centre it and leave a small clear margin on all sides. Do not reproduce the references.",
+    "transparent_background": true,
+    "master": "masters/stamps/wretched_wreck.png",
+    "master_sha256": "3f4a2d64199c0578f291ee21396422453cb539af7156622c6a1b834514cbe7a3",
+    "export": "ui/buildings/icons/ulu_wretched_wreck.png",
+    "export_sha256": "051fa02de5275f5ab2d37b9a835dbbc277a06b96e5d085d7319b26b63e6c7931",
+    "outcome": "select",
+    "decision": "The broken mast, hull and hanging anchor hold their shape on the settlement tile."
+  }
+]

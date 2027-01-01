@@ -1,8 +1,8 @@
 # Unusual Locations Uncapped · Campaign illustrations
 
-[Location briefs](LOCATION-BRIEFS.md) · [Card briefs](../GOAL-ART-OVERHAUL.md#all-eight-cards) · [r2.8 campaign checks](../preview/evidence/vanilla-pilot/README.md) · [r2.7 comparisons](../preview/evidence/art-overhaul/README.md) · [Workshop gallery](../workshop/r2.10/preview.html)
+[Location briefs](LOCATION-BRIEFS.md) · [Card briefs](../GOAL-ART-OVERHAUL.md#all-eight-cards) · [r2.8 campaign checks](../preview/evidence/vanilla-pilot/README.md) · [r2.7 comparisons](../preview/evidence/art-overhaul/README.md) · [Workshop gallery](../workshop/r2.11/preview.html)
 
-Each location has a discovery painting and a small black woodcut for its building slot. Select a picture in a batch index to see its full-size master. The seven batches also include nine unit cards, the Unslain Goat’s square portrait, three Magic Standard icons for The Carrion Exchange and the Ledger for The Second Muster. The Goat’s portrait and unit card each appear at two game paths, so the 154 designs below supply 156 PNGs. The pack also contains 15 skill icons and seven other ancillary icons.
+Each location has a discovery painting and a small black woodcut for its building slot. Select a picture in a batch index to see its full-size master. The first seven batches also include nine unit cards, the Unslain Goat’s square portrait, three Magic Standard icons for The Carrion Exchange and the Ledger for The Second Muster. The Goat’s portrait and unit card each appear at two game paths, so the 154 designs below supply 156 PNGs. The pack also contains 15 skill icons and seven other ancillary icons.
 
 [The Locksmith](locksmith/README.md) adds a tenth unit card and five ability icons. The [full-size painting](locksmith/masters/locksmith.png) shows the hand from the Breeding Pits. In the [battle comparison](../preview/evidence/locksmith/pair.webp), The Locksmith is on the left and an ordinary Hell Pit Abomination is on the right.
 
@@ -21,6 +21,7 @@ The [individual reviews](../preview/evidence/location-review/README.md) show the
 | [41–47](batch-05/index.html) | 14 | [Prompts](batch-05/PROMPTS.md) | [Files](batch-05/exports.json) | [ZIP](<../dist-preview/Unusual Locations Uncapped - Art 41-47.zip>) |
 | [48–60](batch-06/index.html) | 29 | [Prompts](batch-06/PROMPTS.md) | [Files](batch-06/exports.json) | [ZIP](<../dist-preview/Unusual Locations Uncapped - Art 48-60.zip>) |
 | [61–70](batch-07/index.html) | 27 | [Prompts](batch-07/PROMPTS.md) | [Files](batch-07/exports.json) | [ZIP](<../dist-preview/Unusual Locations Uncapped - Art 61-70.zip>) |
+| [71 · The Wretched Wreck](batch-08/README.md) | 2 | [Prompts and references](batch-08/requests.json) | [Checksums](batch-08/requests.json) | [Painting](batch-08/masters/paintings/wretched_wreck.png) · [Woodcut](batch-08/masters/stamps/wretched_wreck.png) |
 
 The [training and Black Coach review](native-requests.json) records all 34 attempts for the 27 new designs. Each request used two original game images as direct visual inputs. For the three cards, it also used a view of the regiment in battle. The [campaign checks](../preview/evidence/native/README.md) show the results.
 

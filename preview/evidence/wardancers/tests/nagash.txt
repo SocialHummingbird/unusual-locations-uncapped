@@ -1,0 +1,79 @@
+# nagash-due
+TROUPE nagash-due 11 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 10 11 nagash nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+DEF20 434 20 false wh_dlc05_wef_cha_spellsinger_life_0,wh_dlc05_wef_inf_wardancers_1,wh_dlc05_wef_inf_wardancers_1,wh_main_emp_inf_halberdiers,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_waywatchers_0,wh_dlc05_wef_inf_waywatchers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_dlc05_wef_mon_treeman_0,wh_dlc05_wef_mon_treekin_0,wh_main_emp_art_mortar
+HOST20 wh_main_vmp_vampire_counts_qb1 11 nil false
+INVADER20 1111 965 524 650 20 false
+INVADER20 1112 966 525 646 20 false
+
+# 20-field-before
+BATTLE20 field-before 11 wh3_main_combi_region_altdorf land_ambush false false false false false
+FORCE20 field-before attacker 1 122 66 wh_main_emp_empire 20
+FORCE20 field-before attacker 2 1108 434 wh_main_emp_empire 20
+FORCE20 field-before defender 1 1113 967 wh_main_chs_chaos_qb3 2
+TROUPE field-before 11 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 10 11 nagash nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+DEF20 434 20 false wh_dlc05_wef_cha_spellsinger_life_0,wh_dlc05_wef_inf_wardancers_1,wh_dlc05_wef_inf_wardancers_1,wh_main_emp_inf_halberdiers,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_waywatchers_0,wh_dlc05_wef_inf_waywatchers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_dlc05_wef_mon_treeman_0,wh_dlc05_wef_mon_treekin_0,wh_main_emp_art_mortar
+HOST20 wh_main_vmp_vampire_counts_qb1 11 nil false
+INVADER20 1111 965 524 650 20 false
+INVADER20 1112 966 525 646 20 false
+CAM20 field-before 11 wh_main_emp_empire 82627 false -
+ARMY20 122 66 524 648 false 20 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# after-field
+TROUPE after-field 11 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 10 11 nagash nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+DEF20 434 20 false wh_dlc05_wef_cha_spellsinger_life_0,wh_dlc05_wef_inf_wardancers_1,wh_dlc05_wef_inf_wardancers_1,wh_main_emp_inf_halberdiers,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_waywatchers_0,wh_dlc05_wef_inf_waywatchers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_dlc05_wef_mon_treeman_0,wh_dlc05_wef_mon_treekin_0,wh_main_emp_art_mortar
+HOST20 wh_main_vmp_vampire_counts_qb1 11 nil false
+INVADER20 1111 965 524 650 20 false
+INVADER20 1112 966 525 646 20 false
+
+# 20-assault-nagash
+BATTLE20 assault-nagash 11 wh3_main_combi_region_altdorf settlement_standard true true false false false
+FORCE20 assault-nagash attacker 1 1111 965 wh_main_vmp_vampire_counts_qb1 20
+FORCE20 assault-nagash attacker 2 1112 966 wh_main_vmp_vampire_counts_qb1 20
+FORCE20 assault-nagash defender 1 1108 434 wh_main_emp_empire 20
+FORCE20 assault-nagash defender 2 122 66 wh_main_emp_empire 20
+TROUPE assault-nagash 11 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 10 11 nagash nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil true false
+DEF20 434 20 true wh_dlc05_wef_cha_spellsinger_life_0,wh_dlc05_wef_inf_wardancers_1,wh_dlc05_wef_inf_wardancers_1,wh_main_emp_inf_halberdiers,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_waywatchers_0,wh_dlc05_wef_inf_waywatchers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_dlc05_wef_mon_treeman_0,wh_dlc05_wef_mon_treekin_0,wh_main_emp_art_mortar
+HOST20 wh_main_vmp_vampire_counts_qb1 11 11 true
+INVADER20 1111 965 524 650 20 true
+INVADER20 1112 966 525 646 20 false
+DEFENCE20 wh_main_vmp_vampire_counts_qb1 wh3_main_combi_region_altdorf 434,66
+CAM20 assault-nagash 11 wh_main_emp_empire 83499 false -
+ARMY20 122 66 524 648 false 20 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40];ulu_loec_defence[wh_main_effect_force_stat_ammunition=50,wh_main_effect_force_stat_leadership=15,wh_main_effect_force_stat_melee_defence=10]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+ulu_loec_thorns 405 952 40 47 player
+ulu_loec_earth 405 999 40 47 player
+ulu_loec_renewal 405 1046 40 47 player
+ulu_loec_encore 405 1093 40 47 player
+ulu_loec_despair 405 1140 40 47 player
+ulu_loec_dwellers 405 1187 40 47 player
+
+# auto-held
+TROUPE auto-held 12 wh3_main_combi_region_altdorf wh_main_emp_empire dancers glade 10 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_glade_1 false true true false false
+DEF20 434 20 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_dryads_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+POOL20 ulu_wef_inf_last_masque
+
+# state-auto-held
+CAM20 state-auto-held 12 wh_main_emp_empire 83022 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 122 66 524 648 false 20 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# auto-survivors
+CHECK20 1111 false
+CHECK20 1112 false
+TROUPE auto-survivors 12 wh3_main_combi_region_altdorf wh_main_emp_empire dancers glade 10 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_glade_1 false true true false false
+DEF20 434 20 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_dryads_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+POOL20 ulu_wef_inf_last_masque

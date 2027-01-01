@@ -1,0 +1,74 @@
+# mid-reload
+TROUPE mid-reload 3 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 1 6 chaos nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+DEF20 434 20 false wh_dlc05_wef_cha_spellsinger_life_0,wh_dlc05_wef_inf_wardancers_1,wh_dlc05_wef_inf_wardancers_1,wh_main_emp_inf_halberdiers,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_waywatchers_0,wh_dlc05_wef_inf_waywatchers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_dlc05_wef_mon_treeman_0,wh_dlc05_wef_mon_treekin_0,wh_main_emp_art_mortar
+
+# 20-other-town
+BATTLE20 other-town 3 wh3_main_combi_region_grunburg settlement_unfortified true true false false false
+FORCE20 other-town attacker 1 1401 1164 wh_main_chs_chaos_qb3 2
+FORCE20 other-town attacker 2 1402 1165 wh_main_chs_chaos_qb3 2
+FORCE20 other-town defender 1 1063 947 wh_main_emp_empire 7
+TROUPE other-town 3 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 1 6 chaos nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+DEF20 434 20 false wh_dlc05_wef_cha_spellsinger_life_0,wh_dlc05_wef_inf_wardancers_1,wh_dlc05_wef_inf_wardancers_1,wh_main_emp_inf_halberdiers,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_waywatchers_0,wh_dlc05_wef_inf_waywatchers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_dlc05_wef_mon_treeman_0,wh_dlc05_wef_mon_treekin_0,wh_main_emp_art_mortar
+CAM20 other-town 3 wh_main_emp_empire 69722 false -
+ARMY20 122 66 524 648 false 9 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 488 641 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# after-other
+TROUPE after-other 4 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 1 6 chaos nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+DEF20 434 20 false wh_dlc05_wef_cha_spellsinger_life_0,wh_dlc05_wef_inf_wardancers_1,wh_dlc05_wef_inf_wardancers_1,wh_main_emp_inf_halberdiers,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_waywatchers_0,wh_dlc05_wef_inf_waywatchers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_dlc05_wef_mon_treeman_0,wh_dlc05_wef_mon_treekin_0,wh_main_emp_art_mortar
+
+# state-after-other
+CAM20 state-after-other 4 wh_main_emp_empire 70918 false -
+ARMY20 122 66 524 648 false 9 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 488 641 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# before-cancel-dance
+TROUPE before-cancel-dance 4 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 1 6 chaos nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+DEF20 434 20 false wh_dlc05_wef_cha_spellsinger_life_0,wh_dlc05_wef_inf_wardancers_1,wh_dlc05_wef_inf_wardancers_1,wh_main_emp_inf_halberdiers,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_waywatchers_0,wh_dlc05_wef_inf_waywatchers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_dlc05_wef_mon_treeman_0,wh_dlc05_wef_mon_treekin_0,wh_main_emp_art_mortar
+
+# pool-before-cancel-dance
+CAM20 pool-before-cancel-dance 4 wh_main_emp_empire 70918 false -
+ARMY20 122 66 524 648 false 9 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 488 641 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# after-cancel-dance
+TROUPE after-cancel-dance 4 wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil nil nil nil
+SITE20 false false false nil false false
+DEF20 434 16 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+
+# pool-after-cancel-dance
+CAM20 pool-after-cancel-dance 4 wh_main_emp_empire 70543 false -
+ARMY20 122 66 524 648 false 9 -
+ARMY20 1065 949 488 641 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# after-cancel-5
+TROUPE after-cancel-5 5 wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil nil nil nil
+SITE20 false false false nil false false
+DEF20 434 16 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+CAM20 after-cancel-5 5 wh_main_emp_empire 71739 false -
+ARMY20 122 66 524 648 false 9 -
+ARMY20 1065 949 488 641 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# cancel-deadline
+TROUPE cancel-deadline 6 wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil nil nil nil
+SITE20 false false false nil false false
+DEF20 434 16 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+CAM20 cancel-deadline 6 wh_main_emp_empire 73652 false -
+ARMY20 122 66 524 648 false 9 -
+ARMY20 1065 949 488 641 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -

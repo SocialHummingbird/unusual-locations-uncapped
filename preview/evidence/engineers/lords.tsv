@@ -1,0 +1,15 @@
+check	character	family	subtype	region	wounded	served	trained	trait_points
+before-wound	122	124	wh_main_emp_karl_franz	wh3_main_combi_region_altdorf	false	true	false	0
+before-wound	1998	3527	wh_main_emp_lord	wh3_main_combi_region_altdorf	false	true	true	1
+wounded	1998	3527	wh_main_emp_lord	wh3_main_combi_region_altdorf	false	true	true	1
+wounded	1999	124	wh_main_emp_karl_franz	false	true	true	false	0
+recovered	1998	3527	wh_main_emp_lord	wh3_main_combi_region_altdorf	false	true	true	1
+recovered	1999	124	wh_main_emp_karl_franz	false	false	true	false	0
+recovered	2001	3523	wh_dlc04_emp_arch_lector	wh3_main_combi_region_altdorf	false	true	true	1
+returning	1998	3527	wh_main_emp_lord	wh3_main_combi_region_altdorf	false	true	true	1
+returning	1999	124	wh_main_emp_karl_franz	wh3_main_combi_region_altdorf	false	true	false	0
+returning	2001	3523	wh_dlc04_emp_arch_lector	wh3_main_combi_region_altdorf	false	true	true	1
+dismiss-lords	122	124	wh_main_emp_karl_franz	wh3_main_combi_region_altdorf	false	true	false	0
+dismiss-lords	1314	3527	wh_main_emp_lord	wh3_main_combi_region_altdorf	false	true	true	1
+after-dismissal	122	124	wh_main_emp_karl_franz	wh3_main_combi_region_altdorf	false	true	false	0
+after-dismissal	1314	3527	wh_main_emp_lord	wh3_main_combi_region_altdorf	false	true	true	1

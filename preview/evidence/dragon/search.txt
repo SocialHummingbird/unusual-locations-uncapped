@@ -1,0 +1,12 @@
+TRY19 14 early
+CHOSEN early -
+VALID helmgart false
+VALID eilhart false
+VALID altdorf true
+VALID marienburg true
+VALID grunburg true
+TRY19 15 occupied
+CHOSEN occupied -
+TRY19 15 all
+ROLL 5 false
+CHOSEN all -

@@ -1,0 +1,8 @@
+STATUS wh3_main_combi_region_karaz_a_karak 6 cairn wh3_main_combi_region_karaz_a_karak nil nil true nil nil 54236
+WHERE wh3_main_combi_region_karaz_a_karak 130 true false
+QUEUE 6 0 0 54236
+foreign 0
+DELIVERED wh_main_dwf_inf_slayers 0 hostile_foreign_slot_recruitment 8079
+DELIVERED wh_main_dwf_inf_slayers 5 hostile_foreign_slot_recruitment 8080
+ulu_contract ulu_cairn_muster=2.5
+GUARDS 3 0 TRAIT 0

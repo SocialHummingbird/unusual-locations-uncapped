@@ -1,6 +1,6 @@
 # Clan Moulder Breeding Pits and The Locksmith
 
-[r2.10 pack](../../../dist-preview/uncapped_unusual_locations.pack) · [Building](160/pits.png) · [Battle card](160/ulu-ror-11.png) · [Campaign guide](../../README.md#regiments-of-renown)
+[r2.10 pack](../../../dist-preview/r2.10/uncapped_unusual_locations.pack) · [Building](160/pits.png) · [Battle card](160/ulu-ror-11.png) · [Campaign guide](../../README.md#regiments-of-renown)
 
 Tested 29 December 2026 in single-player Immortal Empires, Steam build 27229048, on Linux with Proton. The release pack is 16,003,499 bytes. Its SHA-256 is `02d516ddc193b70078864706375a108d57788236089e167a0067a50676362881`.
 

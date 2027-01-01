@@ -1,0 +1,14 @@
+SKIP20 309
+SITE wh3_main_combi_region_karaz_a_karak cairn cairn 0
+STATUS wh3_main_combi_region_karaz_a_karak 1 cairn wh3_main_combi_region_karaz_a_karak nil nil nil nil nil 56000
+WHERE wh3_main_combi_region_karaz_a_karak 130 true false
+QUEUE 1 0 0 56000
+foreign 0
+ulu_contract ulu_cairn_muster=2.5
+GUARDS 3 0 TRAIT 0
+STATUS wh3_main_combi_region_karaz_a_karak 1 cairn wh3_main_combi_region_karaz_a_karak nil nil nil nil nil 56000
+WHERE wh3_main_combi_region_karaz_a_karak 130 true false
+QUEUE 1 0 0 56000
+foreign 0
+ulu_contract ulu_cairn_muster=2.5
+GUARDS 3 0 TRAIT 0

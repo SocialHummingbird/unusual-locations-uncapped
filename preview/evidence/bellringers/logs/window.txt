@@ -1,0 +1,89 @@
+ARMIES 2 1 true
+GAME prebattle turn 1 wh_main_dwf_dwarfs gold 56000 phase nil reserve nil repaired nil activated nil
+OWNER wh_main_dwf_dwarfs old false rank false
+COUNT 0
+LORD 130 wh3_main_combi_region_karaz_a_karak false troops 12
+REGIMENT 1066 wh_main_dwf_veh_gyrocopter_1 8078 rank 0 hp 100
+
+RESULT true wh3_main_combi_region_karaz_a_karak land_ambush true true false
+ROSTER attacker 1 wh_main_dwf_dwarfs 130 71 aircraft=[wh_main_dwf_veh_gyrobomber 615]
+ROSTER attacker 2 wh_main_dwf_dwarfs 1066 949 aircraft=[wh_main_dwf_veh_gyrocopter_1 8078]
+ROSTER defender 1 wh_main_grn_bloody_spearz 375 268 aircraft=[]
+BATTLE 1
+GAME victory turn 1 wh_main_dwf_dwarfs gold 56607 phase nil reserve nil repaired nil activated nil
+OWNER wh_main_dwf_dwarfs old false rank false
+COUNT 0
+LORD 130 wh3_main_combi_region_karaz_a_karak false troops 12
+REGIMENT 1066 wh_main_dwf_veh_gyrocopter_1 8078 rank 0 hp 100
+
+WINDOW 1 true 1 nil
+NEAR nil
+OCCUPIED
+OPEN
+GAME wait23-1 turn 1 wh_main_dwf_dwarfs gold 56607 phase nil reserve nil repaired nil activated nil
+
+WINDOW 2 true 1 nil
+NEAR nil
+OCCUPIED
+OPEN
+GAME wait23-2 turn 2 wh_main_dwf_dwarfs gold 55783 phase nil reserve nil repaired nil activated nil
+
+WINDOW 3 true 1 nil
+NEAR nil
+OCCUPIED
+OPEN
+GAME wait23-3 turn 3 wh_main_dwf_dwarfs gold 54922 phase nil reserve nil repaired nil activated nil
+
+WINDOW 4 true 1 nil
+NEAR nil
+OCCUPIED
+OPEN
+GAME wait23-4 turn 4 wh_main_dwf_dwarfs gold 54061 phase nil reserve nil repaired nil activated nil
+
+WINDOW 5 true 1 nil
+NEAR nil
+OCCUPIED
+ROLL 10 true
+OPEN wh3_main_combi_region_karaz_a_karak
+GAME wait23-5 turn 5 wh_main_dwf_dwarfs gold 53200 phase nil reserve nil repaired nil activated nil
+
+WINDOW 6 true 1 nil
+NEAR nil
+OCCUPIED
+ROLL 10 false
+OPEN
+GAME wait23-6 turn 6 wh_main_dwf_dwarfs gold 52339 phase nil reserve nil repaired nil activated nil
+
+WINDOW 7 true 1 nil
+NEAR nil
+OCCUPIED
+ROLL 10 false
+OPEN
+GAME wait23-7 turn 7 wh_main_dwf_dwarfs gold 51478 phase nil reserve nil repaired nil activated nil
+
+WINDOW 8 true 1 nil
+NEAR nil
+OCCUPIED
+ROLL 10 true
+OPEN wh3_main_combi_region_karaz_a_karak
+GAME wait23-8 turn 8 wh_main_dwf_dwarfs gold 50617 phase nil reserve nil repaired nil activated nil
+
+WINDOW 9 true 1 nil
+NEAR nil
+OCCUPIED
+ROLL 10 false
+OPEN
+GAME wait23-9 turn 9 wh_main_dwf_dwarfs gold 49756 phase nil reserve nil repaired nil activated nil
+
+WINDOW 10 true 1 nil
+NEAR nil
+OCCUPIED
+ROLL 10 false
+OPEN
+GAME wait23-10 turn 10 wh_main_dwf_dwarfs gold 48895 phase nil reserve nil repaired nil activated nil
+
+WINDOW 11 nil nil nil
+NEAR nil
+OCCUPIED
+OPEN
+GAME wait23-11 turn 11 wh_main_dwf_dwarfs gold 48034 phase nil reserve nil repaired nil activated nil

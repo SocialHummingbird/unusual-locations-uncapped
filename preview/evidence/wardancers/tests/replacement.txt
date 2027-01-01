@@ -1,0 +1,107 @@
+# pool-recruitment
+CAM20 pool-recruitment 12 wh_main_emp_empire 83022 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 122 66 524 648 false 20 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+ulu_wef_inf_last_masque_mercenary 762 557 87 184 active
+
+# after-enlist
+CAM20 after-enlist 12 wh_main_emp_empire 81822 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 122 66 524 648 false 20 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 3 -
+FIELD20 949 ulu_wef_inf_last_masque 8402 9 100
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# disbanded
+CAM20 disbanded 12 wh_main_emp_empire 81822 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 122 66 524 648 false 20 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# pool-cooldown
+CAM20 pool-cooldown 12 wh_main_emp_empire 81822 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 122 66 524 648 false 20 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+ulu_wef_inf_last_masque_mercenary 762 557 87 184 inactive
+
+# cooldown-13
+POOL20 ulu_wef_inf_last_masque
+CAM20 cooldown-13 13 wh_main_emp_empire 77096 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 122 66 524 648 false 20 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# cooldown-14
+POOL20 ulu_wef_inf_last_masque
+CAM20 cooldown-14 14 wh_main_emp_empire 72370 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 122 66 524 648 false 20 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# cooldown-15
+POOL20 ulu_wef_inf_last_masque
+CAM20 cooldown-15 15 wh_main_emp_empire 67644 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 122 66 524 648 false 20 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# cooldown-16
+POOL20 ulu_wef_inf_last_masque
+CAM20 cooldown-16 16 wh_main_emp_empire 62918 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 122 66 524 648 false 20 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# delay-18
+POOL20 ulu_wef_inf_last_masque
+CAM20 delay-18 18 wh_main_emp_empire 53466 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 122 66 524 648 false 20 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# delay-19
+POOL20 ulu_wef_inf_last_masque
+CAM20 delay-19 19 wh_main_emp_empire 48740 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 122 66 524 648 false 20 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# delay-20
+POOL20 ulu_wef_inf_last_masque
+CAM20 delay-20 20 wh_main_emp_empire 44014 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 122 66 524 648 false 20 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# 20-kemperbad
+POOL20 ulu_wef_inf_last_masque
+CAM20 kemperbad 21 wh_main_emp_empire 39288 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 122 66 524 648 false 20 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+ARMY20 1136 970 563 635 false 7 -

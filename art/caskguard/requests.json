@@ -1,0 +1,48 @@
+[
+  {
+    "id": "caskguard",
+    "inputs": [
+      {
+        "path": "ui/units/icons/wh_dlc06_dwf_rangers_bugmans.png",
+        "sha256": "527e5d5d08f1bdb49feacc8e2bbf34a680fa9950937d5fd7171ecbe587d2f11f"
+      },
+      {
+        "path": "ui/units/icons/wh_dlc06_dwf_rangers.png",
+        "sha256": "db0ccc5b0a11d8f9946d8b69f46d9d02c0d2a35b92deee1bbe82410bfba460d9"
+      },
+      {
+        "path": "ui/units/icons/wh_dlc06_dwf_ulthars_raiders.png",
+        "sha256": "dca6f5c9e67cd00edc8c6ace15f73bd1134a5af2a5106333b4a2e58e0916a9e3"
+      }
+    ],
+    "prompt": "Use case: stylized-concept. Produce one original painted unit card, FULL BLEED, portrait extremely tall aspect ratio 60:130 (e.g. 768 by 1664). The three supplied small images are all direct visual style references for brushwork, scale and simple lighting. Reference one shows a hooded dwarf holding a crossbow with his stocky body on the right. Reference two shows the same type of soldier on patrol. Reference three shows believable old, thick wool, brass and beard highlights. Follow their very economical broad painted marks, black ink contours and facet-like highlights at tiny size. Design a different adult veteran dwarf in this same idiom for a new regiment, the Caskguard. One rugged, stocky weather-beaten dwarf with a prominent nose, bright russet-grey forked beard and dark forest-green pointed hood in a heavy burgundy wine-red cloak with a tarnished brass clasp. Dynamic purposeful three-quarter view facing towards the left edge, feet braced on a wet stone. He hefts a stout crossbow across his chest angled a little up, with the steel bow clearly silhouetted against pale sky at left. A distinctive little oak cask bound in two brass hoops strapped visibly at his near hip, angled with round end visible. Keep a strong silhouette, head centred about 21% from the top, stocky figure fills almost the entire height to the boots, crossbow may pass the side. A very simple soft wash of misty cold blue mountain cliffs and pale grey daylight behind him as in ref 1. Strong contrast, clear dark outlines around the big shapes, painted shadows, saturated cloak against muted backdrop. Readable scaled down to just 60 x 130 pixels. No frame, no border, no watermark, no titles or letters, no panel divisions, no other characters, no magic, no glow, no photorealism.",
+    "transparent_background": false,
+    "master": "masters/caskguard.png",
+    "master_sha256": "1af67f6a1041b5bc37b050a0121e16b12fd6f897d089ead211e5e0594ecd04e9",
+    "export": "ui/units/icons/ulu_dwf_inf_caskguard.png",
+    "export_sha256": "733370bb6cbc324a8183dbf861e9291d2ce10eb9b05684806cfdf4857c2cbe5f"
+  },
+  {
+    "id": "round",
+    "inputs": [
+      {
+        "path": "ui/battle ui/ability_icons/wh3_dlc26_item_abilities_bugmans_xxxxxx.png",
+        "sha256": "ba7ca54a07cd042f182e9eceb8b630bfb9db19664aaaec256273d66bdf18b366"
+      },
+      {
+        "path": "ui/battle ui/ability_icons/wh2_dlc11_item_abilities_moonshine.png",
+        "sha256": "d7e25ab3db7fbc4aa281b515b5fa2ab9bdea6791c806e7fede253cf7ac6982db"
+      },
+      {
+        "path": "ui/battle ui/ability_icons/wh_dlc06_unit_passive_bugmans_brew.png",
+        "sha256": "cecf01fe5808cb43285d140cecbb894fe7e8f74b2657bf02786eca4740083d0e"
+      }
+    ],
+    "prompt": "Use case: stylized-concept. Paint a single original square game ability icon at 1:1 aspect with real transparent corners. Supplied images 1 and 2 are direct reference for the circular silhouette, broad black-brushed edges, bold metal reflections and luminous simple painted backgrounds. Image 3 shows a little solitary tankard in the same visual language. New symbol for a protective round of beer: TWO chunky battered pewter tankards with golden brass bands CLINKING TOGETHER at the centre, seen slightly from below, one tilting up from lower left, one from lower right, handles facing outwards. A bright splash of creamy white ale foam flies up in three flecks at the point of impact. Readable at 59 x 59 pixels. Warm honey amber centre behind the mugs, a deep wine-red vignette that shades out into a soft black circular disk edge, disk fills almost the entire square. Objects and background all inside that circular silhouette. Hand-painted angular highlights, thick dark separations. No hands, no faces, no extra symbols, no barrel, no lettering, no ring or metal frame, no white matte. Keep the corners outside the vignette transparent.",
+    "transparent_background": true,
+    "master": "masters/round.png",
+    "master_sha256": "34caeb4fbd981d53612e066395ab9d785d6921e530a4dea2cc2c3452eb237f93",
+    "export": "ui/battle ui/ability_icons/ulu_on_the_house.png",
+    "export_sha256": "8ec9ae460925882ca7e2b10872ed5ba3e671f89d10f06bdf238e3e4e52c5a9da"
+  }
+]

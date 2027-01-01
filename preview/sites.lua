@@ -94,6 +94,7 @@ local function start(kind, region, marker)
     fifth.start(s, region)
     sixth.start(s, region)
     seventh.start(s, region)
+    if kind == "wreck" then batch.harbour(region) end
     batch.train_here(s, region)
     if kind == "crown" or kind == "exchange" then refresh_province(region) end
     return s
@@ -118,6 +119,7 @@ local function active(s)
 end
 
 local function cleanup(s)
+    if s.kind == "wreck" then batch.lose_harbour(s.key) end
     batch.stop_training(s)
     local label = counters[s.phase]
     if label then cm:remove_effect_bundle_from_region("ulu_" .. label, s.key) end
@@ -140,7 +142,7 @@ local changing = {}
 local garrisons = {muster=true, company=true, launcher=true, coach=true, retinue=true, remains=true, crown=true,
     cask=true, rest=true, cairn=true, oath=true, zoo=true, regulars=true, tollhouse=true,
     embassy=true, guardians=true, awake=true, pits=true, caps=true, growers=true, squigs=true, garden=true, crypt=true, sotek=true, sotek2=true,
-    sotek3=true, keep=true, dancers=true}
+    sotek3=true, sotek4=true, keep=true, dancers=true}
 
 -- The UI deletes the manager before the removal listener runs. WH3 still
 -- includes its units in armed_citizenry_army() until a building changes.
@@ -162,6 +164,7 @@ local function forget(s)
     cleanup(s)
     state().sites[s.key] = nil
     batch.remove(s)
+    if s.kind == "dancers" then dance.remove(s) end
     third.remove(s)
     fourth.remove(s)
     fifth.remove(s)

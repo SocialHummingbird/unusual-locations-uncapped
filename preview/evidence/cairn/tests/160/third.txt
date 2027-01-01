@@ -1,0 +1,8 @@
+STATUS wh3_main_combi_region_altdorf 15 cairn wh3_main_combi_region_altdorf nil nil nil true nil 75749
+WHERE wh3_main_combi_region_eilhart 122 true false
+QUEUE 15 0 0 75749
+foreign 1
+DELIVERED wh_main_dwf_inf_slayers 0 hostile_foreign_slot_recruitment 8178
+DELIVERED wh_main_dwf_inf_slayers 0 hostile_foreign_slot_recruitment 8179
+DELIVERED wh_main_dwf_inf_slayers 0 hostile_foreign_slot_recruitment 8180
+GUARDS 3 0 TRAIT 0

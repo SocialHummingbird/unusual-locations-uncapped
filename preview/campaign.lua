@@ -1,4 +1,7 @@
 local function restore()
+    dance.restore()
+    third.migrate_losses()
+    for key, report in pairs(state().feathers or {}) do common.set_context_value(key, report) end
     -- The previous six entries had no timers or counters. Adopt a surviving
     -- building once and begin its story on the first turn of the upgrade.
     for _, entry in ipairs(MINOR_CULT_LIST) do
@@ -11,13 +14,21 @@ local function restore()
                 local region = cm:get_region(key)
                 if region and site_building(region) == "ulu_" .. kind .. "_1" then
                     local migrated = start(kind, region)
-                    if kind == "muster" then transform(migrated, kind) end
+                    if kind == "muster" or kind == "roost" then transform(migrated, kind) end
                 end
             end
         end
     end
     visit(function(s, region)
+        if s.kind == "cairn" and not third.may_hold(region:owning_faction():subculture()) then
+            close(s)
+            return
+        end
         if s.kind == "pits" and not s.locksmith then batch.upgrade_pits(s, region:owning_faction(), true) end
+        if s.kind == "manann" then batch.upgrade_temple(s) end
+        -- WH3 saves the settlement army separately. An old Roost already
+        -- lists the new defenders in its tooltip but needs one actual recount.
+        if s.kind == "roost" and not s.crowmen then s.crowmen = transform(s, "roost") end
         batch.sync(s, region)
         batch.train_here(s, region)
         third.sync(s, region)
@@ -36,6 +47,7 @@ end
 
 cm:add_post_first_tick_callback(function()
     if not registered or not MINOR_CULT_REGIONS or not cm:get_faction(owner) then return end
+    third.protect_cairn()
     restore()
     batch.remember_serving()
     batch.order_tips()
@@ -50,6 +62,8 @@ cm:add_post_first_tick_callback(function()
     fifth.listen()
     sixth.listen()
     seventh.listen()
+    dance.listen()
+    batch.listen_wreck()
     listen("FactionTurnEnd", true, function(c)
         batch.finish(c:faction())
         third.finish(c:faction())
@@ -73,6 +87,7 @@ cm:add_post_first_tick_callback(function()
         batch.defenders()
         third.pending(cm:model():pending_battle())
         local pb = cm:model():pending_battle()
+        dance.pending(pb)
         if state().field_effects and pb:has_attacker() then refresh_lord(pb:attacker()) end
         if state().field_effects and pb:has_defender() then refresh_lord(pb:defender()) end
     end)
@@ -109,10 +124,12 @@ cm:add_post_first_tick_callback(function()
     end)
     listen("RegionFactionChangeEvent", true, function(c)
         local region = c:region()
+        dance.transfer(region)
         fourth.transfer(c,region)
         fifth.transfer(c,region)
         local s = state().sites[region:name()]
         if s and (region:is_abandoned() or region:owning_faction():name() ~= s.owner) then forget(s) end
+        third.refresh_cairn(region)
         -- Resolve after the engine has finished the battle and handed over the settlement.
         local exchange = catalogue.exchange.saved_data.region_key
         local traders = state().sites[exchange]

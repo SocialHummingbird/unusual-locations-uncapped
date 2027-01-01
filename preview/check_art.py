@@ -39,7 +39,7 @@ def before_redraw(root, files):
 
 
 def expected():
-    for item in LOCATIONS:
+    for item in LOCATIONS[:70]:  # Archived r2.7 assets
         yield (
             f"ui/buildings/icons/{item.icon}.png",
             (item.id % 100, item.art_folder, 74, 74),

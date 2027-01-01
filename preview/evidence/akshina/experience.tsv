@@ -1,0 +1,8 @@
+turn	lord_cqi	name	region	in_settlement	trait_points	rank	experience
+1	1065	Alric Clauz	essen	true	1	1	0
+1	1066	Felix Schmid	nagenhof	false	0	1	0
+2	1065	Alric Clauz	essen	true	1	1	200
+2	1066	Felix Schmid	nagenhof	false	0	1	0
+2	1065	Alric Clauz	nagenhof	false	1	1	200
+3	1065	Alric Clauz	nagenhof	false	1	1	300
+3	1066	Felix Schmid	nagenhof	false	0	1	0

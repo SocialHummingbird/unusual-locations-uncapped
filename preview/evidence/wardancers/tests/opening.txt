@@ -1,0 +1,61 @@
+# real-clearing
+OPTIONS20 real-clearing 6 true 1 true
+EP20 episode_chaos_invasion true false nil
+EP20 episode_skaven_vermintide true false nil
+EP20 episode_nagash_endgame true false nil
+TROUPE real-clearing 6 wh3_main_combi_region_altdorf wh_main_emp_empire dancers clearing 6 nil nil 6 nil nil mc_ulu_dancers
+SITE20 ulu_clearing_1 false false nil false false
+DEF20 434 17 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_dryads_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+
+# starting-native
+OPTIONS20 native-pre 6 true 1 true
+EP20 episode_chaos_invasion true false nil
+EP20 episode_skaven_vermintide true false nil
+EP20 episode_nagash_endgame true false nil
+ACTIVE20 episode_chaos_invasion
+
+# native-warning
+TROUPE native-warning 6 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 6 11 chaos 6 nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+DEF20 434 20 false wh_dlc05_wef_cha_spellsinger_life_0,wh_dlc05_wef_inf_wardancers_1,wh_dlc05_wef_inf_wardancers_1,wh_main_emp_inf_halberdiers,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_waywatchers_0,wh_dlc05_wef_inf_waywatchers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_dlc05_wef_mon_treeman_0,wh_dlc05_wef_mon_treekin_0,wh_main_emp_art_mortar
+SEEN20 chaos 6
+
+# after-native
+OPTIONS20 after 6 true 1 false
+EP20 episode_chaos_invasion true false nil
+EP20 episode_skaven_vermintide true false nil
+EP20 episode_nagash_endgame true false nil
+TROUPE after-native 6 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 6 11 chaos 6 nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+DEF20 434 20 false wh_dlc05_wef_cha_spellsinger_life_0,wh_dlc05_wef_inf_wardancers_1,wh_dlc05_wef_inf_wardancers_1,wh_main_emp_inf_halberdiers,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_waywatchers_0,wh_dlc05_wef_inf_waywatchers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_dlc05_wef_mon_treeman_0,wh_dlc05_wef_mon_treekin_0,wh_main_emp_art_mortar
+SEEN20 chaos 6
+
+# prior-transfer
+OPTIONS20 prior-transfer 6 true 1 false
+EP20 episode_chaos_invasion true false nil
+EP20 episode_skaven_vermintide true false nil
+EP20 episode_nagash_endgame true false nil
+SIEGE20 prior 6 wh3_main_combi_region_altdorf false last_dance 11 nil ulu_loec_watch[wh3_main_effect_building_settlement_initial_supply_points_hidden=2000,wh3_main_effect_force_army_campaign_siege_attrition_immunity=-1000]
+BODIES20 20 2000 -
+TROUPE prior-transfer 6 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 6 11 chaos 6 nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+DEF20 434 20 false wh_dlc05_wef_cha_spellsinger_life_0,wh_dlc05_wef_inf_wardancers_1,wh_dlc05_wef_inf_wardancers_1,wh_main_emp_inf_halberdiers,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_waywatchers_0,wh_dlc05_wef_inf_waywatchers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_dlc05_wef_mon_treeman_0,wh_dlc05_wef_mon_treekin_0,wh_main_emp_art_mortar
+SEEN20 chaos 6
+
+# after-transfer
+INHERIT20 after-transfer wh_main_emp_middenland false -
+TROUPE after-transfer 6 wh3_main_combi_region_altdorf wh_main_emp_middenland nil nil nil nil nil nil nil nil nil
+SITE20 false false false nil false false
+DEF20 1169 16 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+SEEN20 chaos 6
+CAM20 after-transfer 6 wh_main_emp_empire 73652 false -
+ARMY20 122 66 520 646 false 9 -
+ARMY20 1065 949 488 641 false 2 -
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+SIEGE20 changed 6 wh3_main_combi_region_altdorf false nil nil nil -
+BODIES20 16 159.09091186523 -
+
+# Game incident listener
+INC20 6 wh_main_emp_empire wh3_dlc29_chaos_invasion_episode_foreshadow_1
+INC20 6 wh_main_emp_empire ulu_dance_chaos

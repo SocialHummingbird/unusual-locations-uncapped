@@ -1,0 +1,185 @@
+[
+  {
+    "id": "clearing",
+    "inputs": [
+      {
+        "path": "ui/eventpics/wef/oak_of_ages_level_2.png",
+        "sha256": "de5fd1c67a48632912a8ce599b05b073c41a83ecbf19641a2870eaae91898e75"
+      },
+      {
+        "path": "ui/eventpics/wef/besieged.png",
+        "sha256": "00c4ad31ab013046bf62f6b48682a14eae43c6383587d7045dc5ff931d6dad88"
+      },
+      {
+        "path": "ui/eventpics/all/ulu_wardancers.png",
+        "sha256": "9cff9cc961bf4d8e1c173ee1cfda8298848caf90daf669d28b86e4f0b5c3b53d"
+      }
+    ],
+    "prompt": "Use case: illustration-story. Original ultrawide 16:9 landscape campaign incident illustration, no frame or labels. Use images 1 and 2 as direct visual references for paint handling and light, and image 3 exclusively for continuity of the blue-and-cream torn ribbon and people. Paint a new scene on the same kind of old scraped, cracked hide as the first two examples. Very scant pigment wisping away into dirty raw beige plaster. Charcoal-brown stencilled silhouettes with jagged chipped rims, thin umber shadow washes and small pools of varnish. Spare, shallow, dramatic diagonal composition. Use the physical paint loss and coarse hand brushed ambiguity seen in 1 and 2. Worn paper is the lightest tone. No photorealism, clean digital outlines, gradients, text, UI, letters, logos or ornate borders. The individual shapes must read at only 380 x 214 pixels. The Departed Clearing. Silence and the sense that a visitor has just gone. An empty forest glade with ONE impossibly old oak newly rooted on the right, trunk tilting from bottom right to upper middle, gaunt boughs spreading over the top. One ragged long cloth strip, in alternating blue and cream patches, tied round a low gnarled branch near the centre trails left into the light empty space. A great exposed root breaks through a few scattered autumn leaves. Plant shadows and distant dark woodland along the edges, the far trees barely a smudge. One crow far away. Only the faded ribbon carries any real colour. No dancers, people, buildings or banners on poles.",
+    "transparent_background": false,
+    "master": "masters/clearing.png",
+    "master_sha256": "57b5841a24a12edfa49c6a6dba002bec9e08052f4d818386715d0e9579b92da2",
+    "export": "ui/eventpics/all/ulu_departed_clearing.png",
+    "export_sha256": "45d5a61172cacb1e290ead9fa9d25043d54ebb4dc175eadcdf3c38c3d1031d52"
+  },
+  {
+    "id": "last_dance",
+    "inputs": [
+      {
+        "path": "ui/eventpics/wef/messenger.png",
+        "sha256": "a7860aa8166bf9ea18fa414c13f7f1c8afdd4ea86a61e02b1f9bbaacb140e3df"
+      },
+      {
+        "path": "ui/eventpics/wef/land_victory.png",
+        "sha256": "3682f4c6ca3c3fb607ef2544781c174f796c2be210a30fda2a359508d530a4bb"
+      },
+      {
+        "path": "ui/eventpics/all/ulu_wardancers.png",
+        "sha256": "9cff9cc961bf4d8e1c173ee1cfda8298848caf90daf669d28b86e4f0b5c3b53d"
+      }
+    ],
+    "prompt": "Use case: illustration-story. Original ultrawide 16:9 landscape campaign incident illustration, no frame or labels. Use images 1 and 2 as direct visual references for paint handling and light, and image 3 exclusively for continuity of the blue-and-cream torn ribbon and people. Paint a new scene on the same kind of old scraped, cracked hide as the first two examples. Very scant pigment wisping away into dirty raw beige plaster. Charcoal-brown stencilled silhouettes with jagged chipped rims, thin umber shadow washes and small pools of varnish. Spare, shallow, dramatic diagonal composition. Use the physical paint loss and coarse hand brushed ambiguity seen in 1 and 2. Worn paper is the lightest tone. No photorealism, clean digital outlines, gradients, text, UI, letters, logos or ornate borders. The individual shapes must read at only 380 x 214 pixels. The Last Dance, at the town's outer barricade under twisted forest trees. A lean adult elven Shadowdancer in a dark leather bodice, with face paint and windswept hair, takes up most of the left side. Looking over her shoulder with a knowing smile, she holds a curved sword diagonally across the light. A pale slashed ribbon streams from her hilt. In layered rows behind her to the right the silhouettes of many other Wardancers raise similar curved blades. Distant town palisade dissolving into stains. Make the gap between the arcing blade and her face the centre of light. Impending danger, no visible foe or battle yet.",
+    "transparent_background": false,
+    "master": "masters/last_dance.png",
+    "master_sha256": "d56bea7e690b47c1bddda3451bc1cc12adf8efb1bdc7920fd1399115eee2e042",
+    "export": "ui/eventpics/all/ulu_last_dance.png",
+    "export_sha256": "0db9d714960530214d6c71cf93ca312781127c994dbaf99e41b47f5548cddf35"
+  },
+  {
+    "id": "glade",
+    "inputs": [
+      {
+        "path": "ui/eventpics/wef/funeral.png",
+        "sha256": "b96eca2b17741d4c3ebca2c4b3ddbb11d9e2640067f2aa5aa39a40d0cd84473e"
+      },
+      {
+        "path": "ui/eventpics/wef/oak_of_ages_level_2.png",
+        "sha256": "de5fd1c67a48632912a8ce599b05b073c41a83ecbf19641a2870eaae91898e75"
+      },
+      {
+        "path": "ui/eventpics/all/ulu_wardancers.png",
+        "sha256": "9cff9cc961bf4d8e1c173ee1cfda8298848caf90daf669d28b86e4f0b5c3b53d"
+      }
+    ],
+    "prompt": "Use case: illustration-story. Original ultrawide 16:9 landscape campaign incident illustration, no frame or labels. Use images 1 and 2 as direct visual references for paint handling and light, and image 3 exclusively for continuity of the blue-and-cream torn ribbon and people. Paint a new scene on the same kind of old scraped, cracked hide as the first two examples. Very scant pigment wisping away into dirty raw beige plaster. Charcoal-brown stencilled silhouettes with jagged chipped rims, thin umber shadow washes and small pools of varnish. Spare, shallow, dramatic diagonal composition. Use the physical paint loss and coarse hand brushed ambiguity seen in 1 and 2. Worn paper is the lightest tone. No photorealism, clean digital outlines, gradients, text, UI, letters, logos or ornate borders. The individual shapes must read at only 380 x 214 pixels. The Glade of Remembrance, a memorial in the forest after the battle. Still symmetrical staging. Two old thorn oaks flank a narrow glowing glade in pale honey parchment light. At centre stand TWO elegant matching curved elven swords set points first in the earth beneath a small three-stone cairn and leaning together, hilts rising against the light. A single strip of torn blue and cream cloth tying the blades together flutters to the right. Further ranks of planted swords and small faded ribbons run back into the pale distance. A faint ghost of one adult elf dancer lost in the branches. Emotion of quiet victory. Restrain the blue to minute flecks.",
+    "transparent_background": false,
+    "master": "masters/glade.png",
+    "master_sha256": "332b328b6f15347b0fe731e24ac680fc82c5abe9406dc9fe36ec380e4047821b",
+    "export": "ui/eventpics/all/ulu_glade_remembrance.png",
+    "export_sha256": "b0575cdc0d09263b92f43eede7c38af9a4fbd418c7a43ac9a97ea9c43868e5ec"
+  },
+  {
+    "id": "clearing_icon",
+    "inputs": [
+      {
+        "path": "ui/buildings/icons/minor_cult_grail_knight_grave.png",
+        "sha256": "b9d316abb710e6e1bbad156aabe1a5d705bfd56b1a72893adba10a0792403c3c"
+      },
+      {
+        "path": "ui/buildings/icons/wood_elves_city_oak_of_ages.png",
+        "sha256": "eb8c2051af1a188e479430e46bcdc51b74979218c5e67279d2516a50221c0664"
+      }
+    ],
+    "prompt": "Use case: game asset. Make a single new cutout building glyph on real transparency for a 67×70 pixel game icon. The two supplied images are direct art references, use the loose carved silhouettes, few tapered angular strokes and negative spaces of the first and the subject treatment of the second. Pure solid warm-black ink only. Remove all highlight, colour variation and background. Emblem fills centre 86 percent with negative space between prongs, bold and readable at a tiny size. Flat 2D. Rough ink stamp with a strong axe-cut silhouette. No circle, plaque, drop shadow, no writing, frame, extraneous border, texture or environment. A solitary old twisting oak bending to the left, exposed roots, a single long ragged ribbon tied to a low bough blows to the right in the empty space below the bough. Leave an opening between ribbon and trunk. No figure, no gravestone.",
+    "transparent_background": true,
+    "master": "masters/clearing_icon.png",
+    "master_sha256": "30ecb88c3949c1f115cab833c9a9ef22e53efd40e7ecb0d338af32fdfb7aecfa",
+    "export": "ui/buildings/icons/ulu_departed_clearing.png",
+    "export_sha256": "038009c5a62d33f0fdbf981cf4a83b3dab39869ae3184ecef6a34853ebd2133e"
+  },
+  {
+    "id": "last_dance_icon",
+    "inputs": [
+      {
+        "path": "ui/buildings/icons/minor_cult_assassins_hideout.png",
+        "sha256": "4aebf6d4983226860451ba0042e2c1afb2fba3a063d9411b18b5d6ef5bb99063"
+      },
+      {
+        "path": "ui/buildings/icons/wood_elves_armoury.png",
+        "sha256": "45700c003e93fcc7f28a1d68928d5550ff6eaa66d041583dac5e5dde55041f5b"
+      }
+    ],
+    "prompt": "Use case: game asset. Make a single new cutout building glyph on real transparency for a 67×70 pixel game icon. The two supplied images are direct art references, use the loose carved silhouettes, few tapered angular strokes and negative spaces of the first and the subject treatment of the second. Pure solid warm-black ink only. Remove all highlight, colour variation and background. Emblem fills centre 86 percent with negative space between prongs, bold and readable at a tiny size. Flat 2D. Rough ink stamp with a strong axe-cut silhouette. No circle, plaque, drop shadow, no writing, frame, extraneous border, texture or environment. A frontal narrow elven masquerade half-mask with two sharply cut empty eyes, spreading leaf-shaped brows and pointed cheek pieces, over two broad inward-curved crossed elven swords pointing upwards. A simple emphatic shape.",
+    "transparent_background": true,
+    "master": "masters/last_dance_icon.png",
+    "master_sha256": "eeb21e1ea97d782a129d6685e22f77ca25dc03a6417917c93a712c842772cc58",
+    "export": "ui/buildings/icons/ulu_last_dance.png",
+    "export_sha256": "2c5b24279d38cc4702251eff8c2356b1bdb5d9deb1f7fadf0941675a75f61f47"
+  },
+  {
+    "id": "glade_icon",
+    "inputs": [
+      {
+        "path": "ui/buildings/icons/minor_cult_grail_knight_grave.png",
+        "sha256": "b9d316abb710e6e1bbad156aabe1a5d705bfd56b1a72893adba10a0792403c3c"
+      },
+      {
+        "path": "ui/buildings/icons/wood_elves_temple_waystones.png",
+        "sha256": "da40501be60d5e6693d0cb6e11a8def4b39e2d8b34611bfee1dd1abf75ab431e"
+      }
+    ],
+    "prompt": "Use case: game asset. Make a single new cutout building glyph on real transparency for a 67×70 pixel game icon. The two supplied images are direct art references, use the loose carved silhouettes, few tapered angular strokes and negative spaces of the first and the subject treatment of the second. Pure solid warm-black ink only. Remove all highlight, colour variation and background. Emblem fills centre 86 percent with negative space between prongs, bold and readable at a tiny size. Flat 2D. Rough ink stamp with a strong axe-cut silhouette. No circle, plaque, drop shadow, no writing, frame, extraneous border, texture or environment. Two tall elven swords planted point down, their hilts fanning out above a tiny mound of three stones. A knot of cloth at mid-height flows to the right in one short curling pennant. Two tiny sprigs of oak leaves at the base. A simple, almost heraldic silhouette.",
+    "transparent_background": true,
+    "master": "masters/glade_icon.png",
+    "master_sha256": "9175ee2ac866beeb29d82ae0b88be16f1ff72ab9ddb0170e4298bd6026f5c9de",
+    "export": "ui/buildings/icons/ulu_glade_remembrance.png",
+    "export_sha256": "e15f33ba8af1eb391f356dcc6b54457ba8c003a92605ddc6747fa8f283d1f002"
+  },
+  {
+    "id": "masque",
+    "inputs": [
+      {
+        "path": "ui/units/icons/wh_dlc05_wef_wardancers.png",
+        "sha256": "7252d900cccaa1db5aa81f5cc760226d7699d8be2439d58949e6ec1a68ee97df"
+      },
+      {
+        "path": "ui/units/icons/wh_pro04_wef_ror_wardancers_spear.png",
+        "sha256": "be3d3581d8d48a4b511611cf0d6c7d957ba3c05f90f33d3bb7eb1f7612b2f604"
+      }
+    ],
+    "prompt": "Use case: character illustration. Create one original, tall vertical full-bleed 1:2.16 game unit card in the same hand-painted, strongly modelled style of these two supplied direct art references. Follow exactly the narrow framing, anatomy, lighting, brushwork, economical shaded background and scale of figures in these small cards, resulting in an instantly legible single adult Wood Elf Wardancer, athletic woman with swept hair, high cheekbones, pointed ears, small dark leather bodice, tattoos and two curved Asrai swords. A new pose and design, no copying. Head and silhouette legible even down at 60 x 130. Keep face and torso in middle 65 percent width, top of head about 12 percent down, full action from head to shin. No lettering, borders, logos or UI. Loec’s Last Masque. Three quarter turn towards the viewer, head angled to the right, chin down, one knee forward. One sword whips diagonally from left to upper right just above shoulder height. Ivory WHITE paint in the shape of an asymmetric theatrical half-mask delicately painted around one eye, black swept-up hair, blackened charcoal leather and aged gold detailing and weapon fittings. A broad dark wine-red sash and fluttering crimson ribbons trace her movement down across the hips. Warm yellow oak leaves amidst deep moss forest wash for contrast. No glow or magic.",
+    "transparent_background": false,
+    "master": "masters/masque.png",
+    "master_sha256": "2334c9de7a57f9fcafc9e2c2c06eaea09eea2365eeb2555e13ba3afd2d4fc86c",
+    "export": "ui/units/icons/ulu_wef_inf_last_masque.png",
+    "export_sha256": "1b03a0a0108b60db307c815261596d92c4da38d42ca491a43da669de77480c84"
+  },
+  {
+    "id": "echoes",
+    "inputs": [
+      {
+        "path": "ui/units/icons/wh_dlc05_wef_wardancers.png",
+        "sha256": "7252d900cccaa1db5aa81f5cc760226d7699d8be2439d58949e6ec1a68ee97df"
+      },
+      {
+        "path": "ui/units/icons/wh_dlc05_wef_wardancers_spear.png",
+        "sha256": "60c5670493177741b8408e54ffde1b5b307c6c158c2a9f4bd3cff91edfec81ca"
+      }
+    ],
+    "prompt": "Use case: character illustration. Create one original, tall vertical full-bleed 1:2.16 game unit card in the same hand-painted, strongly modelled style of these two supplied direct art references. Follow exactly the narrow framing, anatomy, lighting, brushwork, economical shaded background and scale of figures in these small cards, resulting in an instantly legible single adult Wood Elf Wardancer, athletic woman with swept hair, high cheekbones, pointed ears, small dark leather bodice, tattoos and two curved Asrai swords. A new pose and design, no copying. Head and silhouette legible even down at 60 x 130. Keep face and torso in middle 65 percent width, top of head about 12 percent down, full action from head to shin. No lettering, borders, logos or UI. A spectral afterimage of a long departed warrior, tilted to the left with her dual swords low, one long curved blade catching the light along the lower right. She wears a fluttering torn sash. Cool pale turquoise ghostly rim light on the face and arms, windswept silvery hair, saturated jade shadows dissolving into a swirling wisp around the legs against deep desaturated midnight forest. Keep the eyes and face dramatic, quiet and fierce. No skull, undead wounds or red colours.",
+    "transparent_background": false,
+    "master": "masters/echoes.png",
+    "master_sha256": "0167ad08c4a168d1f204eb601c350c56b0aeeef30374c845b0bbd8c3d8a71322",
+    "export": "ui/units/icons/ulu_wef_inf_spectral_wardancers.png",
+    "export_sha256": "6ea065ae9a36523cf5832dd64b80a335d4b212546f6f77d972a8ef8067092a52"
+  },
+  {
+    "id": "encore",
+    "inputs": [
+      {
+        "path": "ui/battle ui/ability_icons/wh_dlc05_unit_abilities_woven_mist.png",
+        "sha256": "90de2fca6c8bbca887cfd1b20bdd7f90b495b55cef4e9e31f590b5886b7ca092"
+      },
+      {
+        "path": "ui/battle ui/ability_icons/wh2_dlc15_army_abilities_summon_the_sentinels.png",
+        "sha256": "005f272219199321cd047391516111b4b71ef6209922f8185698a6056340e419"
+      }
+    ],
+    "prompt": "Use case: game asset. Single bright high contrast square 1:1 ability icon in the same compact painterly style as these two references. Just as in the supplied direct references, use a painted circular vignette out to the edges, true transparent corners outside it. Subject: The head, flying hair and shoulders of a pale spectral adult elf dancer springing from a single crescent swirl of turquoise ghost fire. Arms lifting twin sharply curved silver swords to either side, creating a vivid V against a dark petrol-green interior. Deep black edges, hot ivory mint central light, recognisable even at 60px, just a few shapes. No text, ornamental rim, lettering, frame or extraneous design.",
+    "transparent_background": true,
+    "master": "masters/encore.png",
+    "master_sha256": "7eb52a13a33fcf52691c1931852dec8f1094fc13de3938b0ea9f126024c5aa29",
+    "export": "ui/battle ui/ability_icons/ulu_loec_encore.png",
+    "export_sha256": "918b1bc330421163453332169928e1c00a33075d4077853300e25a286a1a0373"
+  }
+]

@@ -3,6 +3,10 @@ from pathlib import Path
 from struct import pack, unpack
 import keepers
 import locksmith
+import wardancers
+import caskguard
+import bellringers
+from locations import BELLRINGERS, CASKGUARD, MASQUE
 from locations import LOCKSMITH, KEEPERS, TRAM, LAPS, WITNESSES, WYVERN, GOAT, GOR_GUARD, FERAL
 from goat_records import add_goat
 from sixth_records import ABILITIES, PHASES
@@ -16,11 +20,20 @@ ROSTER = {
     WYVERN: (FERAL,"The Crag-Eater","The quarrymen have taught it to let go on command.",1300,325),
     KEEPERS: (keepers.BASE, keepers.TITLE, keepers.STORY, 1200, 300),
     LOCKSMITH: (locksmith.BASE, locksmith.TITLE, locksmith.STORY, 2400, 600),
+    MASQUE: (wardancers.WARDANCERS[0], wardancers.TITLE, wardancers.STORY, 1200, 300),
+    CASKGUARD: (caskguard.BASE, caskguard.TITLE, caskguard.STORY, 1000, 250),
+    BELLRINGERS: (bellringers.BASE, bellringers.TITLE, bellringers.STORY, 1000, 250),
 }
-CULTURES={LOCKSMITH:"wh2_main_skv",KEEPERS:"wh_main_group_empire",LAPS:"wh_main_group_greenskins",WITNESSES:"wh_dlc03_group_beastmen",TRAM:"wh_main_group_empire"}
+CULTURES = {
+    BELLRINGERS: "wh_main_group_dwarfs",
+    CASKGUARD: "wh_main_group_dwarfs",
+    MASQUE: "wh_dlc05_group_wood_elves", LOCKSMITH: "wh2_main_skv", KEEPERS: "wh_main_group_empire",
+    LAPS: "wh_main_group_greenskins", WITNESSES: "wh_dlc03_group_beastmen", TRAM: "wh_main_group_empire",
+}
 AUX = ("land_units_to_battle_personalities_junctions", "unit_missile_weapon_junctions",
        "projectiles","missile_weapons","battle_entities","melee_weapons","unit_attributes_to_groups_junctions","campaign_character_arts","agent_subtypes",
-       "building_levels","battlefield_engines","character_skills","special_ability_phases","special_ability_to_invalid_usage_flags")
+       "building_levels","battlefield_engines","character_skills","special_ability_phases","special_ability_to_invalid_usage_flags",
+       bellringers.HINTS)
 CASTS = {
     "stamp":("Foot of Gork","wh3_dlc26_army_abilities_da_plan_foot_of_gork",1),
     "stamp3":("Foot of Gork","wh3_dlc26_army_abilities_da_plan_foot_of_gork",3),
@@ -103,7 +116,7 @@ def add_units(t,loc,data):
                 t["unit_set_to_unit_junctions"].append((False,None,None,None,key,"wh2_main_ror_units_all"))
                 t["mercenary_pool_to_groups_junctions"].append((key,0,63739100+no,"wh_dlc04_emp_units_of_renown_pool",
                                                               "wh3_main_rogue_minor_cults",None,None))
-            t["unit_variants"].append((None,key,key,key if key in (GOAT,WITNESSES,KEEPERS,LOCKSMITH) else skin[3],key))
+            t["unit_variants"].append((None,key,key,key if key in (GOAT,WITNESSES,KEEPERS,LOCKSMITH,MASQUE,CASKGUARD,BELLRINGERS) else skin[3],key))
             for a,u,scope in data[ABILITIES]:
                 if key!=GOAT and u==source and scope=="*": t[ABILITIES].append((a,key,scope))
         if key in (LAPS,TRAM):
@@ -152,6 +165,9 @@ def add_units(t,loc,data):
             land[10:13]=48,46,90
             t[ABILITIES].extend([(AURA,key,"*"),(FRENZY,key,"*")])
         elif key==LOCKSMITH: locksmith.add(t, loc, data, land)
+        elif key==MASQUE: wardancers.add_regiment(t, loc, data, main, land)
+        elif key==BELLRINGERS: bellringers.add_regiment(t, loc, data, main, land)
+        elif key==CASKGUARD: caskguard.add_regiment(t, loc, data, main, land)
         elif key==KEEPERS: keepers.add_keepers(t,loc,data,main,land)
         elif key==WYVERN: land[1]="wh2_dlc10_bone_90"
         for col,kind in [(6,"historical"),(20,"short")]:
@@ -268,6 +284,8 @@ def records(t,loc,data):
     add_units(t,loc,data)
     add_battle(t,loc,data)
     add_goat(t,loc,data)
+    wardancers.add_echoes(t, loc, data)
+    wardancers.powers(t, loc, data)
     levels=data["building_levels"]
     ruins={r[1]:r[0] for r in levels if r[2]==0 and "ruin" in r[0]}
     ruin_for={r[0]:ruins[r[1]] for r in levels if r[1] in ruins}
@@ -297,7 +315,7 @@ def records(t,loc,data):
             t["armed_citizenry_units_to_unit_groups_junctions"].append((637410000+n,2000,unit,k))
     def lua(mapping):
         return "{"+",".join('["'+k+'"]='+repr(v) for k,v in sorted(mapping.items()))+"}"
-    return "    seventh.prices = "+lua(eligible)+"\n    seventh.ruins = "+lua(ruin_for)
+    return "    seventh.prices = "+lua(eligible)+"\n    seventh.ruins = "+lua(ruin_for)+"\n"+wardancers.armies(data)
 
 def files(folder=None):
     art=Path(__file__).resolve().parents[1]/"art/batch-07"
@@ -308,6 +326,9 @@ def files(folder=None):
     yield from goat_mesh.files()
     yield from keepers.files(folder)
     yield from locksmith.files()
+    yield from wardancers.files()
+    yield from caskguard.files()
+    yield from bellringers.files()
     def label(text):
         return pack("<H",len(text))+text.encode()
     portrait=f"ui/portraits/portholes/no_culture/{GOAT}_0.png"

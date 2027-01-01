@@ -1,0 +1,12 @@
+POOL recruitment_listbox 780 464 692 366 NewState
+POOL tx_header 993 465 272 37 global Global
+POOL tx_header 993 549 272 37 local The Silver Road
+POOL wh_main_dwf_inf_slayers_recruitable 829 606 87 184 active
+STATUS wh3_main_combi_region_karaz_a_karak 5 cairn nil nil nil true nil nil 56623
+WHERE wh3_main_combi_region_karaz_a_karak 130 true false
+QUEUE 5 0 0 56623
+foreign 0
+DELIVERED wh_main_dwf_inf_slayers 0 hostile_foreign_slot_recruitment 8079
+DELIVERED wh_main_dwf_inf_slayers 5 hostile_foreign_slot_recruitment 8080
+ulu_contract ulu_cairn_muster=5
+GUARDS 3 0 TRAIT 0

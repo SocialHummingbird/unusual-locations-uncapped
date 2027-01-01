@@ -51,7 +51,8 @@ local function setup()
         end
         function r:development_points()return r.surplus or 0 end
         function r:adjacent_region_list()return list({}) end
-        function r:foreign_slot_manager_for_faction()
+        function r:foreign_slot_manager_for_faction(who)
+            if who=="test" then return r.source or {is_null_interface=yes} end
             return {is_null_interface=function() return not self.slot end, slots=function() return list({
                 {region=r,has_building=function()return self.level~=nil end,building=function()return self.level end}}) end}
         end
@@ -132,13 +133,31 @@ local function setup()
         if k:match("tzeentch") then return r.tz end
         return 0
     end
-    function cm:foreign_slot_instantly_dismantle_building(slot)slot.region.level=nil end
-    function cm:remove_faction_foreign_slots_from_region(_,i)
+    function player:foreign_slot_managers()
+        local managers={}
+        for _,rr in ipairs(world) do
+            if rr.source then managers[#managers+1]=rr.source end
+        end
+        return list(managers)
+    end
+    function cm:foreign_slot_instantly_upgrade_building(slot,key)slot.value=key end
+    function cm:foreign_slot_instantly_dismantle_building(slot)
+        if slot.region then slot.region.level=nil else slot.value=nil end
+    end
+    function cm:remove_faction_foreign_slots_from_region(id,i)
+        if id==1 and world[i].source then world[i].source=nil return end
         world[i].slot=nil
         emit("ForeignSlotManagerRemovedEvent",{owner=function()return rogue end,region=function()return world[i]end})
     end
-    function cm:add_foreign_slot_set_to_region_for_faction(_,i,slot)
+    function cm:add_foreign_slot_set_to_region_for_faction(id,i,slot)
         local r=world[i]
+        if id==1 and slot=="ulu_cairn_volunteers" then
+            assert(not r.source)
+            local q={has_building=function(v)return v.value~=nil end,building=function(v)return v.value end}
+            r.source={region=function()return r end,slot_set_key=function()return slot end,
+                is_null_interface=no,slots=function()return list({q})end}
+            return
+        end
         if r.block then return end
         assert(not r.slot)
         r.slot=slot
@@ -172,6 +191,98 @@ local function place(kind, prepare)
     cult:creation_event("town1",turn)
     return r
 end
+-- Revalidate a quoted order against the live site, character and treasury.
+-- Native Cove construction and AI purchases are covered by the campaign captures.
+do
+    local coast = "wh2_dlc11_sc_cst_vampire_coast"
+    local admiral = {name=function()return "pirate" end, subculture=function()return coast end,
+        command_queue_index=function()return 71 end, is_dead=no, is_factions_turn=yes,
+        is_human=yes, treasury=function()return gold end, has_effect_bundle=no}
+    local sight, cove, occupied, fail, paid, mod = {}, nil, false, false, 0, 300
+    local r=place("wreck",function(town)
+        function cm:faction_list()
+            return list({town.owner,admiral,{is_dead=yes,subculture=admiral.subculture}})
+        end
+        function cm:apply_effect_bundle_to_region(k,key)self:get_region(key).bundles[k]=true end
+        function cm:make_region_visible_in_shroud(name,key)
+            assert(name=="pirate")
+            sight[key]=(sight[key] or 0)+1
+        end
+    end)
+    check("only living Coast factions receive the whole province",sight.town1==1 and sight.town2==1
+          and sight.town3==1 and r:has_effect_bundle("ulu_wreck_harbour"))
+    local original=r.foreign_slot_manager_for_faction
+    function r:foreign_slot_manager_for_faction(f)
+        if f=="pirate" then return cove or {is_null_interface=function()return not occupied end} end
+        return original(self,f)
+    end
+    r.is_untargetable=no
+    function r:slot_list()return list({{has_building=yes,building=function()
+        return {building_level=function()return 0 end} end}}) end
+    local add=cm.add_foreign_slot_set_to_region_for_faction
+    function cm:add_foreign_slot_set_to_region_for_faction(id,key,kind)
+        if id==8 then return add(self,id,key,kind) end
+        assert(id==71 and key==1 and kind=="wh2_dlc11_slot_set_pirate_cove" and not cove)
+        if not fail then cove={is_null_interface=no,slot_set_key=function()return kind end,
+                               slots=function()return list({1}) end} end
+    end
+    function cm:get_character_by_cqi(n)return ({[10]=spy,[11]=lord})[n] end
+    function spy:command_queue_index()return 10 end
+    function lord:command_queue_index()return 11 end
+    function spy:character_subtype_key()return "wh2_dlc11_cst_fleet_captain_deep" end
+    function spy:bonus_values()return {agent_action_value=function()return mod end} end
+    function spy:action_points_remaining_percent()return 100 end
+    spy.is_at_sea,spy.performed_action_this_turn,spy.has_effect_bundle,spy.can_reach_settlement=no,no,no,yes
+    spy.faction=function()return admiral end
+    lord.faction=spy.faction
+    function cm:zero_action_points(c)assert(c==spy) paid=paid+1 end
+    function cm:apply_effect_bundle_to_character(_,c,d)assert(c==spy and d==15)end
+    function cm:apply_effect_bundle_to_faction_province(_,q,d)assert(q==r and d==1)end
+    function cm:apply_effect_bundle(_,f,d)assert(f=="pirate" and d==15)end
+    function cm:add_agent_experience(c,n)assert(c==spy and n==1000)end
+    local function buy(n,how,cost,actor)
+        emit("UITrigger",{trigger=function()return "ulu_wreck:"..n..":town1:"..how..":"..cost end,
+                          faction_cqi=function()return actor or 71 end})
+    end
+    local function captain()buy(10,"captain",1700)end
+    captain() -- Natural ports keep the ordinary action.
+    function r:settlement()return {is_port=no}end
+    for _,k in ipairs({"is_wounded","is_at_sea","is_embedded_in_military_force",
+                       "performed_action_this_turn","has_effect_bundle"}) do
+        spy[k]=yes captain() spy[k]=no
+    end
+    spy.can_reach_settlement=no captain() spy.can_reach_settlement=yes
+    occupied=true captain() occupied=false
+    fail=true captain() fail=false
+    gold=1699 captain() gold=20000
+    mod=500 captain() mod=300
+    buy(10,"captain",1700,72)
+    buy(10,"captain",1)
+    buy(11,"sack",239)
+    local owner=r.owner
+    r.owner=admiral captain() r.owner=owner
+    check("no invalid, stale or failed Cove order spends money or movement",not cove and paid==0 and gold==20000)
+    captain() captain()
+    check("a paid Captain can establish just one Cove alongside the Wreck",cove and r.level=="ulu_wreck_1"
+        and paid==1 and gold==18300)
+    cove=nil
+    local haul={lord=11,pirate="pirate",turn=turn-1,price=239}
+    site(1).haul=haul
+    buy(11,"sack",239)
+    haul.turn=turn
+    buy(10,"sack",239)
+    buy(11,"sack",238)
+    assert(not cove and gold==18300)
+    buy(11,"sack",239)
+    check("only the same sacking Lord can spend this turn's spoils",cove and not site(1).haul
+          and paid==1 and gold==18061)
+    cm:remove_faction_foreign_slots_from_region(8,1)
+    check("demolition withdraws port income and preserves the Cove",not r:has_effect_bundle("ulu_wreck_harbour") and cove)
+    cove=nil
+    captain()
+    check("no inland founding after demolition",not cove and paid==1 and gold==18061)
+end
+
 local function next_turn(n)
     turn=turn+(n or 1)
     local ctx={faction=function()return world[1].owner end}
@@ -1003,28 +1114,148 @@ do
     data.visits.town1=1 valid("roost",true)
     area,capital="cathay",false valid("roost",false)
     capital=true valid("roost",true)
+    local roost=register("roost")
+    world[2].ruin,world[3].ruin,cases=false,false,{}
+    world[2].is_province_capital,world[3].is_province_capital=yes,yes
+    world[2].is_contained_in_region_group,world[3].is_contained_in_region_group=yes,yes
+    assert(not roost.valid_subcultures and roost.valid_from_turn==10 and roost:is_valid())
+    check("Roost shares one 8% discovery roll across eligible capitals on turn 10",#cases==1 and cases[1]==8)
+    world[2].ruin,world[3].ruin=true,true
     valid("garden",false)
     area="empire" valid("garden",true)
+    do
+        local garden, original = register("garden"), town.province_name
+        assert(garden.valid_from_turn==5 and garden.chance_if_valid==5)
+        capital=false
+        for _,sc in ipairs({"wh_main_sc_emp_empire","wh_main_sc_brt_bretonnia",
+                            "wh3_main_sc_ksl_kislev","wh_main_sc_vmp_vampire_counts"}) do
+            race=sc
+            for _,zone in ipairs({"empire","bretonnia","kislev"}) do
+                area=zone
+                valid("garden",true)
+            end
+        end
+        area=""
+        for _,province in ipairs({"the_wasteland","northern_sylvania","southern_sylvania"}) do
+            function town:province_name() return "wh3_main_combi_province_"..province end
+            valid("garden",true)
+        end
+        race="wh2_dlc11_sc_cst_vampire_coast"
+        valid("garden",false)
+        town.province_name, race, area, capital = original, "wh_main_sc_emp_empire", "empire", true
+        world[2].ruin,world[3].ruin,cases=false,false,{}
+        check("Garden shares one 5% roll from turn 5 across eligible settlements",
+            garden:is_valid() and #cases==1 and cases[1]==5)
+        world[2].ruin,world[3].ruin=true,true
+    end
     area="southlands" valid("sotek",false)
     local key="test/"..town:province_name()
     data.skaven={[key]=0} valid("sotek",false)
-    data.skaven[key]=1 valid("sotek",true)
-    area="lustria" valid("sotek",true)
+    data.skaven[key]=1
+    do
+        local pit=register("sotek")
+        assert(pit.valid_from_turn==10 and pit.chance_if_valid==10)
+        for _,sc in ipairs({"wh2_main_sc_lzd_lizardmen","wh2_main_sc_hef_high_elves",
+                            "wh_main_sc_brt_bretonnia","wh_main_sc_emp_empire"}) do
+            race=sc
+            area="southlands" valid("sotek",true)
+            area="lustria" valid("sotek",true)
+        end
+        race="wh2_main_sc_skv_skaven" valid("sotek",false)
+        race="wh_main_sc_emp_empire"
+        data.skaven={["other/"..town:province_name()]=turn} valid("sotek",false)
+        data.skaven={[key]=turn}
+        valid("sotek",true)
+        data.skaven["test/"..world[2]:province_name()]=turn
+        world[2].ruin,world[3].ruin,cases=false,false,{}
+        check("Pit of Sotek shares one 10% roll from turn 10 across qualifying settlements",
+            pit:is_valid() and #cases==1 and cases[1]==10)
+        world[2].ruin,world[3].ruin=true,true
+    end
     area="empire" valid("sotek",false)
-    trade=true valid("workshop",false)
-    tier,trade=3,false valid("workshop",false)
-    trade=true valid("workshop",true)
-    race,trade="wh_main_sc_dwf_dwarfs",false valid("workshop",true)
+    do
+        local workshop=register("workshop")
+        assert(workshop.valid_from_turn==15 and workshop.chance_if_valid==5)
+        trade=true valid("workshop",false)
+        tier=3
+        for _,sc in ipairs({"wh_main_sc_emp_empire","wh_main_sc_brt_bretonnia",
+                            "wh3_main_sc_ksl_kislev","wh3_main_sc_cth_cathay"}) do
+            race,trade=sc,false valid("workshop",false)
+            trade=true valid("workshop",true)
+        end
+        race="wh2_main_sc_skv_skaven" valid("workshop",false)
+        race,trade="wh_main_sc_dwf_dwarfs",false valid("workshop",true)
+        local other=world[2]
+        local original=other.settlement
+        other.settlement,other.ruin,cases=town.settlement,false,{}
+        check("tier 3 Workshops share one 5% roll from turn 15 and Dwarfs need no trade agreement",
+            workshop:is_valid() and #cases==1 and cases[1]==5)
+        other.settlement,other.ruin=original,true
+    end
     valid("manann",false)
     race="wh_main_sc_emp_empire"
     valid("akshina",false)
     nearby=true valid("akshina",true)
     nearby,area=false,"kislev" valid("akshina",true)
+    do
+        local house,other=register("akshina"),world[2]
+        assert(house.valid_from_turn==10 and house.chance_if_valid==8 and not house.valid_subcultures)
+        local old_capital=other.is_province_capital
+        other.is_province_capital,other.ruin,cases=yes,false,{}
+        assert(house:is_valid()=="town1" and #cases==1 and cases[1]==8)
+        assert(house:is_valid({town1=true})=="town2" and #cases==2)
+        other.slot=true
+        check("Safe House checks both capitals together from turn ten and skips occupied slots",
+              not house:is_valid({town1=true}) and #cases==2)
+        other.is_province_capital,other.ruin,other.slot=old_capital,true,nil
+    end
     capital=false valid("akshina",false)
     valid("manann",false)
-    climate="port" valid("manann",true)
+    climate="port"
+    do
+        local temple=register("manann")
+        assert(temple.valid_from_turn==5 and temple.chance_if_valid==5)
+        for _,sc in ipairs({"wh_main_sc_emp_empire","wh_main_sc_brt_bretonnia","wh3_main_sc_ksl_kislev","wh2_main_sc_hef_high_elves"}) do
+            race=sc valid("manann",true)
+        end
+        race="wh2_main_sc_skv_skaven" valid("manann",false)
+        race="wh_main_sc_emp_empire"
+        local before,original=turn,world[2].settlement
+        world[2].settlement,world[2].ruin,turn,cases=town.settlement,false,4,{}
+        assert(not temple:is_valid() and #cases==0)
+        turn=5
+        assert(temple:is_valid()=="town1" and #cases==1 and cases[1]==5)
+        assert(temple:is_valid({town1=true})=="town2" and #cases==2)
+        check("Manann makes one shared 5% roll from turn five across eligible ports",
+              not temple:is_valid({town1=true,town2=true}) and #cases==2)
+        world[2].settlement,world[2].ruin,turn=original,true,before
+    end
     valid("dragon",false)
     lord_here=true valid("dragon",true)
+    do
+        local challenge=register("dragon")
+        local saved,province=turn,town.province_name
+        assert(challenge.valid_from_turn==15 and challenge.chance_if_valid==5)
+        turn,cases=14,{}
+        assert(not challenge:is_valid() and #cases==0)
+        turn=15
+        local people=town.characters_in_region
+        town.characters_in_region=function()return list({{hero=true,faction=function()return f end}}) end
+        assert(not challenge:is_valid() and #cases==0)
+        town.characters_in_region=people
+        town.province_name=function()return "inland" end
+        assert(not challenge:is_valid())
+        town.province_name=province
+        local old_province,old_people=world[2].province_name,world[2].characters_in_region
+        world[2].ruin=false
+        world[2].province_name,world[2].characters_in_region=province,town.characters_in_region
+        assert(not challenge:is_valid({town1=true,town2=true}) and #cases==0)
+        assert(challenge:is_valid()=="town1" and #cases==1 and cases[1]==5)
+        check("Blood Dragon makes one shared roll for eligible regions from turn 15",
+              challenge:is_valid({town1=true})=="town2" and #cases==2)
+        world[2].province_name,world[2].characters_in_region=old_province,old_people
+        world[2].ruin,turn=true,saved
+    end
     valid("dancers",false)
     nearby=true valid("dancers",true)
     nearby,climate=false,"climate_magicforest" valid("dancers",true)
@@ -1129,34 +1360,115 @@ end
 
 r=place("caps")
 r.surplus=3 next_turn()
+lord.is_caster=yes
+emit("CharacterRecruited",{character=function()return lord end})
+assert(not traits.ulu_mad_cap_taste)
 assert(#dialogs==0 and forces[1].bundles.ulu_madcaps.wh3_main_effect_winds_of_magic_pool_cap==20)
 r.surplus=4 next_turn()
 choose(0)
-lord.is_caster=yes
 for i=1,2 do emit("CharacterRecruited",{character=function()return lord end}) end
 check("growers double the army effects and train new casters once",site(1).phase=="growers" and #dialogs==1
     and forces[1].bundles.ulu_madcaps.wh_main_effect_character_stat_miscast==40 and traits.ulu_mad_cap_taste==1 and r.surplus==4)
+next_turn()
+assert(#dialogs==1 and not site(1).pending and not site(1).request)
+cm:remove_faction_foreign_slots_from_region(8,1)
+check("demolition ends the provincial Mad Cap effects but the trained caster retains the trait",
+    not site(1) and not forces[1].bundles.ulu_madcaps and traits.ulu_mad_cap_taste==1)
+r=place("caps",function(a)a.surplus=4 end)
+assert(#dialogs==1 and site(1).pending=="ulu_caps")
+choose(1)
+next_turn()
+lord.is_caster=yes
+emit("CharacterRecruited",{character=function()return lord end})
+check("four surplus on discovery, no choice or trait after the Squigs take over",
+    #dialogs==1 and not site(1).pending and not site(1).request and r.surplus==4 and not traits.ulu_mad_cap_taste)
 r=place("caps",function(a)a.surplus=5 end)
 choose(1)
 check("surplus on discovery, Squigs remove both magic effects",site(1).phase=="squigs" and r.surplus==5 and not forces[1].bundles.ulu_madcaps)
 
-r=place("roost")
-next_turn()
-assert(#cases==0 and r.bundles.ulu_crowmen.wh_main_effect_agent_action_success_chance_enemy_building==-40)
+local function roost_targets()
+    local enemy={command_queue_index=function()return 51 end}
+    function r.owner:at_war_with(other)return other==enemy end
+    local heroes={}
+    for i=1,10 do
+        heroes[i]={hero=true, is_wounded=no, faction=function()return enemy end,
+            command_queue_index=function()return i+10 end,
+            character_details=function()return {is_immortal=function()return i==9 end} end}
+    end
+    local number=0
+    world[3].characters_in_region=function()
+        local people={spy, {hero=true, faction=function()return enemy end, is_wounded=yes},
+            {hero=true, faction=function()return {} end,is_wounded=no}}
+        for i=1,number do people[#people+1]=heroes[i] end
+        if number>0 then people[#people+1]=heroes[1] end
+        return list(people)
+    end
+    return function(n)number=n end, heroes
+end
 do
-    local foreign, deaths, wounds={}
-    local a={hero=true, is_wounded=no, faction=function()return foreign end,command_queue_index=function()return 4 end}
-    local immortal=false
-    function a:character_details()return {is_immortal=function()return immortal end} end
-    function r.owner:at_war_with(other)return other==foreign end
-    world[3].characters_in_region=function()return list({a,a,spy}) end
-    function cm:kill_character(id)assert(id==4) deaths=(deaths or 0)+1 end
-    function cm:wound_character(hero,n)assert(hero==a and n==5) wounds=(wounds or 0)+1 end
+    r=place("roost")
+    local count, heroes=roost_targets()
+    local s, original, changes=site(1), cm.foreign_slot_instantly_dismantle_building, 0
+    function cm:foreign_slot_instantly_dismantle_building(slot)
+        changes=changes+1
+        original(self,slot)
+    end
+    restore_sites()
+    assert(s.crowmen and changes==0)
+    s.crowmen=nil
+    restore_sites()
+    restore_sites()
+    check("old Roost recounts once, preserving start turn, slot and site",changes==1 and s.crowmen and s==site(1)
+        and s.started==turn and r.level=="ulu_roost_1" and MINOR_CULT_REGIONS.town1=="mc_ulu_roost")
+    count(1) next_turn(0)
+    count(0) next_turn()
+    assert(#cases==0 and r.bundles.ulu_crowmen.wh_main_effect_agent_action_success_chance_enemy_building==-40)
+    count(4)
+    function r.owner:region_list()return list({r,world[2]}) end
+    next_turn()
+    assert(#cases==0)
+    function r.owner:region_list()return list(world) end
+    for i=1,10 do count(i) next_turn() end
+    check("one roll per turn, distinct unwounded enemies in owned territory, including distant regions",
+        table.concat(cases,",")=="3,4,5,6,7,8,9,10,10,10" and not s.pending)
+    local labels=dofile("labels.lua")
+    local old_common, old_cco=common,cco
+    local reports, picked, removed, snapshot={},10,false
+    common={get_localised_string=function(k)return labels[k]end, set_context_value=function(key,report)
+        assert(key==(picked==10 and "ulu_feather_51" or "ulu_feather_wounded_51") and not removed)
+        snapshot=report
+    end}
+    function cco(kind,id)
+        assert((kind=="CcoCampaignCharacter" and id==picked+10) or (kind=="CcoCampaignSettlement" and id==73))
+        return {Call=function(_,k)
+            assert(not removed)
+            return k=="CharacterTypeName" and "Bright Wizard" or (id==73 and "Helmgart" or "Johann")
+        end}
+    end
+    world[3].settlement=function()return {cqi=function()return 73 end}end
+    function cm:random_number(n)assert(n==10) return picked end
+    function cm:kill_character(id)assert(id==20 and not removed) removed=true end
+    function cm:wound_character(hero,n)assert(hero==heroes[9] and n==5 and not removed) removed=true end
+    function cm:trigger_incident_with_targets(fac,key,enemy,_,_,_,where)
+        assert(fac==1 and key==(picked==10 and "ulu_feather" or "ulu_feather_wounded")
+            and enemy==51 and where==3 and removed)
+        reports[#reports+1]=snapshot
+    end
     roll=true next_turn()
-    immortal=true next_turn()
-    assert(deaths==1 and wounds==1 and #cases==2 and cases[1]==1)
+    picked,removed=9,false
+    next_turn()
+    local restored={}
+    common.set_context_value=function(key,text)restored[key]=text end
+    restore_sites()
+    check("both event reports survive reloading after their Heroes leave the map",
+        restored.ulu_feather_51==reports[1] and restored.ulu_feather_wounded_51==reports[2])
+    common,cco=old_common,old_cco
+    check("all targets remain eligible above the cap, one named result each turn, no cooldown",
+        #reports==2 and reports[1]:find("killed Johann (Bright Wizard) in Helmgart",1,true)
+        and reports[2]:find("wounded Johann (Bright Wizard) in Helmgart for 5 turns",1,true))
     emit("CharacterSackedSettlement",{garrison_residence=function()return lord end})
-    check("one Crowmen roll for distant targets, immortality and sack",not site(1) and not r.bundles.ulu_crowmen)
+    next_turn()
+    check("sack removes Roost, penalty and rolls",not site(1) and not r.bundles.ulu_crowmen and #cases==12)
 end
 
 r=place("garden",function(a)function a.owner:subculture()return "wh_main_sc_vmp_vampire_counts" end end)
@@ -1222,24 +1534,82 @@ local function fight(enemy, count, force, defender)
     battle()
     cm.pending_battle=old
 end
-r=place("sotek",function(a)
-    a.rats=100
-    function cm:change_corruption_in_province_by(_,k,n)
-        assert(k=="wh3_main_corruption_skaven" and n==-30)
-        a.rats=math.max(0,a.rats+n)
+do
+    local rats, changes, where
+    local function prepare(a)
+        rats, changes, where = {province=100, east=100, west=80}, 0, a
+        local function area(k) return {key=function()return k end} end
+        -- Several regions can border the same province. Include a self-link too.
+        local province=a:province()
+        function a:province()return province end
+        function province:adjacent_provinces()
+            return list({area("east"),area("west"),area("east"),area("province")})
+        end
+        world[2].province_name=function()return "east" end
+        world[3].province_name=function()return "distant" end
+        function cm:change_corruption_in_province_by(prov,k,n,source)
+            assert(k=="wh3_main_corruption_skaven" and source=="events" and rats[prov])
+            assert(n==(prov=="province" and -30 or -20))
+            changes=changes+1
+            rats[prov]=math.max(0,rats[prov]+n)
+        end
+        local old, pending=cm.get_faction, cm.pending_battle
+        function cm:get_faction(k)
+            if k=="mors" then return {subculture=function()return "wh2_main_sc_skv_skaven" end} end
+            return old(self,k)
+        end
+        function cm:pending_battle()
+            local pb=pending(self)
+            function pb:region_data()return {region=function()return where end} end
+            return pb
+        end
     end
-    local old=cm.get_faction
-    function cm:get_faction(k)
-        if k=="mors" then return {subculture=function()return "wh2_main_sc_skv_skaven" end} end
-        return old(self,k)
+    r=place("sotek",prepare)
+    check("first sacrifice is local",changes==1 and rats.province==70 and site(1).count==1)
+    where=world[3]
+    fight("mors",1,6)
+    where=world[2]
+    fight("test",1,6)
+    check("distant losses and non-Skaven armies give no sacrifice",changes==1)
+    fight("mors",1,7)
+    check("second sacrifice leaves neighbouring provinces alone",
+        changes==2 and rats.province==40 and site(1).phase=="sotek2")
+    fight("mors",1,8)
+    check("third sacrifice cleanses the Pit and every neighbour exactly once",
+        changes==5 and rats.province==10 and rats.east==80 and rats.west==60 and site(1).phase=="sotek3")
+    restore_sites()
+    restore_sites()
+    check("a saved third stage waits for another defeat",changes==5 and site(1).count==3 and r.level=="ulu_sotek3_1")
+    fight("mors",1,9)
+    check("fourth sacrifice adds the Chief",changes==8 and rats.province==0 and rats.east==60
+        and rats.west==40 and site(1).count==4 and r.level=="ulu_sotek4_1")
+    local completed=site(1)
+    restore_sites()
+    fight("mors",2,10)
+    check("two more armies cleanse twice even with zero local corruption and no more upgrades",
+        changes==14 and rats.east==20 and rats.west==0 and site(1)==completed and site(1).count==4
+        and values.ulu_batch_one.skaven["test/east"]==turn and #dialogs==0)
+    cm:remove_faction_foreign_slots_from_region(8,1)
+    fight("mors",1,12)
+    check("demolition ends the sacrifices",not site(1) and changes==14)
+
+    r=place("sotek",prepare)
+    -- Another faction defends against three forces. The duplicate force is a second Lord.
+    function cm:pending_battle_cache_num_attackers()return 4 end
+    function cm:pending_battle_cache_get_attacker(i)return i,({7,7,8,9})[i],"mors" end
+    function cm:pending_battle_cache_num_defenders()return 1 end
+    function cm:pending_battle_cache_get_defender()return 5,10,"ally" end
+    local original=cm.pending_battle
+    function cm:pending_battle()
+        local pb=original(self)
+        pb.defender_won=yes
+        return pb
     end
-end)
-assert(r.rats==70 and site(1).count==1)
-fight("mors",2,7)
-assert(r.rats==10 and site(1).phase=="sotek3" and site(1).count==3)
-fight("mors",1,9)
-check("the fourth sacrifice cleanses even after the garrison is full",
-    r.rats==0 and site(1).count==3 and values.ulu_batch_one.skaven["test/province"]==turn)
+    battle()
+    check("another faction's victory counts each distinct Skaven army and crosses both thresholds",
+        site(1).phase=="sotek4" and changes==8 and rats.east==60 and rats.west==40
+        and values.ulu_batch_one.skaven["ally/province"]==turn and not values.ulu_batch_one.skaven["test/province"])
+end
 
 r=place("workshop")
 next_turn(4)
@@ -1252,17 +1622,27 @@ assert(#dialogs==0)
 next_turn()
 choose(0)
 next_turn(6)
-check("only trained guns reset the clock and one endowment is permanent",site(1).phase=="guild" and #dialogs==1 and gold==19000)
+restore_sites()
+check("only completed guns reset the clock and the 3,000 gold endowment survives reload",
+    site(1).phase=="guild" and #dialogs==1 and gold==17000)
 r=place("workshop")
 troops(true)
 next_turn(5) choose(1)
 troops(true)
 check("dismissed engineers leave, subsequent recruits cannot reopen the workshop",not site(1) and gold==20000)
 r=place("workshop")
-gold=999 next_turn(5) choose(0)
-assert(gold==999 and dialogs[1]=="ulu_workshop_no0")
-gold=1000 next_turn() choose(0)
-check("endowment rechecks the treasury",site(1).phase=="guild" and gold==0)
+gold=2999 next_turn(5) choose(0)
+assert(gold==2999 and dialogs[1]=="ulu_workshop_no0" and site(1).phase=="workshop")
+gold=3000 next_turn()
+assert(dialogs[2]=="ulu_workshop")
+gold=2999 choose(0)
+check("the Workshop rechecks funds before charging and defers when the treasury falls",
+    site(1).phase=="workshop" and gold==2999 and not site(1).pending)
+gold=3000 next_turn() choose(0)
+check("exactly 3,000 buys one endowment even with duplicate notifications",site(1).phase=="guild" and gold==0)
+r=place("workshop")
+gold=2999 next_turn(5) choose(1)
+check("letting the engineers go is free even when short of funds",not site(1) and gold==2999)
 r=place("workshop")
 local after
 function cm:callback(fn)after=fn end
@@ -1282,32 +1662,184 @@ emit("CharacterGarrisonTargetAction",action) assert(site(1))
 action.mission_result_critial_success=yes emit("CharacterGarrisonTargetAction",action)
 check("one training roll per Lord and turn, permanent even after a successful attack",not site(1) and traits.wh3_trait_assassins_training==1)
 
+do
+    local home=place("akshina")
+    local function general(region,inside,trained)
+        local c=setmetatable({region=function()return region end, in_settlement=inside, has_trait=trained},{__index=lord})
+        local army=setmetatable({general_character=function()return c end},{__index=forces[1]})
+        forces[#forces+1]=army
+        return c
+    end
+    world[3].province_name=function()return "elsewhere" end
+    general(world[2],yes,no)
+    general(world[3],no,no)
+    general(home,no,yes)
+    next_turn()
+    check("Safe House checks serving Lords individually across the province, excluding trained and distant Lords",
+          #cases==2 and cases[1]==5 and cases[2]==20 and #dialogs==0)
+    local other={name=function()return "other" end}
+    spy.faction=function()return other end
+    local action={character=function()return spy end, target_character=function()return lord end,
+                  mission_result_success=yes,mission_result_critial_success=no}
+    emit("CharacterCharacterTargetAction",action)
+    assert(site(1))
+    function home.owner:at_war_with(side)return side==other end
+    action.target_character=function()return forces[2]:general_character() end
+    emit("CharacterCharacterTargetAction",action)
+    assert(site(1))
+    action.target_character=function()return lord end
+    emit("CharacterCharacterTargetAction",action)
+    next_turn()
+    check("a hostile character action closes only the local Safe House and stops training",not site(1) and #cases==2)
+end
+
+do
+    local seen,broken={},{}
+    local enemy={name=function()return "enemy" end}
+    local function hidden(side)
+        return {faction=function()return side end, is_ambushing=yes}
+    end
+    local here,near,far=hidden(enemy),hidden(enemy),hidden(enemy)
+    local friend=hidden({name=function()return "friend" end})
+    local home=place("akshina",function(a)
+        function a.owner:at_war_with(side)return side==enemy end
+        function a:characters_in_region()return list({lord,spy,here,friend}) end
+        function a:adjacent_region_list()return list({world[2]}) end
+        world[2].province_name=function()return "other" end
+        world[2].characters_in_region=function()return list({near}) end
+        world[3].characters_in_region=function()return list({far}) end
+        local ksl={name=function()return "Kislev" end,subculture=function()return "wh3_main_sc_ksl_kislev" end,is_dead=no}
+        function cm:faction_list()return list({a.owner,ksl}) end
+        function cm:make_character_seen_in_shroud(c,side,duration)
+            assert(duration==1 and side==(c==lord and "Kislev" or "test"))
+            seen[c]=(seen[c] or 0)+1
+        end
+        function cm:force_character_force_into_stance(c,stance)
+            assert(stance=="MILITARY_FORCE_ACTIVE_STANCE_TYPE_DEFAULT")
+            broken[c]=true
+        end
+    end)
+    assert(seen[lord]==1)
+    training.arrival(site(1),home,lord)
+    training.arrival(site(1),home,friend)
+    assert(seen[lord]==2 and not seen[friend])
+    next_turn()
+    check("Kislev sees the owner's army on creation, arrival and turn start for one turn",
+          seen[lord]==3 and not seen[spy] and not seen[friend])
+    check("Safe House breaks and reveals enemy ambushes across a border but spares friends and distant enemies",
+          broken[here] and broken[near] and seen[here]==1 and seen[near]==1
+          and not broken[far] and not broken[friend] and not seen[far])
+    emit("CharacterSackedSettlement",{garrison_residence=function()return lord end})
+    next_turn()
+    check("after a sack the Akshina stop reporting and breaking ambushes",
+          not site(1) and seen[lord]==3 and seen[here]==1 and seen[near]==1 and #dialogs==0)
+end
+
 r=place("manann")
 next_turn()
-assert(forces[1].bundles.ulu_passage.wh_main_effect_force_all_campaign_movement_range==30)
+assert(forces[1].bundles.ulu_temple_road.wh_main_effect_force_all_campaign_movement_range==30)
 lord.has_region,lord.is_at_sea,lord.has_sea_region=no,yes,yes
 local sea="river"
-function lord:region_data()return {key=function()return sea end} end
+function lord:region_data()return {key=function()return sea end,is_null_interface=no,is_sea=yes} end
 local function move() emit("CharacterFinishedMovingEvent",{character=function()return lord end}) end
 move()
 assert(forces[1].bundles.ulu_manann)
 sea="beyond" move()
 assert(not forces[1].bundles.ulu_manann)
+lord.has_sea_region=no
 sea="river" move()
+check("Manann protects named deep water when the sea region flag is false",forces[1].bundles.ulu_manann)
 function r:settlement()return {is_port=no} end
 next_turn()
-check("movement at turn start, sea protection follows the fleet and ends on losing port",not site(1) and not forces[1].bundles.ulu_manann)
+check("movement at turn start, sea protection follows the fleet and ends on losing port",
+      not site(1) and not forces[1].bundles.ulu_manann and not forces[1].bundles.ulu_temple_road)
+
+do
+    local home=place("manann")
+    local movement="wh_main_effect_force_all_campaign_movement_range"
+    local fleet=forces[1].bundles
+    world[2].province_name=function()return "abroad" end
+    lord.region=function()return world[2]end
+    fleet.ulu_passage={[movement]=30}
+    world[2].bundles.ulu_passage={[movement]=40}
+    restore_sites()
+    local earned=fleet.ulu_temple_road
+    restore_sites()
+    check("Manann migrates a travelling army once and leaves the Burrow region intact",
+          earned and earned[movement]==30 and fleet.ulu_temple_road==earned and not fleet.ulu_passage
+          and world[2].bundles.ulu_passage[movement]==40)
+    next_turn()
+    assert(not fleet.ulu_temple_road)
+    lord.region=function()return home end
+    restore_sites()
+    assert(not fleet.ulu_temple_road)
+    emit("FactionTurnEnd",{faction=function()return home.owner end})
+    assert(fleet.ulu_temple_road[movement]==30)
+    lord.region=function()return world[2] end
+    emit("CharacterFinishedMovingEvent",{character=function()return lord end})
+    check("Manann grants no movement on arrival and keeps the earned bonus across a border",
+          fleet.ulu_temple_road[movement]==30)
+    emit("CharacterSackedSettlement",{garrison_residence=function()return {region=function()return home end}end})
+    restore_sites()
+    check("sacking the temple clears the army effect alone",
+          not site(1) and not fleet.ulu_temple_road and world[2].bundles.ulu_passage[movement]==40)
+end
+
+do
+    local home=place("manann")
+    local health=1
+    function home:settlement()
+        return {is_port=yes,port_slot=function()return {has_building=yes,
+            building=function()return {percent_health=function()return health end} end} end}
+    end
+    next_turn()
+    assert(site(1) and forces[1].bundles.ulu_temple_road)
+    health=0
+    next_turn()
+    check("a damaged port supports the temple until the port is destroyed",
+          not site(1) and not forces[1].bundles.ulu_temple_road)
+end
 
 r=place("dragon")
 next_turn()
+cm:remove_faction_foreign_slots_from_region(8,1)
+restore_sites()
+next_turn(3) move()
+check("early demolition cancels the Blood Dragon countdown and toll",
+      #dialogs==0 and not site(1) and not forces[1].bundles.ulu_toll)
+r=place("dragon")
+move()
+next_turn() move()
 assert(forces[1].bundles.ulu_toll.wh_main_effect_force_all_campaign_movement_range==-50)
+restore_sites()
+next_turn() move()
+assert(#dialogs==0)
+next_turn() move() move()
+check("a Lord arriving early cannot bypass the three-turn wait or duplicate the offer",
+      #dialogs==1 and dialogs[1]=="ulu_dragon")
 choose(1)
 check("one tithe releases the slot and lifts the toll",gold==17500 and not site(1) and not forces[1].bundles.ulu_toll)
 r=place("dragon")
-gold=2400 next_turn()
+gold=2499 next_turn(3)
 assert(dialogs[1]=="ulu_dragon_no1") choose(1)
+move()
+assert(#dialogs==1 and gold==2499)
 gold=2500 next_turn()
 check("a penniless traveller may wait for the next turn",dialogs[2]=="ulu_dragon" and gold==2500)
+choose(1)
+assert(gold==0 and not site(1))
+r=place("dragon")
+site(1).offered,site(1).request,site(1).retry=turn,"dragon",turn+1
+restore_sites()
+next_turn()
+check("a deferred offer from an older save keeps its retry date",#dialogs==1)
+r=place("dragon")
+site(1).pending,site(1).offered,site(1).request="ulu_dragon",turn,"dragon"
+restore_sites()
+move()
+assert(#dialogs==0 and site(1).pending=="ulu_dragon")
+next_turn()
+check("an older queued offer can be recovered on the next owner turn",#dialogs==1)
 r=place("dragon")
 do
     local host="wh3_dlc26_vmp_templehof_qb"
@@ -1325,10 +1857,13 @@ do
         fn(70)
     end
     r.characters_in_region=function()return list({}) end
-    next_turn()
+    next_turn(3)
+    restore_sites()
     assert(#dialogs==0)
     r.characters_in_region=function()return list({lord}) end
+    emit("CharacterRecruited",{character=function()return lord end})
     move()
+    assert(#dialogs==1)
     choose(0)
     next_turn()
     assert(appearances==1 and #dialogs==1 and site(1).force==71)
@@ -1359,8 +1894,300 @@ assert(site(1))
 cm.pending_battle=prior
 cm.pending_battle_cache_faction_won_battle=no
 battle()
-check("Wardancers ignore nine turns and field battles, depart even on a lost defence",
-    not site(1) and not r.slot and not forces[1].bundles.ulu_dancers and #dialogs==0)
+check("Wardancers ignore nine turns and field battles, then leave a clearing while we retain the town",
+    site(1).phase=="clearing" and r.level=="ulu_clearing_1" and not forces[1].bundles.ulu_dancers and #dialogs==0)
+
+do
+    local first = {chaos="chaos_invasion",nagash="nagash_endgame",skaven="skaven_vermintide"}
+    local function scenario()
+        local r = place("dancers")
+        local player = r.owner
+        local m = {persistent={active_episodes={end_times={}},finished_episodes={}}, disabled={}, limit=1}
+        function m:number_of_allowed_endgames() return self.limit end
+        function m.get_episode_table_by_name(name) return {name=name} end
+        function m:is_episode_enabled_from_frontend(e) return not self.disabled[e.name] end
+        episodes_manager=m
+        cm.are_endgame_episodes_allowed = yes
+        local notes = {}
+        function cm:trigger_incident_with_targets(_, key, _, _, _, _, target)
+            if key=="ulu_intro_dancers" then return end
+            assert(target==1)
+            notes[key]=(notes[key] or 0)+1
+        end
+        local function warn(key, suffix)
+            local event="wh3_dlc29_"..first[key].."_episode_foreshadow_"..(suffix or 1)
+            emit("IncidentOccuredEvent",{dilemma=function() return event end,faction=function()return player end})
+        end
+        return r,m,notes,warn
+    end
+    do
+        local town,m,notes,warn=scenario()
+        battle()
+        assert(site(1).phase=="clearing" and notes.ulu_farewell==1)
+        local initial=#cases
+        for _=1,4 do next_turn() end
+        assert(#cases-initial==4 and cases[#cases]==1 and site(1).phase=="clearing")
+        local q={}
+        function cm:callback(fn) q[#q+1]=fn end
+        roll=true
+        next_turn()
+        assert(site(1).reprise==turn and cases[#cases]==1 and #cases==initial+5)
+        restore_sites()
+        next_turn(0)
+        for _,fn in ipairs(q) do fn() end
+        assert(#cases==initial+5 and notes.ulu_troupe_returns==1 and site(1).phase=="dancers")
+        check("The original troupe returns with its ambush defence and marker, one flat roll per turn across reloads",
+            forces[1].bundles.ulu_dancers and town.level=="ulu_dancers_1"
+            and MINOR_CULT_REGIONS.town1=="mc_ulu_dancers" and register("dancers").saved_data.status==1)
+        battle()
+        q={}
+        next_turn()
+        assert(notes.ulu_farewell==2 and site(1).reprise and #cases==initial+6)
+        warn("chaos")
+        warn("chaos")
+        warn("skaven")
+        restore_sites()
+        for _,fn in ipairs(q) do fn() end
+        check("An opening warning beats a simultaneous return without a duplicate incident",
+            notes.ulu_troupe_returns==1 and notes.ulu_dance_chaos==1 and site(1).due==turn+5
+            and site(1).phase=="last_dance" and not site(1).reprise and not notes.ulu_dance_skaven)
+    end
+    do
+        local town,m,notes,warn=scenario()
+        warn("chaos",2)
+        assert(site(1).phase=="dancers")
+        for _,k in pairs(first)do m.disabled["episode_"..k]=true end
+        warn("nagash")
+        assert(site(1).phase=="dancers")
+        m.disabled={}
+        m.persistent.finished_episodes.episode_chaos_invasion={}
+        warn("nagash")
+        assert(site(1).phase=="dancers")
+        m.persistent.finished_episodes={}
+        cm.are_endgame_episodes_allowed=no
+        warn("skaven")
+        assert(site(1).phase=="dancers")
+        cm.are_endgame_episodes_allowed=yes
+        local data=values.ulu_batch_one
+        local s=site(1)
+        data.sites.town1=nil
+        warn("nagash")
+        data.sites.town1=s
+        warn("nagash")
+        check("Disabled, exhausted, earlier and follow-up warnings cannot start the Last Dance",site(1).phase=="dancers")
+    end
+    for _,name in ipairs({"chaos","nagash","skaven"}) do
+        for _,cleared in ipairs({true,false}) do
+            local town,m,notes,warn=scenario()
+            if cleared then battle() end
+            m.persistent.active_episodes.end_times[1]="episode_"..first[name]
+            warn(name)
+            local start=turn
+            local g=town.bundles.ulu_loec_watch
+            assert(site(1).phase=="last_dance" and site(1).scenario==name and site(1).due==start+5)
+            assert(notes["ulu_dance_"..name]==1 and g.wh3_main_effect_building_settlement_initial_supply_points_hidden==2000)
+            assert(g.wh3_main_effect_force_army_campaign_siege_attrition_immunity==-1000 and forces[1].bundles.ulu_dancers)
+            next_turn(2)
+            warn(name)
+            restore_sites()
+            next_turn(2)
+            assert(not site(1).raid and site(1).due==start+5 and notes["ulu_dance_"..name]==1)
+            cm:remove_faction_foreign_slots_from_region(8,1)
+            restore_sites()
+            check(name.." warning from "..(cleared and "the clearing" or "the troupe")..", five turns, preparation demolition cancels",
+                not site(1) and not town.bundles.ulu_loec_watch and not forces[1].bundles.ulu_dancers)
+        end
+    end
+    local function invasion(name,blocked)
+        local town,m,notes,warn=scenario()
+        local player=town.owner
+        local host,spawn,orders={}, {}, 0
+        local get=cm.get_faction
+        local waiting=false
+        function cm:get_faction(k)
+            if k:find("_qb") then host.key=k return host end
+            return get(self,k)
+        end
+        function host:name() return self.key end
+        host.is_null_interface=no
+        host.is_human=no
+        host.subculture=function()return "wh2_main_sc_skv_skaven" end
+        host.is_dead=yes
+        host.military_force_list=function()return list({})end
+        host.at_war_with=no
+        function player:has_effect_bundle(k) return self.rights and self.rights.key==k end
+        function cm:force_declare_war(key,other)
+            assert(other=="test" and host.key==key)
+            host.at_war_with=yes
+        end
+        function cm:create_force_with_general(owner,units,target,x,y,kind,sub,_,_,_,_,_,callback)
+            assert(kind=="general" and target=="town1" and owner==host.key)
+            local _,commas=units:gsub(",","")
+            assert(commas==18)
+            local n=#spawn+1
+            local force={command_queue_index=function()return 100+n end}
+            local c={faction=function()return host end,military_force=function()return force end,
+                is_besieging=no,has_military_force=yes,is_null_interface=no}
+            spawn[n]=c
+            callback(200+n,100+n)
+        end
+        function cm:get_character_by_cqi(id) return spawn[id-200] end
+        function cm:get_military_force_by_cqi(id) return forces[id] end
+        function cm:kill_character(c) assert(c and not c.dead) c.dead=true c.is_null_interface=yes end
+        function cm:set_mercenary_pool_unit_scripted_capacity_bonus(u, n, why)
+            assert(why=="ulu_glade" and u==player.pool[1]) u.bonus=n
+        end
+        cm.cai_disable_movement_for_character,cm.replenish_action_points,cm.enable_movement_for_character=noop,noop,noop
+        function cm:attack_region(c,key,assault)
+            assert(host.at_war_with() and c==spawn[1] and key=="town1" and assault)
+            orders=orders+1
+        end
+        local residence=town:garrison_residence()
+        function town:garrison_residence() return residence end
+        residence.is_under_siege=function()return waiting end
+        local combat={region=town,won=true,fought=true,field=false,attackers=2,owner=true}
+        local pending=cm.pending_battle
+        function cm:pending_battle()
+            local pb=pending(self)
+            pb.has_been_fought=function()return combat.fought end
+            pb.attacker_won=function()return not combat.won end
+            pb.defender_won=function()return combat.won end
+            pb.has_contested_garrison=function()return not combat.field end
+            pb.siege_battle=no
+            pb.battle_type=function()return combat.field and "land_normal" or "settlement_standard" end
+            pb.region_data=function()return {region=function()return combat.region end}end
+            return pb
+        end
+        local function force(n)
+            return {command_queue_index=function() return n end, is_null_interface=no, has_general=no, bundles={},
+                    has_effect_bundle=function(self,k)return self.bundles[k]~=nil end}
+        end
+        forces[1].is_null_interface=no
+        forces[2]=force(2)
+        function cm:pending_battle_cache_num_defenders() return 2 end
+        function cm:pending_battle_cache_get_defender(i)return 10+i,i,"test" end
+        function cm:pending_battle_cache_num_attackers() return combat.attackers end
+        function cm:pending_battle_cache_get_attacker(i)
+            if combat.other and i==1 then return 300,200,"test" end
+            return 200+i,100+i,host.key
+        end
+        function cm:pending_battle_cache_get_attacker_units() return {} end
+        function cm:pending_battle_cache_get_defender_units() return {} end
+        function cm:set_region_abandoned(key)assert(key==town:name()) town.ruin=true end
+        warn(name)
+        if blocked=="siege" then
+            waiting=true
+            next_turn(5)
+            assert(not site(1).raid and not spawn[1])
+            waiting=false
+        elseif blocked=="terrain" then
+            cm.find_valid_spawn_location_for_character_from_settlement=function() return -1,-1 end
+            next_turn(5) next_turn() next_turn()
+            assert(#spawn==0 and notes.ulu_dance_broken==1 and not site(1))
+            return
+        end
+        next_turn(blocked and 1 or 5)
+        assert(#spawn==2 and site(1).raid and not host.at_war_with())
+        restore_sites()
+        next_turn(0)
+        local ctx={faction=function()return host end}
+        emit("FactionBeginTurnPhaseNormal",ctx)
+        emit("FactionBeginTurnPhaseNormal",ctx)
+        assert(orders==1 and #spawn==2)
+        return town,host,spawn,combat,notes
+    end
+
+    invasion("chaos","terrain")
+    do
+        local town,other,_,_,notes=invasion("nagash")
+        local winner=town.owner
+        battle()
+        assert(site(1).phase=="glade" and #winner.pool==1 and winner.rights.ulu_loec_encore_charge==1)
+        town.owner=other
+        emit("RegionFactionChangeEvent",{region=function()return town end})
+        winner.rights=nil
+        restore_sites()
+        restore_sites()
+        local winners=values.ulu_batch_one.loec_winners
+        check("After losing the Glade only the winner retains Encore, with no replacement or second reward on reload",
+            not site(1) and winner.pool[1].bonus==-1 and #winner.pool==1 and notes.ulu_last_step==1
+            and winners.test and not winners[other:name()] and winner.rights.ulu_loec_encore_charge==1)
+    end
+    for _,outcome in ipairs({"victory","loss","sacked","third-party occupation","transferred","destroyed","idle","demolished"}) do
+        local town,host,spawn,c,notes=invasion("skaven",outcome=="victory" and "siege")
+        local player=town.owner
+        local data=values.ulu_batch_one
+        local first,second=forces[1].bundles,forces[2].bundles
+        if outcome=="victory" then
+            c.field=true
+            battle()
+            assert(not first.ulu_loec_defence and not player.rights and site(1).phase=="last_dance")
+            c.field,c.region=false,world[2]
+            battle()
+            assert(not first.ulu_loec_defence and not player.rights and site(1).phase=="last_dance")
+            c.region,c.attackers=town,1
+            battle()
+            assert(not first.ulu_loec_defence and not player.rights and site(1).phase=="last_dance")
+            c.attackers,c.other=2,true
+            battle()
+            assert(not player.rights)
+            c.other,c.fought=false,false
+            battle()
+            assert(not player.rights)
+            c.fought=true
+            emit("PendingBattle")
+            local a,b=first.ulu_loec_defence,second.ulu_loec_defence
+            for _,spell in ipairs({"earth","thorns","dwellers","renewal","despair","encore"})do
+                assert(a["ulu_loec_"..spell.."_charge"]==1 and not b["ulu_loec_"..spell.."_charge"])
+            end
+            assert(a.wh_main_effect_force_stat_melee_defence==10 and b.wh_main_effect_force_stat_ammunition==50
+                and a.wh_main_effect_force_stat_leadership==15)
+            emit("BattleCompleted")
+            emit("BattleCompleted")
+            assert(not first.ulu_loec_defence and not second.ulu_loec_defence and not town.bundles.ulu_loec_watch)
+            assert(notes.ulu_last_step==1 and data.loec_winners.test and player.rights.ulu_loec_encore_charge==1)
+            assert(#player.pool==1 and player.pool[1]:unit_record():key()=="ulu_wef_inf_last_masque")
+            assert(spawn[1].dead and spawn[2].dead and site(1).phase=="glade")
+            emit("PendingBattle")
+            local glade=first.ulu_loec_defence
+            assert(glade.ulu_loec_renewal_charge==1 and not glade.ulu_loec_encore_charge
+                and not glade.wh_main_effect_force_stat_melee_defence)
+            emit("BattleCompleted")
+            cm:remove_faction_foreign_slots_from_region(8,1)
+            player.rights=nil
+            restore_sites()
+            check("One designated pair, six shared abilities, two defenders, no field leak, permanent Encore after Glade demolition",
+                not site(1) and player.rights.ulu_loec_encore_charge==1 and player.pool[1].bonus==-1 and #player.pool==1)
+        else
+            if outcome=="destroyed" then
+                spawn[1].is_null_interface=yes
+                next_turn()
+            elseif outcome=="idle" then
+                next_turn(3)
+            elseif outcome=="demolished" then
+                cm:remove_faction_foreign_slots_from_region(8,1)
+            elseif outcome=="transferred" then
+                town.owner=host
+                emit("RegionFactionChangeEvent",{region=function()return town end})
+            else
+                local after={}
+                function cm:callback(fn) after[#after+1]=fn end
+                c.won=false
+                battle()
+                if outcome~="sacked" then
+                    town.owner=outcome=="loss" and host or {name=function() return "unrelated" end}
+                    emit("RegionFactionChangeEvent",{region=function()return town end})
+                end
+                for _,fn in ipairs(after) do fn() end
+                assert((town.ruin or false)==(outcome~="third-party occupation"),outcome)
+            end
+            check("No Last Dance reward, no stranded army after "..outcome,not site(1) and not data.loec_winners
+                and #player.pool==0 and not player.rights and not first.ulu_loec_defence
+                and spawn[2].dead and (spawn[1].dead or outcome=="destroyed"))
+        end
+    end
+    episodes_manager=nil
+end
 
 -- Third batch. Test local hiring through the same campaign trigger that
 -- the selection button uses. Separate field units from garrison records.
@@ -1433,7 +2260,9 @@ for _,key in ipairs({"cask","cairn","gyro","zoo","loft","kitchen","arrears","pla
         -- Initialise the shared campaign record through a normal battle.
         battle()
         local data=values.ulu_batch_one
-        data.slain,data.flight={[old]=turn-8},{[old]=turn-8}
+        data.slain,data.flight={[old]=1},{[old]=1}
+        restore_sites()
+        assert(not data.slain and data.slayer_provinces.province)
     end
     assert(not c:is_valid())
     turn=turn+1
@@ -1441,7 +2270,26 @@ for _,key in ipairs({"cask","cairn","gyro","zoo","loft","kitchen","arrears","pla
     assert(cases[#cases]==c.chance_if_valid)
     assert(not c:is_valid({[r.key]="taken"}))
     if key=="cask" then r.inn="wh_main_emp_farm_basic_1"
-    elseif key=="cairn" or key=="gyro" then turn=turn+1
+    elseif key=="cairn" then
+        assert(turn==5 and c.chance_if_valid==10)
+        turn=turn+100
+        assert(c:is_valid()==r.key)
+        r.owner.subculture=function()return "wh_main_sc_grn_greenskins" end
+    elseif key=="gyro" then
+        assert(turn==5 and c.chance_if_valid==10)
+        local d=values.ulu_batch_one
+        turn=10
+        assert(c:is_valid()==r.key)
+        d.flight.town2=8
+        world[2].ruin=false
+        local rolls=#cases
+        assert(c:is_valid() and #cases==rolls+1)
+        world[2].ruin=true
+        turn=11
+        assert(not c:is_valid() and d.slayer_provinces.province)
+        d.flight[old]=10
+        assert(c:is_valid()==r.key)
+        turn=20
     elseif key=="zoo" then r.money=999
     elseif key=="loft" then r.tier=1
     elseif key=="kitchen" then r.inn="wh_main_emp_farm_basic_1" assert(c:is_valid()) r.inn=nil
@@ -1453,21 +2301,156 @@ for _,key in ipairs({"cask","cairn","gyro","zoo","loft","kitchen","arrears","pla
     check(key.." honours the turn, requirements and occupied slot",not c:is_valid())
 end
 
-for choice=0,1 do
-    r=place("cask",prepare)
-    next_turn(8)
-    assert(#dialogs==0)
-    assert(gold==20500)
-    finish() next_turn() assert(gold==21000) choose(choice)
-    if choice==0 then check("The Last Round at turn nine grants once and frees the town",not site(1) and traits.ulu_toast==1)
-    else
-        row("wh_dlc06_dwf_inf_bugmans_rangers_0")
-        hire("rest") hire("rest") hire("rest")
-        assert(#forces[1].roster==3 and gold==19400 and forces[1].roster[3].rank==5)
-        table.remove(forces[1].roster,2)
-        hire("rest")
-        check("two extra Rangers and a replaceable vacancy",gold==18600 and #forces[1].roster==3)
+do
+    local key="ulu_dwf_inf_caskguard"
+    local function regiment_pool(t, key, source)
+        prepare(t)
+        local f=t.owner
+        function f:has_effect_bundle(k) return self.rights and self.rights.key==k end
+        function cm:apply_custom_effect_bundle_to_faction(b,who)
+            assert(who==f and b.key==source and b.duration==0 and b[source.."_rank"]==9)
+            f.rights=b
+        end
+        function cm:remove_effect_bundle(k,who)
+            assert(k==source and who=="test")
+            f.rights=nil
+        end
+        function cm:add_unit_to_faction_mercenary_pool(who,k,pool,n,initial,limit,rate,a,b,c,enabled,group)
+            assert(who==f and k==key and group==key and #f.pool==0)
+            assert(pool=="wh_dlc04_emp_units_of_renown_pool" and n==1 and initial==100 and limit==1 and rate==.1)
+            assert(a=="" and b=="" and c=="" and enabled)
+            f.pool[1]={unit_record=function()return {key=function()return k end} end,stock=n,cap=0}
+        end
+        function cm:set_mercenary_pool_unit_scripted_capacity_bonus(unit,n,why)
+            assert(unit==f.pool[1] and why==source and (n==-1 or n==0))
+            unit.cap=n
+        end
     end
+
+    local function inn(t) regiment_pool(t,key,"ulu_caskguard") end
+
+    for choice=0,1 do
+        r=place("cask",inn)
+        local owner=r.owner
+        next_turn(8)
+        assert(#dialogs==0 and gold==20200 and #owner.pool==0 and not owner.rights)
+        finish() next_turn() assert(gold==20400 and #owner.pool==0) choose(choice)
+        assert(gold==20400)
+        next_turn()
+        if choice==0 then
+            check("Drinking the cask removes the income, grants the trait once and never offers the Caskguard",
+                gold==20400 and not site(1) and traits.ulu_toast==1 and #owner.pool==0 and not owner.rights)
+        else
+            local pool=owner.pool[1]
+            check("Rangers’ Rest keeps 200 gold and unlocks one rank 9 Caskguard",
+                site(1).phase=="rest" and gold==20600 and pool.stock==1 and owner.rights.ulu_caskguard_rank==9
+                and not traits.ulu_toast and not r.bundles.ulu_contract)
+            hire("rest")
+            assert(#forces[1].roster==0 and gold==20600)
+            pool.stock=0
+            local guard=row(key)
+            restore_sites() restore_sites() next_turn()
+            assert(pool.stock==0 and #owner.pool==1 and gold==20800 and pool.cap==0)
+            cm:remove_faction_foreign_slots_from_region(8,1)
+            next_turn()
+            check("Demolition withdraws capacity without removing the fielded Caskguard or refilling their pool",
+                not site(1) and gold==20800 and pool.cap==-1 and not owner.rights and pool.stock==0
+                and #forces[1].roster==1 and forces[1].roster[1]==guard)
+        end
+    end
+
+    r=place("cask",inn)
+    local owner=r.owner
+    local veterans=row("wh_dlc06_dwf_inf_bugmans_rangers_0")
+    veterans.rank=5
+    site(1).phase,r.level="rest","ulu_rest_1"
+    site(1).hired={[tostring(veterans:command_queue_index())]=true}
+    r.bundles.ulu_contract={ulu_progress_seats=1}
+    restore_sites() restore_sites()
+    hire("rest")
+    check("Upgrade retires the old local order, retains the hired Rangers and creates one new offer",
+        not site(1).hired and not r.bundles.ulu_contract and #owner.pool==1 and owner.pool[1].stock==1
+        and #forces[1].roster==1 and forces[1].roster[1]==veterans and veterans.rank==5 and gold==20000)
+    r.owner=cm:get_faction("wh3_main_rogue_minor_cults")
+    restore_sites()
+    check("Losing an inn with an unused offer withdraws it from the previous owner",
+        not site(1) and owner.pool[1].cap==-1 and not owner.rights and #forces[1].roster==1)
+    local bell="ulu_dwf_veh_bellringers"
+    local flights
+    local function tower(t)
+        regiment_pool(t,bell,"ulu_bellringers")
+        t.hp,flights=50,0
+        function cm:trigger_incident_with_targets(_,id)
+            if id=="ulu_flight" then flights=flights+1 end
+        end
+    end
+    local function complete(t)
+        emit("BuildingCompleted",{building=function()return {region=function()return t end} end})
+    end
+    for _,condition in ipairs({"new","upgrade","repair","guns","full","both","retry"}) do
+        r=place("gyro",tower)
+        local owner=r.owner
+        local saved=site(1)
+        assert(#owner.pool==0 and saved.phase=="gyro" and r.bundles.ulu_aviation)
+        r.hp=35
+        complete(world[2])
+        next_turn(15)
+        assert(saved.phase=="gyro" and flights==0)
+        if condition=="new" then complete(r)
+        elseif condition=="upgrade" then r.inn="wh_main_emp_tavern_2"
+        elseif condition=="repair" then r.hp=100
+        elseif condition=="retry" then
+            local add=cm.add_foreign_slot_set_to_region_for_faction
+            cm.add_foreign_slot_set_to_region_for_faction=function(self,...)
+                self.add_foreign_slot_set_to_region_for_faction=add
+            end
+            complete(r)
+            assert(saved.repaired and saved.phase=="gyro" and flights==0 and #owner.pool==0)
+            restore_sites()
+        else
+            if condition=="full" then for i=1,19 do row("swordsmen") end end
+            row("mortar").art=true
+            local here=lord.region
+            lord.region=function()return world[2] end
+            finish()
+            assert(saved.phase=="gyro")
+            lord.region=here
+            if condition=="both" then complete(r) end
+        end
+        local size=#forces[1].roster
+        finish() next_turn()
+        complete(r) finish() restore_sites() next_turn(6)
+        local pool=owner.pool[1]
+        assert(#owner.pool==1 and pool.stock==1 and owner.rights.ulu_bellringers_rank==9)
+        hire("airfield")
+        check("Landing Ground, one incident and no free delivery or deadline, "..condition,
+            flights==1 and saved.phase=="airfield" and not saved.buildings and not saved.repaired
+            and not saved.reserve and #forces[1].roster==size and #dialogs==0 and gold==20000)
+        pool.stock=0
+        local guard=row(bell)
+        restore_sites() next_turn()
+        cm:remove_faction_foreign_slots_from_region(8,1)
+        next_turn()
+        assert(not site(1) and pool.cap==-1 and not owner.rights and not r.bundles.ulu_aviation)
+        assert(pool.stock==0 and forces[1].roster[size+1]==guard)
+    end
+    for _,pending in ipairs({true,false}) do
+        r=place("gyro",tower)
+        local owner,s=r.owner,site(1)
+        s.phase,r.level="airfield","ulu_airfield_1"
+        if pending then
+            s.reserve=turn+4
+            r.bundles.ulu_hangar={ulu_progress_reserve=1}
+        else row("wh_main_dwf_veh_gyrocopter_1") end
+        restore_sites() restore_sites() hire("airfield") next_turn(9)
+        assert(not r.bundles.ulu_hangar and not s.reserve and flights==0 and #owner.pool==1)
+        assert(#forces[1].roster==(pending and 0 or 1))
+        r.owner=cm:get_faction("wh3_main_rogue_minor_cults")
+        restore_sites()
+        check("Old Landing Ground, no replay or recruitment after transfer, pending "..tostring(pending),
+            not site(1) and owner.pool[1].cap==-1 and not owner.rights)
+    end
+
 end
 
 r=place("cairn",prepare)
@@ -1475,30 +2458,37 @@ hire("cairn")
 assert(gold==20000)
 r.owner.subculture=function()return "wh_main_sc_dwf_dwarfs" end
 for i=1,4 do hire("cairn") end
-check("only Dwarfs can hire the three Slayers",gold==17300 and #forces[1].roster==3 and forces[1].roster[1].rank==5)
-for _,condition in ipairs({"new","repair","guns","full"}) do
-    r=place("gyro",function(t)prepare(t) t.hp=50 end)
-    if condition=="new" then r.inn="wh_main_emp_tavern_2"
-    elseif condition=="repair" then r.hp=100
-    else
-        if condition=="full" then for i=1,19 do row("swordsmen") end end
-        row("mortar").art=true
-    end
-    finish() next_turn()
-    if condition=="full" then
-        assert(site(1).reserve)
-        next_turn(5)
-        table.remove(forces[1].roster,1)
-        hire("airfield")
-        assert(not site(1).reserve and #forces[1].roster==19)
-    else
-        emit("BuildingCompleted",{building=function()return {region=function()return r end} end})
-        assert(forces[1].roster[#forces[1].roster].key=="wh_main_dwf_veh_gyrocopter_1")
-        assert(#forces[1].roster==(condition=="guns" and 2 or 1))
-    end
-    check("one repair or time-limited reserve, "..condition,site(1).phase=="airfield")
+check("old instant orders cannot hire Slayers",gold==20000 and #forces[1].roster==0)
+do
+    assert(r.source and r.source:slots():item_at(0):building()=="ulu_cairn_muster")
+    site(1).hired={["999"]=true}
+    local original=r.source
+    restore_sites()
+    assert(site(1) and not site(1).hired and original==r.source)
+    assert(r.bundles.ulu_contract.ulu_cairn_muster==2.5)
+    prepare(world[2])
+    world[2].ruin=false
+    world[2].inn="wh_main_dwf_slayer_1"
+    restore_sites()
+    assert(not r.source and r.bundles.ulu_contract.ulu_cairn_muster==5)
+    world[2].inn=nil
+    restore_sites()
+    check("a neighbouring Slayer shrine takes over recruitment without a duplicate",r.source~=nil)
+    r.owner.subculture=function()return "wh3_dlc23_sc_chd_chaos_dwarfs" end
+    restore_sites()
+    check("an excluded owner loses a legacy cairn without paying",not site(1) and gold==20000
+        and not r.source and not r.bundles.ulu_contract)
 end
-
+do
+    r=place("cairn",prepare)
+    local s=site(1)
+    local d=values.ulu_batch_one
+    d.hunts={cairn={owner=s.owner,region=s.key,force=552,host="foe"}}
+    s.deployed=true
+    cm:remove_faction_foreign_slots_from_region(8,1)
+    check("demolishing the cairn closes the hunt and removes the owner’s source",not site(1)
+        and not r.source and not d.hunts.cairn and not traits.ulu_hunter)
+end
 for _,n in ipairs({0,-1,-50,-51}) do
     r=place("zoo",prepare)
     r.co=n
@@ -1640,10 +2630,97 @@ cm.pending_battle_cache_get_attacker_units=function(_,i)
         {unit_key="wh_main_dwf_veh_gyrocopter_1",unit_cqi=928}}
 end
 battle()
-assert(values.ulu_batch_one.flight.town1==turn and not values.ulu_batch_one.slain)
+assert(values.ulu_batch_one.flight.town1==turn and not values.ulu_batch_one.slayer_provinces)
+do
+    local d=values.ulu_batch_one
+    local cached=cm.pending_battle_cache_get_attacker_units
+    local defenders=cm.pending_battle_cache_num_defenders
+    local defender,roster=cm.pending_battle_cache_get_defender,cm.pending_battle_cache_get_defender_units
+    local original_turn=turn
+    -- A Dwarf reinforcing either side counts, even when the aircraft no
+    -- longer exists. An Empire army fielding the same aircraft does not.
+    cm.pending_battle_cache_num_defenders=cm.pending_battle_cache_num_attackers
+    cm.pending_battle_cache_get_defender=cm.pending_battle_cache_get_attacker
+    for _,key in ipairs({"wh_main_dwf_veh_gyrocopter_0","wh_main_dwf_veh_gyrocopter_1",
+        "wh_main_dwf_veh_gyrocopter_0_malakai","wh_main_dwf_veh_gyrocopter_1_malakai",
+        "wh_main_dwf_veh_gyrocopter_1_grudge_reward","ulu_dwf_veh_bellringers",
+        "wh_main_dwf_veh_gyrobomber","wh_main_dwf_veh_gyrobomber_malakai"}) do
+        local function aircraft() return {{unit_key=key,unit_cqi=932}} end
+        d.flight={}
+        turn=1
+        cm.pending_battle_cache_get_attacker_units=function(_,i) return i==1 and aircraft() or {} end
+        cm.pending_battle_cache_get_defender_units=function()return {} end
+        battle()
+        assert(not d.flight.town1,key)
+        cm.pending_battle_cache_get_attacker_units=function(_,i) return i==2 and aircraft() or {} end
+        battle()
+        local valid=not key:match("gyrobomber")
+        assert(d.flight.town1==(valid and 1 or nil),key)
+        turn=6
+        cm.pending_battle_cache_get_defender_units=cm.pending_battle_cache_get_attacker_units
+        cm.pending_battle_cache_get_attacker_units=function()return {} end
+        battle()
+        assert(d.flight.town1==(valid and 6 or nil) and not d.flight.town2,key)
+    end
+    check("Gyrocopter variants, both sides, a refreshed date and no Gyrobomber or foreign carrier",true)
+    cm.pending_battle_cache_num_defenders=defenders
+    cm.pending_battle_cache_get_defender,cm.pending_battle_cache_get_defender_units=defender,roster
+    cm.pending_battle_cache_get_attacker_units=cached
+    turn=original_turn
+end
 forces[1].roster={}
 battle()
-check("Dwarf reinforcements, Gyrocopter participation and a dead Slayer",values.ulu_batch_one.slain.town1==turn)
+check("Dwarf reinforcements, Gyrocopter participation and a dead Slayer",values.ulu_batch_one.slayer_provinces.province)
+do
+    local d=values.ulu_batch_one
+    local cult=register("cairn")
+    for _,key in ipairs({"wh_main_dwf_inf_slayers","wh2_dlc10_dwf_inf_giant_slayers",
+        "wh_dlc06_dwf_inf_dragonback_slayers_0","wh3_dlc25_dwf_inf_slayers_grudge_unit",
+        "wh3_dlc25_dwf_inf_slayer_pirates","wh3_dlc25_dwf_inf_slayer_pirates_ror",
+        "wh3_dlc25_dwf_inf_doomseekers","wh3_dlc25_dwf_inf_doomseekers_ror",
+        "wh3_dlc25_dwf_cha_daemon_slayer","wh3_dlc25_dwf_cha_dragon_slayer","wh3_dlc25_dwf_art_goblin_hewer"}) do
+        turn=1
+        d.slayer_provinces=nil
+        cm.pending_battle_cache_get_attacker_units=function(_,i)
+            if i==1 then return {} end
+            return {{unit_key=key,unit_cqi=8796}}
+        end
+        battle()
+        assert((d.slayer_provinces~=nil)==(key:match("_inf_")~=nil),key)
+    end
+    turn,roll,d.slayer_provinces=5,true,{province=true}
+    local prior=r.owner.subculture
+    for _,race in ipairs({"wh_main_sc_chs_chaos","wh3_main_sc_dae_daemons","wh3_main_sc_kho_khorne",
+         "wh3_main_sc_nur_nurgle","wh3_main_sc_tze_tzeentch","wh3_main_sc_sla_slaanesh",
+         "wh_dlc03_sc_bst_beastmen","wh_dlc08_sc_nor_norsca","wh3_dlc23_sc_chd_chaos_dwarfs",
+         "wh2_main_sc_skv_skaven","wh_main_sc_grn_greenskins"}) do
+        r.owner.subculture=function()return race end
+        assert(not cult:is_valid(),race)
+    end
+    r.owner.subculture=prior
+    local before=#cases
+    assert(cult:is_valid() and #cases==before+1 and cases[#cases]==10)
+    check("only Slayer regiments qualify and all eleven blocked owners skip the roll",true)
+    d.slayer_provinces=nil
+    cm.pending_battle_cache_num_defenders=cm.pending_battle_cache_num_attackers
+    cm.pending_battle_cache_get_defender=cm.pending_battle_cache_get_attacker
+    cm.pending_battle_cache_get_defender_units=function(_,i)
+        if i==2 then return {{unit_key="wh2_dlc10_dwf_inf_giant_slayers",unit_cqi=1111}} end
+        return {}
+    end
+    cm.pending_battle_cache_num_attackers=function()return 1 end
+    cm.pending_battle_cache_get_attacker=function()return 20,999,"other" end
+    local get_faction=cm.get_faction
+    local other={subculture=function()return "wh_main_sc_grn_greenskins" end}
+    function cm:get_faction(key)
+        if key=="other" then return other end
+        return get_faction(self,key)
+    end
+    battle()
+    check("A destroyed Giant Slayer regiment in the winning defending reinforcements also counts",
+        d.slayer_provinces and d.slayer_provinces.province)
+
+end
 
 r=setup() prepare(r)
 roll=true
@@ -2113,6 +3190,34 @@ for i=0,1 do
         emit("CharacterGarrisonTargetAction",cast) assert(r.rats==58)
     end
     check("one Witch Hunter investigation, choice "..i,#dialogs==1)
+end
+for _,first in ipairs({1,2}) do
+    local temple=place("manann",function(t)
+        local port_slot=t:settlement().port_slot
+        five(t)
+        t:settlement().port_slot=port_slot
+    end)
+    local burrow=register("burrow")
+    world[2].ruin=false
+    cm:add_foreign_slot_set_to_region_for_faction(8,2,burrow.slot_key)
+    MINOR_CULT_REGIONS.town2=burrow.key
+    burrow.saved_data.status,burrow.saved_data.region_key=1,"town2"
+    burrow:creation_event("town2",turn)
+    next_turn()
+    local army=forces[1].bundles
+    local region=world[2].bundles
+    local movement="wh_main_effect_force_all_campaign_movement_range"
+    assert(army.ulu_temple_road[movement]==30 and not army.ulu_passage)
+    assert(region.ulu_passage[movement]==40 and region.ulu_passage.wh_main_effect_force_army_campaign_ambush_defence_success_chance==-40)
+    local progress=temple.rats
+    cm:remove_faction_foreign_slots_from_region(8,first)
+    restore_sites()
+    assert(temple.rats==progress and not site(first) and site(3-first))
+    assert((army.ulu_temple_road~=nil)==(first==2) and (region.ulu_passage~=nil)==(first==1))
+    cm:remove_faction_foreign_slots_from_region(8,3-first)
+    restore_sites()
+    check("Manann and the Burrow survive independent removal and reload, first slot "..first,
+          not army.ulu_temple_road and not region.ulu_passage)
 end
 r=place("burrow",function(t) five(t) t.rats=39 end)
 assert(r.rats==69)
@@ -2854,11 +3959,12 @@ if arg[1] == "tooltips" then
         function x:ChildCount() return #self.children end
         function x:GetStateText() return self.text, "" end
         function x:SetStateText(t) self.text=t end
+        function x:SetTooltipText(t) self.tooltip=t end
         function x:CurrentState() return self.state end
         function x:SetState(id) self.state=id self.text="dy_effect" end
         return x
     end
-    local timer, rows, list
+    local timer, rows, settlement_list
     local ready = true
     function is_uicomponent(uic) return uic ~= nil end
     UIComponent = function(x) return x end
@@ -2870,7 +3976,7 @@ if arg[1] == "tooltips" then
     common = {get_localised_string=function(k) return labels[k] or "" end}
     function find_uicomponent(parent, ...)
         local id=select(select("#",...),...)
-        if id=="settlement_list" then return list end
+        if id=="settlement_list" then return settlement_list end
         if id=="slots" or id=="building_information" then return parent:Find(0) end
         if id=="effects_list" then return rows end
         for _,child in ipairs(parent.children) do if child:Id()==id then return child end end
@@ -2985,12 +4091,64 @@ if arg[1] == "tooltips" then
         emit("PanelClosedCampaign",{string="units_recruitment"})
         check("Only the hovered, eligible local offer gets a separate training note",not timer and not box:Visible() and not box.registered
             and sword.text=="Left-click" and gun.text=="Left-click" and locked.text=="Left-click")
+        -- The engine repeats the cairn in Global and on enemy land in
+        -- encampment. Drive panel opening as well as the later refresh.
+        home=place("cairn",prepare)
+        core.is_ui_created=yes
+        function core:get_ui_root()return cards end
+        function cm:get_local_faction_name()return "test" end
+        function cm:get_campaign_ui_manager()return {get_char_selected_cqi=function()return 102 end} end
+        function home.owner:region_list()return list({home,world[2]}) end
+        prepare(world[2])
+        function cm:get_character_by_cqi(i) assert(i==102) return lord end
+        world[2].ruin=false
+        local function panel_row(id,state,extra)
+            local label=component("tx_header")
+            label.state=state
+            local unit=offer("wh_main_dwf_inf_slayers")
+            local line=component("list_box",nil,{unit,extra})
+            line.VisibleFromRoot=yes
+            local row=component(id,nil,{label,line})
+            row.VisibleFromRoot=row.Visible
+            panel.children[#panel.children+1]=row
+            return row,unit,label
+        end
+        local global,abroad=panel_row("global","global",sword)
+        local local_row,at_home,label=panel_row("local1","foreign_slots")
+        local ordinary,original=panel_row("local2","local")
+        local finder=find_uicomponent
+        find_uicomponent=function(parent,...)
+            if parent==cards or parent==box then return finder(parent,...) end
+            if parent==panel and select("#",...)>1 then return cards end
+            return previous(parent,...)
+        end
+        emit("PanelOpenedCampaign",{string="units_recruitment"})
+        check("Opening Recruit Units removes the extra global offer and labels the local queue",
+            global:Visible() and sword:Visible() and not abroad:Visible() and local_row:Visible()
+            and at_home:Visible() and label.text=="The Slayer’s Cairn" and original:Visible())
+        local region=lord.region
+        function lord:region() return world[2] end
+        world[2].province_name=function()return "elsewhere" end
+        world[2].inn="wh_main_dwf_slayer_1"
+        abroad:SetVisible(true)
+        refresh(nil)
+        check("A distant shrine still supplies Global but the cairn cannot supply a different province",
+            abroad:Visible() and not at_home:Visible() and not local_row:Visible() and original:Visible())
+        local_row:SetVisible(true)
+        at_home:SetVisible(true)
+        world[2].province_name=home.province_name
+        world[2].owner={name=function()return "enemy" end}
+        refresh(nil)
+        check("Encamping in an enemy region of the same province gives no cairn orders",
+            not at_home:Visible() and ordinary:Visible() and original:Visible())
+        lord.region=region
+        emit("PanelClosedCampaign",{string="units_recruitment"})
         core.get_or_create_component=nil
         find_uicomponent=previous
     end
     local function hover(key, region)
         function core:is_ui_created() return ready end
-        core.get_ui_root=function() return list end
+        core.get_ui_root=function() return settlement_list end
         local effect="ulu_tip_"..key
         local text=common.get_localised_string("effects_description_"..effect):gsub("%%%%","%%")
         assert(text~="" or key=="control",key)
@@ -2998,7 +4156,7 @@ if arg[1] == "tooltips" then
         rows=component("effects_list",nil,{row,component("building_info_generic_entry1","unrelated")})
         local slot=component("foreign",nil,{component("tip")})
         local town=component("CcoCampaignSettlement"..(region or "town1"),nil,{component("slots",nil,{slot})})
-        list=component("settlement_list",nil,{town})
+        settlement_list=component("settlement_list",nil,{town})
         emit("PanelOpenedCampaign",{string="settlement_panel"})
         assert(timer)
         local before=gold
@@ -3011,6 +4169,27 @@ if arg[1] == "tooltips" then
     local function leave()
         emit("PanelClosedCampaign",{string="settlement_panel"})
         assert(not timer)
+    end
+    do
+        r=place("cairn",prepare)
+        assert(hover("hunt").text:find("Win a battle in this province"))
+        leave()
+        assert(not hover("slayer_rank").visible)
+        leave()
+        site(1).must_spawn=true
+        assert(not hover("hunt").visible)
+        leave()
+        for _,cause in ipairs({"third party","target lost","wounded"}) do
+            test_hunt("cairn","ulu_hunter",cause)
+            local row=hover("hunt")
+            if cause=="wounded" then
+                assert(row.visible and row.text:find("Destroy the Beastlord’s army"))
+            else
+                assert(not row.visible and not traits.ulu_hunter)
+            end
+            leave()
+        end
+        check("the objective is only visible while the Beastlord is on the map",true)
     end
     local function threshold(kind, prepare_site, key, field, cases)
         r=place(kind,prepare_site)
@@ -3029,6 +4208,19 @@ if arg[1] == "tooltips" then
     threshold("loaf",nil,"control","co",{{-51,true},{-50,false},{-49,false}})
     threshold("lanterns",nil,"lit","co",from(50))
     threshold("observatory",nil,"winds","tz",from(50))
+    do
+        r=place("roost")
+        local count=roost_targets()
+        local row=hover("crow")
+        for _,pair in ipairs({{0,0},{1,3},{3,5},{8,10},{10,10},{2,4},{0,0}}) do
+            count(pair[1])
+            draw()
+            assert(row.text:find("\n"..pair[2].."% chance of an event at the start of your turn.",1,true))
+            assert(row.text:find("icon_tooltip_available",1,true))
+        end
+        check("Roost chance follows changes while open without rolling",#cases==0 and not site(1).last)
+        leave()
+    end
     r=place("observatory")
     local row=hover("alignment")
     -- UI teardown can overlap a final tooltip timer tick. A new root
@@ -3054,6 +4246,37 @@ if arg[1] == "tooltips" then
         #cases==0 and not next(traits) and not next(r.bundles))
     leave()
     threshold("caps",nil,"decision_caps","surplus",from(4))
+    do
+        -- Ordinary entries in the order supplied by the game. The colour
+        -- of the scripted miscast penalty is nested inside a green tag.
+        local function entry(index, text, y, height)
+            local widget=component("building_info_generic_entry"..index,text)
+            function widget:Position() return 50,y end
+            function widget:Bounds() return 400,height end
+            function widget:MoveTo(x,top) assert(x==50) y=top end
+            return widget
+        end
+        local function top(widget) return select(2,widget:Position()) end
+        for _,phase in ipairs({"caps","growers","squigs"}) do
+            r=place("caps",function(a)a.surplus=4 end)
+            if phase~="caps" then choose(phase=="growers" and 0 or 1) end
+            hover("decision_caps")
+            local miscast=entry(1,"[[col:green]][[col:red]]Miscast[[/col]][[/col]]",100,49)
+            local control=entry(2,"[[col:red]]Control[[/col]]",149,31)
+            local winds=entry(3,"[[col:green]]Winds[[/col]]",180,68)
+            rows.children={miscast,control,winds}
+            for i=1,3 do
+                draw()
+                if phase=="squigs" then
+                    assert(top(miscast)==100 and top(control)==149 and top(winds)==180)
+                else
+                    assert(top(winds)==100 and top(miscast)==168 and top(control)==217)
+                end
+            end
+            leave()
+        end
+        check("Caverns group the Winds entries once and leave other tooltips alone",true)
+    end
     threshold("pits",four,"rampage","rats",{{99,false},{100,true}})
     threshold("burrow",five,"breach","rats",{{99,false},{100,true}})
     threshold("burrow",five,"tunnel","rats",{{99,false},{100,true}})
@@ -3305,9 +4528,28 @@ if arg[1] == "tooltips" then
           hover("decision_muster").text:match("decision awaits") and #dialogs==1)
     leave()
 
+    r=place("dragon")
+    row=hover("challenge")
+    assert(row.text:find("In 3 turns, an event will trigger if one of your Lords is in this region.",1,true))
+    next_turn() draw()
+    assert(row.text:match("In 2 turns") and #dialogs==0)
+    next_turn() draw()
+    assert(row.text:match("Next turn") and #dialogs==0)
+    r.characters_in_region=function()return list({}) end
+    next_turn() draw()
+    assert(row.text:find("An event will trigger when one of your Lords is in this region.",1,true))
+    move() draw()
+    assert(row.text:match("awaits your answer") and #dialogs==1)
+    site(1).host="challenger"
+    draw()
+    check("only an accepted duel reveals the Blood Dragon objective",
+          row.text:match("Defeat the Blood Dragon") and not row.text:match("event will trigger"))
+    leave()
+
     r=place("workshop")
     row=hover("decision_workshop")
-    assert(row.text:match("0/5"))
+    assert(row.text:find("A dilemma is triggered after 5 turns without recruiting artillery in this province (0/5).",1,true))
+    assert(row.text:find("icon_tooltip_available",1,true) and row.tooltip==nil)
     next_turn(4) troops(false) draw()
     assert(row.text:match("4/5"))
     local resolve_idle
@@ -3315,8 +4557,8 @@ if arg[1] == "tooltips" then
     next_turn() troops(true) resolve_idle() draw()
     assert(row.text:match("0/5") and #dialogs==0)
     next_turn(5) resolve_idle() draw()
-    check("Workshop timer resets on the last day and clears when the decision is due",
-          row.text:match("decision awaits") and #dialogs==1)
+    check("Workshop timer resets on the last day and hides the counter and eye when a decision is due",
+          row.text:match("decision awaits") and #dialogs==1 and row.tooltip=="" and not row.text:find("icon_tooltip_available",1,true))
     leave()
 
     r=place("akshina")

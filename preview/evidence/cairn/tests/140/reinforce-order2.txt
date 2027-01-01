@@ -1,0 +1,12 @@
+ENEMY 1071 wh3_main_combi_region_varenka_hills 728 531
+ALLY 1070 727 535 wh3_main_combi_region_varenka_hills
+UNIT wh3_dlc25_dwf_inf_doomseekers 8104 6.25
+UNIT wh_main_dwf_inf_slayers 8105 6.25
+BEFORE nil
+NORMAL 130 718 534 1071 728 531 true
+STATUS wh3_main_combi_region_karaz_a_karak 6 cairn wh3_main_combi_region_karaz_a_karak nil nil true nil nil 55699
+WHERE wh3_main_combi_region_varenka_hills 130 true false
+QUEUE 6 0 0 55699
+foreign 0
+ulu_contract ulu_cairn_muster=2.5
+GUARDS 3 0 TRAIT 0

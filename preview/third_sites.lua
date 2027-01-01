@@ -57,7 +57,25 @@ do
     local tombs = set("great_mortis_delta", "land_of_the_dead", "shifting_sands",
         "the_cracked_land", "crater_of_the_waking_dead")
     conditions.cask = function(r) return has_inn(r, false) end
-    conditions.cairn = function(r) return fought(state().slain or {}, r) end
+    local barred = set("wh_main_sc_chs_chaos", "wh3_main_sc_dae_daemons", "wh3_main_sc_kho_khorne",
+        "wh3_main_sc_nur_nurgle", "wh3_main_sc_tze_tzeentch", "wh3_main_sc_sla_slaanesh",
+        "wh_dlc03_sc_bst_beastmen", "wh_dlc08_sc_nor_norsca", "wh3_dlc23_sc_chd_chaos_dwarfs",
+        "wh2_main_sc_skv_skaven", third.grn)
+    function third.may_hold(race) return not barred[race] end
+    function third.record_loss(r)
+        local d = state()
+        d.slayer_provinces = d.slayer_provinces or {}
+        d.slayer_provinces[r:province_name()] = true
+    end
+    function third.migrate_losses()
+        local d = state()
+        for key in pairs(d.slain or {}) do
+            local r = cm:get_region(key)
+            if r and not r:is_null_interface() then third.record_loss(r) end
+        end
+        d.slain = nil
+    end
+    conditions.cairn = function(r) return (state().slayer_provinces or {})[r:province_name()] end
     conditions.gyro = function(r) return fought(state().flight or {}, r) end
     conditions.zoo = function(r)
         return (r:is_province_capital() or r:settlement():is_port()) and r:gdp() >= 1000

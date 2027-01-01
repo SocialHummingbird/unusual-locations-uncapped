@@ -17,7 +17,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "preview"))
 from check_art import REDRAW_PACK, before_redraw
-from events import DILEMMAS, INCIDENTS
+from events import DANCE_PICTURES, DILEMMAS, INCIDENTS
 from locations import LOCATIONS, OUTCOMES
 from package import ART, PORTRAIT, ROOT, catalogue, digest, ledger_icon, standards
 from pilot import (
@@ -34,7 +34,7 @@ from pilot import (
 from records import read_table
 
 PACK = ROOT / "dist-preview/uncapped_unusual_locations.pack"
-WORKS = {w.path: w for w in (*catalogue(), *standards(), ledger_icon())}
+WORKS = {w.path: w for w in (*catalogue(), *standards(), ledger_icon()) if w.batch <= 7}
 LOCAL = ROOT / "dist-preview/location-review"
 EXTRA = {GOAT_CARD: AGENT_CARD, next(w.path for w in WORKS.values() if w.width == 128): PORTRAIT}
 GROUPS = (
@@ -150,12 +150,16 @@ def check_bindings(packed):
         return mapping
 
     entries = (*LOCATIONS, *OUTCOMES)
-    require((len(LOCATIONS), len(OUTCOMES)) == (70, 302), "Location catalogue")
+    require((len(LOCATIONS), len(OUTCOMES)) == (71, 306), "Location catalogue")
     slots = index("slot_set_items", 0, 4)
     buildings = index("building_culture_variants", 0, 3)
     # The glass also has three auxiliary garrison slots and one variant for
     # every eligible reflection. They all use its original slot art.
     extra = {n: slots[n] for n in slots.keys() - {s.id for s in entries}}
+    # The owner’s empty recruitment slot is populated from script. Its
+    # visible icon is still the original cairn or oath belonging to the cult.
+    if "db/building_units_allowed_tables/uncapped_unusual_locations" in packed:
+        require(63772222 in extra and extra.pop(63772222) is None, "Cairn recruitment slot")
     require(extra == dict.fromkeys(range(63739960, 63739963), "ulu_empty_reflection_1"), "Mirror slots")
     glass = buildings.keys() - {f"ulu_{s.key}_1" for s in entries}
     require("ulu_empty_reflection_1" in glass and len(glass) > 1, "Empty reflection")
@@ -165,22 +169,25 @@ def check_bindings(packed):
             and buildings[key] == LOCATIONS[63].icon,
             key,
         )
+    special = {"clearing": "ulu_departed_clearing", "last_dance": "ulu_last_dance", "glade": "ulu_glade_remembrance"}
     for entry in entries:
         site = LOCATIONS[entry.id % 100 - 1]
         level = f"ulu_{entry.key}_1"
-        require(slots[entry.id] == level and buildings[level] == entry.icon == site.icon, entry.key)
-        require(f"ui/buildings/icons/{site.icon}.png" in packed, level)
+        require(slots[entry.id] == level and buildings[level] == entry.icon == special.get(entry.key, site.icon), entry.key)
+        require(f"ui/buildings/icons/{entry.icon}.png" in packed, level)
     intros = {f"intro_{s.key}": (s.key,) for s in LOCATIONS}
     owners = {entry.key: entry.icon for entry in entries}
     for name, keys, field in (("incidents", intros | INCIDENTS, 2), ("dilemmas", DILEMMAS, 4)):
         events = index(name, 1, field)
         require(len(events) == len(keys), name)
         for event, (slug, *_) in keys.items():
+            if name == "incidents":
+                slug = DANCE_PICTURES.get(event, slug)
             picture = events["ulu_" + event]
             require(picture == "all/" + owners[slug] and f"ui/eventpics/{picture}.png" in packed, event)
     print(
-        f"PASS  70 initial and 302 later buildings, {len(glass)} glass variants, "
-        f"70 discoveries, {len(INCIDENTS)} further incidents "
+        f"PASS  71 initial and {len(OUTCOMES)} later buildings, {len(glass)} glass variants, "
+        f"71 discoveries, {len(INCIDENTS)} further incidents "
         f"and {len(DILEMMAS)} dilemmas resolve to the intended designs."
     )
 
@@ -270,9 +277,23 @@ def audit(data, local):
     from locksmith import files as locksmith_files
     extra = {k: v for k, v in locksmith_files() if k.startswith("ui/")}
     require(len(extra) == 6 and not extra.keys() & redraw.keys(), "Locksmith artwork")
+    from wardancers import files as wardancer_files
+    troupe = {k: v for k, v in wardancer_files() if k.startswith("ui/")}
+    require(len(troupe) == 9 and not troupe.keys() & (redraw.keys() | extra.keys()), "Wardancer artwork")
+    from caskguard import files as caskguard_files
+    inn = {k: v for k, v in caskguard_files() if k.startswith("ui/")}
+    require(len(inn) == 2 and not inn.keys() & (redraw.keys() | extra.keys() | troupe.keys()), "Caskguard artwork")
+    from bellringers import files as bellringer_files
+    squadron = dict(bellringer_files())
+    require(len(squadron) == 1 and not squadron.keys() & (redraw.keys() | extra.keys() | troupe.keys() | inn.keys()),
+            "Bellringers artwork")
+    wreck = read_json(ART / "batch-08/requests.json")
+    additions = {w.path: w for w in catalogue() if w.number == 71}
+    ship = {key: (work.base / key).read_bytes() for key, work in additions.items()}
+    require(len(ship) == len(wreck) == 2 and {a["export"] for a in wreck} == ship.keys(), "Wreck designs")
     require({k: v for k, v in packed.items() if k.startswith("ui/")} ==
-            {k: v for k, v in redraw.items() if k.startswith("ui/")} | extra,
-            "Working artwork differs outside the Locksmith")
+            {k: v for k, v in redraw.items() if k.startswith("ui/")} | extra | troupe | inn | squadron | ship,
+            "Working artwork differs outside the Locksmith, Wardancer, Caskguard, Bellringers and Wreck reviews")
     check_bindings(packed)
     designs = check_archives(redraw)
     if local:
@@ -291,6 +312,22 @@ def audit(data, local):
         prior_records[key] = r
     locksmith = read_json(ART / "locksmith/requests.json")
     checks = []
+    for request in wreck:
+        work = additions[request["export"]]
+        inputs = request["inputs"]
+        icon = work.width == 74
+        prefix = "ui/buildings/icons/" if icon else "ui/eventpics/"
+        require(request["tool"] == "imagegen" and request["outcome"] == "select"
+                and request["transparent_background"] == icon, request["id"])
+        require(len({i["sha256"] for i in inputs}) >= 2 and all(
+            i["path"].startswith(prefix) for i in inputs), request["id"])
+        require(work.source == request["master"] and digest(work.base / work.source) == request["master_sha256"]
+                and sha256(ship[work.path]).hexdigest() == request["export_sha256"], request["id"])
+        with Image.open(BytesIO(ship[work.path])) as tile:
+            require(tile.size == (work.width, work.height), work.path)
+            if icon:
+                require(tile.getchannel("A").getextrema() == (0, 255), work.path)
+        checks.append({"inputs": [dict(i, internal=i["path"], role="vanilla") for i in inputs]})
     for request in locksmith:
         inputs = request["inputs"]
         prefix = "ui/units/icons/" if request["id"] == "locksmith" else "ui/battle ui/ability_icons/"
@@ -300,11 +337,36 @@ def audit(data, local):
                     and sha256(redraw[subject["path"]]).hexdigest() == subject["sha256"], "Pits painting")
         require(len(inputs) == 2 and all(i["path"].startswith(prefix) for i in inputs), request["id"])
         checks.append({"inputs": [dict(i, internal=i["path"], pack="ui.pack", role="vanilla") for i in inputs]})
+    dancers = read_json(ART / "wardancers/requests.json")
+    require({r["export"] for r in dancers} == troupe.keys(), "Wardancer exports")
+    for request in dancers:
+        inputs = request["inputs"]
+        prefix = request["export"].rsplit("/", 1)[0] + "/"
+        pack = "ui.pack"
+        if prefix == "ui/eventpics/all/":
+            prefix, pack = "ui/eventpics/wef/", "ui2.pack"
+            *inputs, original = inputs
+            require(original["path"] == "ui/eventpics/all/ulu_wardancers.png"
+                    and sha256(redraw[original["path"]]).hexdigest() == original["sha256"], "Troupe painting")
+        require(len(inputs) == 2 and all(i["path"].startswith(prefix) for i in inputs), request["id"])
+        checks.append({"inputs": [dict(i, internal=i["path"], pack=pack, role="vanilla") for i in inputs]})
+    for folder, exports in (("caskguard", inn), ("bellringers", squadron)):
+        records = read_json(ART / folder / "requests.json")
+        require({r["export"] for r in records} == exports.keys(), folder + " exports")
+        for request in records:
+            inputs = request["inputs"]
+            prefix = request["export"].rsplit("/", 1)[0] + "/"
+            require(len(inputs) == len({i["sha256"] for i in inputs}) == 3
+                    and all(i["path"].startswith(prefix) for i in inputs), request["id"])
+            require(digest(ART / folder / request["master"]) == request["master_sha256"]
+                    and sha256(exports[request["export"]]).hexdigest() == request["export_sha256"], request["id"])
+            checks.append({"inputs": [dict(i, internal=i["path"], pack="ui.pack", role="vanilla") for i in inputs]})
     refs = originals(data, [*attempts.values(), *prior_records.values(), *checks])
+    require(not {sha256(b).hexdigest() for b in (inn | squadron).values()}.intersection(refs.values()), "Original regiment art")
     for design in checks:
         for item in design["inputs"]:
             key = (item["pack"], item["internal"])
-            require(refs.get(key) == item["sha256"], f"Locksmith source {key}")
+            require(refs.get(key) == item["sha256"], f"Reference source {key}")
     require(not {sha256(b).hexdigest() for b in extra.values()}.intersection(refs.values()),
             "Unmodified reference in Locksmith artwork")
     selected = set()

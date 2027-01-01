@@ -1,0 +1,30 @@
+    -- The inn supplies recruitment rights. Stock, cooldown and fielded
+    -- regiments belong to the game, including after a loss of ownership.
+    local function caskguard(s, grant)
+        local f = cm:get_faction(s.owner)
+        if not f or f:is_null_interface() then return end
+        local unit = batch.pool_entry(f, third.caskguard)
+        if not grant then
+            if unit then cm:set_mercenary_pool_unit_scripted_capacity_bonus(unit, -1, "ulu_caskguard") end
+            cm:remove_effect_bundle("ulu_caskguard", s.owner)
+            return
+        end
+        if not s.caskguard then
+            -- An existing Rest can still have the old two-seat counter.
+            -- Forget only the hiring ledger, never the units it supplied.
+            clear(s, "contract")
+            s.hired = nil
+            if unit then cm:set_mercenary_pool_unit_scripted_capacity_bonus(unit, 0, "ulu_caskguard") end
+            s.caskguard = true
+        end
+        if not unit then
+            cm:add_unit_to_faction_mercenary_pool(f, third.caskguard, "wh_dlc04_emp_units_of_renown_pool",
+                1, 100, 1, 0.1, "", "", "", true, third.caskguard)
+        end
+        if not f:has_effect_bundle("ulu_caskguard") then
+            local rank = cm:create_new_custom_effect_bundle("ulu_caskguard")
+            rank:set_duration(0)
+            rank:add_effect("ulu_caskguard_rank", "faction_to_faction_own", 9)
+            cm:apply_custom_effect_bundle_to_faction(rank, f)
+        end
+    end

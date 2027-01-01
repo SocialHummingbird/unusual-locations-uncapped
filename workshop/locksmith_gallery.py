@@ -26,7 +26,7 @@ def build():
             source = gallery.PITS / dest.name if name == "gallery/ulu-ror-11.png" else gallery.GALLERY / name
             shutil.copyfile(source, dest)
             assert source.read_bytes() == dest.read_bytes()
-    copy = (gallery.HERE / gallery.OFFLINE).read_bytes()
+    copy = (gallery.GALLERY / gallery.OFFLINE).read_bytes()
     assert b"the six Regiments" in copy
     (FOLDER / gallery.OFFLINE).write_bytes(copy)
     page = gallery.html(copy, folder=FOLDER, origin=ORIGIN, revisions=UPDATES, edition="Local preview")

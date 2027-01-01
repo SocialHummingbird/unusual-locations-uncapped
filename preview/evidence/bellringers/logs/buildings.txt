@@ -1,0 +1,94 @@
+dy_cost 1048 985 70 29 1000 standard
+button_remove 1119 971 55 55  active
+
+GAME before-tower-price turn 1 wh_main_emp_empire gold 117000 phase gyro reserve nil repaired nil activated nil
+OWNER wh_main_emp_empire old false rank false
+ulu_aviation ulu_gyro_charge=1
+COUNT 0
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+GAME after-tower-price turn 1 wh_main_emp_empire gold 116000 phase nil reserve nil repaired nil activated nil
+OWNER wh_main_emp_empire old false rank false
+COUNT 0
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+SIEGE20 setup 1 wh3_main_combi_region_altdorf false gyro nil nil ulu_aviation[ulu_gyro_charge=1]
+BODIES20 16 1600 -
+CHARGE ulu_gyro_charge 1 region_to_force_own_regionwide_if_garrison
+GAME defend-tower-site turn 1 wh_main_emp_empire gold 117000 phase gyro reserve nil repaired nil activated nil
+OWNER wh_main_emp_empire old false rank false
+ulu_aviation ulu_gyro_charge=1
+COUNT 0
+LORD 122 wh3_main_combi_region_grunburg false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+BATTLE20 siege 1 wh3_main_combi_region_altdorf settlement_standard true true false false false
+FORCE20 siege attacker 1 1069 952 wh_main_chs_chaos_qb1 14
+FORCE20 siege defender 1 1061 434 wh_main_emp_empire 16
+SIEGE20 siege 1 wh3_main_combi_region_altdorf true gyro nil nil ulu_aviation[ulu_gyro_charge=1]
+BODIES20 16 1600 -
+GAME defend-tower-siege turn 1 wh_main_emp_empire gold 117000 phase gyro reserve nil repaired nil activated nil
+OWNER wh_main_emp_empire old false rank false
+ulu_aviation ulu_gyro_charge=1
+COUNT 0
+LORD 122 wh3_main_combi_region_grunburg false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+dy_cost 1048 985 70 29 1000 standard
+button_remove 1119 971 55 55  active
+dy_cost 1500 985 70 29 250 standard
+button_remove 1571 971 55 55  active
+
+GAME before-field-price turn 18 wh_main_emp_empire gold 134566 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 3
+REGIMENT 1067 ulu_dwf_veh_bellringers 8116 rank 9 hp 100
+
+GAME after-field-price turn 18 wh_main_emp_empire gold 133566 phase nil reserve nil repaired nil activated nil
+OWNER wh_main_emp_empire old false rank false
+RIGHTS ulu_dwf_veh_bellringers -1
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 3
+REGIMENT 1067 ulu_dwf_veh_bellringers 8116 rank 9 hp 100
+
+GAME field-removed turn 18 wh_main_emp_empire gold 133566 phase nil reserve nil repaired nil activated nil
+OWNER wh_main_emp_empire old false rank false
+RIGHTS ulu_dwf_veh_bellringers -1
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 3
+REGIMENT 1067 ulu_dwf_veh_bellringers 8116 rank 9 hp 100
+
+SIEGE20 setup 2 wh3_main_combi_region_altdorf false airfield nil nil ulu_aviation[ulu_gyro_charge=1]
+BODIES20 16 1600 -
+CHARGE ulu_gyro_charge 1 region_to_force_own_provincewide
+GAME defend-field-site turn 2 wh_main_emp_empire gold 118486 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_grunburg false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+BATTLE20 siege 2 wh3_main_combi_region_altdorf settlement_standard true true false false false
+FORCE20 siege attacker 1 1070 952 wh_main_chs_chaos_qb1 14
+FORCE20 siege defender 1 1061 434 wh_main_emp_empire 16
+SIEGE20 siege 2 wh3_main_combi_region_altdorf true airfield nil nil ulu_aviation[ulu_gyro_charge=1]
+BODIES20 16 1600 -
+GAME defend-field-siege turn 2 wh_main_emp_empire gold 118486 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_grunburg false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 2

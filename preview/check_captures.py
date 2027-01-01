@@ -5,7 +5,9 @@ The campaign UI scales the 74px icon to a different size at each setting.
 Use the middle of the picture, excluding its frame and the parchment edge.
 """
 
-from collections import Counter
+from collections import Counter, defaultdict
+from dataclasses import replace
+from functools import cache
 from pathlib import Path
 import re
 
@@ -71,7 +73,7 @@ def check(scale, part, *, evidence=root, pilot=None, sites=(), logged=False):
     stems = []
     targets = []
     directory = "ui/eventpics/all" if part == "events" else "ui/buildings/icons"
-    for i, s in enumerate(LOCATIONS, 1):
+    for i, s in enumerate(LOCATIONS[:70], 1):  # r2.7 and r2.8 predate the Wreck.
         stem = f"{i:02}-{s.key}"
         stems.append(stem)
         path = Path(directory) / (s.icon + ".png")
@@ -120,10 +122,35 @@ def check(scale, part, *, evidence=root, pilot=None, sites=(), logged=False):
 TRAINING = (9, 16, 19, 33, 35, 36, 41, 43, 46, 55, 63, 69)
 
 
+@cache
+def archived_sites():
+    """Read the titles and garrisons seen in the r2.9 campaign captures."""
+    from check_preview import read_table, read_text, scripts
+
+    archive = repo / "dist-preview/r2.9/uncapped_unusual_locations.pack"
+    table = "armed_citizenry_units_to_unit_groups_junctions"
+    files = dict(scripts(archive, 3, re.compile(f"(text/|db/{table}_tables/).*")))
+    labels = read_text(files["text/db/uncapped_unusual_locations.loc"])
+    units = defaultdict(list)
+    for _, _, unit, level in read_table(files[f"db/{table}_tables/uncapped_unusual_locations"], table):
+        units[level].append(unit)
+
+    def previous(site):
+        chain = "ulu_" + site.key
+        return replace(site, name=labels["building_chains_encyclopedia_name_" + chain],
+                       group=labels["building_chains_chain_tooltip_" + chain],
+                       units=tuple(units[chain + "_1"]))
+
+    initial = tuple(previous(s) for s in LOCATIONS[:70])
+    variants = tuple(previous(s) for s in OUTCOMES if "building_chains_encyclopedia_name_ulu_" + s.key in labels)
+    return initial, variants
+
+
 def check_training_panels(scale):
-    """Check the entire campaign panel, not just the artwork inside it."""
+    """Check the complete historical campaign panel."""
+    initial, variants = archived_sites()
     base = repo / "preview/evidence/native" / str(scale)
-    records = {f"{i.id % 100:02}-{i.key}": i for i in (*LOCATIONS, *OUTCOMES)
+    records = {f"{i.id % 100:02}-{i.key}": i for i in (*initial, *variants)
                if i.id % 100 in TRAINING}
     for alias, original in {
         "09-coach-two": "09-coach", "16-idle4": "16-workshop", "19-duel": "19-dragon",

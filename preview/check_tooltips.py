@@ -8,7 +8,7 @@ from check_art import REDRAW_PACK
 from locations import ALIGNMENT, ATTRITION, EFFECTS, LOCATIONS, OUTCOMES, TRAINING
 from records import read_table
 from tooltips import EXPENSIVE, SCOPE
-from events import DILEMMAS
+from events import BUNDLES, DILEMMAS, add_bundles
 from exchange import STANDARDS
 import check_native as native
 import ledger
@@ -19,6 +19,202 @@ EVENT = "wh3_main_minor_cults_chance_of_event_dummy"
 # The native effect is signed. Its amount is added to each corruption type.
 REDUCTION = "wh3_main_effect_corruption_reduction_buildings"
 CORRECTIONS = {"ulu_pilgrims_1": 2, "ulu_chapel_1": 2, "ulu_charter_lzd_1": 8}
+VAMPIRIC = "wh3_main_effect_corruption_vampiric_buildings"
+CRYPT_TARGETS = {
+    "wh_main_faction_political_diplomacy_mod_empire": ("ulu_crypt_empire", "wh_main_sc_emp_empire"),
+    "wh_dlc05_faction_political_diplomacy_mod_bretonnia": ("ulu_crypt_bretonnia", "wh_main_sc_brt_bretonnia"),
+    "wh3_main_faction_political_diplomacy_mod_kislev": ("ulu_crypt_kislev", "wh3_main_sc_ksl_kislev"),
+}
+
+
+def add_sotek_review(old, additions):
+    """The fourth Pit uses the same building and settlement settings as stage three."""
+    def fourth(value):
+        if isinstance(value, str):
+            return value.replace("ulu_sotek3", "ulu_sotek4").replace("63732215", "63732315")
+        return 63732315 if value == 63732215 else value
+
+    for name in ("building_superchains", "building_chains", "building_chain_availability_sets",
+                 "building_chain_set_items", "building_set_to_building_junctions", "building_levels",
+                 "building_culture_variants", "settlement_type_to_building_chains_junctions",
+                 "armed_citizenry_unit_groups", "building_level_armed_citizenry_junctions",
+                 "slot_sets", "slot_set_items"):
+        rows = read_table(old[f"db/{name}_tables/uncapped_unusual_locations"], name)
+        extra = [tuple(map(fourth, row)) for row in rows if any(fourth(v) != v for v in row)]
+        assert extra, name
+        additions.setdefault(name, []).extend(extra)
+    additions["armed_citizenry_units_to_unit_groups_junctions"].extend(
+        (637323150 + i, 2000, unit, "ulu_sotek4_1") for i, unit in enumerate(
+            ["wh2_dlc12_lzd_inf_skink_red_crested_0"] * 3 + ["wh2_main_lzd_cha_skink_chief_0"]))
+    additions["units_to_groupings_military_permissions"].append(
+        ("wh2_main_lzd_cha_skink_chief_0", "wh3_main_rogue_minor_cults"))
+    additions["effects"].append(
+        ("ulu_tip_sotek_adjacent", "corruption_skaven.png", 3, "corruption_skaven.png", "campaign", True))
+    additions["building_effects_junction"].extend([
+        ("ulu_sotek3_1", "ulu_tip_sotek_adjacent", SCOPE, 1, 1, 0, ""),
+        ("ulu_sotek4_1", "ulu_tip_sacrifice", SCOPE, 1, 1, 0, ""),
+        ("ulu_sotek4_1", "ulu_tip_sotek_adjacent", SCOPE, 1, 1, 0, "")])
+
+
+def check_local_reviews(root, files, scripts, script, read_text):
+    """Limit the edits since r2.10 to the eight reviewed locations, 12–19."""
+    pack = root / "dist-preview/r2.10/uncapped_unusual_locations.pack"
+    assert sha256(pack.read_bytes()).hexdigest() == "02d516ddc193b70078864706375a108d57788236089e167a0067a50676362881"
+    old = dict(scripts(pack, 3, re.compile(".*")))
+    loc = "text/db/uncapped_unusual_locations.loc"
+    subcultures = "effect_bonus_value_subculture_junctions"
+    assert old.keys() | {f"db/{subcultures}_tables/uncapped_unusual_locations"} == files.keys()
+    level = "ulu_roost_1"
+    unit = "wh3_dlc24_cth_inf_onyx_crowmen"
+    ranks = {"ulu_tip_crowmen": 2, "ulu_tip_spies": 6, "ulu_tip_scattered": 105, "ulu_tip_crow": 106}
+    additions = {
+        # The Workshop's two eye details now follow the new effect order.
+        "effects_additional_tooltip_details": [],
+        "dilemmas": [],
+        "effect_bundles": [("ulu_temple_road", "", "The Temple Road", "force", 1, "books_of_nagash.png", False, False, True)],
+        subcultures: [("diplomatic_mod", key, race) for key, race in CRYPT_TARGETS.values()],
+        "effects": [
+            ("ulu_tip_no_corpses", "corruption_vampiric.png", 3, "corruption_vampiric.png", "campaign", True),
+            *((key, "diplomacy.png", i, "diplomacy.png", "campaign", True)
+              for i, (key, _) in enumerate(CRYPT_TARGETS.values(), 106))],
+        "building_effects_junction": [("ulu_garden_1", "ulu_tip_no_corpses", SCOPE, 1, 1, 0, "")],
+        "armed_citizenry_unit_groups": [(level,)],
+        "armed_citizenry_units_to_unit_groups_junctions": [(637320130+i, 2000, unit, level) for i in range(2)],
+        "building_level_armed_citizenry_junctions": [(level, 63732013, level)],
+        "incidents": [(False, "ulu_feather_wounded", "all/ulu_moon_roost", True, "Event", None, False, None, 1, False)],
+        "cdir_events_incident_option_junctions": [
+            (63733242, "ulu_feather_wounded", "GEN_TARGET_MODEL", None, "default"),
+            (63733243, "ulu_feather_wounded", "VAR_CHANCE", "100", "default")],
+        # Crowmen already have permission from the mirror garrison.
+        "units_to_groupings_military_permissions": [],
+    }
+    add_sotek_review(old, additions)
+    changed_tables = set(additions)
+    assert {p for p in files if old.get(p) != files[p]} == {loc, script} | {
+        f"db/{name}_tables/uncapped_unusual_locations" for name in changed_tables}
+    for name in changed_tables:
+        path = f"db/{name}_tables/uncapped_unusual_locations"
+        rows = read_table(old[path], name) if path in old else []
+        if name == "building_levels":
+            rows = [(*row[:4], 4 * 5000, *row[5:]) if row[0] == "ulu_dragon_1" else row for row in rows]
+        elif name == "dilemmas":
+            rows = [(row[0], row[1], DILEMMAS[row[1][4:]][2], *row[3:])
+                    if row[1] in ("ulu_dragon", "ulu_dragon_no1") else row for row in rows]
+        if name == "effects":
+            priorities = {**ranks, "ulu_tip_cohorts_sotek3": 4,
+                          "ulu_tip_munitions": 2, "ulu_tip_decision_workshop": 4,
+                          "ulu_tip_raided": 4, "ulu_tip_training": 5}
+            rows = [(k, icon, priorities.get(k, rank), *rest) for k, icon, rank, *rest in rows]
+        elif name == "building_effects_junction":
+            original = (level, *EFFECTS["cathay"], 5, 5, 0, "")
+            rows[rows.index(original)] = (level, *EFFECTS["cathay"], 10, 10, 0, "")
+            # Only swap the presentation records. Keep each original value, scope and condition.
+            swaps = {("ulu_garden_1", VAMPIRIC): VAMPIRIC + "_bad",
+                     ("ulu_crypt_1", VAMPIRIC + "_bad"): VAMPIRIC}
+            swaps.update({("ulu_crypt_1", old_key): key for old_key, (key, _) in CRYPT_TARGETS.items()})
+            rows = [(site, swaps.get((site, key), key), *rest) for site, key, *rest in rows]
+        assert Counter(read_table(files[path], name)) == Counter(rows + additions.get(name, [])), name
+    def outside_reviews(lua):
+        # Compare the rest of the campaign, including the shared discovery
+        # and owner-turn guards. The Pit's battle eligibility code must stay identical.
+        body = re.sub(rb"(?m)^[ \t]*--[^\n]*\n", b"", gameplay(lua))
+        body = re.sub(rb"local function sacrifice\(s, region\).*?local function reveal\(",
+                      b"local function reveal(", body, count=1, flags=re.S)
+        body = body.replace(b"sotek4=true,", b"").replace(b'slots.sotek4 = "wh3_main_slot_set_minor_cult_63732315"', b"")
+        body = re.sub(rb"(?:function batch\.crow_chance|local function crowmen)\(.*?local function safe_house",
+                      b"local function safe_house", body, count=1, flags=re.S)
+        body = body.replace(b'for key, report in pairs(state().feathers or {}) do common.set_context_value(key, report) end', b"")
+        body = body.replace(b"roost=true,", b"", 1).replace(b"crowmen(s, r)", b"crowmen(r)")
+        body = body.replace(b'if kind == "muster" or kind == "roost" then', b'if kind == "muster" then')
+        body = body.replace(b'if s.kind == "roost" then s.crowmen = true end', b"")
+        body = body.replace(b'if s.kind == "roost" and not s.crowmen then s.crowmen = transform(s, "roost") end', b"")
+        body = re.sub(rb'local road_effect = .*?local function movement\(', b'local function movement(', body, count=1, flags=re.S)
+        body = body.replace(b'if s.kind == "manann" then batch.upgrade_temple(s) end', b"")
+        body = body.replace(b'toggle(c, "temple_road")', b'toggle(c, "passage")')
+        body = body.replace(b'local key = temple and "temple_road" or "toll"', b"")
+        body = body.replace(b'local effects = temple and road_effect or {{"wh_main_effect_force_all_campaign_movement_range", -50}}', b"")
+        body = body.replace(b'toggle(c, key, here and effects)',
+                            b'toggle(c, temple and "passage" or "toll", here and { '
+                            b'{"wh_main_effect_force_all_campaign_movement_range", temple and 30 or -50}})')
+        # Only the temple's sea lookup changed. Keep the Beacon and the coverage map in the comparison.
+        body = re.sub(rb'function batch\.sheltered\(lord\).*?local coast = waters',
+                      b'function batch.sheltered(lord) local coast = waters', body, count=1, flags=re.S)
+        body = body.replace(b"local challenge_wait = 3\n", b"")
+        body = re.sub(rb"function batch\.challenge_left\(s\).*?function batch\.arrival\(",
+                      b"function batch.arrival(", body, count=1, flags=re.S)
+        body = body.replace(b"batch.challenge_left(s) == 0 and c:faction()", b"s.started < cm:turn_number() and c:faction()")
+        body = body.replace(b"batch.challenge_left(s) == 0 and present(r)", b"present(r)")
+        return body.split()
+    assert b"local idle_limit, endowment, tithe = 5, 3000, 2500" in files[script]
+    expected_script = old[script].replace(b"idle_limit, endowment, tithe = 5, 1000,", b"idle_limit, endowment, tithe = 5, 3000,")
+    assert outside_reviews(expected_script) == outside_reviews(files[script])
+    before, after = read_text(old[loc]), read_text(files[loc])
+    garden_labels = {"effects_description_" + key for key, _ in CRYPT_TARGETS.values()}
+    garden_labels.add("effects_description_ulu_tip_no_corpses")
+    pit_labels = {k.replace("ulu_sotek3", "ulu_sotek4") for k in before if k.startswith("building_") and "ulu_sotek3" in k}
+    pit_labels.add("effects_description_ulu_tip_sotek_adjacent")
+    temple_labels = {"effect_bundles_localised_" + field + "_ulu_temple_road" for field in ("title", "description")}
+    assert after.keys() == before.keys() | garden_labels | pit_labels | temple_labels | {"ulu_feather_killed", "ulu_feather_wounded",
+        "incidents_localised_title_ulu_feather_wounded", "incidents_localised_description_ulu_feather_wounded"}
+    for key in ("ulu_feather", "ulu_feather_wounded"):
+        assert after["incidents_localised_title_" + key] == "A Feather on the Pillow"
+        assert key + "_%d" in after["incidents_localised_description_" + key]
+    changed = {k for k in before if before[k] != after[k]}
+    assert "All armies in this province" in after["campaign_payload_ui_details_description_ulu_capsFIRST"]
+    assert "Spellcasters you recruit in this province" in after["campaign_payload_ui_details_description_ulu_capsFIRST"]
+    assert "Five Squig Herds replace the Fanatics" in after["campaign_payload_ui_details_description_ulu_capsSECOND"]
+    expected = {"incidents_localised_description_ulu_intro_caps"}
+    expected.update("effects_description_ulu_tip_" + key for key in
+                    ("decision_caps", "miscast_caps", "miscast_growers", "taste"))
+    for choice in ("FIRST", "SECOND"):
+        payload = "campaign_payload_ui_details_description_ulu_caps" + choice
+        title = "cdir_events_dilemma_choice_details_localised_choice_title_ulu_caps" + choice
+        expected.update((payload, title))
+        assert after[payload] == after[title]
+    notices = {"effects_description_" + key for key in ranks}
+    notices.update({"effects_additional_tooltip_details_localised_description_ulu_tip_crow",
+                    "incidents_localised_description_ulu_intro_roost"})
+    expected.update(notices)
+    expected.add("incidents_localised_description_ulu_feather")
+    expected.update({"incidents_localised_description_ulu_intro_garden", "effects_description_ulu_tip_morr",
+                     "effects_description_ulu_tip_bodies", "effects_additional_tooltip_details_localised_description_ulu_tip_morr"})
+    expected.update({"incidents_localised_title_ulu_intro_sotek", "incidents_localised_description_ulu_intro_sotek",
+                     "effects_description_ulu_tip_sacrifice", "effects_additional_tooltip_details_localised_description_ulu_tip_sacrifice"})
+    for suffix in ("", "2", "3"):
+        expected.update({"building_chains_encyclopedia_name_ulu_sotek" + suffix,
+                         "building_culture_variants_name_ulu_sotek" + suffix + "_1wh2_main_rogue",
+                         "effects_description_ulu_tip_cohorts_sotek" + suffix})
+    expected.update({"building_chains_chain_tooltip_ulu_workshop", "building_chains_chain_tooltip_ulu_guild",
+                     "cdir_events_dilemma_choice_details_localised_choice_label_ulu_workshopFIRST"})
+    for key in ("range", "decision_workshop"):
+        expected.update({"effects_description_ulu_tip_" + key,
+                         "effects_additional_tooltip_details_localised_description_ulu_tip_" + key})
+    expected.update("effects_description_ulu_tip_" + key for key in ("expose", "kislev", "raided", "training"))
+    expected.update({"incidents_localised_description_ulu_intro_akshina",
+                     "effects_additional_tooltip_details_localised_description_ulu_tip_training"})
+    expected.update({"incidents_localised_description_ulu_intro_manann",
+                     "effects_additional_tooltip_details_localised_description_ulu_tip_shelter"})
+    expected.update("effects_description_ulu_tip_" + key for key in ("tides", "shelter", "port"))
+    expected.update({"building_chains_encyclopedia_description_ulu_dragon",
+                     "building_short_description_texts_short_description_ulu_dragon_1",
+                     "incidents_localised_description_ulu_intro_dragon",
+                     "effects_description_ulu_tip_tithe", "effects_description_ulu_tip_challenge"})
+    for kind in ("dragon", "dragon_no1"):
+        expected.update({"dilemmas_localised_description_ulu_" + kind,
+                         "campaign_payload_ui_details_description_ulu_" + kind + "FIRST",
+                         "cdir_events_dilemma_choice_details_localised_choice_title_ulu_" + kind + "FIRST"})
+    assert expected == changed, expected ^ changed
+    assert after["incidents_localised_description_ulu_intro_roost"] == (
+        "At sundown the watch counted the gargoyles on the governor’s roof.\n\nOne of the gargoyles counted the watch.")
+    assert "including yours" in after["effects_description_ulu_tip_spies"]
+    assert "−40%% in this region" in after["effects_description_ulu_tip_crowmen"]
+    assert "sacked" in after["effects_description_ulu_tip_scattered"]
+    eye = after["effects_additional_tooltip_details_localised_description_ulu_tip_crow"]
+    assert "+1% chance for each additional enemy Hero in your territory, up to 10%" in eye
+    for key in notices:
+        assert not re.search(r"assassin|pillow|feather|kill|immortal|slain|wound.{0,8} (?:for|5|five)", after[key], re.I)
+    print("PASS  Locations 12–19 against r2.10, retained all other sites, illustrations and discovery rules")
+    return old
 
 
 def check_crown_review(root, files, scripts, read_text):
@@ -183,10 +379,9 @@ def check_main_notices(effects, texts, tables, script):
         assert all(word.lower() in row.lower() for word in terms), (place, key, terms, row)
         return row
 
-    # Every new trait must be accounted for. A future choice may hint at a
-    # trait, but its name and the alternative rewards belong in the dilemma.
+    # Explain traits on buildings that already grant them. Keep the Caverns'
+    # recruitment reward off the starting building until the player decides.
     automatic = {
-        "ulu_hunter": ("cairn", "hunt_prize", "Lord", "destroy"),
         "ulu_tamer": ("zoo", "escape_prize", "Lord", "destroy"),
         "ulu_bird": ("loft", "pigeon_hero", "Heroes", "province", "Pigeon Bomb"),
         "ulu_mad_cap_taste": ("growers", "taste", "spellcasters", "province", "miscast"),
@@ -208,7 +403,7 @@ def check_main_notices(effects, texts, tables, script):
     main("footprint","stamp","3%","1%","tier-zero")
     main("chains","break_chains","5%","ten turns","immunity")
     teaching = {"ulu_" + trait for trait in native.LESSONS}
-    assert automatic.keys() | choices.keys() | seven | teaching == {row[0] for row in tables["character_traits"]}
+    assert automatic.keys() | choices.keys() | seven | teaching | {"ulu_hunter"} == {row[0] for row in tables["character_traits"]}
     for kind, phase, lord, hero in native.TEACHERS:
         keys = {"coach": "vigil_training", "workshop": "range", "nest": "wyvern_training",
                 "ice": "mammoth_training", "range": "gun_damage", "pilgrims": "chapel_training",
@@ -219,19 +414,42 @@ def check_main_notices(effects, texts, tables, script):
         eye = texts["effects_additional_tooltip_details_localised_description_ulu_tip_" + key]
         for role, lesson in (("Lord", lord), ("Hero", hero)):
             if lesson:
-                assert role in row and native.LESSONS[lesson].title in row + eye, (phase, lesson)
+                assert role in row, (phase, role)
+                reveal = native.LESSONS[lesson].title in row + eye
+                assert reveal == (kind != "workshop"), (phase, lesson)
     for trait, (place, key, *terms) in automatic.items():
         name = texts["character_trait_levels_onscreen_name_" + trait]
         main(place, key, name, "trait", *terms, condition="SkavenCorruption100" if place == "burrow" else "")
+    assert "hunt_prize" not in effects("cairn") and "hunt" not in effects("oath")
+    main("cairn", "hunt", "Win a battle in this province to trigger an event.")
+    for phase in ("cairn", "oath"):
+        main(phase, "slayers", "local recruitment of Slayers")
+        main(phase, "slayer_rank", "+5 recruit rank")
     for trait, (place, key, who) in choices.items():
-        row = main(place, key, "trait", "dilemma", who)
+        if trait == "ulu_toast":
+            row = main(place, key, who, "in this region", "event next turn")
+            assert not any(s in row.lower() for s in ("trait", "regeneration", "psychology"))
+            assert "Regeneration" in texts["campaign_payload_ui_details_description_ulu_caskFIRST"]
+        else:
+            row = main(place, key, "trait", "dilemma", who)
         assert texts["character_trait_levels_onscreen_name_" + trait] not in row
     for phase in ("field1", "field2", "field3", "field4"):
         main(phase, "pyre", "Keeper of the Pyre")
     for phase in ("oath", "barrow", "chapter", "rest", "quarter", "consecrated"):
         assert not set(effects(phase)).intersection({"hunt_prize", "pyre", "decision_residence",
                                                     "decision_cask", "convoy", "voice"})
-    main("caps", "decision_caps", "spellcasters", "trait", condition="ulu_surplus_four")
+    assert texts["incidents_localised_description_ulu_intro_caps"] == (
+        "The Night Goblin selling Mad Caps at the mouth of the cavern swears they’re perfectly safe.\n\n"
+        "His assistant has just gone through a wall.")
+    assert texts["building_effect_context_expressions_display_text_ulu_surplus_four"] == "When population surplus is 4 or more"
+    for place, amount in (("caps", 20), ("growers", 40)):
+        main(place, "magic_" + place, f"+{amount}", "all armies in this province")
+        main(place, "miscast_" + place, f"+{amount}%", "all spellcasters in armies in this province")
+    assert all("decision_caps" not in effects(k) for k in ("growers", "squigs"))
+    assert not any("effects_additional_tooltip_details_localised_description_ulu_tip_" + k in texts
+                   for k in effects("caps"))
+    main("growers", "taste", "you recruit in this province", "permanent", "+10", "+5%")
+    print("PASS  Caverns state the threshold, only the retained growers advertise the trait")
     # Vanilla traits have no entry in the mod's character_traits table. Check
     # the campaign script as well so a new one needs a corresponding notice.
     vanilla = set(re.findall(r"\bwh\w+_trait_\w+\b", script.decode()))
@@ -243,7 +461,7 @@ def check_main_notices(effects, texts, tables, script):
     main("inn","yarn","−15","+15","each turn")
     main("stromfels", "blessing", "start of your turn", "one of your Lords", "this province", "traits associated with this location")
     main("stromfels", "departure", "This location will then be removed")
-    main("akshina", "training", "trait", "Assassin Training", *(f"{p}%" for p in TRAINING))
+    main("akshina", "training", "gain a trait", "start of your turn", *(f"{p}%" for p in TRAINING))
     warning = main("observatory", "alignment", "An Unfortunate Alignment", f"{ALIGNMENT}% chance at the start of your turn",
                    "Tzeentch corruption to surge", "Lords in this region", "negative trait")
     assert warning.count("%") == 1 and "province" not in warning and "50" not in warning
@@ -295,14 +513,221 @@ def check_main_notices(effects, texts, tables, script):
     print("PASS  Main building rows cover all custom traits and the three vanilla trait sources")
 
 
+def check_garden(tables, texts, vanilla):
+    """Both versions benefit their own settlement. Compare the actual bonus targets with WH3."""
+    bonuses = "effect_bonus_value_pooled_resource_factor_junctions"
+    factors = read_table(vanilla[bonuses], bonuses)
+    diplomacy = "effect_bonus_value_subculture_junctions"
+    relations = read_table(vanilla[diplomacy], diplomacy)
+    by_key = {r[0]: r for r in read_table(vanilla["effects"], "effects") + tables["effects"]}
+    for key, positive in ((VAMPIRIC, True), (VAMPIRIC + "_bad", False)):
+        assert by_key[key][-1] is positive
+        assert [r for r in factors if r[1] == key] == [
+            ("base_amount", key, "wh3_main_corruption_vampiric_factor_buildings")]
+    for (original, (key, race)), name in zip(CRYPT_TARGETS.items(), ("Empire", "Bretonnian", "Kislev"), strict=True):
+        assert [r for r in relations if r[1] == original] == [("diplomatic_mod", original, race)]
+        assert ("diplomatic_mod", key, race) in tables[diplomacy] and by_key[key][-1]
+        assert texts["effects_description_" + key] == f"Diplomatic relations: %+n with all {name} factions"
+    for level, order in (
+        ("ulu_garden_1", ["ulu_tip_morr", "ulu_tip_no_corpses", VAMPIRIC + "_bad"]),
+        ("ulu_crypt_1", ["ulu_tip_bodies", VAMPIRIC, "wh3_main_effect_corruption_vampiric_adjacent_provinces",
+                         "ulu_crypt_empire", "ulu_crypt_bretonnia", "ulu_crypt_kislev"]),
+    ):
+        assert Counter(r[1] for r in tables["building_effects_junction"] if r[0] == level) == Counter(order)
+        ranks = [by_key[key][2] for key in order]
+        assert ranks == sorted(set(ranks))
+    assert texts["incidents_localised_description_ulu_intro_garden"] == (
+        "This morning the priests of Morr received a complaint about an error in the burial register.\n\n"
+        "It was signed by the deceased.")
+    for key, text in (("morr", "Raise Dead is unavailable in this region."),
+                      ("no_corpses", "Battles fought in this region yield no Corpses."),
+                      ("bodies", "+100 Corpses per turn (this province)")):
+        assert texts["effects_description_ulu_tip_" + key] == f"[[col:green]]{text}[[/col]]"
+    assert texts["effects_additional_tooltip_details_localised_description_ulu_tip_morr"] == (
+        "The priests of Morr prevent armies of the Vampire Counts and Vampire Coast from raising the dead here.")
+    print("PASS  Garden and crypt wording, priorities, colours, corruption sources and diplomatic targets")
+
+
+def check_sotek(tables, texts, vanilla):
+    title = "A Sacrificial Pit of Sotek"
+    assert texts["incidents_localised_title_ulu_intro_sotek"] == title
+    assert texts["incidents_localised_description_ulu_intro_sotek"] == (
+        "The Skaven have sent an envoy to demand the return of their chieftain.\n\n"
+        "The priests of Sotek have asked which part.")
+    assert texts["effects_additional_tooltip_details_localised_description_ulu_tip_sacrifice"] == (
+        "A sacrifice is made whenever a Skaven army is defeated in this or an adjacent province.")
+    assert texts["effects_description_ulu_tip_sacrifice"] == (
+        "[[col:green]]Skaven corruption −30 per sacrifice (local province)[[/col]]")
+    assert texts["effects_description_ulu_tip_sotek_adjacent"] == (
+        "[[col:green]]Skaven corruption −20 per sacrifice (adjacent provinces)[[/col]]")
+    chief = "wh2_main_lzd_cha_skink_chief_0"
+    units = "armed_citizenry_units_to_unit_groups_junctions"
+    assert any(row[2] == chief for row in read_table(vanilla[units], units))
+    ranks = {k: rank for k, _, rank, *_ in tables["effects"]}
+    for stage, key in enumerate(("sotek", "sotek2", "sotek3", "sotek4"), 1):
+        chain, level = "ulu_" + key, "ulu_" + key + "_1"
+        assert texts["building_chains_encyclopedia_name_" + chain] == title
+        assert texts["building_culture_variants_name_" + level + "wh2_main_rogue"] == title
+        assert texts["building_chains_chain_tooltip_" + chain] == "Cult of Sotek"
+        story = texts["building_short_description_texts_short_description_" + level]
+        assert ("Skink Chief" in story) == (stage == 4)
+        roster = [row[2] for row in tables[units] if row[3] == level]
+        expected = ["wh2_dlc12_lzd_inf_skink_red_crested_0"] * min(3, stage)
+        assert roster == expected + ([chief] if stage == 4 else [])
+        visible = ["ulu_tip_sacrifice"]
+        if stage >= 3:
+            visible.append("ulu_tip_sotek_adjacent")
+        if stage < 4:
+            visible.append("ulu_tip_cohorts_" + key)
+            assert texts["effects_description_" + visible[-1]] == f"[[col:yellow]]Sacrifices made {stage}/4.[[/col]]"
+        assert sorted((row[1] for row in tables["building_effects_junction"] if row[0] == level),
+                      key=ranks.get) == visible
+    print("PASS  Four Pit stages, sacrifice counters, hidden upgrades and native Skink Chief")
+
+
+def check_workshop(tables, texts):
+    """Both versions share the training, ammunition and native local rank effect."""
+    tip = "effects_description_ulu_tip_"
+    eye = "effects_additional_tooltip_details_localised_description_ulu_tip_"
+    label = "cdir_events_dilemma_choice_details_localised_choice_label_ulu_workshop"
+    assert texts[label + "FIRST"] == "Endow the workshop for 3,000 gold"
+    assert texts[label + "_no0FIRST"] == "Ask for time"
+    assert texts[label + "SECOND"] == texts[label + "_no0SECOND"] == "Let them go"
+    assert texts["character_trait_levels_onscreen_name_ulu_dwarfen_tuition"] == "Dwarfen Tuition"
+    assert texts[tip + "decision_workshop"] == (
+        "[[col:yellow]]A dilemma is triggered after 5 turns without recruiting artillery in this province (0/5).[[/col]]")
+    assert texts[eye + "decision_workshop"] == (
+        "Completing local or global artillery recruitment in this province resets the count. "
+        "Queuing or cancelling an order has no effect.")
+    assert texts[tip + "range"] == (
+        "[[col:green]]Lords first recruited in this province grant +5%% range and +10%% reload skill to artillery in their army[[/col]]")
+    assert texts[eye + "range"] == (
+        "The Lord keeps this bonus permanently. It applies to all artillery in the Lord’s army, wherever it was recruited.")
+    assert texts[tip + "munitions"] == "[[col:green]]Artillery ammunition +100%% when defending this settlement[[/col]]"
+    ranks = {key: rank for key, _, rank, *_ in tables["effects"]}
+    prices = {row[0]: row[4] for row in tables["building_levels"]}
+    for phase in ("workshop", "guild"):
+        level = "ulu_" + phase + "_1"
+        assert prices[level] == 4 * 750
+        assert texts["building_chains_chain_tooltip_ulu_" + phase] == "Engineers’ Guild"
+        rows = [row for row in tables["building_effects_junction"] if row[0] == level]
+        assert [row[2:5] for row in rows if row[1] == "ulu_gunners"] == [("foreign_building_to_province", 4, 4)]
+        expected = ["ulu_gunners", "ulu_tip_munitions", "ulu_tip_range"]
+        if phase == "workshop":
+            expected.append("ulu_tip_decision_workshop")
+        assert sorted((row[1] for row in rows), key=ranks.get) == expected
+    print("PASS  Workshop and endowed Guild, recruit ranks, eye details, hidden decision and prices")
+
+
+def check_akshina(tables, texts):
+    """Pin the complete player-facing text, including the single eye detail."""
+    story = ("An innkeeper has rented his best room to three men from Kislev. "
+             "They paid for a year in advance and asked for a view of the road.")
+    assert texts["incidents_localised_description_ulu_intro_akshina"] == story
+    assert texts["building_short_description_texts_short_description_ulu_akshina_1"] == story
+    assert texts["building_chains_encyclopedia_description_ulu_akshina"] == story
+    assert texts["building_chains_chain_tooltip_ulu_akshina"] == "The Akshina"
+    assert TRAINING == (5, 20)
+    rows = [
+        ("expose", "green", "Enemy ambushes in this and adjacent regions are revealed and broken at the start of your turn."),
+        ("kislev", "red", "Kislevite factions can see your armies in this region."),
+        ("raided", "red", "The safe house closes if this settlement is sacked or an enemy Hero succeeds in an action in this region."),
+        ("training", "yellow", "Each of your Lords in this province has a 5%% chance to gain a trait at the start of your turn, "
+                               "rising to 20%% in a settlement."),
+    ]
+    order = {key: rank for key, _, rank, *_ in tables["effects"]}
+    actual = [row[1] for row in tables["building_effects_junction"] if row[0] == "ulu_akshina_1"]
+    assert sorted(actual, key=order.get) == ["ulu_tip_" + key for key, _, _ in rows]
+    details = "effects_additional_tooltip_details_localised_description_ulu_tip_"
+    for key, colour, line in rows:
+        assert texts["effects_description_ulu_tip_" + key] == f"[[col:{colour}]]{line}[[/col]]"
+        assert (details + key in texts) == (key == "training")
+    assert texts[details + "training"] == (
+        "Each Lord leading an army is checked separately. A Lord can only gain this trait once.")
+    assert next(row[4] for row in tables["building_levels"] if row[0] == "ulu_akshina_1") == 4 * 500
+    print("PASS  Safe House story, effect order, colours, training odds and eye keep the reward secret")
+
+
+def check_manann(tables, texts):
+    try:
+        add_bundles(passage=("force", "The Temple Road"))
+    except ValueError as exc:
+        assert "passage" in str(exc)
+    else:
+        raise AssertionError("The temple overwrote the Burrow’s regional effect")
+    assert BUNDLES["passage"] == ("region", "The tunnel roads")
+
+    story = "Before the tide turns, every master in the harbour brings a silver coin to the steps of the sea god."
+    for field in ("incidents_localised_description_ulu_intro_manann",
+                  "building_short_description_texts_short_description_ulu_manann_1",
+                  "building_chains_encyclopedia_description_ulu_manann"):
+        assert texts[field] == story
+    assert texts["building_chains_chain_tooltip_ulu_manann"] == "Cult of Manann"
+    assert next(r[4] for r in tables["building_levels"] if r[0] == "ulu_manann_1") == 4 * 625
+    expected = [
+        ("ulu_tip_tides", "green", "Campaign movement range: +30%% for own armies starting their turn in this province"),
+        ("ulu_tip_shelter", "green", "Your armies are immune to attrition in this province’s coastal waters and adjacent sea regions."),
+        ("ulu_tip_port", "red", "The temple closes if this settlement is sacked or its port is destroyed."),
+    ]
+    order = {r[0]: r[2] for r in tables["effects"]}
+    actual = [r[1] for r in tables["building_effects_junction"] if r[0] == "ulu_manann_1"]
+    assert sorted(actual, key=order.get) == [k for k, _, _ in expected]
+    for key, colour, line in expected:
+        assert texts["effects_description_" + key] == f"[[col:{colour}]]{line}[[/col]]"
+        detail = texts.get("effects_additional_tooltip_details_localised_description_" + key)
+        assert detail == ("Armies sailing into these waters are protected even if they began their turn elsewhere. "
+                          "This includes attrition caused by a False Beacon." if key == "ulu_tip_shelter" else None)
+    for key, scope, title in (("ulu_temple_road", "force", "The Temple Road"),
+                              ("ulu_manann", "force", "Manann’s Blessing"),
+                              ("ulu_passage", "region", "The tunnel roads")):
+        assert [(r[3], r[2]) for r in tables["effect_bundles"] if r[0] == key] == [(scope, title)]
+        for field in ("title", "description"):
+            assert texts[f"effect_bundles_localised_{field}_{key}"] == title
+    print("PASS  Manann story, movement, protection eye and port warning, separate army and regional effects")
+
+
+def check_dragon(tables, texts):
+    story = "The knight has held the crossing since the death of the last Count. He was the last Count."
+    for key in ("incidents_localised_description_ulu_intro_dragon",
+                "building_short_description_texts_short_description_ulu_dragon_1",
+                "building_chains_encyclopedia_description_ulu_dragon"):
+        assert texts[key] == story
+    for phase, gold in (("dragon", 5000), ("keep", 1250)):
+        assert texts["building_chains_chain_tooltip_ulu_" + phase] == "Blood Dragons"
+        assert [r[4] for r in tables["building_levels"] if r[0] == f"ulu_{phase}_1"] == [4 * gold]
+    order = {r[0]: r[2] for r in tables["effects"]}
+    lines = [r[1] for r in tables["building_effects_junction"] if r[0] == "ulu_dragon_1"]
+    assert sorted(lines, key=order.get) == ["ulu_tip_tithe", "ulu_tip_challenge"]
+    assert all("effects_additional_tooltip_details_localised_description_" + k not in texts for k in lines)
+    assert texts["effects_description_ulu_tip_tithe"] == (
+        "[[col:red]]Campaign movement range: −50%% for own armies starting their turn in this region[[/col]]")
+    for kind in ("dragon", "dragon_no1"):
+        assert "At the crossing" in texts["dilemmas_localised_description_ulu_" + kind]
+        first = texts["campaign_payload_ui_details_description_ulu_" + kind + "FIRST"]
+        assert first == texts["cdir_events_dilemma_choice_details_localised_choice_title_ulu_" + kind + "FIRST"]
+        for detail in ("Blood Knights", "+10 Vampiric corruption", "locally in this province",
+                       "permanent +10% to melee attack and melee defence"):
+            assert detail in first
+    labels = "cdir_events_dilemma_choice_details_localised_choice_label_ulu_dragon"
+    assert texts[labels + "SECOND"] == "Pay the tithe of 2,500 gold"
+    assert texts[labels + "_no1SECOND"] == "Ask for time"
+    print("PASS  Blood Dragon discovery, toll, both choices and independent demolition prices")
+
+
 def check_tooltips(tables, texts, vanilla, mod):
+    check_garden(tables, texts, vanilla)
+    check_sotek(tables, texts, vanilla)
+    check_workshop(tables, texts)
+    check_akshina(tables, texts)
+    check_manann(tables, texts)
+    check_dragon(tables, texts)
     items = LOCATIONS + OUTCOMES
-    assert len(LOCATIONS) == 70 and len(OUTCOMES) == 302
+    assert len(LOCATIONS) == 71 and len(OUTCOMES) == 306
     assert sum(x.key.startswith("bell") for x in items) == 221
     levels = {"ulu_" + x.key + "_1": x for x in items}
     copies = {r[0] for r in tables["building_levels"] if r[0].startswith("ulu_reflect_")}
     assert len(copies)>500
-    assert set(levels) | copies | {"ulu_empty_reflection_1"} == {r[0] for r in tables["building_levels"]}
+    assert set(levels) | copies | {"ulu_empty_reflection_1", "ulu_cairn_muster"} == {r[0] for r in tables["building_levels"]}
     icons = {r[1] for r in read_table(vanilla["effects"], "effects")}
     added = {e for e in tables["effects"] if e[0].startswith("ulu_tip_")}
     display = {e[0] for e in added}
@@ -326,6 +751,14 @@ def check_tooltips(tables, texts, vanilla, mod):
             continue
         if key == "ulu_tip_crown_stealth":
             assert label == "[[col:green]]Stealth +1\n(all armies in this province, including enemies)[[/col]]"
+            continue
+        if key == "ulu_tip_crow":
+            assert label == ("[[col:yellow]]While an enemy Hero is in your territory\n"
+                             "3%% chance of an event at the start of your turn.[[/col]]")
+            continue
+        if key == "ulu_tip_dance_defence":
+            assert label == ("[[col:green]]Melee defence: +10, leadership: +15, ammunition: +50%%\n"
+                             "(armies defending this settlement)[[/col]]")
             continue
         if key in native.TIPS and "\n" in label:
             assert re.fullmatch(r"\[\[col:green\]\][^\[\]\n]+\n\([^\[\]\n]+in this province\)\[\[/col\]\]", label), label
@@ -366,7 +799,11 @@ def check_tooltips(tables, texts, vanilla, mod):
         assert texts["building_effect_context_expressions_display_text_" + key].startswith("When ")
     rows, rosters = defaultdict(list), defaultdict(Counter)
     for level, key, scope, a, b, z, condition in tables["building_effects_junction"]:
-        assert level in levels and z == 0 and a == b
+        if condition == "ulu_wreck_ashore":
+            assert level not in levels and key == "wh_main_effect_economy_gdp_trade_sea"
+            assert (scope, a, b, z) == ("building_to_building_own", 200, 200, 0)
+        else:
+            assert level in levels and z == 0 and a == b
         if key in display or key in (EVENT, EXPENSIVE):
             assert scope == SCOPE and a == 1
             if condition and key in display:
@@ -380,10 +817,10 @@ def check_tooltips(tables, texts, vanilla, mod):
     units = {u for counts in rosters.values() for u in counts}
     old=set(read_table(vanilla[PERMISSIONS],PERMISSIONS))
     assert {p for p in tables[PERMISSIONS] if p[1]==GROUP} == {(u,GROUP) for u in units}-old
-    assert len(rosters)==85+len(copies), len(rosters)
+    assert len(rosters)==91+len(copies), len(rosters)
     for k in copies:
         assert rosters[k] == Counter({k[len("ulu_reflect_"):-2]:1})
-    assert len({x.art for x in items if x.units})==42
+    assert len({x.art for x in items if x.units})==47
     assert not any("Additional garrison" in text or "Garrison   " in text for text in texts.values())
     assert b'building_info_garrison_effects' not in mod
     for level, item in levels.items():
@@ -400,11 +837,20 @@ def check_tooltips(tables, texts, vanilla, mod):
             assert f"{item.cost//4:,} gold" in texts["effects_description_ulu_tip_cost_" + str(item.cost)]
         if item in LOCATIONS:
             intro = texts["incidents_localised_description_ulu_intro_" + item.key]
-            assert intro.startswith(item.story + "\n\n") and len(intro) > len(item.story) + 20
+            if item.key in ("akshina", "manann", "dragon", "dancers", "cask", "cairn", "gyro", "wreck"):
+                assert intro == item.story
+            else:
+                assert intro.startswith(item.story + "\n\n") and len(intro) > len(item.story) + 20
 
     def effects(place):
         return {k.removeprefix("ulu_tip_"): c for k, _, _, c in rows["ulu_" + place + "_1"]}
     check_main_notices(effects, texts, tables, mod)
+    for level in ("ulu_cask_1", "ulu_rest_1"):
+        assert ("ulu_progress_receipts", SCOPE, 200, "") in rows[level]
+        assert rosters[level] == Counter({"wh_dlc06_dwf_inf_bugmans_rangers_0": 2})
+    assert "seal intact" in texts["building_short_description_texts_short_description_ulu_rest_1"]
+    assert not any(k.endswith("ulu_tip_decision_cask") for k in details)
+    assert ("ulu_progress_receipts", "foreign_building_to_region_own_seen", 1200, "") in rows["ulu_zoo_1"]
     for place, key, condition in [
         ("loaf", "decision_loaf", "PublicOrderGreaterThan25"), ("free", "follow_up", ""),
         ("observatory", "winds", "TzeentchCorruption50"), ("lanterns", "lit", "PublicOrderGreaterThan50"),
@@ -436,8 +882,16 @@ def check_tooltips(tables, texts, vanilla, mod):
                 assert "offer you their spoils" in line
             elif key == "decision_muster":
                 assert "Pay Parade" in line and "2,000 gold" in line
+            elif key == "decision_cask":
+                assert line == ("[[col:yellow]]End the turn with one of your Lords in this region "
+                                "to trigger an event next turn.[[/col]]")
+            elif key == "decision_caps":
+                assert line == "[[col:yellow]]An event will be triggered.[[/col]]"
             elif key == "rising":
                 assert line == "[[col:yellow]]2%% chance of an event each turn.[[/col]]"
+            elif key == "challenge":
+                assert line == ("[[col:yellow]]In 3 turns, an event will trigger if one of your Lords "
+                                "is in this region.[[/col]]")
             elif key == "investigate":
                 assert line == ("[[col:yellow]]End the turn with a Hero outside an army in this region "
                                 "to investigate the camp.[[/col]]")
@@ -455,7 +909,8 @@ def check_tooltips(tables, texts, vanilla, mod):
         "decision_coach": ("battle", "third"),
         "decision_plaque": ("third", "technology"), "decision_arrears": ("2,000",),
         "vigil": ("defend", "grail knights", "consecrate"), "roll_call": ("next turn", "fourth"),
-        "dinner": ("third", "wounded"), "pilot": ("repairs", "artillery"),
+        "dinner": ("third", "wounded"), "pilot": ("construct", "upgrade", "repair", "settlement", "event"),
+        "pilot_artillery": ("end the turn", "artillery", "region"),
     }.items():
         label = texts["effects_description_ulu_tip_" + key].lower()
         assert all(term in label for term in terms), (key, label)
@@ -472,17 +927,18 @@ def check_tooltips(tables, texts, vanilla, mod):
     print(f"PASS  {len(levels)} tooltips, {len(display)} display effects, {len(details)} secondary details, {len(units)} defender types")
 
 
+def gameplay(lua):
+    start = lua.index(b"local tooltip_keys\n")
+    end = lua.index(b"-- Expanded preview.", start)
+    return re.sub(rb"    tooltip_keys = \{[^\n]+\}\n", b"", lua[:start] + lua[end:])
+
+
 def compare_gameplay(root, files, scripts, script, read_text, version):
     release = json.loads((root / "workshop" / version / "release.json").read_text())
     pack = root / "dist-preview" / version / release["pack"]
     assert release["release"] == version and sha256(pack.read_bytes()).hexdigest() == release["sha256"]
     baseline = dict(scripts(pack, 3, re.compile(".*")))
     assert files.keys() == baseline.keys()
-
-    def gameplay(lua):
-        start = lua.index(b"local tooltip_keys\n")
-        end = lua.index(b"-- Expanded preview.", start)
-        return re.sub(rb"    tooltip_keys = \{[^\n]+\}\n", b"", lua[:start] + lua[end:])
 
     def retained(path, blob):
         if path == script:

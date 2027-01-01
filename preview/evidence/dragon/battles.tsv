@@ -1,0 +1,6 @@
+scale	check	fought	region	type	player_victory	player_attacker	player_defender	location	blood_knights
+160	first-win	true	wh3_main_combi_region_altdorf	land_ambush	true	true	false	keep	1
+160	defeated	true	wh3_main_combi_region_grunburg	land_ambush	false	false	true	dragon	0
+160	late-win	true	wh3_main_combi_region_grunburg	land_ambush	true	true	false	nil	0
+160	rival-final	true	wh3_main_combi_region_eilhart	land_ambush	false	false	false	nil	0
+140	winning	true	wh3_main_combi_region_altdorf	land_ambush	true	true	false	keep	1

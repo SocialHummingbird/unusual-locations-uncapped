@@ -58,37 +58,53 @@ INCIDENTS = {
     "walkout": ("lanterns", "Out of Oil", "After two turns of unrest, the lamplighters have abandoned the road."),
     "blocked": ("crown", "No Way Through", "There is no vacant destination and no gold for the raid. The camp remains."),
 }
-BUNDLES = {
-    "grafts": ("faction", "Rejected Grafts"),
-    "wagons": ("region", "The Carrion Exchange"),
-    "flasks": ("region", "The Black Coach"),
-    "chance": ("region", "A Gnoblar Scrapheap"),
-    "kit": ("region", "Salvaged Equipment"),  # Only for timers already running in old saves.
-    "dark": ("region", "Lamps Extinguished"),
-    "light": ("force", "The Lantern Road"),
-    "camp": ("force", "Red Crown Encampment"),
-    "salvage": ("force", "The Carrion Exchange"),
-    "arrears": ("region", "Pay in Arrears"),
-    "company_winds": ("force", "The Unquiet Company"),
-    "alignment": ("region", "An Unfortunate Alignment"),
-    "road": ("force", "The Lantern Road"),
-    "winds": ("force", "The Crooked Observatory"),
-}
+BUNDLES = {}
+
+
+def add_bundles(**entries):
+    """Python rejects repeated keywords within a batch. Check earlier batches here."""
+    duplicates = BUNDLES.keys() & entries.keys()
+    if duplicates:
+        raise ValueError("Duplicate effect bundle keys " + ", ".join(sorted(duplicates)))
+    BUNDLES.update(entries)
+
+
+add_bundles(
+    wreck_harbour=("region", "The Wretched Wreck"),
+    grafts=("faction", "Rejected Grafts"),
+    wagons=("region", "The Carrion Exchange"),
+    flasks=("region", "The Black Coach"),
+    chance=("region", "A Gnoblar Scrapheap"),
+    kit=("region", "Salvaged Equipment"),  # Only for timers already running in old saves.
+    dark=("region", "Lamps Extinguished"),
+    light=("force", "The Lantern Road"),
+    camp=("force", "Red Crown Encampment"),
+    salvage=("force", "The Carrion Exchange"),
+    arrears=("region", "Pay in Arrears"),
+    company_winds=("force", "The Unquiet Company"),
+    alignment=("region", "An Unfortunate Alignment"),
+    road=("force", "The Lantern Road"),
+    winds=("force", "The Crooked Observatory"),
+)
+
 
 from locations import ENDOWMENT, TITHE, MAD_RESERVE, MAD_MISCAST, WORKSHOP_IDLE, WIND_CHANCE
 
 DILEMMAS.update({
     "caps": ("caps", "One Cap Too Many",
              "The growers have packed the caverns with mushrooms. Something is eating its way up through the beds. The Goblins swear they can keep it down if they’re allowed to stay. Your population surplus is safe either way.",
-             ("Keep the growers", f"+40 Winds capacity, +{2*WIND_CHANCE}% chance of stronger Winds, +40% miscast chance and −10 Control in total. The garrison gains both kinds of Fanatics and a Night Goblin Shaman. New spellcasters here permanently gain +{MAD_RESERVE} reserves and +{MAD_MISCAST}% miscast chance."),
-             ("Flush them out", "A Nasty Cave of Squigs replaces the growers and their magic. Five Squig Herds join the garrison. −5 Control and −30 growth.")),
+             ("Keep the growers",
+              "All armies in this province gain +40 Winds capacity and +40% miscast chance. "
+              f"+{2*WIND_CHANCE}% chance of stronger Winds. −10 Control. Both types of Fanatics and a Night Goblin Shaman defend the town. "
+              f"Spellcasters you recruit in this province permanently gain +{MAD_RESERVE} reserves for their army and +{MAD_MISCAST}% miscast chance."),
+             ("Flush them out", "A Nasty Cave of Squigs replaces the Caverns. The magical effects end. Five Squig Herds replace the Fanatics. −5 Control and −30 growth.")),
     "workshop": ("workshop", "Idle Hands",
                  f"The last job in the book is {WORKSHOP_IDLE} turns old. The master engineer has wrapped his measuring tools in oilcloth. A permanent charter would persuade him to unpack.",
                  (f"Endow the workshop for {ENDOWMENT:,} gold", "Keep the engineers permanently. They will never ask for another payment."),
                  ("Let them go", "The workshop closes. Artillery keeps its ranks. Lords retain Dwarfen Tuition.")),
     "dragon": ("dragon", "The Gauntlet or the Purse",
-               "On the bridge the knight waits in absolute silence. His squire points to the gauntlet, then the purse. Across the water a line of crimson lances rises from the mist.",
-               ("Accept the duel", "Face a hostile Blood Dragon army here. Defeat it to claim the Keep, a Blood Knights garrison and +10 Vampiric corruption. Units recruited locally gain +10% melee attack and melee defence."),
+               "At the crossing the knight waits in absolute silence. His squire points to the gauntlet, then the purse. A line of crimson lances rises from the mist.",
+               ("Accept the duel", "A hostile Blood Dragon army will appear in this region. Defeat it to establish a Blood Dragon Keep. The Keep adds 1 unit of Blood Knights to the garrison and +10 Vampiric corruption to this region. From then on, units recruited locally in this province gain a permanent +10% to melee attack and melee defence."),
                (f"Pay the tithe of {TITHE:,} gold", "Concede the challenge. The knight leaves and the crossing reopens. You forfeit the Keep.")),
 })
 for event, index in [("workshop", 0), ("dragon", 1)]:
@@ -97,25 +113,29 @@ for event, index in [("workshop", 0), ("dragon", 1)]:
     DILEMMAS[f"{event}_no{index}"] = (slug, title, text, *options)
 INCIDENTS.update({
     "keep": ("dragon", "The Empty Saddle", "The gates stand open. A company of Blood Knights bows to the victors. Your new recruits will learn the sword at the Keep."),
-    "farewell": ("dancers", "The Last Step", "The last blade falls exactly as the Shadowdancer foretold. By dawn, the clearing is empty."),
-    "feather": ("roost", "A Feather on the Pillow", "An enemy agent has fallen to the Onyx Crowmen. The governor finds a single black feather in his rooms."),
+    "farewell": ("dancers", "An Empty Clearing", "By dawn the dancers have gone. The tree that has taken their place is older than the town.\n\nA unit of Dryads has joined the garrison. The Wardancers’ ambush defence bonus has ended."),
 })
-BUNDLES.update({
-    "crowmen": ("region", "The Moon Empress’s Roost"),
-    "madcaps": ("force", "Mad Cap Mushroom Caverns"),
-    "manann": ("force", "Manann’s Blessing"),
-    "passage": ("force", "The Temple Road"),
-    "toll": ("force", "A Blood Dragon’s Challenge"),
-    "dancers": ("force", "The Wardancers’ Warning"),
-    "guns": ("force", "Dwarfen Powder Stores"),
-    "morr": ("force", "The Black Gate"),
-})
+for report in ("feather", "feather_wounded"):
+    INCIDENTS[report] = ("roost", "A Feather on the Pillow",
+        "The governor finds a single black feather on his pillow.\n\n"
+        '{{CcoCampaignEventIncident:ScriptObjectContext(Format("ulu_' + report + '_%d", PrimaryTargetFactionContext.CQI)).StringValue}}')
+add_bundles(
+    crowmen=("region", "The Moon Empress’s Roost"),
+    madcaps=("force", "Mad Cap Mushroom Caverns"),
+    manann=("force", "Manann’s Blessing"),
+    temple_road=("force", "The Temple Road"),
+    toll=("force", "A Blood Dragon’s Challenge"),
+    dancers=("force", "The Wardancers’ Warning"),
+    # Keep the existing shared Workshop and Stranded Crew record unchanged.
+    guns=("region", "The Stranded Crew"),
+    morr=("force", "The Black Gate"),
+)
 
 DILEMMAS.update({
     "cask": ("cask", "The Last Round",
              "The innkeeper lays a single wooden mallet beside the tap. At the door stand two Rangers with an empty cart. Neither has taken his eyes off the mallet.",
              ("A pint for every soldier", "The visiting Lord gains Regeneration and grants their army immunity to psychology permanently. The cask, income and guards go."),
-             ("Send it home unopened", "Keep the income and both guards. At the Rangers’ Rest, hire up to two additional units of Bugman’s Rangers at rank 5.")),
+             ("Send it home unopened", "Rangers’ Rest keeps both guards and the 200 gold per turn. While you own the inn, you can recruit The Caskguard (Bugman’s Rangers) at rank 9.")),
     "arrears": ("arrears", "Eight Centuries in Arrears",
                 "The clerk turns over the final page. Stuck to the back is a receipt for the entire sum. After some muttering he asks whether you have considered employing a bridge guard.",
                 ("Give them the keys", "The toll ends. Keep −50% enemy movement. Two Ironbreakers and an Organ Gun defend the bridge permanently."),
@@ -126,9 +146,9 @@ DILEMMAS.update({
                ("We are still reading it", "Keep +40% research at −60 relations with Lizardmen. A hostile Saurus Oldblood comes to collect with six Saurus Warriors (Shields), two Chameleon Skinks and two Stegadons."))
 })
 INCIDENTS.update({
-    "quarry": ("cairn", "Finish the Oath", "The tracks end at a Beastlord’s camp. Destroy his army to earn Terror and +20 bonus vs Large for your Lord. Giant Slayers will take up the watch."),
+    "quarry": ("cairn", "Finish the Oath", "The tracks end at a Beastlord’s camp. His herd marches on the settlement. Hold the cairn and destroy his army in battle. Your victorious Lord will cause Terror and gain +20 bonus vs Large. Three units of Giant Slayers will take up the watch."),
     "oath": ("cairn", "Two Skulls on the Cairn", "The Giant Slayers have carved your Lord’s name beneath that of the fallen Dwarf."),
-    "flight": ("gyro", "A Slight Rattle", "The pilot has a new rotor and the smith has lost a weathercock. A unit of Gyrocopters (Brimstone Guns) is yours. Your armies can call for two bombing runs per battle across the province."),
+    "flight": ("gyro", "A Slight Rattle", "The pilot has a new rotor and the smith has lost a weathercock. The Bellringers are available to recruit from Regiments of Renown while you hold the Landing Ground. Your armies can now call in two bombing runs per battle in this province."),
     "escape": ("zoo", "Feeding the Exhibits", "The ticket booth is empty. The Beastmaster and all three exhibits are at large. Destroy their army to earn Fear and +25 bonus vs Large for your Lord."),
     "tamer": ("zoo", "The Last Ticket", "Your Lord has settled matters with the Beastmaster. What remains of the crowd wants an encore."),
     "misfire": ("loft", "Return to Sender", "The bird did exactly as it was trained. The main building has suffered 25% damage."),
@@ -138,13 +158,13 @@ INCIDENTS.update({
     "woken": ("guardians", "The Walls Have Eyes", "The statues step down from the parapet. A Tomb Scorpion follows them out of the crypt. All seven will now join your sallies."),
     "loose": ("brood", "A Hole in the Cattle Shed", "The gates are open. The herders have counted their Squigs out and fervently hope nobody expects them to count them back in."),
 })
-BUNDLES.update({
-    "aviation": ("region", "Air support"), "birds": ("region", "The Pigeon Loft"),
-    "pantry": ("region", "The Halfling’s Kitchen"), "account": ("region", "Bridge account"),
-    "letters": ("region", "The Skinks’ complaints"), "tunnels": ("region", "Hungry Squigs"),
-    "watch": ("region", "The Sleeping Guardians"), "crossing": ("force", "Crossing the bridge"),
-    "contract": ("region", "Local recruits"), "hangar": ("region", "The stranded pilot")
-})
+add_bundles(
+    aviation=("region", "Air support"), birds=("region", "The Pigeon Loft"),
+    pantry=("region", "The Halfling’s Kitchen"), account=("region", "Bridge account"),
+    letters=("region", "The Skinks’ complaints"), tunnels=("region", "Hungry Squigs"),
+    watch=("region", "The Sleeping Guardians"), crossing=("force", "Crossing the bridge"),
+    contract=("region", "Local recruits"), hangar=("region", "The stranded pilot")
+)
 
 DILEMMAS.update({
     "doom": ("prophet", "The End Is Nigh (Again)",
@@ -187,15 +207,15 @@ INCIDENTS.update({
     "snowhorn": ("maw", "Six Plates Down", "The hunters return from the high passes. You gain one recruitment slot for The Snowhorn of Mourn."),
     "banquet": ("maw", "A Table for Twelve", "The guests are full. Your surviving units in the province recover 10% strength. Your armies here can call on The Maw once per battle. The cooks have already started again."),
 })
-BUNDLES.update({
-    "chimes": ("region", "The Thirteenth Bell"), "congregation": ("region", "The Last Congregation"),
-    "eggs": ("region", "Wyvern eggs"), "guns": ("region", "The Stranded Crew"),
-    "cutters": ("region", "Shelter from the snow"), "pilots": ("region", "Da Test Pilots"),
-    "pilgrims": ("region", "Pilgrims’ offerings"), "roll": ("region", "The Roll of the Dead"),
-    "ledger": ("region", "Trade from the deserted market"),
-    "places": ("region", "A Table for Twelve"), "roadblock": ("force", "The blocked road"),
-    "proceeds": ("force", "The Maw’s share"), "regiments": ("faction", "Regiments of Renown"),
-})
+add_bundles(
+    chimes=("region", "The Thirteenth Bell"), congregation=("region", "The Last Congregation"),
+    eggs=("region", "Wyvern eggs"),
+    cutters=("region", "Shelter from the snow"), pilots=("region", "Da Test Pilots"),
+    pilgrims=("region", "Pilgrims’ offerings"), roll=("region", "The Roll of the Dead"),
+    ledger=("region", "Trade from the deserted market"),
+    places=("region", "A Table for Twelve"), roadblock=("force", "The blocked road"),
+    proceeds=("force", "The Maw’s share"), regiments=("faction", "Regiments of Renown"),
+)
 
 from locations import COMMUNITIES
 
@@ -226,13 +246,13 @@ INCIDENTS.update({
     "tunnels": ("burrow", "Through the Rat Runs", "Your victorious Lord has learnt how to disappear in broad daylight, gaining Stalk and Vanguard Deployment permanently."),
     "summons": ("warshrine", "Three Offerings", "The shrine waits. End a turn in the region with the Lord who will answer it."),
 })
-BUNDLES.update({
-    "brew": ("region", "The plagues of Nurgle"), "cases": ("region", "The Witch Hunter’s case"),
-    "watched": ("force", "Under suspicion"),
-    "race": ("region", "Who’s Next?"), "favours": ("region", "Offerings to the Warshrine"),
-    "passage": ("region", "The tunnel roads"), "charter": ("region", "A Street of Their Own"),
-    "quarantine": ("region", "Plague Hospital"), "breach_warning": ("region", "Skaven below"),
-})
+add_bundles(
+    brew=("region", "The plagues of Nurgle"), cases=("region", "The Witch Hunter’s case"),
+    watched=("force", "Under suspicion"),
+    race=("region", "Who’s Next?"), favours=("region", "Offerings to the Warshrine"),
+    passage=("region", "The tunnel roads"), charter=("region", "A Street of Their Own"),
+    quarantine=("region", "Plague Hospital"), breach_warning=("region", "Skaven below"),
+)
 
 # Site and event share a key in batch six. Keep names separate from the
 # trigger notices so the player sees the offer only on opening the dilemma.
@@ -288,15 +308,15 @@ INCIDENTS.update({
     "powder": ("cellars", "A Particularly Loud Goodbye", "The cellars have exploded. Every building still standing has been damaged and the looters have lost a quarter of their strength."),
     "ruins": ("cellars", "Nothing Left to Sack", "The enemy razed the town. The powder took their army with it."),
 })
-BUNDLES.update({
-    "memories": ("faction", "The Giants Remember"), "answers": ("faction", "Eight Hundred and Eighty-Eight Questions"),
-    "fat": ("force", "Troll fat"), "blocked_road": ("force", "The Sleeping Giant"),
-    "vow": ("force", "None shall pass"), "stone_winds": ("force", "The Waystone"),
-    "noose": ("force", "The Gallows Tree"), "bickering": ("force", "A Bickering of Horrors"),
-    "goods": ("region", "Gnoblar goods"), "lastnight": ("region", "Last night at the inn"),
-    "rift": ("region", "A Magical Fissure"), "threshold": ("region", "The Sealed Threshold"),
-    "cellar_shot": ("region", "Blackpowder Cellars"),
-})
+add_bundles(
+    memories=("faction", "The Giants Remember"), answers=("faction", "Eight Hundred and Eighty-Eight Questions"),
+    fat=("force", "Troll fat"), blocked_road=("force", "The Sleeping Giant"),
+    vow=("force", "None shall pass"), stone_winds=("force", "The Waystone"),
+    noose=("force", "The Gallows Tree"), bickering=("force", "A Bickering of Horrors"),
+    goods=("region", "Gnoblar goods"), lastnight=("region", "Last night at the inn"),
+    rift=("region", "A Magical Fissure"), threshold=("region", "The Sealed Threshold"),
+    cellar_shot=("region", "Blackpowder Cellars"),
+)
 
 DILEMMAS.update({
     "derby": ("derby", "Once More Round the Bakery",
@@ -326,9 +346,9 @@ INCIDENTS.update({
     "witnesses": ("altar", "The General’s Escort", "The Witnesses can now be recruited from the Regiments of Renown panel."),
 })
 for _name in ("footprint", "tracks", "pocket", "rewound", "glass", "colours", "sawbones", "altar", "bones", "chains", "gales", "storm", "study", "watch", "ribguard", "standard", "disaster"):
-    BUNDLES["seven_" + _name] = ("region" if _name in ("standard","disaster") else "force", {
+    add_bundles(**{"seven_" + _name: ("region" if _name in ("standard","disaster") else "force", {
         "gales": "A Tempest in Chains", "ribguard": "The Ribcage", "disaster": "An Agricultural Disaster",
-        "study":"Accelerated Time", "watch":"The Cairn of Lost Colours", "standard": "Lost Colours", "storm": "Storm of Magic"}.get(_name, _name.title()))
+        "study":"Accelerated Time", "watch":"The Cairn of Lost Colours", "standard": "Lost Colours", "storm": "Storm of Magic"}.get(_name, _name.title()))})
 
 DILEMMAS.update(exchange.offers())
 
@@ -341,3 +361,29 @@ for missed, cost in enumerate((
     label = "Leave them for now" if missed < 2 else "Refuse them a third time"
     suffix = ("no0", "late", "last")[missed]
     DILEMMAS["muster_" + suffix] = (*DILEMMAS["muster_no0"][:3], (label, cost), DILEMMAS["muster"][-1])
+
+# Append the new incidents after the released junctions, even though the troupe
+# belongs to the second batch. The key for the old departure stays valid.
+DANCE_PICTURES = {"farewell": "clearing", "last_step": "glade", "troupe_returns": "dancers"}
+INCIDENTS.update({
+    "troupe_returns": ("dancers", "From the Wings",
+                       "A child points out that the oak has gone. Behind her, someone laughs.\n\n"
+                       "Two units of Wardancers replace the Dryads. Your armies in this region regain +40% ambush defence chance."),
+    "last_step": ("dancers", "The Last Step",
+                  "The performance ended long ago. Yet whenever the drums of war sound, the dancers return. They still wear your colours.\n\n"
+                  "All armies gain Loec’s Encore permanently (1 use per battle). "
+                  "You can recruit Loec’s Last Masque."),
+    "dance_broken": ("dancers", "The Drums Fall Silent",
+                     "The hosts have scattered. The dancers bow to an empty field and slip away between the trees.\n\n"
+                     "The Last Dance has ended without a defence of the settlement."),
+})
+DANCE_PICTURES["dance_broken"] = "last_dance"
+for _key, _enemy in (("chaos", "Warriors of Chaos and Daemons"), ("nagash", "Undead"), ("skaven", "Skaven")):
+    DANCE_PICTURES["dance_" + _key] = "last_dance"
+    INCIDENTS["dance_" + _key] = ("dancers", "The Last Dance",
+        "“You have already seen how this ends.”\n\n"
+        f"Two armies of {_enemy} march to raze " + "{{CcoCampaignEventIncident:FirstTargetName}}. "
+        "You have 5 turns to prepare. Hold the settlement against both armies.")
+add_bundles(loec_watch=("region", "The Last Dance"), loec_defence=("force", "The Last Dance"),
+            loec_victory=("faction", "Loec’s Encore"))
+add_bundles(caskguard=("faction", "Rangers’ Rest"), bellringers=("faction", "Gyrocopter Landing Ground"))

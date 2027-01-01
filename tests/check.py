@@ -61,7 +61,7 @@ def run_campaign(game, mod, *options, texts=None):
                 assert texts is not None, "The tooltip tests need the pack's English text"
                 labels = [f'{k}={json.dumps(v, ensure_ascii=False)}' for k, v in texts.items()
                           if k.startswith(("effects_description_ulu_tip_", "ulu_order_", "ulu_training_title",
-                                           "building_chains_encyclopedia_name_ulu_"))]
+                                           "building_chains_encyclopedia_name_ulu_", "ulu_feather_", "ulu_cairn_volunteers"))]
                 (dest / "labels.lua").write_text("return {\n" + ",\n".join(labels) + "\n}")
                 modes.append("tooltips")
             subprocess.run(["lua5.1", str(ROOT / "tests" / "stories.lua"), *modes], cwd=dest, check=True)

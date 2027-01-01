@@ -1,0 +1,12 @@
+POOL recruitment_listbox 780 268 692 562 NewState
+POOL tx_header 993 268 272 37 global Global
+POOL tx_header 993 549 272 37 local Reikland
+STATUS wh3_main_combi_region_altdorf 16 nil nil nil nil nil true nil 74360
+WHERE wh3_main_combi_region_eilhart 122 false false
+QUEUE 16 0 0 74360
+foreign 0
+DELIVERED wh_main_dwf_inf_slayers 0 hostile_foreign_slot_recruitment 8178
+DELIVERED wh_main_dwf_inf_slayers 0 hostile_foreign_slot_recruitment 8179
+DELIVERED wh_main_dwf_inf_slayers 0 hostile_foreign_slot_recruitment 8180
+DELIVERED wh_main_dwf_inf_slayers 0 hostile_foreign_slot_recruitment 8181
+GUARDS 0 0 TRAIT 0

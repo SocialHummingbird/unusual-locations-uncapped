@@ -10,6 +10,7 @@ SCHEMA = {
     "battle_animations_table": (0, "ss"),
     "culture_to_battle_animation_tables": (0, "ss"),
     "battle_vortexs": (20, "ioiifff?fffsf?sfssoffio?fof?sdd??of"),
+    "unit_abilities_to_additional_ui_effects_juncs": (0, "ss"),
     "unit_abilities_additional_ui_effects": (3, "sis"),
     "special_ability_phases_to_additional_ui_effects_junctions": (0, "ss"),
     "campaign_effect_scopes": (2, "ssosso"),
@@ -34,6 +35,7 @@ SCHEMA = {
     "unit_set_special_ability_phase_junctions": (0, "sss"),
     "effect_bonus_value_unit_set_special_ability_phase_junctions": (1, "sss"),
     "effect_bundles_to_effects_junctions": (3, "sssfs"),
+    "building_units_allowed": (4, "ssiiio?"),
     "building_chain_availability_sets": (0, "ss"),
     "building_chain_set_items": (0, "o?so"),
     "building_chains": (10, "sooo?soio??"),
@@ -115,13 +117,16 @@ def read_table(blob, name):
 SCHEMA.update({
     **{key: REFERENCE[key] for key in ("main_units", "land_units", "mercenary_unit_groups")},
     "unit_variants": (5, "ossss"),
+    "unit_variants_colours": (3, "oiiiiiioiiiqoo"),
     "mercenary_pool_to_groups_junctions": REFERENCE["mercenary_pool_to_groups_junctions"],
     "campaign_mercenary_unit_character_level_restrictions": (1, "iso"),
     "units_to_groupings_military_permissions": (0, "ss"),
     "projectile_bombardments": (7, "fsisffsoioi??"),
     "effect_bonus_value_faction_junctions": (0, "sss"),
+    "effect_bonus_value_subculture_junctions": (0, "sss"),
 })
 REFERENCE.update({
+    "effect_bonus_value_pooled_resource_factor_junctions": (0, "sss"),
     "faction_set_items": (1, "oo?soq"),
     "cultures_subcultures": (6, "ssioooo"),
     "factions": (6, "sqsssso?sfffffffffffffffffffffsosssfffsssooo?sssos?IIIIIII?ss"),

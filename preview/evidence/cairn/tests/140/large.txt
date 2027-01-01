@@ -1,0 +1,7 @@
+dy_trait 148 876 266 34 The Second Ghorgon
+tooltip_default 283 481 394 206 The damage caused by a unit's weapon, split between base and armour piercing.
+
+Armour-piercing damage is always applied; base damage can be blocked by armour.
+
+[[img:ui/skins/default/icon_stat_damage_base.png]][[/img]] Base Weapon Damage: 300
+[[img:ui/sk

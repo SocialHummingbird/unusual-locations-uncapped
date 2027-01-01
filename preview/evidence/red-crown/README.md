@@ -1,6 +1,6 @@
 # Red Crown Encampment
 
-The Red Crown review in [r2.10](../../../dist-preview/uncapped_unusual_locations.pack) changes the discovery, building text, order of the effects and one choice description. For this location the campaign rules, artwork, garrison and gameplay records match [r2.9](../../../dist-preview/r2.9/uncapped_unusual_locations.pack).
+The Red Crown review in [r2.10](../../../dist-preview/r2.10/uncapped_unusual_locations.pack) changes the discovery, building text, order of the effects and one choice description. For this location the campaign rules, artwork, garrison and gameplay records match [r2.9](../../../dist-preview/r2.9/uncapped_unusual_locations.pack).
 
 ## In Immortal Empires
 

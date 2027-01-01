@@ -1,0 +1,2 @@
+stat_name 170 433 173 24  Weapon Strength
+tooltip_default 286 482 394 185 NewState The damage caused by a unit's weapon, split between base and armour piercing.  Armour-piercing damag

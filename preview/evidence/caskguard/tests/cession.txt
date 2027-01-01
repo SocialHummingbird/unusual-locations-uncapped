@@ -1,0 +1,130 @@
+SITE wh3_main_combi_region_altdorf cask cask 0
+SKIP20 310
+INN repeat-site turn 3 wh_main_emp_empire gold 70915 phase cask order nil nil visitor nil hired false upgraded nil
+OWNER wh_main_emp_empire contract false rank false
+COUNT 0
+GUARDS 2 of 18
+LORD 122 wh3_main_combi_region_altdorf false toast true troops 9
+
+INN second-choice turn 4 wh_main_emp_empire gold 72858 phase cask order cask ulu_cask visitor 122 hired false upgraded nil
+OWNER wh_main_emp_empire contract false rank false
+COUNT 0
+GUARDS 2 of 18
+LORD 122 wh3_main_combi_region_altdorf false toast true troops 9
+
+INN taken2 turn 4 wh_main_emp_empire gold 72858 phase rest order nil nil visitor 122 hired false upgraded true
+OWNER wh_main_emp_empire contract false rank true
+EFFECT ulu_caskguard_rank 9
+RIGHTS ulu_dwf_inf_caskguard 0
+COUNT 1
+GUARDS 2 of 18
+LORD 122 wh3_main_combi_region_altdorf false toast true troops 9
+
+INN pool-eligible turn 4 wh_main_emp_empire gold 72858 phase rest order nil nil visitor 122 hired false upgraded true
+OWNER wh_main_emp_empire contract false rank true
+EFFECT ulu_caskguard_rank 9
+RIGHTS ulu_dwf_inf_caskguard 0
+COUNT 1
+GUARDS 2 of 18
+LORD 122 wh3_main_combi_region_altdorf false toast true troops 9
+ulu_dwf_inf_caskguard_mercenary 762 557 87 184 active
+button_hire_mercenary 916 898 398 52 inactive
+button_mercenary_recruit_renown 1117 1163 55 55 selected
+
+RECIPIENT wh_main_emp_middenland rank false count 0
+OTHER wh_main_emp_empire
+INN before-cession turn 4 wh_main_emp_empire gold 72858 phase rest order nil nil visitor 122 hired false upgraded true
+OWNER wh_main_emp_empire contract false rank true
+EFFECT ulu_caskguard_rank 9
+RIGHTS ulu_dwf_inf_caskguard 0
+COUNT 1
+GUARDS 2 of 18
+LORD 122 wh3_main_combi_region_grunburg false toast true troops 9
+
+INN pool-away turn 4 wh_main_emp_empire gold 72858 phase rest order nil nil visitor 122 hired false upgraded true
+OWNER wh_main_emp_empire contract false rank true
+EFFECT ulu_caskguard_rank 9
+RIGHTS ulu_dwf_inf_caskguard 0
+COUNT 1
+GUARDS 2 of 18
+LORD 122 wh3_main_combi_region_grunburg false toast true troops 9
+ulu_dwf_inf_caskguard_mercenary 762 557 87 184 active
+button_hire_mercenary 916 898 398 52 inactive
+button_mercenary_recruit_renown 1117 1163 55 55 selected
+
+RECIPIENT wh_main_emp_middenland rank false count 0
+OTHER wh_main_emp_empire
+INN after-cession turn 4 wh_main_emp_empire gold 72858 phase nil order nil nil visitor nil hired false upgraded nil
+OWNER wh_main_emp_middenland contract false rank false
+RIGHTS ulu_dwf_inf_caskguard -1
+COUNT 1
+GUARDS 0 of 16
+LORD 122 wh3_main_combi_region_grunburg false toast true troops 9
+
+RECIPIENT wh_main_emp_middenland rank false count 0
+OTHER wh_main_emp_empire
+INN ceded turn 4 wh_main_emp_empire gold 72858 phase nil order nil nil visitor nil hired false upgraded nil
+OWNER wh_main_emp_middenland contract false rank false
+RIGHTS ulu_dwf_inf_caskguard -1
+COUNT 1
+GUARDS 0 of 16
+LORD 122 wh3_main_combi_region_grunburg false toast true troops 9
+button_hire_mercenary 916 898 398 52 inactive
+button_mercenary_recruit_renown 1117 1163 55 55 selected
+
+INN ceded-next turn 5 wh_main_emp_empire gold 74217 phase nil order nil nil visitor nil hired false upgraded nil
+OWNER wh_main_emp_middenland contract false rank false
+RIGHTS ulu_dwf_inf_caskguard -1
+COUNT 1
+GUARDS 0 of 16
+LORD 122 wh3_main_combi_region_grunburg false toast true troops 9
+
+RECIPIENT wh_main_emp_middenland rank false count 0
+OTHER wh_main_emp_empire
+INN day-after turn 5 wh_main_emp_empire gold 74217 phase nil order nil nil visitor nil hired false upgraded nil
+OWNER wh_main_emp_middenland contract false rank false
+RIGHTS ulu_dwf_inf_caskguard -1
+COUNT 1
+GUARDS 0 of 16
+LORD 122 wh3_main_combi_region_grunburg false toast true troops 9
+button_hire_mercenary 916 898 398 52 inactive
+button_mercenary_recruit_renown 1117 1163 55 55 selected
+
+RECIPIENT wh_main_emp_middenland rank false count 0
+OTHER wh_main_emp_empire
+INN recapture turn 5 wh_main_emp_empire gold 74217 phase nil order nil nil visitor nil hired false upgraded nil
+OWNER wh_main_emp_empire contract false rank false
+RIGHTS ulu_dwf_inf_caskguard -1
+COUNT 1
+GUARDS 0 of 16
+LORD 122 wh3_main_combi_region_grunburg false toast true troops 9
+
+RECIPIENT wh_main_emp_middenland rank false count 0
+OTHER wh_main_emp_empire
+INN recapture-panel turn 5 wh_main_emp_empire gold 74217 phase nil order nil nil visitor nil hired false upgraded nil
+OWNER wh_main_emp_empire contract false rank false
+RIGHTS ulu_dwf_inf_caskguard -1
+COUNT 1
+GUARDS 0 of 16
+LORD 122 wh3_main_combi_region_grunburg false toast true troops 9
+button_hire_mercenary 916 898 398 52 inactive
+button_mercenary_recruit_renown 1117 1163 55 55 selected
+
+INN after-recapture turn 6 wh_main_emp_empire gold 76002 phase nil order nil nil visitor nil hired false upgraded nil
+OWNER wh_main_emp_empire contract false rank false
+RIGHTS ulu_dwf_inf_caskguard -1
+COUNT 1
+GUARDS 0 of 16
+LORD 122 wh3_main_combi_region_grunburg false toast true troops 9
+
+RECIPIENT wh_main_emp_middenland rank false count 0
+OTHER wh_main_emp_empire
+INN still-closed turn 6 wh_main_emp_empire gold 76002 phase nil order nil nil visitor nil hired false upgraded nil
+OWNER wh_main_emp_empire contract false rank false
+RIGHTS ulu_dwf_inf_caskguard -1
+COUNT 1
+GUARDS 0 of 16
+LORD 122 wh3_main_combi_region_grunburg false toast true troops 9
+button_hire_mercenary 916 898 398 52 inactive
+button_mercenary_recruit_renown 1117 1163 55 55 selected
+RECEIPT 4 200 72658 72858

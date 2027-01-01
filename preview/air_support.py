@@ -66,7 +66,10 @@ def air_support(tables, loc):
         tables["trait_level_effects"].extend((key, *row) for row in effects)
         loc["character_trait_levels_onscreen_name_" + key] = title
         loc["character_trait_levels_colour_text_" + key] = story
-        loc["character_trait_levels_explanation_text_" + key] = story
+        loc["character_trait_levels_explanation_text_" + key] = (
+            "Shared a cask of Bugman’s XXXXXX with the troops." if key == "ulu_toast" else
+            "Destroyed the Beastlord’s army and fulfilled a fallen Slayer’s oath." if key == "ulu_hunter" else story
+        )
 
     for i, (kind, name, payload, icon, uses, story) in enumerate(STRIKES):
         ability, effect = "ulu_strike_" + kind, "ulu_" + kind + "_charge"
@@ -106,7 +109,6 @@ def air_support(tables, loc):
         "joints": "Joints on the spit %n of 3", "stock": "Maneaters waiting %n",
         "paid": "Gold collected %n of 2,000", "learned": "Technologies studied %n of 3",
         "broods": "Broods ready %n of 3", "risk": "Breakout chance %n% per turn",
-        "seats": "Local recruits available %n", "reserve": "Gyrocopters waiting %n",
     }.items():
         key = "ulu_progress_" + kind
         tables["effects"].append((key, "growth.png", 1, "growth.png", "campaign", kind not in ("bill", "risk")))

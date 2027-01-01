@@ -1,0 +1,18 @@
+BATTLE20 PendingBattle 6 wh3_main_combi_region_altdorf settlement_standard true true false false false
+FORCE20 PendingBattle attacker 1 1716 1342 wh_main_chs_chaos_qb1 20
+FORCE20 PendingBattle attacker 2 1717 1343 wh_main_chs_chaos_qb1 20
+FORCE20 PendingBattle defender 1 1069 434 wh_main_emp_empire 20
+FORCE20 PendingBattle defender 2 122 66 wh_main_emp_empire 9
+TROUPE PendingBattle 6 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 1 6 chaos nil nil nil mc_ulu_dancers
+BATTLE20 BattleCompleted 6 wh3_main_combi_region_altdorf settlement_standard true true true false true
+FORCE20 BattleCompleted attacker 1 1716 1342 wh_main_chs_chaos_qb1 20
+FORCE20 BattleCompleted attacker 2 1717 1343 wh_main_chs_chaos_qb1 20
+FORCE20 BattleCompleted defender 1 1069 434 wh_main_emp_empire 20
+FORCE20 BattleCompleted defender 2 122 66 wh_main_emp_empire 9
+TROUPE BattleCompleted 6 wh3_main_combi_region_altdorf wh_main_emp_empire dancers glade 1 nil nil nil nil nil mc_ulu_dancers
+INC20 6 wh_main_emp_empire ulu_last_step
+CAM20 pre-panel 7 wh_main_emp_empire 78671 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+CAM20 purchased 7 wh_main_emp_empire 77471 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+FIELD20 66 ulu_wef_inf_last_masque 13644 9 100
+ATCAP20 1786 434 20
+CHECKCAP20 UNIT_LIST_SCRIPT_INTERFACE 20

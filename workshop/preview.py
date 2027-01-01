@@ -21,13 +21,14 @@ def description(copy):
     for block in copy.strip().split('\n\n'):
         text = escape(block).replace('[b]', '<strong>').replace('[/b]', '</strong>')
         text = re.sub(r'\[url=(https://steamcommunity\.com/[^\]]+)\](.*?)\[/url\]', r'<a href="\1">\2</a>', text)
+        text = text.replace('[i]', '<em>').replace('[/i]', '</em>')
         if text.startswith('[h2]'):
             yield '<h2>' + text[4:-5] + '</h2>'
         else:
             yield '<p>' + text + '</p>'
 
 
-RELEASE = "r2.10"
+RELEASE = "r2.11"
 PILOT = "r2.8"  # Last four-regiment gallery
 OVERHAUL = "r2.7"
 CAPTURES = HERE.parent / "preview/evidence/vanilla-pilot"

@@ -1,0 +1,9 @@
+RESULT true wh3_main_combi_region_karaz_a_karak land_ambush true true false
+STATUS wh3_main_combi_region_karaz_a_karak 5 oath wh3_main_combi_region_karaz_a_karak nil nil true nil nil 56923
+WHERE wh3_main_combi_region_karaz_a_karak 130 true false
+QUEUE 5 0 0 56923
+foreign 0
+DELIVERED wh_main_dwf_inf_slayers 0 hostile_foreign_slot_recruitment 8079
+DELIVERED wh_main_dwf_inf_slayers 5 hostile_foreign_slot_recruitment 8080
+ulu_contract ulu_cairn_muster=2.5
+GUARDS 0 3 TRAIT 1

@@ -146,6 +146,7 @@ do
         local root = core:get_ui_root()
         if not is_uicomponent(root) then return end
         local panel = find_uicomponent(root, "recruitment_options")
+        if panel then third.label_cairn(panel) end
         local list = panel and find_uicomponent(panel, "local1", "unit_list", "list_box")
         if list and list:VisibleFromRoot() then
             for i = 0, list:ChildCount() - 1 do
@@ -163,6 +164,7 @@ do
         local timer, running = "ulu_training_offers", false
         local function panel(c) return c.string == "units_recruitment" end
         core:add_listener(timer .. "_open", "PanelOpenedCampaign", panel, function()
+            render()
             if not running then
                 running = true
                 real_timer.register_repeating(timer, 125)

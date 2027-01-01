@@ -1,0 +1,8 @@
+UNIT 130 618 wh_main_dwf_cha_high_king_thorgrim_grudgebearer_1  0 125,52,62,85,30,20,500,-,-,-,-,-,- 0
+STATUS wh3_main_combi_region_karaz_a_karak 2 oath wh3_main_combi_region_karaz_a_karak nil nil true nil nil 57333
+WHERE wh3_main_combi_region_karaz_a_karak 130 true false
+QUEUE 2 0 0 57333
+foreign 0
+DELIVERED wh_main_dwf_inf_slayers 5 hostile_foreign_slot_recruitment 8078
+ulu_contract ulu_cairn_muster=2.5
+GUARDS 0 3 TRAIT 1

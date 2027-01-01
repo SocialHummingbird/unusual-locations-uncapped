@@ -246,7 +246,7 @@ for _,entry in ipairs(MINOR_CULT_LIST) do
     assert(data.event_triggers == 7 and data.event_cooldown == 3, entry.key)
     tested = tested+1
 end
-check("live and removed records checked for "..tested.." types", tested==(expanded and 110 or 40))
+check("live and removed records checked for "..tested.." types", tested==(expanded and 111 or 40))
 
 boot(true)
 place_old()
@@ -407,6 +407,37 @@ turn()
 check("a depleted pool containing only 61–70 uses 12%", live==by_key[order].slot_key)
 now=20
 
+do
+    boot(true)
+    local wreck = by_key.mc_ulu_wreck
+    local get, list, choose = cm.get_region, cm.region_list, cm.random_number
+    local inland = setmetatable({name=function() return "inland" end,
+        is_province_capital=no, settlement=function() return {is_port=no} end}, {__index=region})
+    function cm:get_region(key)
+        if key=="inland" then return inland end
+        return get(self,key)
+    end
+    function cm:region_list()
+        return {num_items=function() return 2 end, item_at=function(_,i) return i==0 and region or inland end}
+    end
+    local choices = 0
+    function cm:random_number(n) choices=choices+1 return n end
+    now=4
+    assert(not wreck:is_valid({}))
+    now=5
+    assert(not wreck:is_valid({[site]=true,inland=true}))
+    live = by_key[house].slot_key
+    assert(not wreck:is_valid({}))
+    live,rolls=nil,{-4}
+    assert(not wreck:is_valid({}) and #rolls==0 and choices==0)
+    rolls={4}
+    assert(wreck:is_valid({})=="inland" and #rolls==0 and choices==1)
+    rolls={4}
+    assert(wreck:is_valid({inland=true})==site and #rolls==0 and choices==2)
+    check("Wreck opens on turn 5, one 4% roll across free inland and coastal sites", not wreck.valid_subcultures)
+    cm.get_region,cm.region_list,cm.random_number=get,list,choose
+end
+
 -- Sample a fixed set of eligible settlements using the installed scripts'
 -- own is_valid functions. Report the odds without simulating a full campaign.
 boot(true)
@@ -454,7 +485,7 @@ local function sample(name, faction, subculture, expected)
     print("POOL",name,open,table.concat(rates,","),table.concat(expanded,","))
     local base = 0.08*(1-q0)
     local preview = 1-(1-0.08*(1-q1))*(1-bonus/100*(1-q1))
-    assert(originals>0 and additions==20+(name=="Reikland" and 5 or 2) and preview>base)
+    assert(originals>0 and additions==21+(name=="Reikland" and 5 or 2) and preview>base)
     print(("%s, turn 20, free port capital at 0 Control: %d original + %d added candidates. " ..
         "Mean turns to first discovery %.3f -> %.3f."):format(name, originals, additions, 1/base, 1/preview))
 end

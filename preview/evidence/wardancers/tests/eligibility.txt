@@ -1,0 +1,75 @@
+# eligibility9
+ALLOWED20 wh3_main_sc_ksl_kislev true
+ALLOWED20 wh_main_sc_emp_empire true
+ALLOWED20 wh_main_sc_brt_bretonnia true
+ALLOWED20 wh2_main_sc_hef_high_elves true
+ALLOWED20 wh_main_sc_dwf_dwarfs true
+ALLOWED20 wh_dlc05_sc_wef_wood_elves true
+CLIMATE20 wh3_main_combi_region_helmgart climate_temperate false nil
+CLIMATE20 wh3_main_combi_region_eilhart climate_temperate false nil
+CLIMATE20 wh3_main_combi_region_altdorf climate_temperate false mc_ulu_dancers
+CLIMATE20 wh3_main_combi_region_marienburg climate_temperate false mc_ulu_garden
+CLIMATE20 wh3_main_combi_region_grunburg climate_temperate false nil
+CLIMATE20 wh3_main_combi_region_mordheim climate_temperate true nil
+CLIMATE20 wh3_main_combi_region_laurelorn_forest climate_magicforest true nil
+SEARCH20 9 10 8 2 1
+BLOCK20
+EARLY20
+
+# eligibility10
+ALLOWED20 wh3_main_sc_ksl_kislev true
+ALLOWED20 wh_main_sc_emp_empire true
+ALLOWED20 wh_main_sc_brt_bretonnia true
+ALLOWED20 wh2_main_sc_hef_high_elves true
+ALLOWED20 wh_main_sc_dwf_dwarfs true
+ALLOWED20 wh_dlc05_sc_wef_wood_elves true
+CLIMATE20 wh3_main_combi_region_helmgart climate_temperate false nil
+CLIMATE20 wh3_main_combi_region_eilhart climate_temperate false nil
+CLIMATE20 wh3_main_combi_region_altdorf climate_temperate false mc_ulu_dancers
+CLIMATE20 wh3_main_combi_region_marienburg climate_temperate false mc_ulu_garden
+CLIMATE20 wh3_main_combi_region_grunburg climate_temperate false nil
+CLIMATE20 wh3_main_combi_region_mordheim climate_temperate true nil
+CLIMATE20 wh3_main_combi_region_laurelorn_forest climate_magicforest true nil
+SEARCH20 10 10 8 2 1
+BLOCK20
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 true
+CHOOSE20 2
+PICK20 20 wh3_main_combi_region_laurelorn_forest
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 true
+CHOOSE20 1
+SINGLE20 wh3_main_combi_region_mordheim 9 wh3_main_combi_region_mordheim
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 false
+ROLL 8 true
+CHOOSE20 1
+SINGLE20 wh3_main_combi_region_laurelorn_forest 6 wh3_main_combi_region_laurelorn_forest

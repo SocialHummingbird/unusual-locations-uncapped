@@ -1,9 +1,9 @@
-r2.10 · The Locksmith
+r2.11 · The Wretched Wreck
 
-The Packmasters have abandoned all attempts to keep the creature in a cage. They have instead bolted the cage to the creature.
+A Vampire Coast galleon can now turn up halfway up a mountain. It earns port income, produces Golden Idols and adds two Zombie Pirate Gunnery Mobs to the garrison. Every surviving Vampire Coast faction can see the province. Rival admirals can even establish a Pirate Cove there.
 
-Any faction with Clan Moulder Breeding Pits can hire The Locksmith from the Regiments of Renown panel. If you demolish the Pits or lose the settlement, the beast stays in your army. You’ll need the Pits if you want a replacement.
+The gallery now shows all 71 Unusual Locations and nine Regiments of Renown, including Loec’s Last Masque, The Caskguard and The Bellringers.
 
-If you’re continuing a campaign, keep a copy of your save before upgrading. Any Thing-Things you’ve already recruited stay in their armies. The Pits stop supplying extra copies. Skaven keep their own access to The Thing-Thing.
+Twelve locations have revised tooltips. The Temple of Manann covers deep water within its reach. A Blood Dragon’s Challenge gives you three turns to prepare. A Slayer’s Last Stand lets eligible owners recruit ordinary Slayers locally.
 
-The Red Crown Encampment now tells you the chance of an event each turn and how to investigate with a Hero. The gallery has new pictures for both locations and a battle screenshot of The Locksmith with its unit card open.
+Keep a separate save before upgrading. Existing regiments stay in your armies. The campaign guide and changelog cover the changes to ongoing events and recruitment.

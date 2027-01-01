@@ -1,0 +1,7 @@
+RESULT true wh3_main_combi_region_varenka_hills land_normal false true false
+ROSTER attacker 1 wh_main_dwf_dwarfs 130 71 slayers=[]
+ROSTER attacker 2 wh_main_dwf_dwarfs 1070 950 slayers=[wh3_dlc25_dwf_inf_doomseekers 8104,wh_main_dwf_inf_slayers 8105]
+ROSTER defender 1 wh_main_grn_bloody_spearz 1071 951 slayers=[]
+AFTER wh3_main_combi_province_blood_river_valley true true
+REINFORCEMENT false
+SURVIVING 438

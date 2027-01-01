@@ -1,0 +1,46 @@
+INN r210-hired turn 2 wh_main_emp_empire gold 68672 phase rest order nil nil visitor 122 hired true upgraded nil
+OWNER wh_main_emp_empire contract true rank false
+COUNT 0
+GUARDS 2 of 18
+LORD 122 wh3_main_combi_region_altdorf false toast false troops 10
+REGIMENT 122 wh_dlc06_dwf_inf_bugmans_rangers_0 8069 rank 5 hp 100
+button_mercenary_recruit_renown 1021 1055 55 55 active
+ulu_enlist_1 823 92 338 36 active Bugman’s Rangers  ·  800 gold
+INN upgraded turn 2 wh_main_emp_empire gold 68672 phase rest order nil nil visitor 122 hired false upgraded true
+OWNER wh_main_emp_empire contract false rank true
+EFFECT ulu_caskguard_rank 9
+RIGHTS ulu_dwf_inf_caskguard 0
+COUNT 1
+GUARDS 2 of 18
+LORD 122 wh3_main_combi_region_altdorf false toast false troops 10
+REGIMENT 122 wh_dlc06_dwf_inf_bugmans_rangers_0 8069 rank 5 hp 100
+INN pool-recruitment turn 2 wh_main_emp_empire gold 68672 phase rest order nil nil visitor 122 hired false upgraded true
+OWNER wh_main_emp_empire contract false rank true
+EFFECT ulu_caskguard_rank 9
+RIGHTS ulu_dwf_inf_caskguard 0
+COUNT 1
+GUARDS 2 of 18
+LORD 122 wh3_main_combi_region_altdorf false toast false troops 10
+REGIMENT 122 wh_dlc06_dwf_inf_bugmans_rangers_0 8069 rank 5 hp 100
+ulu_dwf_inf_caskguard_mercenary 666 449 87 184 hover
+button_hire_mercenary 820 790 398 52 inactive
+button_mercenary_recruit_renown 1021 1055 55 55 selected
+INN purchased turn 2 wh_main_emp_empire gold 67672 phase rest order nil nil visitor 122 hired false upgraded true
+OWNER wh_main_emp_empire contract false rank true
+EFFECT ulu_caskguard_rank 9
+RIGHTS ulu_dwf_inf_caskguard 0
+COUNT 1
+GUARDS 2 of 18
+LORD 122 wh3_main_combi_region_altdorf false toast false troops 11
+REGIMENT 122 ulu_dwf_inf_caskguard 8070 rank 9 hp 100
+REGIMENT 122 wh_dlc06_dwf_inf_bugmans_rangers_0 8069 rank 5 hp 100
+button_mercenary_recruit_renown 1021 1055 55 55 active
+INN restored-field turn 2 wh_main_emp_empire gold 67672 phase rest order nil nil visitor 122 hired false upgraded true
+OWNER wh_main_emp_empire contract false rank true
+EFFECT ulu_caskguard_rank 9
+RIGHTS ulu_dwf_inf_caskguard 0
+COUNT 1
+GUARDS 2 of 18
+LORD 122 wh3_main_combi_region_altdorf false toast false troops 11
+REGIMENT 122 ulu_dwf_inf_caskguard 8070 rank 9 hp 100
+REGIMENT 122 wh_dlc06_dwf_inf_bugmans_rangers_0 8069 rank 5 hp 100

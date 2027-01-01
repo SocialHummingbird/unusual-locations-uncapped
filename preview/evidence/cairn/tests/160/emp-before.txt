@@ -1,0 +1,20 @@
+SKIP20 310
+destination 122 518 646
+destination 130 527 639
+DW wh_main_dwf_cha_high_king_thorgrim_grudgebearer_1 618 100
+DW wh_main_dwf_inf_dwarf_warrior_0 610 16
+DW wh_main_dwf_inf_dwarf_warrior_0 614 16
+DW wh3_dlc25_dwf_inf_doomseekers 8075 15.625
+DW wh_main_dwf_inf_longbeards_1_grudge_reward 616 16
+DW wh_main_dwf_inf_hammerers_grudge_reward 611 16
+DW wh_main_dwf_inf_miners_0 612 16
+DW wh_main_dwf_inf_quarrellers_0 613 16.25
+DW wh_main_dwf_inf_quarrellers_0 617 16.25
+DW wh3_dlc25_dwf_inf_slayer_pirates 8076 16.25
+DW wh_main_dwf_veh_gyrobomber 615 100
+RIVAL 130 wh3_main_combi_region_altdorf wh3_main_combi_region_altdorf 19
+STATUS wh3_main_combi_region_altdorf 1 nil nil nil nil nil nil nil 117000
+WHERE wh3_main_combi_region_altdorf 122 false false
+QUEUE 1 0 0 117000
+foreign 0
+GUARDS 0 0 TRAIT 0

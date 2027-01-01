@@ -132,23 +132,37 @@ OUTCOMES = (
 
 # Batch two. New phases never enter CA's search list.
 WORKSHOP_IDLE = 5
-ENDOWMENT = 1000
+ENDOWMENT = 3000
 TITHE = 2500
+CHALLENGE_WAIT = 3
 WIND_CHANCE = 20
 MAD_RESERVE = 10
 MAD_MISCAST = 5
 TRAINING = (5, 20)
 LOCKSMITH = "ulu_skv_mon_locksmith"
+MASQUE = "ulu_wef_inf_last_masque"
+ECHOES = "ulu_wef_inf_spectral_wardancers"
+WARDANCERS = ("wh_dlc05_wef_inf_wardancers_0",) * 2
+DRYADS = ("wh_dlc05_wef_inf_dryads_0",)
+LAST_DANCE = (WARDANCERS + ("wh_dlc05_wef_inf_wardancers_1",) * 2
+              + ("wh_dlc05_wef_inf_waywatchers_0",) * 2 + DRYADS
+              + ("wh_dlc05_wef_mon_treekin_0", "wh_dlc05_wef_mon_treeman_0", "wh_dlc05_wef_cha_spellsinger_life_0"))
+PREPARATION = 5
 ABOMINATION = "wh2_dlc16_skv_mon_hell_pit_abomination_ror_0"
 
+# Give the crypt its own display order without changing shared diplomacy effects.
+CRYPT_RELATIONS = {
+    "crypt_empire": ("wh_main_sc_emp_empire", "Empire"),
+    "crypt_bretonnia": ("wh_main_sc_brt_bretonnia", "Bretonnian"),
+    "crypt_kislev": ("wh3_main_sc_ksl_kislev", "Kislev"),
+}
 EFFECTS.update({
     "skaven": ("wh3_main_effect_corruption_skaven_buildings_bad", REGION),
     "wind_chance": ("wh3_main_effect_winds_of_magic_increase_chance_mod", PROVINCE),
     "cathay": ("wh3_main_faction_political_diplomacy_mod_cathay", FACTION),
-    "empire": ("wh_main_faction_political_diplomacy_mod_empire", FACTION),
-    "kislev": ("wh3_main_faction_political_diplomacy_mod_kislev", FACTION),
+    **{key: ("ulu_" + key, FACTION) for key in CRYPT_RELATIONS},
     "bretonnia": ("wh_dlc05_faction_political_diplomacy_mod_bretonnia", FACTION),
-    "morr": ("wh3_main_effect_corruption_vampiric_buildings", REGION),
+    "vampiric_benefit": ("wh3_main_effect_corruption_vampiric_buildings", REGION),
     "spread": ("wh3_main_effect_corruption_vampiric_adjacent_provinces", "foreign_building_to_adjacent_province_unseen"),
     "art_rank": ("ulu_gunners", PROVINCE),
 })
@@ -158,6 +172,8 @@ for kind in CORRUPTIONS:
 
 FANATICS = ("wh_main_grn_inf_night_goblin_fanatics",)
 SKINK = ("wh2_dlc12_lzd_inf_skink_red_crested_0",)
+SKINK_CHIEF = "wh2_main_lzd_cha_skink_chief_0"
+SOTEK_STAGES = ("sotek", "sotek2", "sotek3", "sotek4")
 LOCATIONS += (
     Location(63732011, "pits", "Clan Moulder Breeding Pits", "Clan Moulder",
              "The blacksmith has been paid twice for the same set of iron bars.",
@@ -165,23 +181,24 @@ LOCATIONS += (
              "Hire The Locksmith (Hell Pit Abomination) while you own the Pits. Two Rat Ogres and a Packmaster guard the pens. At 100 Skaven corruption every army outside a settlement in this province suffers at least 2% attrition per turn, even if normally immune.",
              ("wh2_main_skv_mon_rat_ogres",)*2 + ("wh2_dlc16_skv_cha_packmaster_0",)),
     Location(63732012, "caps", "Mad Cap Mushroom Caverns", "Mad Cap Growers",
-             "A Night Goblin offers the court wizard a handful of scarlet mushrooms. The wizard has already paid for a second helping.",
+             "The Night Goblin selling Mad Caps at the mouth of the cavern swears they’re perfectly safe.",
              "mushroom_caverns", 2500, 5, 5, "caps", (("wind_chance",WIND_CHANCE),("control",-5)),
-             f"Provincial armies gain +20 Winds capacity and +20% miscast chance. +{WIND_CHANCE}% chance of stronger Winds. One unit of Night Goblins (Fanatics) guards the town. At 4 population surplus decide the growers’ fate.", FANATICS),
+             f"All armies in the province gain +20 Winds capacity and +20% miscast chance. +{WIND_CHANCE}% chance of stronger Winds, −5 Control. One unit of Night Goblins (Fanatics) guards the town. An event triggers at 4 population surplus.", FANATICS),
     Location(63732013, "roost", "The Moon Empress’s Roost", "Onyx Crowmen",
-             "The gargoyles on the roof of the governor’s house have begun changing places.",
-             "moon_roost", 3000, 10, 8, "roost", tuple((kind,2) for kind in CORRUPTIONS) + (("cathay",5),),
-             "All Cathayan factions see armies here. Enemy Heroes have −40% action success here. Each turn the Crowmen have a 1% chance to assassinate one enemy Hero anywhere in your lands. A sack scatters them."),
+             "At sundown the watch counted the gargoyles on the governor’s roof.",
+             "moon_roost", 3000, 10, 8, "roost", tuple((kind,2) for kind in CORRUPTIONS) + (("cathay",10),),
+             "Grand Cathay can see armies in this region, including yours. +10 diplomatic relations with Grand Cathay. Enemy Hero action success chance −40% here. An enemy Hero in your territory gives a 3% chance of an event at the start of your turn, rising by 1% per additional Hero to 10%. A sack removes the Roost.",
+             ("wh3_dlc24_cth_inf_onyx_crowmen",)*2),
     Location(63732014, "garden", "A Garden of Morr", "Keepers of the Black Gate",
-             "The priests of Morr have recorded the name, age and resting place of every soul in the garden. Someone has asked for a copy.",
-             "morr_garden", 2500, 5, 5, "garden", (("morr",-10),),
+             "This morning the priests of Morr received a complaint about an error in the burial register.",
+             "morr_garden", 2500, 5, 5, "garden", (("vampiric",-10),),
              "Knights of Morr stand watch. The priests seal the local graves against Raise Dead and battle casualties. Vampire Counts instead gain 100 corpses per turn, +4 Vampiric corruption, +1 spread, 3 Grave Guard and −10 relations with the Empire, Kislev and Bretonnia.",
              ("wh2_dlc13_emp_cav_empire_knights_ror_1",)),
-    Location(63732015, "sotek", "A Cult of Sotek Sacrificial Pit", "Cult of Sotek",
-             "The Skinks have brought the surviving ratmen to the altar. At the foot of the steps a priest is sharpening a fresh blade.",
+    Location(63732015, "sotek", "A Sacrificial Pit of Sotek", "Cult of Sotek",
+             "The Skaven have sent an envoy to demand the return of their chieftain.",
              "sotek_pit", 2500, 10, 10, "sotek", (),
-             "The first sacrifice removes 30 Skaven corruption and supplies 1 Red Crested Skinks unit. Each further Skaven army defeated in this or a neighbouring province removes 30 more and adds another unit, up to 3. Sacrifices continue at full strength.", SKINK),
-    Location(63732016, "workshop", "A Dwarfen Engineers’ Workshop", "Guild of Engineers",
+             "Each Skaven army defeated in this or an adjacent province provides a sacrifice. Each sacrifice removes 30 Skaven corruption in this province.", SKINK),
+    Location(63732016, "workshop", "A Dwarfen Engineers’ Workshop", "Engineers’ Guild",
              "The guild expelled them for excessive innovation. They brought the prototype with them.",
              "engineers_workshop", 3000, 15, 5, "workshop", (("art_rank",4),),
              f"Artillery recruited in this province gains +4 ranks. New Lords grant their artillery +5% range and +10% reload skill. Artillery defending the settlement has double ammunition. The engineers demand a decision after {WORKSHOP_IDLE} turns without a completed artillery order in the province."),
@@ -194,14 +211,14 @@ LOCATIONS += (
              "manann_temple", 2500, 5, 5, "port", (),
              "Your armies starting in this province gain +30% movement for the turn. Your armies ignore sea attrition in its coastal waters and adjoining seas, even from a False Beacon. A sack or loss of the port ends the blessing."),
     Location(63732019, "dragon", "A Blood Dragon’s Challenge", "Blood Dragons",
-             "A knight in scarlet armour holds the crossing. Beside his gauntlet sits a remarkably large collection of purses.",
-             "dragon_challenge", 5000, 15, 5, "dragon", (),
-             "Your armies starting here suffer −50% movement until the challenge ends. A Lord here next turn or visiting later may pay the tithe or fight the Blood Dragon for his keep."),
+             "The knight has held the crossing since the death of the last Count. He was the last Count.",
+             "dragon_challenge", 4 * 5000, 15, 5, "dragon", (),
+             f"Your armies starting their turn in this region suffer −50% campaign movement range. In {CHALLENGE_WAIT} turns, an event will trigger if one of your Lords is in this region."),
     Location(63732020, "dancers", "A Troupe of Wardancers", "Asrai Wardancers",
-             "A Shadowdancer leads a performance depicting a battle that hasn’t happened yet. In the last act the dancers wear your colours.",
+             "A Shadowdancer leads the troupe through a battle yet to be fought. In the final act, they wear your colours.",
              "wardancers", 1500, 10, 8, "dancers", (),
-             "Two Wardancers join the garrison. Your armies gain +40% ambush defence here. The troupe waits as long as it takes, fights in the first defence of the settlement, then departs.",
-             ("wh_dlc05_wef_inf_wardancers_0",)*2),
+             "Two Wardancers join the garrison. Your armies gain +40% ambush defence in this region. "
+             "An event will trigger after the first defence or at the first warning of the End Times.", WARDANCERS),
 )
 BY_KEY.update({item.key: item for item in LOCATIONS})
 OUTCOMES += (
@@ -211,40 +228,59 @@ OUTCOMES += (
     replace(BY_KEY["caps"], id=63732212, key="squigs", name="A Nasty Cave of Squigs", group="The Squig Pens",
             effects=(("growth",-30),("control",-5)), units=("wh_dlc06_grn_inf_squig_herd_0",)*5,
             rules="Five Squig Herds defend the town. The growers have fled and the mushrooms are gone. The Squigs ate the last of the props yesterday."),
-    replace(BY_KEY["garden"], id=63732114, key="crypt", effects=(("vampiric",4),("spread",1),("empire",-10),("kislev",-10),("bretonnia",-10)),
+    replace(BY_KEY["garden"], id=63732114, key="crypt",
+            effects=(("vampiric_benefit",4),("spread",1)) + tuple((key,-10) for key in CRYPT_RELATIONS),
             units=GRAVE_GUARD, rules="Three Grave Guard watch the open gate. Add 100 corpses to the provincial pool each turn. +4 Vampiric corruption and +1 spread. −10 relations with the Empire, Kislev and Bretonnia."),
-    *(replace(BY_KEY["sotek"], id=63731915+i*100, key="sotek"+str(i), units=SKINK*i,
-              rules=f"{i} Red Crested Skinks units guard the pit. Each Skaven army defeated in this or a neighbouring province removes 30 Skaven corruption. Up to 3 cohorts guard the town.") for i in (2,3)),
+    *(replace(BY_KEY["sotek"], id=63731915+i*100, key=key,
+              units=SKINK * min(i, 3) + ((SKINK_CHIEF,) if i == 4 else ()),
+              rules=BY_KEY["sotek"].rules + (" Each adjacent province also loses 20 Skaven corruption." if i >= 3 else ""))
+      for i, key in enumerate(SOTEK_STAGES[1:], 2)),
     replace(BY_KEY["workshop"], id=63732116, key="guild",
             rules="The engineers have settled here for good. Artillery recruited in this province gains +4 ranks. New Lords grant their artillery +5% range and +10% reload skill. Artillery defending this settlement has double ammunition."),
-    replace(BY_KEY["dragon"], id=63732119, key="keep", name="Blood Dragon Keep", effects=(("vampiric",10),),
+    replace(BY_KEY["dragon"], id=63732119, key="keep", name="Blood Dragon Keep", cost=4 * 1250, effects=(("vampiric",10),),
             units=("wh_dlc02_vmp_cav_blood_knights_0",),
             rules="A unit of Blood Knights guards the keep. Units recruited locally in this province keep +10% melee attack and melee defence."),
+    replace(BY_KEY["dancers"], id=63732120, key="clearing", name="The Departed Clearing", group="Forest Spirits",
+            story="A strip of your colours hangs from the old oak in the clearing. There was no oak there yesterday.",
+            art="departed_clearing", units=DRYADS,
+            rules="One unit of Dryads guards the clearing. 1% chance of an event each turn."),
+    replace(BY_KEY["dancers"], id=63732220, key="last_dance", name="The Last Dance", group="The Masque of Loec",
+            story="The Wardancers have returned in their hundreds. When asked how they intend to defend the settlement, "
+                  "the Shadowdancer smiles. “You have already seen how this ends.”",
+            art="last_dance", units=LAST_DANCE, rules="Prepare to defend the settlement against two armies."),
+    replace(BY_KEY["dancers"], id=63732320, key="glade", name="The Glade of Remembrance", group="Forest Spirits",
+            story="Every year the townsfolk tie fresh ribbons to the boughs. Every year they have to fetch a longer ladder.",
+            art="glade_remembrance", units=WARDANCERS + DRYADS * 2,
+            rules="Two Wardancers and two Dryads guard the Glade. +40% ambush defence in the region. "
+                  "One Storm of Renewal in defence. Allows recruitment of Loec’s Last Masque."),
 )
 
 
 # Batch 3. The last two digits identify the original site for each outcome.
+CASKGUARD = "ulu_dwf_inf_caskguard"
+BELLRINGERS = "ulu_dwf_veh_bellringers"
 RANGERS = ("wh_dlc06_dwf_inf_bugmans_rangers_0",) * 2
 USHA = ("wh2_dlc09_tmb_mon_ushabti_0",) * 4 + ("wh2_dlc09_tmb_mon_ushabti_1",) * 2
 EXHIBITS = ("wh2_dlc10_def_mon_feral_manticore_0", "wh2_main_def_mon_war_hydra", "wh2_main_lzd_mon_carnosaur_0")
 EFFECTS.update({
     "gate": ("ulu_progress_receipts", REGION),
+    "cask_income": ("ulu_progress_receipts", "region_to_region_own"),
     "skinks": ("wh2_main_faction_political_diplomacy_mod_technology_lizardmen", FACTION),
 })
 LOCATIONS += (
     Location(63732021, "cask", "A Forgotten Cask of Bugman’s XXXXXX", "The Cellar",
              "Behind a false wall the innkeeper has found an unopened cask. The Rangers outside have walked a very long way to see the brewer’s mark.",
-             "bugmans_cask", 1000, 15, 3, "cask", (("gate", 500),),
-             "Two Bugman’s Rangers guard the cask. The first of your Lords to end a turn here will have a decision to make.", RANGERS),
+             "bugmans_cask", 1000, 15, 3, "cask", (("cask_income", 200),),
+             "End the turn with one of your Lords in this region to trigger an event next turn.", RANGERS),
     Location(63732022, "cairn", "A Slayer’s Last Stand", "The Unfinished Oath",
-             "It took six oxen to shift the Ghorgon. Underneath was a single Dwarf, still holding his axe. A second set of hoofprints leads into the hills.",
-             "slayer_cairn", 1500, 10, 10, "cairn", (),
-             "Three Slayers guard the cairn. Dwarfs can hire three rank 5 Slayers here. Your next victory in the province draws out the Beastlord and his Ghorgon.",
+             "It took six oxen to shift the Ghorgon. Underneath was a single Dwarf, still holding his axe.",
+             "slayer_cairn", 1500, 5, 10, "cairn", (),
+             "Win a battle in this province to trigger an event.",
              ("wh_main_dwf_inf_slayers",) * 3),
     Location(63732023, "gyro", "A Stranded Dwarfen Gyrocopter", "The Bell Tower",
              "The village has lost a bell and gained an excellent lookout. The pilot is adamant that he can have her flying by teatime if someone lends him a spanner.",
-             "stranded_gyro", 1000, 10, 10, "gyro", (),
-             "Sight enemy armies here and in neighbouring regions. Two Gyrocopter Bombs on defence. Complete construction or repairs here, or end a turn here with artillery, to get the pilot airborne."),
+             "stranded_gyro", 4000, 5, 10, "gyro", (),  # WH3 charges a quarter to demolish.
+             "Reveals enemy armies in this region and adjacent regions. Two Gyrocopter Bombs when defending this settlement. Complete construction, an upgrade or repairs here, or end the turn with artillery in this region to trigger an event."),
     Location(63732024, "zoo", "The Abandoned Menagerie", "The Empty Ticket Booth",
              "The Beastmaster is missing. His beasts have eaten the ticket clerk. The queue now goes twice round the square.",
              "menagerie", 2000, 10, 5, "zoo", (("gate", 1200), ("growth", -40)),
@@ -277,12 +313,12 @@ LOCATIONS += (
 BY_KEY.update({site.key: site for site in LOCATIONS})
 OUTCOMES += (
     replace(BY_KEY["cask"], id=63732121, key="rest", name="Rangers’ Rest",
-            rules="Two Rangers guard the inn. Select a Lord here to hire up to two more units at rank 5."),
+            rules="Two units of Bugman’s Rangers guard the inn. Allows recruitment of the Caskguard while you own Rangers’ Rest."),
     replace(BY_KEY["cairn"], id=63732122, key="oath", name="The Fulfilled Oath",
-            rules="Three Giant Slayers guard the cairn. Dwarfs can still hire three rank 5 Slayers.",
+            group="The Slayer’s Cairn", rules="Enables local recruitment of Slayers in this province.",
             units=("wh2_dlc10_dwf_inf_giant_slayers",) * 3),
     replace(BY_KEY["gyro"], id=63732123, key="airfield", name="Gyrocopter Landing Ground",
-            rules="See enemy armies here and in neighbouring regions. Two Gyrocopter Bombs in battles throughout this province."),
+            group="The Airfield", rules="Reveals enemy armies in this region and adjacent regions. Your armies in this province can call in two bombing runs per battle. Allows recruitment of The Bellringers."),
     replace(BY_KEY["kitchen"], id=63732126, key="regulars", name="The Halfling’s Kitchen",
             effects=(("growth", -30),), units=("wh3_main_ogr_inf_ogres_0",) * 3,
             rules="Three Ogre Bulls guard the inn. +20 points of replenishment here. Each further feast attracts a unit of Maneaters (Ogre Pistols). Select a Lord here to hire them."),
@@ -676,3 +712,18 @@ OUTCOMES += (
             rules="Local recruits keep +24 armour. Defenders have +40 armour. All armies in the province gain three uses of Chain Lightning per battle."),
     variant("chains", 1, "unchained", name="The Broken Chains", story="One end is still bolted to the rock. The other has not been seen since."),
 )
+
+WRECK_INCOME = 200
+EFFECTS["idols"] = ("wh2_main_effect_region_resource_gold_idols_production", REGION)
+WRECK = Location(
+    63732071, "wreck", "The Wretched Wreck", "High and Dry",
+    "The remains of a great galleon of the Vampire Coast lie astride the road. The ground beneath her is "
+    "perpetually sodden and, at night, the crashing of waves can be heard for miles. Her crew have complained "
+    "repeatedly about the lack of a suitable harbour.",
+    "wretched_wreck", 4000, 5, 4, "anywhere",
+    (("growth", 30), ("idols", 5)),
+    "Grants line of sight over this province to all Vampire Coast factions.",
+    ("wh2_dlc11_cst_inf_zombie_gunnery_mob_0",) * 2,
+)
+LOCATIONS += (WRECK,)
+BY_KEY[WRECK.key] = WRECK

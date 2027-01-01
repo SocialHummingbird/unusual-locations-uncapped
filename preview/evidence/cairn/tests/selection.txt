@@ -1,0 +1,18 @@
+PASS  cairn honours the turn, requirements and occupied slot
+PASS  old instant orders cannot hire Slayers
+PASS  a neighbouring Slayer shrine takes over recruitment without a duplicate
+PASS  an excluded owner loses a legacy cairn without paying
+PASS  demolishing the cairn closes the hunt and removes the owner’s source
+PASS  Dwarf reinforcements, Gyrocopter participation and a dead Slayer
+PASS  only Slayer regiments qualify and all eleven blocked owners skip the roll
+PASS  A destroyed Giant Slayer regiment in the winning defending reinforcements also counts
+PASS  the tracked cairn hunt, third party
+PASS  the tracked cairn hunt, target lost
+PASS  the tracked cairn hunt, wounded
+PASS  the tracked cairn hunt, winner
+PASS  Opening Recruit Units removes the extra global offer and labels the local queue
+PASS  A distant shrine still supplies Global but the cairn cannot supply a different province
+PASS  Encamping in an enemy region of the same province gives no cairn orders
+PASS  the tracked cairn hunt, third party
+PASS  the tracked cairn hunt, target lost
+PASS  the tracked cairn hunt, wounded

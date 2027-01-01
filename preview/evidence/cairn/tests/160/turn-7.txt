@@ -1,0 +1,12 @@
+CANDIDATE 7 helmgart wh3_main_combi_province_axe_bite_pass false
+CANDIDATE 7 altdorf wh3_main_combi_province_reikland true
+CANDIDATE 7 eilhart wh3_main_combi_province_reikland true
+CANDIDATE 7 carroburg wh3_main_combi_province_middenland false
+FULL -
+ROLL 10 false
+OPEN -
+STATUS wh3_main_combi_region_altdorf 7 nil nil nil nil nil true nil 98681
+WHERE wh3_main_combi_region_altdorf 122 false false
+QUEUE 7 0 0 98681
+foreign 0
+GUARDS 0 0 TRAIT 0

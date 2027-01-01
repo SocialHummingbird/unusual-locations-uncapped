@@ -12,8 +12,8 @@ from collections import Counter
 from pathlib import Path
 
 from check_card_captures import BATTLES, ITEMS, REGIMENTS, SCALES, check_cards
-from check_full_captures import BASE, PACK, campaign
-from locations import GOAT, LOCATIONS
+from check_full_captures import BASE, LOCATIONS, PACK, campaign
+from locations import GOAT
 
 sys.path.insert(0, str(BASE.parents[2] / "art"))
 from check_full import ART, EXTRA, ROOT, WORKS, digest, read_json, unpack
@@ -99,7 +99,7 @@ def designs():
         assert len(set(refs)) == len(refs) == 2
         rows[key] = {
             "location": work.number,
-            "name": work.name,
+            "name": LOCATIONS[work.number - 1].name if work.width in (380, 74) else work.name,
             "record": ledger.relative_to(ROOT).as_posix(),
             "attempt": attempt["id"],
             "references": refs,

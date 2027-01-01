@@ -1,0 +1,7 @@
+region	capital	in_Kislev_area	passes_area_and_capital_test
+bechafen	true	false	true
+fort_jakova	true	true	true
+kislev	true	true	true
+zavastra	false	true	false
+nagenhof	false	false	false
+altdorf	true	false	false

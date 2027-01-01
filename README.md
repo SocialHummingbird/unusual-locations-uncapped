@@ -12,27 +12,43 @@ You can still only have one at a time. Each type keeps its usual campaign limit,
 
 ## Immortal Empires
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [Download r2.10](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.10) · [Offline gallery](<dist-preview/Unusual Locations Uncapped Workshop preview.zip>) · [Changelog](CHANGELOG.md) · [Release record](workshop/uncapped_unusual_locations.json)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [Download r2.11](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.11) · [Offline gallery](<dist-preview/Unusual Locations Uncapped Workshop preview.zip>) · [Changelog](CHANGELOG.md) · [Release record](workshop/uncapped_unusual_locations.json)
 
-There are **70 new Unusual Locations** to discover in Immortal Empires. Twenty-three of them can turn up in any settlement you own with a free slot, whichever race you’re playing.
+There are **71 new Unusual Locations** to discover in Immortal Empires. Twenty-four of them can turn up in any settlement you own with a free slot, whichever race you’re playing.
 
 From turn 5 onwards, the game sometimes has a second go if it hasn’t placed a location that turn. The original locations get the extra chances too.
 
-Suppose you pull down the Healer’s Camp and get the False Beacon instead. You’ll earn 40% more from Marienburg’s port at the cost of 5 Control in the province. If Wulfrik sails into the adjoining sea region, his army suffers 8% attrition a turn. If you sail out to meet him, so does yours. You’re quite safe in port.
+Suppose you pull down the Healer’s Camp and get the False Beacon instead. You’ll earn 40% more from Marienburg’s port at the cost of 5 Control in the province.
 
-Hover over a building to see what might happen there. The Black Coach counts the blood flasks you’ve filled and the Gnoblar Scrapheap shows the chance of finishing a Scraplauncher this turn.
+If Wulfrik sails into the adjoining sea region, his army suffers 8% attrition a turn. If you sail out to meet him, so does yours.
 
-If you find a Steam Tank stuck in the mud, you can turn it into a blockhouse. Of course, you might have rather more use for a Steam Tank somewhere else.
+You’re quite safe in port.
 
-Tow it out and you can hire The Last Tram to Nuln from the Regiments of Renown panel. You’ll still be able to recruit it if you lose the town.
+## A word with the locals
 
-The same can’t be said of The Locksmith. You can demolish the Clan Moulder Breeding Pits once you’ve hired it, but if it gets killed you’ll have to do without a replacement.
+If the Ogres have been fighting in one of your regions, you may find yourself the proud owner of a Gnoblar Scrapheap. It’s 30% cheaper to recruit troops in the province, although they start two ranks lower than usual.
 
-Then there’s the Unslain Goat. Six victories are enough to take it from regimental mascot to General. Whether you want to make a Legendary Hero of it is up to you.
+At the start of your turn there’s a 2% chance of an event at the Scrapheap. Each battle in the province adds a percentage point. The Gnoblars don’t much mind who wins.
 
-The gallery shows all 70 starting tooltips and the six Regiments of Renown unique to this mod. The [campaign guide](preview/README.md) also gives away the choices you’ll face and how they turn out.
+![The Red Crown Encampment turns up in Grunburg. The new watch captain has doubled the guard.](https://images.steamusercontent.com/ugc/15772932168056512975/5578FE31902AC56934267978CD7EFBF82ECC9910/)
 
-Keep a separate save and leave the mod enabled for that campaign. The mod keeps your existing locations, choices and progress when you upgrade. If you’ve already earned The Emperor’s Wrath, you keep it. If a new location needs a particular event to happen, the mod can only count what it’s recorded.
+Over in Grunburg, the Red Crown Encampment gives Karl Franz an extra 10% Ambush success chance and a point of Stealth anywhere in Reikland.
+
+It does exactly the same for the Beastmen he’s looking for.
+
+*2% chance of an event each turn.*
+
+*End the turn with a Hero outside an army in this region to investigate the camp.*
+
+## Making room
+
+You can still only have one Unusual Location in a settlement at a time. Each type keeps its usual campaign limit. Demolishing one won’t bring it back somewhere else or prompt another search.
+
+If you’re quite fond of the Healer’s Camp, bear in mind that the Counting House might never turn up anyway.
+
+The gallery shows all 71 building tooltips and the nine Regiments of Renown unique to this mod. If you’d rather discover them as you go, there are spoilers from the second picture onwards and in the [campaign guide](preview/README.md).
+
+Keep a separate save and leave the mod enabled for that campaign. Your recruited regiments stay in their armies. Where a location depends on something happening in your campaign, the mod can only count what it’s seen. See [upgrading a save](preview/README.md#upgrading-a-save) for the changes to existing locations.
 
 If you already have Clan Moulder Breeding Pits, you can hire The Locksmith when you load your save. Any Thing-Things you’ve recruited stay in their armies. The Pits no longer supply extra copies.
 
@@ -42,7 +58,7 @@ Subscribe on Steam or copy the pack and its matching PNG from the GitHub release
 
 Tested in single-player on the Windows build of Warhammer III 9.0.6 under Proton, on its own and alongside Ambush Uncapped, Corruption Uncapped, Movement Uncapped, Public Order Uncapped and Recruitment Uncapped. Multiplayer and combinations with other mods that change Unusual Locations are untested.
 
-The [Breeding Pits and Locksmith tests](preview/evidence/locksmith/README.md) cover recruitment, battles and existing saves. The [Red Crown review](preview/evidence/red-crown/README.md) shows both tooltip triggers. Earlier reports include the [r2.9 artwork and save checks](preview/evidence/full-art/README.md), [recruitment tests](preview/evidence/native/README.md), the [r2.8 artwork checks](preview/evidence/vanilla-pilot/README.md) for the Goat’s campaign card and the [r2.6 playtest report](preview/evidence/batch-07/README.md) for the campaign checks and outstanding issues, including the army limit shown in the recruitment panel.
+The [Wretched Wreck tests](preview/evidence/wreck/README.md) cover port income, Pirate Coves and line of sight. The [Wardancers](preview/evidence/wardancers/README.md), [Caskguard](preview/evidence/caskguard/README.md) and [Bellringers](preview/evidence/bellringers/README.md) have campaign and battle reports. The [Breeding Pits and Locksmith tests](preview/evidence/locksmith/README.md) cover recruitment, battles and existing saves. The [Red Crown review](preview/evidence/red-crown/README.md) shows both tooltip triggers. Earlier reports include the [r2.9 artwork and save checks](preview/evidence/full-art/README.md), [recruitment tests](preview/evidence/native/README.md), the [r2.8 artwork checks](preview/evidence/vanilla-pilot/README.md) for the Goat’s campaign card and the [r2.6 playtest report](preview/evidence/batch-07/README.md) for the campaign checks and outstanding issues, including the army limit shown in the recruitment panel.
 
 ## Settlement fix on its own
 
@@ -59,7 +75,7 @@ The [campaign script](src/script/campaign/mod/uncapped_unusual_locations.lua) ch
 
 ## Building and checking the settlement fix
 
-The [expanded build and test instructions](preview/README.md#building-and-testing) produce the 70-location Workshop pack. The [archived twenty-location pack](dist-preview/r1/uncapped_unusual_locations.pack) matches the first Workshop release.
+The [expanded build and test instructions](preview/README.md#building-and-testing) produce the 71-location r2.11 pack, including [The Wretched Wreck](preview/evidence/wreck/README.md). The [archived twenty-location pack](dist-preview/r1/uncapped_unusual_locations.pack) matches the first Workshop release.
 
 Run these commands from this directory with Python 3.14 and Lua 5.1.
 

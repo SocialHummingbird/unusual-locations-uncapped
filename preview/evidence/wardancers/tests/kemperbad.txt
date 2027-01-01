@@ -1,0 +1,53 @@
+BATTLE20 kemperbad 21 wh3_main_combi_region_kemperbad settlement_unfortified true true false false false
+FORCE20 kemperbad attacker 1 1138 971 wh2_dlc13_skv_skaven_invasion 12
+FORCE20 kemperbad defender 1 834 726 wh_main_emp_talabecland 7
+FORCE20 kemperbad defender 2 1136 970 wh_main_emp_empire 7
+CAM20 kemperbad 21 wh_main_emp_empire 39288 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+ARMY20 122 66 524 648 false 20 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+ARMY20 1136 970 563 635 false 7 -
+ulu_loec_encore 405 952 40 47 player
+BATTLEPOWER20 kemperbad-deploy 200 1 12 68
+BATTLEPOWER20 kemperbad-opening 11800 1 12 68
+CHARGES20 button_ability_ulu_loec_encore 2092 907 active 1
+BATTLEPOWER20 kemperbad-progress 15800 3 12 68
+CHARGES20 button_ability_ulu_loec_encore 2092 907 active 1
+UNIT20 19300 1001 wh2_main_skv_cha_warlord_0 1 -2.0999999046326 168.19999694824 false 60 63 72 40 - 35 - 400 - 0
+UNIT20 19300 1013 wh_main_emp_inf_spearmen_0 120 -21 -128.89999389648 false 20 34 65 30 - 4 - 25 - 0
+UNIT20 19300 1025 wh_main_emp_cav_pistoliers_1 60 -1.1000000238419 -7.3000001907349 false 20 14 50 90 - 20 12 24 - 1440
+K20 2 2 1 wh_dlc04_emp_cha_arch_lector_0 -1 495 true
+K20 2 2 2 wh_main_emp_inf_swordsmen 17 497 true
+K20 2 2 3 wh_main_emp_inf_swordsmen -18 498 true
+K20 2 2 4 wh_main_emp_inf_handgunners 56 503 true
+K20 2 2 5 wh_main_emp_cav_empire_knights -59 482 true
+K20 2 2 6 wh_main_emp_cav_pistoliers_1 0 507 true
+K20 2 2 7 wh_main_emp_cav_pistoliers_1 43 504 true
+BATTLEPOWER20 Kemperbad-in 30100 3 13 67
+CHARGES20 button_ability_ulu_loec_encore 2092 907 active 1
+UNIT20 30100 1010 wh2_dlc12_skv_inf_ratling_gun_0 32 -4.5999999046326 146.5 false 18 24 72 34.200000762939 - 2 15 26 - 8640
+UNIT20 30100 1020 wh_dlc04_emp_cha_arch_lector_0 1 -0.10000000149012 478 false 35 63 80 31 - 26 - 380 - 0
+UNIT20 36100 1010 wh2_dlc12_skv_inf_ratling_gun_0 32 -7.5 137.5 false 18 24 72 34.200000762939 - 2 15 26 - 8640
+BATTLEPOWER20 Kemperbad-target 36400 0 14 66
+CHARGES20 button_ability_ulu_loec_encore 2092 907 selected_inactive 0
+BATTLEPOWER20 Kemperbad-act 39400 0 14 66
+CHARGES20 button_ability_ulu_loec_encore 2092 907 selected_inactive 0
+UNIT20 39400 1001 wh2_main_skv_cha_warlord_0 1 -22.10000038147 130 false 60 63 64 40 - 35 - 400 - 0
+UNIT20 39400 1013 wh_main_emp_inf_spearmen_0 120 -31.39999961853 -83 false 20 34 65 30 - 4 - 25 - 0
+UNIT20 39400 1020 wh_dlc04_emp_cha_arch_lector_0 1 0 453.70001220703 false 35 63 80 31 - 26 - 380 - 0
+UNIT20 39400 1027 ulu_wef_inf_spectral_wardancers 100 -7.3000001907349 165.19999694824 false 40 38 100 46 - 24 - 36 - 0
+UNIT20 43900 1027 ulu_wef_inf_spectral_wardancers 100 -7.0999999046326 157.80000305176 false 40 38 100 46 - 24 - 36 - 0
+UNIT20 43900 1010 wh2_dlc12_skv_inf_ratling_gun_0 32 -6.4000000953674 132.69999694824 false 18 24 67 34.200000762939 - 2 15 26 - 8640
+UNIT20 46200 1027 ulu_wef_inf_spectral_wardancers 100 -7.0999999046326 157.80000305176 false 40 38 100 46 - 24 - 36 - 0
+UNIT20 46200 1010 wh2_dlc12_skv_inf_ratling_gun_0 32 -6.4000000953674 132.69999694824 false 18 24 67 34.200000762939 - 2 15 26 - 8638
+UNIT20 46200 1020 wh_dlc04_emp_cha_arch_lector_0 1 -0.20000000298023 437.29998779297 false 35 63 80 31 - 26 - 380 - 0
+BATTLEPOWER20 Kemperbad-mid 49900 1 15 65
+CHARGES20 button_ability_ulu_loec_encore 2092 907 selected_inactive 0
+UNIT20 49900 1027 ulu_wef_inf_spectral_wardancers 99 -9.8999996185303 157.80000305176 true 40 38 100 32.199996948242 - 24 - 36 - 0
+UNIT20 49900 1010 wh2_dlc12_skv_inf_ratling_gun_0 32 -6.4000000953674 132.69999694824 false 18 12 65 22.799999237061 - 2 15 26 - 8292
+BATTLEPOWER20 Kemperbad-melee 50800 0 15 65
+CHARGES20 button_ability_ulu_loec_encore 2092 907 selected_inactive 0
+UNIT20 50800 1027 ulu_wef_inf_spectral_wardancers 94 -8.6000003814697 158.80000305176 true 40 38 100 32.199996948242 - 24 - 36 - 0
+UNIT20 50800 1010 wh2_dlc12_skv_inf_ratling_gun_0 32 -6.3000001907349 132.89999389648 false 18 12 65 22.799999237061 - 2 15 26 - 8245
+scalar_speed This is how fast a unit moves.  [[col:green]]Base value: 38[[/col]] [[col:red]][[img:ui/Battle UI/ability_icons/wh2_main_unit_passive_strength_in_numbers.png]][[/img]] Strength in Numbers: -4[[/col]] [[col:red]][[img:ui/Battle UI/ability_icons/wh_dlc05_unit_abilities_woven_mist.png]][[/img]] The Captivating Dance: -11[[/col]]

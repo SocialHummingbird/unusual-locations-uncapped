@@ -2,14 +2,10 @@
 -- pool. Save only the IDs of units actually supplied by this site.
 do
     local orders={
-        rest={key="wh_dlc06_dwf_inf_bugmans_rangers_0",name="Bugman’s Rangers",rank=5,cost=800,cap=2},
-        cairn={key="wh_main_dwf_inf_slayers",name="Slayers",rank=5,cost=900,cap=3},
         regulars={key="wh3_main_ogr_inf_maneaters_3",name="Maneaters (Ogre Pistols)",cap=2},
         brood={key="wh_dlc06_grn_inf_squig_herd_0",name="Squig Herd",food=1},
-        colossal={key="wh3_dlc26_grn_mon_colossal_squig",name="Colossal Squig",food=3,cap=1},
-        airfield={key="wh_main_dwf_veh_gyrocopter_1",name="Gyrocopters (Brimstone Guns)"}
+        colossal={key="wh3_dlc26_grn_mon_colossal_squig",name="Colossal Squig",food=3,cap=1}
     }
-    orders.oath=orders.cairn
     -- Do not prune the saved ledger from a local selection callback.
     local function fielded(s,order)
         local live,n={},0
@@ -47,17 +43,6 @@ do
         end
         return tostring(added:command_queue_index())
     end
-    function third.deliver(s,r,c)
-        if not s.reserve or s.reserve<cm:turn_number() then s.reserve=nil return end
-        if not c then
-            each(r:characters_in_region(),function(lord)
-                if cm:char_is_general_with_army(lord) and lord:faction():name()==s.owner
-                    and lord:military_force():unit_list():num_items()<20
-                    and (not c or lord:command_queue_index()<c:command_queue_index()) then c=lord end
-            end)
-        end
-        if c and grant(c,orders.airfield) then s.reserve=nil end
-    end
     local function source(c)
         if not c or c:is_null_interface() or not cm:char_is_general_with_army(c) or not c:has_region()
             or c:military_force():is_armed_citizenry() or not c:faction():is_factions_turn() then return end
@@ -66,9 +51,7 @@ do
     end
     local function available(s,kind,f)
         if kind~=s.phase and not (kind=="colossal" and s.phase=="brood") then return false end
-        if s.kind=="cairn" and f:subculture()~=third.dwf then return false end
         if s.kind=="brood" and f:subculture()~=third.grn then return false end
-        if kind=="airfield" then return s.reserve and s.reserve>=cm:turn_number() end
         if kind=="regulars" then return (s.stock or 0)>0 end
         local spec=orders[kind]
         return spec and (not spec.food or s.count>=spec.food) and (not spec.cap or fielded(s,spec)<spec.cap)
@@ -122,8 +105,7 @@ do
         if spec.cost then cm:treasury_mod(s.owner,-spec.cost) end
         if spec.cap then s.hired=live live[id]=true end
         if spec.food then third.spend(s,spec.food)
-        elseif kind=="regulars" then s.stock=s.stock-1
-        elseif kind=="airfield" then s.reserve=nil end
+        elseif kind=="regulars" then s.stock=s.stock-1 end
         third.sync(s,c:region())
         third.refresh_ui()
         return true

@@ -1,0 +1,9 @@
+Check	Cathay relations	Skaven	Vampiric	Tzeentch	Chaos Undivided	Khorne	Nurgle	Slaanesh	Enemy wizard ID	Region	Enemy action success	Friendly action success
+local	10	0	0	0	0	0	0	0	1086	altdorf	-45	0
+repeat	10	0	0	0	0	0	0	0	1086	altdorf	-45	0
+outside	10	0	0	0	0	0	0	0	1086	eilhart	-5	0
+back	10	0	0	0	0	0	0	0	1086	altdorf	-45	0
+prior	10	0	0	0	0	0	0	0	1086	altdorf	-45	0
+sacked	0	-2	-2	-2	-2	-2	-2	-2	1086	altdorf	-5	0
+new	10	0	0	0	0	0	0	0	1086	altdorf	-45	0
+demolished	0	-2	-2	-2	-2	-2	-2	-2	1086	altdorf	-5	0

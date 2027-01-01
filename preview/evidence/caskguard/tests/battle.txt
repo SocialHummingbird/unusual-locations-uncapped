@@ -1,0 +1,719 @@
+battle boot table table table
+request x action
+UNIT20 6100 1006 ulu_dwf_inf_caskguard 80 271 -124.30000305176 false 31 54 95 33 - 10 16 32 - 1280
+UNIT20 6100 1007 wh_dlc06_dwf_inf_bugmans_rangers_0 80 359.10000610352 -106.59999847412 false 28 43 80 33 - 10 20 32 - 1600
+START 6100 true
+ABILITIES ulu_dwf_inf_caskguard ulu_on_the_house wh_dlc06_unit_passive_liquid_fortification
+ABILITIES wh_dlc06_dwf_inf_bugmans_rangers_0 wh_dlc06_unit_passive_liquid_fortification
+finished
+request x action
+sample  12100 ulu_dwf_inf_caskguard 80 0 6400 1 95 33 false
+sample  12100 wh_dlc06_dwf_inf_bugmans_rangers_0 80 38 6400 1 80 33 false
+sample  12100 wh_main_emp_inf_swordsmen 120 29 8280 1 60 30 false
+sample  12100 wh_main_emp_inf_swordsmen 120 95.900001525879 8280 1 60 30 false
+sample  12100 wh_main_emp_cha_karl_franz_0 1 498.29998779297 4288 1 80 34 false
+sample  12100 wh_main_emp_cav_reiksguard 60 397.70001220703 6960 1 75 78 false
+sample  12100 wh_main_emp_art_mortar 44 499.10000610352 4356 1 50 20 false
+sample  12100 wh_main_chs_inf_chaos_marauders_0 120 358.39999389648 9360 1 60 35 false
+UI20 button_txt 894 132 196 51 active Start Battle
+finished
+request x action
+eye ulu_dwf_inf_caskguard -187.86154174805 529.19836425781 -154.23718261719 182.8125 19.599998474121
+sample  14500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample  14500 wh_dlc06_dwf_inf_bugmans_rangers_0 80 38.299999237061 6400 1 85 33 false
+sample  14500 wh_main_emp_inf_swordsmen 120 27.89999961853 8280 1 65 30 false
+sample  14500 wh_main_emp_inf_swordsmen 120 95.699996948242 8280 1 65 30 false
+sample  14500 wh_main_emp_cha_karl_franz_0 1 498 4288 1 85 34 false
+sample  14500 wh_main_emp_cav_reiksguard 60 397.39999389648 6960 1 78 78 false
+sample  14500 wh_main_emp_art_mortar 44 498.79998779297 4356 1 59 20 false
+sample  14500 wh_main_chs_inf_chaos_marauders_0 120 360.29998779297 9360 1 69 35 false
+finished
+request x action
+eye ulu_dwf_inf_caskguard -187.86154174805 529.19836425781 -154.23718261719 182.8125 19.599998474121
+UNIT20 18500 1006 ulu_dwf_inf_caskguard 80 -187.89999389648 -154.30000305176 false 31 54 100 33 - 10 16 32 - 1280
+UNIT20 18500 1007 wh_dlc06_dwf_inf_bugmans_rangers_0 80 -226.10000610352 -150.39999389648 false 28 43 85 33 - 10 20 32 - 1600
+UI20 button_melee 746 1055 55 55 selected
+finished
+request x action
+eye ulu_dwf_inf_caskguard -187.86154174805 529.19836425781 -154.23718261719 182.8125 19.599998474121
+finished
+request x action
+eye ulu_dwf_inf_caskguard -187.86154174805 529.19836425781 -154.23718261719 182.8125 19.599998474121
+UI20 button_melee 746 1055 55 55 selected
+finished
+request x action
+time 29400
+UNIT20 29400 1006 ulu_dwf_inf_caskguard 80 -187.89999389648 -154.30000305176 false 31 54 100 33 - 10 16 32 - 1280
+finished
+request x action
+eye ulu_dwf_inf_caskguard -187.86154174805 529.19836425781 -154.23718261719 182.8125 19.599998474121
+UI20 button_melee 746 1055 55 55 active
+UNIT20 33700 1006 ulu_dwf_inf_caskguard 80 -187.89999389648 -154.30000305176 false 31 54 100 33 - 10 16 32 - 1280
+finished
+request x action
+eye wh_dlc06_dwf_inf_bugmans_rangers_0 -226.04925537109 527.53448486328 -150.32469177246 182.8125 19.599998474121
+UNIT20 35700 1007 wh_dlc06_dwf_inf_bugmans_rangers_0 80 -226.10000610352 -150.39999389648 false 28 43 85 33 - 10 20 32 - 1600
+UI20 tx_unit-type -1 239 290 31 default Bugman's Rangers
+finished
+request x action
+eye ulu_dwf_inf_caskguard -188.0597076416 529.07543945313 -153.35665893555 2.8125 19.599998474121
+sample  44800 wh_main_emp_inf_swordsmen 120 27.5 8280 1 65 30 false
+UNIT20 44800 1006 ulu_dwf_inf_caskguard 80 -188.10000610352 -153.39999389648 false 31 54 100 33 - 10 16 32 - 1280
+TURN 2.8125
+finished
+request x action
+UNIT20 46900 1003 wh_main_emp_inf_swordsmen 120 -162.80000305176 -142.39999389648 false 32 32 60 30 - 14 - 28 - 0
+UNIT20 46900 1013 wh_main_chs_inf_chaos_marauders_0 120 -159.80000305176 -170.89999389648 false 34 28 100 35 - 18 - 28 - 0
+UNIT20 46900 1006 ulu_dwf_inf_caskguard 80 -188.10000610352 -153.39999389648 false 31 54 95 33 - 10 16 32 - 1280
+finished
+request x action
+sample  50800 wh_main_emp_inf_swordsmen 120 27.5 8280 1 60 30 false
+UNIT20 50800 1013 wh_main_chs_inf_chaos_marauders_0 120 -160.39999389648 -164.19999694824 false 34 28 100 35 - 18 - 28 - 0
+UNIT20 50800 1006 ulu_dwf_inf_caskguard 80 -188.10000610352 -153.39999389648 false 31 54 92 33 - 10 16 32 - 1280
+finished
+request x action
+sample  51600 wh_main_emp_inf_swordsmen 120 27.5 8280 1 60 30 false
+UNIT20 51600 1013 wh_main_chs_inf_chaos_marauders_0 120 -159.80000305176 -162.30000305176 false 34 28 100 35 - 18 - 28 - 0
+UNIT20 51600 1006 ulu_dwf_inf_caskguard 80 -188.10000610352 -153.39999389648 false 31 54 92 33 - 10 16 32 - 1280
+UI screen invalid_target_docker 1008 855 91 74 NewState
+UI screen tx_unit-type -1 239 290 52 default The Caskguard (Bugman’s Rangers)
+UI screen CcoUnitAbilityDetailsBattleUnit_1006ulu_on_the_house_0 9 796 28 28 active
+UI screen CcoSpecialAbilityPhaseRecordulu_on_the_house 412 138 360 74 default
+UI screen value_heal 607 138 59 24 default +0.40%
+UI screen label_effect 457 162 315 25 false Speed: -25%
+UI screen attribute_text 457 187 300 25 NewState Unbreakable
+UI screen range_value 607 222 32 24 default 35m
+UI screen duration_value 607 246 25 24 NewState 20s
+UI screen cooldown_value 607 270 25 24 NewState 90s
+UI screen target_text 602 309 180 43 default Affects allies in range(max: 1)
+finished
+request x action
+sample  52000 wh_main_emp_inf_swordsmen 120 27.5 8280 1 60 30 false
+UNIT20 52000 1013 wh_main_chs_inf_chaos_marauders_0 120 -159.60000610352 -161.60000610352 false 34 28 100 35 - 18 - 28 - 0
+UNIT20 52000 1006 ulu_dwf_inf_caskguard 80 -188.10000610352 -153.39999389648 false 31 54 92 33 - 10 16 32 - 1280
+finished
+request x action
+UNIT20 56900 1013 wh_main_chs_inf_chaos_marauders_0 120 -158.10000610352 -155.19999694824 true 34 28 100 35 - 18 - 28 - 0
+eye ulu_dwf_inf_caskguard -188.0597076416 529.07543945313 -153.35665893555 2.8070068359375 19.599998474121
+finished
+sample combat 57600 wh_main_emp_inf_swordsmen 120 27.89999961853 8075 0.97524154186249 60 30 false
+sample combat 58300 wh_main_emp_inf_swordsmen 120 27.89999961853 8075 0.97524154186249 60 30 false
+sample combat 59000 wh_main_emp_inf_swordsmen 120 27.5 8022 0.96884059906006 60 30 false
+sample combat 59700 wh_main_emp_inf_swordsmen 120 29.10000038147 7999 0.96606278419495 60 30 false
+sample combat 60400 wh_main_emp_inf_swordsmen 120 29 7977 0.96340578794479 60 30 false
+sample combat 61100 wh_main_emp_inf_swordsmen 120 29 7977 0.96340578794479 60 30 false
+sample combat 61800 wh_main_emp_inf_swordsmen 120 29 7930 0.9577294588089 60 30 false
+sample combat 62500 wh_main_emp_inf_swordsmen 119 29 7886 0.95241546630859 60 30 false
+sample combat 63200 wh_main_emp_inf_swordsmen 119 28.89999961853 7837 0.94649755954742 60 30 false
+sample combat 63900 wh_main_emp_inf_swordsmen 118 28.700000762939 7799 0.9419082403183 60 30 false
+sample combat 64600 wh_main_emp_inf_swordsmen 118 28.60000038147 7799 0.9387680888176 60 30 false
+sample combat 65300 wh_main_emp_inf_swordsmen 118 29.5 7747 0.93562799692154 60 30 false
+sample combat 66000 wh_main_emp_inf_swordsmen 118 29.39999961853 7747 0.93562799692154 60 30 false
+sample combat 66700 wh_main_emp_inf_swordsmen 118 29.299999237061 7747 0.93562799692154 60 30 false
+sample combat 67400 wh_main_emp_inf_swordsmen 117 29.299999237061 7678 0.92729467153549 60 30 false
+sample combat 68100 wh_main_emp_inf_swordsmen 117 29.299999237061 7678 0.92729467153549 60 30 false
+sample combat 68800 wh_main_emp_inf_swordsmen 117 29.299999237061 7654 0.92439615726471 60 30 false
+sample combat 69500 wh_main_emp_inf_swordsmen 117 29.299999237061 7627 0.92113524675369 60 30 false
+sample combat 70200 wh_main_emp_inf_swordsmen 116 29.299999237061 7581 0.91231882572174 60 30 false
+sample combat 70900 wh_main_emp_inf_swordsmen 114 29.299999237061 7489 0.90265703201294 60 30 false
+sample combat 71600 wh_main_emp_inf_swordsmen 114 29.299999237061 7474 0.89927536249161 60 30 false
+sample combat 72300 wh_main_emp_inf_swordsmen 114 29.39999961853 7421 0.89625602960587 58 30 false
+sample combat 73000 wh_main_emp_inf_swordsmen 114 29.39999961853 7369 0.88997584581375 58 30 false
+sample combat 73700 wh_main_emp_inf_swordsmen 114 29.39999961853 7346 0.88719809055328 58 30 false
+sample combat 74400 wh_main_emp_inf_swordsmen 114 29.5 7323 0.88442027568817 58 30 false
+sample combat 75100 wh_main_emp_inf_swordsmen 113 29.5 7297 0.87910628318787 54 30 false
+defenders disengaged 75100
+sample  78400 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample  78400 wh_dlc06_dwf_inf_bugmans_rangers_0 80 38.099998474121 6400 1 85 33 false
+sample  78400 wh_main_emp_inf_swordsmen 112 28.39999961853 7207 0.87041062116623 54 30 false
+sample  78400 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample  78400 wh_main_emp_cha_karl_franz_0 1 498.10000610352 4288 1 85 34 false
+sample  78400 wh_main_emp_cav_reiksguard 60 397.5 6960 1 78 78 false
+sample  78400 wh_main_emp_art_mortar 44 499 4356 1 69 20 false
+sample  78400 wh_main_chs_inf_chaos_marauders_0 116 206.69999694824 8252 0.88162392377853 100 35 false
+request x action
+sample test-start 78700 wh_main_emp_inf_swordsmen 112 28.39999961853 7207 0.87041062116623 54 30 false
+sample caster 78700 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+speed 0
+UNIT20 78700 1013 wh_main_chs_inf_chaos_marauders_0 116 -46.099998474121 -2.5 true 34 28 100 35 - 18 - 28 - 0
+UI selected invalid_target_docker 1008 855 91 74 NewState
+UI selected tx_unit-type -1 239 290 52 default The Caskguard (Bugman’s Rangers)
+UI selected CcoUnitAbilityDetailsBattleUnit_1006ulu_on_the_house_0 9 796 28 28 active
+finished
+request x action
+UI ready invalid_target_docker 1008 855 91 74 NewState
+UI ready tx_unit-type -1 239 290 52 default The Caskguard (Bugman’s Rangers)
+UI ready CcoUnitAbilityDetailsBattleUnit_1006ulu_on_the_house_0 9 796 28 28 active
+UI ready CcoSpecialAbilityPhaseRecordulu_on_the_house 174 379 360 74 default
+UI ready value_heal 369 379 59 24 default +0.40%
+UI ready label_effect 219 403 315 25 false Speed: -25%
+UI ready attribute_text 219 428 300 25 NewState Unbreakable
+UI ready range_value 369 463 32 24 default 35m
+UI ready duration_value 369 487 25 24 NewState 20s
+UI ready cooldown_value 369 511 25 24 NewState 90s
+UI ready target_text 364 550 180 43 default Affects allies in range(max: 1)
+finished
+request x action
+UI20 invalid_target_docker 1008 855 266 37 NewState
+UI20 label_invalid_ability_target 883 841 266 37 invalid [[col:red]]Invalid target.[[/col]]Valid targets: Ally
+UI20 invalid_target_docker 1008 855 266 37 NewState
+UI20 label_invalid_ability_target 883 841 266 37 invalid [[col:red]]Invalid target.[[/col]]Valid targets: Ally
+UI20 invalid_target_docker 1008 855 266 37 NewState
+UI20 label_invalid_ability_target 883 841 266 37 invalid [[col:red]]Invalid target.[[/col]]Valid targets: Ally
+finished
+request x action
+UI20 label_invalid_ability_target 883 841 266 37 invalid [[col:red]]Invalid target.[[/col]]Valid targets: Ally
+UI20 tx_unit-type -1 239 290 52 default The Caskguard (Bugman’s Rangers)
+finished
+request x action
+UI20 label_invalid_ability_target 883 841 266 37 invalid [[col:red]]Invalid target.[[/col]]Valid targets: Ally
+UI20 tx_unit-type -1 239 290 31 default Emperor Karl Franz
+finished
+request x action
+UI20 label_invalid_ability_target 883 841 266 37 invalid [[col:red]]Invalid target.[[/col]]Valid targets: Ally
+UI20 tx_unit-type -1 239 290 31 default Reiksguard
+finished
+request x action
+UI20 label_invalid_ability_target 883 841 266 37 invalid [[col:red]]Invalid target.[[/col]]Valid targets: Ally
+UI20 tx_unit-type -1 239 290 31 default Mortars
+finished
+request x action
+UI20 label_invalid_ability_target 845 841 342 37 valid Left-click to activate, Right-click to cancel.
+UI20 tx_unit-type -1 239 290 31 default Swordsmen
+finished
+request x action
+UI20 label_invalid_ability_target 845 841 342 37 valid Left-click to activate, Right-click to cancel.
+UI20 tx_unit-type -1 239 290 31 default Swordsmen
+finished
+request x action
+sample  78700 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample  78700 wh_dlc06_dwf_inf_bugmans_rangers_0 80 38.099998474121 6400 1 85 33 false
+sample  78700 wh_main_emp_inf_swordsmen 112 28.39999961853 7207 0.87041062116623 54 30 false
+sample  78700 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample  78700 wh_main_emp_cha_karl_franz_0 1 498.10000610352 4288 1 85 34 false
+sample  78700 wh_main_emp_cav_reiksguard 60 397.5 6960 1 78 78 false
+sample  78700 wh_main_emp_art_mortar 44 499 4356 1 69 20 false
+sample  78700 wh_main_chs_inf_chaos_marauders_0 116 207.10000610352 8252 0.88162392377853 100 35 false
+CAST1 78700
+FIELDS ms key models distance hp fraction leadership speed unbreakable
+finished
+sample T1 79200 wh_main_emp_inf_swordsmen 112 28.39999961853 7240 0.87838166952133 54 30 true
+sample source 79200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 79200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 79700 wh_main_emp_inf_swordsmen 112 28.39999961853 7273 0.87838166952133 54 30 true
+sample T1 80200 wh_main_emp_inf_swordsmen 112 28.39999961853 7273 0.88236713409424 54 30 true
+sample source 80200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 80200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 80700 wh_main_emp_inf_swordsmen 112 28.39999961853 7306 0.88236713409424 54 30 true
+sample T1 81200 wh_main_emp_inf_swordsmen 112 27.60000038147 7306 0.88635265827179 54 30 true
+sample source 81200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 81200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 81700 wh_main_emp_inf_swordsmen 112 27.60000038147 7339 0.88635265827179 100 22.5 true
+sample T1 82200 wh_main_emp_inf_swordsmen 112 27.60000038147 7339 0.89033818244934 100 22.5 true
+sample source 82200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 82200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 82700 wh_main_emp_inf_swordsmen 112 27.60000038147 7372 0.89033818244934 100 22.5 true
+sample T1 83200 wh_main_emp_inf_swordsmen 112 27.60000038147 7372 0.89432364702225 100 22.5 true
+sample source 83200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 83200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 83700 wh_main_emp_inf_swordsmen 112 27.60000038147 7405 0.89432364702225 100 22.5 true
+sample T1 84200 wh_main_emp_inf_swordsmen 112 27.60000038147 7405 0.8983091711998 100 22.5 true
+sample source 84200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 84200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 84700 wh_main_emp_inf_swordsmen 112 27.60000038147 7438 0.8983091711998 100 22.5 true
+pause 85200
+sample T1 85200 wh_main_emp_inf_swordsmen 112 27.60000038147 7438 0.90229469537735 100 22.5 true
+sample source 85200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 85200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+request x action
+sample active 85500 wh_main_emp_inf_swordsmen 112 27.60000038147 7471 0.90229469537735 100 22.5 true
+sample caster 85500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+UI T1 invalid_target_docker 1008 855 342 37 NewState
+UI T1 CcoBattleUnitEffect1003_ulu_on_the_house_ulu_on_the_house_78 279 243 43 33 NewState
+UI T1 tx_unit-type -1 239 290 31 default Swordsmen
+UI T1 CcoBattleUnitEffect1003_ulu_on_the_house_ulu_on_the_house_78 864 853 360 107 NewState
+UI T1 value_heal 1059 886 59 24 default +0.40%
+UI T1 label_effect 909 910 315 25 false Speed: -25%
+UI T1 attribute_text 909 935 300 25 NewState Unbreakable
+UI20 CcoBattleUnitEffect1003_ulu_on_the_house_ulu_on_the_house_78 279 243 43 33 NewState
+UI20 CcoBattleUnitEffect1003_ulu_on_the_house_ulu_on_the_house_78 864 853 360 107 NewState
+UI20 title 895 857 192 25 default On the House!
+finished
+request x action
+finished
+sample T1 85700 wh_main_emp_inf_swordsmen 112 27.60000038147 7471 0.90229469537735 100 22.5 true
+sample T1 86200 wh_main_emp_inf_swordsmen 112 27.60000038147 7471 0.9062802195549 100 22.5 true
+sample source 86200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 86200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 86700 wh_main_emp_inf_swordsmen 112 27.60000038147 7504 0.9062802195549 100 22.5 true
+sample T1 87200 wh_main_emp_inf_swordsmen 112 27.60000038147 7504 0.91026568412781 100 22.5 true
+sample source 87200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 87200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 87700 wh_main_emp_inf_swordsmen 112 27.5 7537 0.91026568412781 100 22.5 true
+sample T1 88200 wh_main_emp_inf_swordsmen 112 27.5 7537 0.91425120830536 100 22.5 true
+sample source 88200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 88200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 88700 wh_main_emp_inf_swordsmen 112 27.5 7570 0.91425120830536 100 22.5 true
+sample T1 89200 wh_main_emp_inf_swordsmen 112 27.5 7570 0.91823673248291 100 22.5 true
+sample source 89200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 89200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 89700 wh_main_emp_inf_swordsmen 112 27.5 7603 0.91823673248291 100 22.5 true
+sample T1 90200 wh_main_emp_inf_swordsmen 112 27.5 7603 0.92222219705582 100 22.5 true
+sample source 90200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 90200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 90700 wh_main_emp_inf_swordsmen 112 27.5 7636 0.92222219705582 100 22.5 true
+sample T1 91200 wh_main_emp_inf_swordsmen 112 27.5 7636 0.92620772123337 100 22.5 true
+sample source 91200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 91200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 91700 wh_main_emp_inf_swordsmen 112 27.5 7669 0.92620772123337 100 22.5 true
+sample T1 92200 wh_main_emp_inf_swordsmen 112 27.5 7669 0.93019324541092 100 22.5 true
+sample source 92200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 92200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 92700 wh_main_emp_inf_swordsmen 112 27.5 7702 0.93019324541092 100 22.5 true
+sample T1 93200 wh_main_emp_inf_swordsmen 112 27.5 7702 0.93333333730698 100 22.5 true
+sample source 93200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 93200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 93700 wh_main_emp_inf_swordsmen 112 27.5 7728 0.93333333730698 100 22.5 true
+sample T1 94200 wh_main_emp_inf_swordsmen 112 27.5 7728 0.93333333730698 100 22.5 true
+sample source 94200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 94200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 94700 wh_main_emp_inf_swordsmen 112 27.5 7728 0.93333333730698 100 22.5 true
+sample T1 95200 wh_main_emp_inf_swordsmen 112 27.5 7728 0.93333333730698 100 22.5 true
+sample source 95200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 95200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 95700 wh_main_emp_inf_swordsmen 112 27.5 7728 0.93333333730698 100 22.5 true
+sample T1 96200 wh_main_emp_inf_swordsmen 112 27.5 7728 0.93333333730698 100 22.5 true
+sample source 96200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 96200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 96700 wh_main_emp_inf_swordsmen 112 27.5 7728 0.93333333730698 100 22.5 true
+sample T1 97200 wh_main_emp_inf_swordsmen 112 27.700000762939 7728 0.93333333730698 100 22.5 true
+sample source 97200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 97200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 97700 wh_main_emp_inf_swordsmen 112 27.700000762939 7728 0.93333333730698 100 22.5 true
+sample T1 98200 wh_main_emp_inf_swordsmen 112 27.700000762939 7728 0.93333333730698 100 22.5 true
+sample source 98200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 98200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 98700 wh_main_emp_inf_swordsmen 112 27.700000762939 7728 0.93333333730698 100 22.5 true
+sample T1 99200 wh_main_emp_inf_swordsmen 112 27.700000762939 7728 0.93333333730698 100 22.5 false
+sample source 99200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 99200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 99700 wh_main_emp_inf_swordsmen 112 27.700000762939 7728 0.93333333730698 100 22.5 false
+sample T1 100200 wh_main_emp_inf_swordsmen 112 27.700000762939 7728 0.93333333730698 61 30 false
+sample source 100200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 100200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 100700 wh_main_emp_inf_swordsmen 112 27.700000762939 7728 0.93333333730698 61 30 false
+sample T1 101200 wh_main_emp_inf_swordsmen 112 27.700000762939 7728 0.93333333730698 61 30 false
+sample source 101200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 101200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+sample T1 101700 wh_main_emp_inf_swordsmen 112 27.700000762939 7728 0.93333333730698 61 30 false
+pause 102200
+sample T1 102200 wh_main_emp_inf_swordsmen 112 27.700000762939 7728 0.93333333730698 61 30 false
+sample source 102200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 102200 wh_main_emp_inf_swordsmen 120 95.5 8280 1 60 30 false
+request x action
+sample expired 102500 wh_main_emp_inf_swordsmen 112 27.700000762939 7728 0.93333333730698 61 30 false
+UI expired invalid_target_docker 1008 855 342 37 NewState
+UI expired tx_unit-type -1 239 290 31 default Swordsmen
+clock 102500 0
+finished
+request x action
+UI cooldown invalid_target_docker 1008 855 342 37 NewState
+UI cooldown tx_unit-type -1 239 290 52 default The Caskguard (Bugman’s Rangers)
+UI cooldown CcoUnitAbilityDetailsBattleUnit_1006ulu_on_the_house_0 9 796 28 28 active
+UI cooldown CcoSpecialAbilityPhaseRecordulu_on_the_house 168 138 360 74 default
+UI cooldown value_heal 363 138 59 24 default +0.40%
+UI cooldown label_effect 213 162 315 25 false Speed: -25%
+UI cooldown attribute_text 213 187 300 25 NewState Unbreakable
+UI cooldown range_value 363 222 32 24 default 35m
+UI cooldown duration_value 363 246 25 24 NewState 20s
+UI cooldown cooldown_value 363 270 25 24 NewState 90s
+UI cooldown target_text 358 309 180 43 default Affects allies in range(max: 1)
+UI20 label_num_uses_battle 242 100 50 24 active Uses: 1
+UI20 dy_time_remaining 96 845 59 59 default 87
+UI20 cooldown_parent 168 270 360 24 NewState
+UI20 cooldown 168 270 190 24 NewState Cooldown:
+UI20 cooldown_value_parent 363 270 74 24 default
+UI20 cooldown_icon_list 363 270 25 24 default
+UI20 cooldown_value 363 270 25 24 NewState 90s
+TIME 102500
+finished
+request x action
+sample timed 102500 wh_main_emp_inf_swordsmen 112 27.700000762939 7728 0.93333333730698 61 30 false
+finished
+CLOCK21 107500
+UI20 dy_time_remaining 96 845 59 59 default 82
+UI20 label_num_uses_battle 242 363 50 24 active Uses: 1
+CLOCK21 112500
+UI20 dy_time_remaining 96 845 59 59 default 77
+UI20 label_num_uses_battle 242 363 50 24 active Uses: 1
+CLOCK21 117500
+UI20 dy_time_remaining 96 845 59 59 default 72
+UI20 label_num_uses_battle 242 363 50 24 active Uses: 1
+CLOCK21 122500
+UI20 dy_time_remaining 96 845 59 59 default 67
+UI20 label_num_uses_battle 242 363 50 24 active Uses: 1
+CLOCK21 127500
+UI20 dy_time_remaining 96 845 59 59 default 62
+UI20 label_num_uses_battle 242 363 50 24 active Uses: 1
+CLOCK21 132500
+UI20 dy_time_remaining 96 845 59 59 default 57
+UI20 label_num_uses_battle 242 363 50 24 active Uses: 1
+CLOCK21 137500
+UI20 dy_time_remaining 96 845 59 59 default 52
+UI20 label_num_uses_battle 242 363 50 24 active Uses: 1
+CLOCK21 142500
+UI20 dy_time_remaining 96 845 59 59 default 47
+UI20 label_num_uses_battle 242 363 50 24 active Uses: 1
+CLOCK21 147500
+UI20 dy_time_remaining 96 845 59 59 default 42
+UI20 label_num_uses_battle 242 363 50 24 active Uses: 1
+CLOCK21 152500
+UI20 dy_time_remaining 96 845 59 59 default 37
+UI20 label_num_uses_battle 242 363 50 24 active Uses: 1
+CLOCK21 157500
+UI20 dy_time_remaining 96 845 59 59 default 32
+UI20 label_num_uses_battle 242 363 50 24 active Uses: 1
+CLOCK21 162500
+UI20 dy_time_remaining 96 845 59 59 default 27
+UI20 label_num_uses_battle 242 363 50 24 active Uses: 1
+CLOCK21 167500
+UI20 dy_time_remaining 96 845 59 59 default 22
+UI20 label_num_uses_battle 242 363 50 24 active Uses: 1
+CLOCK21 172500
+UI20 dy_time_remaining 96 845 59 59 default 17
+UI20 label_num_uses_battle 242 363 50 24 active Uses: 1
+CLOCK21 177500
+UI20 dy_time_remaining 96 845 59 59 default 12
+UI20 label_num_uses_battle 242 363 50 24 active Uses: 1
+CLOCK21 182500
+UI20 dy_time_remaining 96 845 59 59 default 7
+UI20 label_num_uses_battle 242 363 50 24 active Uses: 1
+CLOCK21 187500
+UI20 dy_time_remaining 96 845 59 59 default 2
+UI20 label_num_uses_battle 242 363 50 24 active Uses: 1
+CLOCK21 192500
+UI20 label_num_uses_battle 242 335 50 24 active Uses: 1
+pause 193700
+request x action
+TIME 194000 0
+UI20 label_num_uses_battle 242 100 50 24 active Uses: 1
+sample order 194000 wh_main_emp_inf_swordsmen 120 95.5 8280 1 65 30 false
+sample recovered 194000 wh_main_emp_inf_swordsmen 112 27.799999237061 7728 0.93333333730698 65 30 false
+finished
+request x action
+UI20 label_invalid_ability_target 845 841 342 37 valid Left-click to activate, Right-click to cancel.
+UI20 tx_unit-type -1 239 290 31 default Swordsmen
+sample order2 194000 wh_main_emp_inf_swordsmen 120 95.5 8280 1 65 30 false
+finished
+request x action
+sample  194000 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample  194000 wh_dlc06_dwf_inf_bugmans_rangers_0 80 38.099998474121 6400 1 85 33 false
+sample  194000 wh_main_emp_inf_swordsmen 112 27.799999237061 7728 0.93333333730698 65 30 false
+sample  194000 wh_main_emp_inf_swordsmen 120 95.5 8280 1 65 30 false
+sample  194000 wh_main_emp_cha_karl_franz_0 1 498.10000610352 4288 1 95 34 false
+sample  194000 wh_main_emp_cav_reiksguard 60 397.5 6960 1 78 78 false
+sample  194000 wh_main_emp_art_mortar 44 499 4356 1 64 20 false
+sample  194000 wh_main_chs_inf_chaos_marauders_0 116 314.70001220703 8252 0.88162392377853 100 35 false
+CAST2 194000
+FIELDS ms key models distance hp fraction leadership speed unbreakable
+finished
+sample T1 194500 wh_main_emp_inf_swordsmen 112 27.60000038147 7728 0.93333333730698 65 30 false
+sample source 194500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 194500 wh_main_emp_inf_swordsmen 120 95.300003051758 8280 1 65 30 false
+sample T1 195000 wh_main_emp_inf_swordsmen 112 26.89999961853 7728 0.93333333730698 65 30 false
+sample T1 195500 wh_main_emp_inf_swordsmen 112 26.10000038147 7728 0.93333333730698 65 30 false
+sample source 195500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 195500 wh_main_emp_inf_swordsmen 120 93.800003051758 8280 1 65 30 false
+sample T1 196000 wh_main_emp_inf_swordsmen 112 25.39999961853 7728 0.93333333730698 65 30 false
+sample T1 196500 wh_main_emp_inf_swordsmen 112 24.5 7728 0.93333333730698 65 30 false
+sample source 196500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 196500 wh_main_emp_inf_swordsmen 120 92.199996948242 8280 1 65 30 false
+sample T1 197000 wh_main_emp_inf_swordsmen 112 23.60000038147 7728 0.93333333730698 65 30 false
+sample T1 197500 wh_main_emp_inf_swordsmen 112 23 7728 0.93333333730698 65 30 false
+sample source 197500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 197500 wh_main_emp_inf_swordsmen 120 90.599998474121 8280 1 65 30 false
+sample T1 198000 wh_main_emp_inf_swordsmen 112 22.5 7728 0.93333333730698 65 30 false
+sample T1 198500 wh_main_emp_inf_swordsmen 112 22.10000038147 7728 0.93333333730698 65 30 false
+sample source 198500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 198500 wh_main_emp_inf_swordsmen 120 89.699996948242 8280 1 65 30 false
+sample T1 199000 wh_main_emp_inf_swordsmen 112 21.10000038147 7728 0.93333333730698 65 30 false
+sample T1 199500 wh_main_emp_inf_swordsmen 112 21.39999961853 7728 0.93333333730698 65 30 false
+sample source 199500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 199500 wh_main_emp_inf_swordsmen 120 89 8280 1 65 30 false
+sample T1 200000 wh_main_emp_inf_swordsmen 112 19.39999961853 7728 0.93333333730698 65 30 false
+sample T1 200500 wh_main_emp_inf_swordsmen 112 19.10000038147 7728 0.93333333730698 65 30 false
+sample source 200500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 200500 wh_main_emp_inf_swordsmen 120 86.699996948242 8280 1 65 30 false
+sample T1 201000 wh_main_emp_inf_swordsmen 112 18.799999237061 7728 0.93333333730698 65 30 false
+sample T1 201500 wh_main_emp_inf_swordsmen 112 18.5 7728 0.93333333730698 65 30 false
+sample source 201500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 201500 wh_main_emp_inf_swordsmen 120 86 8280 1 65 30 false
+sample T1 202000 wh_main_emp_inf_swordsmen 112 18.10000038147 7728 0.93333333730698 65 30 false
+sample T1 202500 wh_main_emp_inf_swordsmen 112 18.10000038147 7728 0.93333333730698 65 30 false
+sample source 202500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 202500 wh_main_emp_inf_swordsmen 120 85.400001525879 8280 1 65 30 false
+sample T1 203000 wh_main_emp_inf_swordsmen 112 17.60000038147 7728 0.93333333730698 65 30 false
+sample T1 203500 wh_main_emp_inf_swordsmen 112 17 7728 0.93333333730698 65 30 false
+sample source 203500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 203500 wh_main_emp_inf_swordsmen 120 84.300003051758 8280 1 65 30 false
+sample T1 204000 wh_main_emp_inf_swordsmen 112 16.39999961853 7728 0.93333333730698 65 30 false
+sample T1 204500 wh_main_emp_inf_swordsmen 112 14.89999961853 7728 0.93333333730698 65 30 false
+sample source 204500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 204500 wh_main_emp_inf_swordsmen 120 81.800003051758 8280 1 65 30 false
+sample T1 205000 wh_main_emp_inf_swordsmen 112 13 7728 0.93333333730698 65 30 false
+sample T1 205500 wh_main_emp_inf_swordsmen 112 12.199999809265 7728 0.93333333730698 65 30 false
+sample source 205500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 205500 wh_main_emp_inf_swordsmen 120 80.300003051758 8280 1 65 30 false
+sample T1 206000 wh_main_emp_inf_swordsmen 112 11.5 7728 0.93333333730698 65 30 false
+sample T1 206500 wh_main_emp_inf_swordsmen 112 10.800000190735 7728 0.93333333730698 65 30 false
+sample source 206500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 206500 wh_main_emp_inf_swordsmen 120 78.800003051758 8280 1 65 30 false
+sample T1 207000 wh_main_emp_inf_swordsmen 112 10.199999809265 7728 0.93333333730698 65 30 false
+sample T1 207500 wh_main_emp_inf_swordsmen 112 9.6000003814697 7728 0.93333333730698 65 30 false
+sample source 207500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 207500 wh_main_emp_inf_swordsmen 120 77.599998474121 8280 1 65 30 false
+sample T1 208000 wh_main_emp_inf_swordsmen 112 7.9000000953674 7728 0.93333333730698 65 30 false
+sample T1 208500 wh_main_emp_inf_swordsmen 112 7.4000000953674 7728 0.93333333730698 65 30 false
+sample source 208500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 208500 wh_main_emp_inf_swordsmen 120 76.599998474121 8280 1 65 30 false
+sample T1 209000 wh_main_emp_inf_swordsmen 112 6.9000000953674 7728 0.93333333730698 65 30 false
+sample T1 209500 wh_main_emp_inf_swordsmen 112 6.1999998092651 7728 0.93333333730698 65 30 false
+sample source 209500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 209500 wh_main_emp_inf_swordsmen 120 75.400001525879 8280 1 65 30 false
+sample T1 210000 wh_main_emp_inf_swordsmen 112 5.9000000953674 7728 0.93333333730698 65 30 false
+sample T1 210500 wh_main_emp_inf_swordsmen 112 5.5 7728 0.93333333730698 65 30 false
+sample source 210500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 210500 wh_main_emp_inf_swordsmen 120 74.300003051758 8280 1 65 30 false
+sample T1 211000 wh_main_emp_inf_swordsmen 112 4.4000000953674 7728 0.93333333730698 65 30 false
+sample T1 211500 wh_main_emp_inf_swordsmen 112 4.0999999046326 7728 0.93333333730698 65 30 false
+sample source 211500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 211500 wh_main_emp_inf_swordsmen 120 73.199996948242 8280 1 65 30 false
+sample T1 212000 wh_main_emp_inf_swordsmen 112 5.4000000953674 7728 0.93333333730698 65 30 false
+sample T1 212500 wh_main_emp_inf_swordsmen 112 5.1999998092651 7728 0.93333333730698 65 30 false
+sample source 212500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 212500 wh_main_emp_inf_swordsmen 120 72.199996948242 8280 1 65 30 false
+sample T1 213000 wh_main_emp_inf_swordsmen 112 4.6999998092651 7728 0.93333333730698 65 30 false
+sample T1 213500 wh_main_emp_inf_swordsmen 112 4.3000001907349 7728 0.93333333730698 65 30 false
+sample source 213500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 213500 wh_main_emp_inf_swordsmen 120 71.699996948242 8280 1 65 30 false
+sample T1 214000 wh_main_emp_inf_swordsmen 112 4.3000001907349 7728 0.93333333730698 65 30 false
+sample T1 214500 wh_main_emp_inf_swordsmen 112 3.7999999523163 7728 0.93333333730698 65 30 false
+sample source 214500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 214500 wh_main_emp_inf_swordsmen 120 70.900001525879 8280 1 65 30 false
+sample T1 215000 wh_main_emp_inf_swordsmen 112 3.5 7728 0.93333333730698 65 30 false
+sample T1 215500 wh_main_emp_inf_swordsmen 112 3.2000000476837 7728 0.93333333730698 65 30 false
+sample source 215500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 215500 wh_main_emp_inf_swordsmen 120 69.699996948242 8280 1 65 30 false
+sample T1 216000 wh_main_emp_inf_swordsmen 112 1.2000000476837 7728 0.93333333730698 65 30 false
+sample T1 216500 wh_main_emp_inf_swordsmen 112 3.5999999046326 7728 0.93333333730698 65 30 false
+sample source 216500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 216500 wh_main_emp_inf_swordsmen 120 69.099998474121 8280 1 65 30 false
+sample T1 217000 wh_main_emp_inf_swordsmen 112 1.2999999523163 7728 0.93333333730698 65 30 false
+sample T1 217500 wh_main_emp_inf_swordsmen 112 1.5 7728 0.93333333730698 65 30 false
+sample source 217500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 217500 wh_main_emp_inf_swordsmen 120 67.699996948242 8280 1 65 30 false
+sample T1 218000 wh_main_emp_inf_swordsmen 112 4.3000001907349 7728 0.93333333730698 65 30 false
+sample T1 218500 wh_main_emp_inf_swordsmen 112 4.4000000953674 7728 0.93333333730698 65 30 false
+sample source 218500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 218500 wh_main_emp_inf_swordsmen 120 66.5 8280 1 65 30 false
+sample T1 219000 wh_main_emp_inf_swordsmen 112 5.1999998092651 7728 0.93333333730698 65 30 false
+sample T1 219500 wh_main_emp_inf_swordsmen 112 5.6999998092651 7728 0.93333333730698 65 30 false
+sample source 219500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 219500 wh_main_emp_inf_swordsmen 120 65 8280 1 65 30 false
+sample T1 220000 wh_main_emp_inf_swordsmen 112 6.1999998092651 7728 0.93333333730698 65 30 false
+sample T1 220500 wh_main_emp_inf_swordsmen 112 6.8000001907349 7728 0.93333333730698 65 30 false
+sample source 220500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 220500 wh_main_emp_inf_swordsmen 120 63.400001525879 8280 1 65 30 false
+sample T1 221000 wh_main_emp_inf_swordsmen 112 7.1999998092651 7728 0.93333333730698 65 30 false
+sample T1 221500 wh_main_emp_inf_swordsmen 112 7.9000000953674 7728 0.93333333730698 65 30 false
+sample source 221500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 221500 wh_main_emp_inf_swordsmen 120 62.200000762939 8280 1 65 30 false
+sample T1 222000 wh_main_emp_inf_swordsmen 112 9.1999998092651 7728 0.93333333730698 65 30 false
+sample T1 222500 wh_main_emp_inf_swordsmen 112 8.3999996185303 7728 0.93333333730698 65 30 false
+sample source 222500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 222500 wh_main_emp_inf_swordsmen 120 60.599998474121 8280 1 65 30 false
+sample T1 223000 wh_main_emp_inf_swordsmen 112 8.3000001907349 7728 0.93333333730698 65 30 false
+sample T1 223500 wh_main_emp_inf_swordsmen 112 10.60000038147 7728 0.93333333730698 65 30 false
+sample source 223500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 223500 wh_main_emp_inf_swordsmen 120 59.200000762939 8280 1 65 30 false
+sample T1 224000 wh_main_emp_inf_swordsmen 112 11.199999809265 7728 0.93333333730698 65 30 false
+sample T1 224500 wh_main_emp_inf_swordsmen 112 11.39999961853 7728 0.93333333730698 65 30 false
+sample source 224500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 224500 wh_main_emp_inf_swordsmen 120 57.599998474121 8280 1 65 30 false
+sample T1 225000 wh_main_emp_inf_swordsmen 112 11.699999809265 7728 0.93333333730698 65 30 false
+sample T1 225500 wh_main_emp_inf_swordsmen 112 12.39999961853 7728 0.93333333730698 65 30 false
+sample source 225500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 225500 wh_main_emp_inf_swordsmen 120 56 8280 1 65 30 false
+sample T1 226000 wh_main_emp_inf_swordsmen 112 13.199999809265 7728 0.93333333730698 65 30 false
+sample T1 226500 wh_main_emp_inf_swordsmen 112 14 7728 0.93333333730698 65 30 false
+sample source 226500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 226500 wh_main_emp_inf_swordsmen 120 54.400001525879 8280 1 65 30 false
+sample T1 227000 wh_main_emp_inf_swordsmen 112 14.800000190735 7728 0.93333333730698 65 30 false
+sample T1 227500 wh_main_emp_inf_swordsmen 112 15.60000038147 7728 0.93333333730698 65 30 false
+sample source 227500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 227500 wh_main_emp_inf_swordsmen 120 52.799999237061 8280 1 65 30 false
+sample T1 228000 wh_main_emp_inf_swordsmen 112 16.39999961853 7728 0.93333333730698 65 30 false
+sample T1 228500 wh_main_emp_inf_swordsmen 112 17 7728 0.93333333730698 65 30 false
+sample source 228500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 228500 wh_main_emp_inf_swordsmen 120 51.299999237061 8280 1 65 22.5 true
+result true 228600
+sample T1 229000 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample T1 229500 wh_main_emp_inf_swordsmen 112 17.299999237061 7728 0.93333333730698 65 30 false
+sample source 229500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 229500 wh_main_emp_inf_swordsmen 120 51 8280 1 65 22.5 true
+sample T1 230000 wh_main_emp_inf_swordsmen 112 17.299999237061 7728 0.93333333730698 65 30 false
+sample T1 230500 wh_main_emp_inf_swordsmen 112 17.299999237061 7728 0.93333333730698 65 30 false
+sample source 230500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 230500 wh_main_emp_inf_swordsmen 120 51 8280 1 65 22.5 true
+sample T1 231000 wh_main_emp_inf_swordsmen 112 17.299999237061 7728 0.93333333730698 65 30 false
+sample T1 231500 wh_main_emp_inf_swordsmen 112 17.299999237061 7728 0.93333333730698 65 30 false
+sample source 231500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 231500 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 true
+sample T1 232000 wh_main_emp_inf_swordsmen 112 17.299999237061 7728 0.93333333730698 65 30 false
+sample T1 232500 wh_main_emp_inf_swordsmen 112 17.299999237061 7728 0.93333333730698 65 30 false
+sample source 232500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 232500 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 true
+pause 233000
+sample T1 233000 wh_main_emp_inf_swordsmen 112 17.299999237061 7728 0.93333333730698 65 30 false
+request x action
+sample  233300 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample  233300 wh_dlc06_dwf_inf_bugmans_rangers_0 80 79.400001525879 6400 1 85 33 false
+sample  233300 wh_main_emp_inf_swordsmen 112 17.299999237061 7728 0.93333333730698 65 30 false
+sample  233300 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 true
+sample  233300 wh_main_emp_cha_karl_franz_0 1 456.89999389648 4288 1 95 34 false
+sample  233300 wh_main_emp_cav_reiksguard 60 356.20001220703 6960 1 78 78 false
+sample  233300 wh_main_emp_art_mortar 44 458.70001220703 4356 1 64 20 false
+sample  233300 wh_main_chs_inf_chaos_marauders_0 116 270.10000610352 8252 0.88162392377853 100 35 false
+UI20 dy_time_remaining 96 845 59 59 default 16
+UI second invalid_target_docker 1008 855 342 37 NewState
+UI second tx_unit-type -1 239 290 52 default The Caskguard (Bugman’s Rangers)
+UI second CcoUnitAbilityDetailsBattleUnit_1006ulu_on_the_house_0 9 796 28 28 active
+details true
+UNIT20 233300 1003 wh_main_emp_inf_swordsmen 112 -163.10000610352 -142.30000305176 false 32 32 65 30 - 14 - 28 - 0
+UNIT20 233300 1006 ulu_dwf_inf_caskguard 80 -148.69999694824 -132.5 false 31 54 100 33 - 10 16 32 - 1280
+UNIT20 233300 1004 wh_main_emp_inf_swordsmen 120 -101 -114.09999847412 false 32 32 100 22.5 - 14 - 28 - 0
+1 unit_distance
+finished
+request x action
+distance 1004 34.37145614624 51.075435638428 16.10000038147 19.599998474121
+distance 1003 0 17.396209716797 17.579999923706 19.599998474121
+distance 1007 61.971363067627 79.465789794922 19.599998474121 19.599998474121
+eye ulu_dwf_inf_caskguard -148.60997009277 526.46868896484 -132.49299621582 70.3125 19.599998474121
+finished
+request x action
+UI second invalid_target_docker 1008 855 342 37 NewState
+UI second CcoBattleUnitEffect1004_ulu_on_the_house_ulu_on_the_house_228 279 243 43 33 NewState
+UI second tx_unit-type -1 239 290 31 default Swordsmen
+UI second CcoBattleUnitEffect1004_ulu_on_the_house_ulu_on_the_house_228 928 856 360 107 NewState
+UI second value_heal 1123 889 59 24 default +0.40%
+UI second label_effect 973 913 315 25 false Speed: -25%
+UI second attribute_text 973 938 300 25 NewState Unbreakable
+UI20 CcoBattleUnitEffect1004_ulu_on_the_house_ulu_on_the_house_228 279 243 43 33 NewState
+UI20 CcoBattleUnitEffect1004_ulu_on_the_house_ulu_on_the_house_228 928 856 360 107 NewState
+UI20 title 959 860 192 25 default On the House!
+finished
+sample T1 233500 wh_main_emp_inf_swordsmen 112 17.299999237061 7728 0.93333333730698 65 30 false
+sample source 233500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 233500 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 true
+sample T1 234000 wh_main_emp_inf_swordsmen 112 17.299999237061 7728 0.93333333730698 65 30 false
+sample T1 234500 wh_main_emp_inf_swordsmen 112 17.39999961853 7728 0.93333333730698 65 30 false
+sample source 234500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 234500 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 true
+sample T1 235000 wh_main_emp_inf_swordsmen 112 17.39999961853 7728 0.93333333730698 65 30 false
+sample T1 235500 wh_main_emp_inf_swordsmen 112 17.39999961853 7728 0.93333333730698 65 30 false
+sample source 235500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 235500 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 true
+sample T1 236000 wh_main_emp_inf_swordsmen 112 17.39999961853 7728 0.93333333730698 65 30 false
+sample T1 236500 wh_main_emp_inf_swordsmen 112 17.39999961853 7728 0.93333333730698 65 30 false
+sample source 236500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 236500 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 true
+sample T1 237000 wh_main_emp_inf_swordsmen 112 17.39999961853 7728 0.93333333730698 65 30 false
+sample T1 237500 wh_main_emp_inf_swordsmen 112 17.39999961853 7728 0.93333333730698 65 30 false
+sample source 237500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 237500 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 true
+sample T1 238000 wh_main_emp_inf_swordsmen 112 17.39999961853 7728 0.93333333730698 65 30 false
+sample T1 238500 wh_main_emp_inf_swordsmen 112 17.39999961853 7728 0.93333333730698 65 30 false
+sample source 238500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 238500 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 true
+sample T1 239000 wh_main_emp_inf_swordsmen 112 17.39999961853 7728 0.93333333730698 65 30 false
+sample T1 239500 wh_main_emp_inf_swordsmen 112 17.39999961853 7728 0.93333333730698 65 30 false
+sample source 239500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 239500 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 true
+sample T1 240000 wh_main_emp_inf_swordsmen 112 17.39999961853 7728 0.93333333730698 65 30 false
+sample T1 240500 wh_main_emp_inf_swordsmen 112 17.39999961853 7728 0.93333333730698 65 30 false
+sample source 240500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 240500 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 true
+sample T1 241000 wh_main_emp_inf_swordsmen 112 17.39999961853 7728 0.93333333730698 65 30 false
+sample T1 241500 wh_main_emp_inf_swordsmen 112 17.299999237061 7728 0.93333333730698 65 30 false
+sample source 241500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 241500 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 true
+sample T1 242000 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample T1 242500 wh_main_emp_inf_swordsmen 112 17 7728 0.93333333730698 65 30 false
+sample source 242500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 242500 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 true
+sample T1 243000 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample T1 243500 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample source 243500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 243500 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 true
+sample T1 244000 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample T1 244500 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample source 244500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 244500 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 true
+sample T1 245000 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample T1 245500 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample source 245500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 245500 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 true
+sample T1 246000 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample T1 246500 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample source 246500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 246500 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 true
+sample T1 247000 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample T1 247500 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample source 247500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 247500 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 true
+sample T1 248000 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample T1 248500 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample source 248500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 248500 wh_main_emp_inf_swordsmen 120 51 8280 1 100 22.5 false
+sample T1 249000 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample T1 249500 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample source 249500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 249500 wh_main_emp_inf_swordsmen 120 51 8280 1 65 30 false
+sample T1 250000 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample T1 250500 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample source 250500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 250500 wh_main_emp_inf_swordsmen 120 51 8280 1 65 30 false
+sample T1 251000 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample T1 251500 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample source 251500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 251500 wh_main_emp_inf_swordsmen 120 51 8280 1 65 30 false
+sample T1 252000 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample T1 252500 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample source 252500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 252500 wh_main_emp_inf_swordsmen 120 51 8280 1 65 30 false
+sample T1 253000 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample T1 253500 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample source 253500 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+sample T2 253500 wh_main_emp_inf_swordsmen 120 51 8280 1 65 30 false
+pause 253900
+sample T1 254000 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+request x action
+sample expired2 254200 wh_main_emp_inf_swordsmen 120 51 8280 1 65 30 false
+sample expired1 254200 wh_main_emp_inf_swordsmen 112 17.10000038147 7728 0.93333333730698 65 30 false
+sample caster 254200 ulu_dwf_inf_caskguard 80 0 6400 1 100 33 false
+TIME 254200 0
+finished
+request x action
+UI spent invalid_target_docker 1008 855 342 37 NewState
+UI spent tx_unit-type -1 239 290 52 default The Caskguard (Bugman’s Rangers)
+UI spent CcoUnitAbilityDetailsBattleUnit_1006ulu_on_the_house_0 9 796 28 28 active
+UI spent CcoSpecialAbilityPhaseRecordulu_on_the_house 176 138 360 74 default
+UI spent value_heal 371 138 59 24 default +0.40%
+UI spent label_effect 221 162 315 25 false Speed: -25%
+UI spent attribute_text 221 187 300 25 NewState Unbreakable
+UI spent range_value 371 222 32 24 default 35m
+UI spent duration_value 371 246 25 24 NewState 20s
+UI spent cooldown_value 371 270 25 24 NewState 90s
+UI spent target_text 366 309 180 43 default Affects allies in range(max: 1)
+UI20 label_num_uses_battle 250 100 50 24 active Uses: 0
+finished

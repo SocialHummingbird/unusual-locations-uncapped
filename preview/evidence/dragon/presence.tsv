@@ -1,0 +1,10 @@
+check	subtype	character	general_with_army	in_settlement	region_qualifies
+absent	wh_main_emp_lord	1061	false	true	false
+absent	wh3_dlc25_emp_gold_wizard	1325	false	false	false
+hero-only	wh_main_emp_lord	1061	false	true	false
+hero-only	wh3_dlc25_emp_gold_wizard	1325	false	false	false
+hero-only	wh_main_emp_witch_hunter	1525	false	false	false
+new-lord	wh_main_emp_lord	1061	false	true	true
+new-lord	wh3_dlc25_emp_gold_wizard	1325	false	false	true
+new-lord	wh_main_emp_witch_hunter	1525	false	false	true
+new-lord	wh_main_emp_lord	1526	true	false	true

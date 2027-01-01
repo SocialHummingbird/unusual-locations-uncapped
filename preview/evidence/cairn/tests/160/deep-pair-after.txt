@@ -1,0 +1,17 @@
+DWARFS wh3_main_combi_region_karaz_a_karak 7 130 50124
+130 wh_main_dwf_thorgrim_grudgebearer wh3_main_combi_region_karaz_a_karak false 744 543
+BLD wh_main_special_settlement_karaz_a_karak_1_dwf
+BLD wh_main_dwf_barracks_1
+BLD wh3_main_DWARFS_underdeep_1
+MGR wh3_main_combi_region_karaz_a_karak 6 wh3_main_underdeep_dwf_main_major_1
+MGR wh3_main_combi_region_karaz_a_karak 1 ulu_cairn_muster
+STATUS wh3_main_combi_region_karaz_a_karak 7 oath wh3_main_combi_region_karaz_a_karak nil nil true nil nil 50124
+WHERE wh3_main_combi_region_karaz_a_karak 130 true false
+QUEUE 7 0 0 50124
+foreign 0
+DELIVERED wh_main_dwf_inf_slayers 0 hostile_foreign_slot_recruitment 8079
+DELIVERED wh_main_dwf_inf_slayers 5 hostile_foreign_slot_recruitment 8080
+DELIVERED wh_main_dwf_inf_slayers 5 hostile_foreign_slot_recruitment 8100
+DELIVERED wh_main_dwf_inf_slayers 5 hostile_foreign_slot_recruitment 8102
+ulu_contract ulu_cairn_muster=2.5
+GUARDS 0 3 TRAIT 1

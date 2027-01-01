@@ -1,0 +1,77 @@
+# hired-again
+TROUPE hired-again 22 wh3_main_combi_region_altdorf wh_main_emp_empire dancers glade 10 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_glade_1 false true true false false
+DEF20 434 20 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_dryads_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+POOL20 ulu_wef_inf_last_masque
+
+# prior-cession
+CAM20 prior-cession 22 wh_main_emp_empire 33362 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 122 66 524 648 false 20 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40];ulu_salvage[wh_main_effect_force_all_campaign_post_battle_loot_mod=50]
+ARMY20 1065 949 489 632 false 3 ulu_salvage[wh_main_effect_force_all_campaign_post_battle_loot_mod=50]
+FIELD20 949 ulu_wef_inf_last_masque 8422 9 100
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# ceded
+INHERIT20 ceded wh_main_emp_middenland false -
+TROUPE ceded 22 wh3_main_combi_region_altdorf wh_main_emp_middenland nil nil nil nil nil nil nil nil nil
+SITE20 false false true true false false
+DEF20 971 16 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+POOL20 ulu_wef_inf_last_masque
+CAM20 ceded 22 wh_main_emp_empire 33362 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque -1
+ARMY20 122 66 520 646 false 20 ulu_salvage[wh_main_effect_force_all_campaign_post_battle_loot_mod=50]
+ARMY20 1065 949 489 632 false 3 ulu_salvage[wh_main_effect_force_all_campaign_post_battle_loot_mod=50]
+FIELD20 949 ulu_wef_inf_last_masque 8422 9 100
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# lost-owner-army
+CAM20 on-the-march 22 wh_main_emp_empire 33362 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque -1
+ARMY20 122 66 520 646 false 20 ulu_salvage[wh_main_effect_force_all_campaign_post_battle_loot_mod=50]
+ARMY20 1065 949 489 632 false 3 ulu_salvage[wh_main_effect_force_all_campaign_post_battle_loot_mod=50]
+FIELD20 949 ulu_wef_inf_last_masque 8422 9 100
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+button_mercenary_recruit_renown 1117 1163 55 55 active
+
+# ceded-reload
+TROUPE ceded-reload 22 wh3_main_combi_region_altdorf wh_main_emp_middenland nil nil nil nil nil nil nil nil nil
+SITE20 false false true true false false
+DEF20 971 16 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+POOL20 ulu_wef_inf_last_masque
+
+# after-cession-reload
+INHERIT20 after-cession-reload wh_main_emp_middenland false -
+TROUPE after-cession-reload 22 wh3_main_combi_region_altdorf wh_main_emp_middenland nil nil nil nil nil nil nil nil nil
+SITE20 false false true true false false
+DEF20 971 16 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+POOL20 ulu_wef_inf_last_masque
+CAM20 after-cession-reload 22 wh_main_emp_empire 33362 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque -1
+ARMY20 122 66 520 646 false 20 ulu_salvage[wh_main_effect_force_all_campaign_post_battle_loot_mod=50]
+ARMY20 1065 949 489 632 false 3 ulu_salvage[wh_main_effect_force_all_campaign_post_battle_loot_mod=50]
+FIELD20 949 ulu_wef_inf_last_masque 8422 9 100
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# released-after-loss
+CAM20 released-after-loss 22 wh_main_emp_empire 33362 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque -1
+ARMY20 122 66 520 646 false 20 ulu_salvage[wh_main_effect_force_all_campaign_post_battle_loot_mod=50]
+ARMY20 1065 949 489 632 false 2 ulu_salvage[wh_main_effect_force_all_campaign_post_battle_loot_mod=50]
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+button_mercenary_recruit_renown 1117 1163 55 55 active
+
+# no-second-replacement
+CAM20 no-second-replacement 22 wh_main_emp_empire 33362 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque -1
+ARMY20 122 66 520 646 false 20 ulu_salvage[wh_main_effect_force_all_campaign_post_battle_loot_mod=50]
+ARMY20 1065 949 489 632 false 2 ulu_salvage[wh_main_effect_force_all_campaign_post_battle_loot_mod=50]
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+button_hire_mercenary 916 898 398 52 inactive
+button_mercenary_recruit_renown 1117 1163 55 55 selected

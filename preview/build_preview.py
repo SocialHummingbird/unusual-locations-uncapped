@@ -10,9 +10,10 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from build import SCRIPT
 from locations import (EFFECTS, LOCATIONS, OUTCOMES, BY_KEY, ATTRITION, ALIGNMENT, DAMAGE,
-                       INVESTIGATION_COST, PAIRS, RECENT)
+                       INVESTIGATION_COST, PAIRS, RECENT, CRYPT_RELATIONS)
 from tooltips import add_tooltips, discovery, flavour
-from events import DILEMMAS, INCIDENTS, BUNDLES
+from events import DILEMMAS, INCIDENTS, BUNDLES, DANCE_PICTURES
+from locations import BELLRINGERS, CASKGUARD, MASQUE, PREPARATION
 import exchange
 import ledger
 
@@ -23,7 +24,7 @@ from records import SCHEMA
 from air_support import air_support
 from recruitment import DEFAULT_DATA, add_recruitment
 from fourth_records import PRIZES
-from locations import COMMUNITIES, WORKSHOP_IDLE, ENDOWMENT, TITHE, TRAINING, ABOMINATION, LOCKSMITH
+from locations import COMMUNITIES, WORKSHOP_IDLE, ENDOWMENT, TITHE, TRAINING, ABOMINATION, LOCKSMITH, CHALLENGE_WAIT
 
 SETTLEMENTS = (
     "wh3_dlc23_chd_factory", "wh3_dlc23_chd_outpost", "wh3_dlc23_chd_tower",
@@ -58,6 +59,12 @@ def rows(folder=DEFAULT_DATA):
         '    fourth.order = {' + ','.join('"'+k+'"' for k in PRIZES) + '}',
     ])
     scripts.append("    fifth.set_origins()")
+    # The cask and menagerie pay their displayed amounts directly to the treasury.
+    receipts = [f"{item.key}={amount}" for item in LOCATIONS for key, amount, *_ in item.effects
+                if EFFECTS[key][0] == "ulu_progress_receipts"]
+    scripts.append("    third.receipts = {" + ",".join(receipts) + "}")
+    scripts.append(f'    third.bellringers = "{BELLRINGERS}"')
+    scripts.append(f'    third.caskguard = "{CASKGUARD}"')
     scripts.append("    fourth.models = {" + ",".join(f'["{r[14]}"]={r[6]}'
                    for r in roster if r[6]>1) + "}")
     for item in LOCATIONS + OUTCOMES:
@@ -96,8 +103,21 @@ def rows(folder=DEFAULT_DATA):
         if item in LOCATIONS:
             scripts.append(f'    register("{item.key}", {item.first_turn}, {item.roll}, conditions.{item.requirement})')
 
+    # Native Vampiric corruption and spread have priorities 104 and 105.
+    for priority, (key, (race, adjective)) in enumerate(CRYPT_RELATIONS.items(), 106):
+        effect = EFFECTS[key][0]
+        tables["effects"].append((effect, "diplomacy.png", priority, "diplomacy.png", "campaign", True))
+        tables["effect_bonus_value_subculture_junctions"].append(("diplomatic_mod", effect, race))
+        loc["effects_description_" + effect] = f"Diplomatic relations: %+n with all {adjective} factions"
+    from cairn import add_cairn
+    add_cairn(tables, loc)
+    from wreck import port_income
+    port_income(tables, loc, folder)
     bindings = add_tooltips(LOCATIONS + OUTCOMES, tables, loc)
     scripts.append("    tooltip_keys = {" + bindings + "}")
+    # The target faction's banner and name appear above the report.
+    loc["ulu_feather_killed"] = "The Onyx Crowmen have killed %s (%s) in %s."
+    loc["ulu_feather_wounded"] = "The Onyx Crowmen have wounded %s (%s) in %s for 5 turns."
 
     for what, (scope, name) in BUNDLES.items():
         key = "ulu_" + what
@@ -118,10 +138,17 @@ def rows(folder=DEFAULT_DATA):
     entries = list((incidents | INCIDENTS).items())
     fifth = {x.key for x in LOCATIONS[40:47]}
     sixth = {x.key for x in LOCATIONS[47:60]}
-    entries.sort(key=lambda pair: next(i for i, group in enumerate((first, second, third, fourth, fifth, sixth, BY_KEY)) if pair[1][0] in group))
+    # Append the second report without renumbering released incident options.
+    batches = (first, second, third, fourth, fifth, sixth, BY_KEY)
+    entries.sort(key=lambda pair: (3 if pair[0] == "intro_wreck"
+                                   else 2 if pair[0] in DANCE_PICTURES and pair[0] != "farewell"
+                                   else int(pair[0] == "feather_wounded"),
+                                   next(i for i, group in enumerate(batches) if pair[1][0] in group)))
+    pictures = {site.key: site.icon for site in LOCATIONS + OUTCOMES}
     for n, (event, (slug, title, story)) in enumerate(entries):
         key = "ulu_" + event
-        tables["incidents"].append((False, key, "all/" + BY_KEY[slug].icon, True, "Event", None, False, None, 1.0, False))
+        picture = pictures[DANCE_PICTURES.get(event, slug)]
+        tables["incidents"].append((False, key, "all/" + picture, True, "Event", None, False, None, 1.0, False))
         for i, (option, value) in enumerate([("GEN_TARGET_MODEL", None), ("VAR_CHANCE", "100")]):
             tables["cdir_events_incident_option_junctions"].append((63733000 + 2*n + i, key, option, value, "default"))
         loc["incidents_localised_title_" + key] = title
@@ -175,12 +202,16 @@ def encode_table(name, entries):
                             for kind, value in zip(layout, row, strict=True))
 
 
+def encode_text(texts):
+    return b"\xff\xfeLOC\0" + pack("<II", 1, len(texts)) + b"".join(
+        wide(k) + wide(v) + b"\0" for k, v in sorted(texts.items()))
+
+
 def build(folder=DEFAULT_DATA):
     tables, texts, calls = rows(folder)
     files = {f"db/{name}_tables/uncapped_unusual_locations": encode_table(name, data)
              for name, data in tables.items()}
-    files["text/db/uncapped_unusual_locations.loc"] = b"\xff\xfeLOC\0" + pack("<II", 1, len(texts)) + b"".join(
-        wide(k) + wide(v) + b"\0" for k, v in sorted(texts.items()))
+    files["text/db/uncapped_unusual_locations.loc"] = encode_text(texts)
     from sixth_records import files as defender_files
     files.update(defender_files())
     from seventh_records import files as seventh_files
@@ -195,10 +226,12 @@ def build(folder=DEFAULT_DATA):
     config = (f"local attrition, alignment, damage = {ATTRITION}, {ALIGNMENT}, {DAMAGE}\n"
               f"local raid_price, pairs_of_units, recent = {INVESTIGATION_COST}, {PAIRS}, {RECENT}\n")
     config += (f"local idle_limit, endowment, tithe = {WORKSHOP_IDLE}, {ENDOWMENT}, {TITHE}\n"
+               f'local dance = {{regiment="{MASQUE}", preparation={PREPARATION}}}\n'
+               f"local challenge_wait = {CHALLENGE_WAIT}\n"
                f"local field_chance, town_chance = {TRAINING[0]}, {TRAINING[1]}\n"
                f'local prize_unit, legacy_prize = "{LOCKSMITH}", "{ABOMINATION}"\n')
     extra = config + "\n".join((HERE / name).read_text(encoding="utf-8")
-                               for name in ("sites.lua", "coasts.lua", "batch2.lua", "training.lua", "third_sites.lua", "fourth_sites.lua", "fifth_sites.lua", "tooltips.lua", "expansion.lua", "armies.lua", "choices.lua", "batch3.lua", "muster.lua", "batch4.lua", "batch5.lua", "batch6.lua", "batch7.lua", "goat.lua", "glass.lua", "turns.lua", "campaign.lua"))
+                               for name in ("sites.lua", "coasts.lua", "batch2.lua", "training.lua", "third_sites.lua", "fourth_sites.lua", "fifth_sites.lua", "tooltips.lua", "expansion.lua", "armies.lua", "choices.lua", "cairn.lua", "batch3.lua", "muster.lua", "batch4.lua", "batch5.lua", "batch6.lua", "batch7.lua", "goat.lua", "glass.lua", "wardancers.lua", "wreck.lua", "turns.lua", "campaign.lua"))
     assert extra.count("    -- CATALOGUE") == 1
     files[SCRIPT] = (base + "\n" + extra.replace("    -- CATALOGUE", calls)).encode()
     return encode_pack(files)

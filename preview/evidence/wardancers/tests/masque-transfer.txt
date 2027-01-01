@@ -1,0 +1,31 @@
+CAM20 reloaded-pool 7 wh_main_emp_empire 77471 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+FIELD20 66 ulu_wef_inf_last_masque 13644 9 100
+ARMY20 1065 949 488 641 false 2 -
+CAM20 pool-owned 7 wh_main_emp_empire 77471 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+FIELD20 66 ulu_wef_inf_last_masque 13644 9 100
+ARMY20 1065 949 488 641 false 2 -
+ulu_wef_inf_last_masque_mercenary 762 557 87 184 inactive
+CAM20 transferred 7 wh_main_emp_empire 77471 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 1065 949 522 647 false 3 -
+FIELD20 949 ulu_wef_inf_last_masque 13644 9 100
+CAM20 joined 7 wh_main_emp_empire 77471 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 1065 949 527 648 true 3 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40]
+FIELD20 949 ulu_wef_inf_last_masque 13644 9 100
+BATTLE20 glade-defence 7 wh3_main_combi_region_altdorf settlement_standard true true false false false
+FORCE20 glade-defence attacker 1 1810 1383 wh_main_chs_chaos_qb2 11
+FORCE20 glade-defence attacker 2 1811 1384 wh_main_chs_chaos_qb2 11
+FORCE20 glade-defence defender 1 1065 949 wh_main_emp_empire 3
+FORCE20 glade-defence defender 2 1786 434 wh_main_emp_empire 20
+FORCE20 glade-defence defender 3 122 66 wh_main_emp_empire 9
+DEFENCE20 nil wh3_main_combi_region_altdorf 949,434,66
+POOL20 ulu_wef_inf_last_masque
+CAM20 glade-defence 7 wh_main_emp_empire 77471 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 1065 949 527 648 true 3 ulu_dancers[wh_main_effect_force_army_campaign_ambush_defence_success_chance=40];ulu_loec_defence[ulu_loec_renewal_charge=1]
+FIELD20 949 ulu_wef_inf_last_masque 13644 9 100
+ulu_loec_renewal 405 952 40 47 player
+ulu_loec_encore 405 999 40 47 player

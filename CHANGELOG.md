@@ -1,5 +1,25 @@
 # Unusual Locations Uncapped
 
+## r2.11 · The Wretched Wreck · 1 January 2027
+
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.11) · [Port and Cove tests](preview/evidence/wreck/README.md) · [Campaign guide](preview/README.md) · [Offline gallery](workshop/r2.11/preview.html)
+
+- The Wretched Wreck can turn up in any of your settlements from turn 5. The ship earns port income, produces Golden Idols and adds two Zombie Pirate Gunnery Mobs to the garrison. Every surviving Vampire Coast faction can see the province and rival admirals can establish a Pirate Cove inland.
+- The Mad Cap Mushroom Caverns now tell you when an event will trigger without giving away the outcome. The two Winds of Magic bonuses appear together, and the tooltip makes clear that enemy spellcasters in the province also risk miscasting. The discovery has its own story.
+- The Moon Empress’s Roost adds two units of Onyx Crowmen to the garrison and gives +10 diplomatic relations with Grand Cathay, up from +5. One enemy Hero in your territory now gives a 3% chance of an event at the start of your turn. Each additional Hero adds a percentage point, up to 10%. The building shows the current chance. Existing Roosts gain their defenders when you load the campaign.
+- A Garden of Morr has a shorter discovery story. The building now lists the ban on Raise Dead and the loss of Corpses from local battles separately. The Vampire Counts see their provincial Corpses income and corruption bonuses together. Both versions show beneficial changes to Vampiric corruption in green.
+- From the third sacrifice onwards, a Sacrificial Pit of Sotek removes 30 Skaven corruption locally and 20 in every adjacent province. The priests keep working across the border even if your own province is clear. The fourth sacrifice adds a Skink Chief to the three units of Red Crested Skinks in the garrison.
+- Keeping the Dwarfen engineers permanently now costs 3,000 gold, up from 1,000. Existing endowments stay paid. The Workshop lists its three bonuses together and explains when a local or global artillery order resets the five-turn counter.
+- The Akshina Safe House discovery now fits without scrolling. The tooltip explains where the Akshina break enemy ambushes and shows each Lord’s chances in the field and in a settlement. The trait stays a surprise until a Lord earns it.
+- The Temple of Manann now protects your fleets in deep water within its reach. Its +30% movement bonus is separate from the Skaven Burrow Collapse, and the building explains when each blessing applies.
+- A Blood Dragon’s Challenge now counts down for three turns before one of your Lords can trigger the event. Demolishing the Challenge costs 5,000 gold, up from 1,250. The tithe stays at 2,500 gold. The Keep still costs 1,250 gold to remove.
+- A Troupe of Wardancers now leaves a clearing guarded by Dryads after its first defence. The troupe has a flat 1% chance to return each turn. An End Times warning can begin a separate five-turn defence of the settlement. Victory unlocks Loec’s Encore for your faction and lets you hire Loec’s Last Masque while you own the Glade of Remembrance.
+- A Forgotten Cask of Bugman’s XXXXXX and Rangers’ Rest each pay 200 gold per turn, down from 500. The building tells you when to expect an event and keeps the reward a surprise.
+- Rangers’ Rest now lets you recruit The Caskguard at rank 9 through Regiments of Renown. They can share their ale twice per battle. Both units of Bugman’s Rangers still guard the inn, and any Rangers you hired in an earlier version stay in your army.
+- A Slayer’s Last Stand can now appear from turn 5, even if the Dwarfs lost their Slayers long ago or another faction held the province at the time. Chaos factions, Skaven and Greenskins can’t discover it. Other owners can recruit ordinary Slayers locally through Recruit Units, with +5 recruit rank for Dwarfs. The old limit of three regiments is gone. The building now tells you when an event will trigger and clears the objective when the hunt ends.
+- A Stranded Dwarfen Gyrocopter can now appear from turn 5. Dwarf battles with Gyrocopters count from turn 1. The Bell Tower explains both ways to help the pilot. Either stage costs 1,000 gold to demolish, up from 250.
+- While you hold the Gyrocopter Landing Ground, choose which army hires The Bellringers through Regiments of Renown. They carry twice as many bombs as ordinary Brimstone Gyrocopters and a fifth less gun ammunition. Existing Landing Grounds unlock them too. Any Gyrocopters you received before the change stay with you.
+
 ## r2.10 · The Locksmith · 29 December 2026
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.10) · [Campaign and battle tests](preview/evidence/locksmith/README.md) · [Red Crown checks](preview/evidence/red-crown/README.md) · [Offline gallery](workshop/r2.10/preview.html)

@@ -1,0 +1,9 @@
+STATUS wh3_main_combi_region_karaz_a_karak 8 gallows nil nil nil nil nil nil 47287
+WHERE wh3_main_combi_region_karaz_a_karak 130 false false
+QUEUE 8 0 0 47287
+foreign 0
+DELIVERED wh_main_dwf_inf_slayers 0 hostile_foreign_slot_recruitment 8079
+DELIVERED wh_main_dwf_inf_slayers 5 hostile_foreign_slot_recruitment 8080
+DELIVERED wh_main_dwf_inf_slayers 5 hostile_foreign_slot_recruitment 8100
+DELIVERED wh_main_dwf_inf_slayers 5 hostile_foreign_slot_recruitment 8102
+GUARDS 0 0 TRAIT 1

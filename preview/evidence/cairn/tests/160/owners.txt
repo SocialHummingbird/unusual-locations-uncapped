@@ -1,0 +1,18 @@
+OWNER wh3_main_combi_region_eilhart wh_main_grn_greenskins wh_main_sc_grn_greenskins true -
+OWNER wh3_main_combi_region_eilhart wh2_main_skv_clan_mors wh2_main_sc_skv_skaven true -
+OWNER wh3_main_combi_region_eilhart wh3_dlc23_chd_astragoth wh3_dlc23_sc_chd_chaos_dwarfs true -
+OWNER wh3_main_combi_region_eilhart wh3_dlc20_chs_festus wh_main_sc_chs_chaos true -
+ODDS 10
+OWNER wh3_main_combi_region_eilhart wh_main_emp_empire wh_main_sc_emp_empire true wh3_main_combi_region_eilhart
+CANDIDATE 1 helmgart wh3_main_combi_province_axe_bite_pass false
+CANDIDATE 1 altdorf wh3_main_combi_province_reikland true
+CANDIDATE 1 eilhart wh3_main_combi_province_reikland true
+CANDIDATE 1 carroburg wh3_main_combi_province_middenland false
+FULL -
+OPEN -
+SKIP20 310
+STATUS wh3_main_combi_region_altdorf 1 nil nil nil nil nil true nil 118472
+WHERE wh3_main_combi_region_altdorf 122 false false
+QUEUE 1 0 0 118472
+foreign 0
+GUARDS 0 0 TRAIT 0

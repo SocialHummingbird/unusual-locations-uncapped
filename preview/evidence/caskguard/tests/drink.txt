@@ -1,0 +1,62 @@
+SKIP20 310
+INN sealed turn 1 wh_main_emp_empire gold 67000 phase cask order nil nil visitor nil hired false upgraded nil
+OWNER wh_main_emp_empire contract false rank false
+COUNT 0
+GUARDS 2 of 18
+LORD 122 wh3_main_combi_region_altdorf false toast false troops 9
+
+INN last-round turn 2 wh_main_emp_empire gold 69172 phase cask order cask ulu_cask visitor 122 hired false upgraded nil
+OWNER wh_main_emp_empire contract false rank false
+COUNT 0
+GUARDS 2 of 18
+LORD 122 wh3_main_combi_region_altdorf false toast false troops 9
+
+INN taken1 turn 2 wh_main_emp_empire gold 69172 phase nil order nil nil visitor nil hired false upgraded nil
+OWNER wh_main_emp_empire contract false rank false
+COUNT 0
+GUARDS 0 of 16
+LORD 122 wh3_main_combi_region_altdorf false toast true troops 9
+
+INN drink-retained turn 3 wh_main_emp_empire gold 70915 phase nil order nil nil visitor nil hired false upgraded nil
+OWNER wh_main_emp_empire contract false rank false
+COUNT 0
+GUARDS 0 of 16
+LORD 122 wh3_main_combi_region_altdorf false toast true troops 9
+
+INN drink-panel turn 3 wh_main_emp_empire gold 70915 phase nil order nil nil visitor nil hired false upgraded nil
+OWNER wh_main_emp_empire contract false rank false
+COUNT 0
+GUARDS 0 of 16
+LORD 122 wh3_main_combi_region_altdorf false toast true troops 9
+button_hire_mercenary 916 898 398 52 inactive
+button_mercenary_recruit_renown 1117 1163 55 55 selected
+
+CcoUnitAbilityDetailscharacter_122wh_main_emp_cha_karl_franz_0immune_to_psychology_0 182 829 28 28 passive
+CcoUnitAbilityDetailscharacter_122wh_main_emp_cha_karl_franz_0wh_main_unit_passive_regeneration_0 37 829 28 28 passive
+CcoUnitAbilityDetailsCampaignUnit_567immune_to_psychology_0 66 829 28 28 passive
+CcoUnitAbilityDetailsCampaignUnit_565immune_to_psychology_0 37 829 28 28 passive
+CcoUnitAbilityDetailsCampaignUnit_566immune_to_psychology_0 37 829 28 28 passive
+CcoUnitAbilityDetailsCampaignUnit_561immune_to_psychology_0 66 850 28 28 passive
+CcoUnitAbilityDetailsCampaignUnit_562immune_to_psychology_0 37 904 28 28 passive
+CcoUnitAbilityDetailsCampaignUnit_568immune_to_psychology_0 37 904 28 28 passive
+CcoUnitAbilityDetailsCampaignUnit_563immune_to_psychology_0 37 829 28 28 passive
+CcoUnitAbilityDetailsCampaignUnit_564immune_to_psychology_0 66 904 28 28 passive
+
+SKIP20 310
+INN drink-reload turn 3 wh_main_emp_empire gold 70915 phase nil order nil nil visitor nil hired false upgraded nil
+OWNER wh_main_emp_empire contract false rank false
+COUNT 0
+GUARDS 0 of 16
+LORD 122 wh3_main_combi_region_altdorf false toast true troops 9
+
+CcoCharacterTraitLevelRecordulu_toast 148 879 276 50 NewState
+CcoCharacterTraitLevelRecordulu_toast 171 913 40 24 NewState
+CcoEffectwh_main_effect_attribute_enable_immune_to_psychologycharacter_to_force_own_alt_text1.01 230 373 340 49 NewState [[col:green]]Attribute: Immune to Psychology (own army)[[/col]]
+CcoEffectwh2_main_effect_ability_enable_regenerationcharacter_to_character_own1.01 230 422 340 28 NewState [[col:green]]Passive ability: "Regeneration"[[/col]]
+dy_trait 148 879 266 34 NewState A Round of XXXXXX
+character_trait_tooltip 230 249 392 673 NewState
+WORDING description_window 230 279 340 49 They slept for two days. They have feared nothing since.
+WORDING dy_explanation 230 328 340 45 Shared a cask of Bugman’s XXXXXX with the troops.
+
+CROP 483x814+260+282
+RECEIPT 2 200 68972 69172

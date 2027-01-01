@@ -1,0 +1,10 @@
+POOL recruitment_listbox 780 268 692 562 NewState
+POOL tx_header 993 -13 272 37 global Global
+POOL tx_header 993 268 272 37 foreign_slots The Slayer’s Cairn
+POOL wh_main_dwf_inf_slayers_recruitable 829 325 87 184 active
+POOL tx_header 993 549 272 37 local Reikland
+STATUS wh3_main_combi_region_altdorf 12 cairn wh3_main_combi_region_altdorf nil nil nil true nil 81986
+WHERE wh3_main_combi_region_eilhart 122 true false
+QUEUE 12 0 0 81986
+foreign 0
+GUARDS 3 0 TRAIT 0

@@ -1,0 +1,5 @@
+save	turn	region	location	vampiric_from_buildings
+early-closed	2	wh3_main_combi_region_altdorf	nil	-2
+paid	5	wh3_main_combi_region_altdorf	nil	-2
+transfer	4	wh3_main_combi_region_altdorf	keep	8
+cleared	4	wh3_main_combi_region_altdorf	nil	-2

@@ -2,7 +2,7 @@
 
 from dataclasses import dataclass
 
-from locations import ALIGNMENT, ATTRITION, MAD_MISCAST, MAD_RESERVE, TRAINING, WORKSHOP_IDLE
+from locations import ALIGNMENT, ATTRITION, BY_KEY, CHALLENGE_WAIT, MAD_MISCAST, MAD_RESERVE, SOTEK_STAGES, TRAINING, WORKSHOP_IDLE, WRECK_INCOME
 
 EXPENSIVE = "wh3_main_foreign_removal_extremely_costly_dummy"
 SCOPE = "region_to_region_own"
@@ -55,7 +55,6 @@ CONDITIONS = {
 # armed citizenry list, including units that share a card but have different keys.
 STORIES = {
     "workshop": "The ranges are entered in chalk. The grudges are entered in ink.",
-    "dragon": "The knight has held the ford since the death of the last Count. He was the last Count.",
     "nest": "The watchman has been issued with a long pole and a shorter term of service.",
     "ice": "The cutters are paid by the tusk. The lookouts are paid by the hour.",
     "range": "The record for the longest flight is still disputed. The pilot has yet to return.",
@@ -66,6 +65,9 @@ STORIES = {
     "ribs": "For a penny, the sexton will let you climb the smallest rib. For twopence, he will lend you a rope.",
     "coach": "Each night the coach returns to the battlefield. The passenger has been dead for some time, but the servants are hopeful.",
     "pits": "The Packmasters buy anything that still draws breath. Every night the bars bend a little further.",
+    "caps": "A Night Goblin offers the court wizard a handful of scarlet mushrooms. The wizard has already paid for a second helping.",
+    "roost": "The gargoyles on the roof of the governor’s house have begun changing places.",
+    "garden": "The priests of Morr have recorded the name, age and resting place of every soul in the garden. Someone has asked for a copy.",
     "crown": "The sentries swear the antlers above the gate were smaller yesterday.",
     "exchange": "The salvagers take only from the dead. The better a man’s boots, the less particular they are on this point.",
     "observatory": "The roof turns to follow the stars. On a clear night you can see the stars turn to follow the roof.",
@@ -78,11 +80,13 @@ STORIES = {
     "growers": "The court wizard has taken to wearing a hood. His new assistants are very particular about the light.",
     "squigs": "The growers have fled. The Squigs ate the last of the props yesterday.",
     "crypt": "The cemetery register lies open on the gatepost. Someone is ticking off the names as they leave.",
+    "sotek": "The Skinks have brought the surviving ratmen to the altar. At the foot of the steps a priest is sharpening a fresh blade.",
     "sotek2": "A second cohort files up the steps. The priest has sent for a bigger whetstone.",
     "sotek3": "There’s no more room on the steps. The priest says there’s plenty on the altar.",
+    "sotek4": "The Skink Chief has arrived to oversee proceedings. He has brought a list of names. It is considerably longer than the steps.",
     "guild": "A guild seal hangs above the door. The prototype has acquired a second barrel.",
     "keep": "The challenger’s gauntlet hangs above the gate. At dusk the students file into the yard.",
-    "rest": "The last drop went to the innkeeper. He’s expecting a fresh delivery from the mountains.",
+    "rest": "The cask went back to the mountains, seal intact. The Rangers have paid for the room above the bar a year in advance.",
     "oath": "A second axe rests upon the cairn. The hoofprints end here.",
     "airfield": "The pilot has returned the spanner. He’d now like to borrow the entire meadow.",
     "regulars": "The cook has ordered a larger spit. His regulars have ordered a second breakfast.",
@@ -132,9 +136,12 @@ DISCOVERY = {
             "The master baker sends his first bill, with his warmest thanks for your generosity.",
     "coach": "The ostler is quite certain he buried this pair yesterday.",
     "pits": "Once to make them, and once to untie them.",
+    "caps": "His assistant has just gone through a wall.",
+    "roost": "One of the gargoyles counted the watch.",
+    "garden": "It was signed by the deceased.",
+    "sotek": "The priests of Sotek have asked which part.",
     "crown": "Every man he’s posted to the north gate has come back wearing the same little red crown.",
     "workshop": "The youngest of the engineers suggests that you stand well back.",
-    "dragon": "His squire enquires whether you have brought a purse.",
     "ice": "One of the cutters has asked if he might be excused the use of a hammer.",
     "range": "A third Goblin has volunteered to find out. His mates are winding back the sling.",
     "pilgrims": "He has put the bread on your account.",
@@ -143,7 +150,6 @@ DISCOVERY = {
     "anvil": "In evidence they have submitted a breastplate, still warm.",
     "derby": "The baker has lodged an objection. He was under the impression that the first lap was the last.",
     "ribs": "This morning, the bellringer handed in his notice.",
-    "cairn": "Three Slayers stand guard. Your next victory in the province starts a hunt. Expect a hostile army.",
     "nest": "On the opposite slope, a party of Orcs is making the ascent. Each is carrying a saddle.",
     "field": "Another regiment of Grave Guard joins the garrison each turn, up to four. On the following turn, whoever called the roll will have an answer.",
 }
@@ -162,6 +168,8 @@ def flavour(item):
 
 
 def discovery(item):
+    if item.key in ("akshina", "manann", "dragon", "dancers", "cask", "cairn", "gyro", "wreck"):
+        return item.story
     return item.story + "\n\n" + DISCOVERY.get(item.key, item.rules)
 
 
@@ -176,6 +184,9 @@ def teacher(key, effect, trait, who="Lords"):
                    f"Trait gained: {trait}. Only newly recruited {who} gain this trait. "
                    "It stays with the character. Army effects apply to both new and existing units.")
 
+
+AMBUSH_DEFENCE = benefit("dance", "Ambush defence chance: +40% (armies in region)", "icon_effects_ambush")
+END_TIMES = live("end_times", "An event will trigger at the first warning of the End Times.", "diplomacy")
 
 NOTICES = {
     "beacon": [
@@ -230,65 +241,105 @@ NOTICES = {
                "regardless of attrition immunity.", detail="Encamping offers no protection. Higher attrition still applies.",
                condition="SkavenCorruption100"),
     ],
-    "caps": [decision("caps", "The growers will present a dilemma. Your choice can give new spellcasters in this province a permanent trait.", "ulu_surplus_four")],
+    "caps": [decision("caps", "An event will be triggered.", "ulu_surplus_four")],
     "growers": [
-        benefit("taste", "Spellcasters recruited in this province gain the permanent trait A Taste for Mad Caps. "
+        benefit("taste", "Spellcasters you recruit in this province gain the permanent trait A Taste for Mad Caps. "
                 f"Winds of Magic reserve capacity +{MAD_RESERVE} for their army, miscast chance +{MAD_MISCAST}% for the caster.", "experience"),
     ],
     "roost": [
-        danger("spies", "Factions of Grand Cathay can see armies here", "cult"),
-        benefit("crowmen", "Enemy Hero action success chance −40% here", "defence"),
-        hint("crow", "1% chance per turn to assassinate one random enemy Hero in your lands. Immortal Heroes are wounded for five turns.",
-             "One roll covers all unwounded Heroes of factions at war with you in regions you own."),
-        danger("scattered", "The Crowmen leave if the settlement is sacked", "cult"),
+        benefit("crowmen", "Enemy Hero action success chance −40% in this region", "defence"),
+        danger("spies", "Factions of Grand Cathay can see armies in this region, including yours.", "cult"),
+        danger("scattered", "This location is removed if the settlement is sacked.", "cult"),
+        live("crow", "While an enemy Hero is in your territory\n3% chance of an event at the start of your turn.", "diplomacy",
+             "The first enemy Hero gives a 3% chance. +1% chance for each additional enemy Hero in your territory, up to 10%. "
+             "Wounded Heroes do not count. Only one check is made each turn."),
     ],
     "garden": [
-        benefit("morr", "Raise Dead is blocked here. Battles in this region supply no corpses.", "defence",
-                "The Vampire Counts and Vampire Coast cannot use the Raise Dead button here."),
+        benefit("morr", "Raise Dead is unavailable in this region.", "defence",
+                "The priests of Morr prevent armies of the Vampire Counts and Vampire Coast from raising the dead here."),
+        benefit("no_corpses", "Battles fought in this region yield no Corpses.", "corruption_vampiric"),
     ],
-    "crypt": [benefit("bodies", "Corpses +100 per turn in this province", "corruption_vampiric")],
-    "workshop": [decision("workshop", f"After {WORKSHOP_IDLE} turns without recruiting artillery in this province, a dilemma will be triggered.",
-                          detail="Completing an artillery order resets the count. Placing or cancelling an order has no effect.")],
+    "crypt": [benefit("bodies", "+100 Corpses per turn (this province)", "corruption_vampiric")],
     "akshina": [
-        benefit("expose", "Enemy ambushes exposed here and in adjacent regions at turn start", "icon_effects_ambush"),
-        danger("kislev", "Kislevite factions can see your armies here", "cult"),
-        hint("training", f"Each of your Lords in this province has a {TRAINING[0]}% chance per turn of gaining the Assassin Training trait, rising to {TRAINING[1]}% in a settlement",
-             "Each Lord with an army who lacks the trait gets a separate roll at the start of your turn."),
-        danger("raided", "A sack or a successful enemy Hero action here closes the safe house", "cult"),
+        benefit("expose", "Enemy ambushes in this and adjacent regions are revealed and broken at the start of your turn.",
+                "icon_effects_ambush"),
+        danger("kislev", "Kislevite factions can see your armies in this region.", "cult"),
+        danger("raided", "The safe house closes if this settlement is sacked or an enemy Hero succeeds in an action in this region.",
+               "cult"),
+        hint("training", f"Each of your Lords in this province has a {TRAINING[0]}% chance to gain a trait at the start of your turn, "
+             f"rising to {TRAINING[1]}% in a settlement.",
+             "Each Lord leading an army is checked separately. A Lord can only gain this trait once."),
     ],
     "manann": [
-        benefit("tides", "Movement range +30% for your armies starting in this province", "campaign_movement"),
-        benefit("shelter", "Your armies ignore sea attrition off this province and in adjoining seas", "defence",
-                "Covers the province’s coastal sea regions and the seas adjoining them, even within reach of a False Beacon."),
-        danger("port", "A sack or the loss of the working port ends the blessing", "construction"),
+        benefit("tides", "Campaign movement range: +30% for own armies starting their turn in this province", "campaign_movement"),
+        benefit("shelter", "Your armies are immune to attrition in this province’s coastal waters and adjacent sea regions.", "defence",
+                "Armies sailing into these waters are protected even if they began their turn elsewhere. "
+                "This includes attrition caused by a False Beacon."),
+        danger("port", "The temple closes if this settlement is sacked or its port is destroyed.", "construction"),
     ],
     "dragon": [
-        danger("tithe", "Movement range −50% for your armies starting here", "campaign_movement"),
-        live("challenge", "From next turn, a dilemma awaits the first of your Lords here", "diplomacy"),
+        danger("tithe", "Campaign movement range: −50% for own armies starting their turn in this region", "campaign_movement"),
+        live("challenge", f"In {CHALLENGE_WAIT} turns, an event will trigger if one of your Lords is in this region.", "diplomacy"),
     ],
     "keep": [
         local_training("duellists", "Melee attack and melee defence: +10%", icon="melee"),
     ],
     "dancers": [
-        benefit("dance", "Ambush defence +40% for your armies in this region", "icon_effects_ambush"),
-        hint("last_dance", "The troupe leaves after the first defence of this settlement"),
+        AMBUSH_DEFENCE,
+        hint("last_dance", "An event will trigger after the next battle in defence of this settlement."),
+        END_TIMES,
     ],
-    "cask": [decision("cask", "End a turn here with one of your Lords to trigger a dilemma next turn. That Lord can gain a permanent trait.")],
-    "rest": [benefit("rangers", "Select a Lord here to hire up to two rank 5 Bugman’s Rangers for 800 gold each", "army",
-                     "Normal upkeep applies.")],
-    "cairn": [
-        live("hunt", "Your next victory in this province starts a hunt. A hostile army will appear.", "army", colour="red"),
-        benefit("hunt_prize", "Destroy that army to earn a trait for your victorious Lord. The Second Ghorgon grants Terror and +20 bonus vs Large.", "experience",
-                "Keep the cairn until your Lord has destroyed the army. A retreating army can still return."),
+    "clearing": [
+        hint("troupe_return", "1% chance of an event each turn."),
+        END_TIMES,
+    ],
+    "last_dance": [
+        AMBUSH_DEFENCE,
+        benefit("dance_stores", "Initial defensive supplies: +2,000", "defence"),
+        benefit("dance_siege", "Immunity to siege attrition", "defence"),
+        benefit("dance_defence", "Melee defence: +10, leadership: +15, ammunition: +50%\n"
+                "(armies defending this settlement)", "melee"),
+        benefit("dance_spells", "Bound spells: Earth Blood (3), Shield of Thorns (3) and The Dwellers Below (2)", "general_ability"),
+        benefit("dance_cataclysms", "Cataclysm spells: Dance of Despair (1) and Storm of Renewal (1)", "general_ability"),
+        benefit("dance_encore", "Army ability: Loec’s Encore (1)", "general_ability",
+                "Summons spectral Wardancers for 60 seconds. While in melee, they reduce the melee defence, speed "
+                "and leadership of enemies within 30 metres. All spells and abilities are shared by the defenders."),
+        live("dance_due", "Defend this settlement against both armies.", "defence",
+             "Demolishing The Last Dance before the assault cancels the defence."),
+    ],
+    "glade": [
+        AMBUSH_DEFENCE,
+        benefit("glade_renewal", "Storm of Renewal: 1 use when defending this settlement", "general_ability"),
+        benefit("last_masque", "Allows recruitment of Loec’s Last Masque (Wardancers)", "unit_capacity",
+                "If you demolish the Glade or lose the settlement, Loec’s Last Masque stays in your army. "
+                "You can no longer recruit the regiment."),
+    ],
+    "cask": [decision("cask", BY_KEY["cask"].rules)],
+    "rest": [benefit("rangers", "Allows recruitment of The Caskguard (Bugman’s Rangers)", "unit_capacity",
+                     "Recruit at rank 9 from Regiments of Renown. If you lose the settlement or demolish Rangers’ Rest, "
+                     "the regiment stays in your army but you can no longer recruit it.")],
+    "cairn": [live("hunt", "Win a battle in this province to trigger an event.", "army")],
+    "wreck": [
+        benefit("port_income", f"Income generated: {WRECK_INCOME}", "treasury",
+                "Bonuses to Port income apply to this building. "
+                "The Blessed Dread count provincial capitals with a Wreck as major ports for Black Ark recruitment. "
+                "The Wreck does not provide access to the sea."),
+        danger("pirates", BY_KEY["wreck"].rules, "defence",
+               "Vampire Coast factions can establish Pirate Coves here. "
+               "An existing Pirate Cove may remain if the Wreck is demolished."),
     ],
     "gyro": [
-        benefit("bombs", "Gyrocopter Bombs ×2 when defending this settlement", "general_ability"),
-        hint("pilot", "Complete construction or repairs here, or end a turn here with artillery, to gain Gyrocopters (Brimstone Guns)"),
-        hint("pilot_wait", "If there is no room in your army, the pilot waits here for five turns"),
+        benefit("scouting", "Reveals enemy armies in this region and adjacent regions.", "defence"),
+        benefit("bombs", "Grants 2 uses of the army ability ‘Gyrocopter Bomb’ when defending this settlement.", "general_ability"),
+        hint("pilot", "Construct, upgrade or repair a building in this settlement to trigger an event."),
+        hint("pilot_artillery", "Alternatively, end the turn with an army containing artillery in this region."),
     ],
     "airfield": [
-        benefit("airfield", "Gyrocopter Bombs ×2 per battle for your armies in this province", "general_ability"),
-        live("reserve", "Select a Lord here to collect the Gyrocopters before they leave", "army"),
+        benefit("scouting", "Reveals enemy armies in this region and adjacent regions.", "defence"),
+        benefit("airfield", "Grants 2 uses of the army ability ‘Gyrocopter Bomb’ per battle to your armies in this province.", "general_ability"),
+        benefit("bellringers", "Allows recruitment of The Bellringers (Gyrocopters – Brimstone Guns).", "unit_capacity",
+                "Recruit at rank 9 from Regiments of Renown. If you lose the settlement or demolish the Landing Ground, "
+                "the regiment stays in your army but you can no longer recruit it."),
     ],
     "zoo": [
         live("risk", "The escape risk depends on Control", "attrition"),
@@ -464,15 +515,27 @@ def shared_notices(key):
     if key in ("caps", "growers"):
         amount = 20 if key == "caps" else 40
         return [benefit("magic_" + key, f"Winds of Magic reserve capacity +{amount} for all armies in this province", "magic"),
-                danger("miscast_" + key, f"Miscast chance +{amount}% for all spellcasters in those armies", "magic")]
-    if key in ("sotek", "sotek2", "sotek3"):
-        return [benefit("sacrifice", "Skaven corruption −30 for each Skaven army defeated in this or an adjacent province", "corruption_skaven",
-                        "The first sacrifice counts. Sacrifices continue after three cohorts have joined the garrison.")]
+                danger("miscast_" + key, f"Miscast chance +{amount}% for all spellcasters in armies in this province", "magic")]
+    if key in SOTEK_STAGES:
+        stage = SOTEK_STAGES.index(key) + 1
+        rows = [benefit("sacrifice", "Skaven corruption −30 per sacrifice (local province)", "corruption_skaven",
+                        "A sacrifice is made whenever a Skaven army is defeated in this or an adjacent province.")]
+        if stage >= 3:
+            rows.append(benefit("sotek_adjacent", "Skaven corruption −20 per sacrifice (adjacent provinces)", "corruption_skaven"))
+        if stage < len(SOTEK_STAGES):
+            rows.append(hint("cohorts_" + key, f"Sacrifices made {stage}/4."))
+        return rows
     if key in ("workshop", "guild"):
-        return [teacher("range", "grant +5% range and +10% reload skill to artillery in their army", "Dwarfen Tuition"),
-                benefit("munitions", "Artillery ammunition +100% when defending this settlement", "artillery")]
-    if key in ("gyro", "airfield"):
-        return [benefit("scouting", "Reveals enemy armies here and in adjacent regions", "defence")]
+        rows = [
+            benefit("munitions", "Artillery ammunition +100% when defending this settlement", "artillery"),
+            benefit("range", "Lords first recruited in this province grant +5% range and +10% reload skill to artillery in their army",
+                    "general_ability", "The Lord keeps this bonus permanently. It applies to all artillery in the Lord’s army, wherever it was recruited."),
+        ]
+        if key == "workshop":
+            rows.append(decision("workshop",
+                f"A dilemma is triggered after {WORKSHOP_IDLE} turns without recruiting artillery in this province (0/{WORKSHOP_IDLE}).",
+                detail="Completing local or global artillery recruitment in this province resets the count. Queuing or cancelling an order has no effect."))
+        return rows
     if key in ("kitchen", "regulars"):
         return [benefit("meals", "Casualty replenishment rate +20% for your armies here", "army"),
                 live("joints", "Joints roasted in region effects", "growth"),
@@ -512,7 +575,8 @@ def shared_notices(key):
 def extra_notices(item):
     key = item.key
     if key in ("cairn", "oath"):
-        yield live("slayers", "Dwarfs can hire up to three rank 5 Slayers here", "army")
+        yield benefit("slayers", "Enables local recruitment of Slayers in this province.", "army")
+        yield live("slayer_rank", "+5 recruit rank for Slayers recruited locally in this province.", "experience", colour="green")
     if key in ("guardians", "awake", "silent"):
         yield live("statues", "While walled, Tomb Kings gain +2 capacity for both types of Ushabti", "unit_capacity")
     if key in ("ice", "thaw", "charter_ksl"):
@@ -522,10 +586,6 @@ def extra_notices(item):
         yield benefit("gold", "+200 gold at the start of your turn", "treasury")
     if relic:
         yield danger("faith_lost", "The relic leaves if the last religious building here is lost", "construction")
-    if key in ("sotek", "sotek2", "sotek3"):
-        count = len(item.units)
-        yield hint("cohorts_" + key, f"Skink cohorts recruited {count}/3" +
-                   (". Each sacrifice adds a cohort." if count < 3 else ". Sacrifices continue."))
     if key in ("prophet", "zeal", "frenzy"):
         yield benefit("prophet_order", "Control +25 after a successful settlement defence", "public_order")
 
@@ -545,6 +605,10 @@ def notices(item):
     return rows
 
 
+# Place the Roost notices around native diplomacy (5) and corruption (104).
+ROOST_PRIORITIES = {"crowmen": 2, "spies": 6, "scattered": 105, "crow": 106}
+
+
 def add_tooltips(items, tables, loc):
     loc["ulu_training_title"] = "Local training"
     loc["ulu_order_workshop"] = loc["ulu_order_guild"] = "Recruit rank: +4"
@@ -559,6 +623,8 @@ def add_tooltips(items, tables, loc):
         level = "ulu_" + item.key + "_1"
         for rank, row in enumerate(notices(item), 1 if item.key == "exchange" else 2):
             key = row.key
+            if item.key == "roost":
+                rank = ROOST_PRIORITIES[key]
             if row.recruitment:
                 loc["ulu_order_" + item.key] = row.recruitment
             if row.text:

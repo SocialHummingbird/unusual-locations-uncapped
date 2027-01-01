@@ -1,0 +1,65 @@
+# Earlier 70-location save and explicit eligibility calls
+RELOAD legacy wh_main_emp_empire wh3_main_combi_region_altdorf 3
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire gyro airfield nil nil 0 nil 117998
+legacy 3 0 1
+gate4 4
+gate5 5 0
+tested-eligible 5 wh3_main_combi_region_eilhart 3 mc_ulu_gyro
+spawn wh3_main_combi_region_eilhart nil 1 mc_ulu_wreck
+new-site 5 wh3_main_combi_region_eilhart wh_main_emp_empire ship true port false slot false capital false growth 140 idols 5 access false crew 2 wealth 40 income 4180 gold 118412 rate 0 all 0
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire gyro airfield nil nil 0 nil 118412
+placed 5 wh3_main_combi_region_eilhart wh_main_emp_empire ship true port false slot false capital false growth 140 idols 5 access false crew 2 wealth 240 income 4380 gold 118412 rate 0 all 0
+
+# Same inland town, unmodified and with a 20% port bonus, then demolition and an existing port
+base 3 wh3_main_combi_region_grunburg wh_main_emp_empire ship false port false slot false capital false growth 105 idols 0 access false crew 0 wealth 40 income 4180 gold 117998 rate 0 all 0
+base 3 wh3_main_combi_region_altdorf wh_main_emp_empire ship false port true slot true capital true growth 105 idols 0 access false crew 0 wealth 400 income 4180 gold 117998 rate 0 all 0
+base 3 wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists ship false port false slot false capital false growth 18 idols 0 access false crew 0 wealth 40 income 2540 gold 10080 rate 0 all 0
+base 3 wh3_main_combi_region_marienburg wh_main_emp_empire ship false port true slot true capital true growth 55 idols 0 access false crew 0 wealth 399 income 4180 gold 117998 rate 0 all 5
+on 3 wh3_main_combi_region_grunburg wh_main_emp_empire ship true port false slot false capital false growth 135 idols 5 access false crew 2 wealth 40 income 4180 gold 117998 rate 0 all 0
+flat 4 wh3_main_combi_region_grunburg wh_main_emp_empire ship true port false slot false capital false growth 135 idols 5 access true crew 2 wealth 240 income 4472 gold 118205 rate 0 all 0
+flat 4 wh3_main_combi_region_altdorf wh_main_emp_empire ship false port true slot true capital true growth 135 idols 0 access true crew 0 wealth 400 income 4472 gold 118205 rate 0 all 0
+flat 4 wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists ship false port false slot false capital false growth 18 idols 0 access false crew 0 wealth 40 income 2540 gold 12620 rate 0 all 0
+flat 4 wh3_main_combi_region_marienburg wh_main_emp_empire ship false port true slot true capital true growth 55 idols 0 access true crew 0 wealth 399 income 4472 gold 118205 rate 0 all 5
+port-bonus 5 wh3_main_combi_region_grunburg wh_main_emp_empire ship true port false slot false capital false growth 140 idols 5 access true crew 2 wealth 280 income 4573 gold 118805 rate 20 all 0
+port-bonus 5 wh3_main_combi_region_altdorf wh_main_emp_empire ship false port true slot true capital true growth 140 idols 0 access true crew 0 wealth 420 income 4573 gold 118805 rate 20 all 0
+port-bonus 5 wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists ship false port false slot false capital false growth 18 idols 0 access false crew 0 wealth 40 income 2540 gold 15160 rate 20 all 0
+port-bonus 5 wh3_main_combi_region_marienburg wh_main_emp_empire ship false port true slot true capital true growth 55 idols 0 access true crew 0 wealth 439 income 4573 gold 118805 rate 20 all 5
+before-demolition 5 wh3_main_combi_region_grunburg wh_main_emp_empire ship true port false slot false capital false growth 140 idols 5 access true crew 2 wealth 280 income 4573 gold 118805 rate 20 all 0
+removed 5 wh3_main_combi_region_grunburg wh_main_emp_empire ship false port false slot false capital false growth 110 idols 0 access true crew 0 wealth 280 income 4573 gold 117805 rate 20 all 0
+cleared 6 wh3_main_combi_region_grunburg wh_main_emp_empire ship false port false slot false capital false growth 110 idols 0 access false crew 0 wealth 40 income 4241 gold 118405 rate 20 all 0
+cleared 6 wh3_main_combi_region_altdorf wh_main_emp_empire ship false port true slot true capital true growth 110 idols 0 access false crew 0 wealth 420 income 4241 gold 118405 rate 20 all 0
+cleared 6 wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists ship false port false slot false capital false growth 18 idols 0 access false crew 0 wealth 40 income 2540 gold 17700 rate 20 all 0
+cleared 6 wh3_main_combi_region_marienburg wh_main_emp_empire ship false port true slot true capital true growth 55 idols 0 access false crew 0 wealth 439 income 4241 gold 118405 rate 20 all 5
+port-site 6 wh3_main_combi_region_marienburg wh_main_emp_empire ship true port true slot true capital true growth 85 idols 5 access false crew 2 wealth 439 income 4241 gold 118405 rate 20 all 5
+coast 7 wh3_main_combi_region_grunburg wh_main_emp_empire ship false port false slot false capital false growth 130 idols 0 access true crew 0 wealth 40 income 4583 gold 118925 rate 20 all 0
+coast 7 wh3_main_combi_region_altdorf wh_main_emp_empire ship false port true slot true capital true growth 130 idols 0 access true crew 0 wealth 420 income 4583 gold 118925 rate 20 all 0
+coast 7 wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists ship false port false slot false capital false growth 18 idols 0 access false crew 0 wealth 40 income 2540 gold 20240 rate 20 all 0
+coast 7 wh3_main_combi_region_marienburg wh_main_emp_empire ship true port true slot true capital true growth 105 idols 5 access true crew 2 wealth 689 income 4583 gold 118925 rate 20 all 5
+
+# Empire port technology on the final build
+research wh2_dlc13_tech_emp_economy_1_a false
+unmodified 5 wh3_main_combi_region_grunburg wh_main_emp_empire ship true port false slot false capital false growth 140 idols 5 access true crew 2 wealth 240 income 4472 gold 118412 rate 0 all 0
+control 5 wh3_main_combi_region_altdorf wh_main_emp_empire ship false port true slot true capital true growth 140 idols 0 access true crew 0 wealth 400 income 4472 gold 118412 rate 0 all 0
+tech true
+researched 5 wh3_main_combi_region_grunburg wh_main_emp_empire ship true port false slot false capital false growth 140 idols 5 access true crew 2 wealth 260 income 4522 gold 118412 rate 10 all 0
+researched 5 wh3_main_combi_region_altdorf wh_main_emp_empire ship false port true slot true capital true growth 140 idols 0 access true crew 0 wealth 410 income 4522 gold 118412 rate 10 all 0
+researched 5 wh3_main_combi_region_ubersreik wh_main_emp_empire_separatists ship false port false slot false capital false growth 18 idols 0 access false crew 0 wealth 40 income 2540 gold 15160 rate 0 all 0
+researched 5 wh3_main_combi_region_marienburg wh_main_emp_empire ship false port true slot true capital true growth 55 idols 0 access true crew 0 wealth 419 income 4522 gold 118412 rate 10 all 5
+
+# Lokhir major port list, vanilla AI counter, save and reload
+Lokhir old table 48 keys 0 native 1 natural_major 1 adjusted_AI 0 slot false is_port false
+Lokhir start table 48 keys 0 native 2 natural_major 2 adjusted_AI 0 slot false is_port false
+Lokhir wreck table 49 keys 1 native 2 natural_major 2 adjusted_AI 1 slot false is_port false
+Lokhir retained table 49 keys 1 native 2 natural_major 2 adjusted_AI 1 slot false is_port false
+Lokhir gone table 48 keys 0 native 2 natural_major 2 adjusted_AI 0 slot false is_port false
+Lokhir natural table 48 keys 0 native 2 natural_major 2 adjusted_AI 0 slot false is_port false
+Lokhir minor table 48 keys 0 native 2 natural_major 2 adjusted_AI 0 slot false is_port false
+Lokhir reloaded table 49 keys 1 native 2 natural_major 2 adjusted_AI 1 slot false is_port false
+saved 3 wh3_main_combi_region_karaz_a_karak wh2_dlc11_def_the_blessed_dread ship true port false slot false capital true growth 82 idols 5 access true crew 2 wealth 150 income 3900 gold 9074 rate 0 all -50
+
+# The Awakening, Vampire Coast owner
+pirate-owner 1 wh3_main_combi_region_the_awakening wh2_dlc11_cst_vampire_coast ship true port true slot true capital true growth 60 idols 5 access false crew 4 wealth 590 income 3590 gold 26300 rate 1 all 5
+captain-owner 1 wh3_main_combi_region_the_awakening wh2_dlc11_cst_vampire_coast ship true port true slot true capital true growth 60 idols 5 access false crew 4 wealth 590 income 3590 gold 26300 rate 1 all 5
+wh3_main_combi_region_the_awakening 26300 3590 wh2_dlc11_cst_vampire_coast true true false
+crewled 1 wh3_main_combi_region_the_awakening wh2_dlc11_cst_vampire_coast ship true port true slot true capital true growth 60 idols 5 access false crew 4 wealth 590 income 3590 gold 26300 rate 1 all 5
+wh3_main_combi_region_the_awakening 26300 3590 wh2_dlc11_cst_vampire_coast true true false

@@ -1,0 +1,29 @@
+# again-held
+TROUPE again-held 12 wh3_main_combi_region_altdorf wh_main_emp_empire dancers glade 10 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_glade_1 false true true false false
+DEF20 434 20 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_dryads_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+POOL20 ulu_wef_inf_last_masque
+
+# again-rewards
+CHECK20 1111 false
+CHECK20 1112 false
+CAM20 again-rewards 12 wh_main_emp_empire 80498 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 122 66 443 658 false 20 -
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# pool-third-offer
+CAM20 pool-third-offer 12 wh_main_emp_empire 80498 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque 0
+ARMY20 122 66 443 658 false 20 -
+ARMY20 1065 949 489 632 false 2 -
+ARMY20 1066 950 531 723 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+ulu_wef_inf_last_masque_mercenary 762 557 87 184 active
+button_mercenary_recruit_renown 1117 1163 55 55 selected
+
+# Campaign events after the final siege.
+TROUPE BattleCompleted 11 wh3_main_combi_region_altdorf wh_main_emp_empire dancers glade 10 nil nil nil nil nil mc_ulu_dancers
+INC20 11 wh_main_emp_empire ulu_last_step

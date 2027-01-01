@@ -1,0 +1,4 @@
+dy_trait 148 876 606 207 The Second Ghorgon
+dy_title 414 734 340 30 The Second Ghorgon
+CcoEffectwh_main_effect_character_stat_bonus_vs_largecharacter_to_character_own20.01 414 858 340 28 [[col:green]]Bonus vs Large: +20[[/col]]
+CcoEffectwh_main_effect_attribute_enable_causes_terrorcharacter_to_character_own1.01 414 886 340 28 [[col:green]]Attribute: Causes Terror[[/col]][[img:icon_tooltip_available]][[/img]]

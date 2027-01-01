@@ -1,0 +1,25 @@
+[
+  {
+    "id": "bellringers",
+    "inputs": [
+      {
+        "path": "ui/units/icons/wh_main_dwf_gyrocopter_brimstone.png",
+        "sha256": "18901abd8aabbce8b064ae33941c1dc647ad4298b4dc37df02e6259e9b0e5081"
+      },
+      {
+        "path": "ui/units/icons/wh3_dlc25_dwf_veh_gyrocopter_1_grudge_unit.png",
+        "sha256": "f726020dfaf03988e70e517e31cb1731e898950b059394f0e34d39984ba500c9"
+      },
+      {
+        "path": "ui/units/icons/wh_main_dwf_gyrocopter.png",
+        "sha256": "3120279e5e6c0fc545f447a2b86191095df36d4b8ffd16ec290d0c4fecf806d5"
+      }
+    ],
+    "prompt": "Use case: stylized-concept. One original painted unit card for The Bellringers, an elite squadron of dwarf gyrocopters in a dark fantasy strategy mod. A full bleed very tall portrait, 60:130 aspect. The three attached game images are direct visual references for scale, silhouette, brush economy, light, dark outlines and the limited values that read at tiny size. Design a fresh composition. The first shows a brimstone aircraft, the second a veteran squadron, the third another gyrocopter banking. Show one single squat bronze-and-deep-oxblood red steam gyrocopter banking steeply towards the viewer’s right. Seen from slightly below, the large blunt domed bronze nose, single short iron muzzle and red armoured cheeks take up most of the middle. A tiny bearded pilot in goggles tucked behind it. Open brass bands around the riveted red hull. One broad spinning rotor high above on a dark vertical mast, diagonal blade tips cropped by the sides. Show two black iron bombs with bright brass collars falling beneath its belly towards tiny distant sparks on a smoky field far below. A splash of tarnished gold light on hammered metal against a pale grey slate sky and torn ochre clouds, very dark umber smoke at the foot. Give the craft a heavy graphic silhouette, highlights in angular chips, thick broken painterly dark lines, facets of solid colour and very few details, like an old painted tabletop army-book vignette viewed at 60 by 130 pixels. Dramatic foreshortening. Fill the vertical rectangle, keeping the nose, cockpit and bombs in the central two thirds of the width. No extra craft, no modern helicopter, no legible text, no flag, no borders, no interface, no glow, no 3D render, no photorealism, no watermark.",
+    "transparent_background": false,
+    "master": "masters/bellringers.png",
+    "master_sha256": "47ed81d2761d84f805756979c733e83df01600477400714dab174ff6aeb21686",
+    "export": "ui/units/icons/ulu_dwf_veh_bellringers.png",
+    "export_sha256": "e37f25b4f3e6d3b0b8e816012decf9a75da146fe6b817fb6882e1c1082cc462b"
+  }
+]

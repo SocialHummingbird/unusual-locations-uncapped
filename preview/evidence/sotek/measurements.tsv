@@ -1,0 +1,32 @@
+UI	Run	Checkpoint	Host	Owner	Phase	Sacrifices (capped)	Started	Red Crested Skinks	Skink Chiefs	Garrison	Player treasury	Marker	Local Skaven corruption	Across border
+140	Old first stage	loaded1	itza	wh_main_emp_empire	sotek	1	1	1	0	11	67000	mc_ulu_sotek	70	80
+140	Old first stage	second	itza	wh_main_emp_empire	sotek2	2	1	2	0	12	67436	mc_ulu_sotek	40	80
+140	Old first stage	before-third	itza	wh_main_emp_empire	sotek2	2	1	2	0	12	67436	mc_ulu_sotek	40	80
+140	Old first stage	third	itza	wh_main_emp_empire	sotek3	3	1	3	0	13	67872	mc_ulu_sotek	10	60
+140	Old first stage	fourth	itza	wh_main_emp_empire	sotek4	4	1	3	1	14	68308	mc_ulu_sotek	0	40
+140	Old first stage	fifth	itza	wh_main_emp_empire	sotek4	4	1	3	1	14	68744	mc_ulu_sotek	0	20
+140	Old first stage	pre-remove	itza	wh_main_emp_empire	sotek4	4	1	3	1	14	68744	mc_ulu_sotek	0	20
+140	Old first stage	removed	itza	wh_main_emp_empire	nil	nil	nil	0	0	10	68119	nil	0	20
+140	Old first stage	removed-battle	itza	wh_main_emp_empire	nil	nil	nil	0	0	10	68555	nil	0	20
+160	Old second stage	loaded2	itza	wh_main_emp_empire	sotek2	2	1	2	0	12	67436	mc_ulu_sotek	40	80
+160	Old second stage	before-third	itza	wh_main_emp_empire	sotek2	2	1	2	0	12	67436	mc_ulu_sotek	40	80
+160	Old second stage	third	itza	wh_main_emp_empire	sotek3	3	1	3	0	13	67872	mc_ulu_sotek	10	60
+160	Old third stage	loaded3	itza	wh_main_emp_empire	sotek3	3	1	3	0	13	67872	mc_ulu_sotek	10	80
+160	Old third stage	legacy-fourth	itza	wh_main_emp_empire	sotek4	4	1	3	1	14	68308	mc_ulu_sotek	0	60
+160	Old third stage	pre-remove	itza	wh_main_emp_empire	sotek4	4	1	3	1	14	68308	mc_ulu_sotek	0	60
+160	Old third stage	removed	itza	wh_main_emp_empire	nil	nil	nil	0	0	10	67683	nil	0	60
+160	Lizardmen host	ai-before	xlanhuapec	wh2_main_lzd_xlanhuapec	nil	nil	nil	0	0	11	67683	nil	60	0
+160	Lizardmen host	ai-1	xlanhuapec	wh2_main_lzd_xlanhuapec	sotek	1	1	1	0	12	67683	mc_ulu_sotek	70	80
+160	Lizardmen host	ai-2	xlanhuapec	wh2_main_lzd_xlanhuapec	sotek2	2	1	2	0	13	68119	mc_ulu_sotek	40	80
+160	Lizardmen host	ai-3	xlanhuapec	wh2_main_lzd_xlanhuapec	sotek3	3	1	3	0	14	68555	mc_ulu_sotek	10	60
+160	Lizardmen host	ai-4	xlanhuapec	wh2_main_lzd_xlanhuapec	sotek4	4	1	3	1	15	68992	mc_ulu_sotek	0	40
+160	Fresh Pit	fresh-before	itza	wh_main_emp_empire	nil	nil	nil	0	0	10	67000	nil	100	80
+160	Fresh Pit	victory	itza	wh_main_emp_empire	nil	nil	nil	0	0	10	67437	nil	100	80
+160	Fresh Pit	new	itza	wh_main_emp_empire	sotek	1	1	1	0	11	67437	mc_ulu_sotek	70	80
+160	Fresh Pit	distant	itza	wh_main_emp_empire	sotek	1	1	1	0	11	67873	mc_ulu_sotek	70	80
+160	Completed save	loaded4	itza	wh_main_emp_empire	sotek4	4	1	3	1	14	68308	mc_ulu_sotek	0	40
+160	Completed save	reloaded-fifth	itza	wh_main_emp_empire	sotek4	4	1	3	1	14	68744	mc_ulu_sotek	0	20
+160	Completed save	reset	itza	wh_main_emp_empire	sotek4	4	1	3	1	14	68744	mc_ulu_sotek	70	50
+160	Completed save	sixth	itza	wh_main_emp_empire	sotek4	4	1	3	1	14	69180	mc_ulu_sotek	40	30
+160	Completed save	transferred	itza	wh2_dlc14_brt_chevaliers_de_lyonesse	nil	nil	nil	0	0	11	69180	nil	40	30
+160	Completed save	after-transfer	itza	wh2_dlc14_brt_chevaliers_de_lyonesse	nil	nil	nil	0	0	11	69616	nil	40	30

@@ -1,0 +1,6 @@
+RESULT true wh3_main_combi_region_altdorf land_ambush true true false
+STATUS wh3_main_combi_region_altdorf 1 nil nil nil nil nil true nil 118472
+WHERE wh3_main_combi_region_altdorf 122 false false
+QUEUE 1 0 0 118472
+foreign 0
+GUARDS 0 0 TRAIT 0

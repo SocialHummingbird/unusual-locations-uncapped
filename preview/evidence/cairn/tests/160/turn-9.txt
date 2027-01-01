@@ -1,0 +1,12 @@
+CANDIDATE 9 helmgart wh3_main_combi_province_axe_bite_pass false
+CANDIDATE 9 altdorf wh3_main_combi_province_reikland true
+CANDIDATE 9 eilhart wh3_main_combi_province_reikland true
+CANDIDATE 9 carroburg wh3_main_combi_province_middenland false
+FULL -
+ROLL 10 false
+OPEN -
+STATUS wh3_main_combi_region_altdorf 9 nil nil nil nil nil true nil 92003
+WHERE wh3_main_combi_region_altdorf 122 false false
+QUEUE 9 0 0 92003
+foreign 0
+GUARDS 0 0 TRAIT 0

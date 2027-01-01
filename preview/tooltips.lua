@@ -9,7 +9,19 @@ do
     local function value(key, s, r)
         local n, phase = s.count, s.phase
         local deciding = s.pending or s.request
-        if key == "laps" then
+        if key == "end_times" then
+            if not dance.warning_possible(s) then return false end
+        elseif key == "dance_due" then
+            local left = s.due - cm:turn_number()
+            if left > 1 then return "Defend this settlement in " .. left .. " turns." end
+            if left == 1 then return "Defend this settlement next turn." end
+            if s.deployment_delay then return "The assault is delayed. Prepare to defend this settlement." end
+            return "Defend this settlement against both armies."
+        elseif key == "crow" then
+            local chance = batch.crow_chance(r:owning_faction())
+            if chance == 0 then return "No enemy Heroes in your territory\n0% chance of an event at the start of your turn." end
+            return "While an enemy Hero is in your territory\n" .. chance .. "% chance of an event at the start of your turn."
+        elseif key == "laps" then
             local left = math.max(0, (s.due or s.started+5)-cm:turn_number())
             local when = left == 0 and "Next race due" or "Next race in "..left..(left==1 and " turn" or " turns")
             return "One building takes 25% damage every 5 turns. "..when, "red"
@@ -91,8 +103,8 @@ do
                 return "Units recruited locally in this province: "..n.."/10. The tenth triggers a dilemma."
             elseif key == "decision_workshop" then
                 local idle = math.min(idle_limit, cm:turn_number() - (s.work or s.started))
-                return "Turns without recruiting artillery in this province: "..idle.."/"..idle_limit..
-                    ". After "..idle_limit.." turns a dilemma is triggered."
+                return "A dilemma is triggered after "..idle_limit.." turns without recruiting artillery in this province ("..
+                    idle.."/"..idle_limit..")."
             end
         elseif key == "flasks" then return "Blood flasks filled " .. n .. "/3"
         elseif key == "scrap" then return n .. "% chance at the start of your turn for the Gnoblars to finish their contraption"
@@ -124,21 +136,23 @@ do
             if s.request == "rise" then return false end
             if deciding then return "Your investigator awaits a decision" end
         elseif key == "challenge" then
-            if s.host then return "Defeat the Blood Dragon’s army to win the duel", "red" end
-            if deciding then return "The knight awaits your answer" end
-            if s.started < cm:turn_number() then return "A dilemma awaits the first of your Lords to answer the challenge here" end
+            if s.host then return "Defeat the Blood Dragon’s army to win the duel.", "red" end
+            if s.pending then return "The knight awaits your answer." end
+            local left = math.max(batch.challenge_left(s), (s.retry or 0) - cm:turn_number())
+            if left == 0 then return "An event will trigger when one of your Lords is in this region." end
+            local when = left == 1 and "Next turn" or "In " .. left .. " turns"
+            return when .. ", an event will trigger if one of your Lords is in this region."
         elseif key == "hunt" then
-            if s.must_spawn or s.deployed then return "Hunt down the Beastlord’s army", "red" end
-        elseif key == "slayers" then
-            if r:owning_faction():subculture() == third.dwf then
-                return "Rank 5 Slayers for hire " .. third.vacancies(s) .. "/3 at 900 gold each", "green"
+            if s.deployed or s.must_spawn then
+                local saved = cm:get_saved_value(save_key)
+                local hunt = saved and saved.hunts and saved.hunts.cairn
+                if hunt and hunt.region == s.key and hunt.owner == s.owner and third.alive(hunt.force) then
+                    return "Destroy the Beastlord’s army.", "red"
+                end
+                return false
             end
-            return false
-        elseif key == "reserve" then
-            if s.reserve and s.reserve >= cm:turn_number() then
-                return "Select a Lord here by turn " .. s.reserve .. " to collect the Gyrocopters"
-            end
-            return false
+        elseif key == "slayer_rank" then
+            if r:owning_faction():subculture() ~= third.dwf then return false end
         elseif key == "risk" then
             local odds = third.escape_risk(r)
             if odds == 0 then return "No escape risk at 0 Control or above", "green" end
@@ -263,6 +277,33 @@ do
         end
     end
 
+    -- Native Control sorts before stronger Winds. Move the complete Winds row
+    -- above both penalties here, without changing the shared effect priorities.
+    local function group_winds(list)
+        local penalties = {}
+        for i = 0, list:ChildCount() - 1 do
+            local row = UIComponent(list:Find(i))
+            if row:Visible() and row:Id():match("^building_info_generic_entry") then
+                local text = row:GetStateText()
+                -- A red notice can itself be wrapped in the game's green tag.
+                if text:match("%[%[col:red%]%]") then
+                    penalties[#penalties + 1] = row
+                elseif #penalties == 2 and text:match("%[%[col:green%]%]") then
+                    local x, y = row:Position()
+                    local _, top = penalties[1]:Position()
+                    if y <= top then return end -- Already grouped on a previous hover.
+                    local _, height = row:Bounds()
+                    row:MoveTo(x, top)
+                    for _, penalty in ipairs(penalties) do
+                        local px, py = penalty:Position()
+                        penalty:MoveTo(px, py + height)
+                    end
+                    return
+                end
+            end
+        end
+    end
+
     local function refresh(list, s, r)
         for i = 0, list:ChildCount() - 1 do
             local row = UIComponent(list:Find(i))
@@ -301,6 +342,10 @@ do
                             row:SetVisible(false)
                         elseif display then
                             local detail = text:match("%[%[img:icon_tooltip_available%]%]%[%[/img%]%]") or ""
+                            if key == "decision_workshop" and (s.pending or s.request) and detail ~= "" then
+                                row:SetTooltipText("", true)
+                                detail = ""
+                            end
                             local painted = "[[col:" .. (colour or colours[key]) .. "]]" .. display .. "[[/col]]" .. detail
                             if text ~= painted then row:SetStateText(painted) end
                             keys[painted] = key
@@ -332,7 +377,10 @@ do
                             if tip and tip:Visible() then
                                 local effects = find_uicomponent(tip, "effects_list")
                                 local r = active(s)
-                                if effects and r then refresh(effects, s, r) end
+                                if effects and r then
+                                    if s.phase == "caps" or s.phase == "growers" then group_winds(effects) end
+                                    refresh(effects, s, r)
+                                end
                             end
                         end
                     end

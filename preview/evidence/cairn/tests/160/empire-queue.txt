@@ -1,0 +1,14 @@
+QueuedLandUnit 0 1292 914 60 130 queued
+QueuedLandUnit 1 1352 914 60 130 queued
+QueuedLandUnit 2 1412 914 60 130 queued
+QueuedLandUnit 3 1472 914 60 130 queued
+POOL recruitment_listbox 780 268 692 562 NewState
+POOL tx_header 993 184 272 37 global Global
+POOL tx_header 993 268 272 37 foreign_slots The Slayer’s Cairn
+POOL wh_main_dwf_inf_slayers_recruitable 829 325 87 184 active
+POOL tx_header 993 549 272 37 local Reikland
+STATUS wh3_main_combi_region_altdorf 12 cairn wh3_main_combi_region_altdorf nil nil nil true nil 78566
+WHERE wh3_main_combi_region_eilhart 122 true false
+QUEUE 12 0 0 78566
+foreign 4
+GUARDS 3 0 TRAIT 0

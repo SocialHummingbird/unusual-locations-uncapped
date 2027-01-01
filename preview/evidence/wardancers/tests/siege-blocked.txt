@@ -1,0 +1,9 @@
+SIEGE20 outside 13 wh3_main_combi_region_altdorf true dancers nil nil -
+BODIES20 18 1800 -
+SIEGE20 deferred true 0
+BATTLE20 hold 13 wh3_main_combi_region_altdorf settlement_standard true true false false false
+FORCE20 hold attacker 1 1104 963 wh_main_chs_chaos_qb1 20
+FORCE20 hold defender 1 1095 434 wh_main_emp_empire 18
+TROUPE external 13 wh3_main_combi_region_altdorf wh_main_emp_empire dancers dancers 11 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_dancers_1 false false nil true false
+DEF20 434 18 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar

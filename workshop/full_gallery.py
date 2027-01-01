@@ -1,4 +1,4 @@
-"""Build and check the 77-slide Workshop gallery from the in-game artwork review."""
+"""Check the r2.10 archive and build or check the current Workshop gallery."""
 
 import json
 import re
@@ -14,14 +14,15 @@ from check_gallery import contains, digest
 from PIL import Image
 
 from preview import ARCHIVE as ARCHIVE_NAME
-from preview import CHARACTERS, HERE, ICON, LOCATIONS, OFFLINE, REGIMENTS, RELEASE, description, extras
+from preview import CHARACTERS, HERE, ICON, LOCATIONS, OFFLINE, REGIMENTS, description
 
 ROOT = HERE.parent
 EVIDENCE = ROOT / "preview/evidence/full-art"
 LIVE = EVIDENCE / "160"
 DEST = ROOT / "dist-preview"
+RELEASE = "r2.10"
 GALLERY = HERE / RELEASE
-ARCHIVE = DEST / ARCHIVE_NAME
+ARCHIVE = DEST / RELEASE / ARCHIVE_NAME
 ORIGIN = {9: "Keepers of the Pyre", 11: "The Locksmith", **REGIMENTS}
 CROWN = EVIDENCE.parent / "red-crown/160"
 PITS = EVIDENCE.parent / "locksmith/160"
@@ -52,9 +53,9 @@ CROPS = {
 }
 
 
-def sequence(origin=ORIGIN):
+def sequence(origin=ORIGIN, *, limit=70):
     yield ICON, "Launcher emblem"
-    for number, site in enumerate(LOCATIONS, 1):
+    for number, site in enumerate(LOCATIONS[:limit], 1):
         assert site.id % 100 == number
         label = site.name + " · Discovery and building tooltip"
         if number in CHARACTERS:
@@ -158,15 +159,19 @@ def enlarged_region(path, revisions=REVISIONS):
             # Bounds include the stat panel and overflow row of abilities.
             x, y, width, height = 0, 293, 401, 805
         else:
-            number = int(path.stem[-2:])
+            number = path.stem if path.stem in revisions else int(path.stem[-2:])
             with Image.open(sources(number, revisions=revisions)[1]) as tip:
                 width, height = tip.size
             x, y = slide.width - width - 6, (slide.height - height) // 2
         return f"{x},{y},{width},{height},{slide.width}"
 
 
-def html(approved, *, folder=GALLERY, origin=ORIGIN, revisions=REVISIONS, edition=RELEASE):
-    entries = list(sequence(origin))
+def html(approved, *, folder=GALLERY, origin=ORIGIN, revisions=REVISIONS, edition=RELEASE, entries=None):
+    if entries is None:
+        entries = list(sequence(origin))
+        if edition == "r2.10":
+            entries = [(path, name.replace("A Sacrificial Pit of Sotek", "A Cult of Sotek Sacrificial Pit"))
+                       for path, name in entries]
     thumbs = []
     for i, (path, label) in enumerate(entries):
         region = enlarged_region(folder / path, revisions)
@@ -255,23 +260,6 @@ def output_files():
     return ["preview.html", OFFLINE, "cover.png", *(p for p, _ in sequence())]
 
 
-def build(release, panels):
-    (GALLERY / "gallery").mkdir(exist_ok=True, parents=True)
-    shutil.copyfile(HERE / release["cover"], GALLERY / "cover.png")
-    shutil.copyfile(HERE / ICON, GALLERY / ICON)
-    shutil.copyfile(HERE / OFFLINE, GALLERY / OFFLINE)
-    for number in range(1, 71):
-        compose(number, panels, GALLERY / f"gallery/site-{number:02}.png")
-        if number in ORIGIN:
-            filename = f"ulu-ror-{number:02}.png"
-            shutil.copyfile(battle_image(number), GALLERY / "gallery" / filename)
-    (GALLERY / "preview.html").write_text(html((HERE / OFFLINE).read_bytes()))
-    extras(DEST, GALLERY, [p for p, _ in sequence()], ORIGIN, None)
-    with ZipFile(ARCHIVE, "w") as z:
-        for path in output_files():
-            z.writestr(ZipInfo(path), (GALLERY / path).read_bytes())
-
-
 def check(release, panels):
     order = [p for p, _ in sequence()]
     assert len(set(order)) == len(order) == 77 and order[0] == ICON
@@ -285,15 +273,14 @@ def check(release, panels):
         page = z.read("preview.html").decode()
         assert re.findall(r'<a href="(.*?)" aria-current=', page) == order
         assert page == html(z.read(OFFLINE)) and "art-plan" not in page and "baseline/" not in page
-        assert z.read(OFFLINE) == (HERE / OFFLINE).read_bytes() == (HERE / release["description"]).read_bytes()
+        assert digest(z.read(OFFLINE)) == release["offline_description_sha256"]
         assert "six Regiments of Renown" in page and "before loading it" in page
         assert ICON not in z.read(OFFLINE).decode() and b"[img]" not in z.read(OFFLINE)
-        assert z.read(OFFLINE) == (HERE / "uncapped_unusual_locations_description.txt").read_bytes()
         for name, key in [(ICON, "thumbnail"), ("cover.png", "cover")]:
             assert digest(z.read(name)) == release[key + "_sha256"]
     index = json.loads((EVIDENCE / "evidence.json").read_text())
     assert digest((DEST / "r2.9" / release["pack"]).read_bytes()) == index["preview_sha256"]
-    with ZipFile(DEST / "Unusual Locations Uncapped - RoR screenshots.zip") as shots:
+    with ZipFile(DEST / RELEASE / "Unusual Locations Uncapped - RoR screenshots.zip") as shots:
         assert shots.namelist() == [f"ulu-ror-{n:02}.png" for n in ORIGIN]
         for member in shots.namelist():
             assert shots.read(member) == battle_image(int(Path(member).stem[-2:])).read_bytes()
@@ -302,9 +289,9 @@ def check(release, panels):
                 assert frame.size == (2560, 1440) and display.stat().st_size < 1_000_000
                 frame.verify()
     if release["release"] == RELEASE:
-        assert release["sha256"] == digest((DEST / release["pack"]).read_bytes())
-        assert digest((HERE / OFFLINE).read_bytes()) == release["description_sha256"]
-        assert digest((HERE / release["change_notes"]).read_bytes()) == release["change_notes_sha256"]
+        assert release["sha256"] == digest((DEST / RELEASE / release["pack"]).read_bytes())
+        assert digest((GALLERY / OFFLINE).read_bytes()) == release["description_sha256"]
+        assert digest((GALLERY / "change-notes.txt").read_bytes()) == release["change_notes_sha256"]
         for path, entry in zip(order, release["screenshots"], strict=True):
             original = GALLERY / path
             assert digest(original.read_bytes()) == entry["sha256"]
@@ -344,14 +331,14 @@ def check(release, panels):
 
 
 def run_gallery(rebuild=False):
-    settings = json.loads((HERE / "uncapped_unusual_locations.json").read_text())
+    from wreck_gallery import release_gallery
+    settings = json.loads((GALLERY / "release.json").read_text())
     with TemporaryDirectory() as temp:
         panels = {n: Path(temp) / f"characters-{n}.png" for n in CHARACTERS}
         for n, image in panels.items():
             characters(n, image)
-        if rebuild:
-            build(settings, panels)
         check(settings, panels)
+    release_gallery(rebuild)
 
 
 if __name__ == "__main__":

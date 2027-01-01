@@ -1,0 +1,8 @@
+MIGRATED nil true nil
+MANAGER ulu_cairn_volunteers ulu_cairn_muster
+STATUS wh3_main_combi_region_altdorf 2 cairn wh3_main_combi_region_altdorf nil nil nil true nil 115372
+WHERE wh3_main_combi_region_altdorf 122 true false
+QUEUE 2 0 0 115372
+foreign 0
+DELIVERED wh_main_dwf_inf_slayers 0 hostile_foreign_slot_recruitment 8071
+GUARDS 3 0 TRAIT 0

@@ -36,11 +36,60 @@ do
         end
     end
     local defend = "region_to_force_own_regionwide_if_garrison"
+    -- Stock, cooldown and fielded regiments belong to the game. Each
+    -- completed building only supplies access and its own recruit rank.
+    local function regiment(s, grant, name)
+        local f = cm:get_faction(s.owner)
+        if not f or f:is_null_interface() then return end
+        local key, source = third[name], "ulu_" .. name
+        local unit = batch.pool_entry(f, key)
+        if not grant then
+            if unit then cm:set_mercenary_pool_unit_scripted_capacity_bonus(unit, -1, source) end
+            cm:remove_effect_bundle(source, s.owner)
+            return
+        end
+        if not s[name] then
+            if name == "caskguard" then
+                clear(s, "contract")
+                s.hired = nil
+            end
+            if unit then cm:set_mercenary_pool_unit_scripted_capacity_bonus(unit, 0, source) end
+            s[name] = true
+        end
+        if not unit then
+            cm:add_unit_to_faction_mercenary_pool(f, key, "wh_dlc04_emp_units_of_renown_pool",
+                1, 100, 1, 0.1, "", "", "", true, key)
+        end
+        if not f:has_effect_bundle(source) then
+            local rank = cm:create_new_custom_effect_bundle(source)
+            rank:set_duration(0)
+            rank:add_effect(source .. "_rank", "faction_to_faction_own", 9)
+            cm:apply_custom_effect_bundle_to_faction(rank, f)
+        end
+    end
+
+    local function aviation(s, r)
+        -- A completed order may be reported twice, or the foreign slot may
+        -- be busy. Keep a failed conversion pending across turns and loads.
+        local completed = s.repaired and s.phase == "gyro" and transform(s, "airfield")
+        if completed then s.repaired, s.buildings = nil, nil end
+        local field = s.phase == "airfield"
+        region_effect(r, "aviation", 0, {{"ulu_gyro_charge",
+            field and "region_to_force_own_provincewide" or defend, 1}})
+        if field then
+            if not s.bellringers or s.reserve then
+                -- Old saves may still be waiting for a free slot in an army.
+                clear(s, "hangar")
+                s.reserve = nil
+            end
+            regiment(s, true, "bellringers")
+        end
+        if completed then incident(r, "flight") end
+    end
+
     function third.sync(s, r)
         if s.kind == "gyro" then
-            region_effect(r, "aviation", 0, {{"ulu_gyro_charge",
-                s.phase == "airfield" and "region_to_force_own_provincewide" or defend, 1}})
-            if s.reserve then region_effect(r, "hangar", 0, {meter("reserve",1)}) else clear(s,"hangar") end
+            aviation(s, r)
         elseif s.kind == "loft" then
             region_effect(r, "birds", 0, {{"ulu_loft_charge", defend, 1}})
         elseif s.kind == "kitchen" then
@@ -62,8 +111,10 @@ do
             statues(s,r)
         elseif s.kind == "zoo" then
             region_effect(r, "contract", 0, {meter("risk",risk(r))})
-        elseif s.phase=="rest" or s.kind=="cairn" and r:owning_faction():subculture()==third.dwf then
-            region_effect(r,"contract",0,{meter("seats",third.vacancies(s))})
+        elseif s.phase=="rest" then
+            regiment(s, true, "caskguard")
+        elseif s.kind=="cairn" then
+            third.cairn(s,r)
         end
     end
     local function scout(s,r)
@@ -116,18 +167,20 @@ do
         s.moving={}
     end
     function third.remove(s)
+        if s.phase == "rest" then regiment(s, false, "caskguard") end
+        if s.phase == "airfield" then regiment(s, false, "bellringers") end
         if s.moving then lift(s) end
         for _,b in ipairs(bundles[s.kind] or {}) do clear(s,b) end
-        if s.kind=="cairn" and state().hunts then state().hunts.cairn=nil end
+        if s.kind=="cairn" then
+            third.withdraw(s)
+            if state().hunts then state().hunts.cairn=nil end
+        end
         third.refresh_ui()
     end
-    local function repair(s,r,lord)
-        if s.phase~="gyro" or not transform(s,"airfield") then return end
-        s.buildings=nil
-        s.reserve=cm:turn_number()+5
-        third.deliver(s,r,lord)
-        third.sync(s,r)
-        incident(r,"flight")
+    local function repair(s,r)
+        if s.phase ~= "gyro" or changing[s.key] then return end
+        s.repaired = true
+        aviation(s, r)
     end
     local function benefit(s,r,c)
         return c and not c:is_null_interface() and cm:char_is_general_with_army(c)
@@ -152,7 +205,7 @@ do
                     if valid and (not visitor or visitor:command_queue_index()>c:command_queue_index()) then visitor=c end
                 end)
                 if visitor then
-                    if key=="gyro" then repair(site,region,visitor)
+                    if key=="gyro" then repair(site,region)
                     elseif not site.request then
                         site.visitor=visitor:command_queue_index()
                         site.request="cask"
@@ -250,6 +303,7 @@ do
         local mf=cm:get_military_force_by_cqi(force)
         if mf and not mf:is_null_interface() and mf:unit_list():num_items()>0 then return mf end
     end
+    third.alive=exists
     local finish_hunt
     function third.begin(f,turn)
         local s,r=current("arrears")
@@ -263,16 +317,14 @@ do
                 finish_hunt(kind,job,job.victor)
             end
         end
-        for _,history in ipairs({d.slain or {},d.flight or {}}) do
-            for k,t in pairs(history) do if t+recent<turn then history[k]=nil end end
-        end
+        for k,t in pairs(d.flight or {}) do if t+recent<turn then d.flight[k]=nil end end
         -- The foreign building's flat GDP goes to the minor cult. Credit
         -- the settlement owner directly, including on a decision turn.
         for _,kind in ipairs({"cask","zoo"}) do
             local site=current(kind)
             if site and site.owner==f:name() and site.started<turn and site.paid_turn~=turn then
                 site.paid_turn=turn
-                cm:treasury_mod(site.owner,kind=="cask" and 500 or 1200)
+                cm:treasury_mod(site.owner, third.receipts[kind])
             end
         end
         s,r=current("cask")
@@ -437,11 +489,13 @@ do
             lookout(s,r)
             if s.phase=="gyro" then
                 local list=inventory(r)
-                for key,health in pairs(list) do
-                    if health>(s.buildings[key] or 0) then repair(s,r) break end
+                if s.buildings then
+                    for key,health in pairs(list) do
+                        if health > (s.buildings[key] or 0) then s.repaired = true break end
+                    end
                 end
-                if s.phase=="gyro" then s.buildings=list end
-            elseif s.reserve then third.deliver(s,r) end
+                s.buildings = list
+            end
         elseif s.kind=="brood" then
             if not r:garrison_residence():is_under_siege() then s.siege=false end
             if s.hatch and turn>=s.hatch and s.count<3 then
@@ -459,11 +513,12 @@ do
             -- WH3's four-argument string.find failed on the cached keys in
             -- live combat. Match the unit family on the cached key instead.
             local key=row.unit_key
-            if key:match("_veh_gyrocopter_") then
+            if key:match("_veh_gyrocopter_") or key == third.bellringers then
                 d.flight=d.flight or {}
-                d.flight[region]=turn
+                d.flight[region:name()]=turn
             elseif key:match("_inf_slayers") or key:match("_inf_giant_slayers")
-                or key:match("_inf_dragonback_slayers") then
+                or key:match("_inf_dragonback_slayers") or key:match("_inf_slayer_pirates")
+                or key:match("_inf_doomseekers") then
                 -- Destroyed armies can be in the process of being removed
                 -- during BattleCompleted. Only inspect the surviving roster.
                 local alive=false
@@ -476,7 +531,7 @@ do
                         end
                     end)
                 end
-                if not alive then d.slain=d.slain or {} d.slain[region]=turn end
+                if not alive then third.record_loss(region) end
             end
         end
     end
@@ -522,7 +577,7 @@ do
                 elseif force then targets[force]=name end
                 if force and cm["pending_battle_cache_get_"..side.."_units"] then
                     local units=cm["pending_battle_cache_get_"..side.."_units"](cm,i)
-                    history(cm:get_faction(name),force,units,r:name(),turn)
+                    history(cm:get_faction(name),force,units,r,turn)
                 end
             end
         end
@@ -564,8 +619,14 @@ do
             third.sync(s,r)
             if s.count==3 then offer(s,r,"plaque") end
         end)
+        listen("BuildingDemolished",true,function(ctx)
+            if not batch.current("cairn") then return end
+            local key=ctx:garrison_residence():region():name()
+            cm:callback(function() third.refresh_cairn(cm:get_region(key)) end,0.1)
+        end)
         listen("BuildingCompleted",true,function(ctx)
             local r=ctx:building():region()
+            third.refresh_cairn(r)
             local s=state().sites[r:name()]
             if not s or not active(s) then return end
             if s.phase=="gyro" then repair(s,r)

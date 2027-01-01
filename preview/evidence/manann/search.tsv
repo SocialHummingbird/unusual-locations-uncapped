@@ -1,0 +1,18 @@
+turn	candidates	attempt	roll	region
+4	early	1	-	-
+5	blocked	1	-	-
+5	both	1	5% pass	wh3_main_combi_region_marienburg
+5	altdorf	1	5% fail	-
+5	altdorf	2	5% fail	-
+5	altdorf	3	5% fail	-
+5	altdorf	4	5% fail	-
+5	altdorf	5	5% fail	-
+5	altdorf	6	5% fail	-
+5	altdorf	7	5% fail	-
+5	altdorf	8	5% fail	-
+5	altdorf	9	5% fail	-
+5	altdorf	10	5% fail	-
+5	altdorf	11	5% pass	wh3_main_combi_region_altdorf
+5	marienburg	1	5% fail	-
+5	marienburg	2	5% fail	-
+5	marienburg	3	5% pass	wh3_main_combi_region_marienburg

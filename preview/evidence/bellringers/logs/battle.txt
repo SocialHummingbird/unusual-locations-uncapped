@@ -1,0 +1,40 @@
+UNIT20 31900 1006 ulu_dwf_veh_bellringers 12 230.39999389648 39.599998474121 false 38 9 74 100 - 25 12 50 - 576
+FLEET 31900 ulu_dwf_veh_bellringers 230.45858764648 102.05865478516 39.61865234375 85.362648010254 295.3125 ulu_bellringers_drop
+UNIT20 31900 1007 wh_main_dwf_veh_gyrocopter_1 12 327 254.39999389648 false 38 9 74 100 - 25 15 50 - 720
+FLEET 31900 wh_main_dwf_veh_gyrocopter_1 327.03717041016 96.508338928223 254.41798400879 81.349090576172 295.3125 wh_main_unit_abilities_gyrocopter_bomb
+USES selected 86100 0 aircraft 3 selected_inactive army 2 active
+USES drop1 87600 0 aircraft 3 active army 2 active
+USES drop2 87600 0 aircraft 2 selected_inactive army 2 active
+USES drop2-paused 89000 0 aircraft 2 active army 2 active
+USES drop3 89000 0 aircraft 1 selected_inactive army 2 active
+USES drop3-paused 90400 0 aircraft 1 active army 2 active
+USES drop4 90400 0 aircraft 0 selected_inactive army 2 active
+USES drop4-paused 91800 0 aircraft 0 inactive army 2 active
+USES army1 92600 0 aircraft 0 inactive army 2 selected
+USES army1-paused 93600 0.40000000596046 aircraft 0 inactive army 2 selected
+USES aim1 95100 0 aircraft 0 inactive army 2 selected
+USES army1_cast 96100 1 aircraft 0 inactive army 1 selected_inactive
+USES one 98100 0 aircraft 0 inactive army 1 inactive
+USES readyAgain 114100 3 aircraft 0 inactive army 1 inactive
+USES recharged 128400 0 aircraft 0 inactive army 1 active
+USES both-spent 129900 1 aircraft 0 inactive army 0 selected_inactive
+USES check-empty 133800 0 aircraft 0 inactive army 0 inactive
+UNIT20 8500 1006 ulu_dwf_veh_bellringers 12 230.5 40 false 38 9 74 100 - 25 12 50 - 576
+FLEET 8500 ulu_dwf_veh_bellringers 230.52810668945 101.98889160156 40.069431304932 85.29736328125 295.3125 ulu_bellringers_drop
+UNIT20 8500 1007 wh_main_dwf_veh_gyrocopter_1 12 324.10000610352 248.19999694824 false 38 9 74 100 - 25 15 50 - 720
+FLEET 8500 wh_main_dwf_veh_gyrocopter_1 324.18658447266 96.849517822266 248.29389953613 81.435218811035 295.3125 wh_main_unit_abilities_gyrocopter_bomb
+USES test 8500 1 aircraft - - army 2 inactive
+USES deploy160 13600 1 aircraft 4 inactive army 2 inactive
+USES battle160 25900 1 aircraft 4 active army 2 active
+USES field-defence 4800 1 aircraft - - army 2 inactive
+USES airfield-live 14800 1 aircraft - - army 2 active
+USES unrepaired-defence 4700 1 aircraft - - army - -
+USES unrepaired-field 20500 1 aircraft - - army - -
+
+UNIT20 15100 1010 ulu_dwf_veh_bellringers 12 375.89999389648 -68.400001525879 false 38 9 74 100 - 25 12 50 - 576
+FLEET 15100 ulu_dwf_veh_bellringers 375.97647094727 540.29235839844 -68.361366271973 522.94274902344 2.8125 ulu_bellringers_drop
+USES after-transfer 15100 1 aircraft - - army - -
+USES after-recapture 21400 1 aircraft 4 inactive army - -
+USES after-loss 31900 1 aircraft 4 active army - -
+USES tower-defence 4600 1 aircraft - - army 2 inactive
+USES tower-live 21300 1 aircraft - - army 2 active

@@ -1,0 +1,59 @@
+# check-demolished-reload
+INHERIT20 demolished-reload wh_main_emp_empire true -
+CLAIM20 demolished-reload wh_main_emp_empire -1
+TROUPE demolished-reload 8 wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil nil nil nil
+SITE20 false false true true false false
+DEF20 434 16 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+POOL20 ulu_wef_inf_last_masque
+CAM20 demolished-reload 8 wh_main_emp_empire 80198 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque -1
+ARMY20 122 66 523 647 false 9 -
+ARMY20 1065 949 527 648 true 3 -
+FIELD20 949 ulu_wef_inf_last_masque 13644 9 100
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+
+# raised-overseas
+NEW20 distant wh_main_emp_empire 1836 1387 250 516 wh3_main_combi_region_lothern 9
+NEW20 distant wh_main_chs_chaos_qb3 1837 1388 251 512 wh3_main_combi_region_lothern 4
+CAM20 distant 8 wh_main_emp_empire 80198 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque -1
+ARMY20 122 66 523 647 false 9 -
+ARMY20 1065 949 527 648 true 3 -
+FIELD20 949 ulu_wef_inf_last_masque 13644 9 100
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+ARMY20 1836 1387 250 516 false 9 -
+
+# field-attack
+attacking wh_main_emp_empire wh_main_chs_chaos_qb3 true wh3_main_combi_region_lothern
+BATTLE20 PendingBattle 8 wh3_main_combi_region_lothern land_ambush false false false false false
+FORCE20 PendingBattle attacker 1 1836 1387 wh_main_emp_empire 9
+FORCE20 PendingBattle defender 1 1837 1388 wh_main_chs_chaos_qb3 4
+TROUPE PendingBattle 8 wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil nil nil nil
+SITE20 false false true true false false
+DEF20 434 16 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+POOL20 ulu_wef_inf_last_masque
+
+# 20-attack-after
+BATTLE20 attack-after 8 wh3_main_combi_region_lothern land_ambush false false false false false
+FORCE20 attack-after attacker 1 1836 1387 wh_main_emp_empire 9
+FORCE20 attack-after defender 1 1837 1388 wh_main_chs_chaos_qb3 4
+TROUPE attack-after 8 wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil nil nil nil
+SITE20 false false true true false false
+DEF20 434 16 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+POOL20 ulu_wef_inf_last_masque
+CAM20 attack-after 8 wh_main_emp_empire 80198 true ulu_loec_victory[ulu_loec_encore_charge=1,ulu_loec_rank=9]
+POOL20 ulu_wef_inf_last_masque -1
+ARMY20 122 66 523 647 false 9 -
+ARMY20 1065 949 527 648 true 3 -
+FIELD20 949 ulu_wef_inf_last_masque 13644 9 100
+ARMY20 1066 950 544 615 false 2 -
+ARMY20 1067 951 458 650 false 2 -
+ARMY20 1836 1387 250 516 false 9 -
+ulu_loec_encore 405 844 40 47 player
+
+# Battle panel save reloaded with this startup configuration and preview SHA-256
+game_startup_mode campaign_load "ulu-w-field-replay.save";
+mod "uncapped_unusual_locations.pack";
+1fed9771f58ffc4b3cd7124fd561bdc21a7af8bb6838cd617c50ae1b4a7ca12e

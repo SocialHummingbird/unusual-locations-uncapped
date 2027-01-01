@@ -1,0 +1,39 @@
+# Native Marienburg occupation panel
+wh3_main_combi_region_marienburg 26335 3590 wh_main_emp_marienburg true true false
+dy_option 477 1074 198 30 active Occupy
+dy_option 754 1074 198 30 active Establish a Pirate Cove
+dy_option 1031 1074 198 30 active Sack
+dy_option 1308 1074 198 30 active Raze
+wh3_main_combi_region_marienburg 28869 3590 wh_main_emp_marienburg true true true
+SLOT false -
+
+# Inland Grunburg without Wreck
+dy_option 615 1074 198 30 active Occupy
+dy_option 892 1074 198 30 active Sack
+dy_option 1169 1074 198 30 active Raze
+dy_option 615 1074 198 30 active Occupy
+dy_option 892 1074 198 30 active Sack
+dy_option 1169 1074 198 30 active Raze
+SACK71 114 wh3_main_combi_region_grunburg 448 25533 wh3_main_combi_region_grunburg
+
+# Inland Ubersreik with Wreck
+wh3_main_combi_region_ubersreik 25656 3790 wh_main_emp_empire false true false
+wh3_main_combi_region_ubersreik 25656 3790 wh_main_emp_empire false true false
+before 3 wh3_main_combi_region_ubersreik wh_main_emp_empire ship true port false slot false capital false growth 153 idols 5 access true crew 2 wealth 240 income 3727 gold 9828 rate 0 all 0
+dy_option 615 1074 198 30 active Occupy
+dy_option 892 1074 198 30 active Sack
+dy_option 1169 1074 198 30 active Raze
+wh3_main_combi_region_ubersreik 25889 3790 wh_main_emp_empire false true false
+dy_option 615 1074 198 30 active Occupy
+dy_option 892 1074 198 30 active Sack
+dy_option 1169 1074 198 30 active Raze
+wh3_main_combi_region_ubersreik 25889 3790 wh_main_emp_empire false true false
+SACK71 114 wh3_main_combi_region_ubersreik 477 26366 wh3_main_combi_region_ubersreik
+wh3_main_combi_region_ubersreik 26681 3790 wh_main_emp_empire false true false
+after-sack 3 wh3_main_combi_region_ubersreik wh_main_emp_empire ship true port false slot false capital false growth 148 idols 5 access true crew 0 wealth 240 income 3727 gold 9828 rate 0 all 0
+ulu_wreck_cove 789 92 405 40 active Establish a Pirate Cove  ·  239 gold
+wh3_main_combi_region_ubersreik 26681 3790 wh_main_emp_empire false true false
+wh3_main_combi_region_ubersreik 26442 3790 wh_main_emp_empire false true true
+SLOT false -
+sack-paid 3 wh3_main_combi_region_ubersreik wh_main_emp_empire ship true port false slot false capital false growth 148 idols 5 access true crew 0 wealth 240 income 3727 gold 9828 rate 0 all 0
+Cove wh2_dlc11_slot_set_pirate_cove

@@ -1,0 +1,14 @@
+MIGRATION wh_main_dwf_dwarfs wh_main_grn_bloody_spearz true nil nil true -1 6
+DWARFS wh3_main_combi_region_karaz_a_karak 6 130 53336
+130 wh_main_dwf_thorgrim_grudgebearer wh3_main_combi_region_karaz_a_karak false 744 543
+BLD wh_main_special_settlement_karaz_a_karak_1_dwf
+BLD wh_main_dwf_barracks_1
+BLD wh_main_dwf_slayer_1
+STATUS wh3_main_combi_region_karaz_a_karak 6 nil nil nil nil nil true nil 53336
+WHERE wh3_main_combi_region_karaz_a_karak 130 true false
+QUEUE 6 0 0 53336
+foreign 0
+DELIVERED wh_main_dwf_inf_slayers 0 hostile_foreign_slot_recruitment 8079
+DELIVERED wh_main_dwf_inf_slayers 5 hostile_foreign_slot_recruitment 8080
+DELIVERED wh_main_dwf_inf_slayers 5 province_recruitment 8109
+GUARDS 0 0 TRAIT 0

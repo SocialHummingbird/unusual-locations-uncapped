@@ -2,13 +2,13 @@
 
 The False Beacon can bring a good deal of money into Marienburg. It can also make the place rather difficult to govern. If you can spare the Control, keep it. If you’d sooner take your chances on the Counting House, you can have the beacon pulled down and another Unusual Location can turn up there later.
 
-[r2.10 pack](../dist-preview/uncapped_unusual_locations.pack) · [r2.9 pack](../dist-preview/r2.9/uncapped_unusual_locations.pack) · [r2.8 pack](../dist-preview/r2.8/uncapped_unusual_locations.pack) · [r2.7 pack](../dist-preview/r2.7/uncapped_unusual_locations.pack) · [r2.6 pack](../dist-preview/r2.6/uncapped_unusual_locations.pack) · [r2.5 pack](../dist-preview/r2.5/uncapped_unusual_locations.pack) · [r2.4 pack](../dist-preview/r2.4/uncapped_unusual_locations.pack) · [r2.3 pack](../dist-preview/r2.3/uncapped_unusual_locations.pack) · [r2.2 pack](../dist-preview/r2.2/uncapped_unusual_locations.pack) · [r2.1 pack](../dist-preview/r2.1/uncapped_unusual_locations.pack) · [r2 pack](../dist-preview/r2/uncapped_unusual_locations.pack) · [Original settlement fix](../README.md)
+[r2.11 pack](../dist-preview/uncapped_unusual_locations.pack) · [r2.10 pack](../dist-preview/r2.10/uncapped_unusual_locations.pack) · [r2.9 pack](../dist-preview/r2.9/uncapped_unusual_locations.pack) · [r2.8 pack](../dist-preview/r2.8/uncapped_unusual_locations.pack) · [r2.7 pack](../dist-preview/r2.7/uncapped_unusual_locations.pack) · [r2.6 pack](../dist-preview/r2.6/uncapped_unusual_locations.pack) · [r2.5 pack](../dist-preview/r2.5/uncapped_unusual_locations.pack) · [r2.4 pack](../dist-preview/r2.4/uncapped_unusual_locations.pack) · [r2.3 pack](../dist-preview/r2.3/uncapped_unusual_locations.pack) · [r2.2 pack](../dist-preview/r2.2/uncapped_unusual_locations.pack) · [r2.1 pack](../dist-preview/r2.1/uncapped_unusual_locations.pack) · [r2 pack](../dist-preview/r2/uncapped_unusual_locations.pack) · [Original settlement fix](../README.md)
 
 These are alternative builds of the same mod. The expanded pack includes the settlement fix. It adds buildings to the campaign database, so try it on a separate save and keep it enabled for that campaign. All builds use the same filename. Choose one and copy it into the game’s `data` directory, then enable it in the mod manager.
 
 ## Reading a location
 
-The [artwork review](evidence/full-art/README.md) shows the discoveries, buildings, characters and items in r2.9. Each location name below opens its full building tooltip. The six regiment names open their battle screenshots.
+The [artwork review](evidence/full-art/README.md) shows the discoveries, buildings, characters and items in r2.9. Each location name below opens its full building tooltip. Select any of the nine regiments to see it in battle.
 
 Open the settlement’s Unusual Location tab and hover over the building. The Black Coach, for instance, shows how many blood flasks you’ve filled. If you’re at **2/3**, one more battle in that region will fill the last flask and bring on a dilemma. Either side can win. You’ll find out who’s in the coach when the door opens.
 
@@ -22,7 +22,7 @@ Look under **Provides garrison** to see what this building adds. For instance, t
 
 The green −2 next to Corruption at a Pilgrims’ Encampment means +2 Untainted. It reduces every type of corruption. You can see the [three corrected tooltips](evidence/untainted-r2.2/README.md) in the campaign test.
 
-See [all 70 discoveries and tooltips in r2.10](../workshop/r2.10/preview.html), [the r2.8 artwork and Hero card checks](evidence/vanilla-pilot/README.md), [all 70 buildings and four regiment cards in r2.6](../workshop/r2.6/preview.html), [all 60 starting buildings in r2.5](../workshop/r2.5/preview.html), [the 47 starting buildings in r2.4](../workshop/r2.4/preview.html), the [r2.4 trait checks](evidence/trait-tooltips-r2.4/README.md) and the [r2.3 event checks](evidence/event-tooltips-r2.3/README.md) for examples of later forms, including a pending decision. The tables below also give away the outcomes.
+See [all 71 discoveries and nine regiments in r2.11](../workshop/r2.11/preview.html), [all 70 discoveries and tooltips in r2.10](../workshop/r2.10/preview.html), [the r2.8 artwork and Hero card checks](evidence/vanilla-pilot/README.md), [all 70 buildings and four regiment cards in r2.6](../workshop/r2.6/preview.html), [all 60 starting buildings in r2.5](../workshop/r2.5/preview.html), [the 47 starting buildings in r2.4](../workshop/r2.4/preview.html), the [r2.4 trait checks](evidence/trait-tooltips-r2.4/README.md) and the [r2.3 event checks](evidence/event-tooltips-r2.3/README.md) for examples of later forms, including a pending decision. The tables below also give away the outcomes.
 
 ## Training your troops
 
@@ -62,29 +62,58 @@ The Empire, Bretonnia and Kislev can find Red Crown camps in those three lands. 
 | Location | Earliest turn and setting | What to watch for |
 | --- | --- | --- |
 | [Clan Moulder Breeding Pits](evidence/locksmith/160/pits.png) | 15, Skaven owner or 20 Skaven corruption | Hire The Locksmith while you own the Pits. At 100 Skaven corruption even an encamped army loses at least 2% a turn. Get inside a settlement. Pull down the Pits for 1,000 gold and you can keep the beast you’ve hired, but you won’t get another. |
-| [Mad Cap Mushroom Caverns](evidence/full-art/160/png/12-caps.png) | 5, mountains or the Badlands | The extra reserves come with a higher chance of miscasting. At four population surplus you can double the effects. If you’d rather have five Squig Herds, flush the growers out. You keep the surplus. |
-| [The Moon Empress’s Roost](evidence/full-art/160/png/13-roost.png) | 10, a capital in Cathay or recently visited by a Cathayan caravan | While you have enemy Heroes in your lands, the Crowmen have a 1% chance each turn to assassinate one of them. Cathay can see your armies here. A sack drives the Crowmen away. |
-| [A Garden of Morr](evidence/full-art/160/png/14-garden.png) | 5, the Empire, Wasteland, Bretonnia, Kislev or Sylvania | The living get Knights of Morr and the priests seal the graves. Vampire Counts get three Grave Guard and 100 extra corpses a turn. |
-| [A Cult of Sotek Sacrificial Pit](evidence/full-art/160/png/15-sotek.png) | 10, a recent win over Skaven in Lustria or the Southlands | Each Skaven army you defeat removes 30 Skaven corruption, even after the third sacrifice. The first three also supply Red Crested Skinks. Defeats across the provincial border count too. |
-| [A Dwarfen Engineers’ Workshop](evidence/full-art/160/png/16-workshop.png) | 15, tier 3 or above, Dwarf owner or trading partner | Local artillery starts four ranks higher. Lords recruited in the province give their artillery +5% range and +10% reload skill. Artillery defending the settlement gets double ammunition. Completing an artillery order resets the five idle turns, even on the last turn. Pay 1,000 gold once to keep the engineers permanently or let them go. |
-| [An Akshina Safe House](evidence/full-art/160/png/17-akshina.png) | 10, capital in or bordering Kislev | Spot nearby ambushes. Each of your Lords with an army here who lacks Assassin Training has a 5% chance per turn to gain it, rising to 20% in a settlement. A sack or successful enemy Hero action here closes the safe house. |
-| [A Temple of Manann](evidence/full-art/160/png/18-manann.png) | 5, a port | Your armies starting in the province gain 30% movement. A fleet from another port can still shelter from attrition in the coastal waters and the next sea over. |
-| [A Blood Dragon’s Challenge](evidence/full-art/160/png/19-dragon.png) | 15, one of your Lords at a crossing or pass | Your armies starting here lose 50% movement until you pay the tithe of 2,500 gold or defeat the challenger. Victory earns a Keep with Blood Knights, +10 Vampiric corruption and +10% melee attack and defence for local recruits. |
-| [A Troupe of Wardancers](evidence/full-art/160/png/20-dancers.png) | 10, in or beside a Magical Forest | Two units join the garrison and your armies gain 40 ambush defence here. The troupe waits for the first defence of the town, however long that takes. |
+| [Mad Cap Mushroom Caverns](evidence/caverns/160/caps.png) | 5, mountains or the Badlands | Enemy armies get the extra reserves too, and their spellcasters run the same risk of miscasting. At four population surplus you can keep the growers and double the provincial effects or flush them out and let five Squig Herds defend the town. You keep the surplus. |
+| [The Moon Empress’s Roost](evidence/roost/160/one.png) | 10, a provincial capital in Cathay or one where a Cathayan caravan ended its turn within the last ten turns | Two units of Onyx Crowmen defend the capital. You gain +10 relations with Grand Cathay, whose factions can see armies in this region, including yours. Enemy Hero action success chance falls by 40 points here. Each corruption rises by 2. A sack drives the Crowmen away. |
+| [A Garden of Morr](evidence/garden/160/garden.png) | 5, the Empire, the Wasteland, Bretonnia, Kislev or Sylvania | The Empire, Bretonnia and Kislev gain a unit of Knights of Morr and −10 Vampiric corruption in the region. The [Vampire Counts](evidence/garden/160/crypt.png) get three units of Grave Guard and 100 Corpses per turn in the province. |
+| [A Sacrificial Pit of Sotek](evidence/sotek/160/sotek.png) | 10, a recent win over Skaven in Lustria or the Southlands | The victory counts as the first sacrifice. Each Skaven army defeated here or in an adjacent province supplies another. Each sacrifice removes 30 Skaven corruption locally and, from the third onwards, 20 in every adjacent province. The first three each add a unit of Red Crested Skinks to the garrison. The fourth adds a Skink Chief. |
+| [A Dwarfen Engineers’ Workshop](evidence/engineers/160/workshop.png) | 15, tier 3 or above, Dwarf owner or trading partner | Local artillery starts four ranks higher. Artillery defending the settlement gets double ammunition. Lords first recruited in the province give their artillery +5% range and +10% reload skill. Completing a local or global artillery order here resets the five idle turns, even on the last turn. Pay 3,000 gold once to keep the engineers permanently or let them go for free. If you’re short, you can ask for another turn. |
+| [An Akshina Safe House](evidence/akshina/160/akshina.png) | 10, provincial capital in or bordering Kislev | At the start of your turn, the Akshina reveal and break enemy ambushes here and in adjacent regions. Kislevite factions can see your armies in the host region. Each of your Lords leading an army in the province has a 5% chance to gain a trait each turn, rising to 20% in a settlement. A sack or successful enemy Hero action in the host region closes the house. |
+| [A Temple of Manann](evidence/manann/160/manann.png) | 5, a port | Your armies starting their turn in the province gain +30% campaign movement range for that turn. Your fleets are immune to attrition in the province’s coastal waters and adjacent sea regions, including deep water. They gain protection as soon as they sail in. The temple closes if the settlement is sacked or its port is destroyed. |
+| [A Blood Dragon’s Challenge](evidence/dragon/160/dragon.png) | 15, one of your Lords at a crossing or pass | Your armies starting in this region lose 50% campaign movement range. Remove the Challenge for 5,000 gold or wait three turns. The event waits for one of your Lords. Fight or pay 2,500 gold. If you cannot afford the tithe, you can ask for time and reconsider from the next turn. Victory earns a [Keep](evidence/dragon/160/keep.png) with Blood Knights, +10 local Vampiric corruption and a permanent +10% melee attack and defence for units ordered locally in this province. |
+| [A Troupe of Wardancers](evidence/wardancers/160/dancers.png) | 10, in or beside a Magical Forest | Two Wardancers join the garrison and your armies gain +40% ambush defence chance in this region. An event follows the first battle in defence of the settlement. An opening End Times warning can also trigger an event. |
 
-[Campaign checks for locations 11–20](evidence/batch-02/README.md) · [Full placement table and endings, including spoilers](../LOCATIONS.md#all-70-locations) · [Campaign checks for locations 1–10](evidence/batch-01/README.md)
+[Campaign checks for locations 11–20](evidence/batch-02/README.md) · [Full placement table and endings, including spoilers](../LOCATIONS.md#all-71-locations) · [Campaign checks for locations 1–10](evidence/batch-01/README.md)
 
-The priests of Morr disable Raise Dead for a visiting player’s army. The AI faces a very high recruitment cost in the region and may bypass it if it can recruit for free. The Roost lets Cathay see armies through the fog of war. Armies in ambush can still hide. The [test report](evidence/batch-02/README.md#limits-and-balance) covers these limits, the supported roster and the campaign checks still outstanding.
+In a Garden guarded by the [priests of Morr](evidence/garden/160/detail.png), Vampire Counts and Vampire Coast players cannot use Raise Dead. Battles in that region yield no Corpses. The priests leave the existing provincial pool alone. The AI faces a very high recruitment cost and may bypass it if it can recruit for free.
+
+When the Vampire Counts discover the Garden, it adds 4 Vampiric corruption in the region and 1 in adjacent provinces. Relations with the Empire, Bretonnia and Kislev fall by 10 each. Either version costs 625 gold to remove.
+
+**The Moon Empress’s Roost** lets Cathay see armies through the fog of war. Armies in ambush can still hide. The penalty to enemy Hero actions applies in the Roost’s region. The event counts enemy Heroes anywhere in your territory, even if they’re several provinces away.
+
+From the turn after discovery, one enemy Hero gives a [3% chance](evidence/roost/160/one.png) of an event at the start of your turn. Each additional Hero adds one percentage point. With [eight or more](evidence/roost/160/eight.png) the chance is 10%. Only unwounded Heroes from factions at war with you count. There’s one check each turn. With [no eligible Heroes](evidence/roost/160/zero.png), there’s no roll.
+
+<details>
+<summary>What happens to the Wardancers? Contains spoilers</summary>
+
+If you still hold the settlement after its first defence, the Wardancers leave behind [The Departed Clearing](evidence/wardancers/160/clearing.png). One unit of Dryads takes their place and the ambush bonus ends. From your next turn there’s a flat 1% chance each turn that the original troupe will return. This can happen any number of times.
+
+**The Last Dance** starts separately. If you have the troupe or the clearing when you receive *Chaos Stirs*, *Deathly Silent* or *The Council of Thirteen*, you have five turns to prepare. Two armies of Warriors of Chaos and Daemons, Undead or Skaven will try to raze the settlement. Demolishing the location during preparations cancels the attack and forfeits the rewards.
+
+[The Last Dance](evidence/wardancers/160/last-five.png) provides two Wardancers, two Wardancers (Asrai Spears), two Waywatchers, Dryads, Tree Kin, a Treeman and a Spellsinger (Life). The settlement gains 2,000 initial defensive supplies and immunity to siege attrition. Your armies have +40% ambush defence chance in the region. When defending this settlement they also gain +10 melee defence, +15 leadership and +50% ammunition.
+
+The game still caps the garrison at 20 units. In a well-defended city, some of the usual defenders may have to sit this one out. An army you bring home can fight alongside the garrison.
+
+The defenders share three uses each of Earth Blood and Shield of Thorns, two of The Dwellers Below and one each of Dance of Despair, Storm of Renewal and Loec’s Encore. Bringing an army home adds troops without adding spell charges.
+
+**Hold the settlement against both armies** to establish [The Glade of Remembrance](evidence/wardancers/160/glade.png). You can fight the battle yourself or use autoresolve. The Glade provides two Wardancers and two Dryads, keeps the regional ambush bonus and grants one use of Storm of Renewal in defence of the settlement.
+
+While you own the Glade, you can hire [Loec’s Last Masque](evidence/wardancers/160/ulu-ror-20.png) through the Regiments of Renown panel. The regiment starts at rank 9 and costs 1,200 gold to hire, with 300 upkeep before modifiers. Compared with Wardancers of the same rank, the Masque has magical attacks, +4 melee attack, +12 charge bonus and −6 melee defence. You can field one regiment at a time. If you lose or disband it, the usual ten-turn wait applies.
+
+Your faction also keeps **Loec’s Encore** permanently. Once per battle, summon spectral Wardancers for 60 seconds anywhere you can target open ground. They cost no Winds of Magic. They are Ethereal and Unbreakable and deal magical damage. While they fight in melee, enemies within 30 metres lose 12 melee defence, 30% speed and 10 leadership.
+
+If you lose or remove the Glade, any regiment already in the field stays with you. You lose the right to hire a replacement. Every army you raise still gets Loec’s Encore.
+
+</details>
 
 ## Locations 21–30
 
-If the Rangers offer you the last pint, check who is standing outside the inn. The first Lord to end a turn there gets the choice. An army in need of two good missile units might prefer to leave the bung alone.
+Two units of Bugman’s Rangers are quite prepared to defend a single cask of ale. End the turn with a Lord in the region to find out why.
 
 | Location | First opportunity | What changes |
 | --- | --- | --- |
-| [A Forgotten Cask of Bugman’s XXXXXX](evidence/full-art/160/png/21-cask.png) | Turn 15, 3% at an inn or brewery | Gain 500 gold per turn and two Rangers. Drink it for permanent Regeneration and immunity to psychology for the Lord’s army. Returning it keeps the guards and gold and lets you hire two more rank 5 Rangers. |
-| [A Slayer’s Last Stand](evidence/full-art/160/png/22-cairn.png) | Turn 10, 10% after a Dwarf army loses a whole Slayer unit here | Three Slayers guard the cairn. Win in the province to draw out a Beastlord. Destroy his force yourself for Giant Slayers, Terror and +20 bonus vs Large for the winning Lord. Dwarfs can hire three rank 5 Slayers. |
-| [A Stranded Dwarfen Gyrocopter](evidence/full-art/160/png/23-gyro.png) | Turn 10, 10% after Dwarf Gyrocopters fight here | Spot hostile armies here and next door. Defenders get two bomb drops. Finish construction or repairs here, or end a turn with artillery, for one unit of Brimstone Guns and two drops in every friendly battle in the province. |
+| [A Forgotten Cask of Bugman’s XXXXXX](evidence/caskguard/160/cask.png) | Turn 15, 3% at an inn or brewery | Gain 200 gold per turn and two units of Bugman’s Rangers in the garrison. At the start of your next turn, the Lord who spent the night in the region gets [a choice](evidence/caskguard/README.md#the-last-round). |
+| [A Slayer’s Last Stand](evidence/cairn/160/cairn.png) | From turn 5, 10% when the search reaches this location. A Dwarf army must have lost a whole Slayer regiment in the province. | Three Slayer regiments stand guard. Recruit ordinary Slayers locally. Dwarfs gain +5 recruit rank. Win a battle in the province to trigger [Finish the Oath](evidence/cairn/README.md). Destroy the Beastlord’s army to earn Terror and +20 bonus vs Large for your victorious Lord. Three Giant Slayers take over the watch. |
+| [A Stranded Dwarfen Gyrocopter](evidence/bellringers/160/gyro.png) | From turn 5, 10% when the search reaches this location. A Dwarf army must have fought here with Gyrocopters this turn or in the previous nine. | Spot enemy armies here and in adjacent regions. Call in two bombing runs when defending the settlement. Finish construction, an upgrade or a repair here, or end your turn with artillery in the region. [A Slight Rattle](evidence/bellringers/160/event.png) extends those two calls to your armies across the province and lets you hire The Bellringers. |
 | [The Abandoned Menagerie](evidence/full-art/160/png/24-zoo.png) | Turn 10, 5% at a port or capital earning at least 1,000 | Collect 1,200 gold per turn and three monsters for −40 growth. Escape risk is 10% below 0 Control and 25% below −50. Kill the escaped Beastmaster’s army for Fear and +25 bonus vs Large. |
 | [The Pigeon Loft](evidence/full-art/160/png/25-loft.png) | Turn 8, 5% at tier 2 or higher with an Empire owner or trading partner | Three defensive bombs and an extra one for each new local Hero. Each turn under siege, the birds have an 80% chance to hit the attackers for 10% and a 20% chance to hit your main building for 25%. A sack destroys the loft. |
 | [The Halfling’s Kitchen](evidence/full-art/160/png/26-kitchen.png) | Turn 5, 5% at a farm or inn | Gain 20 points of replenishment. Start a turn here with a wounded army to earn one joint. The first three bring three Ogre Bulls and −30 growth. Every three thereafter attract pistol Maneaters. Cooking pauses at two units in service or waiting. The kitchen closes without a local farm or tavern. |
@@ -93,9 +122,15 @@ If the Rangers offer you the last pint, check who is standing outside the inn. T
 | [The Sleeping Guardians](evidence/full-art/160/png/29-guardians.png) | Turn 20, 4% behind walls in Nehekhara | Four Ushabti and two with Great Bows defend the walls. Tomb Kings gain two capacity for each. Withstand an assault to wake a Scorpion and take all seven on sallies. Losing the walls suspends the guard. |
 | [A Squig Infestation](evidence/full-art/160/png/30-brood.png) | Turn 5, 5% at a minor settlement in the mountains, the Badlands or next to Greenskins | A brood hatches every two turns up to three. Each costs 20 growth and takes 8% off the besiegers once per siege. Greenskins may spend one on a herd or three on a Colossal Squig. |
 
-Select a Lord with room in the local army to see available recruits at the top of the screen. Recruitment is immediate. Rangers cost 800 gold and Slayers 900. Maneaters, Squigs and the repaired Gyrocopters have no hiring fee. Normal upkeep applies. The pilot waits five turns for a place if the army is full. Garrison units and troops hired elsewhere use none of the allowance.
+**A Slayer’s Last Stand** can appear in any settlement in the province, including one you take many turns after the battle. Slayers, Giant Slayers, Dragonback Slayers, Slayer Pirates and Doomseekers count, including their variants. You can find the cairn even if the Dwarfs won. Warriors of Chaos, Daemons of Chaos, Khorne, Nurgle, Tzeentch, Slaanesh, Beastmen, Norsca, Chaos Dwarfs, Skaven and Greenskins can’t discover it.
 
-The three choices are the cask, the bridge and the plaque. The rest happen automatically. The [full placement rules](../LOCATIONS.md#all-70-locations) include owner restrictions and spoilers. See the [art gallery](../art/batch-03/index.html) and [campaign report](evidence/batch-03/README.md) for the checks and remaining limits.
+Open **Recruit Units** in your part of the province. Look for the separate queue labelled **The Slayer’s Cairn**. Each unit takes one turn, costs 900 gold and has 225 upkeep before modifiers. There’s no limit to how many you can recruit over the campaign. Dwarfs who already recruit Slayers locally keep their usual card and gain the same +5 ranks. Both stages offer ordinary Slayers. Losing the settlement or demolishing the cairn ends its benefits. The Slayers you’ve recruited stay with you.
+
+For the other local hires, select a Lord with room in the army to see available recruits at the top of the screen. Recruitment is immediate. Maneaters and Squigs have no hiring fee. Normal upkeep applies. Garrison units and troops hired elsewhere use none of the allowance.
+
+A battle on turn 1 can leave a pilot stranded for searches on turns 5–10. Ordinary Gyrocopters, Brimstone Guns and Trollhammer Grudge Settlers count, including reinforcements on either side. A Gyrobomber alone won’t do. Once you find [The Bell Tower](evidence/bellringers/README.md), there’s no time limit on repairs or recruitment. Demolishing either stage costs 1,000 gold.
+
+The three choices are the cask, the bridge and the plaque. The rest happen automatically. The [full placement rules](../LOCATIONS.md#all-71-locations) include owner restrictions and spoilers. See the [art gallery](../art/batch-03/index.html) and [original campaign report](evidence/batch-03/README.md). The [new cask review](evidence/caskguard/README.md) covers Rangers’ Rest in existing campaigns.
 
 ## Locations 31–40
 
@@ -135,7 +170,7 @@ The chances below apply when the search reaches an eligible type. Recent events 
 | [A Greenskin Fightin’ Pit](evidence/full-art/160/png/43-pit.png) | 5 · 12% for another race taking a Greenskin town | Two Black Orcs defend the pit for −6 Control and −20 growth. Local melee infantry get two extra ranks on completion. Every third gets five instead. The first champion earns one Krimson Killerz recruitment slot. Lords recruited in the province give melee infantry Frenzy. Heroes gain Frenzy themselves. |
 | [A Burnt-out Witch Hunter’s Residence](evidence/full-art/160/png/44-residence.png) | 10 · 15% after a Hero is assassinated, for the Empire, Bretonnia or Kislev | One corruption rises by 5, enemy Heroes lose 30 points of action success and all armies lose 1 Stealth in the province. End a turn here with a lone Hero for 4,000 XP. Open a chapter house to wound enemy Heroes and burn out corruption, or send the investigator after enemy cults with +30 points of success and half-price actions. |
 | [A Skaven Burrow Collapse](evidence/full-art/160/png/45-burrow.png) | 5 · 15% after destroying an Under-City, for non-Skaven owners | Gain +40% starting movement at the cost of 40 points of ambush defence and +5 Skaven corruption. Each collapse in your lands, including the first, adds 30 here and exposes another Under-City if possible. At 100, hunt down the Master Assassin to earn Stalk and Vanguard Deployment. |
-| [A Refugee Quarter](evidence/full-art/160/png/46-refugees.png) | 5 · 12% beside two recently razed towns still in ruins, for the [listed hosts](../LOCATIONS.md#all-70-locations) | Pay 150 gold per turn for +80 growth until the town is upgraded or a recorded ruin is resettled. A fully developed settlement decides straight away. Gain up to two population surplus and a relief company slot or keep the growth and issue a [charter](../LOCATIONS.md#refugee-quarter-rewards). Both end the bill. Dark Elf fletchers teach new missile infantry +20% base missile damage and new Heroes grant Poison Attacks while embedded. The Wood Elf alternatives are +20% ammunition for the unit and Stalk and Vanguard Deployment from the Hero. |
+| [A Refugee Quarter](evidence/full-art/160/png/46-refugees.png) | 5 · 12% beside two recently razed towns still in ruins, for the [listed hosts](../LOCATIONS.md#all-71-locations) | Pay 150 gold per turn for +80 growth until the town is upgraded or a recorded ruin is resettled. A fully developed settlement decides straight away. Gain up to two population surplus and a relief company slot or keep the growth and issue a [charter](../LOCATIONS.md#refugee-quarter-rewards). Both end the bill. Dark Elf fletchers teach new missile infantry +20% base missile damage and new Heroes grant Poison Attacks while embedded. The Wood Elf alternatives are +20% ammunition for the unit and Stalk and Vanguard Deployment from the Hero. |
 | [A Deserted Chaos Warshrine](evidence/full-art/160/png/47-warshrine.png) | 15 · 12% after a Chaos army loses here with a Warshrine | +8 Undivided corruption and disease attrition for enemies here. Destroy three enemy field armies anywhere, then end a turn here with one of your Lords to trigger the dilemma. Shattering clears 50 corruption and gives their army Magical Attacks and +15% spell resistance. Answering gives that Lord +30% weapon strength, Regeneration and Rampage. The garrison gains a Warshrine, corruption rises to +20 in total and Chaos relations improve by 10. |
 
 The Cauldron reduces infection chance by 100 and protects armies from plague attrition. The hospital extends protection to your settlements in the province. A plague placed by script can bypass the spread roll. Disease at the Warshrine and the cultivated Cauldron uses the game’s normal immunities and targets 10% losses before other modifiers.
@@ -164,7 +199,7 @@ See the [campaign checks and outstanding tests](evidence/batch-06/README.md) and
 
 ## Locations 61–70
 
-All ten can appear in any settled region you own with room for an Unusual Location. They enter the existing search at different times. See the [catalogue](../LOCATIONS.md#all-70-locations) for the exact rolls and effects, the [full tooltip gallery](../workshop/r2.10/preview.html) for the in-game wording and the [playtest notes](evidence/batch-07/README.md) for outstanding issues.
+All ten can appear in any settled region you own with room for an Unusual Location. They enter the existing search at different times. See the [catalogue](../LOCATIONS.md#all-71-locations) for the exact rolls and effects, the [full tooltip gallery](../workshop/r2.10/preview.html) for the in-game wording and the [playtest notes](evidence/batch-07/README.md) for outstanding issues.
 
 | Location | First turn and chance when checked | What you can do |
 | --- | --- | --- |
@@ -197,14 +232,34 @@ At rank 20 The Witnesses become available. Spending a point in any one of the bo
 
 Each marked path spreads +5 of its god’s corruption locally. The [equipment screen](evidence/batch-07/states/equipped.webp) shows all five items. The helmet comes with the commission. The bell takes ten victories as a Hero. Win against three armies made up of at least half cavalry for the horseshoes and beat five enemy spellcasters for the grimoire. The medal comes at rank 40. The combat line, appetite and horseshoes all offer ways to increase mass.
 
+## Location 71 · The Wretched Wreck
+
+The Vampire Coast have found a way to sail up a mountain. From turn 5, any of your settlements with a free slot can turn up [the Wreck](evidence/wreck/160/discovery.png). It gets one 4% roll when the search reaches it, however many settlements qualify. You can find it as the Vampire Coast too.
+
+The [ship](evidence/wreck/160/wreck.png) earns **200 gold a turn** before bonuses to port income, adds **30 growth** in the province and produces **5 chests of Golden Idols**. Two Zombie Pirate Gunnery Mobs join the garrison. Your usual rules for trade and growth still apply. For the Blessed Dread, a provincial capital with the Wreck counts as a major port towards Black Ark recruitment. An existing port counts once. An inland Wreck gives you no access to the sea.
+
+Every surviving Vampire Coast faction can see the whole province, including towns you don’t own. That can be how you first meet them. They still have to get there to [establish a Pirate Cove](evidence/wreck/160/wreck-detail2.png). A rival can do this in your settlement even in a single-player campaign.
+
+**Playing as the Vampire Coast** — You need a Wreck in another player’s settlement. Your own discovery can attract other pirates. At a real port, use the usual actions. Inland you have two options.
+
+- **Fleet Captain** — Move an unembedded Vampire Fleet Captain into the region with enough movement left to reach the settlement. Select the Captain and click [Establish a Pirate Cove](evidence/wreck/campaign/certified-captain.webp) at the top of the screen. The price includes any recent Cove increase. The Captain spends the remaining movement and must rest for 15 turns.
+- **Attacking army** — Win the settlement battle, choose Sack and use [the offer](evidence/wreck/campaign/sack-price.webp) that turn. It costs half the base sack proceeds, rounded up. Keep the money by ignoring the offer. The enemy keeps the town either way.
+
+Demolition costs **1,000 gold**. The pirates lose the sight the Wreck gave them as the fog of war updates. You can’t found another Cove inland once the ship goes. An existing Cove can keep operating under its usual rules.
+
+[Campaign tests and limits](evidence/wreck/README.md) · [Port income detail](evidence/wreck/160/wreck-detail1.png) · [Garrison](evidence/wreck/160/garrison.webp)
+
 ## Regiments of Renown
 
-Use the Regiments of Renown panel. All six are in this pack. The costs below are before campaign modifiers. Select a regiment’s name to see it in battle with its stat card.
+Use the Regiments of Renown panel. All nine are in this pack. The costs below are before campaign modifiers. Select a regiment’s name to see it in battle with its stat card.
 
 | Regiment | How to unlock it | Hire / upkeep | In battle |
 | --- | --- | ---: | --- |
 | [Keepers of the Pyre](evidence/full-art/160/battles/ulu-ror-09.png) | Burn the Black Coach. Your faction keeps the allowance if it loses the town. | 1,200 / 300 | Their flaming pistol shots halve healing and inflict −15% speed and −5 melee defence for ten seconds. Further hits refresh the effect. Light the Pyre twice per battle to protect allies and burn enemies within 35 metres. |
 | [The Locksmith](evidence/locksmith/160/ulu-ror-11.png) | Own the Clan Moulder Breeding Pits. Skaven can field The Thing-Thing alongside it. | 2,400 / 600 | Tears through walls and strips 40 armour on contact for 15 seconds. Can pin one large single entity within 15 metres for 15 seconds, three times per battle. Regenerates at the usual rate with a 30% lower healing cap. |
+| [Loec’s Last Masque](evidence/wardancers/160/ulu-ror-20.png) | Own the Glade of Remembrance. | 1,200 / 300 | Compared with Wardancers of equal rank, they gain 12 charge bonus, 4 melee attack and magical attacks. They deal more armour-piercing damage but lose 6 melee defence. |
+| [The Caskguard](evidence/caskguard/160/ulu-ror-21.png) | Own Rangers’ Rest. You can recruit one regiment at rank 9. | 1,000 / 250 | Compared with Bugman’s Rangers of equal rank, they have 10 more Leadership and 6 more melee defence but carry 16 bolts each instead of 20. |
+| [The Bellringers](evidence/bellringers/160/ulu-ror-23.png) | Own a [Gyrocopter Landing Ground](evidence/bellringers/160/airfield.png). Recruit one regiment at rank 9 anywhere the panel allows. | 1,000 / 250 | Each aircraft carries four bomb drops instead of two. Its Brimstone Gun has 12 volleys instead of 15. The regiment takes its own bombs wherever it goes. |
 | [The Crag-Eater](evidence/full-art/160/battles/ulu-ror-33.png) | Give the Orcs their pick at A Wyvern’s Nest after the third hatch. | 1,300 / 325 | Fly over the enemy to drop rocks twice. Both ordinary Wyverns stay in the garrison. |
 | [The Last Tram to Nuln](evidence/full-art/160/battles/ulu-ror-34.png) | Tow out A Stranded Steam Tank. | 2,500 / 625 | Disembark Handgunners once. Boiler Overpressure gives 20 seconds of extra speed, mass and charge bonus, followed by 15 seconds at half speed. |
 | [Da Last Lap Ladz](evidence/full-art/160/battles/ulu-ror-63.png) | Maintain the races. | 1,200 / 300 | Three 15-second bursts give double mass and charge bonus and 50% more speed. |
@@ -214,13 +269,21 @@ Use the Regiments of Renown panel. All six are in this pack. The costs below are
 
 **Still in Irons** gives The Locksmith +20 armour and +25% mass at the cost of 25% speed and half its charge bonus. The first time it drops below half health in battle it sheds the restraints and loses 40 armour. For 30 seconds it Rampages with +25% speed and +30% weapon strength. Healing cannot put the irons back on.
 
-If a regiment is disbanded, its replacement normally takes ten turns. The Locksmith needs the Pits to stay open. Losing the settlement also ends recruitment.
+**[On the House!](evidence/caskguard/160/on-the-house.png)** lets the Caskguard buy two rounds per battle. Each time, choose another small friendly unit within 35 metres. Lords, Heroes, artillery and war machines are excluded. For 20 seconds the drinkers are Unbreakable, recover 0.4% of their health per second and lose 25% speed. The ale won’t bring back the dead. The 90-second cooldown starts when the effect wears off.
+
+If you disband a regiment, you can normally hire it again [ten turns later](evidence/caskguard/README.md#send-it-home-unopened). The Locksmith needs the Breeding Pits, the Caskguard need Rangers’ Rest and The Bellringers need the Gyrocopter Landing Ground. If you lose the settlement or demolish the building, you keep the regiment in your army but lose the ability to replace it.
 
 In the r2.6 [turn 11 replacement test](evidence/batch-07/README.md#replacing-all-four-on-turn-11), Intef hired all four after their original army was destroyed. The panel accepted four even though it displayed a limit of two. I’ve only seen this with the other five Uncapped mods enabled. The exact campaign rank and the limit on duplicate regiments still need checking.
 
 Upgrade a copy of your save. The Crag-Eater retains its existing unit key. An earlier award of The Emperor’s Wrath stays with its faction. Future towing decisions award the Tram. The alternatives at the nest and the tank are still available.
 
 ## Upgrading a save
+
+The Wreck joins the search in an existing campaign. You keep your other discoveries and their progress.
+
+**A Slayer’s Last Stand** keeps surviving loss records, unfinished hunts, completed oaths, earned traits and serving regiments. Earlier versions discarded old losses. Those battles can’t be recovered. A cairn held by an excluded faction disappears without a fee or a reward. The old three-unit hiring limit is gone.
+
+**A Troupe of Wardancers** — A troupe still waiting in your campaign gains the new events when you load your save. A troupe that has already left stays gone. Earlier End Times warnings do not trigger a battle when you load.
 
 **Clan Moulder Breeding Pits** — Existing Pits offer The Locksmith for hire. Any Thing-Things you’ve already recruited stay in their armies. The Pits stop supplying extra copies.
 
@@ -232,7 +295,9 @@ The 47-location pack carries forward the sites, hunts, choices and recruitment r
 
 The forty-location build keeps existing locations, choices and counters. The new requirements rely on recorded events. An older save cannot supply the composition of previous battles, earlier sacks, visits by Ogre armies or captures from slavers. Make a copy before upgrading. Use the [archived thirty-location pack](../dist-preview/batch-03/uncapped_unusual_locations.pack) if you want to continue on that version.
 
-The thirty-location pack preserves records from the twenty-location build. Earlier saves have no record of which Dwarf units fought or died. Only battles fought after the upgrade count for the cairn and the Gyrocopter. Keep a copy of the old save and use one version at a time.
+Saves from the twenty-location build have no record of which Dwarf units fought or died. For those saves, only battles after the upgrade count for the cairn and the Gyrocopter. Keep a copy of the old save and use one version at a time.
+
+If you already have a Gyrocopter Landing Ground, look in Regiments of Renown. The old five-turn offer has ended. Any ordinary Gyrocopters the pilot already delivered stay in your army.
 
 The twenty-location pack reads the ten-location save records, including unfinished dilemmas, permanent variants and progress. Only caravan visits and Skaven victories recorded since the upgrade count towards the new searches.
 
@@ -265,6 +330,8 @@ These estimates use the game’s eligibility scripts with the conditions held fi
 
 ## Building and testing
 
+The r2.11 pack includes the [Mad Cap Mushroom Caverns](evidence/caverns/README.md), [Moon Empress’s Roost](evidence/roost/README.md), [Garden of Morr](evidence/garden/README.md), [Sacrificial Pit of Sotek](evidence/sotek/README.md), [Dwarfen Engineers’ Workshop](evidence/engineers/README.md), [Akshina Safe House](evidence/akshina/README.md), [Temple of Manann](evidence/manann/README.md), [Blood Dragon’s Challenge](evidence/dragon/README.md), [A Troupe of Wardancers](evidence/wardancers/README.md), [A Forgotten Cask of Bugman’s XXXXXX](evidence/caskguard/README.md), [A Slayer’s Last Stand](evidence/cairn/README.md), [A Stranded Dwarfen Gyrocopter](evidence/bellringers/README.md) and [Wretched Wreck](evidence/wreck/README.md) reviews. Each shows the discovery and building tooltips at 140% and 160% UI scale.
+
 The [individual location reviews](evidence/location-review/README.md) cover the first seven reviews. The [Red Crown Encampment review](evidence/red-crown/README.md) shows the revised discovery and building tooltips at both UI scales, with event outcomes in a separate section. The [Clan Moulder Breeding Pits review](evidence/locksmith/README.md) shows the replacement test with the Pits open and after demolition, along with The Locksmith’s battle tests.
 
 Run from the repository root with Python 3.14, Lua 5.1 and the installed game data. The builder uses the unit roster in `db.pack` for the permanent recruitment bonuses. Pass the same optional path to the game’s `data` directory to both preview commands.
@@ -275,7 +342,9 @@ python -B preview/check_preview.py
 python -B tests/check.py
 ```
 
-The build goes to `dist-preview/uncapped_unusual_locations.pack`. Keep the r2, r2.2, r2.3, r2.4, r2.5, r2.6, r2.7, r2.8 and r2.9 packs in their version directories under `dist-preview/` for the baseline comparisons. Run `python -B art/package.py` with ImageMagick 7 to regenerate the seven [art archives](../art/README.md) from the masters before building the pack. Run `python -B workshop/full_gallery.py --build` for the 77-slide r2.10 gallery. Verify the current and archived galleries with `python -B workshop/check_gallery.py`. The launcher emblem comes first. Each of the six regiments follows its building. The [76-image r2.9 gallery](../workshop/r2.9/preview.html) and [75-image r2.8 gallery](../workshop/r2.8/preview.html) remain separate.
+Run `python -B workshop/bellringers_gallery.py` for the 83-slide local preview. The Bell Tower and The Bellringers appear on slides 31 and 32. This leaves the published gallery untouched.
+
+The build goes to `dist-preview/uncapped_unusual_locations.pack`. Keep the r2, r2.2, r2.3, r2.4, r2.5, r2.6, r2.7, r2.8, r2.9 and r2.10 packs in their version directories under `dist-preview/` for the baseline comparisons. Run `python -B art/package.py` with ImageMagick 7 to regenerate the seven [art archives](../art/README.md) from the masters before building the pack. Run `python -B workshop/full_gallery.py --build` for the 77-slide r2.10 gallery. Verify the current and archived galleries with `python -B workshop/check_gallery.py`. The launcher emblem comes first. Each of the six regiments follows its building. The [76-image r2.9 gallery](../workshop/r2.9/preview.html) and [75-image r2.8 gallery](../workshop/r2.8/preview.html) remain separate.
 
 The checker decodes the packed tables and English text, compares keys and references with the installed database and runs the packaged Lua alongside the game’s original placement, removal, event and save callbacks with simulated campaign interfaces. The original pack is built and tested separately.
 

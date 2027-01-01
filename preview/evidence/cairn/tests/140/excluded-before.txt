@@ -1,0 +1,12 @@
+old wh_main_grn_bloody_spearz
+QUEUE 6 0 0 53336
+DELIVERED wh_main_dwf_inf_slayers 0 hostile_foreign_slot_recruitment 8079
+DELIVERED wh_main_dwf_inf_slayers 5 hostile_foreign_slot_recruitment 8080
+DELIVERED wh_main_dwf_inf_slayers 5 province_recruitment 8109
+SITE wh3_main_combi_region_mount_squighorn cairn cairn 0
+OLD wh_main_grn_bloody_spearz cairn
+QUEUE 6 0 0 53336
+DELIVERED wh_main_dwf_inf_slayers 0 hostile_foreign_slot_recruitment 8079
+DELIVERED wh_main_dwf_inf_slayers 5 hostile_foreign_slot_recruitment 8080
+DELIVERED wh_main_dwf_inf_slayers 5 province_recruitment 8109
+SAVED slayer-excluded

@@ -1,0 +1,65 @@
+# minor-open
+TROUPE minor-clearing 10 wh3_main_combi_region_grunburg wh_main_emp_empire dancers clearing 10 nil nil 10 nil nil mc_ulu_dancers
+SITE20 ulu_clearing_1 false false nil false false
+DEF20 947 8 false wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_dlc05_wef_inf_dryads_0,wh_main_emp_inf_crossbowmen
+TROUPE skaven-clearing 10 wh3_main_combi_region_grunburg wh_main_emp_empire dancers last_dance 10 15 skaven 10 nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+DEF20 947 17 false wh_dlc05_wef_cha_spellsinger_life_0,wh_dlc05_wef_inf_wardancers_1,wh_dlc05_wef_inf_wardancers_1,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_waywatchers_0,wh_dlc05_wef_inf_waywatchers_0,wh_main_emp_inf_crossbowmen,wh_dlc05_wef_mon_treeman_0,wh_dlc05_wef_mon_treekin_0
+SEEN20 skaven 10
+
+# minor-hidden
+TROUPE minor-hidden 10 wh3_main_combi_region_grunburg wh_main_emp_empire dancers last_dance 9 10 skaven 10 nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+DEF20 947 17 false wh_dlc05_wef_cha_spellsinger_life_0,wh_dlc05_wef_inf_wardancers_1,wh_dlc05_wef_inf_wardancers_1,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_waywatchers_0,wh_dlc05_wef_inf_waywatchers_0,wh_main_emp_inf_crossbowmen,wh_dlc05_wef_mon_treeman_0,wh_dlc05_wef_mon_treekin_0
+HOST20 wh2_main_skv_skaven_qb1 10 nil false
+INVADER20 1097 960 546 625 20 false
+INVADER20 1098 961 549 620 20 false
+SEEN20 skaven 10
+
+# skaven-loaded
+TROUPE skaven-loaded 10 wh3_main_combi_region_grunburg wh_main_emp_empire dancers last_dance 9 10 skaven 10 nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+DEF20 947 17 false wh_dlc05_wef_cha_spellsinger_life_0,wh_dlc05_wef_inf_wardancers_1,wh_dlc05_wef_inf_wardancers_1,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_waywatchers_0,wh_dlc05_wef_inf_waywatchers_0,wh_main_emp_inf_crossbowmen,wh_dlc05_wef_mon_treeman_0,wh_dlc05_wef_mon_treekin_0
+HOST20 wh2_main_skv_skaven_qb1 10 nil false
+INVADER20 1097 960 546 625 20 false
+INVADER20 1098 961 549 620 20 false
+SEEN20 skaven 10
+
+# 20-skaven-replay
+BATTLE20 skaven-replay 10 wh3_main_combi_region_grunburg settlement_unfortified true true false false false
+FORCE20 skaven-replay attacker 1 1097 960 wh2_main_skv_skaven_qb1 20
+FORCE20 skaven-replay attacker 2 1098 961 wh2_main_skv_skaven_qb1 20
+FORCE20 skaven-replay defender 1 1096 947 wh_main_emp_empire 17
+TROUPE skaven-replay 10 wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil nil nil nil
+SITE20 false false false nil false false
+DEF20 434 16 false wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+DEFENCE20 wh2_main_skv_skaven_qb1 wh3_main_combi_region_grunburg 947
+SEEN20 skaven 10
+CAM20 skaven-replay 10 wh_main_emp_empire 81318 false -
+ulu_loec_thorns 405 952 40 47 player
+ulu_loec_earth 405 999 40 47 player
+ulu_loec_renewal 405 1046 40 47 player
+ulu_loec_encore 405 1093 40 47 player
+ulu_loec_despair 405 1140 40 47 player
+ulu_loec_dwellers 405 1187 40 47 player
+
+# grunburg-besieged
+TROUPE grunburg-besieged 10 wh3_main_combi_region_grunburg wh_main_emp_empire dancers last_dance 9 10 skaven 10 nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil true false
+DEF20 947 17 true wh_dlc05_wef_cha_spellsinger_life_0,wh_dlc05_wef_inf_wardancers_1,wh_dlc05_wef_inf_wardancers_1,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_wardancers_0,wh_dlc05_wef_inf_dryads_0,wh_dlc05_wef_inf_waywatchers_0,wh_dlc05_wef_inf_waywatchers_0,wh_main_emp_inf_crossbowmen,wh_dlc05_wef_mon_treeman_0,wh_dlc05_wef_mon_treekin_0
+HOST20 wh2_main_skv_skaven_qb1 10 10 true
+INVADER20 1097 960 546 625 20 true
+INVADER20 1098 961 549 620 20 false
+DEFENCE20 wh2_main_skv_skaven_qb1 wh3_main_combi_region_grunburg 947
+SEEN20 skaven 10
+
+# state-skaven-next
+CAM20 state-skaven-next 11 wh_main_emp_empire 82627 false -
+
+# grunburg-fate
+CHECK20 1097 false
+CHECK20 1098 false
+RAZE20 true false
+TROUPE grunburg-fate 11 wh3_main_combi_region_grunburg rebels nil nil nil nil nil nil nil nil nil
+SITE20 false false false nil false true
+SEEN20 skaven 10

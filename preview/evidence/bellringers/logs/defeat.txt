@@ -1,0 +1,81 @@
+GAME risk turn 8 wh_main_emp_empire gold 125016 phase airfield reserve nil repaired nil activated true
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 3
+REGIMENT 1067 ulu_dwf_veh_bellringers 8096 rank 9 hp 100
+
+GAME outmatched turn 8 wh_main_emp_empire gold 125016 phase airfield reserve nil repaired nil activated true
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_varenka_hills false troops 3
+REGIMENT 1067 ulu_dwf_veh_bellringers 8096 rank 9 hp 8.3333339691162
+
+BATTLE20 loss 8 wh3_main_combi_region_varenka_hills land_ambush false false false false false
+FORCE20 loss attacker 1 1067 951 wh_main_emp_empire 3
+FORCE20 loss defender 1 1070 952 wh_main_chs_chaos_qb1 9
+GAME outmatched-auto turn 8 wh_main_emp_empire gold 125016 phase airfield reserve nil repaired nil activated true
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_varenka_hills false troops 3
+REGIMENT 1067 ulu_dwf_veh_bellringers 8096 rank 9 hp 8.3333339691162
+
+GAME casualties turn 8 wh_main_emp_empire gold 125016 phase airfield reserve nil repaired nil activated true
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+
+RESULT true wh3_main_combi_region_varenka_hills land_ambush false true false
+GAME dead turn 8 wh_main_emp_empire gold 125016 phase airfield reserve nil repaired nil activated true
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+
+GAME replacement-before turn 8 wh_main_emp_empire gold 125016 phase airfield reserve nil repaired nil activated true
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+ulu_dwf_veh_bellringers_mercenary 666 449 87 184 inactive
+
+GAME loss-ceded turn 8 wh_main_emp_empire gold 125016 phase nil reserve nil repaired nil activated nil
+RIGHTS ulu_dwf_veh_bellringers -1
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+
+GAME loss-returned turn 8 wh_main_emp_empire gold 125016 phase nil reserve nil repaired nil activated nil
+RIGHTS ulu_dwf_veh_bellringers -1
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+
+GAME loss-restaged turn 8 wh_main_emp_empire gold 125016 phase airfield reserve nil repaired nil activated true
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+
+GAME reincarnated-before turn 8 wh_main_emp_empire gold 125016 phase airfield reserve nil repaired nil activated true
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+ulu_dwf_veh_bellringers_mercenary 666 449 87 184 inactive

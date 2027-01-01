@@ -95,6 +95,7 @@ end
 local function tick(s, region, turn)
     if s.started >= turn or s.last == turn then return end
     s.last = turn
+    if s.kind == "dancers" then return dance.tick(s, region, turn) end
     -- WH3 can discard a queued popup at a turn boundary. Retry the same
     -- decision, never the chance roll that opened it.
     if s.pending and s.offered < turn then s.pending = nil end
@@ -177,6 +178,7 @@ end
 
 local function result(context)
     local pb, data = cm:model():pending_battle(), state()
+    dance.completed(pb)
     if not pb:has_been_fought() or data.counted then return end
     data.counted = true
     seventh.battle(pb)
@@ -205,9 +207,8 @@ local function result(context)
             s.count = math.min(3, s.count + 1)
             progress(s, site)
             if s.count >= 3 then offer(s, site, "coach") end
-        elseif s.key == key and s.phase == "dancers" and cm:pending_battle_cache_faction_is_defender(s.owner)
-            and (pb:has_contested_garrison() or pb:siege_battle() or pb:battle_type() == "settlement_standard") then
-            if close(s) then incident(site, "farewell") end
+        elseif s.key == key and s.phase == "dancers" then
+            dance.depart(s, site, pb)
         elseif s.key == key and s.phase == "muster" and won and cm:pending_battle_cache_faction_is_defender(s.owner)
             and (pb:has_contested_garrison() or pb:siege_battle() or pb:battle_type() == "settlement_standard") then
             offer(s, site, "muster")

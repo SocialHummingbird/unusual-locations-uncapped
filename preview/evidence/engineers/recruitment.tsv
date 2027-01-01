@@ -1,0 +1,15 @@
+scale	check	turn	gold	form	local_orders	global_orders	idle_turns	dilemma	new_units_id_type_source_rank
+160	local-base	1	67000	workshop	0	0	4	nil	-
+160	queued-local	1	66350	workshop	1	0	4	nil	-
+160	delivered-local	2	68322	workshop	0	0	0	nil	9175 wh_main_emp_art_mortar province_recruitment 4
+160	free-close	3	6100	nil	0	0	-	nil	9175 wh_main_emp_art_mortar province_recruitment 4
+160	global-base	1	67000	workshop	0	0	4	nil	-
+160	queued-global	1	65748	workshop	0	1	4	nil	-
+160	delivered-global	2	67720	workshop	0	0	0	nil	9175 wh_main_emp_art_mortar faction_recruitment 0
+140	old4	1	67000	workshop	0	0	4	nil	-
+140	queued-cancel	1	66350	workshop	1	0	4	nil	-
+140	cancelled	1	67000	workshop	0	0	4	nil	-
+140	queued-nonart	1	66625	workshop	1	0	4	nil	-
+140	delivered-nonart	2	2999	workshop	0	0	5	ulu_workshop_no0	9175 wh_main_emp_inf_swordsmen province_recruitment 0
+140	queued-local	2	2349	workshop	1	0	5	nil	9175 wh_main_emp_inf_swordsmen province_recruitment 0
+140	delivered-local	3	5725	workshop	0	0	0	nil	9175 wh_main_emp_inf_swordsmen province_recruitment 0 10061 wh_main_emp_art_mortar province_recruitment 4

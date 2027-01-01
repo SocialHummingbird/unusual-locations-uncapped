@@ -1,0 +1,43 @@
+SECOND20 wh_main_chs_chaos_qb2 ulu_wef_inf_last_masque 13667 0
+SECOND20 wh_main_emp_empire ulu_wef_inf_last_masque 13644 9
+BATTLE20 colour-test 7 wh3_main_combi_region_altdorf settlement_standard true true false false false
+FORCE20 colour-test attacker 1 1810 1383 wh_main_chs_chaos_qb2 12
+FORCE20 colour-test attacker 2 1811 1384 wh_main_chs_chaos_qb2 11
+FORCE20 colour-test defender 1 1065 949 wh_main_emp_empire 8
+FORCE20 colour-test defender 2 1786 434 wh_main_emp_empire 20
+FORCE20 colour-test defender 3 122 66 wh_main_emp_empire 9
+BATTLEPOWER20 costume-deploy 200 1 10 50
+MASKSIDE20 1 1 11 1011 ulu_wef_inf_last_masque true
+MASKSIDE20 2 1 8 1031 ulu_wef_inf_last_masque true
+MASKSIDE20 2 1 19 1042 wh_dlc05_wef_inf_wardancers_0 true
+MASKSIDE20 2 1 20 1043 wh_dlc05_wef_inf_wardancers_0 true
+CONTROL20 2 1 3 1026 test_look_1 true
+CONTROL20 2 1 4 1027 test_look_2 true
+CONTROL20 2 1 5 1028 test_look_3 true
+CONTROL20 2 1 6 1029 test_look_4 true
+CONTROL20 2 1 7 1030 test_look_5 true
+BATTLEPOWER20 open-140 7600 1 10 50
+CHARGES20 button_ability_ulu_loec_renewal 2092 831 active 1
+CHARGES20 button_ability_ulu_loec_encore 2092 907 active 1
+BATTLEPOWER20 comparison 10700 0 10 50
+CHARGES20 button_ability_ulu_loec_renewal 2092 831 active 1
+CHARGES20 button_ability_ulu_loec_encore 2092 907 active 1
+UNIT20 10700 1031 ulu_wef_inf_last_masque 100 305.20001220703 -461.79998779297 false 54 41 77 46 - 36 - 36 - 0
+UNIT20 10700 1042 wh_dlc05_wef_inf_wardancers_0 100 270.10000610352 -462.20001220703 false 40 38 70 46 - 24 - 36 - 0
+UNIT20 10700 1011 ulu_wef_inf_last_masque 100 362.89999389648 -461.39999389648 false 44 32 67 46 - 36 - 36 - 0
+CONTROL20 test_look_1 1026 239
+CONTROL20 test_look_2 1027 270
+CONTROL20 test_look_3 1028 301
+CONTROL20 test_look_4 1029 332
+CONTROL20 test_look_5 1030 363
+VARIANT20 1 240.09208679199 91.333938598633 -476.11709594727
+VARIANT20 2 269.7082824707 90.159896850586 -476.56762695313
+VARIANT20 3 300.61871337891 89.381683349609 -474.58987426758
+VARIANT20 4 332.10974121094 88.621467590332 -476.89019775391
+VARIANT20 5 362.74713134766 88.260719299316 -477.51251220703
+CAST20 encore 336 -471 21900 true nil
+UNIT20 24900 1061 ulu_wef_inf_spectral_wardancers 100 334.79998779297 -483.89999389648 false 40 38 100 46 - 24 - 36 - 0
+FINALE20 28400 1031 1042 1061
+UNIT20 28400 1042 wh_dlc05_wef_inf_wardancers_0 100 285.5 -467.79998779297 false 40 38 70 46 - 24 - 36 - 0
+UNIT20 28400 1031 ulu_wef_inf_last_masque 100 303.79998779297 -468 false 54 41 80 46 - 36 - 36 - 0
+UNIT20 28400 1061 ulu_wef_inf_spectral_wardancers 100 324.20001220703 -456.70001220703 false 40 38 100 46 - 24 - 36 - 0

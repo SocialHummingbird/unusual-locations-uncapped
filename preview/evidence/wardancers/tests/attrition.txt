@@ -1,0 +1,42 @@
+# siege-staging
+WATCH20 wh_main_emp_middenland wh3_main_combi_region_altdorf ulu_loec_watch[wh3_main_effect_building_settlement_initial_supply_points_hidden=2000,wh3_main_effect_force_army_campaign_siege_attrition_immunity=-1000]
+ATTACKER20 122 520 646 wh3_main_combi_region_altdorf
+SIEGE20 staging 6 wh3_main_combi_region_altdorf false last_dance 18 nil ulu_loec_watch[wh3_main_effect_building_settlement_initial_supply_points_hidden=2000,wh3_main_effect_force_army_campaign_siege_attrition_immunity=-1000]
+BODIES20 20 1099.0909423828 -
+
+# begin-encirclement
+SIEGE20 full 6 wh3_main_combi_region_altdorf false last_dance 18 nil ulu_loec_watch[wh3_main_effect_building_settlement_initial_supply_points_hidden=2000,wh3_main_effect_force_army_campaign_siege_attrition_immunity=-1000]
+BODIES20 20 2000 -
+TARGET20 1420 wh_main_emp_lord character_cqi:1420
+
+# siege-full
+SIEGE20 occupied 6 wh3_main_combi_region_altdorf true last_dance 18 nil ulu_loec_watch[wh3_main_effect_building_settlement_initial_supply_points_hidden=2000,wh3_main_effect_force_army_campaign_siege_attrition_immunity=-1000]
+BODIES20 20 2000 -
+BESIEGING20 true 19
+
+# one-siege
+SIEGE20 one 7 wh3_main_combi_region_altdorf true last_dance 18 nil ulu_loec_watch[wh3_main_effect_building_settlement_initial_supply_points_hidden=2000,wh3_main_effect_force_army_campaign_siege_attrition_immunity=-1000]
+BODIES20 20 2000 -
+
+# two-siege
+SIEGE20 two 8 wh3_main_combi_region_altdorf true last_dance 18 nil ulu_loec_watch[wh3_main_effect_building_settlement_initial_supply_points_hidden=2000,wh3_main_effect_force_army_campaign_siege_attrition_immunity=-1000]
+BODIES20 20 2000 -
+
+# control-siege
+SIEGE20 control 8 wh3_main_combi_region_altdorf true last_dance 18 nil ulu_loec_watch[wh3_main_effect_building_settlement_initial_supply_points_hidden=2000]
+BODIES20 20 2000 -
+BESIEGING20 true 19
+
+# no-protection
+SIEGE20 without 9 wh3_main_combi_region_altdorf true last_dance 18 nil ulu_loec_watch[wh3_main_effect_building_settlement_initial_supply_points_hidden=2000]
+BODIES20 20 1802.423828125 -
+
+# reapply-siege
+SIEGE20 reapply 9 wh3_main_combi_region_altdorf true last_dance 18 nil ulu_loec_watch[wh3_main_effect_building_settlement_initial_supply_points_hidden=2000,wh3_main_effect_force_army_campaign_siege_attrition_immunity=-1000]
+BODIES20 20 1802.423828125 -
+BESIEGING20 true
+
+# restored-watch
+SIEGE20 restored 10 wh3_main_combi_region_altdorf true last_dance 18 nil ulu_loec_watch[wh3_main_effect_building_settlement_initial_supply_points_hidden=2000,wh3_main_effect_force_army_campaign_siege_attrition_immunity=-1000]
+BODIES20 20 1802.423828125 -
+BESIEGING20 true

@@ -1,0 +1,2 @@
+title 350 536 200 20 Causes Terror
+dy_trait 52 817 266 33 The Second Ghorgon

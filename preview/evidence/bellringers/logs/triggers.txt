@@ -1,0 +1,180 @@
+destination 122 550 615
+destination 122 518 646
+destination 122 550 615
+ARTILLERY wh_main_emp_art_mortar wh3_main_combi_region_grunburg
+GAME tower-pass turn 1 wh_main_emp_empire gold 117000 phase gyro reserve nil repaired nil activated nil
+LORD 122 wh3_main_combi_region_grunburg false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+GAME still-tower turn 2 wh_main_emp_empire gold 118486 phase gyro reserve nil repaired nil activated nil
+LORD 122 wh3_main_combi_region_grunburg false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+CHARGE ulu_gyro_charge 1 region_to_force_own_regionwide_if_garrison
+FOE wh_main_chs_chaos_qb1 554 623 1070 952 wh3_main_combi_region_grunburg
+GAME tower-field turn 2 wh_main_emp_empire gold 118486 phase gyro reserve nil repaired nil activated nil
+LORD 122 wh3_main_combi_region_grunburg false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+GAME town-worker turn 1 wh_main_emp_empire gold 117000 phase gyro reserve nil repaired nil activated nil
+OWNER wh_main_emp_empire old false rank false
+COUNT 0
+LORD 122 wh3_main_combi_region_grunburg false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+GAME farm-queued turn 1 wh_main_emp_empire gold 116250 phase gyro reserve nil repaired nil activated nil
+OWNER wh_main_emp_empire old false rank false
+COUNT 0
+LORD 122 wh3_main_combi_region_grunburg false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+GAME farm-cancelled turn 1 wh_main_emp_empire gold 117000 phase gyro reserve nil repaired nil activated nil
+OWNER wh_main_emp_empire old false rank false
+COUNT 0
+LORD 122 wh3_main_combi_region_grunburg false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+GAME farm-reordered turn 1 wh_main_emp_empire gold 116250 phase gyro reserve nil repaired nil activated nil
+OWNER wh_main_emp_empire old false rank false
+COUNT 0
+LORD 122 wh3_main_combi_region_grunburg false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+BUILT wh_main_special_settlement_altdorf_5_emp
+BUILT wh_main_emp_port_1
+BUILT wh_main_emp_barracks_3
+BUILT wh_main_emp_stables_2
+BUILT wh_main_emp_forges_3
+BUILT wh_main_emp_farm_basic_1
+GAME farm-built turn 2 wh_main_emp_empire gold 117736 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_grunburg false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+GAME prehire-removed turn 2 wh_main_emp_empire gold 117736 phase nil reserve nil repaired nil activated nil
+OWNER wh_main_emp_empire old false rank false
+RIGHTS ulu_dwf_veh_bellringers -1
+COUNT 1
+LORD 122 wh3_main_combi_region_grunburg false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+GAME upgrade-queued turn 2 wh_main_emp_empire gold 116236 phase gyro reserve nil repaired nil activated nil
+OWNER wh_main_emp_empire old false rank false
+RIGHTS ulu_dwf_veh_bellringers -1
+COUNT 1
+LORD 122 wh3_main_combi_region_grunburg false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+GAME upgrade-next-1 turn 3 wh_main_emp_empire gold 117496 phase gyro reserve nil repaired nil activated nil
+OWNER wh_main_emp_empire old false rank false
+RIGHTS ulu_dwf_veh_bellringers -1
+COUNT 1
+LORD 122 wh3_main_combi_region_grunburg false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+BUILT wh_main_special_settlement_altdorf_5_emp
+BUILT wh_main_emp_port_1
+BUILT wh_main_emp_barracks_3
+BUILT wh_main_emp_stables_2
+BUILT wh_main_emp_forges_3
+BUILT wh_main_emp_farm_basic_2
+GAME upgrade-done turn 4 wh_main_emp_empire gold 118756 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_grunburg false troops 9
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+ARTILLERY wh_main_emp_art_mortar wh3_main_combi_region_altdorf
+GAME full-army turn 4 wh_main_emp_empire gold 118756 phase gyro reserve nil repaired nil activated nil
+OWNER wh_main_emp_empire old false rank false
+RIGHTS ulu_dwf_veh_bellringers -1
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 20
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+GAME both-queued turn 4 wh_main_emp_empire gold 117756 phase gyro reserve nil repaired nil activated nil
+OWNER wh_main_emp_empire old false rank false
+RIGHTS ulu_dwf_veh_bellringers -1
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 20
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+INCIDENTS 1
+BUILT wh_main_special_settlement_altdorf_5_emp
+BUILT wh_main_emp_port_1
+BUILT wh_main_emp_barracks_3
+BUILT wh_main_emp_stables_2
+BUILT wh_main_emp_forges_3
+BUILT wh_main_emp_farm_basic_2
+BUILT wh_main_emp_industry_basic_1
+GAME full-result turn 5 wh_main_emp_empire gold 117883 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 20
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+INCIDENTS 1
+GAME full-two turn 5 wh_main_emp_empire gold 117883 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 20
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+GAME unrepaired-transfer turn 5 wh_main_emp_empire gold 117883 phase nil reserve nil repaired nil activated nil
+OWNER wh_main_emp_marienburg old false rank false
+RIGHTS ulu_dwf_veh_bellringers -1
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 20
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+GAME unrepaired-back turn 5 wh_main_emp_empire gold 117883 phase nil reserve nil repaired nil activated nil
+OWNER wh_main_emp_empire old false rank false
+RIGHTS ulu_dwf_veh_bellringers -1
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 20
+LORD 1065 wh3_main_combi_region_eilhart false troops 2
+LORD 1066 wh3_main_combi_region_grunburg false troops 2
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+COMPLETED 1 wh_main_emp_farm_basic_1 wh3_main_combi_region_altdorf
+COMPLETED 3 wh_main_emp_farm_basic_2 wh3_main_combi_region_altdorf
+COMPLETED 4 wh_main_emp_industry_basic_1 wh3_main_combi_region_altdorf

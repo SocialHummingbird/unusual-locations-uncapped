@@ -1,0 +1,25 @@
+TROUPE legacy 1 wh3_main_combi_region_altdorf wh_main_emp_empire dancers dancers 1 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_dancers_1 false false nil false false
+TROUPE countdown-5 1 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 1 6 chaos nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+TROUPE countdown-4 2 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 1 6 chaos nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+TROUPE countdown-3 3 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 1 6 chaos nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+TROUPE countdown-2 4 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 1 6 chaos nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+TROUPE countdown-1 5 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 1 6 chaos nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+TROUPE countdown-0 6 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 1 6 chaos nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+HOST20 wh_main_chs_chaos_qb1 6 nil false
+INVADER20 1716 1342 524 650 20 false
+INVADER20 1717 1343 525 646 20 false
+TROUPE manual-before-return 6 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 1 6 chaos nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+HOST20 wh_main_chs_chaos_qb1 6 6 false
+DEFENCE20 wh_main_chs_chaos_qb1 wh3_main_combi_region_altdorf 434,66
+TROUPE FactionTurnStart-wh_main_emp_empire 7 wh3_main_combi_region_altdorf wh_main_emp_empire dancers glade 1 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_glade_1 false true true false false
+TROUPE manual-glade 7 wh3_main_combi_region_altdorf wh_main_emp_empire dancers glade 1 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_glade_1 false true true false false

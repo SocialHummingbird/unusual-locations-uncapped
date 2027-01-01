@@ -1,0 +1,7 @@
+check	lord	location	turn	local_queued	global_queued	treasury
+pre-orders	122	dragon	3	0	0	81260
+queued-before	122	dragon	3	1	0	80885
+after-battle	122	keep	3	1	0	82573
+queued-after	122	keep	3	2	0	82198
+outside	1067	keep	3	1	0	81823
+global	1065	keep	3	0	1	81149

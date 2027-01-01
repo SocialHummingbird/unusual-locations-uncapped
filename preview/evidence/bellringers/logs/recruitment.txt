@@ -1,0 +1,172 @@
+GAME marienburg-before turn 2 wh_main_emp_empire gold 118486 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+ulu_dwf_veh_bellringers_mercenary 762 557 87 184 active
+
+GAME marienburg-hired turn 2 wh_main_emp_empire gold 117486 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 3
+REGIMENT 1067 ulu_dwf_veh_bellringers 8096 rank 9 hp 100
+
+GAME limit-before turn 2 wh_main_emp_empire gold 117486 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 3
+REGIMENT 1067 ulu_dwf_veh_bellringers 8096 rank 9 hp 100
+ulu_dwf_veh_bellringers_mercenary 762 557 87 184 inactive
+
+FOE wh_main_chs_chaos_qb1 554 623 1070 952 wh3_main_combi_region_grunburg
+GAME field-pair turn 2 wh_main_emp_empire gold 117486 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_grunburg false troops 7
+REGIMENT 1067 ulu_dwf_veh_bellringers 8096 rank 9 hp 100
+REGIMENT 1067 wh_main_dwf_veh_gyrocopter_1 8097 rank 9 hp 100
+
+GAME recruitment-before turn 8 wh_main_emp_empire gold 126016 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+ulu_dwf_veh_bellringers_mercenary 666 449 87 184 active
+
+GAME recruitment-hired turn 8 wh_main_emp_empire gold 125016 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 3
+REGIMENT 1067 ulu_dwf_veh_bellringers 8096 rank 9 hp 100
+
+GAME disbanded turn 8 wh_main_emp_empire gold 125016 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+GAME ten-left-before turn 8 wh_main_emp_empire gold 125016 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+ulu_dwf_veh_bellringers_mercenary 666 449 87 184 inactive
+
+GAME wait23-8 turn 8 wh_main_emp_empire gold 125016 phase airfield reserve nil repaired nil activated true
+
+GAME wait23-9 turn 9 wh_main_emp_empire gold 126271 phase airfield reserve nil repaired nil activated true
+
+GAME wait23-10 turn 10 wh_main_emp_empire gold 127526 phase airfield reserve nil repaired nil activated true
+
+GAME wait23-11 turn 11 wh_main_emp_empire gold 128781 phase airfield reserve nil repaired nil activated true
+
+GAME wait23-12 turn 12 wh_main_emp_empire gold 130036 phase airfield reserve nil repaired nil activated true
+
+GAME wait23-13 turn 13 wh_main_emp_empire gold 131291 phase airfield reserve nil repaired nil activated true
+
+GAME wait23-14 turn 14 wh_main_emp_empire gold 132546 phase airfield reserve nil repaired nil activated true
+
+GAME wait23-15 turn 15 wh_main_emp_empire gold 131801 phase airfield reserve nil repaired nil activated true
+
+GAME wait23-16 turn 16 wh_main_emp_empire gold 133056 phase airfield reserve nil repaired nil activated true
+
+GAME wait23-17 turn 17 wh_main_emp_empire gold 134311 phase airfield reserve nil repaired nil activated true
+
+GAME wait23-18 turn 18 wh_main_emp_empire gold 135566 phase airfield reserve nil repaired nil activated true
+
+GAME one-left-before turn 17 wh_main_emp_empire gold 134311 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+ulu_dwf_veh_bellringers_mercenary 666 449 87 184 inactive
+
+GAME available-before turn 18 wh_main_emp_empire gold 135566 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+ulu_dwf_veh_bellringers_mercenary 666 449 87 184 active
+
+GAME available-hired turn 18 wh_main_emp_empire gold 134566 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 3
+REGIMENT 1067 ulu_dwf_veh_bellringers 8116 rank 9 hp 100
+
+GAME cooldown-reload turn 17 wh_main_emp_empire gold 134311 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+
+GAME reload-one-before turn 17 wh_main_emp_empire gold 134311 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+ulu_dwf_veh_bellringers_mercenary 666 449 87 184 inactive
+
+GAME reload-ready-before turn 18 wh_main_emp_empire gold 135566 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 2
+ulu_dwf_veh_bellringers_mercenary 666 449 87 184 active
+
+GAME reload-ready-hired turn 18 wh_main_emp_empire gold 134566 phase airfield reserve nil repaired nil activated true
+OWNER wh_main_emp_empire old false rank true
+ulu_aviation ulu_gyro_charge=1
+EFFECT ulu_bellringers_rank 9
+RIGHTS ulu_dwf_veh_bellringers 0
+COUNT 1
+LORD 122 wh3_main_combi_region_altdorf false troops 9
+LORD 1067 wh3_main_combi_region_marienburg false troops 3
+REGIMENT 1067 ulu_dwf_veh_bellringers 8116 rank 9 hp 100

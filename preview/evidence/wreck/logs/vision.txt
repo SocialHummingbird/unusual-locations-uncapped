@@ -1,0 +1,95 @@
+# Praag, before and after discovery and following removal
+Region wh3_main_combi_region_praag wh3_main_ksl_ropsmenn_clan -
+Character 235 wh3_main_ksl_boyar - false
+Character 617 wh3_main_ksl_boyar - false
+Region wh3_main_combi_region_praag wh3_main_ksl_ropsmenn_clan true
+Character 235 wh3_main_ksl_boyar true false
+Character 617 wh3_main_ksl_boyar true false
+Region wh3_main_combi_region_praag wh3_main_ksl_ropsmenn_clan true
+Character 235 wh3_main_ksl_boyar true false
+Character 617 wh3_main_ksl_boyar true false
+Region wh3_main_combi_region_praag wh3_main_ksl_ropsmenn_clan true
+Character 235 wh3_main_ksl_boyar true false
+Character 617 wh3_main_ksl_boyar true false
+Region wh3_main_combi_region_praag wh3_main_ksl_ropsmenn_clan true
+Character 235 wh3_main_ksl_boyar true false
+Character 617 wh3_main_ksl_boyar true false
+Region wh3_main_combi_region_praag wh3_main_ksl_ropsmenn_clan true
+Character 235 wh3_main_ksl_boyar true false
+Character 617 wh3_main_ksl_boyar true false
+Region wh3_main_combi_region_praag wh3_main_ksl_ropsmenn_clan true
+Character 235 wh3_main_ksl_boyar true false
+Character 617 wh3_main_ksl_boyar true false
+Region wh3_main_combi_region_praag wh3_main_ksl_ropsmenn_clan true
+Character 235 wh3_main_ksl_boyar true false
+Character 617 wh3_main_ksl_boyar true false
+removed 2 wh3_main_combi_region_praag wh3_main_ksl_ropsmenn_clan ship false port false slot false capital true growth 52 idols 0 access false crew 0 wealth 400 income 3250 gold 7355 rate 0 all 0
+Region wh3_main_combi_region_praag wh3_main_ksl_ropsmenn_clan true
+Character 235 wh3_main_ksl_boyar true false
+Character 617 wh3_main_ksl_boyar true false
+Region wh3_main_combi_region_praag wh3_main_ksl_ropsmenn_clan -
+Character 235 wh3_main_ksl_boyar - false
+Character 617 wh3_main_ksl_boyar - false
+Region wh3_main_combi_region_praag wh3_main_ksl_ropsmenn_clan -
+Character 235 wh3_main_ksl_boyar - false
+Character 617 wh3_main_ksl_boyar - false
+Region wh3_main_combi_region_praag wh3_main_ksl_ropsmenn_clan -
+Character 235 wh3_main_ksl_boyar - false
+Character 617 wh3_main_ksl_boyar - false
+
+# Silver Road, neighbouring provinces, transfer and recapture
+Region wh3_main_combi_region_mount_squighorn wh_main_grn_bloody_spearz -
+Region wh3_main_combi_region_the_pillars_of_grungni wh_main_grn_bloody_spearz -
+Region wh3_main_combi_region_karaz_a_karak wh_main_dwf_dwarfs -
+Character 375 wh_main_grn_orc_warboss - false
+Region wh3_main_combi_region_mount_squighorn wh_main_grn_bloody_spearz -
+Region wh3_main_combi_region_the_pillars_of_grungni wh_main_grn_bloody_spearz -
+Region wh3_main_combi_region_karaz_a_karak wh_main_dwf_dwarfs -
+Character 375 wh_main_grn_orc_warboss - false
+SITE wh3_main_combi_region_karaz_a_karak wreck wreck 0
+Region wh3_main_combi_region_mount_squighorn wh_main_grn_bloody_spearz true
+Region wh3_main_combi_region_the_pillars_of_grungni wh_main_grn_bloody_spearz true
+Region wh3_main_combi_region_karaz_a_karak wh_main_dwf_dwarfs true
+Character 375 wh_main_grn_orc_warboss true false
+Region wh3_main_combi_region_kradtommen wh_main_grn_red_fangs -
+Region wh3_main_combi_region_misty_mountain wh2_main_skv_clan_mors -
+Region wh3_main_combi_region_karak_azgal wh_main_grn_red_fangs -
+Region wh3_main_combi_region_mount_squighorn wh_main_dwf_dwarfs true
+Region wh3_main_combi_region_the_pillars_of_grungni wh_main_grn_bloody_spearz true
+Region wh3_main_combi_region_karaz_a_karak wh_main_dwf_dwarfs true
+Character 375 wh_main_grn_orc_warboss true false
+Region wh3_main_combi_region_mount_squighorn wh_main_dwf_dwarfs true
+Region wh3_main_combi_region_the_pillars_of_grungni wh_main_grn_bloody_spearz true
+Character 375 wh_main_grn_orc_warboss true false
+Region wh3_main_combi_region_karaz_a_karak wh_main_dwf_dwarfs true
+Region wh3_main_combi_region_mount_squighorn wh_main_dwf_dwarfs true
+Region wh3_main_combi_region_the_pillars_of_grungni wh_main_grn_bloody_spearz true
+Character 375 wh_main_grn_orc_warboss true false
+Region wh3_main_combi_region_karaz_a_karak wh_main_dwf_dwarfs true
+f 4 wh3_main_combi_region_karaz_a_karak
+recaptured 4 wh3_main_combi_region_karaz_a_karak wh_main_dwf_dwarfs ship false port false slot false capital true growth 73 idols 0 access false crew 0 wealth 158 income 3295 gold 10271 rate 0 all 5
+
+# Nan-Gau, diplomatic contact and forced abandonment
+contact wh3_main_cth_rebel_lords_of_nan_yang false
+contact wh3_main_cth_the_northern_provinces false
+Region wh3_main_combi_region_nan_li wh3_main_cth_rebel_lords_of_nan_yang -
+Region wh3_main_combi_region_nan_gau wh3_main_cth_the_northern_provinces -
+contact wh3_main_cth_rebel_lords_of_nan_yang true
+contact wh3_main_cth_the_northern_provinces true
+Region wh3_main_combi_region_nan_li wh3_main_cth_rebel_lords_of_nan_yang true
+Region wh3_main_combi_region_nan_gau wh3_main_cth_the_northern_provinces true
+contact wh3_main_cth_rebel_lords_of_nan_yang true
+contact wh3_main_cth_the_northern_provinces true
+before-raze 4 wh3_main_combi_region_nan_gau wh3_main_cth_the_northern_provinces ship true port false slot false capital true growth 105 idols 5 access false crew 2 wealth 216 income 3216 gold 10280 rate 0 all 8
+RAZE true false nil true
+contact wh3_main_cth_rebel_lords_of_nan_yang true
+
+# Revived Dread Rock Privateers. Log of calls to the original visibility function on a Reikland ownership change
+empire-contact wh3_main_cst_dread_rock_privateers true 0 false 0
+empire-contact wh3_main_cst_dread_rock_privateers false 1 false 0
+empire-contact wh3_main_cst_dread_rock_privateers false 1 false 0
+active true wh3_main_combi_province_reikland wh3_main_combi_province_reikland wh3_main_combi_region_grunburg
+returning 6 false wh3_main_cst_dread_rock_privateers wh3_main_combi_region_eilhart
+returning 6 false wh3_main_cst_dread_rock_privateers wh3_main_combi_region_ubersreik
+returning 6 false wh3_main_cst_dread_rock_privateers wh3_main_combi_region_grunburg
+returning 6 false wh3_main_cst_dread_rock_privateers wh3_main_combi_region_altdorf

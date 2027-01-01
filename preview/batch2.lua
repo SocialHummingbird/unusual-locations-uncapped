@@ -108,7 +108,7 @@ do
             if force:has_general() then fn(force:general_character()) end
         end)
     end
-    -- Only the Pits supply this pool entry. Stock and replacement time belong to the game.
+    -- Location-specific regiments leave stock and replacement time to the game.
     local function pool_entry(faction, key)
         local unit
         each(faction:mercenary_pool():mercenary_pool_units(), function(a)
@@ -116,6 +116,7 @@ do
         end)
         return unit
     end
+    batch.pool_entry = pool_entry
     local function retire(faction, key, foreign)
         local u = pool_entry(faction, key)
         if u then cm:set_mercenary_pool_unit_scripted_capacity_bonus(u, foreign and -1 or 0, "ulu_pits") end
@@ -143,11 +144,22 @@ do
     end
     batch.upgrade_pits = register_prize
     local function sacrifice(s, region)
-        if s.count < 3 then
+        if s.count < 4 then
             local n = s.count + 1
             if n == 1 or transform(s, "sotek" .. n) then s.count = n end
         end
-        cm:change_corruption_in_province_by(region:province_name(), "wh3_main_corruption_skaven", -30, "events")
+        local home = region:province_name()
+        cm:change_corruption_in_province_by(home, "wh3_main_corruption_skaven", -30, "events")
+        -- The third sacrifice already reaches the neighbours, even when the Pit is clean.
+        if s.count < 3 then return end
+        local seen = {[home] = true}
+        each(region:province():adjacent_provinces(), function(province)
+            local key = province:key()
+            if not seen[key] then
+                seen[key] = true
+                cm:change_corruption_in_province_by(key, "wh3_main_corruption_skaven", -20, "events")
+            end
+        end)
     end
     local function reveal(s, region, lord)
         if s.phase == "akshina" and lord:faction():name() ~= s.owner then return end
@@ -163,24 +175,56 @@ do
             if cm:char_is_general_with_army(c) then reveal(s, region, c) end
         end)
     end
-    local function crowmen(s, r)
-        local f, targets = r:owning_faction(), {}
-        each(f:region_list(), function(home)
-            each(home:characters_in_region(), function(c)
+    function batch.crow_chance(f, targets)
+        -- The tooltip only needs the count. The turn roll must sample the whole
+        -- territory even when the first eight Heroes have already capped the chance.
+        local regions, seen, count = f:region_list(), {}, 0
+        for i = 0, regions:num_items()-1 do
+            local home = regions:item_at(i)
+            local characters = home:characters_in_region()
+            for j = 0, characters:num_items()-1 do
+                local c = characters:item_at(j)
                 if cm:char_is_agent(c) and not c:is_wounded() and f:at_war_with(c:faction()) then
-                    targets[#targets+1] = c
+                    local id = c:command_queue_index()
+                    if not seen[id] then
+                        seen[id], count = true, count + 1
+                        if targets then
+                            targets[count] = {hero=c, region=home}
+                        elseif count == 8 then
+                            return 10
+                        end
+                    end
                 end
-            end)
-        end)
-        if #targets > 0 and cm:model():random_percent(1) then
-            local hero = targets[cm:random_number(#targets)]
-            if hero:character_details():is_immortal() then
-                cm:wound_character(cm:char_lookup_str(hero), 5)
-            else
-                cm:kill_character(hero:command_queue_index(), false)
             end
-            incident(r, "feather")
         end
+        return count == 0 and 0 or math.min(10, 2 + count)
+    end
+    local function crowmen(r)
+        local f, targets = r:owning_faction(), {}
+        local chance = batch.crow_chance(f, targets)
+        if chance == 0 or not cm:model():random_percent(chance) then return end
+        local target = targets[cm:random_number(#targets)]
+        local hero, home = target.hero, target.region
+        local immortal = hero:character_details():is_immortal()
+        local id, enemy = hero:command_queue_index(), hero:faction():command_queue_index()
+        -- Capture the names before death or convalescence retires the character.
+        -- The event feed reads its text again on hover, including after loading.
+        local character = cco("CcoCampaignCharacter", id)
+        local settlement = cco("CcoCampaignSettlement", home:settlement():cqi())
+        local event = immortal and "ulu_feather_wounded" or "ulu_feather"
+        local key = event .. "_" .. enemy
+        local result = common.get_localised_string(immortal and "ulu_feather_wounded" or "ulu_feather_killed")
+        local data = state()
+        data.feathers = data.feathers or {}
+        data.feathers[key] = string.format(result, character:Call("Name"),
+            character:Call("CharacterTypeName"), settlement:Call("Name"))
+        common.set_context_value(key, data.feathers[key])
+        if immortal then
+            cm:wound_character(cm:char_lookup_str(hero), 5)
+        else
+            cm:kill_character(id, false)
+        end
+        cm:trigger_incident_with_targets(f:command_queue_index(), event, enemy, 0, 0, 0, home:cqi(), 0)
     end
     local function safe_house(s, r)
         local f = r:owning_faction()
@@ -205,8 +249,11 @@ do
 
     function batch.sheltered(lord)
         local s, home = current("manann")
-        if not s or lord:faction():name() ~= s.owner or not lord:is_at_sea() or not lord:has_sea_region() then return false end
-        local sea = lord:region_data():key()
+        if not s or lord:faction():name() ~= s.owner or not lord:is_at_sea() then return false end
+        -- Deep water can have a named sea tile even when has_sea_region() is false.
+        local tile = lord:region_data()
+        if tile:is_null_interface() or not tile:is_sea() then return false end
+        local sea = tile:key()
         local coast = waters[home:province_name()]
         return coast and coast[sea] or s.sea == sea
     end
@@ -264,7 +311,7 @@ do
         toggle(lord, "madcaps", wind and {
             {"wh3_main_effect_winds_of_magic_pool_cap", wind},
             {"wh_main_effect_character_stat_miscast", wind, "force_to_character_own"}}, replace)
-        toggle(lord, "dancers", own and site.phase == "dancers" and {
+        toggle(lord, "dancers", own and site.kind == "dancers" and site.phase ~= "clearing" and {
             {"wh_main_effect_force_army_campaign_ambush_defence_success_chance", 40}})
         toggle(lord, "manann", batch.sheltered(lord) and {
             {"wh3_main_effect_force_army_campaign_attrition_all_immunity_hidden", 1}})
@@ -324,7 +371,9 @@ do
         elseif s.kind == "sotek" then sacrifice(s, r)
         elseif s.kind == "garden" and r:owning_faction():subculture() == vmp then transform(s, "crypt")
         elseif s.kind == "manann" then s.sea = harbour(r)
-        elseif s.kind == "akshina" or s.kind == "roost" then show_armies(s, r)
+        elseif s.kind == "akshina" or s.kind == "roost" then
+            if s.kind == "roost" then s.crowmen = true end
+            show_armies(s, r)
         end
         batch.sync(s, r)
         if s.phase == "caps" and r:development_points() >= 4 then batch.offer(s, r, "caps") end
@@ -333,16 +382,29 @@ do
         for_lords(cm:get_faction(s.owner), function(c) toggle(c, "toll") end)
     end
 
+    local road_effect = {{"wh_main_effect_force_all_campaign_movement_range", 30}}
+    function batch.upgrade_temple(s)
+        -- Before the split, passage on an army meant it qualified at turn start.
+        -- Its current position may have changed. The Burrow's copy is on a region.
+        for_lords(cm:get_faction(s.owner), function(c)
+            if c:military_force():has_effect_bundle("ulu_passage") then
+                toggle(c, "passage")
+                toggle(c, "temple_road", road_effect)
+            end
+        end)
+    end
+
     -- WH3 sets movement before FactionTurnStart and decrements timed effects
     -- before normal orders. Calculate next turn's modifier when the army parks.
     -- It travels with the army until it parks again, even after crossing a border.
     local function movement(s, r, f)
         local temple = s.kind == "manann"
+        local key = temple and "temple_road" or "toll"
+        local effects = temple and road_effect or {{"wh_main_effect_force_all_campaign_movement_range", -50}}
         for_lords(f, function(c)
             local here = c:has_region() and (temple and c:region():province_name() == r:province_name()
                 or c:region():name() == s.key)
-            toggle(c, temple and "passage" or "toll", here and {
-                {"wh_main_effect_force_all_campaign_movement_range", temple and 30 or -50}})
+            toggle(c, key, here and effects)
         end)
     end
     function batch.remove(s)
@@ -350,14 +412,19 @@ do
             retire(cm:get_faction(s.owner), s.locksmith and prize_unit or legacy_prize, s.locksmith or s.foreign)
         elseif s.kind == "dragon" then lift_toll(s)
         elseif s.kind == "manann" then
-            for_lords(cm:get_faction(s.owner), function(c) toggle(c, "passage") end)
+            for_lords(cm:get_faction(s.owner), function(c) toggle(c, "temple_road") end)
         end
         if dynamic[s.kind] or s.kind == "roost" then batch.sync(s, cm:get_region(s.key)) end
+    end
+    function batch.challenge_left(s)
+        -- A decision already offered in an older save keeps its original retry date.
+        if s.offered then return 0 end
+        return math.max(0, s.started + challenge_wait - cm:turn_number())
     end
     function batch.arrival(s, r, c)
         if not cm:char_is_general_with_army(c) then return end
         if s.phase == "akshina" or s.phase == "roost" then reveal(s, r, c)
-        elseif s.phase == "dragon" and not s.host and s.started < cm:turn_number() and c:faction():name() == s.owner then
+        elseif s.phase == "dragon" and not s.host and batch.challenge_left(s) == 0 and c:faction():name() == s.owner then
             batch.offer(s, r, "dragon")
         end
     end
@@ -385,7 +452,7 @@ do
     function batch.tick(s, r, turn)
         local f = r:owning_faction()
         if s.phase == "caps" and r:development_points() >= 4 then batch.offer(s, r, "caps")
-        elseif s.phase == "roost" then show_armies(s, r) crowmen(s, r)
+        elseif s.phase == "roost" then show_armies(s, r) crowmen(r)
         elseif s.phase == "crypt" then
             local pool = cm:get_or_create_faction_province_persistent_pooled_resource_manager(f, r:province())
             cm:pooled_resource_factor_transaction(pool:resource("wh3_dlc29_vmp_corpses"), "vmp_provincial_actions", 100)
@@ -404,7 +471,7 @@ do
             movement(s, r, f)
         elseif s.phase == "dragon" then
             movement(s, r, f)
-            if not s.host and present(r) then batch.offer(s, r, "dragon") end
+            if not s.host and batch.challenge_left(s) == 0 and present(r) then batch.offer(s, r, "dragon") end
         end
     end
 

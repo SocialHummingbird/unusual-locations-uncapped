@@ -1,0 +1,36 @@
+pos20 524 650
+CREATED20 1068 524 650 952 20
+pos20 525 646
+CREATED20 1069 525 646 953 20
+war20 true
+order20 character_cqi:1068 wh3_main_combi_region_altdorf 524 650
+BATTLE20 PendingBattle 1 wh3_main_combi_region_altdorf land_normal false false false false false
+FORCE20 PendingBattle attacker 1 350 243 wh_main_emp_empire_separatists 6
+FORCE20 PendingBattle attacker 2 1069 953 wh_main_chs_chaos_qb1 20
+FORCE20 PendingBattle attacker 3 1068 952 wh_main_chs_chaos_qb1 20
+FORCE20 PendingBattle defender 1 122 66 wh_main_emp_empire 9
+FORCE20 PendingBattle defender 2 1061 434 wh_main_emp_empire 18
+BATTLE20 BattleCompleted 1 wh3_main_combi_region_altdorf land_normal false false false false false
+FORCE20 BattleCompleted attacker 1 350 243 wh_main_emp_empire_separatists 6
+FORCE20 BattleCompleted attacker 2 1069 953 wh_main_chs_chaos_qb1 20
+FORCE20 BattleCompleted attacker 3 1068 952 wh_main_chs_chaos_qb1 20
+FORCE20 BattleCompleted defender 1 122 66 wh_main_emp_empire 9
+FORCE20 BattleCompleted defender 2 1061 434 wh_main_emp_empire 18
+BATTLE20 PendingBattle 1 wh3_main_combi_region_altdorf settlement_standard true true false false false
+FORCE20 PendingBattle attacker 1 350 243 wh_main_emp_empire_separatists 6
+FORCE20 PendingBattle attacker 2 1069 953 wh_main_chs_chaos_qb1 20
+FORCE20 PendingBattle attacker 3 1068 952 wh_main_chs_chaos_qb1 20
+FORCE20 PendingBattle defender 1 1061 434 wh_main_emp_empire 18
+BATTLE20 BattleCompleted 1 wh3_main_combi_region_altdorf settlement_standard true true false false false
+FORCE20 BattleCompleted attacker 1 350 243 wh_main_emp_empire_separatists 6
+FORCE20 BattleCompleted attacker 2 1069 953 wh_main_chs_chaos_qb1 20
+FORCE20 BattleCompleted attacker 3 1068 952 wh_main_chs_chaos_qb1 20
+FORCE20 BattleCompleted defender 1 1061 434 wh_main_emp_empire 18
+enemyphase FactionTurnStart false false
+enemyphase FactionBeginTurnPhaseNormal false false
+order20 character_cqi:1068 wh3_main_combi_region_altdorf 524 650
+BATTLE20 PendingBattle 1 wh3_main_combi_region_altdorf settlement_standard true true false false false
+FORCE20 PendingBattle attacker 1 1068 952 wh_main_chs_chaos_qb1 20
+FORCE20 PendingBattle attacker 2 1069 953 wh_main_chs_chaos_qb1 20
+FORCE20 PendingBattle attacker 3 350 243 wh_main_emp_empire_separatists 6
+FORCE20 PendingBattle defender 1 1061 434 wh_main_emp_empire 18

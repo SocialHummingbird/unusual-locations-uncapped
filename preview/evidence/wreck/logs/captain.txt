@@ -1,0 +1,104 @@
+# Native action in Altdorf
+HERO 1065 wh2_dlc11_cst_fleet_captain_vampires 100 520 647 wh3_main_combi_region_altdorf 1 false
+wh3_main_combi_region_altdorf 28000 3590 wh_main_emp_empire true false false
+wh3_main_combi_region_altdorf 28000 3590 wh_main_emp_empire true false false
+HERO 1065 wh2_dlc11_cst_fleet_captain_vampires 100 520 647 wh3_main_combi_region_altdorf 1 false
+wh3_main_combi_region_altdorf 28000 3590 wh_main_emp_empire true false false
+wh3_main_combi_region_altdorf 25900 3590 wh_main_emp_empire true true true
+SLOT false -
+HERO 1065 wh2_dlc11_cst_fleet_captain_vampires 0 520 646 wh3_main_combi_region_altdorf 2 false
+wh2_dlc11_bundle_pirate_cove_created 15
+
+# Other managers and native cooldowns in an upgraded Altdorf
+wh3_main_combi_region_altdorf 28000 3590 wh_main_emp_empire true false false
+wh2_main_skv_clan_gnaw wh2_dlc12_slot_set_underempire
+wh2_dlc11_cst_noctilus wh2_dlc11_slot_set_pirate_cove
+HERO 1065 wh2_dlc11_cst_fleet_captain_vampires 100 520 647 wh3_main_combi_region_altdorf 1 false
+dy_value 1181 1031 40 24 NewState 3100
+wh3_main_combi_region_altdorf 24900 3590 wh_main_emp_empire true true true
+SLOT false -
+wh2_main_skv_clan_gnaw wh2_dlc12_slot_set_underempire
+wh2_dlc11_cst_noctilus wh2_dlc11_slot_set_pirate_cove
+wh2_dlc11_cst_vampire_coast wh2_dlc11_slot_set_pirate_cove
+HERO 1065 wh2_dlc11_cst_fleet_captain_vampires 0 520 646 wh3_main_combi_region_altdorf 2 false
+wh_dlc11_bundle_agent_action_dignitary_hinder_settlement_success_actor 15
+cost_mod 500
+prov wh_main_bundle_agent_action_dignitary_hinder_settlement_success_target 1
+
+# Inland shortfall
+ulu_wreck_cove 789 92 405 40 inactive Establish a Pirate Cove  ·  1700 gold
+wh3_main_combi_region_grunburg 1699 3590 wh_main_emp_empire false false false
+
+# Inland Captain final price, payment and rank
+ulu_wreck_cove 822 92 340 36 hover Establish a Pirate Cove  ·  1700 gold
+wh3_main_combi_region_grunburg 28000 3590 wh_main_emp_empire false false false
+HERO 1066 wh2_dlc11_cst_fleet_captain_vampires 100 555 626 wh3_main_combi_region_grunburg 1 false
+wh3_main_combi_region_grunburg 26300 3590 wh_main_emp_empire false true true
+SLOT false -
+HERO 1066 wh2_dlc11_cst_fleet_captain_vampires 0 555 626 wh3_main_combi_region_grunburg 2 false
+EXHAUST true
+SECURITY true
+
+# Inland construction and removal trial in a separate campaign run
+wh3_main_combi_region_grunburg 26300 3590 wh_main_emp_empire false true true
+SLOT false -
+wh3_main_combi_region_grunburg 23800 3590 wh_main_emp_empire false true true
+SLOT false -
+queued 1 wh3_main_combi_region_grunburg wh_main_emp_empire ship true port false slot false capital false growth 153 idols 5 access false crew 2 wealth 40 income 3435 gold 5000 rate 0 all 0
+SAVED wreck-queued
+wh3_main_combi_region_grunburg 24628 3790 wh_main_emp_empire false true true
+SLOT true wh2_dlc11_foreign_trade_1
+built 2 wh3_main_combi_region_grunburg wh_main_emp_empire ship true port false slot false capital false growth 153 idols 5 access true crew 2 wealth 240 income 3727 gold 7268 rate 0 all 0
+wh3_main_combi_region_grunburg 24628 3790 wh_main_emp_empire false true true
+SLOT true wh2_dlc11_foreign_trade_1
+working 2 wh3_main_combi_region_grunburg wh_main_emp_empire ship true port false slot false capital false growth 153 idols 5 access true crew 2 wealth 240 income 3727 gold 7268 rate 0 all 0
+Cove income 200
+SAVED wreck-built
+wh3_main_combi_region_grunburg 24628 3790 wh_main_emp_empire false true true
+SLOT true wh2_dlc11_foreign_trade_1
+reload 2 wh3_main_combi_region_grunburg wh_main_emp_empire ship true port false slot false capital false growth 153 idols 5 access true crew 2 wealth 240 income 3727 gold 7268 rate 0 all 0
+Cove income 200
+after-remove 2 wh3_main_combi_region_grunburg wh_main_emp_empire ship false port false slot false capital false growth 123 idols 0 access false crew 0 wealth 240 income 3727 gold 7268 rate 0 all 0
+wh3_main_combi_region_grunburg 24628 3790 wh_main_emp_empire false true true
+SLOT true wh2_dlc11_foreign_trade_1
+wh3_main_combi_region_grunburg 25656 3790 wh_main_emp_empire false true true
+SLOT true wh2_dlc11_foreign_trade_1
+removed-turn 3 wh3_main_combi_region_grunburg wh_main_emp_empire ship false port false slot false capital false growth 123 idols 0 access false crew 0 wealth 40 income 3435 gold 9828 rate 0 all 0
+wh3_main_combi_region_grunburg 25656 3790 wh_main_emp_empire false true true
+SLOT true wh2_dlc11_foreign_trade_1
+ulu_wreck_cove 789 92 405 40 active Establish a Pirate Cove  ·  2550 gold
+
+# Garrison and surviving Cove, then the pirate dismantles the building
+wh3_main_combi_region_grunburg 26442 3790 wh_main_emp_empire false true true
+SLOT true wh2_dlc11_foreign_trade_1
+no-wreck 3 wh3_main_combi_region_grunburg wh_main_emp_empire ship false port false slot false capital false growth 148 idols 0 access true crew 0 wealth 40 income 3727 gold 9828 rate 0 all 0
+wh3_main_combi_region_grunburg 26442 3790 wh_main_emp_empire false true true
+SLOT true wh2_dlc11_foreign_trade_1
+wh3_main_combi_region_grunburg 25820 3590 wh_main_emp_empire false true true
+SLOT false -
+SLOT false -
+
+# New Wreck over the empty Cove, then removal of the Cove manager
+cove remains wh2_dlc11_slot_set_pirate_cove
+SITE wh3_main_combi_region_grunburg wreck wreck 0
+wh3_main_combi_region_grunburg 25820 3590 wh_main_emp_empire false true true
+SLOT false -
+reverse-order 4 wh3_main_combi_region_grunburg wh_main_emp_empire ship true port false slot false capital false growth 178 idols 5 access true crew 2 wealth 40 income 3707 gold 12388 rate 0 all 0
+wh3_main_combi_region_grunburg 25820 3590 wh_main_emp_empire false true false
+cove-removed 4 wh3_main_combi_region_grunburg wh_main_emp_empire ship true port false slot false capital false growth 178 idols 5 access true crew 2 wealth 40 income 3707 gold 12388 rate 0 all 0
+
+# Dreadfleet during an AI turn and the player demolishing the Wreck
+turn-five 5 wh3_main_combi_region_grunburg wh_main_emp_empire ship true port false slot false capital false growth 140 idols 5 access false crew 2 wealth 240 income 4380 gold 118412 rate 0 all 0
+HERO 1070 wh2_dlc11_cst_fleet_captain_vampires 0 555 626 wh3_main_combi_region_grunburg 1 false
+prior false 20308 false false false
+HERO 1070 wh2_dlc11_cst_fleet_captain_vampires 0 555 626 wh3_main_combi_region_grunburg 1 false
+admiral true 18608 true true wh2_dlc11_slot_set_pirate_cove
+HERO 1070 wh2_dlc11_cst_fleet_captain_vampires 0 555 626 wh3_main_combi_region_grunburg 1 false
+next false 9684 true true wh2_dlc11_slot_set_pirate_cove
+HERO 1070 wh2_dlc11_cst_fleet_captain_vampires 0 555 626 wh3_main_combi_region_grunburg 1 false
+HERO 1070 wh2_dlc11_cst_fleet_captain_vampires 0 555 626 wh3_main_combi_region_grunburg 1 false
+HERO 1070 wh2_dlc11_cst_fleet_captain_vampires 0 555 626 wh3_main_combi_region_grunburg 1 false
+price 6 wh3_main_combi_region_grunburg wh_main_emp_empire ship true port false slot false capital false growth 160 idols 5 access true crew 2 wealth 240 income 4472 gold 118911 rate 0 all 0
+after-demolition false 9684 true true wh2_dlc11_slot_set_pirate_cove
+HERO 1070 wh2_dlc11_cst_fleet_captain_vampires 0 555 626 wh3_main_combi_region_grunburg 1 false
+after-demolition 6 wh3_main_combi_region_grunburg wh_main_emp_empire ship false port false slot false capital false growth 130 idols 0 access true crew 0 wealth 240 income 4472 gold 117911 rate 0 all 0

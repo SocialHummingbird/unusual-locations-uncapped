@@ -1,0 +1,86 @@
+# delayed-warning
+TROUPE delayed-warning 10 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 1 15 skaven nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+SEEN20 skaven 10
+
+# while-skaven
+MATCH20 nagash true last_dance skaven 15
+MATCH20 skaven true last_dance skaven 15
+TROUPE no-reset 10 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 1 15 skaven nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+SEEN20 skaven 10
+OPTIONS20 none-left 10 true 1 false
+TROUPE cancelled 10 wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil nil nil nil
+SITE20 false false false nil false false
+SEEN20 skaven 10
+
+# off-screen
+OPTIONS20 block 10 true 0 nil
+MATCH20 chaos true nil nil nil
+OPTIONS20 block 10 true 1 nil
+MATCH20 chaos true nil nil nil
+MATCH20 chaos true dancers nil nil
+OPTIONS20 late 10 true 1 false
+TROUPE late 10 wh3_main_combi_region_altdorf wh_main_emp_empire dancers dancers 10 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_dancers_1 false false nil false false
+SEEN20 chaos 10
+
+# matrix
+OPTIONS20 exhausted 10 true 1 false
+MATCH20 nagash true dancers nil nil
+OPTIONS20 again 10 true 1 true
+MATCH20 wh3_main_endgame_warning false dancers nil nil
+MATCH20 wh3_dlc29_chaos_invasion_episode_foreshadow_2 false dancers nil nil
+OPTIONS20 block 10 true 0 false
+MATCH20 nagash true dancers nil nil
+OPTIONS20 block 10 true 1 true
+TROUPE unchanged 10 wh3_main_combi_region_altdorf wh_main_emp_empire dancers dancers 10 nil nil nil nil nil mc_ulu_dancers
+SITE20 ulu_dancers_1 false false nil false false
+
+# simultaneous
+ROLL20 10 1 false true
+
+# after-overlap
+TROUPE after-overlap 10 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 9 15 chaos 9 nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+SEEN20 chaos 10
+
+# before-interruption
+TROUPE before-interruption 10 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 9 10 chaos 9 nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+HOST20 wh_main_chs_chaos_qb1 10 nil false
+INVADER20 1084 958 524 650 20 false
+INVADER20 1085 959 525 646 20 false
+SEEN20 chaos 10
+
+# attack-stopped
+CHECK20 1084 false
+CHECK20 1085 false
+TROUPE attack-stopped 10 wh3_main_combi_region_altdorf wh_main_emp_empire nil nil nil nil nil nil nil nil nil
+SITE20 false false false nil false false
+SEEN20 chaos 10
+
+# chaos-from-dancers
+MATCH20 chaos true last_dance chaos 15
+TROUPE chaos-dancers 10 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 10 15 chaos nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+SEEN20 chaos 10
+
+# nagash-from-clearing
+MATCH20 nagash true last_dance nagash 15
+TROUPE nagash-clearing 10 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 10 15 nagash 10 nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+SEEN20 nagash 10
+
+# minor-open
+TROUPE minor-clearing 10 wh3_main_combi_region_grunburg wh_main_emp_empire dancers clearing 10 nil nil 10 nil nil mc_ulu_dancers
+SITE20 ulu_clearing_1 false false nil false false
+MATCH20 skaven true nil nil nil
+TROUPE skaven-clearing 10 wh3_main_combi_region_grunburg wh_main_emp_empire dancers last_dance 10 15 skaven 10 nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+SEEN20 skaven 10
+
+# nagash-dancers
+TROUPE nagash-dancers 11 wh3_main_combi_region_altdorf wh_main_emp_empire dancers last_dance 11 16 nagash nil nil nil mc_ulu_dancers
+SITE20 ulu_last_dance_1 true false nil false false
+SEEN20 nagash 11

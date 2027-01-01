@@ -1,0 +1,23 @@
+UI scale (%)	Check	Turn	Surplus	Building key	Pending	Treasury	Reikland 122	Secessionists 349	Outside 541	Trait holders and regions
+160	discovery	1	3	caps	-	65800	20/20	20/20	–	–
+160	before-four	1	3	caps	-	65800	20/20	20/20	–	–
+160	four	1	4	caps	ulu_caps	65800	20/20	20/20	–	–
+160	growers	1	4	growers	-	65800	40/40	40/40	–	–
+160	recruited	1	4	growers	-	65050	40/40	40/40	–	1076 altdorf
+160	abroad	1	4	growers	-	65050	40/40	40/40	–	1076 kemperbad
+160	demolished	1	4	-	-	64425	–	–	–	1076 kemperbad
+160	immediate-five	1	5	caps	ulu_caps	64425	20/20	20/20	–	1076 kemperbad
+160	squigs	1	5	squigs	-	64425	–	–	–	1076 kemperbad
+160	squigs-repeat	1	5	squigs	-	64425	–	–	–	1076 kemperbad
+140	reloaded	1	4	-	-	64425	–	–	–	1076 kemperbad
+140	three	1	3	caps	-	64425	20/20	20/20	–	1076 kemperbad
+140	threshold	1	4	caps	-	64425	20/20	20/20	–	1076 kemperbad
+140	turn-start	2	4	caps	ulu_caps	65928	20/20	20/20	–	1076 kemperbad
+140	squigs	2	4	squigs	-	65928	–	–	–	1076 kemperbad
+140	squigs-cleared	2	4	-	-	65303	–	–	–	1076 kemperbad
+140	discovered-four	2	4	caps	ulu_caps	65303	20/20	20/20	–	1076 kemperbad
+140	growers	2	4	growers	-	65303	40/40	40/40	–	1076 kemperbad
+140	second-hire	2	4	growers	-	64553	40/40	40/40	–	1076 kemperbad, 1332 altdorf
+140	paid-again	2	4	-	-	63928	–	–	–	1076 kemperbad, 1332 altdorf
+140	price-check	2	3	caps	-	63928	20/20	20/20	–	1076 kemperbad, 1332 altdorf
+140	original-paid	2	3	-	-	63303	–	–	–	1076 kemperbad, 1332 altdorf

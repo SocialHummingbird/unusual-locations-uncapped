@@ -41,6 +41,7 @@ do
         return h and h[event] and fought(h[event],r)
     end
     function fourth.permitted(key,race)
+        if key=="cairn" then return third.may_hold(race) end
         return third.excluded[key]~=race and (key~="market" or not fourth.slavers[race])
     end
     fourth.conditions={
