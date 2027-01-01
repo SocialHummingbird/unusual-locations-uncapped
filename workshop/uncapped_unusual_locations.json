@@ -581,7 +581,7 @@
   "download_sha256": "21bcc9e0c9968d60a8ca8cd881654cc6e16687550336c19803d0ff210302ad0e",
   "download_thumbnail_sha256": "cc64df1fc5e23a7738ebf3dac8d031d914e13ad060a2d41d42d8aeffe9e9006d",
   "download_verified_utc": "2027-01-01T12:38:05.5490847+00:00",
-  "verification_scope": "Steamworks and the public Steam API confirmed the public item, launcher tags, content manifest and collection membership. The subscribed pack and launcher thumbnail match the release. The cover, launcher and first 14 gallery entries are unchanged. The Workshop page retains its Red Crown illustration and lists 71 locations and nine regiments. The public gallery shows 84 slides in order at all three display sizes. All 85 originals matched and all 255 display images loaded.",
+  "verification_scope": "Steamworks and the public Steam API confirmed the public item, launcher tags, content manifest and collection membership. The subscribed pack and launcher thumbnail match the release. The cover, launcher and first 14 gallery entries are unchanged. The Workshop page retains its Red Crown illustration and lists 71 locations and nine regiments. The public gallery shows 84 slides in order at all three display sizes. All 85 originals matched and all 255 display images loaded. Public change notes matched the submitted text. Public GitHub downloads matched the subscribed Steam pack and launcher thumbnail byte for byte. Both the offline gallery and the nine-regiment screenshot archive matched the local files.",
   "steam_published_utc": "2026-12-27T09:24:20.569887+00:00",
   "public_page_verified": true,
   "public_details_api_verified": true,
@@ -690,5 +690,6 @@
       84
     ],
     "additional_buildings": 3
-  }
+  },
+  "github_verified_utc": "2027-01-01T12:40:54.724796+00:00"
 }
