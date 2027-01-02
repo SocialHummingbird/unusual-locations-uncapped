@@ -40,6 +40,7 @@ CASTS = {
     "dance":("Dance of Despair","wh3_dlc20_cataclysm_bound_dance_of_despair",1),
     "chain":("Chain Lightning","wh2_dlc15_spell_bound_chain_lightning",3),
     "bolt":("Urannon’s Thunderbolt","wh2_dlc17_spell_bound_urannons_thunderbolt",2),
+    "thirteenth":("The Dreaded Thirteenth Spell","wh3_dlc29_spell_bound_the_dreaded_thirteenth",1),
 }
 ON="wh_main_character_abilities_deadly_onslaught"
 AURA="wh2_dlc09_unit_passive_guardian"

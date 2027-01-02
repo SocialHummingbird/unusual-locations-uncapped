@@ -1,0 +1,11 @@
+r2.12 · Nine locations revisited
+
+The Prophet of Doom now takes 10% of local building income once Control reaches zero, down from 25%. Hover over the eye to see how many Flagellants will defend the town.
+
+The Thirteenth Bell gives you a decision at the tenth toll and costs less to demolish. A Squig Infestation gains a brood whenever your province gains a point of Population Surplus. You keep the point.
+
+The Unpaid Toll can turn up at 110 river crossings. The Halfling’s Kitchen looks for a building that provides Growth, excluding ports and main settlement buildings. The Abandoned Menagerie now pays 200 gold a turn.
+
+The Pigeon Loft, Sleeping Guardians and Misplaced Plaque of the Old Ones also have clearer tooltips. All nine gallery pictures show the discovery and full building tooltip together.
+
+Keep a separate save before updating. The campaign guide covers existing locations.

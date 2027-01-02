@@ -3,6 +3,7 @@
 from hashlib import sha256
 from io import BytesIO
 from pathlib import Path
+import csv
 import re
 import sys
 import subprocess
@@ -43,6 +44,182 @@ def read_text(blob):
     return result
 
 
+def before_local_reviews(files):
+    """Compare locations 24–32 with the published r2.11 pack."""
+    pack = ROOT / "dist-preview/r2.11/uncapped_unusual_locations.pack"
+    assert sha256(pack.read_bytes()).hexdigest() == "21bcc9e0c9968d60a8ca8cd881654cc6e16687550336c19803d0ff210302ad0e"
+    old = dict(scripts(pack, 3, re.compile(".*")))
+    notices = {"ulu_tip_" + x for x in ("risk", "escape", "escape_prize", "low", "riot")}
+    loft = {"ulu_tip_" + x for x in ("pigeons", "pigeon_hero", "siege", "misfire", "sack")}
+    kitchen = {"ulu_tip_" + x for x in ("dinner", "joints", "stock", "farm")}
+    toll = {"ulu_tip_" + x for x in ("toll", "deduction", "paid", "decision_arrears", "refund")}
+    plaque = {"ulu_tip_" + x for x in ("learned", "relations", "decision_plaque")}
+    guards = {"ulu_tip_" + x for x in ("walls", "awaken", "statues", "statues_bows", "silent", "awake")}
+    pens = {"ulu_tip_" + x for x in ("broods", "hatching", "appetite", "squig_hire", "release")}
+    reports = {"ulu_loose_two", "ulu_loose_three"}
+    rats = {"ulu_bell_assault", "ulu_cracked", "ulu_scattered_rats"}
+    prices = {f"ulu_tip_cost_{4*(1300+step*i)}" for step in (13, 50) for i in range(221)}
+    towers = {"ulu_bell" + (str(n) if n else "") + "_1" for n in range(221)}
+    chimes = {"ulu_tip_" + x for x in ("ring", "swing", "tolls", "receipts", "silence", "loss",
+                                       "tenth", "bell_winds", "bell_spell")}
+    reports |= rats
+    changed = {
+        "incidents": (1, reports),
+        "cdir_events_incident_option_junctions": (1, reports),
+        "building_effect_context_expressions": (1, {"ulu_uneasy"}),
+        "building_effects_junction": (0, {"ulu_zoo_1", "ulu_loft_1", "ulu_kitchen_1", "ulu_regulars_1",
+                                         "ulu_arrears_1", "ulu_plaque_1", "ulu_guardians_1",
+                                         "ulu_awake_1", "ulu_silent_1", "ulu_brood_1"}),
+        "effects": (0, notices | kitchen | toll | plaque | guards | pens | {"ulu_tip_misfire", "ulu_tip_sack"}),
+        "effects_additional_tooltip_details": (0, {"ulu_tip_risk", "ulu_tip_stock", "ulu_tip_squig_hire"}),
+        "effect_bundles": (0, {"ulu_menagerie", "ulu_bridge_road", "ulu_letters", "ulu_watch"}),
+    }
+    changed["building_effects_junction"][1].update(towers | {"ulu_cracked_1"})
+    changed["effects"][1].update(prices | chimes | {"ulu_thirteenth_charge"})
+    changed["effects_additional_tooltip_details"][1].update(prices | chimes)
+    changed["effect_bundles"][1].update({"ulu_cracked", "ulu_shard"})
+    for table in ("building_chain_availability_sets", "building_chain_set_items", "building_chains",
+                  "building_set_to_building_junctions", "settlement_type_to_building_chains_junctions"):
+        changed[table] = (0, {"ulu_cracked"})
+    for table in ("unit_abilities", "unit_special_abilities", "army_special_abilities"):
+        changed[table] = (0, {"ulu_seven_thirteenth"})
+    changed.update({
+        "building_levels": (0, towers | {"ulu_cracked_1"}),
+        "building_culture_variants": (0, {"ulu_cracked_1"}),
+        "building_superchains": (0, {"ulu_cracked_superchain"}),
+        "slot_set_items": (0, {63754131}),
+        "slot_sets": (0, {"wh3_main_slot_set_minor_cult_63754131"}),
+        "campaign_payload_ui_details": (0, {"ulu_strokesFIRST", "ulu_strokesSECOND"}),
+        "cdir_events_dilemma_choice_details": (1, {"ulu_strokes"}),
+        "cdir_events_dilemma_option_junctions": (0, {"ulu_strokes"}),
+        "cdir_events_dilemma_payloads": (1, {"ulu_strokes"}),
+        "dilemmas": (1, {"ulu_strokes"}),
+        "effect_bonus_value_military_force_ability_junctions": (1, {"ulu_thirteenth_charge"}),
+    })
+    # Keep the released Prophet levels and all existing garrison groups intact.
+    congregation = {"ulu_penitents", "ulu_last_stand", "ulu_last_stand_unrest"}
+    additions = {key + "_1" for key in congregation}
+    ids = {63732432, 63732532, 63732632}
+    for name in ("building_chain_availability_sets", "building_chain_set_items", "building_chains",
+                 "building_set_to_building_junctions", "settlement_type_to_building_chains_junctions"):
+        changed[name][1].update(congregation)
+    for name in ("building_levels", "building_culture_variants", "building_effects_junction"):
+        changed[name][1].update(additions)
+    changed["building_effects_junction"][1].update({"ulu_prophet_1", "ulu_zeal_1", "ulu_frenzy_1", "ulu_order_1"})
+    changed["building_superchains"][1].update(key + "_superchain" for key in congregation)
+    changed["slot_set_items"][1].update(ids)
+    changed["slot_sets"][1].update(f"wh3_main_slot_set_minor_cult_{i}" for i in ids)
+    changed["campaign_effect_scopes"] = (0, {"ulu_shrine_income"})
+    changed["armed_citizenry_unit_groups"] = (0, additions)
+    changed["building_level_armed_citizenry_junctions"] = (0, additions)
+    changed["armed_citizenry_units_to_unit_groups_junctions"] = (3, additions)
+    prophet_tips = {"ulu_tip_" + k for k in ("fervour", "prophet_order", "prophecy", "prophet_cost",
+                                             "congregation_enemy", "congregation_held")}
+    changed["effects"][1].update(prophet_tips | {"ulu_tip_faith"})
+    levels = "db/building_levels_tables/uncapped_unusual_locations"
+    released = {r[0]: r for r in read_table(old[levels], "building_levels")}
+    current = {r[0]: r for r in read_table(files[levels], "building_levels")}
+    for i in range(221):
+        key = f"ulu_bell{i or ''}_1"
+        assert current[key] == (*released[key][:4], 4*(1300+13*i), *released[key][5:])
+    loc = "text/db/uncapped_unusual_locations.loc"
+    allowed = {loc, SCRIPT}
+    for name, (column, keys) in changed.items():
+        path = f"db/{name}_tables/uncapped_unusual_locations"
+        allowed.add(path)
+        before, after = [[row for row in read_table(p[path], name) if row[column] not in keys] for p in (old, files)]
+        assert before == after, name
+    assert old.keys() == files.keys()
+    assert all(old[k] == files[k] for k in old.keys() - allowed)
+    before, after = read_text(old[loc]), read_text(files[loc])
+    expected = {"effects_description_" + key for key in notices | loft | kitchen | toll | plaque | guards | pens} | {
+        "effects_description_ulu_progress_broods",
+        "effects_additional_tooltip_details_localised_description_ulu_tip_broods",
+        "effects_additional_tooltip_details_localised_description_ulu_tip_squig_hire",
+        "incidents_localised_description_ulu_intro_brood", "incidents_localised_description_ulu_loose",
+        "incidents_localised_description_ulu_loose_two", "incidents_localised_description_ulu_loose_three",
+        "incidents_localised_title_ulu_loose_two", "incidents_localised_title_ulu_loose_three",
+        "incidents_localised_description_ulu_intro_guardians",
+        "effect_bundles_localised_title_ulu_watch", "effect_bundles_localised_description_ulu_watch",
+        "incidents_localised_description_ulu_intro_plaque", "effects_description_ulu_progress_learned",
+        "effect_bundles_localised_title_ulu_letters", "effect_bundles_localised_description_ulu_letters",
+        "campaign_payload_ui_details_description_ulu_plaqueFIRST",
+        "campaign_payload_ui_details_description_ulu_plaqueSECOND",
+        "cdir_events_dilemma_choice_details_localised_choice_title_ulu_plaqueFIRST",
+        "cdir_events_dilemma_choice_details_localised_choice_title_ulu_plaqueSECOND",
+        "incidents_localised_description_ulu_intro_arrears", "effects_description_ulu_tip_bridge",
+        "effect_bundles_localised_title_ulu_bridge_road", "effect_bundles_localised_description_ulu_bridge_road",
+        "effects_description_ulu_progress_paid",
+        "campaign_payload_ui_details_description_ulu_arrearsFIRST",
+        "campaign_payload_ui_details_description_ulu_arrearsSECOND",
+        "cdir_events_dilemma_choice_details_localised_choice_title_ulu_arrearsFIRST",
+        "cdir_events_dilemma_choice_details_localised_choice_title_ulu_arrearsSECOND",
+        "building_chains_encyclopedia_description_ulu_kitchen", "building_short_description_texts_short_description_ulu_kitchen_1",
+        "effects_additional_tooltip_details_localised_description_ulu_tip_stock", "effects_description_ulu_tip_meals",
+        "effects_description_ulu_progress_joints", "effects_description_ulu_progress_stock",
+        "incidents_localised_description_ulu_intro_kitchen", "incidents_localised_description_ulu_feast",
+        "incidents_localised_description_ulu_dinner",
+        "incidents_localised_description_ulu_intro_loft", "character_trait_levels_explanation_text_ulu_bird",
+        "effects_description_ulu_progress_risk", "incidents_localised_description_ulu_intro_zoo",
+        "effects_additional_tooltip_details_localised_description_ulu_tip_risk",
+        "building_effect_context_expressions_display_text_ulu_uneasy",
+        "effect_bundles_localised_title_ulu_menagerie", "effect_bundles_localised_description_ulu_menagerie",
+        "character_trait_levels_explanation_text_ulu_tamer",
+    }
+    expected |= {"effects_description_" + key for key in chimes | prices}
+    expected |= {"effects_additional_tooltip_details_localised_description_" + key for key in
+                 {f"ulu_tip_cost_{4*(1300+13*i)}" for i in range(221)} |
+                 {"ulu_tip_" + x for x in ("receipts", "tolls", "ring", "swing")}}
+    expected |= {"incidents_localised_" + k + "_" + x for x in rats for k in ("title", "description")}
+    expected |= {p + "ulu_strokes" + n for n in ("FIRST", "SECOND") for p in
+                 ("campaign_payload_ui_details_description_", "cdir_events_dilemma_choice_details_localised_choice_title_",
+                  "cdir_events_dilemma_choice_details_localised_choice_label_")}
+    expected |= {"incidents_localised_description_ulu_warning", "incidents_localised_description_ulu_intro_bell",
+                 "dilemmas_localised_description_ulu_strokes", "dilemmas_localised_title_ulu_strokes",
+                 "effects_description_ulu_progress_tolls", "effects_description_ulu_thirteenth_charge",
+                 "unit_abilities_onscreen_name_ulu_seven_thirteenth", "unit_abilities_tooltip_text_ulu_seven_thirteenth",
+                 "building_chains_chain_tooltip_ulu_cracked", "building_chains_encyclopedia_description_ulu_cracked",
+                 "building_chains_encyclopedia_name_ulu_cracked", "building_culture_variants_name_ulu_cracked_1wh2_main_rogue",
+                 "building_short_description_texts_short_description_ulu_cracked_1",
+                 "effect_bundles_localised_description_ulu_cracked", "effect_bundles_localised_title_ulu_cracked",
+                 "effect_bundles_localised_description_ulu_shard", "effect_bundles_localised_title_ulu_shard"}
+    expected |= {"effects_description_" + key for key in prophet_tips}
+    expected |= {"campaign_effect_scopes_localised_text_ulu_shrine_income",
+                 "incidents_localised_description_ulu_intro_prophet",
+                 "building_effect_context_expressions_display_text_ulu_prophecy",
+                 "effects_additional_tooltip_details_localised_description_ulu_tip_fervour"}
+    expected |= {p + "ulu_doom" + n for n in ("FIRST", "SECOND") for p in
+                 ("campaign_payload_ui_details_description_", "cdir_events_dilemma_choice_details_localised_choice_title_")}
+    expected |= {prefix + key + suffix for key in congregation for prefix,suffix in (
+        ("building_chains_chain_tooltip_", ""), ("building_chains_encyclopedia_description_", ""),
+        ("building_chains_encyclopedia_name_", ""), ("building_culture_variants_name_", "_1wh2_main_rogue"),
+        ("building_short_description_texts_short_description_", "_1"))}
+    assert b'register("prophet", 5, 8, conditions.prophet)' in files[SCRIPT]
+    delta = {k for k in before.keys() | after.keys() if before.get(k) != after.get(k)}
+    assert delta == expected, delta ^ expected
+    assert after["character_trait_levels_explanation_text_ulu_tamer"] == "Destroyed the missing Beastmaster’s army."
+    assert b"third.receipts = {cask=200,zoo=200}" in files[SCRIPT]
+    assert b'register("zoo", 10, 5, conditions.zoo)' in files[SCRIPT]
+    assert b'register("loft", 8, 5, conditions.loft)' in files[SCRIPT]
+    assert b'register("kitchen", 5, 5, conditions.kitchen)' in files[SCRIPT]
+    assert b'register("arrears", 15, 5, conditions.arrears)' in files[SCRIPT]
+    assert b'register("plaque", 10, 8, conditions.plaque)' in files[SCRIPT]
+    assert b'register("guardians", 20, 4, conditions.guardians)' in files[SCRIPT]
+    assert b'register("brood", 5, 5, conditions.brood)' in files[SCRIPT]
+    # Each new key has a position on the campaign map. Keep the original set intact.
+    def crossings(source):
+        source = source.split(b"function third.contact(", 1)[1]
+        block = source.split(b"local crossings = set(", 1)[1].split(b"local tombs = set(", 1)[0]
+        return re.findall(r'"([a-z_]+)"', block.decode())
+    with (ROOT / "preview/evidence/toll/crossings/crossings.tsv").open(encoding="utf-8") as f:
+        sites = list(csv.DictReader(f, delimiter="\t"))
+    keys = [row["region"].removeprefix("wh3_main_combi_region_") for row in sites]
+    assert crossings(old[SCRIPT]) == keys[:15]
+    assert len(set(keys)) == len(keys) == 110 and sorted(crossings(files[SCRIPT])) == sorted(keys)
+    assert all(x["x"].isdigit() and x["y"].isdigit() for x in sites[15:])
+    return old
+
+
 def before_cask(files):
     """Undo just the two payments and their wording for the earlier pack comparisons."""
     loc = "text/db/uncapped_unusual_locations.loc"
@@ -74,7 +251,7 @@ def check(folder):
     files = dict(scripts(OUTPUT, 3, re.compile(".*")))
     # The location and recruitment reviews predate the artwork pass.
     from check_wreck import before_wreck, check_wreck
-    previous_cairn = before_bellringers(before_wreck(files, read_text), scripts, read_text)
+    previous_cairn = before_bellringers(before_wreck(before_local_reviews(files), read_text), scripts, read_text)
     previous_cask = before_cairn(previous_cairn, scripts, read_text)
     reviewed = before_wardancers(before_cask(previous_cask), read_text)
     r210 = check_local_reviews(ROOT, reviewed, scripts, SCRIPT, read_text)
@@ -230,7 +407,7 @@ def check(folder):
     choices = {k: len(DILEMMAS[k])-3 for k in ("doom", "hatch", "horses", "artillery", "patron", "pages")}
     assert choices["patron"] == 4 and sum(choices.values()) == 14
     assert {s.key: s.cost//4 for s in OUTCOMES + LOCATIONS if s.key.startswith("bell")} == {
-        "bell" + (str(n) if n else ""): 1300 + 50*n for n in range(221)}
+        "bell" + (str(n) if n else ""): 1300 + 13*n for n in range(221)}
     assert len(set(s.id for s in LOCATIONS + OUTCOMES)) == len(LOCATIONS + OUTCOMES)
     factions = {r[0] for r in read_table(vanilla["factions"],"factions")}
     dip = tables["effect_bonus_value_faction_junctions"]
@@ -238,7 +415,7 @@ def check(folder):
     friends = {r[2] for r in dip if r[1] == "ulu_untainted_friends"}
     assert {"wh_main_emp_empire", "wh_main_grn_greenskins", "wh2_dlc09_tmb_khemri"} <= friends
     assert not {"wh2_main_def_cult_of_pleasure", "wh_main_vmp_vampire_counts"} & friends
-    assert {x.cost // 4 for x in OUTCOMES if x.key.startswith("bell")} == set(range(1350,12301,50))
+    assert {x.cost // 4 for x in OUTCOMES if x.key.startswith("bell")} == set(range(1313,4161,13))
     assert all(s.id not in {t.id for t in LOCATIONS} for s in OUTCOMES)
     for unit, price in re.findall(r'key="(wh[^"]+)",name="[^"]+",rank=5,cost=(\d+)', mod.decode()):
         assert int(price) == unit_prices[unit], unit
@@ -255,6 +432,15 @@ def check(folder):
     payloads = {r[20] for r in read_table(vanilla["unit_special_abilities"], "unit_special_abilities")}
     assert {r[20] for r in tables["unit_special_abilities"]} <= payloads | {x[1] for x in tables["projectile_bombardments"]}
     encore = {"ulu_loec_" + k for k in ("earth","thorns","dwellers","despair","renewal","encore")}
+    spell = "ulu_seven_thirteenth"
+    ability, = (r for r in tables["unit_special_abilities"] if r[0] == spell)
+    source, = (r for r in read_table(vanilla["unit_special_abilities"], "unit_special_abilities")
+               if r[0] == "wh3_dlc29_spell_bound_the_dreaded_thirteenth")
+    assert ability[3] == 1 and ability[14] == -1
+    assert ability[20:22] == source[20:22] and ability[21] == "wh2_main_skv_inf_stormvermin_0_summoned"
+    assert ability[32:34] == source[32:34] and ability[32] == "aoe_bombardment"
+    assert ("enable", "ulu_thirteenth_charge", spell) in tables["effect_bonus_value_military_force_ability_junctions"]
+    print("PASS  one cast, installed Thirteenth Spell bombardment and summoned Stormvermin")
     assert {r[0] for r in tables["army_special_abilities"]} == {"ulu_strike_"+s[0] for s in STRIKES if s[0] != "bird"} | {"ulu_seven_"+s for s in CASTS} | encore
     assert {r[0] for r in tables["unit_abilities"]} == magic | {"ulu_lock_" + k for k in ("irons", "grafts", "hold", "pens", "twisted")} | {"ulu_light_the_pyre", "ulu_passive_sanctified_silver"} | {"ulu_strike_"+s[0] for s in STRIKES} | {"ulu_seven_"+s for s in CASTS} | {"ulu_power_"+s for s in POWERS} | encore | {"ulu_loec_bound","ulu_captivating_dance","ulu_on_the_house","ulu_bellringers_drop"}
     assert {t[0] for t in tables["trait_info"]} == set(TRAITS) | {"ulu_mad_cap_taste","ulu_seniority"} | {"ulu_"+k for k in LESSONS}
@@ -269,7 +455,10 @@ def check(folder):
     chaos = {r[2] for r in dip if r[1] == "ulu_ruinous_friends"}
     assert b'["wh3_dlc25_nur_random_plague_1_force_negative"]=true' in mod
     assert b'["wh3_dlc25_nur_random_plague_1_force_positive"]=true' not in mod
-    assert tables["campaign_effect_scopes"] == [("ulu_dragnet", "provincewide", "enemy", "region", "character", "any")]
+    assert tables["campaign_effect_scopes"] == [
+        ("ulu_dragnet", "provincewide", "enemy", "region", "character", "any"),
+        ("ulu_shrine_income", "provincewide", "any", "foreign_building", "region", "any"),
+    ]
     assert b'"ulu_dragnet",-30' in mod
     assert {"wh_main_chs_chaos", "wh3_main_nur_poxmakers_of_nurgle"} <= chaos
     assert not {"wh2_main_skv_clan_mors", "wh3_dlc23_chd_zhatan", "wh_main_emp_empire"} & chaos

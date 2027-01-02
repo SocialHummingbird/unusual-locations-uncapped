@@ -1,0 +1,61 @@
+Reikland. Matched turn 9 saves at Altdorf, then matched turn 12 saves at Eilhart. Army 122 is Karl Franz. Strength entries 1 and 2 are the Halberdiers and Swordsmen. The amounts are percentages of full strength.
+
+TURNSTART 9 nil
+K26 control-without-before turn 9 nil count nil stock nil ledger  started nil last nil growth 180 Bulls 0 gold 81173 slotFree true status 0 eligible true -
+ARMY 122 altdorf 9 strength 1=25.00,2=96.67 pistols
+
+K26 control-without turn 10 nil count nil stock nil ledger  started nil last nil growth 180 Bulls 0 gold 83207 slotFree true status 0 eligible true -
+ARMY 122 altdorf 9 strength 1=36.67,2=100.00 pistols
+
+SKIP20 310
+K26 reload-base turn 9 nil count nil stock nil ledger  started nil last nil growth 180 Bulls 0 gold 81173 slotFree true status 0 eligible true -
+ARMY 122 altdorf 9 strength 1=25.00,2=96.67 pistols
+
+SITE wh3_main_combi_region_altdorf kitchen kitchen 0
+K26 placed turn 9 kitchen count 0 stock nil ledger  started 9 last nil growth 180 Bulls 0 gold 81173 slotFree false status 1 eligible true ulu_pantry[ulu_progress_joints=0,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 9 strength 1=25.00,2=96.67 pistols
+
+TURNSTART 9 nil
+K26 with-initial-before turn 9 kitchen count 0 stock nil ledger  started 9 last nil growth 180 Bulls 0 gold 81173 slotFree false status 1 eligible true ulu_pantry[ulu_progress_joints=0,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 9 strength 1=25.00,2=96.67 pistols
+
+K26 with-initial turn 10 kitchen count 1 stock nil ledger  started 9 last 10 growth 180 Bulls 0 gold 83207 slotFree false status 1 eligible true ulu_pantry[ulu_progress_joints=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 9 strength 1=56.67,2=100.00 pistols
+
+K26 with-second turn 11 kitchen count 2 stock nil ledger  started 9 last 11 growth 190 Bulls 0 gold 85241 slotFree false status 1 eligible true ulu_pantry[ulu_progress_joints=2,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 9 strength 1=88.33,2=100.00 pistols
+
+K26 with-third turn 12 kitchen count 2 stock nil ledger  started 9 last 12 growth 190 Bulls 0 gold 87275 slotFree false status 1 eligible true ulu_pantry[ulu_progress_joints=2,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 9 strength 1=100.00,2=100.00 pistols
+ARMY 1082 krugenheim 7 strength 1=100.00,2=100.00 pistols
+
+TURNSTART 12 nil
+K26 nearby-with-before turn 12 regulars count 1 stock 0 ledger 8156,8157 started 9 last 12 growth 140 Bulls 3 gold 89075 slotFree false status 1 eligible false ulu_pantry[ulu_progress_joints=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 eilhart 10 strength 1=25.00,2=96.67 pistols 8157
+ARMY 1086 eilhart 20 strength 1=20.00,2=100.00 pistols 8138
+
+K26 nearby-with turn 13 regulars count 1 stock 0 ledger 8156,8157 started 9 last 13 growth 140 Bulls 3 gold 88263 slotFree false status 1 eligible false ulu_pantry[ulu_progress_joints=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 eilhart 10 strength 1=35.00,2=100.00 pistols 8157
+ARMY 1086 eilhart 20 strength 1=30.00,2=100.00 pistols 8138
+
+SKIP20 305
+K26 reload-nearby turn 12 regulars count 1 stock 0 ledger 8156,8157 started 9 last 12 growth 140 Bulls 3 gold 89075 slotFree false status 1 eligible false ulu_pantry[ulu_progress_joints=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 eilhart 10 strength 1=25.00,2=96.67 pistols 8157
+ARMY 1086 eilhart 20 strength 1=20.00,2=100.00 pistols 8138
+
+K26 neighbour-demo-before turn 12 regulars count 1 stock 0 ledger 8156,8157 started 9 last 12 growth 140 Bulls 3 gold 89075 slotFree false status 1 eligible false ulu_pantry[ulu_progress_joints=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 eilhart 10 strength 1=25.00,2=96.67 pistols 8157
+ARMY 1086 eilhart 20 strength 1=20.00,2=100.00 pistols 8138
+
+K26 neighbour-demo-removed turn 12 nil count nil stock nil ledger  started nil last nil growth 170 Bulls 0 gold 88825 slotFree true status -1 eligible false -
+ARMY 122 eilhart 10 strength 1=25.00,2=96.67 pistols 8157
+ARMY 1086 eilhart 20 strength 1=20.00,2=100.00 pistols 8138
+
+TURNSTART 12 nil
+K26 nearby-without-before turn 12 nil count nil stock nil ledger  started nil last nil growth 170 Bulls 0 gold 88825 slotFree true status -1 eligible false -
+ARMY 122 eilhart 10 strength 1=25.00,2=96.67 pistols 8157
+ARMY 1086 eilhart 20 strength 1=20.00,2=100.00 pistols 8138
+
+K26 nearby-without turn 13 nil count nil stock nil ledger  started nil last nil growth 140 Bulls 0 gold 88013 slotFree true status -1 eligible false -
+ARMY 122 eilhart 10 strength 1=35.00,2=100.00 pistols 8157
+ARMY 1086 eilhart 20 strength 1=30.00,2=100.00 pistols 8138

@@ -1,0 +1,11 @@
+BORDER false true false
+SEARCH 13 altdorf rolls 0 selected nil
+BORDER true true false
+SEARCH 12 altdorf rolls 0 selected nil
+SEARCH 13 altdorf rolls 1 selected wh3_main_combi_region_altdorf
+SEARCH 13 eilhart rolls 0 selected nil
+SEARCH 13 altdorf,marienburg rolls 1 selected wh3_main_combi_region_altdorf
+SEARCH 13 altdorf,marienburg rolls 1 selected nil
+SEARCH 13 altdorf,marienburg rolls 0 selected nil
+SITE wh3_main_combi_region_altdorf bell bell10 0
+SEARCH 13 altdorf rolls 0 selected nil

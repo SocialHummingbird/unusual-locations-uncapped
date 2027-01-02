@@ -28,7 +28,7 @@ def description(copy):
             yield '<p>' + text + '</p>'
 
 
-RELEASE = "r2.11"
+RELEASE = "r2.12"
 PILOT = "r2.8"  # Last four-regiment gallery
 OVERHAUL = "r2.7"
 CAPTURES = HERE.parent / "preview/evidence/vanilla-pilot"

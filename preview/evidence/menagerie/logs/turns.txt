@@ -1,0 +1,34 @@
+MENAGERIE legacy turn 10 gold 83366 net 1743 gdp 420 growth 30 control 26 status 1 site zoo started 9 last 10 paid 10 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=0
+MENAGERIE control--50 turn 10 gold 83366 net 1743 gdp 420 growth 30 control -50 status 1 site zoo started 9 last 10 paid 10 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=10
+MENAGERIE control--51 turn 10 gold 83366 net 1743 gdp 420 growth 30 control -51 status 1 site zoo started 9 last 10 paid 10 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=25
+MENAGERIE control--1 turn 10 gold 83366 net 1743 gdp 420 growth 30 control -1 status 1 site zoo started 9 last 10 paid 10 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=10
+MENAGERIE control-0 turn 10 gold 83366 net 1743 gdp 420 growth 30 control 0 status 1 site zoo started 9 last 10 paid 10 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=0
+MENAGERIE turn10-ready turn 10 gold 83366 net 1743 gdp 420 growth 30 control 25 status 1 site zoo started 9 last 10 paid 10 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=0
+MENAGERIE turn11 turn 11 gold 85309 net 1743 gdp 420 growth 30 control 30 status 1 site zoo started 9 last 11 paid 11 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=0
+MENAGERIE turn12 turn 12 gold 87252 net 1743 gdp 420 growth 30 control 35 status 1 site zoo started 9 last 12 paid 12 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=0
+MENAGERIE pre-roll turn 12 gold 87252 net 1743 gdp 420 growth 30 control 35 status 1 site zoo started 9 last 12 paid 12 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=0
+ARTIFICIAL24 13 control 0 rolls 0 gold-before 88995 gold-after 89195 delta 200 true nil
+MENAGERIE rolled0 turn 13 gold 89195 net 1743 gdp 420 growth 30 control 0 status 1 site zoo started 9 last 13 paid 13 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=0
+ROLL24 14 control -1 chance 10 real false staged false gold 91138
+ARTIFICIAL24 14 control -1 rolls 1 gold-before 90938 gold-after 91138 delta 200 true nil
+MENAGERIE rolled-1 turn 14 gold 91138 net 1743 gdp 420 growth 25 control -1 status 1 site zoo started 9 last 14 paid 14 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=10
+ROLL24 15 control -50 chance 10 real false staged false gold 93081
+ARTIFICIAL24 15 control -50 rolls 1 gold-before 92881 gold-after 93081 delta 200 true nil
+MENAGERIE rolled-50 turn 15 gold 93081 net 1743 gdp 420 growth 25 control -50 status 1 site zoo started 9 last 15 paid 15 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=10
+ROLL24 16 control -51 chance 25 real false staged true gold 95024
+ARTIFICIAL24 16 control -51 rolls 1 gold-before 94824 gold-after 95024 delta 200 true nil
+MENAGERIE encounter turn 16 gold 95024 net 1743 gdp 420 growth 55 control -51 status -1 site nil started nil last nil paid nil defenders 0 0 0 hunt 946 tamer 0
+HOST24 wh3_dlc26_def_dark_elves_invasion true wh_main_emp_empire wh3_main_combi_region_altdorf
+TARGET24 1072 wh2_dlc14_def_high_beastmaster wh2_dlc14_def_cha_high_beastmaster_0 wh2_main_def_inf_dreadspears_0 wh2_main_def_inf_dreadspears_0 wh2_main_def_inf_dreadspears_0 wh2_main_def_inf_dreadspears_0 wh2_dlc10_def_mon_feral_manticore_0 wh2_main_lzd_mon_carnosaur_0 wh2_main_def_mon_war_hydra

@@ -90,7 +90,7 @@ local function start(kind, region, marker)
     progress(s, region)
     batch.start(s, region)
     third.start(s, region)
-    fourth.sync(s, region)
+    fourth.sync(s, region, true)
     fifth.start(s, region)
     sixth.start(s, region)
     seventh.start(s, region)
@@ -113,7 +113,8 @@ local function active(s)
     local region = cm:get_region(s.key)
     if region and not region:is_null_interface() and not region:is_abandoned()
         and region:owning_faction():name() == s.owner and state().sites[s.key] == s
-        and MINOR_CULT_REGIONS[s.key] == s.marker and site_building(region) == "ulu_" .. s.phase .. "_1" then
+        and MINOR_CULT_REGIONS[s.key] == s.marker
+        and (s.phase == "breach" and vacant(s.key) or site_building(region) == "ulu_" .. s.phase .. "_1") then
         return region
     end
 end
@@ -148,13 +149,19 @@ local garrisons = {muster=true, company=true, launcher=true, coach=true, retinue
 -- includes its units in armed_citizenry_army() until a building changes.
 -- Use the shrine's empty garrison and zero passive effects to force one
 -- recount. No reveal, registration, incident, reward or discovery roll.
-local function recount(key)
+local function recount(key, refresh_income)
     local region = cm:get_region(key)
     if not region or region:is_null_interface() or region:is_abandoned()
         or MINOR_CULT_REGIONS[key] or not vacant(key) then return end
     local cqi = cm:get_faction(owner):command_queue_index()
     cm:add_foreign_slot_set_to_region_for_faction(cqi, region:cqi(), slots.stromfels)
     if site_building(region) == "ulu_stromfels_1" then
+        -- Removing the Prophet through the UI also leaves the old GDP cached.
+        -- Reapply this empty building once so the collection ends immediately.
+        if refresh_income then
+            local slot = region:foreign_slot_manager_for_faction(owner):slots():item_at(0)
+            cm:foreign_slot_instantly_upgrade_building(slot, "ulu_stromfels_1")
+        end
         cm:remove_faction_foreign_slots_from_region(cqi, region:cqi())
     end
 end
@@ -174,7 +181,7 @@ local function forget(s)
     local data = catalogue[s.kind].saved_data
     if data.region_key == s.key then retire(data) end
     if (garrisons[s.phase] or fourth.garrisons[s.kind] or sixth.guards[s.phase]) and not changing[s.key] and vacant(s.key) then
-        cm:callback(function() recount(s.key) end, 0.1)
+        cm:callback(function() recount(s.key, s.kind == "prophet") end, 0.1)
     end
     if s.kind == "crown" or s.kind == "exchange" or s.phase == "company" then
         refresh_province(cm:get_region(s.key))
@@ -202,7 +209,7 @@ local function close(s)
     local region = active(s)
     if not region then return false end
     changing[s.key] = true
-    local ok = remove(region)
+    local ok = s.phase == "breach" or remove(region)
     if ok then forget(s) end
     changing[s.key] = nil
     return ok
@@ -223,12 +230,18 @@ local function transform(s, phase)
     local region = active(s)
     if not region then return false end
     changing[s.key] = true
-    local ok = remove(region) and put(region, phase)
+    -- The tower has fallen. Reserve the site through the defence without
+    -- leaving a building the player could still pay to demolish.
+    local ok = (s.phase == "breach" or remove(region)) and (phase == "breach" or put(region, phase))
     if ok then
         cleanup(s)
+        -- The base pack retires an empty slot when its marker equals the
+        -- catalogue key. A pending defence still owns this reservation.
+        if phase == "breach" then s.marker = "mc_ulu_bell_defence"
+        elseif s.phase == "breach" then s.marker = "mc_ulu_bell" end
         s.phase = phase
         batch.train_here(s, region)
-    elseif vacant(s.key) then
+    elseif s.phase ~= "breach" and vacant(s.key) then
         put(region, s.phase)
     end
     changing[s.key] = nil

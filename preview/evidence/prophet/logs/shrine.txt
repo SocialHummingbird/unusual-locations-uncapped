@@ -1,0 +1,22 @@
+CITY32_REMOVED altdorf 368
+CITY32_REMOVED eilhart 42
+CITY32_REMOVED grunburg 84
+CITY32_REMOVED ubersreik 63
+ST32 shrine-reload 10 wh_main_emp_empire order ulu_order_1 control -50 corruption 0 income 44 gold 32412 units 12 flags 4 priest 1 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+GARRISON32 shrine-reload wh_main_emp_cha_warrior_priest_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_main_emp_inf_crossbowmen
+SHRINE32 owned
+GDP32 altdorf 385
+GDP32 eilhart 44
+GDP32 grunburg 88
+GDP32 ubersreik 66
+SHRINE32 divided wh_main_emp_middenland
+GDP32 altdorf 385
+GDP32 eilhart 44
+GDP32 grunburg 80
+GDP32 ubersreik 66
+ST32 shrine-removed 10 wh_main_emp_empire nil false control -50 corruption 0 income 42 gold 32412 units 7 flags 0 priest 0 unbreakable false queued nil nil army nil nil nil slot nil
+SHRINE32 after-recount
+GDP32 altdorf 368
+GDP32 eilhart 42
+GDP32 grunburg 80
+GDP32 ubersreik 63

@@ -12,7 +12,7 @@ You can still only have one at a time. Each type keeps its usual campaign limit,
 
 ## Immortal Empires
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [Download r2.11](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.11) · [View screenshots](workshop/README.md) · [Offline gallery](<dist-preview/Unusual Locations Uncapped Workshop preview.zip>) · [Changelog](CHANGELOG.md) · [Release record](workshop/uncapped_unusual_locations.json)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [Download r2.12](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.12) · [View screenshots](workshop/README.md) · [Offline gallery](<dist-preview/Unusual Locations Uncapped Workshop preview.zip>) · [Changelog](CHANGELOG.md) · [Release record](workshop/uncapped_unusual_locations.json)
 
 There are **71 new Unusual Locations** to discover in Immortal Empires. Twenty-four of them can turn up in any settlement you own with a free slot, whichever race you’re playing.
 
@@ -30,7 +30,7 @@ If the Ogres have been fighting in one of your regions, you may find yourself th
 
 At the start of your turn there’s a 2% chance of an event at the Scrapheap. Each battle in the province adds a percentage point. The Gnoblars don’t much mind who wins.
 
-[![The Red Crown Encampment turns up in Grunburg. The new watch captain has doubled the guard.](https://images.steamusercontent.com/ugc/15772932168056512975/5578FE31902AC56934267978CD7EFBF82ECC9910/)](workshop/r2.11/gallery/site-10.png)
+[![The Red Crown Encampment turns up in Grunburg. The new watch captain has doubled the guard.](https://images.steamusercontent.com/ugc/15772932168056512975/5578FE31902AC56934267978CD7EFBF82ECC9910/)](workshop/r2.12/gallery/site-10.png)
 
 Over in Grunburg, the Red Crown Encampment gives Karl Franz an extra 10% Ambush success chance and a point of Stealth anywhere in Reikland.
 
@@ -75,7 +75,7 @@ The [campaign script](src/script/campaign/mod/uncapped_unusual_locations.lua) ch
 
 ## Building and checking the settlement fix
 
-The [expanded build and test instructions](preview/README.md#building-and-testing) produce the 71-location r2.11 pack, including [The Wretched Wreck](preview/evidence/wreck/README.md). The [archived twenty-location pack](dist-preview/r1/uncapped_unusual_locations.pack) matches the first Workshop release.
+The [expanded build and test instructions](preview/README.md#building-and-testing) produce the 71-location r2.12 pack, including [The Wretched Wreck](preview/evidence/wreck/README.md). The [archived twenty-location pack](dist-preview/r1/uncapped_unusual_locations.pack) matches the first Workshop release.
 
 Run these commands from this directory with Python 3.14 and Lua 5.1.
 

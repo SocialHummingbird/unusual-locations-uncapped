@@ -1,0 +1,11 @@
+Altdorf. Dismantled via the settlement panel.
+dy_cost 1048 985 70 29 250 standard
+button_remove 1119 971 55 55  active
+PENS remove-before 17 altdorf wh_main_emp_empire slotFree false stock 1 due nil siege false false surplus 5 growth 0 rate 0 last 5 over 0 gold 93290 ulu_tunnels[ulu_progress_broods=1,wh_main_effect_province_growth_building=-20]
+FACTORS remove-before 5 0 180 2625 true
+PENS remove-removed 17 altdorf wh_main_emp_empire slotFree true stock nil due nil siege false nil surplus 5 growth 0 rate 0 last nil over nil gold 93040 -
+FACTORS remove-removed 5 0 200 2625 true
+
+Eilhart. Transferred to Middenland.
+PENS site-eilhart 17 eilhart wh_main_emp_empire slotFree false stock 3 due nil siege false false surplus 5 growth 0 rate 0 last 5 over nil gold 93040 ulu_tunnels[ulu_progress_broods=3,wh_main_effect_province_growth_building=-60]
+PENS handed-over 17 eilhart wh_main_emp_middenland slotFree true stock nil due nil siege false nil surplus 0 growth 0 rate 101 last nil over nil gold 37592 -

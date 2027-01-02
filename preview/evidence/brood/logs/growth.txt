@@ -1,0 +1,24 @@
+r2.11. Prepared two broods with the next hatch due on turn 10.
+PENS old-staged 9 altdorf wh_main_emp_empire slotFree false stock 2 due 10 siege false false surplus 2 growth 235 rate 140 last nil over nil gold 81173 ulu_tunnels[ulu_progress_broods=2,wh_main_effect_province_growth_building=-40]
+
+Preview. Ordered, cancelled and later completed the turn with a main settlement upgrade queued in Eilhart.
+PENS due-on-ten 9 altdorf wh_main_emp_empire slotFree false stock 2 due nil siege false false surplus 2 growth 235 rate 140 last 2 over nil gold 81173 ulu_tunnels[ulu_progress_broods=2,wh_main_effect_province_growth_building=-40]
+EV30 BuildingConstructionIssued eilhart 9 1 235 140
+PENS upgrade 9 altdorf wh_main_emp_empire slotFree false stock 2 due nil siege false false surplus 1 growth 235 rate 140 last 1 over nil gold 79173 ulu_tunnels[ulu_progress_broods=2,wh_main_effect_province_growth_building=-40]
+EV30 RegionGainedDevelopmentPoint altdorf 9 2 235 140
+PENS cancel 9 altdorf wh_main_emp_empire slotFree false stock 2 due nil siege false false surplus 2 growth 235 rate 140 last 2 over nil gold 81173 ulu_tunnels[ulu_progress_broods=2,wh_main_effect_province_growth_building=-40]
+PENS still-two 10 altdorf wh_main_emp_empire slotFree false stock 2 due nil siege false false surplus 2 growth 375 rate 140 last 2 over nil gold 82836 ulu_tunnels[ulu_progress_broods=2,wh_main_effect_province_growth_building=-40]
+EV30 BuildingConstructionIssued eilhart 10 1 375 140
+PENS upgrade 10 altdorf wh_main_emp_empire slotFree false stock 2 due nil siege false false surplus 1 growth 375 rate 140 last 1 over nil gold 80836 ulu_tunnels[ulu_progress_broods=2,wh_main_effect_province_growth_building=-40]
+PENS spent-for-real 10 altdorf wh_main_emp_empire slotFree false stock 2 due nil siege false false surplus 1 growth 375 rate 140 last 1 over nil gold 80836 ulu_tunnels[ulu_progress_broods=2,wh_main_effect_province_growth_building=-40]
+EV30 RegionGainedDevelopmentPoint altdorf 10 2 525 130
+PENS natural-check 11 altdorf wh_main_emp_empire slotFree false stock 3 due nil siege false false surplus 2 growth 150 rate 130 last 2 over nil gold 82499 ulu_tunnels[ulu_progress_broods=3,wh_main_effect_province_growth_building=-60]
+
+Staged discovery and Growth checks in Altdorf.
+PENS storm-start 11 altdorf wh_main_emp_empire slotFree false stock 3 due nil siege false false surplus 2 growth 150 rate 130 last 2 over nil gold 82499 ulu_tunnels[ulu_progress_broods=3,wh_main_effect_province_growth_building=-60]
+PENS under 12 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege true true surplus 2 growth 280 rate 190 last 2 over nil gold 84162 ulu_tunnels[ulu_progress_broods=0]
+PENS late 12 altdorf wh_main_emp_empire slotFree false stock 1 due nil siege true true surplus 3 growth 280 rate 170 last 3 over nil gold 84162 ulu_tunnels[ulu_progress_broods=1,wh_main_effect_province_growth_building=-20]
+PENS lifted 12 altdorf wh_main_emp_empire slotFree false stock 1 due nil siege false false surplus 3 growth 280 rate 170 last 3 over nil gold 84162 ulu_tunnels[ulu_progress_broods=1,wh_main_effect_province_growth_building=-20]
+PENS empty 13 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege false false surplus 3 growth 450 rate 190 last 3 over nil gold 85825 ulu_tunnels[ulu_progress_broods=0]
+PENS actual-no-broods 13 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege false false surplus 0 growth 450 rate 190 last 0 over nil gold 85825 ulu_tunnels[ulu_progress_broods=0]
+PENS actual-cap 13 altdorf wh_main_emp_empire slotFree false stock 3 due nil siege false false surplus 5 growth 0 rate 0 last 5 over nil gold 85825 ulu_tunnels[ulu_progress_broods=3,wh_main_effect_province_growth_building=-60]

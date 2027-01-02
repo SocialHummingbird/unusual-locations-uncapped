@@ -1,0 +1,107 @@
+--- discovery ---
+ITEM dy_title 1511 290 400 218 NewState The Sleeping Guardians
+ITEM dy_subtitle 1511 340 380 22 NewState Altdorf
+ITEM dy_details_text 1521 362 360 88 NewState The statues were here before the walls. Every mason swears that yesterday they faced the desert.
+ITEM pic_frame 1510 50 382 216 NewState
+ITEM button_accept 1625 472 56 56 active
+CROP 488x596+1757+40
+
+--- guardians ---
+ICON 717 1037 73 64
+PANEL 791 746 400 385
+TEXT dy_title 791 747 400 46 The Sleeping Guardians 0
+ICON 1506 1037 73 64
+building_info_generic_entry2 791 912 400 53 [[col:green]][[col:yellow]]The Ushabti defend this settlement but cannot sally out.[[/col]][[/col]]
+building_info_generic_entry3 791 965 400 53 [[col:green]][[col:yellow]]An event is triggered when you repel an assault on this settlement.[[/col]][[/col]]
+ROW unit_name Ushabti
+ROW garrison_size 4
+ROW unit_name Ushabti (Great Bows)
+ROW garrison_size 2
+ISSUES []
+CROP 580x475+832+867
+
+--- khemri ---
+ICON 717 1037 73 64
+PANEL 791 682 400 449
+TEXT dy_title 791 683 400 46 The Sleeping Guardians 0
+building_info_generic_entry0 791 848 400 32 [[col:green]][[col:green]]Unit capacity +2 for Ushabti[[/col]][[/col]]
+building_info_generic_entry1 791 880 400 32 [[col:green]][[col:green]]Unit capacity +2 for Ushabti (Great Bows)[[/col]][[/col]]
+building_info_generic_entry2 791 912 400 53 [[col:green]][[col:yellow]]The Ushabti defend this settlement but cannot sally out.[[/col]][[/col]]
+building_info_generic_entry3 791 965 400 53 [[col:green]][[col:yellow]]An event is triggered when you repel an assault on this settlement.[[/col]][[/col]]
+ROW unit_name Ushabti
+ROW garrison_size 4
+ROW unit_name Ushabti (Great Bows)
+ROW garrison_size 2
+ISSUES []
+CROP 580x551+832+791
+
+--- region-khemri ---
+TT dy_title 174 974 340 30 The Sealed Crypt
+TT description_window 174 1004 340 69 Region(s): Khemri
+TT building_info_generic_entry0 174 1073 340 53 [[col:green]]Unit capacity: +2
+TT building_info_generic_entry1 174 1126 340 53 [[col:green]]Unit capacity: +2
+CROP 436x277+187+1128
+
+--- siege ---
+ICON 717 1037 73 64
+PANEL 791 809 400 322
+TEXT dy_title 791 810 400 46 The Silent Crypt 0
+building_info_generic_entry0 791 934 400 32 [[col:green]][[col:green]]Unit capacity +2 for Ushabti[[/col]][[/col]]
+building_info_generic_entry1 791 966 400 32 [[col:green]][[col:green]]Unit capacity +2 for Ushabti (Great Bows)[[/col]][[/col]]
+building_info_generic_entry2 791 998 400 53 [[col:green]][[col:yellow]]The Ushabti will defend against an assault but cannot join a sally.[[/col]][[/col]]
+building_info_generic_entry3 791 1051 400 53 [[col:green]][[col:yellow]]An event is triggered when you repel an assault on this settlement.[[/col]][[/col]]
+ISSUES []
+CROP 580x401+832+941
+
+--- unwalled ---
+ICON 717 1037 73 64
+PANEL 791 926 400 210
+TEXT dy_title 791 927 400 46 The Silent Crypt 0
+building_info_generic_entry2 791 1051 400 53 [[col:red]]Restore the settlement walls to regain the guardians.[[/col]]
+ISSUES []
+CROP 580x270+832+1078
+
+--- woken ---
+ITEM dy_title 1511 290 400 218 NewState The Walls Have Eyes
+ITEM dy_subtitle 1511 340 380 22 NewState Khemri
+ITEM dy_details_text 1521 362 360 109 NewState The statues step down from the parapet. A Tomb Scorpion follows them out of the crypt. All seven will now join your sallies.
+ITEM pic_frame 1510 50 382 216 NewState
+ITEM button_accept 1625 493 56 56 active
+CROP 488x620+1757+40
+
+--- awake ---
+ICON 717 1037 73 64
+PANEL 791 722 400 409
+TEXT dy_title 791 723 400 46 The Awakened Guardians 0
+building_info_generic_entry0 791 868 400 32 [[col:green]][[col:green]]Unit capacity +2 for Ushabti[[/col]][[/col]]
+building_info_generic_entry1 791 900 400 32 [[col:green]][[col:green]]Unit capacity +2 for Ushabti (Great Bows)[[/col]][[/col]]
+building_info_generic_entry2 791 932 400 53 [[col:green]][[col:green]]The guardians also join sallies while this settlement has walls.[[/col]][[/col]]
+ROW unit_name Ushabti
+ROW garrison_size 4
+ROW unit_name Ushabti (Great Bows)
+ROW garrison_size 2
+ROW unit_name Tomb Scorpion
+ROW garrison_size 1
+ISSUES []
+CROP 580x504+832+838
+
+--- awake-cost ---
+dy_cost 1144 1093 70 29 625 standard
+button_remove 1215 1079 55 55  active
+ICON 717 1037 73 64
+CROP 715x178+811+1188
+
+--- empire-awake ---
+ICON 717 1037 73 64
+PANEL 791 786 400 345
+TEXT dy_title 791 787 400 46 The Awakened Guardians 0
+ICON 1506 1037 73 64
+building_info_generic_entry2 791 932 400 53 [[col:green]][[col:green]]The guardians also join sallies while this settlement has walls.[[/col]][[/col]]
+ROW unit_name Ushabti
+ROW garrison_size 4
+ROW unit_name Ushabti (Great Bows)
+ROW garrison_size 2
+ROW unit_name Tomb Scorpion
+ROW garrison_size 1
+ISSUES []
+CROP 580x428+832+914

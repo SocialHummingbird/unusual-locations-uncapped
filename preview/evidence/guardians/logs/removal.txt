@@ -1,0 +1,23 @@
+G29 initial-cost-before 2 wh2_dlc09_tmb_khemri khemri guardians false wall true breach 0 siege false garrison 5/2/0 total 20 caps 4/3/0 free 4/3/0 gold 7763 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+dy_cost 1048 985 70 29 625 standard
+button_remove 1119 971 55 55  active
+G29 initial-cost-removed 2 wh2_dlc09_tmb_khemri khemri - false wall true breach 0 siege false garrison 1/0/0 total 15 caps 2/1/0 free 2/1/0 gold 7138 slotFree true -
+
+G29 awake-cost-before 5 wh2_dlc09_tmb_khemri khemri awake true wall true breach 2 siege false garrison 5/2/1 total 20 caps 4/3/0 free 4/3/0 gold 10214 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+dy_cost 1048 985 70 29 625 standard
+button_remove 1119 971 55 55  active
+G29 awake-cost-removed 5 wh2_dlc09_tmb_khemri khemri - false wall true breach 2 siege false garrison 1/0/0 total 15 caps 2/1/0 free 2/1/0 gold 9589 slotFree true -
+
+G29 silent-cost-before 5 wh2_dlc09_tmb_khemri khemri silent false wall false breach 2 siege false garrison 0/0/0 total 7 caps 2/1/0 free 2/1/0 gold 9589 slotFree false -
+dy_cost 937 985 70 29 625 standard
+button_remove 1008 971 55 55  active
+G29 silent-cost-removed 5 wh2_dlc09_tmb_khemri khemri - false wall false breach 2 siege false garrison 0/0/0 total 7 caps 2/1/0 free 2/1/0 gold 8964 slotFree true -
+
+Region transfers. The campaign also removes native buildings on handover.
+G29 reset 5 wh2_dlc09_tmb_khemri khemri guardians false wall true breach 2 siege false garrison 5/2/0 total 20 caps 4/3/0 free 4/3/0 gold 8964 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 early-later 5 wh2_dlc09_tmb_numas khemri - false wall true breach 2 siege false garrison 1/0/0 total 15 caps 0/0/0 free 0/0/0 gold 5600 slotFree true -
+G29 again 5 wh2_dlc09_tmb_khemri khemri guardians false wall true breach 2 siege false garrison 5/2/0 total 20 caps 2/2/0 free 2/2/0 gold 8964 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 no-walls-before-transfer 5 wh2_dlc09_tmb_khemri khemri silent false wall false breach 2 siege false garrison 0/0/0 total 7 caps 0/0/0 free 0/0/0 gold 8964 slotFree false -
+G29 no-walls-later 5 wh2_dlc09_tmb_numas khemri - false wall false breach 2 siege false garrison 0/0/0 total 7 caps 0/0/0 free 0/0/0 gold 5600 slotFree true -
+G29 awake-sally-clear 4 wh2_dlc09_tmb_khemri khemri awake true wall true breach 0 siege false garrison 5/2/1 total 20 caps 4/3/0 free 4/3/0 gold 9810 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 won-later 4 wh2_dlc09_tmb_numas khemri - false wall true breach 0 siege false garrison 1/0/0 total 15 caps 0/0/0 free 0/0/0 gold 5450 slotFree true -

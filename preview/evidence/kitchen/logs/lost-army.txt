@@ -1,0 +1,38 @@
+A separate Lord hired the next unit. After a scripted loss of his army, another qualifying owner turn resumed cooking. The other branch checks reloading before and after the event.
+
+LORD18 1074 altdorf wh_main_emp_empire
+K26 second-threshold turn 9 regulars count 2 stock 0 ledger 8121,8122 started 8 last 9 growth 130 Bulls 3 gold 82073 slotFree false status 1 eligible false ulu_pantry[ulu_progress_joints=2,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=21.67,2=44.17 pistols 8122
+ARMY 1074 altdorf 2 strength 1=100.00 pistols
+
+K26 second-reward turn 9 regulars count 0 stock 1 ledger 8121,8122 started 8 last 9 growth 130 Bulls 3 gold 82073 slotFree false status 1 eligible false ulu_pantry[ulu_progress_stock=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=21.67,2=44.17 pistols 8122
+ARMY 1074 altdorf 2 strength 1=100.00 pistols
+
+K26 new-force turn 9 regulars count 0 stock 0 ledger 8125,8122 started 8 last 9 growth 130 Bulls 3 gold 82073 slotFree false status 1 eligible false ulu_pantry[wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=21.67,2=44.17 pistols 8122
+ARMY 1074 altdorf 3 strength 1=100.00,2=100.00 pistols 8125
+
+K26 dead-force turn 9 regulars count 0 stock 0 ledger 8125,8122 started 8 last 9 growth 130 Bulls 3 gold 82073 slotFree false status 1 eligible false ulu_pantry[wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=21.67,2=44.17 pistols 8122
+
+K26 after-death turn 9 regulars count 1 stock 0 ledger 8125,8122 started 8 last 9 growth 130 Bulls 3 gold 82073 slotFree false status 1 eligible false ulu_pantry[ulu_progress_joints=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=21.67,2=44.17 pistols 8122
+
+SKIP20 310
+K26 reload-threshold turn 9 regulars count 2 stock 0 ledger 8121,8122 started 8 last 9 growth 130 Bulls 3 gold 82073 slotFree false status 1 eligible false ulu_pantry[ulu_progress_joints=2,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=21.67,2=44.17 pistols 8122
+ARMY 1074 altdorf 2 strength 1=100.00 pistols
+
+K26 pre-event-replayed turn 9 regulars count 0 stock 1 ledger 8121,8122 started 8 last 9 growth 130 Bulls 3 gold 82073 slotFree false status 1 eligible false ulu_pantry[ulu_progress_stock=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=21.67,2=44.17 pistols 8122
+ARMY 1074 altdorf 2 strength 1=100.00 pistols
+
+SKIP20 310
+K26 reload-after-reward turn 9 regulars count 0 stock 1 ledger 8121,8122 started 8 last 9 growth 130 Bulls 3 gold 82073 slotFree false status 1 eligible false ulu_pantry[ulu_progress_stock=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=21.67,2=44.17 pistols 8122
+ARMY 1074 altdorf 2 strength 1=100.00 pistols
+
+K26 post-event-replayed turn 9 regulars count 0 stock 1 ledger 8121,8122 started 8 last 9 growth 130 Bulls 3 gold 82073 slotFree false status 1 eligible false ulu_pantry[ulu_progress_stock=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=21.67,2=44.17 pistols 8122
+ARMY 1074 altdorf 2 strength 1=100.00 pistols

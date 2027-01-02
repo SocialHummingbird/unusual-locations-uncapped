@@ -1,0 +1,28 @@
+Each pair records the treasury before and after clicking Remove. The mobile Priest already recruited at the first Embassy remains in the faction. MANAGER true means the foreign slot manager has gone.
+
+SITE28 embassy-cost-before 12 altdorf embassy 3 tech 3 points 17 lzd 40 emp 0 guard 2 priest 1 gold 86162 pending - - waiting false deployed false ulu_embassy_1 mc_ulu_plaque -
+SITE28 embassy-cost-removed 12 altdorf - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 85787 pending - - waiting false deployed false - - -
+SITE28 initial-cost-before 12 altdorf plaque 0 tech 3 points 57 lzd 0 emp 0 guard 0 priest 1 gold 85787 pending - - waiting false deployed false ulu_plaque_1 mc_ulu_plaque ulu_letters[ulu_progress_learned=0]
+SITE28 initial-cost-removed 12 altdorf - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 85412 pending - - waiting false deployed false - - -
+SITE28 initial-clear 12 altdorf - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 85412 pending - - waiting false deployed false - - -
+MANAGER true
+HOLD28 62 ulu_plaque
+SITE28 decision-cost-before 12 altdorf plaque 3 tech 3 points 57 lzd -30 emp 0 guard 0 priest 1 gold 85412 pending ulu_plaque plaque waiting false deployed false ulu_plaque_1 mc_ulu_plaque ulu_letters[ulu_progress_learned=3,wh2_main_faction_political_diplomacy_mod_technology_lizardmen=-30]
+SITE28 decision-cost-removed 12 altdorf - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 85037 pending - - waiting false deployed false - - -
+SITE28 decision-clear 12 altdorf - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 85037 pending - - waiting false deployed false - - -
+MANAGER true
+BLOCKED28 wh3_dlc24_lzd_lizardmen_invasion wh3_main_combi_region_altdorf 10
+SITE28 delayed-cost-before 12 altdorf plaque 3 tech 3 points 57 lzd -30 emp 0 guard 0 priest 1 gold 85037 pending - - waiting true deployed false ulu_plaque_1 mc_ulu_plaque ulu_letters[ulu_progress_learned=3,wh2_main_faction_political_diplomacy_mod_technology_lizardmen=-30]
+SITE28 delayed-cost-removed 12 altdorf - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 84662 pending - - waiting false deployed false - - -
+SITE28 delayed-clear 12 altdorf - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 84662 pending - - waiting false deployed false - - -
+MANAGER true
+BLOCKED28 wh_main_emp_empire wh3_main_combi_region_altdorf 9
+SITE28 hero-cost-before 12 altdorf embassy 3 tech 3 points 17 lzd 40 emp 0 guard 2 priest 1 gold 84662 pending - - waiting false deployed false ulu_embassy_1 mc_ulu_plaque -
+SITE28 hero-cost-removed 12 altdorf - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 84287 pending - - waiting false deployed false - - -
+SITE28 priest-clear 12 altdorf - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 84287 pending - - waiting false deployed false - - -
+MANAGER true
+HOLD28 62 ulu_plaque
+
+Stolen Plaque after the r2.11 reload, battle and fourth technology
+SITE28 stolen-before 13 altdorf study 3 tech 4 points 57 lzd -60 emp 0 guard 0 priest 1 gold 89318 pending - - waiting false deployed true ulu_study_1 mc_ulu_plaque -
+SITE28 stolen-removed 13 altdorf - - tech 4 points 17 lzd 0 emp 0 guard 0 priest 1 gold 88943 pending - - waiting false deployed false - - -

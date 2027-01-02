@@ -1,5 +1,6 @@
 local function restore()
     dance.restore()
+    fourth.bell_resume()
     third.migrate_losses()
     for key, report in pairs(state().feathers or {}) do common.set_context_value(key, report) end
     -- The previous six entries had no timers or counters. Adopt a surviving
@@ -31,13 +32,20 @@ local function restore()
         if s.kind == "roost" and not s.crowmen then s.crowmen = transform(s, "roost") end
         batch.sync(s, region)
         batch.train_here(s, region)
+        if s.kind == "brood" then third.init_brood(s, region, false) end
         third.sync(s, region)
         fourth.sync(s, region)
+        if s.kind == "bell" then fourth.bell_restore(s, region) end
         fifth.sync(s, region)
         apply_arrears(s, region)
         -- A save can fall between consuming a wagon and the deferred menu.
-        if s.phase == "exchange" and s.request == "exchange" and not s.pending then
-            offer(s, region, "exchange")
+        if not s.pending then
+            if s.phase == "exchange" and s.request == "exchange" then
+                offer(s, region, "exchange")
+            elseif s.kind == "prophet" and s.request == "doom" and s.phase ~= "order"
+                and not s.deployed and not s.must_spawn then
+                offer(s, region, "doom")
+            end
         end
         if s.kind == "crown" or s.kind == "exchange" or s.kind == "lanterns" or s.phase == "company" then
             refresh_province(region)
@@ -88,6 +96,7 @@ cm:add_post_first_tick_callback(function()
         third.pending(cm:model():pending_battle())
         local pb = cm:model():pending_battle()
         dance.pending(pb)
+        fourth.bell_pending(pb)
         if state().field_effects and pb:has_attacker() then refresh_lord(pb:attacker()) end
         if state().field_effects and pb:has_defender() then refresh_lord(pb:defender()) end
     end)
@@ -120,7 +129,7 @@ cm:add_post_first_tick_callback(function()
     listen("ForeignSlotManagerRemovedEvent", function(c) return c:owner():name() == owner end, function(c)
         local key = c:region():name()
         local s = state().sites[key]
-        if s and not changing[key] and vacant(key) then forget(s) end
+        if s and s.phase ~= "breach" and not changing[key] and vacant(key) then forget(s) end
     end)
     listen("RegionFactionChangeEvent", true, function(c)
         local region = c:region()

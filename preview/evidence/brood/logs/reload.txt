@@ -1,0 +1,12 @@
+r2.11. Besieged Altdorf with a late brood.
+PENS old-besieged 10 altdorf wh_main_emp_empire slotFree false stock 1 due 12 siege true true surplus 2 growth 140 rate 160 last nil over nil gold 82836 ulu_tunnels[ulu_progress_broods=1,wh_main_effect_province_growth_building=-20]
+
+Preview. Assault with the original besiegers and one Hellcannon. All 14 values stayed the same.
+HEALTH old-saved 10 1077 8135=74.030174255371,8121=66,8123=90,8124=90,8125=90,8126=90,8127=90,8129=90,8130=90,8131=90,8132=90,8133=90,8134=90
+PENS old-siege 10 altdorf wh_main_emp_empire slotFree false stock 1 due nil siege true true surplus 2 growth 140 rate 160 last 2 over nil gold 82836 ulu_tunnels[ulu_progress_broods=1,wh_main_effect_province_growth_building=-20]
+HEALTH equipped 10 1077 8135=74.030174255371,8121=66,8123=90,8124=90,8125=90,8126=90,8127=90,8129=90,8130=90,8131=90,8132=90,8133=90,8134=90,8136=100
+ORDER29 character_cqi:1077 true wh3_main_combi_region_altdorf true
+HEALTH attacking 10 1077 8135=74.030174255371,8121=66,8123=90,8124=90,8125=90,8126=90,8127=90,8129=90,8130=90,8131=90,8132=90,8133=90,8134=90,8136=100
+PENS after-order 10 altdorf wh_main_emp_empire slotFree false stock 1 due nil siege true true surplus 2 growth 310 rate 170 last 2 over nil gold 82836 ulu_tunnels[ulu_progress_broods=1,wh_main_effect_province_growth_building=-20]
+BATTLE29 scripted wh3_main_combi_region_altdorf true settlement_standard true playerAttacks false playerDefends true won true defenderWon true
+PENS assault-resolved 11 altdorf wh_main_emp_empire slotFree false stock 1 due nil siege false false surplus 2 growth 310 rate 170 last 2 over nil gold 86662 ulu_tunnels[ulu_progress_broods=1,wh_main_effect_province_growth_building=-20]

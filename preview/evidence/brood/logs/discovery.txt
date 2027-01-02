@@ -1,0 +1,10 @@
+Altdorf. Set the existing surplus, then called the normal creation function for a new shed.
+PENS -set-0 11 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege false false surplus 0 growth 310 rate 190 last 0 over nil gold 86662 ulu_tunnels[ulu_progress_broods=0]
+PENS -set-5 11 altdorf wh_main_emp_empire slotFree false stock 3 due nil siege false false surplus 5 growth 0 rate 0 last 5 over nil gold 86662 ulu_tunnels[ulu_progress_broods=3,wh_main_effect_province_growth_building=-60]
+PENS -set-2 11 altdorf wh_main_emp_empire slotFree false stock 2 due nil siege false false surplus 2 growth 0 rate 150 last 2 over nil gold 86662 ulu_tunnels[ulu_progress_broods=2,wh_main_effect_province_growth_building=-40]
+
+Empire Lord with nine units. Requested a Squig Herd and compared the roster, treasury and pens.
+TROOPS empire 11 86662 wh3_main_combi_region_altdorf 122 9 2  source -
+PENS not-grn 11 altdorf wh_main_emp_empire slotFree false stock 2 due nil siege false false surplus 2 growth 0 rate 150 last 2 over nil gold 86662 ulu_tunnels[ulu_progress_broods=2,wh_main_effect_province_growth_building=-40]
+TROOPS non-grn 11 86662 wh3_main_combi_region_altdorf 122 9 2  source -
+PENS no-hire 11 altdorf wh_main_emp_empire slotFree false stock 2 due nil siege false false surplus 2 growth 0 rate 150 last 2 over nil gold 86662 ulu_tunnels[ulu_progress_broods=2,wh_main_effect_province_growth_building=-40]

@@ -68,7 +68,9 @@ def air_support(tables, loc):
         loc["character_trait_levels_colour_text_" + key] = story
         loc["character_trait_levels_explanation_text_" + key] = (
             "Shared a cask of Bugman’s XXXXXX with the troops." if key == "ulu_toast" else
-            "Destroyed the Beastlord’s army and fulfilled a fallen Slayer’s oath." if key == "ulu_hunter" else story
+            "Destroyed the Beastlord’s army and fulfilled a fallen Slayer’s oath." if key == "ulu_hunter" else
+            "Destroyed the missing Beastmaster’s army." if key == "ulu_tamer" else
+            "Recruited in a province with a Pigeon Loft." if key == "ulu_bird" else story
         )
 
     for i, (kind, name, payload, icon, uses, story) in enumerate(STRIKES):
@@ -106,9 +108,9 @@ def air_support(tables, loc):
     for kind, label in {
         "receipts": "+%n gold at the start of your turn",
         "bill": "−%n gold at the start of your turn",
-        "joints": "Joints on the spit %n of 3", "stock": "Maneaters waiting %n",
-        "paid": "Gold collected %n of 2,000", "learned": "Technologies studied %n of 3",
-        "broods": "Broods ready %n of 3", "risk": "Breakout chance %n% per turn",
+        "joints": "Joints roasted %n/3", "stock": "Maneaters (Ogre Pistols) waiting %n",
+        "paid": "Gold collected %n/2,000", "learned": "[[col:yellow]]Technologies completed %n/3[[/col]]",
+        "broods": "Broods ready %n/3", "risk": "[[col:yellow]]%n% chance of an event at the start of your turn.[[/col]]",
     }.items():
         key = "ulu_progress_" + kind
         tables["effects"].append((key, "growth.png", 1, "growth.png", "campaign", kind not in ("bill", "risk")))

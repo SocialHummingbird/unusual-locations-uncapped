@@ -1,0 +1,85 @@
+CASTER 2 3600 1 12 68
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 inactive 1
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 100 71 604 1
+CASTER 2 9700 1 12 68
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 inactive 1
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 100 71 604 1
+CASTER 2 13000 1 12 68
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 active 1
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 100 71 604 1
+CASTER 2 27700 1 13 67
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 hover 1
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 100 71 604 1
+CASTER 2 37000 0.40000000596046 14 66
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 selected 1
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 100 71 604 1
+CASTER 2 37100 0.40000000596046 14 66
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 selected 1
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 100 71 604 1
+CASTER 2 41500 1 15 65
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 selected_inactive 0
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 100 71 604 1
+CASTER 2 42400 1 15 65
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 selected_inactive 0
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 100 71 604 1
+CASTER 2 43300 1 15 65
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 selected_inactive 0
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 100 71 604 1
+CASTER 2 44000 1 15 65
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 selected_inactive 0
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 100 71 604 1
+CASTER 2 45000 1 15 65
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 selected_inactive 0
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 100 71 604 1
+CASTER 2 45900 1 15 65
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 selected_inactive 0
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 100 71 604 1
+CASTER 2 46900 1 15 65
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 selected_inactive 0
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 100 71 604 1
+UNIT 2 1 15 wh2_main_skv_inf_stormvermin_0_summoned 160 71 584 1
+CASTER 2 47800 1 15 65
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 selected_inactive 0
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 100 71 604 0.99755555391312
+UNIT 2 1 15 wh2_main_skv_inf_stormvermin_0_summoned 160 71 585 1
+CASTER 2 48700 1 15 65
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 selected_inactive 0
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 100 71 604 0.99755555391312
+UNIT 2 1 15 wh2_main_skv_inf_stormvermin_0_summoned 160 70 586 1
+CASTER 2 49600 1 15 65
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 selected_inactive 0
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 100 71 604 0.99277776479721
+UNIT 2 1 15 wh2_main_skv_inf_stormvermin_0_summoned 160 70 585 0.99284273386002
+CASTER 2 50500 1 15 65
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 selected_inactive 0
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 100 71 604 0.9901111125946
+UNIT 2 1 15 wh2_main_skv_inf_stormvermin_0_summoned 160 70 585 0.98074597120285
+CASTER 2 51400 1 16 64
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 selected_inactive 0
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 100 72 604 0.9901111125946
+UNIT 2 1 15 wh2_main_skv_inf_stormvermin_0_summoned 160 70 586 0.98074597120285
+summon wh2_main_skv_inf_stormvermin_0_summoned true 158
+CASTER 2 63600 1 17 63
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 inactive 0
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 99 70 606 0.91500002145767
+UNIT 2 1 15 wh2_main_skv_inf_stormvermin_0_summoned 156 71 592 0.91582661867142
+CASTER 2 67600 3 17 63
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 inactive 0
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 97 71 606 0.89088886976242
+UNIT 2 1 15 wh2_main_skv_inf_stormvermin_0_summoned 155 71 594 0.90483868122101
+CASTER 2 85300 3 19 61
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 inactive 0
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 89 72 607 0.76933336257935
+UNIT 2 1 15 wh2_main_skv_inf_stormvermin_0_summoned 148 71 595 0.83901208639145
+CASTER 2 88000 3 19 61
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 inactive 0
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 89 72 607 0.75444442033768
+UNIT 2 1 15 wh2_main_skv_inf_stormvermin_0_summoned 146 72 595 0.82580643892288
+CASTER 2 97000 3 20 60
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 inactive 0
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 84 73 607 0.69522219896317
+UNIT 2 1 15 wh2_main_skv_inf_stormvermin_0_summoned 143 71 595 0.76703631877899
+CASTER 2 99700 3 20 60
+BUTTON button_ability_ulu_seven_thirteenth 2092 907 94 78 inactive 0
+UNIT 1 1 3 wh_main_chs_inf_chaos_warriors_0 84 70 605 0.68244445323944
+UNIT 2 1 15 wh2_main_skv_inf_stormvermin_0_summoned 140 71 597 0.7477822303772

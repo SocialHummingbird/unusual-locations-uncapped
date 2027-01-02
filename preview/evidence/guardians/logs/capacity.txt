@@ -1,0 +1,32 @@
+G29 recruit-control 1 wh2_dlc09_tmb_khemri khemri - false wall true breach 0 siege false garrison 1/0/0 total 15 caps 2/1/0 free 2/1/0 gold 6000 slotFree true -
+CARD wh2_dlc09_tmb_mon_ushabti_0_recruitable cap 859 635 28 18 0/2
+CARD wh2_dlc09_tmb_mon_ushabti_1_recruitable cap 940 635 28 18 0/1
+
+G29 recruit-sleeping 1 wh2_dlc09_tmb_khemri khemri guardians false wall true breach 0 siege false garrison 5/2/0 total 20 caps 4/3/0 free 4/3/0 gold 6000 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+CARD wh2_dlc09_tmb_mon_ushabti_0_recruitable cap 859 635 28 18 0/4
+CARD wh2_dlc09_tmb_mon_ushabti_1_recruitable cap 940 635 28 18 0/3
+
+G29 recruit-awake 3 wh2_dlc09_tmb_khemri khemri awake true wall true breach 0 siege false garrison 5/2/1 total 20 caps 4/3/0 free 4/3/0 gold 8047 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+CARD wh2_dlc09_tmb_mon_ushabti_0_recruitable cap 859 635 28 18 0/4
+CARD wh2_dlc09_tmb_mon_ushabti_1_recruitable cap 940 635 28 18 0/3
+
+G29 before 1 wh2_dlc09_tmb_khemri khemri - false wall true breach 0 siege false garrison 1/0/0 total 15 caps 0/0/0 free 0/0/0 gold 6000 slotFree true -
+G29 training 1 wh2_dlc09_tmb_khemri khemri - false wall true breach 0 siege false garrison 1/0/0 total 15 caps 2/1/0 free 2/1/0 gold 6000 slotFree true -
+G29 breaches 1 wh2_dlc09_tmb_khemri khemri guardians false wall true breach 2 siege false garrison 5/2/0 total 20 caps 4/3/0 free 4/3/0 gold 6000 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 repair 1 wh2_dlc09_tmb_khemri khemri guardians false wall true breach 0 siege false garrison 5/2/0 total 20 caps 4/3/0 free 4/3/0 gold 6000 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 convert 1 wh2_dlc09_tmb_khemri khemri silent false wall false breach 0 siege false garrison 0/0/0 total 7 caps 2/1/0 free 2/1/0 gold 6000 slotFree false -
+G29 walls-rebuilt 1 wh2_dlc09_tmb_khemri khemri guardians false wall true breach 0 siege false garrison 5/2/0 total 20 caps 4/3/0 free 4/3/0 gold 6000 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 begin-siege 2 wh2_dlc09_tmb_khemri khemri silent false wall true breach 0 siege true garrison 1/0/0 total 15 caps 4/3/0 free 4/3/0 gold 6050 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 loaded-tmb-siege 2 wh2_dlc09_tmb_khemri khemri silent false wall true breach 0 siege true garrison 1/0/0 total 15 caps 4/3/0 free 4/3/0 gold 6050 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 before-assault 2 wh2_dlc09_tmb_khemri khemri silent false wall true breach 2 siege true garrison 1/0/0 total 15 caps 4/3/0 free 4/3/0 gold 6050 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 assault 2 wh2_dlc09_tmb_khemri khemri guardians false wall true breach 2 siege true garrison 5/2/0 total 20 caps 4/3/0 free 4/3/0 gold 6050 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 awakened 3 wh2_dlc09_tmb_khemri khemri awake true wall true breach 0 siege false garrison 5/2/1 total 20 caps 4/3/0 free 4/3/0 gold 8047 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 won-breach 3 wh2_dlc09_tmb_khemri khemri awake true wall true breach 3 siege false garrison 5/2/1 total 20 caps 4/3/0 free 4/3/0 gold 8047 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 won-unwalled 3 wh2_dlc09_tmb_khemri khemri silent true wall false breach 3 siege false garrison 0/0/0 total 7 caps 2/1/0 free 2/1/0 gold 8047 slotFree false -
+G29 won-rebuilt 3 wh2_dlc09_tmb_khemri khemri awake true wall true breach 0 siege false garrison 5/2/1 total 20 caps 4/3/0 free 4/3/0 gold 8047 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 after-win 4 wh2_dlc09_tmb_khemri khemri awake true wall true breach 0 siege true garrison 5/2/1 total 20 caps 4/3/0 free 4/3/0 gold 8097 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 loaded-late-siege 4 wh2_dlc09_tmb_khemri khemri awake true wall true breach 0 siege true garrison 5/2/1 total 20 caps 4/3/0 free 4/3/0 gold 8097 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 repeat-clear 5 wh2_dlc09_tmb_khemri khemri awake true wall true breach 0 siege false garrison 5/2/1 total 20 caps 4/3/0 free 4/3/0 gold 10214 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 post-breach 5 wh2_dlc09_tmb_khemri khemri awake true wall true breach 2 siege false garrison 5/2/1 total 20 caps 4/3/0 free 4/3/0 gold 10214 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 post-unwalled 5 wh2_dlc09_tmb_khemri khemri silent true wall false breach 2 siege false garrison 0/0/0 total 7 caps 2/1/0 free 2/1/0 gold 10214 slotFree false -
+G29 post-rebuilt 5 wh2_dlc09_tmb_khemri khemri awake true wall true breach 2 siege false garrison 5/2/1 total 20 caps 4/3/0 free 4/3/0 gold 10214 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]

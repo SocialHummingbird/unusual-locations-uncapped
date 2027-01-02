@@ -1,0 +1,126 @@
+--- discovery ---
+ITEM dy_title 1511 290 400 218 NewState A Misplaced Plaque of the Old Ones
+ITEM dy_subtitle 1511 340 380 22 NewState Altdorf
+ITEM dy_details_text 1521 362 360 109 NewState A merchant has been serving lunch on a tablet of the Old Ones. The scholars have made an extraordinary discovery beneath a ring of gravy.
+ITEM pic_frame 1510 50 382 216 NewState
+ITEM button_accept 1625 493 56 56 active
+CROP 488x620+1757+40
+
+--- plaque ---
+ICON 717 1037 73 64
+PANEL 791 758 400 373
+TEXT dy_title 791 759 400 46 A Misplaced Plaque of the Old Ones 0
+TEXT dy_secondary_title 791 797 400 32 The Gilded Table 0
+TEXT description_window 791 829 400 116 A merchant has been serving lunch on a tablet of the Old Ones. The scholars have made an extraordinary discovery beneath a ring of gravy. 0
+building_info_generic_entry0 791 945 400 53 [[col:green]]Research rate: +40 (settlement owner)[[/col]]
+building_info_generic_entry1 791 998 400 53 [[col:green]][[col:red]]Diplomatic relations −10 with Lizardmen for each technology researched[[/col]][[/col]]
+building_info_generic_entry2 791 1051 400 53 [[col:yellow]]An event is triggered after your faction researches 3 technologies (0/3).[[/col]]
+ISSUES []
+CROP 580x461+832+881
+
+--- one ---
+ICON 717 1037 73 64
+PANEL 791 758 400 373
+TEXT dy_title 791 759 400 46 A Misplaced Plaque of the Old Ones 0
+TEXT dy_secondary_title 791 797 400 32 The Gilded Table 0
+TEXT description_window 791 829 400 116 A merchant has been serving lunch on a tablet of the Old Ones. The scholars have made an extraordinary discovery beneath a ring of gravy. 0
+building_info_generic_entry0 791 945 400 53 [[col:green]]Research rate: +40 (settlement owner)[[/col]]
+building_info_generic_entry1 791 998 400 53 [[col:red]]Diplomatic relations −10 with Lizardmen (a further −10 per technology researched)[[/col]]
+building_info_generic_entry2 791 1051 400 53 [[col:yellow]]An event is triggered after your faction researches 3 technologies (1/3).[[/col]]
+ISSUES []
+CROP 580x461+832+881
+
+--- two ---
+ICON 717 1037 73 64
+PANEL 791 758 400 373
+TEXT dy_title 791 759 400 46 A Misplaced Plaque of the Old Ones 0
+TEXT dy_secondary_title 791 797 400 32 The Gilded Table 0
+TEXT description_window 791 829 400 116 A merchant has been serving lunch on a tablet of the Old Ones. The scholars have made an extraordinary discovery beneath a ring of gravy. 0
+building_info_generic_entry0 791 945 400 53 [[col:green]]Research rate: +40 (settlement owner)[[/col]]
+building_info_generic_entry1 791 998 400 53 [[col:red]]Diplomatic relations −20 with Lizardmen (a further −10 per technology researched)[[/col]]
+building_info_generic_entry2 791 1051 400 53 [[col:yellow]]An event is triggered after your faction researches 3 technologies (2/3).[[/col]]
+ISSUES []
+CROP 580x461+832+881
+
+--- region-plaque ---
+TT dy_title 187 1048 340 30 The Gilded Table
+TT description_window 187 1078 340 69 Region(s): Altdorf
+TT building_info_generic_entry0 187 1147 340 32 [[col:green]][[col:yellow]]Technologies completed 0/3[[/col]][[/col]]
+CROP 436x190+202+1215
+
+--- region-one ---
+TT dy_title 187 995 340 30 The Gilded Table
+TT description_window 187 1025 340 69 Region(s): Altdorf
+TT building_info_generic_entry0 187 1094 340 32 [[col:green]][[col:yellow]]Technologies completed 1/3[[/col]][[/col]]
+TT building_info_generic_entry1 187 1126 340 53 [[col:red]]Diplomatic relations: -10 with Lizardmen[[/col]]
+CROP 436x253+202+1152
+
+--- region-two ---
+TT dy_title 187 995 340 30 The Gilded Table
+TT description_window 187 1025 340 69 Region(s): Altdorf
+TT building_info_generic_entry0 187 1094 340 32 [[col:green]][[col:yellow]]Technologies completed 2/3[[/col]][[/col]]
+TT building_info_generic_entry1 187 1126 340 53 [[col:red]]Diplomatic relations: -20 with Lizardmen[[/col]]
+CROP 436x253+202+1152
+
+--- pending ---
+ICON 717 1037 73 64
+PANEL 791 800 400 331
+TEXT dy_title 791 801 400 46 A Misplaced Plaque of the Old Ones 0
+TEXT dy_secondary_title 791 839 400 32 The Gilded Table 0
+TEXT description_window 791 871 400 116 A merchant has been serving lunch on a tablet of the Old Ones. The scholars have made an extraordinary discovery beneath a ring of gravy. 0
+building_info_generic_entry0 791 987 400 53 [[col:green]]Research rate: +40 (settlement owner)[[/col]]
+building_info_generic_entry1 791 1040 400 32 [[col:red]]Diplomatic relations −30 with Lizardmen[[/col]]
+building_info_generic_entry2 791 1072 400 32 [[col:yellow]]A decision awaits you[[/col]]
+ISSUES []
+CROP 580x412+832+930
+
+--- region-pending ---
+TT dy_title 187 995 340 30 The Gilded Table
+TT description_window 187 1025 340 69 Region(s): Altdorf
+TT building_info_generic_entry0 187 1094 340 32 [[col:green]][[col:yellow]]Technologies completed 3/3[[/col]][[/col]]
+TT building_info_generic_entry1 187 1126 340 53 [[col:red]]Diplomatic relations: -30 with Lizardmen[[/col]]
+CROP 436x253+202+1152
+
+--- choice ---
+ITEM button_txt 878 265 420 51 active The Great Plan, Upside Down
+ITEM pic_frame 897 324 382 216 NewState
+ITEM dy_details_text 838 555 500 180 MainState
+ITEM button_txt 675 746 325 51 active Give back the plaque
+ITEM CcoCampaignPayloadInfoEntry1878773520 638 787 418 120 default [[col:green]]Lose the research bonus. The Skink Embassy replaces the penalty with +40 diplomatic relations with Lizardmen and adds 2 Chameleon Skinks to the garrison. A Skink Priest (Heavens) joins your faction.[[/col]]
+ITEM button_txt 1175 746 325 51 active We are still reading it
+ITEM CcoCampaignPayloadInfoEntry3380377072 1138 787 418 140 default [[col:green]]Keep Research rate +40. A hostile Saurus Oldblood arrives with 6 Saurus Warriors (Shields), 2 Chameleon Skinks and 2 Stegadons. The penalty to relations with Lizardmen becomes −60 and stays after victory.[[/col]]
+CROP 1290x827+635+297
+
+--- embassy ---
+ICON 717 1037 73 64
+PANEL 791 832 400 299
+TEXT dy_title 791 833 400 46 Skink Embassy 0
+TEXT dy_secondary_title 791 871 400 32 The Gilded Table 0
+TEXT description_window 791 903 400 95 The Skinks have accepted the apology. They have yet to return the merchant’s best tablecloth. 0
+building_info_generic_entry0 791 998 400 53 [[col:green]]Diplomatic relations: +40 with Lizardmen (settlement owner)[[/col]]
+ROW unit_name Chameleon Skinks
+ROW garrison_size 2
+ISSUES []
+CROP 580x374+832+968
+
+--- blocked ---
+ICON 717 1037 73 64
+PANEL 791 832 400 299
+TEXT dy_title 791 833 400 46 A Misplaced Plaque of the Old Ones 0
+TEXT dy_secondary_title 791 871 400 32 The Gilded Table 0
+TEXT description_window 791 903 400 116 A merchant has been serving lunch on a tablet of the Old Ones. The scholars have made an extraordinary discovery beneath a ring of gravy. 0
+building_info_generic_entry0 791 1019 400 53 [[col:green]]Research rate: +40 (settlement owner)[[/col]]
+building_info_generic_entry1 791 1072 400 32 [[col:red]]Diplomatic relations −30 with Lizardmen[[/col]]
+ISSUES []
+CROP 580x374+832+968
+
+--- study ---
+ICON 717 1037 73 64
+PANEL 791 832 400 299
+TEXT dy_title 791 833 400 46 The Stolen Plaque 0
+TEXT dy_secondary_title 791 871 400 32 The Gilded Table 0
+TEXT description_window 791 903 400 95 The scholars work behind locked doors. A small blue handprint has appeared on the window. 0
+building_info_generic_entry0 791 998 400 53 [[col:red]]Diplomatic relations: -60 with Lizardmen (settlement owner)[[/col]]
+building_info_generic_entry1 791 1051 400 53 [[col:green]]Research rate: +40 (settlement owner)[[/col]]
+ISSUES []
+CROP 580x374+832+968

@@ -1,0 +1,26 @@
+Preview save. The Colossal Squig from the original shed did not count against the replacement shed.
+TROOPS reloaded 1 61000 wh3_main_combi_region_eagle_eyries 144 12 0 wh3_dlc26_grn_mon_colossal_squig@8075,wh3_dlc26_grn_mon_colossal_squig@8077,wh_dlc06_grn_inf_squig_herd_0@8076 source 8077
+PLACE wh3_main_combi_region_eagle_eyries false climate_mountain false
+PENS grn-reload 1 eagle_eyries wh_main_grn_greenskins slotFree false stock 0 due nil siege false false surplus 3 growth 0 rate 30 last 3 over nil gold 61000 ulu_tunnels[ulu_progress_broods=0]
+
+New shed. I cleared the old Colossal Squigs, ordered another one and refilled the pens with test surplus.
+I selected the unit, used the army panel to disband it, then clicked the new order. SUPPLY30 indicates a Colossal Squig still serving.
+TROOPS clear-outsiders 1 61000 wh3_main_combi_region_eagle_eyries 144 10 3 wh_dlc06_grn_inf_squig_herd_0@8076 source -
+TROOPS supplied-after 1 61000 wh3_main_combi_region_eagle_eyries 144 11 0 wh3_dlc26_grn_mon_colossal_squig@8078,wh_dlc06_grn_inf_squig_herd_0@8076 source 8078
+PENS restocked 1 eagle_eyries wh_main_grn_greenskins slotFree false stock 3 due nil siege false false surplus 3 growth 0 rate 4294967296 last 3 over nil gold 61000 ulu_tunnels[ulu_progress_broods=3,wh_main_effect_province_growth_building=-60]
+TROOPS active-card 1 61000 wh3_main_combi_region_eagle_eyries 144 11 3 wh3_dlc26_grn_mon_colossal_squig@8078,wh_dlc06_grn_inf_squig_herd_0@8076 source 8078
+CLICK ^button_disband$ 1 button_disband active 1240 1012
+CLICK ^button_tick$ 1 button_tick active 1032 679
+TROOPS dismissed 1 61000 wh3_main_combi_region_eagle_eyries 144 10 3 wh_dlc06_grn_inf_squig_herd_0@8076 source 8078
+SUPPLY30 false
+ORDER30 ulu_enlist_1 active Squig Herd  ·  1 brood
+ORDER30 ulu_enlist_2 active Colossal Squig  ·  3 broods
+CLICK ^ulu_enlist_2$ 1 ulu_enlist_2 active 919 132
+TROOPS repeat-order 1 61000 wh3_main_combi_region_eagle_eyries 144 11 0 wh3_dlc26_grn_mon_colossal_squig@8079,wh_dlc06_grn_inf_squig_herd_0@8076 source 8079
+PENS repeat-order 1 eagle_eyries wh_main_grn_greenskins slotFree false stock 0 due nil siege false false surplus 3 growth 0 rate 30 last 3 over nil gold 61000 ulu_tunnels[ulu_progress_broods=0]
+
+Three turns with no new surplus and no new broods.
+PENS before-quiet 1 eagle_eyries wh_main_grn_greenskins slotFree false stock 0 due nil siege false false surplus 3 growth 0 rate 30 last 3 over nil gold 61000 ulu_tunnels[ulu_progress_broods=0]
+PENS confirm-quiet-1 2 eagle_eyries wh_main_grn_greenskins slotFree false stock 0 due nil siege false false surplus 3 growth 30 rate 30 last 3 over nil gold 62156 ulu_tunnels[ulu_progress_broods=0]
+PENS confirm-quiet-2 3 eagle_eyries wh_main_grn_greenskins slotFree false stock 0 due nil siege false false surplus 3 growth 60 rate 30 last 3 over nil gold 63312 ulu_tunnels[ulu_progress_broods=0]
+PENS confirm-quiet-3 4 eagle_eyries wh_main_grn_greenskins slotFree false stock 0 due nil siege false false surplus 3 growth 90 rate 30 last 3 over nil gold 64468 ulu_tunnels[ulu_progress_broods=0]

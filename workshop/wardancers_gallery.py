@@ -25,6 +25,20 @@ def build(destination=FOLDER, *, caskguard=False, cairn=False, bellringers=False
     total = 71 if wreck else 70
     if wreck:
         assert bellringers
+        # Use the discovery and tooltip from the same town and UI scale.
+        for n, folder, discovery, tip in (
+            (24, "menagerie/160", "discovery", "zoo"),
+            (25, "loft/160", "discovery", "loft"),
+            (26, "kitchen/160", "discovery", "kitchen"),
+            (27, "toll/160", "discovery", "arrears"),
+            (28, "plaque/160", "discovery", "plaque"),
+            (29, "guardians/160", "discovery", "guardians"),
+            (30, "brood/140", "mine-discovery", "mine"),
+            (31, "bell/160", "discovery13", "start13"),
+            (32, "prophet/160", "discovery", "prophet"),
+        ):
+            source = ROOT / folder
+            revisions[n] = source / (discovery + ".png"), source / (tip + ".png")
         ship = ROOT / "wreck/160"
         revisions[71] = ship / "discovery.png", ship / "wreck.png"
     if bellringers:

@@ -1,0 +1,123 @@
+bell
+TEXT dy_title 695 553 400 47 The Thirteenth Bell 0
+building_info_generic_entry0 695 694 400 31 [[col:green]]Income +585 gold per turn[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry1 695 725 400 49 [[col:green]][[col:green]]Winds of Magic power reserve capacity +13 (own armies in this province)[[/col]][[/col]]
+building_info_generic_entry2 695 774 400 49 [[col:green]][[col:yellow]]Skaven corruption +13 or −13 per turn (this province)[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry3 695 823 400 31 [[col:green]][[col:red]]Skaven corruption +5 per toll[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry4 695 854 400 31 [[col:yellow]]Tolls heard 0/13[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry5 695 885 400 31 [[col:green]][[col:yellow]]A dilemma is triggered on the tenth toll.[[/col]][[/col]]
+building_info_generic_entry6 695 916 400 49 [[col:green]][[col:yellow]]The thirteenth toll requires 100 Skaven corruption and triggers an event.[[/col]][[/col]]
+building_info_generic_entry7 695 965 400 31 [[col:green]][[col:red]]Demolition cost 1,885 gold[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+ISSUES []
+CROP 636x632+789+700
+seven
+TEXT dy_title 695 553 400 47 The Thirteenth Bell 0
+building_info_generic_entry0 695 694 400 31 [[col:green]]Income +910 gold per turn[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry1 695 725 400 49 [[col:green]][[col:green]]Winds of Magic power reserve capacity +13 (own armies in this province)[[/col]][[/col]]
+building_info_generic_entry2 695 774 400 49 [[col:green]][[col:yellow]]Skaven corruption +13 or −13 per turn (this province)[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry3 695 823 400 31 [[col:green]][[col:red]]Skaven corruption +5 per toll[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry4 695 854 400 31 [[col:yellow]]Tolls heard 7/13[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry5 695 885 400 31 [[col:green]][[col:yellow]]A dilemma is triggered on the tenth toll.[[/col]][[/col]]
+building_info_generic_entry6 695 916 400 49 [[col:green]][[col:yellow]]The thirteenth toll requires 100 Skaven corruption and triggers an event.[[/col]][[/col]]
+building_info_generic_entry7 695 965 400 31 [[col:green]][[col:red]]Demolition cost 3,120 gold[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+ISSUES []
+CROP 636x632+789+700
+twelve
+TEXT dy_title 695 615 400 47 The Thirteenth Bell 0
+building_info_generic_entry0 695 756 400 31 [[col:green]]Income +1,287 gold per turn[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry1 695 787 400 49 [[col:green]][[col:green]]Winds of Magic power reserve capacity +13 (own armies in this province)[[/col]][[/col]]
+building_info_generic_entry2 695 836 400 49 [[col:green]][[col:yellow]]Skaven corruption +13 or −13 per turn (this province)[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry4 695 885 400 31 [[col:yellow]]Tolls heard 12/13[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry6 695 916 400 49 [[col:green]][[col:yellow]]The thirteenth toll requires 100 Skaven corruption and triggers an event.[[/col]][[/col]]
+building_info_generic_entry7 695 965 400 31 [[col:green]][[col:red]]Demolition cost 4,147 gold[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+ISSUES []
+CROP 636x552+789+780
+cracked
+TEXT dy_title 695 708 400 47 The Cracked Bell 0
+building_info_generic_entry0 695 849 400 49 [[col:green]][[col:green]]Army ability The Dreaded Thirteenth Spell (1 use per battle when defending this settlement)[[/col]][[/col]]
+building_info_generic_entry1 695 898 400 49 [[col:green]][[col:green]]Winds of Magic power reserve capacity +13 (own armies in this province)[[/col]][[/col]]
+building_info_generic_entry2 695 947 400 49 [[col:green]]Skaven corruption: -13 (local region)[[/col]]
+ISSUES []
+CROP 636x432+789+900
+strokes
+ITEM button_txt 782 235 420 51 active Count the Strokes
+ITEM dy_details_text 742 525 500 180 MainState
+ITEM dy_description 742 568 500 84 MainState The tenth stroke shattered every window in the market square. The townsfolk swear that something beneath the cobbles answered.
+ITEM choice_button 542 716 400 51 active
+ITEM button_txt 579 716 325 51 active Pull down the tower!
+ITEM choice_button 1042 716 400 51 active
+ITEM button_txt 1079 716 325 51 active Let it ring.
+CROP 1416x850+572+289
+defeat-taken
+ITEM dy_title 1319 290 400 218 NewState Who Rang Thirteen?
+ITEM dy_details_text 1329 363 360 64 NewState The streets have split open. A Grey Seer and his vermin now hold the capital.
+CROP 535x625+1680+43
+price45
+dy_cost 1048 985 70 29 1885 standard
+button_remove 1119 971 55 55  active
+CROP 784x196+766+1163
+price70
+dy_cost 1048 985 70 29 3120 standard
+button_remove 1119 971 55 55  active
+CROP 784x196+766+1163
+price99
+dy_cost 1048 985 70 29 4147 standard
+button_remove 1119 971 55 55  active
+CROP 784x196+766+1163
+region-seven
+TT dy_title 188 785 340 31 The Thirteenth Bell
+TT description_window 188 816 340 64 Region(s): Altdorf
+TT building_info_generic_entry0 188 880 340 31 [[col:green]]Demolition cost 3120 gold[[/col]]
+TT building_info_generic_entry1 188 911 340 31 [[col:green]]+910 gold at the start of your turn[[/col]]
+TT building_info_generic_entry2 188 942 340 31 [[col:green]]Skaven corruption 70 of 100[[/col]]
+TT building_info_generic_entry3 188 973 340 31 [[col:green]]Tolls heard 7/13[[/col]]
+TT building_info_generic_entry4 188 1004 340 68 [[col:green]]Winds of Magic power reserve capacity: +13
+CROP 478x410+223+993
+bell-detail1
+TEXT dy_title 695 553 400 47 The Thirteenth Bell 0
+tooltip_default 948 745 421 88 NewState [[img:ui/campaign ui/effect_bundles/income.png]][[/img]] At the start of your turn, gain 13 gold for
+CROP 992x634+788+699
+bell-detail2
+TEXT dy_title 695 553 400 47 The Thirteenth Bell 0
+tooltip_default 948 834 423 88 NewState [[img:ui/campaign ui/effect_bundles/corruption_skaven.png]][[/img]] After income is collected, there
+CROP 994x634+788+699
+bell-detail3
+TEXT dy_title 695 553 400 47 The Thirteenth Bell 0
+tooltip_default 948 779 348 88 NewState [[img:ui/campaign ui/effect_bundles/corruption_skaven.png]][[/img]] Each of the first twelve tolls a
+CROP 898x634+788+699
+bell-detail4
+TEXT dy_title 695 553 400 47 The Thirteenth Bell 0
+tooltip_default 948 772 425 97 NewState Skaven corruption 45/100 Each turn the bell can toll up to three times. Each point of Skaven corrupt
+CROP 997x634+788+699
+bell-detail5
+TEXT dy_title 695 553 400 47 The Thirteenth Bell 0
+tooltip_default 948 902 414 88 NewState [[img:ui/campaign ui/effect_bundles/treasury.png]][[/img]] Demolition costs 1,300 gold plus 13 gold
+CROP 983x634+788+699
+legacy
+ITEM button_txt 782 235 420 51 active Count the Strokes
+ITEM dy_details_text 742 525 500 180 MainState
+ITEM dy_description 742 568 500 84 MainState The tenth stroke shattered every window in the market square. The townsfolk swear that something beneath the cobbles answered.
+ITEM choice_button 542 716 400 51 active
+ITEM button_txt 579 716 325 51 active Pull down the tower!
+ITEM choice_button 1042 716 400 51 active
+ITEM button_txt 1079 716 325 51 active Let it ring.
+CROP 1416x850+572+289
+legacy-kept
+TEXT dy_title 695 584 400 47 The Thirteenth Bell 0
+building_info_generic_entry0 695 725 400 31 [[col:green]]Income +910 gold per turn[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry1 695 756 400 49 [[col:green]][[col:green]]Winds of Magic power reserve capacity +13 (own armies in this province)[[/col]][[/col]]
+building_info_generic_entry2 695 805 400 49 [[col:green]][[col:yellow]]Skaven corruption +13 or −13 per turn (this province)[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry3 695 854 400 31 [[col:green]][[col:red]]Skaven corruption +5 per toll[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry4 695 885 400 31 [[col:yellow]]Tolls heard 11/13[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry6 695 916 400 49 [[col:green]][[col:yellow]]The thirteenth toll requires 100 Skaven corruption and triggers an event.[[/col]][[/col]]
+building_info_generic_entry7 695 965 400 31 [[col:green]][[col:red]]Demolition cost 3,640 gold[[/col]][[/col]][[img:icon_tooltip_available]][[/img]]
+ISSUES []
+CROP 636x592+789+740
+win-cracked
+ITEM dy_title 1319 290 400 218 NewState The Cracked Bell
+ITEM dy_details_text 1329 363 360 176 NewState The Grey Seer is gone. His bell still answers to a sharp blow with a hammer.  Skaven corruption −13 per turn. Winds of Magic power reserve capacity +13 for your armies in this province. The defenders of this settlement can cast The Dreaded Thirteenth Spell once per battle.
+CROP 535x769+1680+43
+silent
+ITEM dy_title 1319 290 400 218 NewState A Quiet Night
+ITEM dy_details_text 1329 363 360 83 NewState No sound from the belfry. Without the taint of the rats, the stones have fallen in on themselves.
+CROP 535x649+1680+43

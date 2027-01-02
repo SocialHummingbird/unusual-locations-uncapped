@@ -1,0 +1,20 @@
+Both settled saves came from r2.11. After the Embassy I recreated the Plaque to save the other answer on the same turn. Its existing Priest predates the second choice. The independent expedition run in campaign.txt has no Priest.
+
+As saved in r2.11
+SITE28 legacy-embassy 12 altdorf embassy 3 tech 3 points 17 lzd 40 emp 0 guard 2 priest 1 gold 86162 pending - - waiting false deployed false ulu_embassy_1 mc_ulu_plaque -
+SITE28 legacy-study 12 altdorf study 3 tech 3 points 57 lzd -60 emp 0 guard 0 priest 1 gold 86162 pending - - waiting false deployed true ulu_study_1 mc_ulu_plaque -
+RAID legacy-study 1086 wh2_main_lzd_saurus_old_blood altdorf wh2_main_lzd_cha_saurus_old_blood_0,wh2_main_lzd_inf_saurus_warriors_1,wh2_main_lzd_inf_saurus_warriors_1,wh2_main_lzd_inf_saurus_warriors_1,wh2_main_lzd_inf_saurus_warriors_1,wh2_main_lzd_inf_saurus_warriors_1,wh2_main_lzd_inf_saurus_warriors_1,wh2_main_lzd_inf_chameleon_skinks_0,wh2_main_lzd_inf_chameleon_skinks_0,wh2_main_lzd_mon_stegadon_1,wh2_main_lzd_mon_stegadon_1
+
+As loaded into the final preview. Recheck repeats turn start after loading. The attack and autoresolve occurred in the game.
+SITE28 load-embassy 12 altdorf embassy 3 tech 3 points 17 lzd 40 emp 0 guard 2 priest 1 gold 86162 pending - - waiting false deployed false ulu_embassy_1 mc_ulu_plaque -
+SITE28 legacy-embassy-recheck 12 altdorf embassy 3 tech 3 points 17 lzd 40 emp 0 guard 2 priest 1 gold 86162 pending - - waiting false deployed false ulu_embassy_1 mc_ulu_plaque -
+SITE28 load-study 12 altdorf study 3 tech 3 points 57 lzd -60 emp 0 guard 0 priest 1 gold 86162 pending - - waiting false deployed true ulu_study_1 mc_ulu_plaque -
+SITE28 legacy-study-recheck 12 altdorf study 3 tech 3 points 57 lzd -60 emp 0 guard 0 priest 1 gold 86162 pending - - waiting false deployed true ulu_study_1 mc_ulu_plaque -
+HOST legacy wh3_dlc24_lzd_lizardmen_invasion true
+RAID legacy 1086 wh2_main_lzd_saurus_old_blood altdorf wh2_main_lzd_cha_saurus_old_blood_0,wh2_main_lzd_inf_saurus_warriors_1,wh2_main_lzd_inf_saurus_warriors_1,wh2_main_lzd_inf_saurus_warriors_1,wh2_main_lzd_inf_saurus_warriors_1,wh2_main_lzd_inf_saurus_warriors_1,wh2_main_lzd_inf_saurus_warriors_1,wh2_main_lzd_inf_chameleon_skinks_0,wh2_main_lzd_inf_chameleon_skinks_0,wh2_main_lzd_mon_stegadon_1,wh2_main_lzd_mon_stegadon_1
+FIGHT true wh3_main_combi_region_altdorf land_ambush true true false
+SITE28 confirmed-victory 12 altdorf study 3 tech 3 points 57 lzd -60 emp 0 guard 0 priest 1 gold 87805 pending - - waiting false deployed true ulu_study_1 mc_ulu_plaque -
+RESEARCH28 13 wh2_dlc13_tech_emp_missile_1
+SITE28 reloaded-complete 13 altdorf study 3 tech 4 points 57 lzd -60 emp 0 guard 0 priest 1 gold 89318 pending - - waiting false deployed true ulu_study_1 mc_ulu_plaque -
+SITE28 stolen-before 13 altdorf study 3 tech 4 points 57 lzd -60 emp 0 guard 0 priest 1 gold 89318 pending - - waiting false deployed true ulu_study_1 mc_ulu_plaque -
+SITE28 stolen-removed 13 altdorf - - tech 4 points 17 lzd 0 emp 0 guard 0 priest 1 gold 88943 pending - - waiting false deployed false - - -

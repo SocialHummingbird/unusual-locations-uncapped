@@ -1,0 +1,76 @@
+Altdorf. Entries 11 and 12 bracket the owner-turn callback. The extra call on turn 11 checks repeat protection.
+LAY25 wh3_main_combi_region_altdorf 1081
+LOFT25 owner-start 11 gold 82065 phase loft status 1 slot-free false start 9 last 10 health 100 siege true ulu_birds[ulu_loft_charge=1]
+BESIEGER25 1081 wh_main_chs_chaos_qb1 80.04 90.00 90.00 90.00 90.00 90.00 90.00 90.00 80.00 80.00 80.00 80.00 80.00 80.00 80.00 80.00 80.00
+ROLL25 11 chance 80 real true staged true
+RESULT25 11 rolls 1 true nil
+LOFT25 after-start 11 gold 82065 phase loft status 1 slot-free false start 9 last 11 health 100 siege true ulu_birds[ulu_loft_charge=1]
+BESIEGER25 1081 wh_main_chs_chaos_qb1 70.04 80.00 80.00 80.00 80.00 80.00 80.00 80.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00
+LOFT25 besieged 11 gold 82065 phase loft status 1 slot-free false start 9 last 11 health 100 siege true ulu_birds[ulu_loft_charge=1]
+BESIEGER25 1081 wh_main_chs_chaos_qb1 70.04 80.00 80.00 80.00 80.00 80.00 80.00 80.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00
+ARMED25 false
+LOFT25 owner-start 11 gold 82065 phase loft status 1 slot-free false start 9 last 11 health 100 siege true ulu_birds[ulu_loft_charge=1]
+BESIEGER25 1081 wh_main_chs_chaos_qb1 70.04 80.00 80.00 80.00 80.00 80.00 80.00 80.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00
+RESULT25 11 rolls 0 true nil
+LOFT25 after-start 11 gold 82065 phase loft status 1 slot-free false start 9 last 11 health 100 siege true ulu_birds[ulu_loft_charge=1]
+BESIEGER25 1081 wh_main_chs_chaos_qb1 70.04 80.00 80.00 80.00 80.00 80.00 80.00 80.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00
+SAVED loft-siege
+LOFT25 saved-siege 11 gold 82065 phase loft status 1 slot-free false start 9 last 11 health 100 siege true ulu_birds[ulu_loft_charge=1]
+BESIEGER25 1081 wh_main_chs_chaos_qb1 70.04 80.00 80.00 80.00 80.00 80.00 80.00 80.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00
+ARMED25 false
+LOFT25 damaged 11 gold 82065 phase loft status 1 slot-free false start 9 last 11 health 75 siege true ulu_birds[ulu_loft_charge=1]
+BESIEGER25 1081 wh_main_chs_chaos_qb1 70.04 80.00 80.00 80.00 80.00 80.00 80.00 80.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00
+LOFT25 owner-start 12 gold 83028 phase loft status 1 slot-free false start 9 last 11 health 75 siege true ulu_birds[ulu_loft_charge=1]
+BESIEGER25 1081 wh_main_chs_chaos_qb1 60.06 70.00 70.00 70.00 70.00 70.00 70.00 70.00 60.00 60.00 60.00 60.00 60.00 60.00 60.00 60.00 60.00
+ROLL25 12 chance 80 real false staged false
+RESULT25 12 rolls 1 true nil
+LOFT25 after-start 12 gold 83028 phase loft status 1 slot-free false start 9 last 12 health 50 siege true ulu_birds[ulu_loft_charge=1]
+BESIEGER25 1081 wh_main_chs_chaos_qb1 60.06 70.00 70.00 70.00 70.00 70.00 70.00 70.00 60.00 60.00 60.00 60.00 60.00 60.00 60.00 60.00 60.00
+LOFT25 lifted 12 gold 83028 phase loft status 1 slot-free false start 9 last 12 health 50 siege false ulu_birds[ulu_loft_charge=1]
+ARMED25 false
+LOFT25 owner-start 13 gold 83825 phase loft status 1 slot-free false start 9 last 12 health 56 siege false ulu_birds[ulu_loft_charge=1]
+RESULT25 13 rolls 0 true nil
+LOFT25 after-start 13 gold 83825 phase loft status 1 slot-free false start 9 last 13 health 56 siege false ulu_birds[ulu_loft_charge=1]
+LOFT25 relieved 13 gold 83825 phase loft status 1 slot-free false start 9 last 13 health 56 siege false ulu_birds[ulu_loft_charge=1]
+
+Separate load from turn 11, same-turn repeat check.
+LOFT25 siege-reload 11 gold 82065 phase loft status 1 slot-free false start 9 last 11 health 100 siege true ulu_birds[ulu_loft_charge=1]
+BESIEGER25 1081 wh_main_chs_chaos_qb1 70.04 80.00 80.00 80.00 80.00 80.00 80.00 80.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00
+ARMED25 false
+LOFT25 owner-start 11 gold 82065 phase loft status 1 slot-free false start 9 last 11 health 100 siege true ulu_birds[ulu_loft_charge=1]
+BESIEGER25 1081 wh_main_chs_chaos_qb1 70.04 80.00 80.00 80.00 80.00 80.00 80.00 80.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00
+RESULT25 11 rolls 0 true nil
+LOFT25 after-start 11 gold 82065 phase loft status 1 slot-free false start 9 last 11 health 100 siege true ulu_birds[ulu_loft_charge=1]
+BESIEGER25 1081 wh_main_chs_chaos_qb1 70.04 80.00 80.00 80.00 80.00 80.00 80.00 80.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00 70.00
+
+Incident
+ITEM dy_title 1319 290 400 218 NewState Return to Sender
+ITEM dy_subtitle 1319 340 380 23 NewState Altdorf
+ITEM dy_details_text 1329 363 360 64 NewState The bird did exactly as it was trained. The main building has suffered 25% damage.
+
+Regional effect
+TT dy_heading_textbox_copy_0 187 707 392 35 The Pigeon Loft
+TT dy_description_textbox_copy_2 187 743 392 66 Region(s): Altdorf
+
+The Pigeon Loft
+TT row_effect_copy_4 187 809 379 49 [[col:green]]Pigeon Bomb (3 per battle)
+(settlement garrison)[[/col]]
+TT header 203 886 364 35 Pigeon Bomb
+TT label_source_type 277 930 121 25 Army ability
+TT label_ability_type 277 954 132 24 [[img:ui/battle ui/ability_icons/icon_spell_bombardment.png]][[/img]]Bombardment
+TT label_num_uses_not_battle 277 978 55 24 Uses: 3
+TT projectile_damage_text 203 1016 190 24 Ranged Damage:
+TT label_projectile_damage_value 398 1016 33 24 100
+TT label_projectile_ap_value 436 1016 75 24 (60%[[img:ui/skins/default/modifier_icon_armour_piercing_ranged.png]][[/img]])
+TT projectile_exp_damage_text 203 1040 190 24 Explosive Damage:
+TT label_projectile_exp_damage_value 398 1040 23 24 50
+TT label_projectile_exp_ap_value 426 1040 75 24 (60%[[img:ui/skins/default/icon_stat_explosive_armour_piercing_damage.png]][[/img]])
+TT num_projectiles_header 203 1064 190 24 Number of projectiles:
+TT label_num_projectiles 398 1064 23 24 15
+TT target_range_label 203 1098 190 24 Range:
+TT duration_label 203 1122 190 24 Duration:
+TT duration_value 398 1122 28 24 12s
+TT cooldown 203 1146 190 24 Cooldown:
+TT cooldown_value 398 1146 28 24 30s
+
+CROP 471x587+212+818

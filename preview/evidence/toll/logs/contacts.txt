@@ -1,0 +1,52 @@
+TOLL verified-160 9 altdorf arrears 1831 gold 81173 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1831]
+TOLL same-turn 9 altdorf arrears 1831 gold 81173 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1831]
+DWARF before wh_main_dwf_dwarfs dead false regions 1 forces 2
+DWARF before wh_main_dwf_karak_norn dead false regions 2 forces 3
+DWARF before wh_main_dwf_karak_ziflin dead false regions 1 forces 2
+LIVING before 3 true
+FALL wh_main_dwf_dwarfs false
+DWARF one-lost wh_main_dwf_dwarfs dead false regions 0 forces 0
+DWARF one-lost wh_main_dwf_karak_norn dead false regions 2 forces 3
+DWARF one-lost wh_main_dwf_karak_ziflin dead false regions 1 forces 2
+LIVING one-lost 3 true
+DWARF one-gone wh_main_dwf_dwarfs dead true regions 0 forces 0
+DWARF one-gone wh_main_dwf_karak_norn dead false regions 2 forces 3
+DWARF one-gone wh_main_dwf_karak_ziflin dead false regions 1 forces 2
+LIVING one-gone 2 true
+TOLL one-gone 9 altdorf arrears 1831 gold 81173 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1831]
+DWARF one-dead wh_main_dwf_dwarfs dead true regions 0 forces 0
+DWARF one-dead wh_main_dwf_karak_norn dead false regions 2 forces 3
+DWARF one-dead wh_main_dwf_karak_ziflin dead false regions 1 forces 2
+LIVING one-dead 2 true
+TOLL two-left-before 9 altdorf arrears 1831 gold 81173 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1831]
+TOLL two-left-after 10 altdorf arrears 1999 gold 82668 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1999]
+DWARF after-income wh_main_dwf_dwarfs dead true regions 0 forces 0
+DWARF after-income wh_main_dwf_karak_norn dead false regions 2 forces 3
+DWARF after-income wh_main_dwf_karak_ziflin dead false regions 1 forces 2
+LIVING after-income 2 true
+FALL wh_main_dwf_karak_norn false
+DWARF last-alive wh_main_dwf_dwarfs dead true regions 0 forces 0
+DWARF last-alive wh_main_dwf_karak_norn dead true regions 0 forces 0
+DWARF last-alive wh_main_dwf_karak_ziflin dead false regions 1 forces 2
+LIVING last-alive 1 true
+TOLL last-alive 10 altdorf arrears 1999 gold 82668 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1999]
+FALL wh_main_dwf_karak_ziflin false
+DWARF all-gone wh_main_dwf_dwarfs dead true regions 0 forces 0
+DWARF all-gone wh_main_dwf_karak_norn dead true regions 0 forces 0
+DWARF all-gone wh_main_dwf_karak_ziflin dead true regions 0 forces 0
+LIVING all-gone 0 false
+TOLL all-gone 10 altdorf arrears 1999 gold 82668 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1999]
+TOLL army-lost-before 10 altdorf arrears 1999 gold 82668 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1999]
+CHANGE 11 wh_main_emp_empire 1999 84212
+TOLL army-lost-FactionTurnStart-wh_main_emp_empire 11 altdorf nil nil gold 86211 income 420 iron 0 guns 0 pending nil nil marker nil -
+TOLL army-lost-after 11 altdorf nil nil gold 86211 income 460 iron 0 guns 0 pending nil nil marker mc_tilean_traders -
+DWARF after-discovery-loss wh_main_dwf_dwarfs dead true regions 0 forces 0
+DWARF after-discovery-loss wh_main_dwf_karak_norn dead true regions 0 forces 0
+DWARF after-discovery-loss wh_main_dwf_karak_ziflin dead true regions 0 forces 0
+LIVING after-discovery-loss 0 false
+ITEM dy_title 1319 290 400 218 NewState An Empty Tollbooth
+ITEM dy_details_text 1329 363 360 64 NewState The collectors have left in a hurry. The clerk has returned every coin they collected.
+VACANT false
+TOLL again 11 altdorf nil nil gold 86211 income 460 iron 0 guns 0 pending nil nil marker mc_tilean_traders -
+REUSE mc_tilean_traders wh3_main_minor_cult_tilean_traders_1
+TOLL occupied-by-vanilla 11 altdorf nil nil gold 86211 income 460 iron 0 guns 0 pending nil nil marker mc_tilean_traders -

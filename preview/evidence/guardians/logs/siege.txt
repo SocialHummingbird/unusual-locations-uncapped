@@ -1,0 +1,13 @@
+Before the repair. A sally won, but the settlement remained silent after the enemy had gone.
+G29 sally-sleeping 2 wh2_dlc09_tmb_khemri khemri silent false wall true breach 0 siege true garrison 1/0/0 total 15 caps 4/3/0 free 4/3/0 gold 6050 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 sally-sleeping-after 2 wh2_dlc09_tmb_khemri khemri silent false wall true breach 0 siege false garrison 1/0/0 total 15 caps 4/3/0 free 4/3/0 gold 7763 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+
+Replaying the same save with the repair.
+G29 sally-fixed 2 wh2_dlc09_tmb_khemri khemri silent false wall true breach 0 siege true garrison 1/0/0 total 15 caps 4/3/0 free 4/3/0 gold 6050 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 sally-fixed-clear 2 wh2_dlc09_tmb_khemri khemri guardians false wall true breach 0 siege false garrison 5/2/0 total 20 caps 4/3/0 free 4/3/0 gold 7763 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 lifted-correct 2 wh2_dlc09_tmb_khemri khemri guardians false wall true breach 0 siege false garrison 5/2/0 total 20 caps 4/3/0 free 4/3/0 gold 7763 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+
+Altdorf. Siege lifted without a battle on the same turn.
+G29 loaded-siege 11 wh_main_emp_empire altdorf silent false wall true breach 0 siege true garrison 0/0/0 total 17 caps 0/0/0 free 0/0/0 gold 82065 slotFree false -
+G29 withdrawal 11 wh_main_emp_empire altdorf silent false wall true breach 0 siege false garrison 0/0/0 total 17 caps 0/0/0 free 0/0/0 gold 82065 slotFree false -
+G29 lifted 11 wh_main_emp_empire altdorf guardians false wall true breach 0 siege false garrison 4/2/0 total 20 caps 0/0/0 free 0/0/0 gold 82065 slotFree false -

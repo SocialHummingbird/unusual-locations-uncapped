@@ -1,0 +1,56 @@
+SHA-256
+Published r2.11 and source used for old saves  21bcc9e0c9968d60a8ca8cd881654cc6e16687550336c19803d0ff210302ad0e
+Local preview before location 30              d453aa1890e56a70f18f563febe6171659bd44c8b904f432faf879ea69120e4e
+Rebuilt preview and campaign test pack        7916de6adfe0ef89e739551b013eae8a5e7eb41dae8c8a29f0c1ef202e326f2c
+
+Compared 393 pack entries. No paths added or removed. Changed entries follow.
+db/building_effects_junction_tables/uncapped_unusual_locations   rows removed 0   rows added 1
+db/cdir_events_incident_option_junctions_tables/uncapped_unusual_locations   rows removed 0   rows added 4
+db/effects_additional_tooltip_details_tables/uncapped_unusual_locations   rows removed 0   rows added 1
+db/effects_tables/uncapped_unusual_locations   rows removed 2   rows added 3
+db/incidents_tables/uncapped_unusual_locations   rows removed 0   rows added 2
+script/campaign/mod/uncapped_unusual_locations.lua
+text/db/uncapped_unusual_locations.loc   14 localisation changes
+  effects_additional_tooltip_details_localised_description_ulu_tip_broods
+  effects_additional_tooltip_details_localised_description_ulu_tip_squig_hire
+  effects_description_ulu_progress_broods
+  effects_description_ulu_tip_appetite
+  effects_description_ulu_tip_broods
+  effects_description_ulu_tip_hatching
+  effects_description_ulu_tip_release
+  effects_description_ulu_tip_squig_hire
+  incidents_localised_description_ulu_intro_brood
+  incidents_localised_description_ulu_loose
+  incidents_localised_description_ulu_loose_three
+  incidents_localised_description_ulu_loose_two
+  incidents_localised_title_ulu_loose_three
+  incidents_localised_title_ulu_loose_two
+
+tests/check.py   17 PASS lines
+
+preview/check_preview.py   526 PASS lines
+PASS  Cattle Shed discovery, pens, recruitment details and three post-siege reports
+PASS  decoded 110 tables and 5731 strings, checked vanilla references
+PASS  zoo honours the turn, requirements and occupied slot
+PASS  loft honours the turn, requirements and occupied slot
+PASS  kitchen honours the turn, requirements and occupied slot
+PASS  arrears honours the turn, requirements and occupied slot
+PASS  plaque honours the turn, requirements and occupied slot
+PASS  guardians honours the turn, requirements and occupied slot
+PASS  brood honours the turn, requirements and occupied slot
+PASS  0 broods, no repeat damage
+PASS  1 broods, no repeat damage
+PASS  2 broods, no repeat damage
+PASS  3 broods, no repeat damage
+PASS  Direct assault hits the hostile attacker once and holds late broods
+PASS  Provincial gains count once, no free brood on a cancellation or an old hatch date
+PASS  Capped Growth, one turn per credit, save at 1874, no banking while full, no charge for failed hires
+PASS  Greenskin brood hiring and owner-specific Doom Diver allowance
+
+workshop/check_gallery.py   79 PASS lines
+PASS  Launcher first, 71 locations, three further buildings and nine battle cards.
+PASS  r2.11 archives, full-resolution battle cards, cover, launcher and Workshop sizes.
+PASS  GitHub gallery, catalogue and campaign guide match the published screenshots.
+
+39 panel and detail crops compared with their full 2560 × 1440 frames at 140% and 160%.
+The gallery pair matches the Black Iron Mine discovery and complete starting tooltip.

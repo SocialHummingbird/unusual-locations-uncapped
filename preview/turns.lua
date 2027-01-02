@@ -179,6 +179,7 @@ end
 local function result(context)
     local pb, data = cm:model():pending_battle(), state()
     dance.completed(pb)
+    fourth.bell_completed(pb)
     if not pb:has_been_fought() or data.counted then return end
     data.counted = true
     seventh.battle(pb)

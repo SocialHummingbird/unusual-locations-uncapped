@@ -1,0 +1,120 @@
+BELL price45-before 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell45 tolls 0 corruption 45 gold 82597 pending nil nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=1885 ulu_progress_receipts=585 ulu_progress_taint=45 ulu_progress_tolls=0 wh3_main_effect_winds_of_magic_pool_cap=13
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 18
+BLD secondary wh_main_emp_barracks_3 17
+BLD secondary wh_main_emp_stables_2 26
+BLD secondary wh_main_emp_forges_3 36
+BLD secondary wh_main_emp_farm_basic_1 23
+HIDDEN wh3_main_rogue_minor_cults
+BELL price45-removed 10 wh3_main_combi_region_altdorf wh_main_emp_empire nil tolls nil corruption 45 gold 80712 pending nil nil raid nil nil nil nil walls true 0 siege false free true battle nil nil marker nil
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 18
+BLD secondary wh_main_emp_barracks_3 17
+BLD secondary wh_main_emp_stables_2 26
+BLD secondary wh_main_emp_forges_3 36
+BLD secondary wh_main_emp_farm_basic_1 23
+BELL price70-before 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell140 tolls 7 corruption 70 gold 80712 pending nil nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=3120 ulu_progress_receipts=910 ulu_progress_taint=70 ulu_progress_tolls=7 wh3_main_effect_winds_of_magic_pool_cap=13
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 18
+BLD secondary wh_main_emp_barracks_3 17
+BLD secondary wh_main_emp_stables_2 26
+BLD secondary wh_main_emp_forges_3 36
+BLD secondary wh_main_emp_farm_basic_1 23
+HIDDEN wh3_main_rogue_minor_cults
+BELL price70-removed 10 wh3_main_combi_region_altdorf wh_main_emp_empire nil tolls nil corruption 70 gold 77592 pending nil nil raid nil nil nil nil walls true 0 siege false free true battle nil nil marker nil
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 18
+BLD secondary wh_main_emp_barracks_3 17
+BLD secondary wh_main_emp_stables_2 26
+BLD secondary wh_main_emp_forges_3 36
+BLD secondary wh_main_emp_farm_basic_1 23
+BELL price99-before 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell219 tolls 12 corruption 99 gold 77592 pending nil true raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=4147 ulu_progress_receipts=1287 ulu_progress_taint=99 ulu_progress_tolls=12 wh3_main_effect_winds_of_magic_pool_cap=13
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 18
+BLD secondary wh_main_emp_barracks_3 17
+BLD secondary wh_main_emp_stables_2 26
+BLD secondary wh_main_emp_forges_3 36
+BLD secondary wh_main_emp_farm_basic_1 23
+HIDDEN wh3_main_rogue_minor_cults
+BELL price99-removed 10 wh3_main_combi_region_altdorf wh_main_emp_empire nil tolls nil corruption 99 gold 73445 pending nil nil raid nil nil nil nil walls true 0 siege false free true battle nil nil marker nil
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 18
+BLD secondary wh_main_emp_barracks_3 17
+BLD secondary wh_main_emp_stables_2 26
+BLD secondary wh_main_emp_forges_3 36
+BLD secondary wh_main_emp_farm_basic_1 23
+WINDS bell 122 wh3_main_combi_region_eilhart wh3_main_combi_province_reikland 113 13
+WINDS bell 1076 wh3_main_combi_region_marienburg wh3_main_combi_province_the_wasteland 100 0
+BELL start10 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell10 tolls 0 corruption 10 gold 40000 pending nil nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=1430 ulu_progress_receipts=130 ulu_progress_taint=10 ulu_progress_tolls=0 wh3_main_effect_winds_of_magic_pool_cap=13
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 1
+BLD secondary wh_main_emp_barracks_3 1
+BLD secondary wh_main_emp_stables_2 1
+BLD secondary wh_main_emp_forges_3 1
+BLD secondary wh_main_emp_farm_basic_1 1
+HIDDEN wh3_main_rogue_minor_cults
+BELL price10-before 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell10 tolls 0 corruption 10 gold 40000 pending nil nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=1430 ulu_progress_receipts=130 ulu_progress_taint=10 ulu_progress_tolls=0 wh3_main_effect_winds_of_magic_pool_cap=13
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 1
+BLD secondary wh_main_emp_barracks_3 1
+BLD secondary wh_main_emp_stables_2 1
+BLD secondary wh_main_emp_forges_3 1
+BLD secondary wh_main_emp_farm_basic_1 1
+HIDDEN wh3_main_rogue_minor_cults
+BELL price10-removed 10 wh3_main_combi_region_altdorf wh_main_emp_empire nil tolls nil corruption 10 gold 38570 pending nil nil raid nil nil nil nil walls true 0 siege false free true battle nil nil marker nil
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 1
+BLD secondary wh_main_emp_barracks_3 1
+BLD secondary wh_main_emp_stables_2 1
+BLD secondary wh_main_emp_forges_3 1
+BLD secondary wh_main_emp_farm_basic_1 1
+WINDS removed 122 wh3_main_combi_region_eilhart wh3_main_combi_province_reikland 100 0
+WINDS removed 1076 wh3_main_combi_region_marienburg wh3_main_combi_province_the_wasteland 100 0
+BELL price10t-before 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell170 tolls 10 corruption 70 gold 38570 pending nil true raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=3510 ulu_progress_receipts=910 ulu_progress_taint=70 ulu_progress_tolls=10 wh3_main_effect_winds_of_magic_pool_cap=13
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 1
+BLD secondary wh_main_emp_barracks_3 1
+BLD secondary wh_main_emp_stables_2 1
+BLD secondary wh_main_emp_forges_3 1
+BLD secondary wh_main_emp_farm_basic_1 1
+HIDDEN wh3_main_rogue_minor_cults
+BELL price10t-removed 10 wh3_main_combi_region_altdorf wh_main_emp_empire nil tolls nil corruption 70 gold 35060 pending nil nil raid nil nil nil nil walls true 0 siege false free true battle nil nil marker nil
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 1
+BLD secondary wh_main_emp_barracks_3 1
+BLD secondary wh_main_emp_stables_2 1
+BLD secondary wh_main_emp_forges_3 1
+BLD secondary wh_main_emp_farm_basic_1 1
+BELL price12t-before 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell220 tolls 12 corruption 100 gold 35060 pending nil true raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=4160 ulu_progress_receipts=1300 ulu_progress_taint=100 ulu_progress_tolls=12 wh3_main_effect_winds_of_magic_pool_cap=13
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 1
+BLD secondary wh_main_emp_barracks_3 1
+BLD secondary wh_main_emp_stables_2 1
+BLD secondary wh_main_emp_forges_3 1
+BLD secondary wh_main_emp_farm_basic_1 1
+HIDDEN wh3_main_rogue_minor_cults
+BELL price12t-removed 10 wh3_main_combi_region_altdorf wh_main_emp_empire nil tolls nil corruption 100 gold 30900 pending nil nil raid nil nil nil nil walls true 0 siege false free true battle nil nil marker nil
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 1
+BLD secondary wh_main_emp_barracks_3 1
+BLD secondary wh_main_emp_stables_2 1
+BLD secondary wh_main_emp_forges_3 1
+BLD secondary wh_main_emp_farm_basic_1 1
+WINDS cracked 122 wh3_main_combi_region_eilhart wh3_main_combi_province_reikland 113 13
+WINDS cracked 1076 wh3_main_combi_region_marienburg wh3_main_combi_province_the_wasteland 100 0
+BELL held 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell177 tolls 9 corruption 87 gold 30900 pending nil nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=3601 ulu_progress_receipts=1131 ulu_progress_taint=87 ulu_progress_tolls=9 wh3_main_effect_winds_of_magic_pool_cap=13
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 1
+BLD secondary wh_main_emp_barracks_3 1
+BLD secondary wh_main_emp_stables_2 1
+BLD secondary wh_main_emp_forges_3 1
+BLD secondary wh_main_emp_farm_basic_1 1
+HIDDEN wh3_main_rogue_minor_cults

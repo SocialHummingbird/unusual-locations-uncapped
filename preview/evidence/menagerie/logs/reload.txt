@@ -1,0 +1,11 @@
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 517 646
+MENAGERIE final-winner turn 16 gold 96172 net 1743 gdp 420 growth 55 control -51 status -1 site kitchen started 16 last nil paid nil defenders 0 0 0 hunt nil tamer 1
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+MENAGERIE reloaded-reused turn 16 gold 95024 net 1743 gdp 420 growth 55 control -51 status -1 site kitchen started 16 last nil paid nil defenders 0 0 0 hunt 946 tamer 0
+TARGET24 1072 wh2_dlc14_def_high_beastmaster wh2_dlc14_def_cha_high_beastmaster_0 wh2_main_def_inf_dreadspears_0 wh2_main_def_inf_dreadspears_0 wh2_main_def_inf_dreadspears_0 wh2_main_def_inf_dreadspears_0 wh2_dlc10_def_mon_feral_manticore_0 wh2_main_lzd_mon_carnosaur_0 wh2_main_def_mon_war_hydra
+TARGET24 1072 wh2_dlc14_def_high_beastmaster wh2_dlc14_def_cha_high_beastmaster_0 wh2_main_def_inf_dreadspears_0 wh2_main_def_inf_dreadspears_0 wh2_main_def_inf_dreadspears_0 wh2_main_def_inf_dreadspears_0 wh2_dlc10_def_mon_feral_manticore_0 wh2_main_lzd_mon_carnosaur_0 wh2_main_def_mon_war_hydra
+attacking wh3_dlc26_def_dark_elves_invasion wh_main_emp_empire true wh3_main_combi_region_altdorf
+RESULT true wh3_main_combi_region_altdorf land_ambush false false true
+MENAGERIE defended turn 16 gold 95024 net 3287 gdp 420 growth 55 control -51 status -1 site kitchen started 16 last nil paid nil defenders 0 0 0 hunt 946 tamer 0
+TARGET24 1072 wh2_dlc14_def_high_beastmaster wh2_dlc14_def_cha_high_beastmaster_0 wh2_main_def_inf_dreadspears_0 wh2_dlc10_def_mon_feral_manticore_0 wh2_main_lzd_mon_carnosaur_0 wh2_main_def_mon_war_hydra

@@ -1,0 +1,18 @@
+MENAGERIE legacy turn 10 gold 83366 net 1743 gdp 420 growth 30 control 26 status 1 site zoo started 9 last 10 paid 10 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=0
+MENAGERIE control--50 turn 10 gold 83366 net 1743 gdp 420 growth 30 control -50 status 1 site zoo started 9 last 10 paid 10 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=10
+MENAGERIE control--51 turn 10 gold 83366 net 1743 gdp 420 growth 30 control -51 status 1 site zoo started 9 last 10 paid 10 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=25
+MENAGERIE control--1 turn 10 gold 83366 net 1743 gdp 420 growth 30 control -1 status 1 site zoo started 9 last 10 paid 10 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=10
+MENAGERIE control-0 turn 10 gold 83366 net 1743 gdp 420 growth 30 control 0 status 1 site zoo started 9 last 10 paid 10 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=0
+MENAGERIE control-26 turn 10 gold 83366 net 1743 gdp 420 growth 30 control 26 status 1 site zoo started 9 last 10 paid 10 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=0
+dy_cost 1144 1093 70 29 500 standard
+button_remove 1215 1079 55 55  active
+MENAGERIE before-demolition turn 10 gold 83366 net 1743 gdp 420 growth 30 control 26 status 1 site zoo started 9 last 10 paid 10 defenders 1 1 1 hunt nil tamer 0
+ulu_menagerie ulu_progress_risk=0
+MENAGERIE after-demolition turn 10 gold 82866 net 1743 gdp 420 growth 70 control 26 status -1 site nil started nil last nil paid nil defenders 0 0 0 hunt nil tamer 0
+MENAGERIE post-demolition-next turn 11 gold 84609 net 1743 gdp 420 growth 70 control 31 status -1 site nil started nil last nil paid nil defenders 0 0 0 hunt nil tamer 0

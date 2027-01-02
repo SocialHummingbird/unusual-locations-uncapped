@@ -1,0 +1,28 @@
+Immortal Empires. The test picked the turn and the result of the chance roll. The mod ran its own search.
+THRESHOLD30 gives the first turn and percentage. FILTER30 gives settlement, climate, capital, Badlands group, Greenskin neighbours and eligibility.
+SEARCH30 gives the turn, forced success or failure, candidate list, roll count and selected settlement.
+The last Black Iron Mine trial marks the slot occupied. Before the second Eilhart trial I gave Blackstone Post to the Scabby Eye.
+The last Eilhart trial leaves the shed in its slot. The development points came from Altdorf.
+
+THRESHOLD30 5 5
+FILTER30 black_iron_mine climate_mountain false false karak_eight_peaks,black_crag,darkhold true
+FILTER30 iron_rock climate_wasteland false false bitterstone_mine,dok_karaz,valayas_sorrow,black_crag,karag_dron true
+FILTER30 barag_dawazbag climate_wasteland false false dok_karaz,karag_dron true
+FILTER30 eilhart climate_temperate false false  false
+FILTER30 middenheim climate_temperate true false the_black_pit false
+SEARCH30 5 true middenheim rolls 0 selected nil
+SEARCH30 5 true eilhart rolls 0 selected nil
+SEARCH30 4 true black_iron_mine,iron_rock,barag_dawazbag rolls 0 selected nil
+SEARCH30 5 false black_iron_mine,iron_rock,barag_dawazbag rolls 1 selected nil
+SEARCH30 5 true black_iron_mine,iron_rock,barag_dawazbag rolls 1 selected wh3_main_combi_region_iron_rock
+SEARCH30 5 true black_iron_mine rolls 1 selected wh3_main_combi_region_black_iron_mine
+SEARCH30 5 true iron_rock rolls 1 selected wh3_main_combi_region_iron_rock
+SEARCH30 5 true barag_dawazbag rolls 1 selected wh3_main_combi_region_barag_dawazbag
+SEARCH30 5 true black_iron_mine rolls 0 selected nil
+SEARCH30 5 true eilhart rolls 1 selected wh3_main_combi_region_eilhart
+PENS new-eilhart 10 eilhart wh_main_emp_empire slotFree false stock 0 due nil siege false false surplus 0 growth 415 rate 195 last 0 over nil gold 84783 ulu_tunnels[ulu_progress_broods=0]
+EV30 RegionGainedDevelopmentPoint altdorf 10 2 415 155
+PENS other-town 10 eilhart wh_main_emp_empire slotFree false stock 2 due nil siege false false surplus 2 growth 415 rate 155 last 2 over nil gold 84783 ulu_tunnels[ulu_progress_broods=2,wh_main_effect_province_growth_building=-40]
+SEARCH30 5 true eilhart rolls 0 selected nil
+PENS placed 10 black_iron_mine wh_main_emp_empire slotFree false stock 2 due nil siege false false surplus 2 growth 0 rate 4294967296 last 2 over nil gold 84783 ulu_tunnels[ulu_progress_broods=2,wh_main_effect_province_growth_building=-40]
+FACTORS mine 2 4294967296 -15 750 false

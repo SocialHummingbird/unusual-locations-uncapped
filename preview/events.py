@@ -138,12 +138,12 @@ DILEMMAS.update({
              ("Send it home unopened", "Rangers’ Rest keeps both guards and the 200 gold per turn. While you own the inn, you can recruit The Caskguard (Bugman’s Rangers) at rank 9.")),
     "arrears": ("arrears", "Eight Centuries in Arrears",
                 "The clerk turns over the final page. Stuck to the back is a receipt for the entire sum. After some muttering he asks whether you have considered employing a bridge guard.",
-                ("Give them the keys", "The toll ends. Keep −50% enemy movement. Two Ironbreakers and an Organ Gun defend the bridge permanently."),
-                ("With interest, if you please", "Receive 4,000 gold. The Free Bridge grants +20% building income and +30% movement for your armies starting here. Enemies cross freely.")),
+                ("Give them the keys", "The Dwarfen Tollhouse adds 2 Ironbreakers and 1 Organ Gun to the garrison. Enemy armies starting their turn in this region keep the −50% movement penalty."),
+                ("With interest, if you please", "Gain 4,000 gold. The Free Bridge gives +20% building income here and +30% movement for your armies starting their turn in this region. Enemies cross freely.")),
     "plaque": ("plaque", "The Great Plan, Upside Down",
                "Three Skinks have turned the table over. One points at a constellation. Another points at your capital. The third is counting the scratches.",
-               ("Give back the plaque", "End the research bonus. An embassy gives +40 relations with Lizardmen and two Chameleon Skinks in the garrison. A Skink Priest (Heavens) joins you."),
-               ("We are still reading it", "Keep +40% research at −60 relations with Lizardmen. A hostile Saurus Oldblood comes to collect with six Saurus Warriors (Shields), two Chameleon Skinks and two Stegadons."))
+               ("Give back the plaque", "Lose the research bonus. The Skink Embassy replaces the penalty with +40 diplomatic relations with Lizardmen and adds 2 Chameleon Skinks to the garrison. A Skink Priest (Heavens) joins your faction."),
+               ("We are still reading it", "Keep Research rate +40. A hostile Saurus Oldblood arrives with 6 Saurus Warriors (Shields), 2 Chameleon Skinks and 2 Stegadons. The penalty to relations with Lizardmen becomes −60 and stays after victory."))
 })
 INCIDENTS.update({
     "quarry": ("cairn", "Finish the Oath", "The tracks end at a Beastlord’s camp. His herd marches on the settlement. Hold the cairn and destroy his army in battle. Your victorious Lord will cause Terror and gain +20 bonus vs Large. Three units of Giant Slayers will take up the watch."),
@@ -152,25 +152,30 @@ INCIDENTS.update({
     "escape": ("zoo", "Feeding the Exhibits", "The ticket booth is empty. The Beastmaster and all three exhibits are at large. Destroy their army to earn Fear and +25 bonus vs Large for your Lord."),
     "tamer": ("zoo", "The Last Ticket", "Your Lord has settled matters with the Beastmaster. What remains of the crowd wants an encore."),
     "misfire": ("loft", "Return to Sender", "The bird did exactly as it was trained. The main building has suffered 25% damage."),
-    "feast": ("kitchen", "Room for One More?", "Three Ogre Bulls have elected to guard the kitchen. They eat 30 growth each turn between them. Further feasts attract Maneaters (Ogre Pistols)."),
-    "dinner": ("kitchen", "The Late Sitting", "A unit of Maneaters (Ogre Pistols) will work for supper. Select a Lord in the region to hire them for free. Normal upkeep applies."),
+    "feast": ("kitchen", "Room for One More?", "The splinter is out. The Ogres are still here. They have volunteered to guard the kitchen in exchange for board.\n\nThe garrison gains 3 units of Ogre Bulls. Growth in this province falls by 30 while the Kitchen remains."),
+    "dinner": ("kitchen", "The Late Sitting", "A unit of Maneaters (Ogre Pistols) will work for supper. Select a Lord in this region with room in the army to hire them for free. Normal upkeep applies.\n\nThe cook can feed 2 units at a time, including those already in service."),
     "receipt": ("arrears", "An Empty Tollbooth", "The collectors have left in a hurry. The clerk has returned every coin they collected."),
     "woken": ("guardians", "The Walls Have Eyes", "The statues step down from the parapet. A Tomb Scorpion follows them out of the crypt. All seven will now join your sallies."),
-    "loose": ("brood", "A Hole in the Cattle Shed", "The gates are open. The herders have counted their Squigs out and fervently hope nobody expects them to count them back in."),
+    **{key: ("brood", "A Hole in the Cattle Shed",
+             "The gates are open. The herders have counted their Squigs out and fervently hope nobody expects them to count them back in.\n\n"
+             f"{n} {'brood' if n == 1 else 'broods'} released. Each unit in the attacking army lost up to {8 * n}% of its full strength.")
+       for n, key in enumerate(("loose", "loose_two", "loose_three"), 1)},
 })
 add_bundles(
     aviation=("region", "Air support"), birds=("region", "The Pigeon Loft"),
     pantry=("region", "The Halfling’s Kitchen"), account=("region", "Bridge account"),
-    letters=("region", "The Skinks’ complaints"), tunnels=("region", "Hungry Squigs"),
-    watch=("region", "The Sleeping Guardians"), crossing=("force", "Crossing the bridge"),
-    contract=("region", "Local recruits"), hangar=("region", "The stranded pilot")
+    bridge_road=("region", "Crossing the bridge"),
+    letters=("region", "The Gilded Table"), tunnels=("region", "Hungry Squigs"),
+    watch=("region", "The Sealed Crypt"), crossing=("force", "Crossing the bridge"),
+    contract=("region", "Local recruits"), hangar=("region", "The stranded pilot"),
+    menagerie=("region", "The Abandoned Menagerie"),
 )
 
 DILEMMAS.update({
     "doom": ("prophet", "The End Is Nigh (Again)",
              "The prophet points north. A rank 30 Chaos Lord marches to raze this town with 6 Chosen, 4 Chaos Warriors (Halberds), 4 Chaos Knights, 2 Chaos Spawn, 2 Hellcannons and a Dragon Ogre Shaggoth. Or so he says.",
-             ("The doom was imagined", "Dismiss the prophet and his followers. The site closes safely."),
-             ("The doom is real", "Fight the invasion. Hold the town and destroy the host for a Shrine to Order, trade goods, a priest, +5 Control, +5 Untainted, +5% provincial income and +10 relations with uncorrupted factions.")),
+             ("The doom was imagined", "The Prophet and his followers leave. The collections cease."),
+             ("The doom is real", "8 Flagellants defend the town. The garrison is Unbreakable until the invasion ends. Destroy the army and keep the town to found a Shrine to Order (+5 Control, −5 corruption, +5% provincial building income, +10 relations with factions that favour no corruption, trade goods and a Warrior Priest).")),
     "hatch": ("nest", "Still Warm",
               "The Orcs have brought three saddles. The eldest Wyvern has already eaten a rider. Two will stay here either way, producing 6 Exotic Animals at the cost of 30 growth and 6 Control.",
               ("Keep the eyrie", "Flying units recruited locally gain +25% charge bonus. Lords recruited in this province grant +20% Speed to flying units in their army."),
@@ -195,7 +200,7 @@ DILEMMAS.update({
               ("Arm the rescuers", "Clear the market. Gain three recruitment slots for Stirland’s Revenge. The Lord recovers 30% movement after their first victory on each of your turns.")),
 })
 INCIDENTS.update({
-    "warning": ("bell", "Count the Strokes", "At least ten tolls. The thirteenth can sound at 100 Skaven corruption and cost you the capital as soon as next turn. Demolish the tower or drive corruption to zero."),
+    "warning": ("bell", "Count the Strokes", "The tenth stroke shattered every window in the market square."),
     "silence": ("bell", "A Quiet Night", "No sound from the belfry. Without the taint of the rats, the stones have fallen in on themselves."),
     "thirteen": ("bell", "Who Rang Thirteen?", "The streets have split open. A Grey Seer and his vermin now hold the capital."),
     "shrine": ("prophet", "See You Next Tuesday", "The survivors have raised a Shrine to Order where the preacher stood. A Warrior Priest keeps watch with four Flagellants."),
@@ -387,3 +392,22 @@ for _key, _enemy in (("chaos", "Warriors of Chaos and Daemons"), ("nagash", "Und
 add_bundles(loec_watch=("region", "The Last Dance"), loec_defence=("force", "The Last Dance"),
             loec_victory=("faction", "Loec’s Encore"))
 add_bundles(caskguard=("faction", "Rangers’ Rest"), bellringers=("faction", "Gyrocopter Landing Ground"))
+
+DILEMMAS["strokes"] = (
+    "bell", "Count the Strokes",
+    "The tenth stroke shattered every window in the market square. The townsfolk swear that something beneath the cobbles answered.",
+    ("Pull down the tower!", "Remove the Bell free of charge. Every other building in the settlement loses 50% of its maximum health, except the main settlement building."),
+    ("Let it ring.", "Keep the Bell, its income, Winds of Magic bonus and current tolls. The bell can ring again next turn. You can still pay to demolish the tower."),
+)
+INCIDENTS.update({
+    "bell_assault": ("bell", "The Thirteenth Toll",
+               "The tower vanishes into a pit. From the darkness below comes the sound of thirteen thousand claws on stone.\n\n"
+               "A Grey Seer leads a Skaven assault on {{CcoCampaignEventIncident:FirstTargetName}}. Defend the settlement!"),
+    "cracked": ("bell", "The Cracked Bell",
+                "The Grey Seer is gone. His bell still answers to a sharp blow with a hammer.\n\n"
+                "Skaven corruption −13 per turn. Winds of Magic power reserve capacity +13 for your armies in this province. "
+                "The defenders of this settlement can cast The Dreaded Thirteenth Spell once per battle."),
+    "scattered_rats": ("bell", "Back to the Tunnels",
+                       "The scratching beneath the streets has stopped. Only a hole in the cobbles marks the spot where the tower stood."),
+})
+add_bundles(cracked=("force", "The Cracked Bell"), shard=("region", "The Cracked Bell"))

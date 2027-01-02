@@ -1,0 +1,12 @@
+Source and loaded records from the same saves.
+r2.11 SHA-256  21bcc9e0c9968d60a8ca8cd881654cc6e16687550336c19803d0ff210302ad0e
+Preview SHA-256  d453aa1890e56a70f18f563febe6171659bd44c8b904f432faf879ea69120e4e
+
+G29 saved-sleep 1 wh3_dlc29_nag_host_of_nagash black_pyramid_of_nagash guardians false wall true breach 0 siege false garrison 4/2/0 total 20 caps 1/1/1 free 1/1/1 gold 6000 slotFree false -
+G29 loaded-sleep 1 wh3_dlc29_nag_host_of_nagash black_pyramid_of_nagash guardians false wall true breach 0 siege false garrison 4/2/0 total 20 caps 1/1/1 free 1/1/1 gold 6000 slotFree false -
+
+G29 saved-siege 11 wh_main_emp_empire altdorf silent false wall true breach 0 siege true garrison 0/0/0 total 17 caps 0/0/0 free 0/0/0 gold 82065 slotFree false -
+G29 loaded-siege 11 wh_main_emp_empire altdorf silent false wall true breach 0 siege true garrison 0/0/0 total 17 caps 0/0/0 free 0/0/0 gold 82065 slotFree false -
+
+G29 saved-oldwin 13 wh_main_emp_empire altdorf awake true wall true breach 0 siege false garrison 4/2/1 total 20 caps 0/0/0 free 0/0/0 gold 84973 slotFree false -
+G29 loaded-oldwin 13 wh_main_emp_empire altdorf awake true wall true breach 0 siege false garrison 4/2/1 total 20 caps 0/0/0 free 0/0/0 gold 84973 slotFree false -

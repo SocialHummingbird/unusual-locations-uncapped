@@ -1,0 +1,21 @@
+Staged ownership and war. The player chose Sack after winning an autoresolved assault.
+The last three columns are ulu_bird points for the two Priests and Captain in that order.
+TRANSFER25 wh3_main_combi_region_grunburg wh_main_emp_middenland 3 true
+ACTUAL25 created 9 wh3_main_combi_region_grunburg wh_main_emp_middenland loft wh_main_emp_middenland status 1 free false garrison ulu_birds[ulu_loft_charge=1] flag mc_ulu_loft traits 0 1 1
+ACTUAL25 check 9 wh3_main_combi_region_grunburg wh_main_emp_middenland loft wh_main_emp_middenland status 1 free false garrison ulu_birds[ulu_loft_charge=1] flag mc_ulu_loft traits 0 1 1
+ACTUAL25 before 9 wh3_main_combi_region_grunburg wh_main_emp_middenland loft wh_main_emp_middenland status 1 free false garrison ulu_birds[ulu_loft_charge=1] flag mc_ulu_loft traits 0 1 1
+SACK_ORDER25 122 550 615 1081 wh3_main_combi_region_grunburg
+ACTUAL25 resolved 9 wh3_main_combi_region_grunburg wh_main_emp_middenland loft wh_main_emp_middenland status 1 free false garrison ulu_birds[ulu_loft_charge=1] flag mc_ulu_loft traits 0 1 1
+dy_option 477 1074 198 30 active Occupy
+dy_option 754 1074 198 30 active Loot & Occupy
+dy_option 1031 1074 198 30 active Sack
+dy_option 1308 1074 198 30 active Raze
+ACTUAL25 choice 9 wh3_main_combi_region_grunburg wh_main_emp_middenland loft wh_main_emp_middenland status 1 free false garrison ulu_birds[ulu_loft_charge=1] flag mc_ulu_loft traits 0 1 1
+dy_option 477 1074 198 30 active Occupy
+dy_option 754 1074 198 30 active Loot & Occupy
+dy_option 1031 1074 198 30 active Sack
+dy_option 1308 1074 198 30 active Raze
+SACK_EVENT25 wh3_main_combi_region_grunburg 122 wh_main_emp_empire
+ACTUAL25 listener 9 wh3_main_combi_region_grunburg wh_main_emp_middenland nil nil status -1 free true garrison - flag nil traits 0 1 1
+ACTUAL25 after 9 wh3_main_combi_region_grunburg wh_main_emp_middenland nil nil status -1 free true garrison - flag nil traits 0 1 1
+after wh_main_emp_middenland - true 85459

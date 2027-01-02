@@ -1,0 +1,18 @@
+SITE wh3_main_combi_region_chupayotl arrears arrears 0
+TOLL setup 14 chupayotl tollhouse 2000 gold 91893 income 140 iron 2 guns 1 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50]
+TOLL before-transfer 14 chupayotl tollhouse 2000 gold 91893 income 140 iron 2 guns 1 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50]
+MANAGER before-transfer wh3_main_combi_region_chupayotl wh_main_emp_empire ulu_tollhouse_1
+TOLL after-transfer 14 chupayotl nil nil gold 91893 income 140 iron 0 guns 0 pending nil nil marker nil -
+MANAGER after-transfer wh3_main_combi_region_chupayotl wh_main_emp_middenland -
+SITE wh3_main_combi_region_pigbarter arrears arrears 0
+TOLL setup 14 pigbarter arrears 1293 gold 91893 income 20 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1293]
+TOLL before-transfer 14 pigbarter arrears 1293 gold 91893 income 20 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1293]
+MANAGER before-transfer wh3_main_combi_region_pigbarter wh_main_emp_empire ulu_arrears_1
+TOLL after-transfer 14 pigbarter nil nil gold 91893 income 20 iron 0 guns 0 pending nil nil marker nil -
+MANAGER after-transfer wh3_main_combi_region_pigbarter wh_main_emp_middenland -
+SITE wh3_main_combi_region_khemri arrears arrears 0
+TOLL setup 14 khemri bridge 2000 gold 91893 income 40 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50]
+TOLL before-transfer 14 khemri bridge 2000 gold 91893 income 40 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50]
+MANAGER before-transfer wh3_main_combi_region_khemri wh_main_emp_empire ulu_bridge_1
+TOLL after-transfer 14 khemri nil nil gold 91893 income 34 iron 0 guns 0 pending nil nil marker nil -
+MANAGER after-transfer wh3_main_combi_region_khemri wh_main_emp_middenland -

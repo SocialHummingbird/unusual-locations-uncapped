@@ -1,5 +1,20 @@
 # Unusual Locations Uncapped
 
+## r2.12 · Nine locations revisited · 2 January 2027
+
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.12) · [Updated screenshots](workshop/README.md#locations-21-to-30) · [Campaign guide](preview/README.md) · [Offline gallery](workshop/r2.12/preview.html)
+
+- [The Prophet of Doom](preview/evidence/prophet/README.md) takes 10% of local building income once Control reaches zero, down from 25%. The tooltip shows the current collection and the cost of demolition. The eye tooltip explains how many Flagellants will defend the town.
+- Fixed the Shrine to Order’s +5% building income bonus for settlements you own in the province.
+- [The Thirteenth Bell](preview/evidence/bell/README.md) now pauses at the tenth toll for a dilemma. The tower costs less to demolish and shows what you’ll earn next turn. The building tracks the tolls and your next payment.
+- [A Squig Infestation](preview/evidence/brood/README.md) now hatches a brood each time the province gains a point of Population Surplus. You keep the point. At the cap, excess Growth still fills the pens. The Cattle Shed shows the brood count, Growth cost and event trigger. Greenskins can see whether their Colossal Squig is already in service.
+- [The Sleeping Guardians](preview/evidence/guardians/README.md) now tell you whether the Ushabti will join a sally and when to expect an event. Tomb Kings can see both unit capacity bonuses. The defenders return as soon as you lift a siege.
+- [A Misplaced Plaque of the Old Ones](preview/evidence/plaque/README.md) now shows how many technologies you’ve finished, what they’ve cost you in relations with the Lizardmen and when to expect an event. The regional effect tracks the same count.
+- [The Unpaid Toll](preview/evidence/toll/README.md) can now appear at 110 river crossings, up from 15. There’s still one 5% roll however many crossings you hold. The tooltip shows what you’ve paid and when to expect an event. Movement now depends on where each army starts its turn.
+- [The Halfling’s Kitchen](preview/evidence/kitchen/README.md) can now appear wherever an eligible settlement has a building that provides Growth. Ports and main settlement buildings don’t count. Once the cook moves in you can replace the building, even in an existing campaign. The tooltip shows how many joints he’s roasted and explains when cooking pauses.
+- [The Pigeon Loft](preview/evidence/loft/README.md) now tells you when to expect an event under siege and which Heroes can gain a permanent trait. You can see what the trait does on the Hero’s character panel.
+- [The Abandoned Menagerie](preview/evidence/menagerie/README.md) now pays 200 gold at the start of your turn, down from 1,200. The first payment arrives the turn after discovery. The building and regional effect show your current chance of an event, including 0%. Hover over the eye to see how Control changes the odds. Existing campaigns switch to the new rate on the next payment.
+
 ## r2.11 · The Wretched Wreck · 1 January 2027
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863775991) · [GitHub release](https://github.com/SocialHummingbird/unusual-locations-uncapped/releases/tag/r2.11) · [Port and Cove tests](preview/evidence/wreck/README.md) · [Campaign guide](preview/README.md) · [Offline gallery](workshop/r2.11/preview.html)

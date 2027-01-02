@@ -1,0 +1,58 @@
+Altdorf and Eilhart. Each ARMY line gives the character, region, army size, unit strength samples and the IDs of any Maneaters (Ogre Pistols). The saved ledger records units from the Kitchen. The limit is calculated from its living members. Expenses are upkeep, net income and treasury.
+
+destination 1086 491 639
+K26 outside turn 12 regulars count 0 stock 2 ledger  started 9 last 12 growth 140 Bulls 3 gold 89075 slotFree false status 1 eligible false ulu_pantry[ulu_progress_stock=2,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 9 strength 1=30.00,2=100.00 pistols
+ARMY 1086 eilhart 3 strength 1=20.00,2=100.00 pistols 8138
+
+destination 1086 518 646
+K26 full turn 12 regulars count 0 stock 2 ledger  started 9 last 12 growth 140 Bulls 3 gold 89075 slotFree false status 1 eligible false ulu_pantry[ulu_progress_stock=2,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 9 strength 1=30.00,2=100.00 pistols
+ARMY 1086 altdorf 20 strength 1=20.00,2=100.00 pistols 8138
+
+destination 1086 491 639
+K26 before-button turn 12 regulars count 0 stock 2 ledger  started 9 last 12 growth 140 Bulls 3 gold 89075 slotFree false status 1 eligible false ulu_pantry[ulu_progress_stock=2,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 9 strength 1=30.00,2=100.00 pistols
+ARMY 1086 eilhart 20 strength 1=20.00,2=100.00 pistols 8138
+
+ulu_enlist_1 823 92 338 36 active Maneaters (Ogre Pistols)  ·  free
+K26 button-hired turn 12 regulars count 0 stock 1 ledger 8156 started 9 last 12 growth 140 Bulls 3 gold 89075 slotFree false status 1 eligible false ulu_pantry[ulu_progress_stock=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=30.00,2=100.00 pistols 8156
+ARMY 1086 eilhart 20 strength 1=20.00,2=100.00 pistols 8138
+
+destination 122 488 633
+expenses 4640 -812 89075
+K26 moved-supplied turn 12 regulars count 0 stock 1 ledger 8156 started 9 last 12 growth 140 Bulls 3 gold 89075 slotFree false status 1 eligible false ulu_pantry[ulu_progress_stock=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 eilhart 10 strength 1=30.00,2=100.00 pistols 8156
+ARMY 1086 eilhart 20 strength 1=20.00,2=100.00 pistols 8138
+
+expenses 4640 -812 89075
+K26 hirer-away turn 12 regulars count 0 stock 1 ledger 8156 started 9 last 12 growth 140 Bulls 3 gold 89075 slotFree false status 1 eligible false ulu_pantry[ulu_progress_stock=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 eilhart 10 strength 1=30.00,2=100.00 pistols 8156
+ARMY 1086 eilhart 20 strength 1=20.00,2=100.00 pistols 8138
+
+destination 122 518 646
+expenses 4640 -812 89075
+K26 expenses-before turn 12 regulars count 0 stock 1 ledger 8156 started 9 last 12 growth 140 Bulls 3 gold 89075 slotFree false status 1 eligible false ulu_pantry[ulu_progress_stock=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=30.00,2=100.00 pistols 8156
+ARMY 1086 eilhart 20 strength 1=20.00,2=100.00 pistols 8138
+
+expenses 5019 -1191 89075
+K26 expenses-after turn 12 regulars count 0 stock 0 ledger 8156,8157 started 9 last 12 growth 140 Bulls 3 gold 89075 slotFree false status 1 eligible false ulu_pantry[wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 11 strength 1=30.00,2=100.00 pistols 8156,8157
+ARMY 1086 eilhart 20 strength 1=20.00,2=100.00 pistols 8138
+
+expenses 5019 -1191 89075
+K26 still-paused turn 12 regulars count 0 stock 0 ledger 8156,8157 started 9 last 12 growth 140 Bulls 3 gold 89075 slotFree false status 1 eligible false ulu_pantry[wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 11 strength 1=30.00,2=100.00 pistols 8156,8157
+ARMY 1086 eilhart 20 strength 1=20.00,2=100.00 pistols 8138
+
+expenses 5019 -1191 89075
+K26 lost-unit turn 12 regulars count 0 stock 0 ledger 8156,8157 started 9 last 12 growth 140 Bulls 3 gold 89075 slotFree false status 1 eligible false ulu_pantry[wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=30.00,2=100.00 pistols 8157
+ARMY 1086 eilhart 20 strength 1=20.00,2=100.00 pistols 8138
+
+expenses 5019 -1191 89075
+K26 cooking-again turn 12 regulars count 1 stock 0 ledger 8156,8157 started 9 last 12 growth 140 Bulls 3 gold 89075 slotFree false status 1 eligible false ulu_pantry[ulu_progress_joints=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=30.00,2=100.00 pistols 8157
+ARMY 1086 eilhart 20 strength 1=20.00,2=100.00 pistols 8138

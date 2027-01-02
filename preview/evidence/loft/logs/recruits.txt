@@ -1,0 +1,109 @@
+r2.11 in Reikland. UNIT25 fields are character ID, subtype, region, ulu_bird points and army status.
+LOFT25 r211 9 gold 81173 phase loft status 1 slot-free false start 9 last nil health 100 siege false ulu_birds[ulu_loft_charge=1]
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+LOFT25 prior-hire 9 gold 81173 phase loft status 1 slot-free false start 9 last nil health 100 siege false ulu_birds[ulu_loft_charge=1]
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+HIRED25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_grunburg 1
+LOFT25 legacy-hire 9 gold 80823 phase loft status 1 slot-free false start 9 last nil health 100 siege false ulu_birds[ulu_loft_charge=1]
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+UNIT25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_grunburg 1 embedded false army false
+SAVED loft-hero
+LOFT25 legacy-save 9 gold 80823 phase loft status 1 slot-free false start 9 last nil health 100 siege false ulu_birds[ulu_loft_charge=1]
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+UNIT25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_grunburg 1 embedded false army false
+
+Preview loaded from the r2.11 save.
+LOFT25 reloaded 9 gold 80823 phase loft status 1 slot-free false start 9 last nil health 100 siege false ulu_birds[ulu_loft_charge=1]
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+UNIT25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_grunburg 1 embedded false army false
+LOFT25 before-outside 9 gold 80823 phase loft status 1 slot-free false start 9 last nil health 100 siege false ulu_birds[ulu_loft_charge=1]
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+UNIT25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_grunburg 1 embedded false army false
+HIRED25 1075 wh_main_emp_warrior_priest wh3_main_combi_region_middenheim 0
+LOFT25 outside 9 gold 80473 phase loft status 1 slot-free false start 9 last nil health 100 siege false ulu_birds[ulu_loft_charge=1]
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+UNIT25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_grunburg 1 embedded false army false
+UNIT25 1075 wh_main_emp_warrior_priest wh3_main_combi_region_middenheim 0 embedded false army false
+LOFT25 before-inside 9 gold 80473 phase loft status 1 slot-free false start 9 last nil health 100 siege false ulu_birds[ulu_loft_charge=1]
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+UNIT25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_grunburg 1 embedded false army false
+UNIT25 1075 wh_main_emp_warrior_priest wh3_main_combi_region_middenheim 0 embedded false army false
+HIRED25 1076 wh_main_emp_captain wh3_main_combi_region_grunburg 1
+LOFT25 inside 9 gold 80123 phase loft status 1 slot-free false start 9 last nil health 100 siege false ulu_birds[ulu_loft_charge=1]
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+UNIT25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_grunburg 1 embedded false army false
+UNIT25 1075 wh_main_emp_warrior_priest wh3_main_combi_region_middenheim 0 embedded false army false
+UNIT25 1076 wh_main_emp_captain wh3_main_combi_region_grunburg 1 embedded false army false
+
+TRAIT25 dy_trait 52 799 606 153 A Bird in Hand
+TRAIT25 dy_title 318 710 340 31 A Bird in Hand
+TRAIT25 description_window 318 741 340 45 The difficult part is persuading it to stay away.
+TRAIT25 dy_explanation 318 786 340 23 Recruited in a province with a Pigeon Loft.
+TRAIT25 CcoEffectulu_bird_chargecharacter_to_character_own1.01 318 809 340 27 [[col:green]]Pigeon Bomb (1 per battle)[[/col]][[img:icon_tooltip_available]][[/img]]
+
+Demolition in Altdorf.
+dy_cost 1048 985 70 29 375 standard
+button_remove 1119 971 55 55  active
+ICON 621 929 73 64
+NO_TOOLTIP
+
+CROP 784x196+766+1163
+LOFT25 before-demo 9 gold 80123 phase loft status 1 slot-free false start 9 last nil health 100 siege false ulu_birds[ulu_loft_charge=1]
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+UNIT25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_grunburg 1 embedded false army false
+UNIT25 1075 wh_main_emp_warrior_priest wh3_main_combi_region_middenheim 0 embedded false army false
+UNIT25 1076 wh_main_emp_captain wh3_main_combi_region_grunburg 1 embedded false army false
+LOFT25 removed 9 gold 79748 phase nil status -1 slot-free true start nil last nil health 100 siege false -
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+UNIT25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_grunburg 1 embedded false army false
+UNIT25 1075 wh_main_emp_warrior_priest wh3_main_combi_region_middenheim 0 embedded false army false
+UNIT25 1076 wh_main_emp_captain wh3_main_combi_region_grunburg 1 embedded false army false
+HIRED25 1078 wh3_dlc25_emp_engineer wh3_main_combi_region_grunburg 0
+LOFT25 after-demolition 9 gold 79148 phase nil status -1 slot-free true start nil last nil health 100 siege false -
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_middenheim 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+UNIT25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_middenheim 1 embedded true army false
+UNIT25 1075 wh_main_emp_warrior_priest wh3_main_combi_region_middenheim 0 embedded true army false
+UNIT25 1076 wh_main_emp_captain wh3_main_combi_region_middenheim 1 embedded true army false
+UNIT25 1078 wh3_dlc25_emp_engineer wh3_main_combi_region_grunburg 0 embedded false army false
+
+A later branch replayed the sack listeners with the Chaos Lord in Altdorf.
+SACK25 staged-all 1081 wh3_main_combi_region_altdorf
+LOFT25 sack-all 13 gold 83825 phase nil status -1 slot-free true start nil last nil health 56 siege false -
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+UNIT25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_altdorf 1 embedded true army false
+UNIT25 1075 wh_main_emp_warrior_priest wh3_main_combi_region_altdorf 0 embedded true army false
+UNIT25 1076 wh_main_emp_captain wh3_main_combi_region_altdorf 1 embedded true army false
+UNIT25 1078 wh3_dlc25_emp_engineer wh3_main_combi_region_grunburg 1 embedded true army false
+HIRED25 1090 wh_main_emp_warrior_priest wh3_main_combi_region_grunburg 0
+LOFT25 after-sack 13 gold 83475 phase nil status -1 slot-free true start nil last nil health 56 siege false -
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+UNIT25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_altdorf 1 embedded true army false
+UNIT25 1075 wh_main_emp_warrior_priest wh3_main_combi_region_altdorf 0 embedded true army false
+UNIT25 1076 wh_main_emp_captain wh3_main_combi_region_altdorf 1 embedded true army false
+UNIT25 1078 wh3_dlc25_emp_engineer wh3_main_combi_region_grunburg 1 embedded true army false
+UNIT25 1090 wh_main_emp_warrior_priest wh3_main_combi_region_grunburg 0 embedded false army false
+
+Separate Lord recruitment test after restoring the Loft in Altdorf.
+HIRED25 1083 wh3_dlc25_emp_master_engineer wh3_main_combi_region_altdorf 0
+LOFT25 recruited-lord 9 gold 84859 phase loft status 1 slot-free false start 9 last nil health 100 siege false ulu_birds[ulu_loft_charge=1]
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_grunburg 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+UNIT25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_grunburg 0 embedded true army false
+UNIT25 1075 wh_main_emp_warrior_priest wh3_main_combi_region_grunburg 1 embedded true army false
+UNIT25 1076 wh_main_emp_captain wh3_main_combi_region_grunburg 1 embedded true army false
+UNIT25 1078 wh3_dlc25_emp_engineer wh3_main_combi_region_grunburg 0 embedded false army false
+UNIT25 1083 wh3_dlc25_emp_master_engineer wh3_main_combi_region_altdorf 0 embedded false army 953

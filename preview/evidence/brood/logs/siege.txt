@@ -1,0 +1,18 @@
+Altdorf. Same-turn withdrawals in r2.11 and the preview.
+PENS old-besieged 10 altdorf wh_main_emp_empire slotFree false stock 1 due 12 siege true true surplus 2 growth 140 rate 160 last nil over nil gold 82836 ulu_tunnels[ulu_progress_broods=1,wh_main_effect_province_growth_building=-20]
+PENS withdrawn 10 altdorf wh_main_emp_empire slotFree false stock 1 due 12 siege false true surplus 2 growth 140 rate 160 last nil over nil gold 82836 ulu_tunnels[ulu_progress_broods=1,wh_main_effect_province_growth_building=-20]
+
+Preview. The assaulting unit IDs and their percentages are recorded immediately at the siege event. Later attrition is separate.
+HEALTH before-storm 11 1079 8130=80,8121=6,8122=80,8123=80,8124=80,8125=80,8126=80,8127=80,8128=80,8129=80
+PENS storm-start 11 altdorf wh_main_emp_empire slotFree false stock 3 due nil siege false false surplus 2 growth 150 rate 130 last 2 over nil gold 82499 ulu_tunnels[ulu_progress_broods=3,wh_main_effect_province_growth_building=-60]
+HEALTH CharacterBesiegesSettlement 11 1079 8130=55.991382598877,8121=6,8122=56,8123=56,8124=56,8125=56,8126=56,8127=56,8128=56,8129=56
+PENS event-CharacterBesiegesSettlement 11 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege true true surplus 2 growth 280 rate 190 last 2 over nil gold 82499 ulu_tunnels[ulu_progress_broods=0]
+PENS storm 12 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege true true surplus 2 growth 280 rate 190 last 2 over nil gold 84162 ulu_tunnels[ulu_progress_broods=0]
+PENS under 12 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege true true surplus 2 growth 280 rate 190 last 2 over nil gold 84162 ulu_tunnels[ulu_progress_broods=0]
+PENS late 12 altdorf wh_main_emp_empire slotFree false stock 1 due nil siege true true surplus 3 growth 280 rate 170 last 3 over nil gold 84162 ulu_tunnels[ulu_progress_broods=1,wh_main_effect_province_growth_building=-20]
+PENS lifted 12 altdorf wh_main_emp_empire slotFree false stock 1 due nil siege false false surplus 3 growth 280 rate 170 last 3 over nil gold 84162 ulu_tunnels[ulu_progress_broods=1,wh_main_effect_province_growth_building=-20]
+HEALTH before-second 12 1088 8144=100,8136=100,8137=100,8138=100,8139=100,8140=100,8141=100,8142=100,8143=100
+HEALTH CharacterBesiegesSettlement 12 1088 8144=92.00431060791,8136=92,8137=92,8138=92,8139=92,8140=92,8141=92,8142=92,8143=92
+PENS event-CharacterBesiegesSettlement 12 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege true true surplus 3 growth 450 rate 190 last 3 over nil gold 84162 ulu_tunnels[ulu_progress_broods=0]
+HEALTH PendingBattle 12 1088 8144=92.00431060791,8136=92,8137=92,8138=92,8139=92,8140=92,8141=92,8142=92,8143=92
+PENS second-siege 13 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege false false surplus 3 growth 450 rate 190 last 3 over nil gold 85825 ulu_tunnels[ulu_progress_broods=0]

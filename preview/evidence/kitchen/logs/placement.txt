@@ -1,0 +1,63 @@
+Immortal Empires. LEVEL rows use the settlement and current building level under the actual owner. Some empty slots were locked. Those attempts left the slot empty. The successful retries are also shown. In the search, trial code set the turn and occupied regions and forced a win after recording each actual roll.
+
+LEVEL altdorf wh_main_sc_emp_empire race true site false empty primary:wh_main_special_settlement_altdorf_5_emp +50, port:wh_main_emp_port_1 +10
+LEVEL altdorf wh_main_sc_emp_empire race true site false wh_main_emp_tavern_1 primary:wh_main_special_settlement_altdorf_5_emp +50, port:wh_main_emp_port_1 +10
+LEVEL altdorf wh_main_sc_emp_empire race true site false empty primary:wh_main_special_settlement_altdorf_5_emp +50, port:wh_main_emp_port_1 +10
+LEVEL altdorf wh_main_sc_emp_empire race true site true wh_main_emp_farm_basic_1 primary:wh_main_special_settlement_altdorf_5_emp +50, port:wh_main_emp_port_1 +10, secondary:wh_main_emp_farm_basic_1 +20
+LEVEL altdorf wh_main_sc_emp_empire race true site true wh_main_emp_farm_basic_2 primary:wh_main_special_settlement_altdorf_5_emp +50, port:wh_main_emp_port_1 +10, secondary:wh_main_emp_farm_basic_2 +30
+LEVEL altdorf wh_main_sc_emp_empire race true site false empty primary:wh_main_special_settlement_altdorf_5_emp +50, port:wh_main_emp_port_1 +10
+LEVEL ubersreik wh_main_sc_emp_empire race true site false empty primary:wh_main_emp_settlement_minor_2 +20
+LEVEL couronne wh_main_sc_brt_bretonnia race true site false empty primary:wh_main_special_settlement_couronne_1_brt +20
+LEVEL couronne wh_main_sc_brt_bretonnia race true site false wh_main_brt_farm_1 primary:wh_main_special_settlement_couronne_1_brt +20
+LEVEL couronne wh_main_sc_brt_bretonnia race true site false empty primary:wh_main_special_settlement_couronne_1_brt +20
+LEVEL couronne wh_main_sc_brt_bretonnia race true site true wh_main_brt_farm_extra_1 primary:wh_main_special_settlement_couronne_1_brt +20, secondary:wh_main_brt_farm_extra_1 +5
+LEVEL nan_gau wh3_main_sc_cth_cathay race true site false empty primary:wh3_main_cth_settlement_major_2 +20
+LEVEL nan_gau wh3_main_sc_cth_cathay race true site true wh3_main_cth_growth_yin_1 primary:wh3_main_cth_settlement_major_2 +20, secondary:wh3_main_cth_growth_yin_1 +20
+LEVEL nan_gau wh3_main_sc_cth_cathay race true site true wh3_main_cth_growth_yin_2 primary:wh3_main_cth_settlement_major_2 +20, secondary:wh3_main_cth_growth_yin_2 +30
+LEVEL nan_gau wh3_main_sc_cth_cathay race true site true wh3_main_cth_growth_yin_3 primary:wh3_main_cth_settlement_major_2 +20, secondary:wh3_main_cth_growth_yin_3 +40
+LEVEL nan_gau wh3_main_sc_cth_cathay race true site false empty primary:wh3_main_cth_settlement_major_2 +20
+LEVEL nan_gau wh3_main_sc_cth_cathay race true site true wh3_main_cth_growth_yang_1 primary:wh3_main_cth_settlement_major_2 +20, secondary:wh3_main_cth_growth_yang_1 +10
+LEVEL nan_gau wh3_main_sc_cth_cathay race true site true wh3_main_cth_growth_yang_2 primary:wh3_main_cth_settlement_major_2 +20, secondary:wh3_main_cth_growth_yang_2 +20
+LEVEL nan_gau wh3_main_sc_cth_cathay race true site true wh3_main_cth_growth_yang_3 primary:wh3_main_cth_settlement_major_2 +20, secondary:wh3_main_cth_growth_yang_3 +30
+LEVEL karaz_a_karak wh_main_sc_dwf_dwarfs race true site false empty primary:wh_main_special_settlement_karaz_a_karak_1_dwf +10
+LEVEL karaz_a_karak wh_main_sc_dwf_dwarfs race true site true wh_main_dwf_resource_beer_2 primary:wh_main_special_settlement_karaz_a_karak_1_dwf +10, secondary:wh_main_dwf_resource_beer_2 +22
+LEVEL zavastra wh3_main_sc_ksl_kislev race true site false empty primary:wh3_main_ksl_settlement_minor_1 +10
+LEVEL zavastra wh3_main_sc_ksl_kislev race true site false empty primary:wh3_main_ksl_settlement_minor_1 +10
+LEVEL karak_krakaten wh3_main_sc_ogr_ogre_kingdoms race true site false empty primary:wh3_main_ogr_settlement_minor_1 +15
+LEVEL karak_krakaten wh3_main_sc_ogr_ogre_kingdoms race true site false empty primary:wh3_main_ogr_settlement_minor_1 +15
+dark elves eligible false
+
+LEVEL zavastra wh3_main_sc_ksl_kislev race true site false wh3_main_ksl_barracks_1 primary:wh3_main_ksl_settlement_minor_1 +10
+LEVEL zavastra wh3_main_sc_ksl_kislev race true site false empty primary:wh3_main_ksl_settlement_minor_1 +10
+LEVEL zavastra wh3_main_sc_ksl_kislev race true site true wh3_main_ksl_growth_recruit_cost_1 primary:wh3_main_ksl_settlement_minor_1 +10, secondary:wh3_main_ksl_growth_recruit_cost_1 +20
+LEVEL karak_krakaten wh3_main_sc_ogr_ogre_kingdoms race true site false wh3_dlc26_ogr_gnoblars_1 primary:wh3_main_ogr_settlement_minor_1 +15
+LEVEL karak_krakaten wh3_main_sc_ogr_ogre_kingdoms race true site false empty primary:wh3_main_ogr_settlement_minor_1 +15
+LEVEL karak_krakaten wh3_main_sc_ogr_ogre_kingdoms race true site true wh3_main_ogr_farm_1 primary:wh3_main_ogr_settlement_minor_1 +15, secondary:wh3_main_ogr_farm_1 +10
+LEVEL castle_alexandronov wh3_main_sc_ksl_kislev race true site false wh3_main_ksl_barracks_1 primary:wh3_main_ksl_settlement_minor_2 +20, port:wh3_main_ksl_port_1 +10
+LEVEL castle_alexandronov wh3_main_sc_ksl_kislev race true site false empty primary:wh3_main_ksl_settlement_minor_2 +20, port:wh3_main_ksl_port_1 +10
+LEVEL castle_alexandronov wh3_main_sc_ksl_kislev race true site true wh3_main_ksl_growth_recruit_cost_1 primary:wh3_main_ksl_settlement_minor_2 +20, port:wh3_main_ksl_port_1 +10, secondary:wh3_main_ksl_growth_recruit_cost_1 +20
+LEVEL karak_angazhar wh3_main_sc_ogr_ogre_kingdoms race true site false empty primary:wh3_main_ogr_settlement_minor_2 +25
+LEVEL karak_angazhar wh3_main_sc_ogr_ogre_kingdoms race true site true wh3_main_ogr_farm_1 primary:wh3_main_ogr_settlement_minor_2 +25, secondary:wh3_main_ogr_farm_1 +10
+BUILD altdorf secondary wh_main_emp_farm_basic_1 true
+FARM 100 160 100 true
+FARM 60 160 60 true
+FARM 0 160 0 true
+FARM 100 160 100 true
+
+GROWTH altdorf 140 surplus 3 eligible false
+GROWTH eilhart 140 surplus 3 eligible true
+GROWTH ubersreik 140 surplus 3 eligible false
+BUILD altdorf secondary wh_main_emp_farm_basic_2 true
+BUILD altdorf secondary wh_main_emp_resource_pastures_1 true
+PLACEMENT26 4 two-towns rolls 0 candidate nil
+SEARCH26 two-towns 5 chance 5 actual false forced true
+CANDIDATES26 two-towns 2
+PLACEMENT26 5 two-towns rolls 1 candidate wh3_main_combi_region_eilhart
+SEARCH26 one-free 5 chance 5 actual false forced true
+CANDIDATES26 one-free 1
+PLACEMENT26 5 one-free rolls 1 candidate wh3_main_combi_region_eilhart
+PLACEMENT26 5 both-taken rolls 0 candidate nil
+GROWTH altdorf 0 surplus 3 eligible true
+GROWTH eilhart 0 surplus 3 eligible true
+GROWTH ubersreik 0 surplus 3 eligible false
+GROWTH altdorf 200 surplus 3 eligible true

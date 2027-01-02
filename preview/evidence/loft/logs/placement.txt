@@ -1,0 +1,32 @@
+Staged turn numbers and occupied slots. SEARCH25 shows the live roll and the forced hit.
+ELIGIBLE25 wh3_main_combi_region_grunburg 3 true
+ELIGIBLE25 wh3_main_combi_region_ubersreik 2 true
+ELIGIBLE25 wh3_main_combi_region_eilhart 1 false
+PLACEMENT25 7 pair rolls 0 candidate nil
+SEARCH25 pair 8 chance 5 actual false forced true
+CANDIDATES25 pair 2
+PLACEMENT25 8 pair rolls 1 candidate wh3_main_combi_region_ubersreik
+SEARCH25 one-free 8 chance 5 actual false forced true
+CANDIDATES25 one-free 1
+PLACEMENT25 8 one-free rolls 1 candidate wh3_main_combi_region_ubersreik
+PLACEMENT25 8 both-taken rolls 0 candidate nil
+
+TRADE25 records actual campaign agreements and condition results, before the human-owner filter. A dash denotes no Empire agreement.
+TRADE25 wh3_main_sc_ksl_kislev wh3_main_ksl_the_great_orthodoxy wh3_main_combi_region_castle_alexandronov 2 - false
+TRADE25 wh3_main_sc_cth_cathay wh3_main_cth_the_northern_provinces wh3_main_combi_region_nan_gau 2 - false
+TRADE25 wh_main_sc_emp_empire wh_main_emp_empire wh3_main_combi_region_middenheim 4 - true
+TRADE25 wh_main_sc_dwf_dwarfs wh_main_dwf_karak_kadrin wh3_main_combi_region_karak_kadrin 2 - false
+TRADE25 wh_main_sc_brt_bretonnia wh_main_brt_carcassonne wh3_main_combi_region_castle_carcassonne 2 - false
+TRADE25 wh_main_sc_dwf_dwarfs wh_main_dwf_karak_hirn wh3_main_combi_region_karak_hirn 2 wh_main_emp_averland true
+
+TRADE_CONTROL25 changes only the trade answer on the same settlements. This calls the culture and tier checks with the owner represented by a test proxy.
+TRADE_CONTROL25 wh3_main_combi_region_castle_alexandronov wh3_main_sc_ksl_kislev valid-culture true simulated-reikland-trade false eligible false
+TRADE_CONTROL25 wh3_main_combi_region_castle_alexandronov wh3_main_sc_ksl_kislev valid-culture true simulated-reikland-trade true eligible true
+TRADE_CONTROL25 wh3_main_combi_region_nan_gau wh3_main_sc_cth_cathay valid-culture false simulated-reikland-trade false eligible false
+TRADE_CONTROL25 wh3_main_combi_region_nan_gau wh3_main_sc_cth_cathay valid-culture false simulated-reikland-trade true eligible false
+TRADE_CONTROL25 wh3_main_combi_region_middenheim wh_main_sc_emp_empire valid-culture true simulated-reikland-trade false eligible true
+TRADE_CONTROL25 wh3_main_combi_region_middenheim wh_main_sc_emp_empire valid-culture true simulated-reikland-trade true eligible true
+TRADE_CONTROL25 wh3_main_combi_region_karak_kadrin wh_main_sc_dwf_dwarfs valid-culture true simulated-reikland-trade false eligible false
+TRADE_CONTROL25 wh3_main_combi_region_karak_kadrin wh_main_sc_dwf_dwarfs valid-culture true simulated-reikland-trade true eligible true
+TRADE_CONTROL25 wh3_main_combi_region_castle_carcassonne wh_main_sc_brt_bretonnia valid-culture true simulated-reikland-trade false eligible false
+TRADE_CONTROL25 wh3_main_combi_region_castle_carcassonne wh_main_sc_brt_bretonnia valid-culture true simulated-reikland-trade true eligible true

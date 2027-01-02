@@ -1,0 +1,84 @@
+ORIGINAL altdorf wh_main_emp_empire false
+ORIGINAL iron_rock wh_main_grn_scabby_eye false
+ORIGINAL montfort wh_main_brt_bastonne false
+ORIGINAL shiyamas_rest wh3_main_cth_the_jade_custodians false
+ORIGINAL black_rock wh3_main_tze_broken_wheel false
+ORIGINAL pigbarter wh3_main_ogr_thunderguts false
+ORIGINAL averheim wh_main_emp_averland false
+ORIGINAL chupayotl wh2_main_lzd_southern_sentinels false
+ORIGINAL naggarond wh2_main_def_naggarond false
+ORIGINAL karak_vlag wh_dlc08_nor_goromadny_tribe false
+ORIGINAL the_lost_palace wh3_main_nur_bubonic_swarm false
+ORIGINAL khemri wh2_dlc09_tmb_khemri false
+ORIGINAL tor_anlec wh2_main_def_scourge_of_khaine false
+SEARCH 14 altdorf rolls 0 selected nil
+SEARCH 15 altdorf rolls 1 selected nil
+SEARCH 15 altdorf rolls 0 selected nil
+SEARCH 15 eilhart rolls 0 selected nil
+SEARCH 15 altdorf,iron_rock,montfort,shiyamas_rest,black_rock,pigbarter,averheim,chupayotl,naggarond,karak_vlag,the_lost_palace,khemri,tor_anlec rolls 1 selected wh3_main_combi_region_altdorf
+SEARCH 15 altdorf,iron_rock,montfort,shiyamas_rest,black_rock,pigbarter,averheim,chupayotl,naggarond,karak_vlag,the_lost_palace,khemri,tor_anlec rolls 1 selected nil
+SEARCH 15 altdorf rolls 1 selected wh3_main_combi_region_altdorf
+SITE wh3_main_combi_region_altdorf arrears arrears 0
+TOLL setup 14 altdorf arrears 0 gold 91893 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+SEARCH 15 altdorf rolls 0 selected nil
+TOLL removed 14 altdorf nil nil gold 91893 income 420 iron 0 guns 0 pending nil nil marker nil -
+SEARCH 15 iron_rock rolls 1 selected wh3_main_combi_region_iron_rock
+SITE wh3_main_combi_region_iron_rock arrears arrears 0
+TOLL setup 14 iron_rock arrears 0 gold 91893 income 145 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+SEARCH 15 iron_rock rolls 0 selected nil
+TOLL removed 14 iron_rock nil nil gold 91893 income 145 iron 0 guns 0 pending nil nil marker nil -
+SEARCH 15 montfort rolls 1 selected wh3_main_combi_region_montfort
+SITE wh3_main_combi_region_montfort arrears arrears 0
+TOLL setup 14 montfort arrears 0 gold 91893 income 60 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+SEARCH 15 montfort rolls 0 selected nil
+TOLL removed 14 montfort nil nil gold 91893 income 60 iron 0 guns 0 pending nil nil marker nil -
+SEARCH 15 shiyamas_rest rolls 1 selected wh3_main_combi_region_shiyamas_rest
+SITE wh3_main_combi_region_shiyamas_rest arrears arrears 0
+TOLL setup 14 shiyamas_rest arrears 0 gold 91893 income 40 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+SEARCH 15 shiyamas_rest rolls 0 selected nil
+TOLL removed 14 shiyamas_rest nil nil gold 91893 income 40 iron 0 guns 0 pending nil nil marker nil -
+SEARCH 15 black_rock rolls 1 selected wh3_main_combi_region_black_rock
+SITE wh3_main_combi_region_black_rock arrears arrears 0
+TOLL setup 14 black_rock arrears 0 gold 91893 income 20 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+SEARCH 15 black_rock rolls 0 selected nil
+TOLL removed 14 black_rock nil nil gold 91893 income 20 iron 0 guns 0 pending nil nil marker nil -
+SEARCH 15 pigbarter rolls 1 selected wh3_main_combi_region_pigbarter
+SITE wh3_main_combi_region_pigbarter arrears arrears 0
+TOLL setup 14 pigbarter arrears 0 gold 91893 income 20 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+SEARCH 15 pigbarter rolls 0 selected nil
+TOLL removed 14 pigbarter nil nil gold 91893 income 20 iron 0 guns 0 pending nil nil marker nil -
+SEARCH 15 averheim rolls 1 selected wh3_main_combi_region_averheim
+SITE wh3_main_combi_region_averheim arrears arrears 0
+TOLL setup 14 averheim arrears 0 gold 91893 income 60 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+SEARCH 15 averheim rolls 0 selected nil
+TOLL removed 14 averheim nil nil gold 91893 income 60 iron 0 guns 0 pending nil nil marker nil -
+SEARCH 15 chupayotl rolls 1 selected wh3_main_combi_region_chupayotl
+SITE wh3_main_combi_region_chupayotl arrears arrears 0
+TOLL setup 14 chupayotl arrears 0 gold 91893 income 140 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+SEARCH 15 chupayotl rolls 0 selected nil
+TOLL removed 14 chupayotl nil nil gold 91893 income 140 iron 0 guns 0 pending nil nil marker nil -
+SEARCH 15 naggarond rolls 1 selected wh3_main_combi_region_naggarond
+SITE wh3_main_combi_region_naggarond arrears arrears 0
+TOLL setup 14 naggarond arrears 0 gold 91893 income 70 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+SEARCH 15 naggarond rolls 0 selected nil
+TOLL removed 14 naggarond nil nil gold 91893 income 70 iron 0 guns 0 pending nil nil marker nil -
+SEARCH 15 karak_vlag rolls 1 selected wh3_main_combi_region_karak_vlag
+SITE wh3_main_combi_region_karak_vlag arrears arrears 0
+TOLL setup 14 karak_vlag arrears 0 gold 91893 income 51 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+SEARCH 15 karak_vlag rolls 0 selected nil
+TOLL removed 14 karak_vlag nil nil gold 91893 income 51 iron 0 guns 0 pending nil nil marker nil -
+SEARCH 15 the_lost_palace rolls 1 selected wh3_main_combi_region_the_lost_palace
+SITE wh3_main_combi_region_the_lost_palace arrears arrears 0
+TOLL setup 14 the_lost_palace arrears 0 gold 91893 income 20 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+SEARCH 15 the_lost_palace rolls 0 selected nil
+TOLL removed 14 the_lost_palace nil nil gold 91893 income 20 iron 0 guns 0 pending nil nil marker nil -
+SEARCH 15 khemri rolls 1 selected wh3_main_combi_region_khemri
+SITE wh3_main_combi_region_khemri arrears arrears 0
+TOLL setup 14 khemri arrears 0 gold 91893 income 40 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+SEARCH 15 khemri rolls 0 selected nil
+TOLL removed 14 khemri nil nil gold 91893 income 40 iron 0 guns 0 pending nil nil marker nil -
+SEARCH 15 tor_anlec rolls 1 selected wh3_main_combi_region_tor_anlec
+SITE wh3_main_combi_region_tor_anlec arrears arrears 0
+TOLL setup 14 tor_anlec arrears 0 gold 91893 income 80 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+SEARCH 15 tor_anlec rolls 0 selected nil
+TOLL removed 14 tor_anlec nil nil gold 91893 income 80 iron 0 guns 0 pending nil nil marker nil -

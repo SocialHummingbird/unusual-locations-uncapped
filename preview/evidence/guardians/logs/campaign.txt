@@ -1,0 +1,35 @@
+
+First comparison at 160%, before the sally fix
+BATTLE29 scripted wh3_main_combi_region_khemri true settlement_sally true playerAttacks true playerDefends false won true defenderWon false
+G29 lifted 2 wh2_dlc09_tmb_khemri khemri silent false wall true breach 0 siege false garrison 1/0/0 total 15 caps 4/3/0 free 4/3/0 gold 7763 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+G29 retreat-recheck 2 wh2_dlc09_tmb_khemri khemri guardians false wall true breach 0 siege false garrison 5/2/0 total 20 caps 4/3/0 free 4/3/0 gold 7763 slotFree false ulu_watch[wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_0=2,wh2_dlc09_effect_unit_cap_tmb_mon_ushabti_1=2]
+BATTLE29 scripted wh3_main_combi_region_khemri true land_ambush false playerAttacks true playerDefends false won true defenderWon false
+BATTLE29 scripted wh3_main_combi_region_khemri true settlement_standard true playerAttacks false playerDefends true won true defenderWon true
+BATTLE29 scripted wh3_main_combi_region_khemri true settlement_sally true playerAttacks true playerDefends false won true defenderWon false
+D29 before-transfer wh2_dlc09_tmb_khemri 4 4 3 0
+D29 after-transfer wh2_dlc09_tmb_khemri 4 0 0 0
+G29 won-later 4 wh2_dlc09_tmb_numas khemri - false wall true breach 0 siege false garrison 1/0/0 total 15 caps 0/0/0 free 0/0/0 gold 5450 slotFree true -
+SLOT29 nil -1
+
+Updated preview at 160%
+BATTLE29 scripted wh3_main_combi_region_khemri true settlement_sally true playerAttacks true playerDefends false won true defenderWon false
+BATTLE29 scripted wh3_main_combi_region_khemri true settlement_standard true playerAttacks false playerDefends true won true defenderWon true
+D29 before-transfer wh2_dlc09_tmb_khemri 5 4 3 0
+D29 after-transfer wh2_dlc09_tmb_khemri 5 0 0 0
+G29 early-later 5 wh2_dlc09_tmb_numas khemri - false wall true breach 2 siege false garrison 1/0/0 total 15 caps 0/0/0 free 0/0/0 gold 5600 slotFree true -
+SLOT29 nil -1
+D29 before-transfer wh2_dlc09_tmb_khemri 5 0 0 0
+D29 after-transfer wh2_dlc09_tmb_khemri 5 0 0 0
+G29 no-walls-later 5 wh2_dlc09_tmb_numas khemri - false wall false breach 2 siege false garrison 0/0/0 total 7 caps 0/0/0 free 0/0/0 gold 5600 slotFree true -
+SLOT29 nil -1
+G29 lifted 11 wh_main_emp_empire altdorf guardians false wall true breach 0 siege false garrison 4/2/0 total 20 caps 0/0/0 free 0/0/0 gold 82065 slotFree false -
+
+Updated preview at 140%
+BATTLE29 scripted wh3_main_combi_region_khemri true settlement_standard true playerAttacks false playerDefends true won true defenderWon true
+D29 before-transfer wh2_dlc09_tmb_khemri 3 4 3 0
+D29 after-transfer wh2_dlc09_tmb_khemri 3 0 0 0
+G29 initial-transfer-later 3 wh2_dlc09_tmb_numas khemri - false wall true breach 0 siege false garrison 1/0/0 total 15 caps 0/0/0 free 0/0/0 gold 5300 slotFree true -
+SLOT29 nil -1
+BATTLE29 scripted wh3_main_combi_region_altdorf true settlement_standard true playerAttacks false playerDefends true won false defenderWon false
+G29 lost-resolved 12 wh_main_chs_chaos_qb1 altdorf - false wall true breach 8 siege false garrison 0/0/0 total 12 caps 0/0/0 free 0/0/0 gold 3861 slotFree true -
+SLOT29 nil -1

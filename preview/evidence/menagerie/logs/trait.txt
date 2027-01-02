@@ -1,0 +1,13 @@
+CcoCharacterTraitLevelRecordulu_tamer 52 823 276 49 NewState
+CcoCharacterTraitLevelRecordulu_tamer 75 856 40 24 NewState
+character_trait_tooltip 134 591 411 2170 NewState
+TRAIT24 dy_trait 52 823 266 33 The Last Ticket
+TRAIT24 dy_title 134 591 340 31 The Last Ticket
+TRAIT24 description_window 134 622 340 27 Nobody has asked for a refund.
+TRAIT24 dy_explanation 134 649 340 23 Destroyed the missing Beastmaster’s army.
+TRAIT24 CcoEffectwh_main_effect_character_stat_bonus_vs_largecharacter_to_character_own25.01 134 672 340 27 [[col:green]]Bonus vs Large: +25[[/col]]
+TRAIT24 CcoEffectwh_main_effect_attribute_enable_causes_fearcharacter_to_character_own1.01 134 699 340 27 [[col:green]]Attribute: Causes Fear[[/col]]
+TRAIT24 template_attribute_entry 134 753 340 101 Causes Fear
+This unit frightens all enemy units, reducing their [[img:icon_morale]][[/img]]leadership when nearby. It is also immune to fear. Fear penalties do not stack.
+
+CROP 469x373+161+750

@@ -1,0 +1,50 @@
+BELL before-strokes 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell177 tolls 9 corruption 87 gold 74732 pending nil nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=3601 ulu_progress_receipts=1131 ulu_progress_taint=87 ulu_progress_tolls=9 wh3_main_effect_winds_of_magic_pool_cap=13
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 18
+BLD secondary wh_main_emp_barracks_3 17
+BLD secondary wh_main_emp_stables_2 26
+BLD secondary wh_main_emp_forges_3 36
+BLD secondary wh_main_emp_farm_basic_1 23
+HIDDEN wh3_main_rogue_minor_cults
+BELL strokes-offered 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell200 tolls 10 corruption 100 gold 75863 pending ulu_strokes nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=3900 ulu_progress_receipts=1300 ulu_progress_taint=100 ulu_progress_tolls=10 wh3_main_effect_winds_of_magic_pool_cap=13
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 18
+BLD secondary wh_main_emp_barracks_3 17
+BLD secondary wh_main_emp_stables_2 26
+BLD secondary wh_main_emp_forges_3 36
+BLD secondary wh_main_emp_farm_basic_1 23
+HIDDEN wh3_main_rogue_minor_cults
+BELL DilemmaIssuedEvent 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell200 tolls 10 corruption 100 gold 75863 pending ulu_strokes nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=3900 ulu_progress_receipts=1300 ulu_progress_taint=100 ulu_progress_tolls=10 wh3_main_effect_winds_of_magic_pool_cap=13
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 18
+BLD secondary wh_main_emp_barracks_3 17
+BLD secondary wh_main_emp_stables_2 26
+BLD secondary wh_main_emp_forges_3 36
+BLD secondary wh_main_emp_farm_basic_1 23
+HIDDEN wh3_main_rogue_minor_cults
+BELL strokes 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell200 tolls 10 corruption 100 gold 0 pending ulu_strokes nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=3900 ulu_progress_receipts=1300 ulu_progress_taint=100 ulu_progress_tolls=10 wh3_main_effect_winds_of_magic_pool_cap=13
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 18
+BLD secondary wh_main_emp_barracks_3 17
+BLD secondary wh_main_emp_stables_2 26
+BLD secondary wh_main_emp_forges_3 36
+BLD secondary wh_main_emp_farm_basic_1 23
+HIDDEN wh3_main_rogue_minor_cults
+BELL DilemmaChoiceMadeEvent 10 wh3_main_combi_region_altdorf wh_main_emp_empire nil tolls nil corruption 100 gold 0 pending nil nil raid nil nil nil nil walls true 0 siege false free true battle nil nil marker nil
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 1
+BLD secondary wh_main_emp_barracks_3 1
+BLD secondary wh_main_emp_stables_2 1
+BLD secondary wh_main_emp_forges_3 1
+BLD secondary wh_main_emp_farm_basic_1 1
+BELL strokes-after 10 wh3_main_combi_region_altdorf wh_main_emp_empire nil tolls nil corruption 100 gold 0 pending nil nil raid nil nil nil nil walls true 0 siege false free true battle nil nil marker nil
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 1
+BLD secondary wh_main_emp_barracks_3 1
+BLD secondary wh_main_emp_stables_2 1
+BLD secondary wh_main_emp_forges_3 1
+BLD secondary wh_main_emp_farm_basic_1 1

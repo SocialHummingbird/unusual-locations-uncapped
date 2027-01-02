@@ -1,0 +1,8 @@
+WH3 build 27229048. Skill, effect and ability records relevant to the comparison.
+character_skill_level_to_effects_junctions ('wh3_dlc25_skill_all_pigeon_bombs', 'wh3_dlc25_effect_ability_enable_pigeon_bomb', 'character_to_character_own', 1, 1.0)
+character_skill_level_to_effects_junctions ('wh3_dlc25_skill_emp_master_engineer_unique_2_2', 'wh3_dlc25_effect_ability_enable_pigeon_bomb', 'character_to_character_own', 1, 1.0)
+character_skill_node_sets ('general', False, None, 'wh3_dlc25_skill_node_set_emp_master_engineer', None, False, None, 'wh3_dlc25_emp_master_engineer')
+effect_bonus_value_unit_ability_junctions ('wh3_dlc25_effect_ability_enable_pigeon_bomb', 'enable', 'wh3_dlc25_character_abilities_pigeon_bomb')
+
+Vanilla ability, duration (s), recharge (s), uses
+wh3_dlc25_character_abilities_pigeon_bomb     12     120     3

@@ -1,0 +1,75 @@
+Immortal Empires, Reikland. SITE28 lists turn, region, building phase and progress. Tech is the number researched by the owner. Points excludes the base 100. Lzd and emp give the separate Lizardmen and Empire diplomatic bonuses. Guard counts Chameleon Skinks. Priest counts active Skink Priests (Heavens). The final three fields are the building, unusual location and regional bundle.
+ATTITUDE lists the other faction, its current opinion and target, war and trade. AGENT gives the character index, subtype, whether it is a wizard, whether it is on the map, whether it is embedded, and map coordinates.
+
+r2.11 control, no building
+RESEARCH28 10 wh2_dlc13_tech_emp_infantry_1
+RESEARCH28 11 wh2_dlc13_tech_emp_economy_3
+RESEARCH28 12 wh2_dlc13_tech_emp_economy_2
+
+Final preview, research already in progress on discovery. The third technology opens the dilemma.
+SITE28 before-discovery 9 altdorf - - tech 0 points 17 lzd 0 emp 0 guard 0 priest 0 gold 81173 pending - - waiting false deployed false - - -
+ATTITUDE before-discovery wh2_main_lzd_itza -10 -10 false false
+ATTITUDE before-discovery wh2_main_lzd_hexoatl -10 -10 false false
+ATTITUDE before-discovery wh_main_emp_middenland 3.7800765037537 4 false false
+ACTIVE true
+SITE28 running 9 altdorf plaque 0 tech 0 points 57 lzd 0 emp 0 guard 0 priest 0 gold 81173 pending - - waiting false deployed false ulu_plaque_1 mc_ulu_plaque ulu_letters[ulu_progress_learned=0]
+ATTITUDE running wh2_main_lzd_itza -10 -10 false false
+ATTITUDE running wh2_main_lzd_hexoatl -10 -10 false false
+ATTITUDE running wh_main_emp_middenland 3.7800765037537 4 false false
+SITE28 final0 9 altdorf plaque 0 tech 0 points 57 lzd 0 emp 0 guard 0 priest 0 gold 81173 pending - - waiting false deployed false ulu_plaque_1 mc_ulu_plaque ulu_letters[ulu_progress_learned=0]
+ATTITUDE final0 wh2_main_lzd_itza -10 -10 false false
+ATTITUDE final0 wh2_main_lzd_hexoatl -10 -10 false false
+ATTITUDE final0 wh_main_emp_middenland 3.7800765037537 4 false false
+RESEARCH28 10 wh2_dlc13_tech_emp_infantry_1
+SITE28 final1 10 altdorf plaque 1 tech 1 points 57 lzd -10 emp 0 guard 0 priest 0 gold 82836 pending - - waiting false deployed false ulu_plaque_1 mc_ulu_plaque ulu_letters[ulu_progress_learned=1,wh2_main_faction_political_diplomacy_mod_technology_lizardmen=-10]
+ATTITUDE final1 wh2_main_lzd_itza -12.5 -20 false false
+ATTITUDE final1 wh2_main_lzd_hexoatl -12.5 -20 false false
+ATTITUDE final1 wh_main_emp_middenland 3.8376083374023 4 false false
+RESEARCH28 11 wh2_dlc13_tech_emp_economy_3
+SITE28 final2 11 altdorf plaque 2 tech 2 points 57 lzd -20 emp 0 guard 0 priest 0 gold 84499 pending - - waiting false deployed false ulu_plaque_1 mc_ulu_plaque ulu_letters[ulu_progress_learned=2,wh2_main_faction_political_diplomacy_mod_technology_lizardmen=-20]
+ATTITUDE final2 wh2_main_lzd_itza -16.875 -30 false false
+ATTITUDE final2 wh2_main_lzd_hexoatl -16.875 -30 false false
+ATTITUDE final2 wh_main_emp_middenland 3.865451335907 3 false false
+RESEARCH28 12 wh2_dlc13_tech_emp_economy_2
+SITE28 final-turn3 12 altdorf plaque 3 tech 3 points 57 lzd -30 emp 0 guard 0 priest 0 gold 86162 pending ulu_plaque plaque waiting false deployed false ulu_plaque_1 mc_ulu_plaque ulu_letters[ulu_progress_learned=3,wh2_main_faction_political_diplomacy_mod_technology_lizardmen=-30]
+ATTITUDE final-turn3 wh2_main_lzd_itza -22.65625 -40 false false
+ATTITUDE final-turn3 wh2_main_lzd_hexoatl -22.65625 -40 false false
+ATTITUDE final-turn3 wh_main_emp_middenland 3.8710272312164 3 false false
+SITE28 own-priest 12 altdorf embassy 3 tech 3 points 17 lzd 40 emp 0 guard 2 priest 1 gold 86162 pending - - waiting false deployed false ulu_embassy_1 mc_ulu_plaque -
+ATTITUDE own-priest wh2_main_lzd_itza -22.65625 30 false false
+ATTITUDE own-priest wh2_main_lzd_hexoatl -22.65625 30 false false
+ATTITUDE own-priest wh_main_emp_middenland 3.8710272312164 3 false false
+AGENT 1085 wh2_main_lzd_skink_priest_heavens true true false 521 642
+SITE28 priest 12 altdorf embassy 3 tech 3 points 17 lzd 40 emp 0 guard 2 priest 1 gold 86162 pending - - waiting false deployed false ulu_embassy_1 mc_ulu_plaque -
+ATTITUDE priest wh2_main_lzd_itza -22.65625 30 false false
+ATTITUDE priest wh2_main_lzd_hexoatl -22.65625 30 false false
+ATTITUDE priest wh_main_emp_middenland 3.8710272312164 3 false false
+
+First preview, full expedition trial without an existing Priest. The last adjustment to the pack changed option text and the regional progress display.
+RESEARCH28 10 wh2_dlc13_tech_emp_infantry_1
+RESEARCH28 11 wh2_dlc13_tech_emp_economy_3
+RESEARCH28 12 wh2_dlc13_tech_emp_economy_2
+SITE28 preview-turn3 12 altdorf plaque 3 tech 3 points 57 lzd -30 emp 0 guard 0 priest 0 gold 86162 pending ulu_plaque plaque waiting false deployed false ulu_plaque_1 mc_ulu_plaque ulu_letters[ulu_progress_learned=3,wh2_main_faction_political_diplomacy_mod_technology_lizardmen=-30]
+ATTITUDE preview-turn3 wh2_main_lzd_itza -22.65625 -40 false false
+ATTITUDE preview-turn3 wh2_main_lzd_hexoatl -22.65625 -40 false false
+ATTITUDE preview-turn3 wh_main_emp_middenland 3.8710272312164 3 false false
+SITE28 expedition 12 altdorf study 3 tech 3 points 57 lzd -60 emp 0 guard 0 priest 0 gold 86162 pending - - waiting false deployed true ulu_study_1 mc_ulu_plaque -
+ATTITUDE expedition wh2_main_lzd_itza -22.65625 -70 false false
+ATTITUDE expedition wh2_main_lzd_hexoatl -22.65625 -70 false false
+ATTITUDE expedition wh_main_emp_middenland 3.8710272312164 3 false false
+HOST expedition wh3_dlc24_lzd_lizardmen_invasion true
+RAID expedition 1087 wh2_main_lzd_saurus_old_blood altdorf wh2_main_lzd_cha_saurus_old_blood_0,wh2_main_lzd_inf_saurus_warriors_1,wh2_main_lzd_inf_saurus_warriors_1,wh2_main_lzd_inf_saurus_warriors_1,wh2_main_lzd_inf_saurus_warriors_1,wh2_main_lzd_inf_saurus_warriors_1,wh2_main_lzd_inf_saurus_warriors_1,wh2_main_lzd_inf_chameleon_skinks_0,wh2_main_lzd_inf_chameleon_skinks_0,wh2_main_lzd_mon_stegadon_1,wh2_main_lzd_mon_stegadon_1
+FIGHT true wh3_main_combi_region_altdorf land_ambush true true false
+SITE28 after-fight 12 altdorf study 3 tech 3 points 57 lzd -60 emp 0 guard 0 priest 0 gold 87805 pending - - waiting false deployed true ulu_study_1 mc_ulu_plaque -
+ATTITUDE after-fight wh2_main_lzd_itza -22.65625 -70 false false
+ATTITUDE after-fight wh2_main_lzd_hexoatl -22.65625 -70 false false
+ATTITUDE after-fight wh_main_emp_middenland 3.8710272312164 3 false false
+RESEARCH28 13 wh2_dlc13_tech_emp_missile_1
+SITE28 fourth 13 altdorf study 3 tech 4 points 57 lzd -60 emp 0 guard 0 priest 0 gold 89468 pending - - waiting false deployed true ulu_study_1 mc_ulu_plaque -
+ATTITUDE fourth wh2_main_lzd_itza -34.4921875 -70 false false
+ATTITUDE fourth wh2_main_lzd_hexoatl -34.4921875 -70 false false
+ATTITUDE fourth wh_main_emp_middenland 3.8599030971527 3 false false
+SITE28 study-removed-removed 13 altdorf - - tech 4 points 17 lzd 0 emp 0 guard 0 priest 0 gold 89093 pending - - waiting false deployed false - - -
+ATTITUDE study-removed-removed wh2_main_lzd_itza -34.4921875 -10 false false
+ATTITUDE study-removed-removed wh2_main_lzd_hexoatl -34.4921875 -10 false false
+ATTITUDE study-removed-removed wh_main_emp_middenland 3.8599030971527 3 false false

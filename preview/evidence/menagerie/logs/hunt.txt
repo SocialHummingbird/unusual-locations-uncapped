@@ -1,0 +1,25 @@
+MENAGERIE saved-hunt turn 16 gold 95024 net 1743 gdp 420 growth 55 control -51 status -1 site nil started nil last nil paid nil defenders 0 0 0 hunt 946 tamer 0
+MIDDENLAND 0
+RESULT true wh3_main_combi_region_altdorf land_ambush true true false
+MENAGERIE allied-after turn 16 gold 95366 net 1743 gdp 420 growth 55 control -51 status -1 site nil started nil last nil paid nil defenders 0 0 0 hunt nil tamer 1
+MIDDENLAND 0
+MENAGERIE reload-hunt turn 16 gold 95024 net 1743 gdp 420 growth 55 control -51 status -1 site nil started nil last nil paid nil defenders 0 0 0 hunt 946 tamer 0
+MIDDENLAND 0
+RESULT true wh3_main_combi_region_altdorf land_ambush true true false
+MIDDENLAND 0
+MENAGERIE garrison-ally turn 16 gold 95206 net 1743 gdp 420 growth 55 control -51 status -1 site nil started nil last nil paid nil defenders 0 0 0 hunt nil tamer 0
+MOVED24 wh_main_emp_middenland wh3_main_combi_region_middenheim wh3_dlc26_def_dark_elves_invasion
+MENAGERIE solo-before turn 16 gold 95024 net 1743 gdp 420 growth 55 control -51 status -1 site nil started nil last nil paid nil defenders 0 0 0 hunt 946 tamer 0
+attacking wh_main_emp_middenland wh3_dlc26_def_dark_elves_invasion true wh3_main_combi_region_middenheim
+RESULT true wh3_main_combi_region_middenheim land_ambush false false false
+MIDDENLAND 0
+MENAGERIE solo-after turn 16 gold 95024 net 1743 gdp 420 growth 55 control -51 status -1 site nil started nil last nil paid nil defenders 0 0 0 hunt nil tamer 0
+MENAGERIE reused turn 16 gold 95024 net 1743 gdp 420 growth 55 control -51 status -1 site kitchen started 16 last nil paid nil defenders 0 0 0 hunt 946 tamer 0
+SAVED menagerie-reused
+NORMAL 122 524 648 1072 517 646 true
+MENAGERIE normal turn 16 gold 95024 net 1743 gdp 420 growth 55 control -51 status -1 site kitchen started 16 last nil paid nil defenders 0 0 0 hunt 946 tamer 0
+RESULT true wh3_main_combi_region_altdorf land_normal true true false
+MENAGERIE owner-after turn 16 gold 96172 net 1743 gdp 420 growth 55 control -51 status -1 site kitchen started 16 last nil paid nil defenders 0 0 0 hunt nil tamer 1
+SAVED menagerie-winner
+MENAGERIE saved-winner turn 16 gold 96172 net 1743 gdp 420 growth 55 control -51 status -1 site kitchen started 16 last nil paid nil defenders 0 0 0 hunt nil tamer 1
+MENAGERIE reloaded-winner turn 16 gold 96172 net 1743 gdp 420 growth 55 control -51 status -1 site kitchen started 16 last nil paid nil defenders 0 0 0 hunt nil tamer 1

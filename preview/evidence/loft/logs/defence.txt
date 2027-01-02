@@ -1,0 +1,46 @@
+Altdorf. The first dy_amount is the Empire Captain's own charge. The second belongs to the garrison.
+army-three
+T 21100 1
+CcoUnitAbilityDetailsBattleUnit_1022ulu_strike_bird_0 9 807 active
+button_ability 96 953 active
+dy_amount 92 988 NewState 1
+army_ability_container 2132 931 default
+button_ability_ulu_strike_loft 2092 907 hover
+dy_amount 2130 951 NewState 3
+
+army-two
+T 32200 1
+CcoUnitAbilityDetailsBattleUnit_1022ulu_strike_bird_0 9 807 active
+button_ability 96 953 hover
+dy_amount 92 988 NewState 1
+army_ability_container 2132 931 default
+button_ability_ulu_strike_loft 2092 907 selected_inactive
+dy_amount 2130 951 NewState 2
+
+army-personal
+T 36100 4
+CcoUnitAbilityDetailsBattleUnit_1022ulu_strike_bird_0 9 807 active
+button_ability 96 953 selected_inactive
+dy_time_remaining 96 953 default 10
+dy_amount 92 988 NewState 0
+army_ability_container 2132 931 default
+button_ability_ulu_strike_loft 2092 907 inactive
+dy_amount 2130 951 NewState 2
+
+army-one
+T 68800 4
+CcoUnitAbilityDetailsBattleUnit_1022ulu_strike_bird_0 9 807 active
+button_ability 96 953 inactive
+dy_amount 92 988 NewState 0
+army_ability_container 2132 931 default
+button_ability_ulu_strike_loft 2092 907 selected_inactive
+dy_amount 2130 951 NewState 1
+
+army-zero
+T 113200 4
+CcoUnitAbilityDetailsBattleUnit_1022ulu_strike_bird_0 9 807 active
+button_ability 96 953 inactive
+dy_amount 92 988 NewState 0
+army_ability_container 2132 931 default
+button_ability_ulu_strike_loft 2092 907 selected_inactive
+dy_amount 2130 951 NewState 0

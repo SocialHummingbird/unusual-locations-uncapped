@@ -19,12 +19,14 @@ do
         end
         return n,live
     end
+    function third.colossal_in_service(s)
+        return fielded(s, orders.colossal) > 0
+    end
     function third.vacancies(s)
         local spec=orders[s.phase]
         return spec.cap-fielded(s,spec)-(s.stock or 0)
     end
     function third.spend(s,n)
-        if not s.hatch then s.hatch=cm:turn_number()+2 end
         s.count=s.count-n
     end
     local function grant(c,spec)

@@ -1,0 +1,39 @@
+Six staged states transferred from Reikland to Middenland. LOSS28 records the region, owner, foreign building and that owner’s Lizardmen modifier. Recheck includes simulated turn start and research after loss. One mobile Priest had been granted earlier.
+
+SITE28 before-started 12 eilhart plaque 2 tech 3 points 57 lzd -20 emp 0 guard 0 priest 1 gold 84287 pending - - waiting false deployed false ulu_plaque_1 mc_ulu_plaque ulu_letters[ulu_progress_learned=2,wh2_main_faction_political_diplomacy_mod_technology_lizardmen=-20]
+LOSS28 before-started eilhart wh_main_emp_empire ulu_plaque_1 -20
+SITE28 lost-started 12 eilhart - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 84287 pending - - waiting false deployed false - - -
+LOSS28 lost-started eilhart wh_main_emp_middenland - 0
+SITE28 recheck-started 12 eilhart - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 84287 pending - - waiting false deployed false - - -
+LOSS28 recheck-started eilhart wh_main_emp_middenland - 0
+HOLD28 62 ulu_plaque
+SITE28 before-decision 12 grunburg plaque 3 tech 3 points 57 lzd -30 emp 0 guard 0 priest 1 gold 84287 pending ulu_plaque plaque waiting false deployed false ulu_plaque_1 mc_ulu_plaque ulu_letters[ulu_progress_learned=3,wh2_main_faction_political_diplomacy_mod_technology_lizardmen=-30]
+LOSS28 before-decision grunburg wh_main_emp_empire ulu_plaque_1 -30
+SITE28 lost-decision 12 grunburg - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 84287 pending - - waiting false deployed false - - -
+LOSS28 lost-decision grunburg wh_main_emp_middenland - 0
+SITE28 recheck-decision 12 grunburg - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 84287 pending - - waiting false deployed false - - -
+LOSS28 recheck-decision grunburg wh_main_emp_middenland - 0
+SITE28 before-delayed 12 ubersreik plaque 3 tech 3 points 57 lzd -30 emp 0 guard 0 priest 1 gold 84287 pending - - waiting true deployed false ulu_plaque_1 mc_ulu_plaque ulu_letters[ulu_progress_learned=3,wh2_main_faction_political_diplomacy_mod_technology_lizardmen=-30]
+LOSS28 before-delayed ubersreik wh_main_emp_empire ulu_plaque_1 -30
+SITE28 lost-delayed 12 ubersreik - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 84287 pending - - waiting false deployed false - - -
+LOSS28 lost-delayed ubersreik wh_main_emp_middenland - 0
+SITE28 recheck-delayed 12 ubersreik - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 84287 pending - - waiting false deployed false - - -
+LOSS28 recheck-delayed ubersreik wh_main_emp_middenland - 0
+SITE28 before-embassy 12 averheim embassy 3 tech 3 points 17 lzd 40 emp 0 guard 2 priest 1 gold 84287 pending - - waiting false deployed false ulu_embassy_1 mc_ulu_plaque -
+LOSS28 before-embassy averheim wh_main_emp_empire ulu_embassy_1 40
+SITE28 lost-embassy 12 averheim - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 84287 pending - - waiting false deployed false - - -
+LOSS28 lost-embassy averheim wh_main_emp_middenland - 0
+SITE28 recheck-embassy 12 averheim - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 84287 pending - - waiting false deployed false - - -
+LOSS28 recheck-embassy averheim wh_main_emp_middenland - 0
+SITE28 before-blocked-priest 12 nuln embassy 3 tech 3 points 17 lzd 40 emp 0 guard 2 priest 1 gold 84287 pending - - waiting false deployed false ulu_embassy_1 mc_ulu_plaque -
+LOSS28 before-blocked-priest nuln wh_main_emp_empire ulu_embassy_1 40
+SITE28 lost-blocked-priest 12 nuln - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 84287 pending - - waiting false deployed false - - -
+LOSS28 lost-blocked-priest nuln wh_main_emp_middenland - 0
+SITE28 recheck-blocked-priest 12 nuln - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 84287 pending - - waiting false deployed false - - -
+LOSS28 recheck-blocked-priest nuln wh_main_emp_middenland - 0
+SITE28 before-study 12 montfort study 3 tech 3 points 57 lzd -60 emp 0 guard 0 priest 1 gold 84287 pending - - waiting false deployed true ulu_study_1 mc_ulu_plaque -
+LOSS28 before-study montfort wh_main_emp_empire ulu_study_1 -60
+SITE28 lost-study 12 montfort - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 84287 pending - - waiting false deployed false - - -
+LOSS28 lost-study montfort wh_main_emp_middenland - 0
+SITE28 recheck-study 12 montfort - - tech 3 points 17 lzd 0 emp 0 guard 0 priest 1 gold 84287 pending - - waiting false deployed false - - -
+LOSS28 recheck-study montfort wh_main_emp_middenland - 0

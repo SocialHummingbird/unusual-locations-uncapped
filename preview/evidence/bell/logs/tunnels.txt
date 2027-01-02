@@ -1,0 +1,73 @@
+TUNNELS tower wh2_dlc12_under_empire_discovery_deeper_tunnels_1
+SEARCH 13 altdorf rolls 1 selected wh3_main_combi_region_altdorf
+NATIVE true mc_ulu_bell - wh3_main_slot_set_minor_cult_63732031 - wh3_main_combi_region_altdorf - Creation event = Triggered
+BELL at13 13 wh3_main_combi_region_altdorf wh_main_emp_empire bell45 tolls 0 corruption 45 gold 44840 pending nil nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=1885 ulu_progress_receipts=585 ulu_progress_taint=45 ulu_progress_tolls=0 wh3_main_effect_winds_of_magic_pool_cap=13
+BLD primary wh_main_special_settlement_altdorf_4_emp 100
+BLD port wh_main_emp_port_1 100
+BLD secondary wh_main_emp_barracks_3 100
+BLD secondary wh_main_emp_stables_2 100
+BLD secondary wh_main_emp_forges_3 100
+BLD secondary wh_main_emp_farm_basic_1 100
+HIDDEN wh2_main_skv_clan_moulder
+HIDDEN wh3_main_rogue_minor_cults
+TUNNELS before wh2_dlc12_under_empire_discovery_deeper_tunnels_1
+BELL healthy 13 wh3_main_combi_region_altdorf wh_main_emp_empire bell177 tolls 9 corruption 87 gold 44840 pending nil nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=3601 ulu_progress_receipts=1131 ulu_progress_taint=87 ulu_progress_tolls=9 wh3_main_effect_winds_of_magic_pool_cap=13
+BLD primary wh_main_special_settlement_altdorf_4_emp 100
+BLD port wh_main_emp_port_1 100
+BLD secondary wh_main_emp_barracks_3 100
+BLD secondary wh_main_emp_stables_2 100
+BLD secondary wh_main_emp_forges_3 100
+BLD secondary wh_main_emp_farm_basic_1 100
+HIDDEN wh2_main_skv_clan_moulder
+HIDDEN wh3_main_rogue_minor_cults
+BELL decision13 13 wh3_main_combi_region_altdorf wh_main_emp_empire bell200 tolls 10 corruption 100 gold 0 pending ulu_strokes nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=3900 ulu_progress_receipts=1300 ulu_progress_taint=100 ulu_progress_tolls=10 wh3_main_effect_winds_of_magic_pool_cap=13
+BLD primary wh_main_special_settlement_altdorf_4_emp 100
+BLD port wh_main_emp_port_1 100
+BLD secondary wh_main_emp_barracks_3 100
+BLD secondary wh_main_emp_stables_2 100
+BLD secondary wh_main_emp_forges_3 100
+BLD secondary wh_main_emp_farm_basic_1 100
+HIDDEN wh2_main_skv_clan_moulder
+HIDDEN wh3_main_rogue_minor_cults
+BELL healthy 13 wh3_main_combi_region_altdorf wh_main_emp_empire bell200 tolls 10 corruption 100 gold 0 pending ulu_strokes nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=3900 ulu_progress_receipts=1300 ulu_progress_taint=100 ulu_progress_tolls=10 wh3_main_effect_winds_of_magic_pool_cap=13
+BLD primary wh_main_special_settlement_altdorf_4_emp 100
+BLD port wh_main_emp_port_1 100
+BLD secondary wh_main_emp_barracks_3 100
+BLD secondary wh_main_emp_stables_2 100
+BLD secondary wh_main_emp_forges_3 100
+BLD secondary wh_main_emp_farm_basic_1 100
+HIDDEN wh2_main_skv_clan_moulder
+HIDDEN wh3_main_rogue_minor_cults
+TUNNELS after wh2_dlc12_under_empire_discovery_deeper_tunnels_1
+BELL repairable 13 wh3_main_combi_region_altdorf wh_main_emp_empire nil tolls nil corruption 100 gold 0 pending nil nil raid nil nil nil nil walls true 0 siege false free true battle nil nil marker nil
+BLD primary wh_main_special_settlement_altdorf_4_emp 100
+BLD port wh_main_emp_port_1 50
+BLD secondary wh_main_emp_barracks_3 50
+BLD secondary wh_main_emp_stables_2 50
+BLD secondary wh_main_emp_forges_3 50
+BLD secondary wh_main_emp_farm_basic_1 50
+HIDDEN wh2_main_skv_clan_moulder
+TUNNELS repair wh2_dlc12_under_empire_discovery_deeper_tunnels_1
+BELL repair-ordered 13 wh3_main_combi_region_altdorf wh_main_emp_empire nil tolls nil corruption 100 gold 48750 pending nil nil raid nil nil nil nil walls true 0 siege false free true battle nil nil marker nil
+BLD primary wh_main_special_settlement_altdorf_4_emp 100
+BLD port wh_main_emp_port_1 50
+BLD secondary wh_main_emp_barracks_3 50
+BLD secondary wh_main_emp_stables_2 50
+BLD secondary wh_main_emp_forges_3 50
+BLD secondary wh_main_emp_farm_basic_1 50
+HIDDEN wh2_main_skv_clan_moulder
+TUNNELS repaired wh2_dlc12_under_empire_discovery_deeper_tunnels_1
+BELL repaired-after 14 wh3_main_combi_region_altdorf wh_main_emp_empire nil tolls nil corruption 83 gold 50959 pending nil nil raid nil nil nil nil walls true 0 siege false free true battle nil nil marker nil
+BLD primary wh_main_special_settlement_altdorf_4_emp 100
+BLD port wh_main_emp_port_1 50
+BLD secondary wh_main_emp_barracks_3 100
+BLD secondary wh_main_emp_stables_2 50
+BLD secondary wh_main_emp_forges_3 60
+BLD secondary wh_main_emp_farm_basic_1 50
+HIDDEN wh2_main_skv_clan_moulder
+TUNNELS solo wh2_dlc12_under_empire_discovery_deeper_tunnels_1
+TUNNELS solo-finished wh2_dlc12_under_empire_discovery_deeper_tunnels_1

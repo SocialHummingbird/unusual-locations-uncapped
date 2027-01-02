@@ -1,0 +1,25 @@
+BELL defeat 9 wh3_main_combi_region_altdorf wh_main_emp_empire breach tolls 13 corruption 100 gold 81173 pending nil nil raid wh2_main_skv_skaven_qb1 1077 953 9 walls true 2 siege true free true battle wh2_main_skv_skaven_qb1 nil marker mc_ulu_bell_defence
+BLD primary wh_main_special_settlement_altdorf_5_emp 100
+BLD port wh_main_emp_port_1 100
+BLD secondary wh_main_emp_barracks_3 100
+BLD secondary wh_main_emp_stables_2 100
+BLD secondary wh_main_emp_forges_3 100
+BLD secondary wh_main_emp_wizards_2 100
+BLD secondary wh_main_emp_farm_basic_1 100
+HIDDEN wh2_main_skv_clan_moulder
+BELL defeat-after 10 wh3_main_combi_region_altdorf wh2_main_skv_skaven_qb1 nil tolls nil corruption 83 gold 82597 pending nil nil raid nil nil nil nil walls true 0 siege false free true battle nil nil marker nil
+BLD primary wh2_main_skv_settlement_major_4 40
+BLD port wh2_main_skv_port_1 18
+BLD secondary wh2_main_skv_clanrats_3 17
+BLD secondary wh2_main_skv_assassins_2 26
+BLD secondary wh2_main_skv_engineers_2 36
+BLD secondary wh2_main_skv_farm_1 23
+RETIRED -1
+BELL retaken-site 10 wh3_main_combi_region_altdorf wh_main_emp_empire nil tolls nil corruption 83 gold 82597 pending nil nil raid nil nil nil nil walls true 0 siege false free true battle nil nil marker nil
+BLD primary wh_main_special_settlement_altdorf_4_emp 40
+BLD port wh_main_emp_port_1 18
+BLD secondary wh_main_emp_barracks_3 17
+BLD secondary wh_main_emp_stables_2 26
+BLD secondary wh_main_emp_forges_3 36
+BLD secondary wh_main_emp_farm_basic_1 23
+RETIRED -1

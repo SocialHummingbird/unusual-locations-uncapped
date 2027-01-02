@@ -1,0 +1,105 @@
+The same two Warrior Priests replayed the same encounter with the trait reversed.
+Altdorf held the Pigeon Loft. Both Priests had the game's ability effect before the recruitment callback.
+SKIP20 310
+NATIVE25 ulu_birds[wh3_dlc25_effect_ability_enable_pigeon_bomb=1] ulu_birds[wh3_dlc25_effect_ability_enable_pigeon_bomb=1]
+122 wh_main_emp_karl_franz wh3_main_combi_region_middenheim false 550 699
+LOFT25 matched-load 9 gold 79148 phase nil status -1 slot-free true start nil last nil health 100 siege false -
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_middenheim 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+UNIT25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_middenheim 1 embedded true army false
+UNIT25 1075 wh_main_emp_warrior_priest wh3_main_combi_region_middenheim 0 embedded true army false
+UNIT25 1076 wh_main_emp_captain wh3_main_combi_region_middenheim 1 embedded true army false
+UNIT25 1078 wh3_dlc25_emp_engineer wh3_main_combi_region_grunburg 0 embedded false army false
+NATIVE25 ulu_birds[wh3_dlc25_effect_ability_enable_pigeon_bomb=1]
+122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf false 524 648
+LOFT25 matched-before 9 gold 79148 phase loft status 1 slot-free false start 9 last nil health 100 siege false ulu_birds[ulu_loft_charge=1]
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+UNIT25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_altdorf 0 embedded true army false
+UNIT25 1075 wh_main_emp_warrior_priest wh3_main_combi_region_altdorf 0 embedded true army false
+UNIT25 1076 wh_main_emp_captain wh3_main_combi_region_altdorf 1 embedded true army false
+UNIT25 1078 wh3_dlc25_emp_engineer wh3_main_combi_region_grunburg 0 embedded false army false
+122 wh_main_emp_karl_franz wh3_main_combi_region_middenheim false 550 699
+NATIVE25 ulu_birds[wh3_dlc25_effect_ability_enable_pigeon_bomb=1] ulu_birds[wh3_dlc25_effect_ability_enable_pigeon_bomb=1] -
+LOFT25 matched-after 9 gold 79148 phase loft status 1 slot-free false start 9 last nil health 100 siege false ulu_birds[ulu_loft_charge=1]
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_middenheim 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+UNIT25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_middenheim 0 embedded true army false
+UNIT25 1075 wh_main_emp_warrior_priest wh3_main_combi_region_middenheim 1 embedded true army false
+UNIT25 1076 wh_main_emp_captain wh3_main_combi_region_middenheim 1 embedded true army false
+UNIT25 1078 wh3_dlc25_emp_engineer wh3_main_combi_region_grunburg 0 embedded false army false
+
+elapsed 6700 1
+Unit 1 1 1 1001 wh_main_emp_cha_karl_franz_0 1 2 false false false
+Unit 1 1 2 1002 wh_main_emp_cha_captain_0 2 3 false true false
+Unit 1 1 3 1003 wh_main_emp_cha_warrior_priest_0 3 5 true false false
+Unit 1 1 4 1004 wh_main_emp_cha_warrior_priest_0 4 5 true true false
+Unit 1 1 5 1005 wh_main_emp_inf_halberdiers 5 0 false false false
+cast 11600 2 ulu_strike_bird true
+cast 11800 4 ulu_strike_bird true
+cast 15700 3 wh3_dlc25_character_abilities_pigeon_bomb true
+cast 15900 4 wh3_dlc25_character_abilities_pigeon_bomb true
+cast 154000 3 wh3_dlc25_character_abilities_pigeon_bomb true
+cast 154100 4 wh3_dlc25_character_abilities_pigeon_bomb true
+cast 292200 3 wh3_dlc25_character_abilities_pigeon_bomb true
+cast 292600 4 wh3_dlc25_character_abilities_pigeon_bomb true
+matched-single0
+T 8200 1
+CcoUnitAbilityDetailsBattleUnit_1003wh3_dlc25_character_abilities_pigeon_bomb_0 38 700 active
+button_ability 96 845 active
+button_ability2 166 875 active
+dy_amount 162 910 NewState 3
+army_ability_container 1944 827 default
+matched-both0
+T 10600 1
+CcoUnitAbilityDetailsBattleUnit_1004wh3_dlc25_character_abilities_pigeon_bomb_0 67 700 active
+CcoUnitAbilityDetailsBattleUnit_1004ulu_strike_bird_0 38 700 active
+button_ability 96 845 active
+button_ability2 166 875 active
+dy_amount 162 910 NewState 1
+button_ability3 194 947 active
+dy_amount 190 982 NewState 3
+army_ability_container 1944 827 default
+matched-single2
+T 171100 4
+CcoUnitAbilityDetailsBattleUnit_1003wh3_dlc25_character_abilities_pigeon_bomb_0 38 700 active
+button_ability 96 845 active
+button_ability2 166 875 inactive
+dy_time_remaining 166 875 default 116
+dy_amount 162 910 NewState 1
+army_ability_container 1944 827 default
+matched-both2
+T 175000 4
+CcoUnitAbilityDetailsBattleUnit_1004wh3_dlc25_character_abilities_pigeon_bomb_0 67 700 active
+CcoUnitAbilityDetailsBattleUnit_1004ulu_strike_bird_0 38 700 active
+button_ability 96 845 active
+button_ability2 166 875 inactive
+dy_amount 162 910 NewState 0
+button_ability3 194 947 inactive
+dy_time_remaining 194 947 default 112
+dy_amount 190 982 NewState 1
+army_ability_container 1944 827 default
+matched-single3
+T 309700 4
+CcoUnitAbilityDetailsBattleUnit_1003wh3_dlc25_character_abilities_pigeon_bomb_0 38 700 active
+button_ability 96 845 active
+button_ability2 166 875 inactive
+dy_amount 162 910 NewState 0
+army_ability_container 1944 827 default
+matched-both3
+T 313600 4
+CcoUnitAbilityDetailsBattleUnit_1004wh3_dlc25_character_abilities_pigeon_bomb_0 67 700 active
+CcoUnitAbilityDetailsBattleUnit_1004ulu_strike_bird_0 38 700 active
+button_ability 96 845 active
+button_ability2 166 875 inactive
+dy_amount 162 910 NewState 0
+button_ability3 194 947 inactive
+dy_amount 190 982 NewState 0
+army_ability_container 1944 827 default
+matched-captain
+T 15000 1
+CcoUnitAbilityDetailsBattleUnit_1002ulu_strike_bird_0 9 700 active
+button_ability 96 845 selected_inactive
+dy_time_remaining 96 845 default 9
+dy_amount 92 880 NewState 0
+army_ability_container 1944 827 default

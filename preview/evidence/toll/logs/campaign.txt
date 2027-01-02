@@ -1,0 +1,92 @@
+160% UI scale
+TOLL old-partial 9 altdorf arrears 1831 gold 81173 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1831]
+TOLL partial-before 9 altdorf arrears 1831 gold 81173 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1831]
+TOLL partial-after 10 altdorf arrears 1999 gold 82668 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1999]
+TOLL real-end 10 altdorf arrears 1999 gold 82668 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1999]
+TOLL pay-last 10 altdorf arrears 2000 gold 82667 income 420 iron 0 guns 0 pending arrears ulu_arrears marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=2000]
+TOLL keys 10 altdorf tollhouse 2000 gold 82667 income 420 iron 2 guns 1 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50]
+TOLL guard-before 10 altdorf tollhouse 2000 gold 82667 income 420 iron 2 guns 1 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50]
+TOLL guard-after 11 altdorf tollhouse 2000 gold 84330 income 420 iron 2 guns 1 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50]
+TOLL tower-cost-before 11 altdorf tollhouse 2000 gold 84330 income 420 iron 2 guns 1 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50]
+TOLL tower-cost-removed 11 altdorf nil nil gold 83830 income 420 iron 0 guns 0 pending nil nil marker nil -
+TOLL tower-after-demo 11 altdorf nil nil gold 83830 income 420 iron 0 guns 0 pending nil nil marker nil -
+TOLL setup 11 altdorf arrears 0 gold 83830 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+TOLL new 11 altdorf arrears 0 gold 83830 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+TOLL discovery160 11 altdorf arrears 0 gold 83830 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+TOLL penultimate 11 altdorf arrears 1999 gold 83830 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1999]
+TOLL last-payment 11 altdorf arrears 2000 gold 83829 income 420 iron 0 guns 0 pending arrears ulu_arrears marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=2000]
+TOLL cash-branch 11 altdorf bridge 2000 gold 87829 income 500 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_own_campaign_movement_range=30]
+TOLL free-before 11 altdorf bridge 2000 gold 87829 income 500 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_own_campaign_movement_range=30]
+TOLL free-after 12 altdorf bridge 2000 gold 89573 income 500 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_own_campaign_movement_range=30]
+TOLL before-entry 12 altdorf bridge 2000 gold 89573 income 500 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_own_campaign_movement_range=30]
+TOLL entry 12 altdorf bridge 2000 gold 89573 income 500 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_own_campaign_movement_range=30]
+TOLL reset 12 altdorf bridge 2000 gold 89573 income 500 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_own_campaign_movement_range=30]
+TOLL bridge-cost-before 12 altdorf bridge 2000 gold 89573 income 500 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_own_campaign_movement_range=30]
+TOLL bridge-cost-removed 12 altdorf nil nil gold 89073 income 500 iron 0 guns 0 pending nil nil marker nil -
+TOLL demolished-free 12 altdorf nil nil gold 89073 income 500 iron 0 guns 0 pending nil nil marker nil -
+TOLL setup 12 altdorf arrears 1920 gold 89073 income 500 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1920]
+TOLL reset-price 12 altdorf arrears 1920 gold 89073 income 500 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1920]
+TOLL initial-cost-before 12 altdorf arrears 1920 gold 89073 income 500 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1920]
+TOLL initial-cost-removed 12 altdorf nil nil gold 88573 income 500 iron 0 guns 0 pending nil nil marker nil -
+TOLL removed-initial 12 altdorf nil nil gold 88573 income 500 iron 0 guns 0 pending nil nil marker nil -
+TOLL cleared-before 12 altdorf nil nil gold 88573 income 500 iron 0 guns 0 pending nil nil marker nil -
+TOLL cleared-after 13 altdorf nil nil gold 90236 income 420 iron 0 guns 0 pending nil nil marker nil -
+TOLL setup 13 altdorf arrears 0 gold 90236 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+TOLL empty-turn 13 altdorf arrears 0 gold 90236 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+TOLL controlled-income-0 13 altdorf arrears 0 gold 90236 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+TOLL controlled-income--55 13 altdorf arrears 0 gold 90236 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+TOLL controlled-income-4 13 altdorf arrears 2 gold 90234 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=2]
+TOLL controlled-income-0 13 altdorf arrears 2 gold 90234 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=2]
+TOLL controlled-income-8 13 altdorf arrears 5 gold 90231 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=5]
+TOLL income-test 13 altdorf arrears 5 gold 90231 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=5]
+TOLL setup 13 altdorf arrears 0 gold 90231 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+TOLL controlled-income-1200 13 altdorf arrears 480 gold 89751 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=480]
+TOLL controlled-income-1200 13 altdorf arrears 960 gold 89271 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=960]
+TOLL controlled-income-1200 13 altdorf arrears 1440 gold 88791 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1440]
+TOLL controlled-income-1200 13 altdorf arrears 1920 gold 88311 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1920]
+TOLL schedule 13 altdorf arrears 1920 gold 88311 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1920]
+TOLL loss-refund 13 altdorf nil nil gold 90231 income 420 iron 0 guns 0 pending nil nil marker nil -
+TOLL setup 13 altdorf arrears 1999 gold 90231 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1999]
+DEFER 62 ulu_arrears
+TOLL after-refund 13 altdorf arrears 2000 gold 90230 income 420 iron 0 guns 0 pending arrears ulu_arrears marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=2000]
+TOLL suspended 13 altdorf arrears 2000 gold 90230 income 420 iron 0 guns 0 pending arrears ulu_arrears marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=2000]
+RELOAD queued wh_main_emp_empire wh3_main_combi_region_altdorf 13
+TOLL load-queued 13 altdorf arrears 2000 gold 90230 income 420 iron 0 guns 0 pending arrears ulu_arrears marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=2000]
+TOLL repeat-turn 13 altdorf arrears 2000 gold 90230 income 420 iron 0 guns 0 pending arrears ulu_arrears marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=2000]
+TOLL turn-normal 13 altdorf arrears 2000 gold 90230 income 420 iron 0 guns 0 pending arrears ulu_arrears marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=2000]
+TOLL resumed 14 altdorf arrears 2000 gold 91893 income 420 iron 0 guns 0 pending arrears ulu_arrears marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=2000]
+TOLL confirmation 14 altdorf tollhouse 2000 gold 91893 income 420 iron 2 guns 1 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50]
+
+140% UI scale
+TOLL legacy-bridge 9 altdorf bridge 2000 gold 81173 income 500 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_own_campaign_movement_range=30]
+SLOT bridge wh_main_emp_empire ulu_bridge_1
+TOLL before-gift-bridge 9 altdorf bridge 2000 gold 81173 income 500 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_own_campaign_movement_range=30]
+SLOT bridge wh_main_emp_middenland -
+TOLL gift-bridge 9 altdorf nil nil gold 81173 income 400 iron 0 guns 0 pending nil nil marker nil -
+RELOAD tower wh_main_emp_empire wh3_main_combi_region_altdorf 9
+TOLL load-tower 9 altdorf tollhouse 2000 gold 81173 income 420 iron 2 guns 1 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50]
+SLOT tower wh_main_emp_empire ulu_tollhouse_1
+TOLL before-gift-tower 9 altdorf tollhouse 2000 gold 81173 income 420 iron 2 guns 1 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50]
+SLOT tower wh_main_emp_middenland -
+TOLL gift-tower 9 altdorf nil nil gold 81173 income 400 iron 0 guns 0 pending nil nil marker nil -
+RELOAD last wh_main_emp_empire wh3_main_combi_region_altdorf 9
+TOLL load-last 9 altdorf arrears 1999 gold 81173 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1999]
+TOLL minus-one 9 altdorf arrears 2000 gold 81172 income 420 iron 0 guns 0 pending arrears ulu_arrears marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=2000]
+TOLL plus-four 9 altdorf bridge 2000 gold 85172 income 500 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_own_campaign_movement_range=30]
+TOLL setup 9 altdorf arrears 0 gold 85172 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+TOLL fresh 9 altdorf arrears 0 gold 85172 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+TOLL discovery140 9 altdorf arrears 0 gold 85172 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=0]
+TOLL controlled-income-1200 9 altdorf arrears 480 gold 84692 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=480]
+TOLL controlled-income-1200 9 altdorf arrears 960 gold 84212 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=960]
+TOLL controlled-income-1200 9 altdorf arrears 1440 gold 83732 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1440]
+TOLL controlled-income-1200 9 altdorf arrears 1920 gold 83252 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1920]
+TOLL series 9 altdorf arrears 1920 gold 83252 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1920]
+TOLL controlled-income-1200 9 altdorf arrears 2000 gold 83172 income 420 iron 0 guns 0 pending arrears ulu_arrears marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=2000]
+TOLL final-80 9 altdorf arrears 2000 gold 83172 income 420 iron 0 guns 0 pending arrears ulu_arrears marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=2000]
+TOLL after-80 9 altdorf tollhouse 2000 gold 83172 income 420 iron 2 guns 1 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50]
+TOLL setup 9 altdorf arrears 1966 gold 83172 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1966]
+TOLL new-account 9 altdorf arrears 1966 gold 83172 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1966]
+SLOT arrears wh_main_emp_empire ulu_arrears_1
+TOLL before-gift-arrears 9 altdorf arrears 1966 gold 83172 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1966]
+SLOT arrears wh_main_emp_middenland -
+TOLL gift-arrears 9 altdorf nil nil gold 83172 income 400 iron 0 guns 0 pending nil nil marker nil -

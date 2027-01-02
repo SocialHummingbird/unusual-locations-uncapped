@@ -51,6 +51,10 @@ def rows(folder=DEFAULT_DATA):
     # Track the host's enemies across a divided province. A separate effect on
     # each town would instead use each town's ruler to determine hostility.
     tables["campaign_effect_scopes"].append(("ulu_dragnet", "provincewide", "enemy", "region", "character", "any"))
+    # The foreign slot belongs to the minor cults. Target the host province's
+    # regions, without filtering for regions owned by the cult faction.
+    tables["campaign_effect_scopes"].append(("ulu_shrine_income", "provincewide", "any", "foreign_building", "region", "any"))
+    loc["campaign_effect_scopes_localised_text_ulu_shrine_income"] = "\n(local province)"
     chaos = sorted(row[2] for row in tables["effect_bonus_value_faction_junctions"] if row[1] == "ulu_ruinous_friends")
     scripts.append("    fifth.chaos = {" + ",".join('["'+key+'"]=true' for key in chaos) + "}")
     scripts.extend([
@@ -140,7 +144,9 @@ def rows(folder=DEFAULT_DATA):
     sixth = {x.key for x in LOCATIONS[47:60]}
     # Append the second report without renumbering released incident options.
     batches = (first, second, third, fourth, fifth, sixth, BY_KEY)
-    entries.sort(key=lambda pair: (3 if pair[0] == "intro_wreck"
+    entries.sort(key=lambda pair: (5 if pair[0] in ("bell_assault", "cracked", "scattered_rats")
+                                   else 4 if pair[0] in ("loose_two", "loose_three")
+                                   else 3 if pair[0] == "intro_wreck"
                                    else 2 if pair[0] in DANCE_PICTURES and pair[0] != "farewell"
                                    else int(pair[0] == "feather_wounded"),
                                    next(i for i, group in enumerate(batches) if pair[1][0] in group)))
@@ -231,7 +237,7 @@ def build(folder=DEFAULT_DATA):
                f"local field_chance, town_chance = {TRAINING[0]}, {TRAINING[1]}\n"
                f'local prize_unit, legacy_prize = "{LOCKSMITH}", "{ABOMINATION}"\n')
     extra = config + "\n".join((HERE / name).read_text(encoding="utf-8")
-                               for name in ("sites.lua", "coasts.lua", "batch2.lua", "training.lua", "third_sites.lua", "fourth_sites.lua", "fifth_sites.lua", "tooltips.lua", "expansion.lua", "armies.lua", "choices.lua", "cairn.lua", "batch3.lua", "muster.lua", "batch4.lua", "batch5.lua", "batch6.lua", "batch7.lua", "goat.lua", "glass.lua", "wardancers.lua", "wreck.lua", "turns.lua", "campaign.lua"))
+                               for name in ("sites.lua", "coasts.lua", "batch2.lua", "training.lua", "third_sites.lua", "fourth_sites.lua", "fifth_sites.lua", "tooltips.lua", "expansion.lua", "armies.lua", "choices.lua", "cairn.lua", "brood.lua", "batch3.lua", "muster.lua", "batch4.lua", "bell.lua", "batch5.lua", "batch6.lua", "batch7.lua", "goat.lua", "glass.lua", "wardancers.lua", "wreck.lua", "turns.lua", "campaign.lua"))
     assert extra.count("    -- CATALOGUE") == 1
     files[SCRIPT] = (base + "\n" + extra.replace("    -- CATALOGUE", calls)).encode()
     return encode_pack(files)

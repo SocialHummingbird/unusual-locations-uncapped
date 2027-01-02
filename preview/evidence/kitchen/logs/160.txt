@@ -1,0 +1,162 @@
+--- discovery ---
+dy_title 1319 290 400 218 The Halfling’s Kitchen
+pic_frame 1318 50 382 216
+button_accept 1433 468 56 56
+CROP 530x680+1681+43
+
+--- kitchen ---
+ICON 621 929 73 64
+PANEL 695 688 400 335
+TEXT dy_title 695 689 400 47 The Halfling’s Kitchen 0
+TEXT dy_secondary_title 695 728 400 31 The Second Helping 0
+TEXT description_window 695 759 400 71 The cook has opened his doors to the wounded. He could swear he’s seen that splinter before. 0
+building_info_generic_entry0 695 830 400 49 [[col:green]][[col:green]]Casualty replenishment rate +20% (own armies in this region)[[/col]][[/col]]
+building_info_generic_entry1 695 879 400 68 [[col:yellow]]At the start of your turn, 1 joint is roasted if any of your armies in this region remain below full strength after replenishment.[[/col]]
+building_info_generic_entry2 695 947 400 49 [[col:yellow]]An event is triggered after 3 joints have been roasted (0/3).[[/col]]
+ISSUES []
+CROP 636x456+789+876
+
+--- region-start ---
+TT dy_title 188 897 340 31 The Halfling’s Kitchen
+TT description_window 188 928 340 64 Region(s): Altdorf
+TT building_info_generic_entry0 188 992 340 31 [[col:green]]Joints roasted 0/3[[/col]]
+TT building_info_generic_entry1 188 1023 340 49 [[col:green]]Casualty replenishment rate: +20%
+CROP 478x265+223+1138
+
+--- one ---
+ICON 621 929 73 64
+PANEL 695 688 400 335
+TEXT dy_title 695 689 400 47 The Halfling’s Kitchen 0
+TEXT dy_secondary_title 695 728 400 31 The Second Helping 0
+TEXT description_window 695 759 400 71 The cook has opened his doors to the wounded. He could swear he’s seen that splinter before. 0
+building_info_generic_entry0 695 830 400 49 [[col:green]][[col:green]]Casualty replenishment rate +20% (own armies in this region)[[/col]][[/col]]
+building_info_generic_entry1 695 879 400 68 [[col:yellow]]At the start of your turn, 1 joint is roasted if any of your armies in this region remain below full strength after replenishment.[[/col]]
+building_info_generic_entry2 695 947 400 49 [[col:yellow]]An event is triggered after 3 joints have been roasted (1/3).[[/col]]
+ISSUES []
+CROP 636x456+789+876
+
+--- two ---
+ICON 621 929 73 64
+PANEL 695 688 400 335
+TEXT dy_title 695 689 400 47 The Halfling’s Kitchen 0
+TEXT dy_secondary_title 695 728 400 31 The Second Helping 0
+TEXT description_window 695 759 400 71 The cook has opened his doors to the wounded. He could swear he’s seen that splinter before. 0
+building_info_generic_entry0 695 830 400 49 [[col:green]][[col:green]]Casualty replenishment rate +20% (own armies in this region)[[/col]][[/col]]
+building_info_generic_entry1 695 879 400 68 [[col:yellow]]At the start of your turn, 1 joint is roasted if any of your armies in this region remain below full strength after replenishment.[[/col]]
+building_info_generic_entry2 695 947 400 49 [[col:yellow]]An event is triggered after 3 joints have been roasted (2/3).[[/col]]
+ISSUES []
+CROP 636x456+789+876
+
+--- feast ---
+ITEM dy_title 1319 290 400 218 NewState Room for One More?
+ITEM dy_details_text 1329 363 360 157 NewState The splinter is out. The Ogres are still here. They have volunteered to guard the kitchen in exchange for board.  The garrison gains 3 units of Ogre Bulls. Growth in this province falls by 30 while the Kitchen remains.
+ITEM pic_frame 1318 50 382 216 NewState
+ITEM button_accept 1433 542 56 56 active
+CROP 535x745+1680+43
+
+--- regular ---
+ICON 621 929 73 64
+PANEL 695 587 400 436
+TEXT dy_title 695 588 400 47 The Halfling’s Kitchen 0
+TEXT dy_secondary_title 695 627 400 31 The Second Helping 0
+TEXT description_window 695 658 400 71 The cook has ordered a larger spit. His regulars have ordered a second breakfast. 0
+building_info_generic_entry0 695 729 400 49 [[col:green]][[col:green]]Casualty replenishment rate +20% (own armies in this region)[[/col]][[/col]]
+building_info_generic_entry1 695 778 400 68 [[col:yellow]]At the start of your turn, 1 joint is roasted if any of your armies in this region remain below full strength after replenishment.[[/col]]
+building_info_generic_entry2 695 846 400 49 [[col:yellow]]An event is triggered after 3 joints have been roasted (0/3).[[/col]]
+building_info_generic_entry4 695 895 400 49 [[col:red]]Growth: -30 (local province)[[/col]]
+ROW unit_name Ogre Bulls
+ROW garrison_size 3
+ISSUES []
+CROP 636x587+789+745
+
+--- dinner ---
+ITEM dy_title 1319 290 400 218 NewState The Late Sitting
+ITEM dy_details_text 1329 363 360 157 NewState A unit of Maneaters (Ogre Pistols) will work for supper. Select a Lord in this region with room in the army to hire them for free. Normal upkeep applies.  The cook can feed 2 units at a time, including those already in service.
+ITEM pic_frame 1318 50 382 216 NewState
+ITEM button_accept 1433 542 56 56 active
+CROP 535x745+1680+43
+
+--- waiting ---
+ICON 621 929 73 64
+PANEL 695 500 400 523
+TEXT dy_title 695 501 400 47 The Halfling’s Kitchen 0
+TEXT dy_secondary_title 695 540 400 31 The Second Helping 0
+TEXT description_window 695 571 400 71 The cook has ordered a larger spit. His regulars have ordered a second breakfast. 0
+building_info_generic_entry0 695 642 400 49 [[col:green]][[col:green]]Casualty replenishment rate +20% (own armies in this region)[[/col]][[/col]]
+building_info_generic_entry1 695 691 400 68 [[col:yellow]]At the start of your turn, 1 joint is roasted if any of your armies in this region remain below full strength after replenishment.[[/col]]
+building_info_generic_entry2 695 759 400 49 [[col:yellow]]An event is triggered after 3 joints have been roasted (0/3).[[/col]]
+building_info_generic_entry3 695 808 400 87 [[col:green]]Maneaters (Ogre Pistols) 1/2 Waiting 1 · In service 0 Select a Lord in this region with room in the army to hire them for free. Normal upkeep applies.[[/col]]
+building_info_generic_entry4 695 895 400 49 [[col:red]]Growth: -30 (local province)[[/col]]
+ROW unit_name Ogre Bulls
+ROW garrison_size 3
+ISSUES []
+CROP 636x699+789+633
+
+--- region-waiting ---
+TT dy_title 188 866 340 31 The Halfling’s Kitchen
+TT description_window 188 897 340 64 Region(s): Altdorf
+TT building_info_generic_entry0 188 961 340 31 [[col:green]]Joints roasted 0/3[[/col]]
+TT building_info_generic_entry1 188 992 340 31 [[col:green]]Maneaters (Ogre Pistols) waiting 1[[/col]]
+TT building_info_generic_entry2 188 1023 340 49 [[col:green]]Casualty replenishment rate: +20%
+CROP 478x305+223+1098
+
+--- cap ---
+ICON 621 929 73 64
+PANEL 695 586 400 437
+TEXT dy_title 695 587 400 47 The Halfling’s Kitchen 0
+TEXT dy_secondary_title 695 626 400 31 The Second Helping 0
+TEXT description_window 695 657 400 71 The cook has ordered a larger spit. His regulars have ordered a second breakfast. 0
+building_info_generic_entry0 695 728 400 49 [[col:green]][[col:green]]Casualty replenishment rate +20% (own armies in this region)[[/col]][[/col]]
+building_info_generic_entry1 695 777 400 31 [[col:yellow]]Cooking has stopped while both places are filled.[[/col]]
+building_info_generic_entry3 695 808 400 87 [[col:green]]Maneaters (Ogre Pistols) 2/2 Waiting 2 · In service 0 Select a Lord in this region with room in the army to hire them for free. Normal upkeep applies.[[/col]]
+building_info_generic_entry4 695 895 400 49 [[col:red]]Growth: -30 (local province)[[/col]]
+ROW unit_name Ogre Bulls
+ROW garrison_size 3
+ISSUES []
+CROP 636x588+789+744
+
+--- mixed ---
+ICON 621 929 73 64
+PANEL 695 586 400 437
+TEXT dy_title 695 587 400 47 The Halfling’s Kitchen 0
+TEXT dy_secondary_title 695 626 400 31 The Second Helping 0
+TEXT description_window 695 657 400 71 The cook has ordered a larger spit. His regulars have ordered a second breakfast. 0
+building_info_generic_entry0 695 728 400 49 [[col:green]][[col:green]]Casualty replenishment rate +20% (own armies in this region)[[/col]][[/col]]
+building_info_generic_entry1 695 777 400 31 [[col:yellow]]Cooking has stopped while both places are filled.[[/col]]
+building_info_generic_entry3 695 808 400 87 [[col:green]]Maneaters (Ogre Pistols) 2/2 Waiting 1 · In service 1 Select a Lord in this region with room in the army to hire them for free. Normal upkeep applies.[[/col]]
+building_info_generic_entry4 695 895 400 49 [[col:red]]Growth: -30 (local province)[[/col]]
+ROW unit_name Ogre Bulls
+ROW garrison_size 3
+ISSUES []
+CROP 636x588+789+744
+
+--- fielded ---
+ICON 621 929 73 64
+PANEL 695 624 400 399
+TEXT dy_title 695 625 400 47 The Halfling’s Kitchen 0
+TEXT dy_secondary_title 695 664 400 31 The Second Helping 0
+TEXT description_window 695 695 400 71 The cook has ordered a larger spit. His regulars have ordered a second breakfast. 0
+building_info_generic_entry0 695 766 400 49 [[col:green]][[col:green]]Casualty replenishment rate +20% (own armies in this region)[[/col]][[/col]]
+building_info_generic_entry1 695 815 400 31 [[col:yellow]]Cooking has stopped while both places are filled.[[/col]]
+building_info_generic_entry3 695 846 400 49 [[col:green]]Maneaters (Ogre Pistols) 2/2 Waiting 0 · In service 2[[/col]]
+building_info_generic_entry4 695 895 400 49 [[col:red]]Growth: -30 (local province)[[/col]]
+ROW unit_name Ogre Bulls
+ROW garrison_size 3
+ISSUES []
+CROP 636x539+789+793
+
+--- resumed ---
+ICON 621 929 73 64
+PANEL 695 538 400 485
+TEXT dy_title 695 539 400 47 The Halfling’s Kitchen 0
+TEXT dy_secondary_title 695 578 400 31 The Second Helping 0
+TEXT description_window 695 609 400 71 The cook has ordered a larger spit. His regulars have ordered a second breakfast. 0
+building_info_generic_entry0 695 680 400 49 [[col:green]][[col:green]]Casualty replenishment rate +20% (own armies in this region)[[/col]][[/col]]
+building_info_generic_entry1 695 729 400 68 [[col:yellow]]At the start of your turn, 1 joint is roasted if any of your armies in this region remain below full strength after replenishment.[[/col]]
+building_info_generic_entry2 695 797 400 49 [[col:yellow]]An event is triggered after 3 joints have been roasted (1/3).[[/col]]
+building_info_generic_entry3 695 846 400 49 [[col:green]]Maneaters (Ogre Pistols) 1/2 Waiting 0 · In service 1[[/col]]
+building_info_generic_entry4 695 895 400 49 [[col:red]]Growth: -30 (local province)[[/col]]
+ROW unit_name Ogre Bulls
+ROW garrison_size 3
+ISSUES []
+CROP 636x650+789+682

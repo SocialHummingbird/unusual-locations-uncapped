@@ -1,0 +1,16 @@
+MENAGERIE r2.11-blank turn 7 gold 77687 net 1743 gdp 420 growth 80 control 54 status 0 site nil started nil last nil paid nil defenders 0 0 0 hunt nil tamer 0
+MENAGERIE advance turn 8 gold 79430 net 1743 gdp 420 growth 80 control 55 status 0 site nil started nil last nil paid nil defenders 0 0 0 hunt nil tamer 0
+MENAGERIE advance turn 9 gold 81173 net 1743 gdp 420 growth 80 control 56 status 0 site nil started nil last nil paid nil defenders 0 0 0 hunt nil tamer 0
+SAVED menagerie-nine
+MENAGERIE before-placement turn 9 gold 81173 net 1743 gdp 420 growth 80 control 56 status 0 site nil started nil last nil paid nil defenders 0 0 0 hunt nil tamer 0
+MENAGERIE placed turn 9 gold 81173 net 1743 gdp 420 growth 40 control 56 status 1 site zoo started 9 last nil paid nil defenders 1 1 1 hunt nil tamer 0
+ulu_contract ulu_progress_risk=0
+MENAGERIE first turn 9 gold 81173 net 1743 gdp 420 growth 40 control 25 status 1 site zoo started 9 last nil paid nil defenders 1 1 1 hunt nil tamer 0
+ulu_contract ulu_progress_risk=0
+MENAGERIE old-paid turn 10 gold 84116 net 1743 gdp 420 growth 30 control 26 status 1 site zoo started 9 last 10 paid 10 defenders 1 1 1 hunt nil tamer 0
+ulu_contract ulu_progress_risk=0
+SAVED menagerie-legacy
+MENAGERIE resolved-vanilla turn 10 gold 83366 net 1743 gdp 420 growth 30 control 26 status 1 site zoo started 9 last 10 paid 10 defenders 1 1 1 hunt nil tamer 0
+ulu_contract ulu_progress_risk=0
+MENAGERIE saved turn 10 gold 83366 net 1743 gdp 420 growth 30 control 26 status 1 site zoo started 9 last 10 paid 10 defenders 1 1 1 hunt nil tamer 0
+ulu_contract ulu_progress_risk=0

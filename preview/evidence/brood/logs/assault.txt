@@ -1,0 +1,26 @@
+Turn 9. Immediate assault with 2 broods. The same army received the attack order before a siege began.
+HEALTH direct-fresh 9 1077 8129=100,8121=100,8122=100,8123=100,8124=100,8125=100,8126=100,8127=100,8128=100,8130=100
+PENS direct-start 9 altdorf wh_main_emp_empire slotFree false stock 2 due nil siege false false surplus 2 growth 235 rate 140 last 2 over nil gold 81173 ulu_tunnels[ulu_progress_broods=2,wh_main_effect_province_growth_building=-40]
+ORDER29 character_cqi:1077 true wh3_main_combi_region_altdorf false
+HEALTH CharacterBesiegesSettlement 9 1077 8129=84.00862121582,8121=84,8122=84,8123=84,8124=84,8125=84,8126=84,8127=84,8128=84,8130=83.33332824707
+PENS event-CharacterBesiegesSettlement 9 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege true true surplus 2 growth 375 rate 180 last 2 over nil gold 81173 ulu_tunnels[ulu_progress_broods=0]
+HEALTH PendingBattle 9 1077 8129=84.00862121582,8121=84,8122=84,8123=84,8124=84,8125=84,8126=84,8127=84,8128=84,8130=83.33332824707
+PENS event-PendingBattle 9 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege true true surplus 2 growth 375 rate 180 last 2 over nil gold 81173 ulu_tunnels[ulu_progress_broods=0]
+B29 direct-assault settlement_standard true false
+BATTLE29 scripted wh3_main_combi_region_altdorf true settlement_standard true playerAttacks false playerDefends true won true defenderWon true
+ITEM description_view 1521 375 360 171 NewState The gates are open. The herders have counted their Squigs out and fervently hope nobody expects them to count them back in.  2 broods released. Each unit in the attacking army lost up to 16% of its full strength.
+PENS direct-end 10 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege false false surplus 2 growth 375 rate 180 last 2 over nil gold 84657 ulu_tunnels[ulu_progress_broods=0]
+Incident count 1
+
+Turn 9. Immediate assault with 0 broods. The same army received the attack order before a siege began.
+HEALTH vacant-fresh 9 1077 8129=100,8121=100,8122=100,8123=100,8124=100,8125=100,8126=100,8127=100,8128=100,8130=100
+PENS vacant-start 9 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege false false surplus 2 growth 235 rate 180 last 2 over nil gold 81173 ulu_tunnels[ulu_progress_broods=0]
+ORDER29 character_cqi:1077 true wh3_main_combi_region_altdorf false
+HEALTH CharacterBesiegesSettlement 9 1077 8129=100,8121=100,8122=100,8123=100,8124=100,8125=100,8126=100,8127=100,8128=100,8130=100
+PENS event-CharacterBesiegesSettlement 9 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege true true surplus 2 growth 415 rate 180 last 2 over nil gold 81173 ulu_tunnels[ulu_progress_broods=0]
+HEALTH PendingBattle 9 1077 8129=100,8121=100,8122=100,8123=100,8124=100,8125=100,8126=100,8127=100,8128=100,8130=100
+PENS event-PendingBattle 9 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege true true surplus 2 growth 415 rate 180 last 2 over nil gold 81173 ulu_tunnels[ulu_progress_broods=0]
+B29 vacant-assault settlement_standard true false
+BATTLE29 scripted wh3_main_combi_region_altdorf true settlement_standard true playerAttacks false playerDefends true won true defenderWon true
+PENS vacant-end 10 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege false false surplus 2 growth 415 rate 195 last 2 over nil gold 84783 ulu_tunnels[ulu_progress_broods=0]
+Incident count 0

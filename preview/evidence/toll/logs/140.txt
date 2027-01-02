@@ -1,0 +1,102 @@
+--- discovery ---
+ITEM dy_title 1511 290 400 218 NewState The Unpaid Toll
+ITEM dy_subtitle 1511 340 380 22 NewState Altdorf
+ITEM dy_details_text 1521 362 360 109 NewState The bridge was built eight centuries ago. The Dwarfs have brought the original invoice, a set of scales and a very long calculation of the interest.
+ITEM pic_frame 1510 50 382 216 NewState
+ITEM button_accept 1625 493 56 56 active
+CROP 488x620+1757+40
+
+--- arrears ---
+ICON 717 1037 73 64
+PANEL 791 673 400 458
+TEXT dy_title 791 674 400 46 The Unpaid Toll 0
+TEXT dy_secondary_title 791 712 400 32 The Bridge Account 0
+TEXT description_window 791 744 400 116 The bridge was built eight centuries ago. The Dwarfs have brought the original invoice, a set of scales and a very long calculation of the interest. 0
+building_info_generic_entry0 791 860 400 53 [[col:green]][[col:green]]Campaign movement range −50% for enemy armies starting their turn in this region[[/col]][[/col]]
+building_info_generic_entry1 791 913 400 53 [[col:green]][[col:red]]At the start of your turn, you pay a toll equal to 40% of this region’s building income.[[/col]][[/col]]
+building_info_generic_entry2 791 966 400 32 [[col:yellow]]Gold collected 0/2,000[[/col]]
+building_info_generic_entry3 791 998 400 53 [[col:green]][[col:yellow]]An event is triggered once the collectors have taken 2,000 gold.[[/col]][[/col]]
+building_info_generic_entry4 791 1051 400 53 [[col:green]][[col:yellow]]An event is also triggered if the last known Dwarf faction is destroyed before then.[[/col]][[/col]]
+ISSUES []
+CROP 580x561+832+781
+
+--- partial ---
+ICON 717 1037 73 64
+PANEL 791 673 400 458
+TEXT dy_title 791 674 400 46 The Unpaid Toll 0
+TEXT dy_secondary_title 791 712 400 32 The Bridge Account 0
+TEXT description_window 791 744 400 116 The bridge was built eight centuries ago. The Dwarfs have brought the original invoice, a set of scales and a very long calculation of the interest. 0
+building_info_generic_entry0 791 860 400 53 [[col:green]][[col:green]]Campaign movement range −50% for enemy armies starting their turn in this region[[/col]][[/col]]
+building_info_generic_entry1 791 913 400 53 [[col:green]][[col:red]]At the start of your turn, you pay a toll equal to 40% of this region’s building income.[[/col]][[/col]]
+building_info_generic_entry2 791 966 400 32 [[col:yellow]]Gold collected 1,920/2,000[[/col]]
+building_info_generic_entry3 791 998 400 53 [[col:green]][[col:yellow]]An event is triggered once the collectors have taken 2,000 gold.[[/col]][[/col]]
+building_info_generic_entry4 791 1051 400 53 [[col:green]][[col:yellow]]An event is also triggered if the last known Dwarf faction is destroyed before then.[[/col]][[/col]]
+ISSUES []
+CROP 580x561+832+781
+
+--- last ---
+ICON 717 1037 73 64
+PANEL 791 673 400 458
+TEXT dy_title 791 674 400 46 The Unpaid Toll 0
+TEXT dy_secondary_title 791 712 400 32 The Bridge Account 0
+TEXT description_window 791 744 400 116 The bridge was built eight centuries ago. The Dwarfs have brought the original invoice, a set of scales and a very long calculation of the interest. 0
+building_info_generic_entry0 791 860 400 53 [[col:green]][[col:green]]Campaign movement range −50% for enemy armies starting their turn in this region[[/col]][[/col]]
+building_info_generic_entry1 791 913 400 53 [[col:green]][[col:red]]At the start of your turn, you pay a toll equal to 40% of this region’s building income.[[/col]][[/col]]
+building_info_generic_entry2 791 966 400 32 [[col:yellow]]Gold collected 1,999/2,000[[/col]]
+building_info_generic_entry3 791 998 400 53 [[col:green]][[col:yellow]]An event is triggered once the collectors have taken 2,000 gold.[[/col]][[/col]]
+building_info_generic_entry4 791 1051 400 53 [[col:green]][[col:yellow]]An event is also triggered if the last known Dwarf faction is destroyed before then.[[/col]][[/col]]
+ISSUES []
+CROP 580x561+832+781
+
+--- choice ---
+ITEM button_txt 878 285 420 51 active Eight Centuries in Arrears
+ITEM pic_frame 897 344 382 216 NewState
+ITEM dy_details_text 838 575 500 180 MainState
+ITEM button_txt 675 766 325 51 active Give them the keys
+ITEM CcoCampaignPayloadInfoEntry1894749616 638 807 418 100 default [[col:green]]The Dwarfen Tollhouse adds 2 Ironbreakers and 1 Organ Gun to the garrison. Enemy armies starting their turn in this region keep the −50% movement penalty.[[/col]]
+ITEM button_txt 1175 766 325 51 active With interest, if you please
+ITEM CcoCampaignPayloadInfoEntry1894796160 1138 807 418 100 default [[col:green]]Gain 4,000 gold. The Free Bridge gives +20% building income here and +30% movement for your armies starting their turn in this region. Enemies cross freely.[[/col]]
+CROP 1290x779+635+321
+
+--- tollhouse ---
+ICON 717 1037 73 64
+PANEL 791 799 400 332
+TEXT dy_title 791 800 400 46 Dwarfen Tollhouse 0
+TEXT dy_secondary_title 791 838 400 32 The Bridge Account 0
+TEXT description_window 791 870 400 95 The Dwarfs have stamped the invoice paid. They’ve also brought an Organ Gun, just in case. 0
+building_info_generic_entry0 791 965 400 53 [[col:green]][[col:green]]Campaign movement range −50% for enemy armies starting their turn in this region[[/col]][[/col]]
+ROW unit_name Ironbreakers
+ROW garrison_size 2
+ROW unit_name Organ Guns
+ROW garrison_size 1
+ISSUES []
+CROP 580x413+832+929
+
+--- bridge ---
+ICON 717 1037 73 64
+PANEL 791 852 400 279
+TEXT dy_title 791 853 400 46 Free Bridge 0
+TEXT dy_secondary_title 791 891 400 32 The Bridge Account 0
+TEXT description_window 791 923 400 75 The toll chain has been taken down. The road is busy again. 0
+building_info_generic_entry0 791 998 400 53 [[col:green]][[col:green]]Campaign movement range +30% for own armies starting their turn in this region[[/col]][[/col]]
+building_info_generic_entry1 791 1051 400 53 [[col:green]]Income from all buildings: +20% (local region)[[/col]]
+ISSUES []
+CROP 580x351+832+991
+
+--- region-start ---
+TT dy_title 201 1048 340 30 Bridge account
+TT description_window 201 1078 340 69 Region(s): Altdorf
+TT building_info_generic_entry0 201 1147 340 32 [[col:yellow]]Gold collected 1,831/2,000[[/col]]
+CROP 437x190+218+1215
+
+--- outstanding ---
+ICON 717 1037 73 64
+PANEL 791 800 400 331
+TEXT dy_title 791 801 400 46 The Unpaid Toll 0
+TEXT dy_secondary_title 791 839 400 32 The Bridge Account 0
+TEXT description_window 791 871 400 116 The bridge was built eight centuries ago. The Dwarfs have brought the original invoice, a set of scales and a very long calculation of the interest. 0
+building_info_generic_entry0 791 987 400 53 [[col:green]][[col:green]]Campaign movement range −50% for enemy armies starting their turn in this region[[/col]][[/col]]
+building_info_generic_entry2 791 1040 400 32 [[col:yellow]]Gold collected 2,000/2,000[[/col]]
+building_info_generic_entry3 791 1072 400 32 [[col:yellow]]A decision awaits you[[/col]]
+ISSUES []
+CROP 580x412+832+930

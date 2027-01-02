@@ -1,0 +1,14 @@
+REVIEW wh3_main_combi_region_altdorf wh_main_emp_empire bell bell180 nil nil 11 nil 81173
+ulu_chimes ulu_progress_price=10300 ulu_progress_receipts=910 ulu_progress_taint=70 ulu_progress_tolls=11 wh3_main_effect_winds_of_magic_pool_cap=13
+SAVED bell-old
+ulu_chimes ulu_progress_price=8300 ulu_progress_receipts=910 ulu_progress_taint=70 ulu_progress_tolls=7 wh3_main_effect_winds_of_magic_pool_cap=13
+SAVED bell-seven
+ulu_chimes ulu_progress_price=12300 ulu_progress_receipts=1300 ulu_progress_taint=100 ulu_progress_tolls=12 wh3_main_effect_winds_of_magic_pool_cap=13
+SAVED bell-last
+ulu_chimes ulu_progress_price=12300 ulu_progress_receipts=1300 ulu_progress_taint=100 ulu_progress_tolls=13 wh3_main_effect_winds_of_magic_pool_cap=13
+SAVED bell-lost
+ulu_chimes ulu_progress_price=3640 ulu_progress_receipts=910 ulu_progress_taint=70 ulu_progress_tolls=11 wh3_main_effect_winds_of_magic_pool_cap=13
+BELL legacy 9 wh3_main_combi_region_altdorf wh_main_emp_empire bell180 tolls 11 corruption 70 gold 81173 pending ulu_strokes nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=3640 ulu_progress_receipts=910 ulu_progress_taint=70 ulu_progress_tolls=11 wh3_main_effect_winds_of_magic_pool_cap=13
+BELL legacy 9 wh3_main_combi_region_altdorf wh_main_emp_empire bell180 tolls 11 corruption 70 gold 81173 pending ulu_strokes nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=3640 ulu_progress_receipts=910 ulu_progress_taint=70 ulu_progress_tolls=11 wh3_main_effect_winds_of_magic_pool_cap=13

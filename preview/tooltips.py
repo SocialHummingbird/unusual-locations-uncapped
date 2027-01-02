@@ -44,10 +44,9 @@ def hint(key, text, detail="", condition=""):
 
 CORRUPTIONS = ("skaven", "vampiric", "chaos", "khorne", "slaanesh", "nurgle", "tzeentch")
 CONDITIONS = {
-    "ulu_uneasy": ("Region.PublicOrder >= -50 && Region.PublicOrder < 0", "When Control is between −50 and −1"),
     "ulu_prophecy": ("Region.PublicOrder >= 100 && " + " && ".join(
         f'Region.Province.PooledResourceContextForKey("wh3_main_corruption_{k}").Total == 0' for k in CORRUPTIONS),
-        "When Control is 100 and all corruption is at zero"),
+        "At 100 Control with no corruption"),
     "ulu_surplus_four": ("Region.DevelopmentPoints >= 4", "When population surplus is 4 or more"),
 }
 
@@ -168,7 +167,7 @@ def flavour(item):
 
 
 def discovery(item):
-    if item.key in ("akshina", "manann", "dragon", "dancers", "cask", "cairn", "gyro", "wreck"):
+    if item.key in ("akshina", "manann", "dragon", "dancers", "cask", "cairn", "gyro", "zoo", "loft", "kitchen", "arrears", "plaque", "guardians", "brood", "bell", "prophet", "wreck"):
         return item.story
     return item.story + "\n\n" + DISCOVERY.get(item.key, item.rules)
 
@@ -188,6 +187,8 @@ def teacher(key, effect, trait, who="Lords"):
 AMBUSH_DEFENCE = benefit("dance", "Ambush defence chance: +40% (armies in region)", "icon_effects_ambush")
 END_TIMES = live("end_times", "An event will trigger at the first warning of the End Times.", "diplomacy")
 
+TOLL = benefit("toll", "Campaign movement range −50% for enemy armies starting their turn in this region",
+               "campaign_movement")
 NOTICES = {
     "beacon": [
         danger("wrecks", f"Causes {ATTRITION}% attrition per turn to all armies in the neighbouring sea region (excluding armies in port)",
@@ -342,49 +343,51 @@ NOTICES = {
                 "the regiment stays in your army but you can no longer recruit it."),
     ],
     "zoo": [
-        live("risk", "The escape risk depends on Control", "attrition"),
-        danger("escape", "If the beasts escape, the Menagerie closes and they form a hostile army"),
-        benefit("escape_prize", "Destroy that army to earn a trait for your victorious Lord. The Last Ticket grants Fear and +25 bonus vs Large.", "experience"),
-        danger("low", "10% chance of escape per turn", condition="ulu_uneasy"),
-        danger("riot", "25% chance of escape per turn", condition="PublicOrderLessThan-50"),
+        live("risk", BY_KEY["zoo"].rules, "public_order",
+             "Chance of an event at the start of your turn:\n"
+             "0 Control or higher: 0%\n−50 to −1 Control: 10%\nBelow −50 Control: 25%"),
     ],
     "loft": [
-        benefit("pigeons", "Pigeon Bombs ×3 when defending this settlement", "general_ability"),
-        benefit("pigeon_hero", "Heroes recruited in this province gain the trait A Bird in Hand and keep one extra Pigeon Bomb per battle", "general_ability"),
-        hint("siege", "Each turn under siege, an 80% chance the besieging army loses 10% strength"),
-        danger("misfire", "Otherwise (20%) the main settlement building takes 25% damage", "construction"),
-        danger("sack", "A sack closes the loft", "construction"),
+        benefit("pigeons", "Grants 3 uses of the army ability ‘Pigeon Bomb’ when defending this settlement.", "general_ability"),
+        benefit("pigeon_hero", "Heroes recruited in this province gain a permanent trait.", "general_ability"),
+        hint("siege", BY_KEY["loft"].rules),
+        danger("sack", "This location is removed if the settlement is sacked.", "construction"),
     ],
-    "regulars": [live("stock", "Select a Lord here to hire waiting Maneaters", "army", "Once two units are waiting or in service, cooking stops until there is room.")],
     "arrears": [
-        danger("deduction", "The collectors take 40% of this region’s building income per turn", "treasury"),
-        live("paid", "Gold collected in region effects", "treasury"),
-        decision("arrears", "A dilemma follows when the collectors have taken 2,000 gold"),
-        hint("refund", "If the last Dwarf faction you know dies out, the collectors leave and return your gold"),
+        TOLL,
+        live("deduction", "At the start of your turn, you pay a toll equal to 40% of this region’s building income.",
+             "treasury", colour="red"),
+        live("paid", "Gold collected (see region effects)", "treasury"),
+        decision("arrears", BY_KEY["arrears"].rules),
+        live("refund", "An event is also triggered if the last known Dwarf faction is destroyed before then.", "diplomacy"),
     ],
-    "bridge": [benefit("bridge", "Movement range +30% for your armies starting here", "campaign_movement")],
+    "tollhouse": [TOLL],
+    "bridge": [benefit("bridge", "Campaign movement range +30% for own armies starting their turn in this region",
+                       "campaign_movement")],
     "plaque": [
-        live("learned", "Technologies completed in region effects", "experience"),
-        live("relations", "Relations with Lizardmen −10 per completed technology", "diplomacy"),
-        decision("plaque", "The third technology you research triggers a dilemma"),
+        live("relations", "Diplomatic relations −10 with Lizardmen for each technology researched", "diplomacy", colour="red"),
+        decision("plaque", BY_KEY["plaque"].rules),
     ],
-    "guardians": [
-        hint("walls", "The statues defend intact walls against assault, but cannot sally out"),
-        hint("awaken", "Repel an assault on the settlement to awaken them"),
-    ],
-    "silent": [live("silent", "The guardians need walls and cannot sally while asleep", "defence")],
-    "awake": [benefit("awake", "While the walls stand, the guardians also join sallies", "defence")],
     "brood": [
-        live("broods", "Broods ready in region effects", "growth", "One brood hatches every two turns, up to three. Using a brood makes room for another."),
-        live("appetite", "Growth −20 per brood in this province", "growth"),
-        live("release", "Once per siege, all broods attack the besiegers for 8% damage each", "attrition"),
-        live("squig_hire", "Broods feed the infestation", "army"),
+        live("broods", "Broods ready (see region effects)", "growth",
+             "The pens hold up to 3 broods. Each reduces Growth in this province by 20. "
+             "The pens start with 1 brood per point of Population Surplus. Spending surplus does not remove broods."),
+        live("hatching", BY_KEY["brood"].rules, "growth"),
+        live("appetite", "Growth −20 per brood (this province)", "growth", colour="red"),
+        live("squig_hire", "Local recruitment (Greenskins only)", "army",
+             "Select a Lord in this region with room in the army. Recruitment costs no gold. "
+             "Normal upkeep applies. Only 1 Colossal Squig from this location can be in service at a time.", "green"),
+        live("release", "With at least 1 brood, an event is triggered when this settlement is besieged or assaulted.", "diplomacy"),
     ],
     "prophet": [
         benefit("faith", "The garrison is Unbreakable", "defence", condition="PublicOrderLessThan0"),
-        hint("fervour", "Six Flagellants at −25 Control or below, eight at −50 or below",
-             "These totals replace the previous garrison. Every successful settlement defence restores 25 Control."),
-        live("prophecy", "A dilemma follows at the start of your turn", "diplomacy", condition="ulu_prophecy"),
+        hint("fervour", "More Flagellants join the garrison as Control falls.",
+             "The Prophet adds 4 Flagellants to the garrison. This increases to 6 at −25 Control or below and 8 at −50 or below."),
+        live("prophecy", "A dilemma is triggered at the start of your turn.", "diplomacy", condition="ulu_prophecy"),
+    ],
+    "last_stand": [
+        benefit("congregation_held", "The garrison is Unbreakable", "defence"),
+        danger("congregation_enemy", "Destroy the invading army and hold this settlement.", "army"),
     ],
     "nest": [
         live("eggs", "Eggs hatched in region effects", "growth"),
@@ -498,15 +501,21 @@ NOTICES = {
                 "Grants Flaming Attacks and Magical Attacks to the character. Lords also grant Immune to Psychology and +15% Spell Resistance to their army."),
     ],
     "bell": [
-        live("tolls", "Tolls and corruption in region effects", "corruption_skaven",
-             "Corruption changes before the first roll. Each roll uses the new value, including any increase from the previous toll. "
-             "Demolition costs 1,300 gold plus 50 per point of corruption and 500 per toll."),
-        hint("swing", "Each turn, Skaven corruption has a 2 in 3 chance of rising by 13. Otherwise it falls by 13."),
-        hint("ring", "Up to three rolls per turn. Each has a chance to ring equal to the Skaven corruption percentage. The first twelve tolls each add 5 corruption."),
-        live("receipts", "Income in region effects", "income", "Gain 13 gold each turn per point of Skaven corruption.", "green"),
-        benefit("bell_winds", "Winds of Magic reserve capacity +13 for your armies in this province", "magic"),
-        hint("silence", "At zero Skaven corruption the Bell falls silent and disappears"),
-        danger("loss", "At 100 Skaven corruption the thirteenth toll hands this settlement to the Skaven!", "corruption_skaven"),
+        live("receipts", "Income +13 gold per point of Skaven corruption", "income",
+             "At the start of your turn, gain 13 gold for each point of Skaven corruption in this province, before corruption changes.", "green"),
+        benefit("bell_winds", "Winds of Magic power reserve capacity +13\n(own armies in this province)", "magic"),
+        Notice("swing", "Skaven corruption +13 or −13 per turn (this province)", "corruption_skaven", "yellow",
+             "After income is collected, there is a 2 in 3 chance that Skaven corruption rises by 13. Otherwise it falls by 13. An event is triggered at 0 Skaven corruption."),
+        live("ring", "Skaven corruption +5 per toll", "corruption_skaven",
+             "Each of the first twelve tolls adds 5 Skaven corruption to this province, up to 100.", "red"),
+        live("tolls", "Tolls heard (see region effects)", "corruption_skaven",
+             "Each turn the bell can toll up to three times. Each point of Skaven corruption gives a 1% chance of a toll on each attempt. The chance changes after each toll."),
+        live("tenth", "A dilemma is triggered on the tenth toll.", "diplomacy"),
+        hint("loss", "The thirteenth toll requires 100 Skaven corruption and triggers an event."),
+    ],
+    "cracked": [
+        benefit("bell_winds", "Winds of Magic power reserve capacity +13\n(own armies in this province)", "magic"),
+        benefit("bell_spell", "Army ability The Dreaded Thirteenth Spell\n(1 use per battle when defending this settlement)", "general_ability"),
     ],
 }
 
@@ -537,12 +546,12 @@ def shared_notices(key):
                 detail="Completing local or global artillery recruitment in this province resets the count. Queuing or cancelling an order has no effect."))
         return rows
     if key in ("kitchen", "regulars"):
-        return [benefit("meals", "Casualty replenishment rate +20% for your armies here", "army"),
-                live("joints", "Joints roasted in region effects", "growth"),
-                live("dinner", "Start a turn here with a wounded army to roast one joint. The third brings three Ogre Bulls to the garrison at a cost of 30 growth.", "diplomacy"),
-                danger("farm", "The kitchen closes without a local farm or tavern", "construction")]
-    if key in ("arrears", "tollhouse"):
-        return [benefit("toll", "Movement range −50% for enemy armies starting here", "campaign_movement")]
+        rows = [benefit("meals", "Casualty replenishment rate +20% (own armies in this region)", "army"),
+                live("dinner", "At the start of your turn, 1 joint is roasted if any of your armies in this region remain below full strength after replenishment.", "growth"),
+                live("joints", "An event is triggered after 3 joints have been roasted.", "diplomacy")]
+        if key == "regulars":
+            rows.append(live("stock", "The cook keeps a count of his regulars.", "army"))
+        return rows
     if key in ("tank", "blockhouse"):
         return [benefit("cannon", "Steam Cannon ×3 when defending this settlement", "artillery"),
                 benefit("block", "Movement range −40% for enemy armies starting here", "campaign_movement")]
@@ -578,7 +587,16 @@ def extra_notices(item):
         yield benefit("slayers", "Enables local recruitment of Slayers in this province.", "army")
         yield live("slayer_rank", "+5 recruit rank for Slayers recruited locally in this province.", "experience", colour="green")
     if key in ("guardians", "awake", "silent"):
-        yield live("statues", "While walled, Tomb Kings gain +2 capacity for both types of Ushabti", "unit_capacity")
+        yield live("statues", "Unit capacity +2 for Ushabti", "unit_capacity", colour="green")
+        yield live("statues_bows", "Unit capacity +2 for Ushabti (Great Bows)", "unit_capacity", colour="green")
+        if key == "awake":
+            yield benefit("awake", "The guardians also join sallies while this settlement has walls.", "defence")
+        else:
+            if key == "guardians":
+                yield Notice("walls", "The Ushabti defend this settlement but cannot sally out.", "defence")
+            else:
+                yield live("silent", "The Ushabti will defend against an assault but cannot join a sally.", "defence")
+            yield live("awaken", "An event is triggered when you repel an assault on this settlement.", "siege_defence")
     if key in ("ice", "thaw", "charter_ksl"):
         yield benefit("snow", "Your armies in this province ignore snow attrition", "defence")
     relic = key in ("saint", "sigmar", "lady", "ulric", "ursun")
@@ -586,21 +604,25 @@ def extra_notices(item):
         yield benefit("gold", "+200 gold at the start of your turn", "treasury")
     if relic:
         yield danger("faith_lost", "The relic leaves if the last religious building here is lost", "construction")
-    if key in ("prophet", "zeal", "frenzy"):
-        yield benefit("prophet_order", "Control +25 after a successful settlement defence", "public_order")
+    if key in ("prophet", "penitents", "zeal", "frenzy", "last_stand", "last_stand_unrest"):
+        yield benefit("prophet_order", "Control +25 after a successful defence of this settlement", "public_order")
+        yield danger("prophet_cost", f"Demolition cost {item.cost // 4:,} gold", "treasury")
 
 
 def notices(item):
     key = "bell" if item.key.startswith("bell") else item.key
-    if key in ("zeal", "frenzy"):
+    if key in ("penitents", "zeal", "frenzy"):
         key = "prophet"
+    elif key == "last_stand_unrest":
+        key = "last_stand"
     elif key in ("chick", "pair"):
         key = "nest"
     elif key in ("field1", "field2", "field3", "field4"):
         key = "field"
     rows = list(NOTICES.get(key, ())) + shared_notices(key) + list(extra_notices(item))
     if key == "bell":
-        rows.append(danger(f"cost_{item.cost}", f"Demolition costs {item.cost // 4:,} gold", "treasury"))
+        rows.append(danger(f"cost_{item.cost}", f"Demolition cost {item.cost // 4:,} gold", "treasury",
+                           "Demolition costs 1,300 gold plus 13 gold per point of Skaven corruption in this province and 130 gold per toll."))
     rows.extend(travellers(item))
     return rows
 
@@ -625,6 +647,14 @@ def add_tooltips(items, tables, loc):
             key = row.key
             if item.key == "roost":
                 rank = ROOST_PRIORITIES[key]
+            elif item.requirement == "prophet":
+                # The native local income line has priority 162.
+                rank = {"prophet_order": 163, "fervour": 164, "faith": 165, "prophecy": 166,
+                        "congregation_held": 165, "congregation_enemy": 166, "prophet_cost": 167}[key]
+            elif item.key == "zoo":
+                rank = 32  # After the native Growth row (31).
+            elif item.key == "plaque":
+                rank += 59  # Both notices follow the native research row (60).
             if row.recruitment:
                 loc["ulu_order_" + item.key] = row.recruitment
             if row.text:

@@ -1,0 +1,52 @@
+Old saves were made with the installed r2.11 version. A nil stock means the hire event has not happened. The fourth save is a mid-campaign comparison with two different units that share the same unit key.
+
+SITE wh3_main_combi_region_altdorf kitchen kitchen 0
+K26 initial-old turn 9 kitchen count 2 stock nil ledger  started 8 last 9 growth 180 Bulls 0 gold 81173 slotFree false status 1 eligible true ulu_pantry[ulu_progress_joints=2,ulu_progress_stock=0,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 9 strength 1=25.00,2=96.67 pistols
+
+SKIP20 310
+K26 loaded-160 turn 9 kitchen count 2 stock nil ledger  started 8 last 9 growth 180 Bulls 0 gold 81173 slotFree false status 1 eligible true ulu_pantry[ulu_progress_joints=2,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 9 strength 1=25.00,2=96.67 pistols
+
+K26 first-old turn 9 regulars count 0 stock nil ledger  started 8 last 9 growth 150 Bulls 3 gold 81173 slotFree false status 1 eligible true ulu_pantry[ulu_progress_joints=0,ulu_progress_stock=0,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 9 strength 1=25.00,2=96.67 pistols
+
+SKIP20 310
+K26 loaded-140 turn 9 regulars count 0 stock nil ledger  started 8 last 9 growth 150 Bulls 3 gold 81173 slotFree false status 1 eligible true ulu_pantry[ulu_progress_joints=0,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 9 strength 1=25.00,2=96.67 pistols
+
+K26 second-old turn 9 regulars count 0 stock 1 ledger  started 8 last 9 growth 150 Bulls 3 gold 81173 slotFree false status 1 eligible true ulu_pantry[ulu_progress_joints=0,ulu_progress_stock=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 9 strength 1=25.00,2=96.67 pistols
+
+K26 one-old turn 9 regulars count 0 stock 0 ledger 8118 started 8 last 9 growth 150 Bulls 3 gold 81173 slotFree false status 1 eligible true ulu_pantry[ulu_progress_joints=0,ulu_progress_stock=0,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=25.00,2=96.67 pistols 8118
+
+K26 both-old turn 9 regulars count 0 stock 1 ledger 8118 started 8 last 9 growth 150 Bulls 3 gold 81173 slotFree false status 1 eligible true ulu_pantry[ulu_progress_joints=0,ulu_progress_stock=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=25.00,2=96.67 pistols 8118
+
+SKIP20 310
+K26 reload-late turn 9 regulars count 0 stock 1 ledger 8118 started 8 last 9 growth 150 Bulls 3 gold 81173 slotFree false status 1 eligible true ulu_pantry[ulu_progress_stock=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=25.00,2=96.67 pistols 8118
+
+replayed 9
+K26 legacy-after turn 9 regulars count 0 stock 1 ledger 8118 started 8 last 9 growth 150 Bulls 3 gold 81173 slotFree false status 1 eligible true ulu_pantry[ulu_progress_stock=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=25.00,2=96.67 pistols 8118
+
+BUILD altdorf secondary wh_main_emp_farm_basic_2 true
+BUILD altdorf secondary empty false
+K26 still-full turn 9 regulars count 0 stock 1 ledger 8118 started 8 last 9 growth 130 Bulls 3 gold 82073 slotFree false status 1 eligible false ulu_pantry[ulu_progress_stock=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=25.00,2=96.67 pistols 8118
+
+K26 demolition-before turn 9 regulars count 0 stock 1 ledger 8118 started 8 last 9 growth 130 Bulls 3 gold 82073 slotFree false status 1 eligible false ulu_pantry[ulu_progress_stock=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 altdorf 10 strength 1=25.00,2=96.67 pistols 8118
+
+K26 demolition-removed turn 9 nil count nil stock nil ledger  started nil last nil growth 160 Bulls 0 gold 81823 slotFree true status -1 eligible false -
+ARMY 122 altdorf 10 strength 1=25.00,2=96.67 pistols 8118
+
+K26 post-closure turn 9 nil count nil stock nil ledger  started nil last nil growth 160 Bulls 0 gold 81823 slotFree true status -1 eligible false -
+ARMY 122 altdorf 10 strength 1=25.00,2=96.67 pistols 8118
+
+SKIP20 305
+K26 reload-nearby turn 12 regulars count 1 stock 0 ledger 8156,8157 started 9 last 12 growth 140 Bulls 3 gold 89075 slotFree false status 1 eligible false ulu_pantry[ulu_progress_joints=1,wh_main_effect_force_all_campaign_replenishment_rate=20]
+ARMY 122 eilhart 10 strength 1=25.00,2=96.67 pistols 8157
+ARMY 1086 eilhart 20 strength 1=20.00,2=100.00 pistols 8138

@@ -1,0 +1,10 @@
+TOLL verified-140 9 altdorf arrears 1831 gold 81173 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1831]
+GUARD nil 9 9
+TOLL same-turn 9 altdorf arrears 1831 gold 81173 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1831]
+TOLL first-day 9 altdorf arrears 1831 gold 81173 income 420 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1831]
+DEFER 62 ulu_arrears
+TOLL one-long-day 9 altdorf arrears 2000 gold 81172 income 420 iron 0 guns 0 pending arrears ulu_arrears marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=2000]
+SLOT false
+TOLL pending-before-loss 9 altdorf arrears 2000 gold 81172 income 420 iron 0 guns 0 pending arrears ulu_arrears marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=2000]
+SLOT true
+TOLL pending-after-loss 9 altdorf nil nil gold 81172 income 400 iron 0 guns 0 pending nil nil marker nil -

@@ -1,0 +1,18 @@
+SITE wh3_main_combi_region_montfort arrears arrears 0
+TOLL setup 14 montfort arrears 1845 gold 91893 income 60 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1845]
+SITE wh3_main_combi_region_averheim arrears arrears 0
+TOLL setup 14 averheim tollhouse 2000 gold 91893 income 60 iron 2 guns 1 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50]
+SITE wh3_main_combi_region_iron_rock arrears arrears 0
+TOLL setup 14 iron_rock bridge 2000 gold 91893 income 145 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50]
+TOLL before-transfer 14 montfort arrears 1845 gold 91893 income 60 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50];ulu_account[ulu_progress_paid=1845]
+MANAGER before-transfer wh3_main_combi_region_montfort wh_main_emp_empire ulu_arrears_1
+TOLL before-transfer 14 averheim tollhouse 2000 gold 91893 income 60 iron 2 guns 1 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50]
+MANAGER before-transfer wh3_main_combi_region_averheim wh_main_emp_empire ulu_tollhouse_1
+TOLL before-transfer 14 iron_rock bridge 2000 gold 91893 income 203 iron 0 guns 0 pending nil nil marker mc_ulu_arrears ulu_bridge_road[wh2_main_effect_force_enemy_campaign_movement_range=-50]
+MANAGER before-transfer wh3_main_combi_region_iron_rock wh_main_emp_empire ulu_bridge_1
+TOLL after-transfer 14 montfort nil nil gold 91893 income 60 iron 0 guns 0 pending nil nil marker nil -
+MANAGER after-transfer wh3_main_combi_region_montfort wh_main_emp_middenland ulu_arrears_1
+TOLL after-transfer 14 averheim nil nil gold 91893 income 60 iron 2 guns 1 pending nil nil marker nil -
+MANAGER after-transfer wh3_main_combi_region_averheim wh_main_emp_middenland ulu_tollhouse_1
+TOLL after-transfer 14 iron_rock nil nil gold 91893 income 145 iron 0 guns 0 pending nil nil marker nil -
+MANAGER after-transfer wh3_main_combi_region_iron_rock wh_main_emp_middenland -

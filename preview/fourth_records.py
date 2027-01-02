@@ -88,7 +88,7 @@ def records(tables, loc, data):
         tables["effect_bonus_value_unit_record_junctions"].append(("unit_cap", "ulu_right_" + key, unit))
 
     for k, text in {
-        "tolls": "Bell tolls %n of 13", "price": "Demolition cost %n gold",
+        "tolls": "Tolls heard %n/13", "price": "Demolition cost %n gold",
         "taint": "Skaven corruption %n of 100", "eggs": "Eggs hatched %n of 3",
         "places": "Places laid %n of 12", "roll": "Regiments mustered %n of 4",
     }.items():

@@ -11,8 +11,8 @@ do
     end
     local function clear(s, name) cm:remove_effect_bundle_from_region("ulu_" .. name, s.key) end
     local bundles = {
-        cask={"contract"}, cairn={"contract"}, gyro={"aviation","hangar"}, zoo={"contract"},
-        loft={"birds"}, kitchen={"pantry"}, arrears={"account"}, plaque={"letters"},
+        cask={"contract"}, cairn={"contract"}, gyro={"aviation","hangar"}, zoo={"menagerie"},
+        loft={"birds"}, kitchen={"pantry"}, arrears={"account","bridge_road"}, plaque={"letters"},
         guardians={"watch"}, brood={"tunnels"}
     }
     local function risk(r)
@@ -20,14 +20,45 @@ do
         return order < -50 and 25 or order < 0 and 10 or 0
     end
     third.escape_risk = risk
-    -- A sally originates during the defender's turn. Stand the unawakened
-    -- statues down for the duration of that window and restore them at turn end.
+
+    -- Control can cross a threshold between turns without a campaign event.
+    -- Keep the region's meter current independently of the local player's UI.
+    local watch, last_risk = "ulu_menagerie_control", nil
+    local function show_risk(s, r)
+        local chance = risk(r)
+        if last_risk == nil then
+            -- Only this site's old saves used the recruitment bundle for Control.
+            clear(s, "contract")
+            cm:repeat_callback(function()
+                local home = active(s)
+                if home then show_risk(s, home) end
+            end, 0.5, watch)
+        end
+        if chance ~= last_risk then
+            region_effect(r, "menagerie", 0, {meter("risk", chance)})
+            last_risk = chance
+        end
+    end
+    -- A winning sally, relief force or withdrawal can lift a siege partway
+    -- through the owner's turn. Watch only the window in which the six
+    -- defenders are stood down. Never rebuild a garrison mid-battle.
+    local siege_watch = "ulu_guardians_siege"
     local function statues(s, r, defending)
         local walls = r:settlement():is_walled_settlement()
         local sally = walls and not s.awake and not defending and r:owning_faction():is_factions_turn()
             and r:garrison_residence():is_under_siege()
         local phase = (not walls or sally) and "silent" or s.awake and "awake" or "guardians"
         if phase ~= s.phase and not transform(s, phase) then return end
+        cm:remove_callback(siege_watch)
+        if sally then
+            cm:repeat_callback(function()
+                local home = active(s)
+                if not home then cm:remove_callback(siege_watch)
+                elseif not cm:is_processing_battle() and not home:garrison_residence():is_under_siege() then
+                    statues(s,home)
+                end
+            end,0.5,siege_watch)
+        end
         if not walls then clear(s,"watch")
         elseif r:owning_faction():subculture()==third.tmb then
             region_effect(r, "watch", 0, {
@@ -87,30 +118,59 @@ do
         if completed then incident(r, "flight") end
     end
 
+    -- Retire the per-army modifiers tracked by r2.11 saves.
+    local function clear_old_crossing(s)
+        for _,id in ipairs(s.moving or {}) do
+            local force=cm:get_military_force_by_cqi(id)
+            if force and not force:is_null_interface() and force:has_effect_bundle("ulu_crossing") then
+                cm:remove_effect_bundle_from_force("ulu_crossing",id)
+            end
+        end
+        s.moving=nil
+    end
+    -- The minor cult owns the slot. Put movement on the host region so
+    -- the game uses the settlement owner's armies and enemies at turn start.
+    local bridge_bonus = {{"wh2_main_effect_force_own_campaign_movement_range","region_to_force_own",30}}
+    local toll_penalty = {{"wh2_main_effect_force_enemy_campaign_movement_range","region_to_force_enemy",-50}}
     function third.sync(s, r)
         if s.kind == "gyro" then
             aviation(s, r)
         elseif s.kind == "loft" then
             region_effect(r, "birds", 0, {{"ulu_loft_charge", defend, 1}})
         elseif s.kind == "kitchen" then
-            region_effect(r, "pantry", 0, {
-                {"wh_main_effect_force_all_campaign_replenishment_rate","region_to_force_own",20},
-                meter("joints",s.count),meter("stock",s.stock or 0)})
+            local effects = {{"wh_main_effect_force_all_campaign_replenishment_rate","region_to_force_own",20}}
+            if s.phase == "kitchen" or third.vacancies(s) > 0 then
+                effects[#effects+1] = meter("joints", s.count)
+            end
+            if (s.stock or 0) > 0 then effects[#effects+1] = meter("stock", s.stock) end
+            region_effect(r, "pantry", 0, effects)
         elseif s.kind == "brood" then
-            region_effect(r, "tunnels", 0, {meter("broods",s.count),
-                {"wh_main_effect_province_growth_building","region_to_province_own",-20*s.count}})
+            local effects = {meter("broods", s.count)}
+            if s.count > 0 then
+                effects[2] = {"wh_main_effect_province_growth_building", "region_to_province_own", -20*s.count}
+            end
+            region_effect(r, "tunnels", 0, effects)
         elseif s.kind == "plaque" then
             if s.phase == "plaque" then
-                region_effect(r, "letters", 0, {meter("learned",s.count),
-                    {"wh2_main_faction_political_diplomacy_mod_technology_lizardmen","region_to_faction_own",-10*s.count}})
+                -- WH3 displays a zero modifier as a green diplomatic bonus.
+                local effects = {meter("learned", s.count)}
+                if s.count > 0 then
+                    effects[2] = {"wh2_main_faction_political_diplomacy_mod_technology_lizardmen",
+                                  "region_to_faction_own", -10 * s.count}
+                end
+                region_effect(r, "letters", 0, effects)
             else clear(s,"letters") end
         elseif s.kind == "arrears" then
+            if s.moving then clear_old_crossing(s) end
+            if not r:has_effect_bundle("ulu_bridge_road") then
+                region_effect(r,"bridge_road",0,s.phase=="bridge" and bridge_bonus or toll_penalty)
+            end
             if s.phase == "arrears" then region_effect(r,"account",0,{meter("paid",s.count)})
             else clear(s,"account") end
         elseif s.kind == "guardians" then
             statues(s,r)
         elseif s.kind == "zoo" then
-            region_effect(r, "contract", 0, {meter("risk",risk(r))})
+            show_risk(s, r)
         elseif s.phase=="rest" then
             regiment(s, true, "caskguard")
         elseif s.kind=="cairn" then
@@ -151,25 +211,19 @@ do
     end
     function third.start(s,r)
         if s.kind=="gyro" then s.buildings=inventory(r) lookout(s,r) end
-        if s.kind=="brood" then
-            s.siege=r:garrison_residence():is_under_siege()
-            s.hatch=s.started+2
-        end
+        if s.kind=="brood" then third.init_brood(s, r, true) end
         third.sync(s,r)
     end
-    local function lift(s)
-        for _,id in ipairs(s.moving or {}) do
-            local force=cm:get_military_force_by_cqi(id)
-            if force and not force:is_null_interface() and force:has_effect_bundle("ulu_crossing") then
-                cm:remove_effect_bundle_from_force("ulu_crossing",id)
-            end
-        end
-        s.moving={}
-    end
     function third.remove(s)
+        if s.kind == "brood" then third.clear_siege(s) end
+        if s.kind == "guardians" then cm:remove_callback(siege_watch) end
+        if s.kind == "zoo" then
+            cm:remove_callback(watch)
+            last_risk = nil
+        end
         if s.phase == "rest" then regiment(s, false, "caskguard") end
         if s.phase == "airfield" then regiment(s, false, "bellringers") end
-        if s.moving then lift(s) end
+        if s.moving then clear_old_crossing(s) end
         for _,b in ipairs(bundles[s.kind] or {}) do clear(s,b) end
         if s.kind=="cairn" then
             third.withdraw(s)
@@ -188,6 +242,7 @@ do
     end
     function third.finish(f)
         if not f:is_human() then return end
+        third.brood_growth(f)
         local s,r=current("guardians")
         if s and s.owner==f:name() then statues(s,r,true) end
         for _,key in ipairs({"cask","gyro"}) do
@@ -221,16 +276,17 @@ do
             if n>0 then cm:set_unit_hp_to_unary_of_maximum(u,math.max(1,n-amount)/100) end
         end)
     end
-    local function release(s,r,lord)
-        if s.siege or not lord or lord:is_null_interface() or not lord:has_military_force()
+    local function release(s,r,lord,starting)
+        if not lord or lord:is_null_interface() or not lord:has_military_force()
             or not lord:faction():at_war_with(r:owning_faction()) then return end
-        s.siege=true
+        if s.siege and (not starting or s.besieger == lord:command_queue_index()) then return end
+        third.watch_siege(s, lord)
         if s.count==0 then return end
         local n=s.count
         third.spend(s,n)
         strike(lord:military_force(),n*8)
         third.sync(s,r)
-        incident(r,"loose")
+        incident(r, n == 1 and "loose" or n == 2 and "loose_two" or "loose_three")
     end
     local function birds(r)
         local g=r:garrison_residence()
@@ -257,7 +313,6 @@ do
         end
     end
     local function food(s,r)
-        if not conditions.kitchen(r) then close(s) return end
         if s.phase=="regulars" and third.vacancies(s)<=0 then return end
         local hungry=false
         each(r:characters_in_region(),function(c)
@@ -286,19 +341,6 @@ do
         local c=cm:create_agent(s.owner,"wizard","wh2_main_lzd_skink_priest_heavens",x,y,true)
         if c and not c:is_null_interface() then s.priest=true end
     end
-    local function crossing(s,r,f)
-        local own=s.owner==f:name()
-        if not (s.phase=="bridge" and own or s.phase~="bridge" and f:at_war_with(r:owning_faction())) then return end
-        each(r:characters_in_region(),function(c)
-            if cm:char_is_general_with_army(c) and c:faction():name()==f:name() then
-                force_effect(c,"crossing",1,{{"wh_main_effect_force_all_campaign_movement_range",own and 30 or -50}})
-                s.moving=s.moving or {}
-                local id=c:military_force():command_queue_index()
-                for _,old in ipairs(s.moving) do if old==id then return end end
-                s.moving[#s.moving+1]=id
-            end
-        end)
-    end
     local function exists(force)
         local mf=cm:get_military_force_by_cqi(force)
         if mf and not mf:is_null_interface() and mf:unit_list():num_items()>0 then return mf end
@@ -306,8 +348,6 @@ do
     third.alive=exists
     local finish_hunt
     function third.begin(f,turn)
-        local s,r=current("arrears")
-        if s then crossing(s,r,f) end
         if not f:is_human() then return end
         local d=state()
         for kind,job in pairs(d.hunts or {}) do
@@ -327,7 +367,7 @@ do
                 cm:treasury_mod(site.owner, third.receipts[kind])
             end
         end
-        s,r=current("cask")
+        local s,r=current("cask")
         if s and s.owner==f:name() and s.request=="cask" and not benefit(s,r,cm:get_character_by_cqi(s.visitor)) then
             s.request,s.visitor,s.pending=nil,nil,nil
         end
@@ -347,9 +387,6 @@ do
     }
     raids.burrow={{"wh2_main_skv_skaven_qb3","wh2_main_skv_skaven_qb2","wh2_main_skv_skaven_qb1"},
         "wh2_dlc14_skv_master_assassin",{"wh2_main_skv_inf_gutter_runners_0",6},{"wh2_main_skv_inf_death_runners_0",2}}
-    raids.bell={{"wh2_main_skv_skaven_qb1","wh2_main_skv_skaven_qb2","wh2_main_skv_skaven_qb3"},
-        "wh2_main_skv_grey_seer_ruin",{"wh2_main_skv_inf_stormvermin_0",6},
-        {"wh2_main_skv_inf_clanrats_0",4},{"wh2_main_skv_art_plagueclaw_catapult",2}}
     raids.prophet={{"wh_main_chs_chaos_qb1","wh_main_chs_chaos_qb2","wh_main_chs_chaos_qb3"},
         "wh_main_chs_lord",{"wh_main_chs_inf_chosen_0",6},{"wh_main_chs_inf_chaos_warriors_1",4},
         {"wh_main_chs_cav_chaos_knights_0",4},{"wh_main_chs_mon_chaos_spawn",2},
@@ -393,10 +430,6 @@ do
                     or (s.kind=="blackgrail" and not transform(s,"challenge_road"))
                     or ((s.kind=="zoo" or s.kind=="field" or s.kind=="burrow" or s.kind=="runaway" or s.kind=="muster") and not close(s)) or (s.kind=="plaque" and not transform(s,"study")) then
                     cm:kill_character(cm:char_lookup_str(c),true,true)
-                    return
-                end
-                if s.kind=="bell" then
-                    if not fourth.transfer_bell(s,site,host) then cm:kill_character(cm:char_lookup_str(c),true,true) end
                     return
                 end
                 if s.kind=="prophet" then
@@ -445,9 +478,8 @@ do
         arrears=function(s,r,first)
             if not transform(s,first and "tollhouse" or "bridge") then return false end
             if not first then
-                lift(s)
+                clear(s,"bridge_road")
                 cm:treasury_mod(s.owner,4000)
-                crossing(s,r,r:owning_faction())
             end
             third.sync(s,r)
             return true
@@ -497,11 +529,7 @@ do
                 s.buildings = list
             end
         elseif s.kind=="brood" then
-            if not r:garrison_residence():is_under_siege() then s.siege=false end
-            if s.hatch and turn>=s.hatch and s.count<3 then
-                s.count=s.count+1
-                if s.count==3 then s.hatch=nil else s.hatch=turn+2 end
-            end
+            if s.siege and not r:garrison_residence():is_under_siege() then third.clear_siege(s) end
         end
         if state().sites[s.key]==s then third.sync(s,r) end
     end
@@ -608,6 +636,7 @@ do
         end
     end
     function third.listen(listen)
+        third.brood_listeners(listen)
         listen("ResearchCompleted",true,function(ctx)
             local s,r=current("plaque")
             if not s or s.phase~="plaque" or s.owner~=ctx:faction():name() or s.count>=3 then return end
@@ -620,9 +649,13 @@ do
             if s.count==3 then offer(s,r,"plaque") end
         end)
         listen("BuildingDemolished",true,function(ctx)
-            if not batch.current("cairn") then return end
+            if not current("cairn") and not current("guardians") then return end
             local key=ctx:garrison_residence():region():name()
-            cm:callback(function() third.refresh_cairn(cm:get_region(key)) end,0.1)
+            cm:callback(function()
+                third.refresh_cairn(cm:get_region(key))
+                local s,r=current("guardians")
+                if s and s.key==key then statues(s,r) end
+            end,0.1)
         end)
         listen("BuildingCompleted",true,function(ctx)
             local r=ctx:building():region()
@@ -634,7 +667,7 @@ do
         end)
         listen("CharacterBesiegesSettlement",true,function(ctx)
             local s,r=current("brood")
-            if s and s.key==ctx:region():name() then release(s,r,ctx:character()) end
+            if s and s.key==ctx:region():name() then release(s,r,ctx:character(),true) end
         end)
         listen("CharacterSackedSettlement",true,function(ctx)
             local s=current("loft")

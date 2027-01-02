@@ -1,4 +1,4 @@
-"""Build the Wreck review or verify the r2.11 release against the campaign captures."""
+"""Build the Wreck review or verify the r2.12 release against the campaign captures."""
 
 import json
 from pathlib import Path
@@ -67,8 +67,10 @@ def release_gallery(rebuild=False):
                 assert gallery.digest(image.read_bytes()) == record[field]
         for key in ("description", "offline_description", "change_notes"):
             assert gallery.digest((gallery.HERE / release[key]).read_bytes()) == release[key + "_sha256"]
-        assert gallery.digest((gallery.HERE / release["pack_path"]).read_bytes()) == release["sha256"]
-    print("PASS  r2.11 archives, full-resolution battle cards, cover, launcher and Workshop sizes.")
+        # The working preview can move on while this gallery stays published.
+        archive_pack = gallery.DEST / RELEASE / release["pack"]
+        assert gallery.digest(archive_pack.read_bytes()) == release["sha256"]
+    print("PASS  r2.12 archives, full-resolution battle cards, cover, launcher and Workshop sizes.")
 
 
 if __name__ == "__main__":

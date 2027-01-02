@@ -263,14 +263,13 @@ RANGERS = ("wh_dlc06_dwf_inf_bugmans_rangers_0",) * 2
 USHA = ("wh2_dlc09_tmb_mon_ushabti_0",) * 4 + ("wh2_dlc09_tmb_mon_ushabti_1",) * 2
 EXHIBITS = ("wh2_dlc10_def_mon_feral_manticore_0", "wh2_main_def_mon_war_hydra", "wh2_main_lzd_mon_carnosaur_0")
 EFFECTS.update({
-    "gate": ("ulu_progress_receipts", REGION),
-    "cask_income": ("ulu_progress_receipts", "region_to_region_own"),
+    "receipts": ("ulu_progress_receipts", "region_to_region_own"),
     "skinks": ("wh2_main_faction_political_diplomacy_mod_technology_lizardmen", FACTION),
 })
 LOCATIONS += (
     Location(63732021, "cask", "A Forgotten Cask of Bugman’s XXXXXX", "The Cellar",
              "Behind a false wall the innkeeper has found an unopened cask. The Rangers outside have walked a very long way to see the brewer’s mark.",
-             "bugmans_cask", 1000, 15, 3, "cask", (("cask_income", 200),),
+             "bugmans_cask", 1000, 15, 3, "cask", (("receipts", 200),),
              "End the turn with one of your Lords in this region to trigger an event next turn.", RANGERS),
     Location(63732022, "cairn", "A Slayer’s Last Stand", "The Unfinished Oath",
              "It took six oxen to shift the Ghorgon. Underneath was a single Dwarf, still holding his axe.",
@@ -283,32 +282,32 @@ LOCATIONS += (
              "Reveals enemy armies in this region and adjacent regions. Two Gyrocopter Bombs when defending this settlement. Complete construction, an upgrade or repairs here, or end the turn with artillery in this region to trigger an event."),
     Location(63732024, "zoo", "The Abandoned Menagerie", "The Empty Ticket Booth",
              "The Beastmaster is missing. His beasts have eaten the ticket clerk. The queue now goes twice round the square.",
-             "menagerie", 2000, 10, 5, "zoo", (("gate", 1200), ("growth", -40)),
-             "A Feral Manticore, War Hydra and Feral Carnosaur guard the settlement. Below 0 Control there is a 10% chance of escape each turn, rising to 25% below −50.", EXHIBITS),
+             "menagerie", 2000, 10, 5, "zoo", (("receipts", 200), ("growth", -40)),
+             "Control determines the chance of an event at the start of your turn.", EXHIBITS),
     Location(63732025, "loft", "The Pigeon Loft", "Imperial Pigeon Post",
              "The birds can carry a blackpowder charge across a battlefield. The engineer has yet to convince them that the return journey is unnecessary.",
              "pigeon_loft", 1500, 8, 5, "loft", (),
-             "Three Pigeon Bombs on defence. New Heroes recruited in the province keep one extra bomb per battle. Each turn under siege the enemy takes 10% damage, with a 20% chance of hitting the main building for 25% instead. A sack closes the loft."),
+             "20% chance of an event at the start of your turn if this settlement is under siege."),
     Location(63732026, "kitchen", "The Halfling’s Kitchen", "The Second Helping",
-             "The cook has opened his doors to the wounded. Three Ogres have turned up with a splinter between them.",
+             "The cook has opened his doors to the wounded. He could swear he’s seen that splinter before.",
              "halfling_kitchen", 1000, 5, 5, "kitchen", (),
-             "+20 points of replenishment here. Start a turn here with a wounded army to roast one joint. Every third joint brings guests. Keep a farm or tavern open."),
+             "An event is triggered after 3 joints have been roasted."),
     Location(63732027, "arrears", "The Unpaid Toll", "The Bridge Account",
              "The bridge was built eight centuries ago. The Dwarfs have brought the original invoice, a set of scales and a very long calculation of the interest.",
              "dwarf_toll", 2000, 15, 5, "arrears", (),
-             "The collectors take 40% of regional building income until they have received 2,000 gold. Enemy armies starting here lose 50% movement range."),
+             "An event is triggered once the collectors have taken 2,000 gold."),
     Location(63732028, "plaque", "A Misplaced Plaque of the Old Ones", "The Gilded Table",
              "A merchant has been serving lunch on a tablet of the Old Ones. The scholars have made an extraordinary discovery beneath a ring of gravy.",
              "misplaced_plaque", 1500, 10, 8, "plaque", (("research", 40),),
-             "Each completed technology costs 10 relations with Lizardmen. On the third, a delegation of Skinks will want a word."),
+             "An event is triggered after your faction researches 3 technologies."),
     Location(63732029, "guardians", "The Sleeping Guardians", "The Sealed Crypt",
              "The statues were here before the walls. Every mason swears that yesterday they faced the desert.",
              "sleeping_guardians", 2500, 20, 4, "guardians", (),
-             "Four Ushabti and two Ushabti (Great Bows) defend the walls. Survive an assault to wake the crypt. Tomb Kings gain +2 capacity for each type while the walls stand.", USHA),
+             "The Ushabti defend this settlement but cannot sally out. An event is triggered when you repel an assault on this settlement.", USHA),
     Location(63732030, "brood", "A Squig Infestation", "The Cattle Shed",
              "The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name.",
              "squig_infestation", 1000, 5, 5, "brood", (),
-             "One brood hatches every two turns, up to three. Each eats 20 growth and deals 8% damage to a besieging army when released. Greenskins may recruit a herd or trade three for a Colossal Squig."),
+             "Each point of Population Surplus gained in this province produces 1 brood."),
 )
 BY_KEY.update({site.key: site for site in LOCATIONS})
 OUTCOMES += (
@@ -321,7 +320,7 @@ OUTCOMES += (
             group="The Airfield", rules="Reveals enemy armies in this region and adjacent regions. Your armies in this province can call in two bombing runs per battle. Allows recruitment of The Bellringers."),
     replace(BY_KEY["kitchen"], id=63732126, key="regulars", name="The Halfling’s Kitchen",
             effects=(("growth", -30),), units=("wh3_main_ogr_inf_ogres_0",) * 3,
-            rules="Three Ogre Bulls guard the inn. +20 points of replenishment here. Each further feast attracts a unit of Maneaters (Ogre Pistols). Select a Lord here to hire them."),
+            rules="Three Ogre Bulls guard the kitchen. An event is triggered after 3 joints have been roasted."),
     replace(BY_KEY["arrears"], id=63732127, key="tollhouse", name="Dwarfen Tollhouse",
             units=("wh_main_dwf_inf_ironbreakers",) * 2 + ("wh_main_dwf_art_organ_gun",),
             rules="Enemy armies starting here lose 50% movement. Two Ironbreakers and an Organ Gun guard the bridge."),
@@ -344,6 +343,8 @@ EFFECTS.update({
     "greenskins": ("wh_main_faction_political_diplomacy_mod_greenskins", FACTION),
     "clean_factions": ("ulu_untainted_friends", FACTION),
     "province_income": ("wh_main_effect_economy_gdp_mod_all", PROVINCE),
+    # Building income is calculated for individual regions in the province.
+    "shrine_income": ("wh_main_effect_economy_gdp_mod_all", "ulu_shrine_income"),
     "ivory": ("wh3_main_effect_region_resource_ivory_production", REGION),
     **{k: (f"wh_main_effect_region_resource_{k}_production", REGION)
        for k in ("animals", "furs", "salt", "wine", "iron", "marble", "medicine")},
@@ -362,11 +363,11 @@ LOCATIONS += (
     Location(63732031, "bell", "The Thirteenth Bell", "The Bellringers",
              "The bellringer has locked the tower and cut the rope. Tonight the bell rang again.",
              "thirteenth_bell", 1300 * 4, 13, 5, "bell", (),
-             "Gain 13 gold per point of Skaven corruption and +13 Winds reserve in this province. Corruption rises or falls by 13 each turn. Each toll adds 5. Silence it at zero. At 100 the thirteenth toll hands the capital to the Skaven!"),
+             "A dilemma is triggered on the tenth toll. The thirteenth toll requires 100 Skaven corruption and triggers an event."),
     Location(63732032, "prophet", "The Prophet of Doom", "The Last Congregation",
              "A preacher has persuaded hundreds of Flagellants that the world ends on Tuesday. The town has never been so well behaved.",
-             "prophet_of_doom", 3000, 5, 8, "prophet", (("income", -25),),
-             "Four Flagellants defend the town, six at −25 Control, eight at −50. Below zero the garrison is Unbreakable. Each defence restores 25 Control. At 100 Control with no corruption the prophet names the hour.", FLAGELLANT*4),
+             "prophet_of_doom", 3000, 5, 8, "prophet", (("income", -10),),
+             "A dilemma is triggered at the start of your turn at 100 Control with no corruption.", FLAGELLANT*4),
     Location(63732033, "nest", "A Wyvern’s Nest", "The Egg Watch",
              "The mother has gone. Three eggs remain warm.", "wyvern_nest", 2500, 15, 5, "nest", (),
              "Each victory here or in a neighbouring province hatches an egg. Each of the first two adds a Feral Wyvern, 3 Exotic Animals, −15 growth and −3 Control. The Orcs want the third."),
@@ -414,13 +415,20 @@ def chicks(n):
 
 
 OUTCOMES += (
-    # Native demolition uses the building's price. 50 gold is the greatest
-    # common divisor of both increments. No scripted surcharge or free click.
-    *(variant("bell", n, f"bell{n}", cost=4 * (1300 + 50*n)) for n in range(1, 221)),
-    variant("prophet", 1, "zeal", units=FLAGELLANT*6),
-    variant("prophet", 2, "frenzy", units=FLAGELLANT*8),
+    # WH3 charges a quarter of the build cost. Keep the released slot IDs.
+    *(variant("bell", n, f"bell{n}", cost=4 * (1300 + 13*n)) for n in range(1, 221)),
+    variant("bell", 221, "cracked", name="The Cracked Bell", cost=0,
+            story="The bell lies in the market square, split from crown to lip. The rats give it a wide berth.",
+            effects=(("skaven", -13),),
+            rules="The defenders can cast The Dreaded Thirteenth Spell once per battle."),
+    # Use one native income modifier per building, including during the invasion.
+    variant("prophet", 1, "zeal", effects=(("income", -25),), units=FLAGELLANT*6),
+    variant("prophet", 2, "frenzy", effects=(("income", -25),), units=FLAGELLANT*8),
+    variant("prophet", 4, "penitents", effects=(("income", -25),)),
+    variant("prophet", 5, "last_stand", units=FLAGELLANT*8),
+    variant("prophet", 6, "last_stand_unrest", effects=(("income", -25),), units=FLAGELLANT*8),
     variant("prophet", 3, "order", name="Shrine to Order",
-            effects=(("control", 5), ("cleanse", -5), ("province_income", 5), ("clean_factions", 10),
+            effects=(("control", 5), ("cleanse", -5), ("shrine_income", 5), ("clean_factions", 10),
                      ("wine", 5), ("iron", 5), ("marble", 5), ("medicine", 5)),
             units=FLAGELLANT*4 + ("wh_main_emp_cha_warrior_priest_0",),
             rules="A Warrior Priest of Sigmar and four Flagellants keep watch. The end of the world has been postponed."),

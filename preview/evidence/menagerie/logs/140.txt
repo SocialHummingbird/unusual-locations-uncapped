@@ -1,0 +1,110 @@
+Control 0
+ICON 717 1037 73 64
+PANEL 791 681 400 450
+TEXT dy_title 791 682 400 46 The Abandoned Menagerie 0
+TEXT dy_secondary_title 791 720 400 32 The Empty Ticket Booth 0
+TEXT description_window 791 752 400 95 The Beastmaster is missing. His beasts have eaten the ticket clerk. The queue now goes twice round the square. 0
+building_info_generic_entry0 791 847 400 32 [[col:green]]+200 gold at the start of your turn[[/col]]
+building_info_generic_entry1 791 879 400 53 [[col:red]]Growth: -40 (local province)[[/col]]
+building_info_generic_entry2 791 932 400 53 [[col:yellow]]0% chance of an event at the start of your turn.[[/col]][[img:icon_tooltip_available]][[/img]]
+ROW unit_name Feral Manticore
+ROW garrison_size 1
+ROW unit_name Feral Carnosaur
+ROW garrison_size 1
+ROW unit_name War Hydra
+ROW garrison_size 1
+UNITS wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh2_dlc10_def_mon_feral_manticore_0,wh2_main_lzd_mon_carnosaur_0,wh2_main_def_mon_war_hydra,wh_main_emp_art_mortar
+ISSUES []
+CROP 580x552+832+790
+TT dy_title 187 1027 340 30 The Abandoned Menagerie
+TT description_window 187 1057 340 69 Region(s): Altdorf
+
+The Abandoned Menagerie
+TT building_info_generic_entry0 187 1126 340 53 [[col:red]][[col:yellow]]0% chance of an event at the start of your turn.[[/col]][[/col]]
+
+CROP 436x215+202+1190
+
+Control -1
+ICON 717 1037 73 64
+PANEL 791 681 400 450
+TEXT dy_title 791 682 400 46 The Abandoned Menagerie 0
+TEXT dy_secondary_title 791 720 400 32 The Empty Ticket Booth 0
+TEXT description_window 791 752 400 95 The Beastmaster is missing. His beasts have eaten the ticket clerk. The queue now goes twice round the square. 0
+building_info_generic_entry0 791 847 400 32 [[col:green]]+200 gold at the start of your turn[[/col]]
+building_info_generic_entry1 791 879 400 53 [[col:red]]Growth: -40 (local province)[[/col]]
+building_info_generic_entry2 791 932 400 53 [[col:yellow]]10% chance of an event at the start of your turn.[[/col]][[img:icon_tooltip_available]][[/img]]
+ROW unit_name Feral Manticore
+ROW garrison_size 1
+ROW unit_name Feral Carnosaur
+ROW garrison_size 1
+ROW unit_name War Hydra
+ROW garrison_size 1
+UNITS wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh2_dlc10_def_mon_feral_manticore_0,wh2_main_lzd_mon_carnosaur_0,wh2_main_def_mon_war_hydra,wh_main_emp_art_mortar
+ISSUES []
+CROP 580x552+832+790
+TT dy_title 187 1027 340 30 The Abandoned Menagerie
+TT description_window 187 1057 340 69 Region(s): Altdorf
+
+The Abandoned Menagerie
+TT building_info_generic_entry0 187 1126 340 53 [[col:red]][[col:yellow]]10% chance of an event at the start of your turn.[[/col]][[/col]]
+
+CROP 436x215+202+1190
+
+Control -50
+ICON 717 1037 73 64
+PANEL 791 681 400 450
+TEXT dy_title 791 682 400 46 The Abandoned Menagerie 0
+TEXT dy_secondary_title 791 720 400 32 The Empty Ticket Booth 0
+TEXT description_window 791 752 400 95 The Beastmaster is missing. His beasts have eaten the ticket clerk. The queue now goes twice round the square. 0
+building_info_generic_entry0 791 847 400 32 [[col:green]]+200 gold at the start of your turn[[/col]]
+building_info_generic_entry1 791 879 400 53 [[col:red]]Growth: -40 (local province)[[/col]]
+building_info_generic_entry2 791 932 400 53 [[col:yellow]]10% chance of an event at the start of your turn.[[/col]][[img:icon_tooltip_available]][[/img]]
+ROW unit_name Feral Manticore
+ROW garrison_size 1
+ROW unit_name Feral Carnosaur
+ROW garrison_size 1
+ROW unit_name War Hydra
+ROW garrison_size 1
+UNITS wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh2_dlc10_def_mon_feral_manticore_0,wh2_main_lzd_mon_carnosaur_0,wh2_main_def_mon_war_hydra,wh_main_emp_art_mortar
+ISSUES []
+CROP 580x552+832+790
+TT dy_title 187 1027 340 30 The Abandoned Menagerie
+TT description_window 187 1057 340 69 Region(s): Altdorf
+
+The Abandoned Menagerie
+TT building_info_generic_entry0 187 1126 340 53 [[col:red]][[col:yellow]]10% chance of an event at the start of your turn.[[/col]][[/col]]
+
+CROP 436x215+202+1190
+
+Control -51
+ICON 717 1037 73 64
+PANEL 791 681 400 450
+TEXT dy_title 791 682 400 46 The Abandoned Menagerie 0
+TEXT dy_secondary_title 791 720 400 32 The Empty Ticket Booth 0
+TEXT description_window 791 752 400 95 The Beastmaster is missing. His beasts have eaten the ticket clerk. The queue now goes twice round the square. 0
+building_info_generic_entry0 791 847 400 32 [[col:green]]+200 gold at the start of your turn[[/col]]
+building_info_generic_entry1 791 879 400 53 [[col:red]]Growth: -40 (local province)[[/col]]
+building_info_generic_entry2 791 932 400 53 [[col:yellow]]25% chance of an event at the start of your turn.[[/col]][[img:icon_tooltip_available]][[/img]]
+ROW unit_name Feral Manticore
+ROW garrison_size 1
+ROW unit_name Feral Carnosaur
+ROW garrison_size 1
+ROW unit_name War Hydra
+ROW garrison_size 1
+UNITS wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh2_dlc10_def_mon_feral_manticore_0,wh2_main_lzd_mon_carnosaur_0,wh2_main_def_mon_war_hydra,wh_main_emp_art_mortar
+ISSUES []
+CROP 580x552+832+790
+TT dy_title 187 1027 340 30 The Abandoned Menagerie
+TT description_window 187 1057 340 69 Region(s): Altdorf
+
+The Abandoned Menagerie
+TT building_info_generic_entry0 187 1126 340 53 [[col:red]][[col:yellow]]25% chance of an event at the start of your turn.[[/col]][[/col]]
+
+CROP 436x215+202+1190
+
+dy_cost 1144 1093 70 29 500 standard
+button_remove 1215 1079 55 55  active
+ICON 717 1037 73 64
+NO_TOOLTIP
+
+CROP 715x178+811+1188

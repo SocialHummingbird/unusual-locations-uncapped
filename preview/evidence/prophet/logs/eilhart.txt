@@ -1,0 +1,74 @@
+TOWN32 10 wh3_main_combi_region_eilhart 42
+ST32 clean-town 10 wh_main_emp_empire nil false control -50 corruption 0 income 42 gold 33162 units 7 flags 0 priest 0 unbreakable false queued nil nil army nil nil nil slot nil
+ST32 town-before 10 wh_main_emp_empire nil false control -50 corruption 0 income 42 gold 33162 units 7 flags 0 priest 0 unbreakable false queued nil nil army nil nil nil slot nil
+SEARCH32 4 eilhart rolls 0 selected nil
+SEARCH32 5 eilhart rolls 1 selected wh3_main_combi_region_eilhart
+SEARCH32 10 eilhart rolls 0 selected nil
+SEARCH32 10 eilhart rolls 1 selected wh3_main_combi_region_eilhart
+SEARCH32 19 eilhart rolls 1 selected wh3_main_combi_region_eilhart
+SEARCH32 20 eilhart rolls 0 selected nil
+SEARCH32 10 eilhart rolls 1 selected wh3_main_combi_region_eilhart
+SPAWN32 true mc_ulu_prophet - wh3_main_slot_set_minor_cult_63732032 - wh3_main_combi_region_eilhart - Creation event = Triggered
+ST32 prophet 10 wh_main_emp_empire frenzy ulu_frenzy_1 control -50 corruption 0 income 32 gold 33162 units 15 flags 8 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+GARRISON32 prophet wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_main_emp_inf_crossbowmen
+dy_cost 1274 985 70 29 750 standard
+ST32 price-town-before 10 wh_main_emp_empire frenzy ulu_frenzy_1 control -50 corruption 0 income 32 gold 33162 units 15 flags 8 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 price-town-after 10 wh_main_emp_empire nil false control -50 corruption 0 income 42 gold 32412 units 7 flags 0 priest 0 unbreakable false queued nil nil army nil nil nil slot nil
+GARRISON32 price-town-after wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_main_emp_inf_crossbowmen
+ST32 clean-price 10 wh_main_emp_empire nil false control -50 corruption 0 income 42 gold 32412 units 7 flags 0 priest 0 unbreakable false queued nil nil army nil nil nil slot nil
+ST32 fresh 10 wh_main_emp_empire frenzy ulu_frenzy_1 control -50 corruption 0 income 32 gold 32412 units 15 flags 8 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 second-site 10 wh_main_emp_empire frenzy ulu_frenzy_1 control -50 corruption 0 income 32 gold 32412 units 15 flags 8 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 tier-0 10 wh_main_emp_empire zeal ulu_zeal_1 control -49 corruption 0 income 32 gold 32412 units 13 flags 6 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 tier-1 10 wh_main_emp_empire zeal ulu_zeal_1 control -25 corruption 0 income 32 gold 32412 units 13 flags 6 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 tier-2 10 wh_main_emp_empire penitents ulu_penitents_1 control -24 corruption 0 income 32 gold 32412 units 11 flags 4 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 tier-3 10 wh_main_emp_empire penitents ulu_penitents_1 control -1 corruption 0 income 32 gold 32412 units 11 flags 4 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 tier-4 10 wh_main_emp_empire prophet ulu_prophet_1 control 0 corruption 0 income 38 gold 32412 units 11 flags 4 priest 0 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 tier-5 10 wh_main_emp_empire prophet ulu_prophet_1 control 100 corruption 0 income 38 gold 32412 units 11 flags 4 priest 0 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 tier-6 10 wh_main_emp_empire prophet ulu_prophet_1 control 0 corruption 0 income 38 gold 32412 units 11 flags 4 priest 0 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 tier-7 10 wh_main_emp_empire penitents ulu_penitents_1 control -1 corruption 0 income 32 gold 32412 units 11 flags 4 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 tier-8 10 wh_main_emp_empire penitents ulu_penitents_1 control -24 corruption 0 income 32 gold 32412 units 11 flags 4 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 tier-9 10 wh_main_emp_empire zeal ulu_zeal_1 control -25 corruption 0 income 32 gold 32412 units 13 flags 6 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 tier-10 10 wh_main_emp_empire zeal ulu_zeal_1 control -49 corruption 0 income 32 gold 32412 units 13 flags 6 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 tier-11 10 wh_main_emp_empire frenzy ulu_frenzy_1 control -50 corruption 0 income 32 gold 32412 units 15 flags 8 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 tier-12 10 wh_main_emp_empire zeal ulu_zeal_1 control -25 corruption 0 income 32 gold 32412 units 13 flags 6 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 tier-13 10 wh_main_emp_empire prophet ulu_prophet_1 control 0 corruption 0 income 38 gold 32412 units 11 flags 4 priest 0 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 low 10 wh_main_emp_empire prophet ulu_prophet_1 control 99 corruption 0 income 38 gold 32412 units 11 flags 4 priest 0 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 tainted 10 wh_main_emp_empire prophet ulu_prophet_1 control 100 corruption 1 income 38 gold 32412 units 11 flags 4 priest 0 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 before-omen 10 wh_main_emp_empire prophet ulu_prophet_1 control 100 corruption 0 income 38 gold 32412 units 11 flags 4 priest 0 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 at100 10 wh_main_emp_empire prophet ulu_prophet_1 control 100 corruption 0 income 38 gold 32412 units 11 flags 4 priest 0 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+SAVED prophet-test
+ST32 trigger-imagined 10 wh_main_emp_empire prophet ulu_prophet_1 control 100 corruption 0 income 38 gold 32412 units 11 flags 4 priest 0 unbreakable false queued doom ulu_doom army nil nil nil slot mc_ulu_prophet
+ST32 imagined-choice 10 wh_main_emp_empire prophet ulu_prophet_1 control 100 corruption 0 income 38 gold 32412 units 11 flags 4 priest 0 unbreakable false queued doom ulu_doom army nil nil nil slot mc_ulu_prophet
+ST32 imagined-result 10 wh_main_emp_empire nil false control 100 corruption 0 income 42 gold 32412 units 7 flags 0 priest 0 unbreakable false queued nil nil army nil nil nil slot nil
+ST32 after-imagined 10 wh_main_emp_empire nil false control 100 corruption 0 income 42 gold 32412 units 7 flags 0 priest 0 unbreakable false queued nil nil army nil nil nil slot nil
+TOWN32 10 wh3_main_combi_region_eilhart 38
+ST32 test-loaded 10 wh_main_emp_empire prophet ulu_prophet_1 control 100 corruption 0 income 38 gold 32412 units 11 flags 4 priest 0 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 trigger-real 10 wh_main_emp_empire prophet ulu_prophet_1 control 100 corruption 0 income 38 gold 32412 units 11 flags 4 priest 0 unbreakable false queued doom ulu_doom army nil nil nil slot mc_ulu_prophet
+ST32 real-choice 10 wh_main_emp_empire prophet ulu_prophet_1 control 100 corruption 0 income 38 gold 32412 units 11 flags 4 priest 0 unbreakable false queued doom ulu_doom army nil nil nil slot mc_ulu_prophet
+WAIT32 wh_main_chs_chaos_qb1 wh3_main_combi_region_eilhart
+ST32 real-result 10 wh_main_emp_empire last_stand ulu_last_stand_1 control 100 corruption 0 income 38 gold 32412 units 15 flags 8 priest 0 unbreakable 1 queued nil nil army true nil nil slot mc_ulu_prophet
+ST32 spawn-blocked 10 wh_main_emp_empire last_stand ulu_last_stand_1 control 100 corruption 0 income 38 gold 32412 units 15 flags 8 priest 0 unbreakable 1 queued nil nil army true nil nil slot mc_ulu_prophet
+ST32 spawn-issued 10 wh_main_emp_empire last_stand ulu_last_stand_1 control 100 corruption 0 income 38 gold 32412 units 15 flags 8 priest 0 unbreakable 1 queued nil nil army nil true wh_main_chs_chaos_qb1 slot mc_ulu_prophet
+RAID32 spawn-issued 1086 958 wh3_main_combi_region_eilhart wh_main_emp_empire 1 true 30 nil
+ARMY32 spawn-issued wh_dlc01_chs_cha_chaos_lord_10,wh_main_chs_inf_chosen_0,wh_main_chs_inf_chosen_0,wh_main_chs_inf_chosen_0,wh_main_chs_inf_chosen_0,wh_main_chs_inf_chosen_0,wh_main_chs_inf_chosen_0,wh_main_chs_inf_chaos_warriors_1,wh_main_chs_inf_chaos_warriors_1,wh_main_chs_inf_chaos_warriors_1,wh_main_chs_inf_chaos_warriors_1,wh_main_chs_cav_chaos_knights_0,wh_main_chs_cav_chaos_knights_0,wh_main_chs_cav_chaos_knights_0,wh_main_chs_cav_chaos_knights_0,wh_dlc01_chs_mon_dragon_ogre_shaggoth,wh_main_chs_mon_chaos_spawn,wh_main_chs_mon_chaos_spawn,wh_main_chs_art_hellcannon,wh_main_chs_art_hellcannon
+ST32 host--1 10 wh_main_emp_empire last_stand_unrest ulu_last_stand_unrest_1 control -1 corruption 0 income 32 gold 32412 units 15 flags 8 priest 0 unbreakable 1 queued nil nil army nil true wh_main_chs_chaos_qb1 slot mc_ulu_prophet
+RAID32 host--1 1086 958 wh3_main_combi_region_eilhart wh_main_emp_empire 1 true 30 nil
+ST32 host--50 10 wh_main_emp_empire last_stand_unrest ulu_last_stand_unrest_1 control -50 corruption 0 income 32 gold 32412 units 15 flags 8 priest 0 unbreakable 1 queued nil nil army nil true wh_main_chs_chaos_qb1 slot mc_ulu_prophet
+RAID32 host--50 1086 958 wh3_main_combi_region_eilhart wh_main_emp_empire 1 true 30 nil
+ST32 host-0 10 wh_main_emp_empire last_stand ulu_last_stand_1 control 0 corruption 0 income 38 gold 32412 units 15 flags 8 priest 0 unbreakable 1 queued nil nil army nil true wh_main_chs_chaos_qb1 slot mc_ulu_prophet
+RAID32 host-0 1086 958 wh3_main_combi_region_eilhart wh_main_emp_empire 1 true 30 nil
+ST32 host-100 10 wh_main_emp_empire last_stand ulu_last_stand_1 control 100 corruption 0 income 38 gold 32412 units 15 flags 8 priest 0 unbreakable 1 queued nil nil army nil true wh_main_chs_chaos_qb1 slot mc_ulu_prophet
+RAID32 host-100 1086 958 wh3_main_combi_region_eilhart wh_main_emp_empire 1 true 30 nil
+SAVED prophet-watch
+ST32 active 10 wh_main_emp_empire last_stand ulu_last_stand_1 control 100 corruption 0 income 38 gold 32412 units 15 flags 8 priest 0 unbreakable 1 queued nil nil army nil true wh_main_chs_chaos_qb1 slot mc_ulu_prophet
+GARRISON32 active wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_main_emp_inf_crossbowmen
+RAID32 active 1086 958 wh3_main_combi_region_eilhart wh_main_emp_empire 1 true 30 nil
+ST32 before-reward 10 wh_main_emp_empire last_stand ulu_last_stand_1 control 100 corruption 0 income 38 gold 32412 units 15 flags 8 priest 0 unbreakable 1 queued nil nil army nil true wh_main_chs_chaos_qb1 slot mc_ulu_prophet
+RAID32 before-reward 1086 958 wh3_main_combi_region_eilhart wh_main_emp_empire 1 true 30 nil
+STAGED32 shrine, no battle 958 1086
+ST32 after-reward 10 wh_main_emp_empire order ulu_order_1 control 100 corruption 0 income 42 gold 32412 units 12 flags 4 priest 1 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+GARRISON32 after-reward wh_main_emp_cha_warrior_priest_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_dlc04_emp_inf_flagellants_0,wh_main_emp_inf_crossbowmen
+ST32 shrine 10 wh_main_emp_empire order ulu_order_1 control 100 corruption 0 income 42 gold 32412 units 12 flags 4 priest 1 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 shrine-after 10 wh_main_emp_empire order ulu_order_1 control -50 corruption 0 income 42 gold 32412 units 12 flags 4 priest 1 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+SAVED prophet-shrine
+ST32 no-shrine 10 wh_main_emp_empire nil false control -50 corruption 0 income 42 gold 32412 units 7 flags 0 priest 0 unbreakable false queued nil nil army nil nil nil slot nil

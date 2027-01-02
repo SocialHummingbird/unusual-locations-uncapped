@@ -1,0 +1,41 @@
+Reikland. Points, reported Growth rate, surplus, threshold, Growth per turn, sum of Growth factors, capped.
+MEASURE altdorf 5 0 5 2625 0 140 true
+MEASURE altdorf 4 140 4 1875 140 140 false
+MEASURE altdorf 3 140 3 1250 140 140 false
+MEASURE altdorf 2 140 2 750 140 140 false
+MEASURE altdorf 1 140 1 375 140 140 false
+MEASURE altdorf 0 140 0 125 140 140 false
+MEASURE altdorf 1 140 1 375 140 140 false
+MEASURE altdorf 2 140 2 750 140 140 false
+MEASURE altdorf 3 140 3 1250 140 140 false
+MEASURE altdorf 4 140 4 1875 140 140 false
+MEASURE altdorf 5 0 5 2625 0 140 true
+
+Preview. MATH gives the requested rate, test modifier and resulting net Growth.
+FACTORS gives the point count, ordinary rate, net Growth, displayed next threshold and cap flag.
+MATH 0 -190 0
+PENS cap-setup 13 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege false false surplus 5 growth 0 rate 0 last 5 over nil gold 85825 ulu_tunnels[ulu_progress_broods=0];ulu_aviation[wh_main_effect_province_growth_tech=-190]
+FACTORS cap-setup 5 0 0 2625 true
+PENS cap-first 14 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege false false surplus 5 growth 0 rate 0 last 5 over nil gold 88238 ulu_aviation[wh_main_effect_province_growth_tech=-190];ulu_tunnels[ulu_progress_broods=0]
+FACTORS cap-first 5 0 10 2625 true
+MATH 0 -200 0
+PENS cap-zero-start 14 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege false false surplus 5 growth 0 rate 0 last 5 over nil gold 88238 ulu_tunnels[ulu_progress_broods=0];ulu_aviation[wh_main_effect_province_growth_tech=-200]
+FACTORS cap-zero-start 5 0 0 2625 true
+PENS cap-zero 15 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege false false surplus 5 growth 0 rate 0 last 5 over nil gold 89922 ulu_aviation[wh_main_effect_province_growth_tech=-200];ulu_tunnels[ulu_progress_broods=0]
+FACTORS cap-zero 5 0 0 2625 true
+MATH 1874 1674 1874
+PENS cap-credit-start 15 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege false false surplus 5 growth 0 rate 0 last 5 over nil gold 89922 ulu_tunnels[ulu_progress_broods=0];ulu_aviation[wh_main_effect_province_growth_tech=1674]
+FACTORS cap-credit-start 5 0 1874 2625 true
+PENS cap-credit 16 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege false false surplus 5 growth 0 rate 0 last 5 over 1874 gold 91606 ulu_aviation[wh_main_effect_province_growth_tech=1674];ulu_tunnels[ulu_progress_broods=0]
+FACTORS cap-credit 5 0 1874 2625 true
+MATH 1 -199 1
+PENS just-short 16 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege false false surplus 5 growth 0 rate 0 last 5 over 1874 gold 91606 ulu_tunnels[ulu_progress_broods=0];ulu_aviation[wh_main_effect_province_growth_tech=-199]
+FACTORS just-short 5 0 1 2625 true
+PENS loaded-progress 16 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege false false surplus 5 growth 0 rate 0 last 5 over 1874 gold 91606 ulu_aviation[wh_main_effect_province_growth_tech=-199];ulu_tunnels[ulu_progress_broods=0]
+FACTORS loaded-progress 5 0 1 2625 true
+PENS over-line-start 16 altdorf wh_main_emp_empire slotFree false stock 0 due nil siege false false surplus 5 growth 0 rate 0 last 5 over 1874 gold 91606 ulu_aviation[wh_main_effect_province_growth_tech=-199];ulu_tunnels[ulu_progress_broods=0]
+FACTORS over-line-start 5 0 1 2625 true
+PENS over-line 17 altdorf wh_main_emp_empire slotFree false stock 1 due nil siege false false surplus 5 growth 0 rate 0 last 5 over 0 gold 93290 ulu_aviation[wh_main_effect_province_growth_tech=-199];ulu_tunnels[ulu_progress_broods=1,wh_main_effect_province_growth_building=-20]
+FACTORS over-line 5 0 -19 2625 true
+PENS hatch 17 altdorf wh_main_emp_empire slotFree false stock 1 due nil siege false false surplus 5 growth 0 rate 0 last 5 over 0 gold 93290 ulu_tunnels[ulu_progress_broods=1,wh_main_effect_province_growth_building=-20]
+FACTORS hatch 5 0 180 2625 true

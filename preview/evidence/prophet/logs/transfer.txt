@@ -1,0 +1,9 @@
+ST32 reload-host 10 wh_main_emp_empire last_stand ulu_last_stand_1 control 100 corruption 0 income 38 gold 32412 units 15 flags 8 priest 0 unbreakable 1 queued nil nil army nil true wh_main_chs_chaos_qb1 slot mc_ulu_prophet
+RAID32 reload-host 1086 958 wh3_main_combi_region_eilhart wh_main_emp_empire 1 true 30 nil
+ST32 active 10 wh_main_emp_empire last_stand ulu_last_stand_1 control 100 corruption 0 income 38 gold 32412 units 15 flags 8 priest 0 unbreakable 1 queued nil nil army nil true wh_main_chs_chaos_qb1 slot mc_ulu_prophet
+ST32 140-recovered 10 wh_main_emp_empire prophet ulu_prophet_1 control 0 corruption 0 income 38 gold 32412 units 11 flags 4 priest 0 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 real-result 10 wh_main_emp_empire last_stand ulu_last_stand_1 control 100 corruption 0 income 38 gold 32412 units 15 flags 8 priest 0 unbreakable 1 queued nil nil army nil true wh_main_chs_chaos_qb1 slot mc_ulu_prophet
+ST32 before-transfer 10 wh_main_emp_empire last_stand ulu_last_stand_1 control 100 corruption 0 income 38 gold 32412 units 15 flags 8 priest 0 unbreakable 1 queued nil nil army nil true wh_main_chs_chaos_qb1 slot mc_ulu_prophet
+RAID32 before-transfer 1090 959 wh3_main_combi_region_eilhart wh_main_emp_empire 1 true 30 nil
+ST32 transferred 10 wh_main_emp_middenland nil false control 0 corruption 0 income 40 gold 32412 units 7 flags 0 priest 0 unbreakable false queued nil nil army nil nil nil slot nil
+GARRISON32 transferred wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_spearmen_0,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_main_emp_inf_swordsmen,wh_main_emp_inf_crossbowmen

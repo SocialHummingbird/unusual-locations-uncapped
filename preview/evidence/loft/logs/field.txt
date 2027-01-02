@@ -1,0 +1,173 @@
+Middenheim after demolition. Both Priests received the vanilla enable effect in the test only.
+EFFECT ulu_birds[wh3_dlc25_effect_ability_enable_pigeon_bomb=1] ulu_birds[wh3_dlc25_effect_ability_enable_pigeon_bomb=1]
+LOFT25 controlled 9 gold 79748 phase nil status -1 slot-free true start nil last nil health 100 siege false -
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_altdorf 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+UNIT25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_grunburg 1 embedded true army false
+UNIT25 1075 wh_main_emp_warrior_priest wh3_main_combi_region_middenheim 0 embedded true army false
+UNIT25 1076 wh_main_emp_captain wh3_main_combi_region_grunburg 1 embedded true army false
+122 wh_main_emp_karl_franz wh3_main_combi_region_middenheim false 550 699
+foe 1077
+LOFT25 march 9 gold 79748 phase nil status -1 slot-free true start nil last nil health 100 siege false -
+UNIT25 122 wh_main_emp_karl_franz wh3_main_combi_region_middenheim 0 embedded false army 66
+UNIT25 1062 wh_dlc03_emp_amber_wizard wh3_main_combi_region_altdorf 0 embedded false army false
+UNIT25 1074 wh_main_emp_warrior_priest wh3_main_combi_region_middenheim 1 embedded true army false
+UNIT25 1075 wh_main_emp_warrior_priest wh3_main_combi_region_middenheim 0 embedded true army false
+UNIT25 1076 wh_main_emp_captain wh3_main_combi_region_middenheim 1 embedded true army false
+Controller orders, elapsed milliseconds, unit index, ability key and eligibility.
+cast 50800 3 wh3_dlc25_character_abilities_pigeon_bomb true
+cast 50900 4 wh3_dlc25_character_abilities_pigeon_bomb true
+cast 62500 2 ulu_strike_bird true
+cast 62600 3 ulu_strike_bird true
+cast 185900 3 wh3_dlc25_character_abilities_pigeon_bomb true
+cast 186100 4 wh3_dlc25_character_abilities_pigeon_bomb true
+cast 321700 3 wh3_dlc25_character_abilities_pigeon_bomb true
+cast 321900 4 wh3_dlc25_character_abilities_pigeon_bomb true
+Selected unit and on-screen counters. The bottom left buttons show personal abilities.
+field-both
+T 43000 1
+CcoUnitAbilityDetailsBattleUnit_1003wh3_dlc25_character_abilities_pigeon_bomb_0 67 700 active
+CcoUnitAbilityDetailsBattleUnit_1003ulu_strike_bird_0 38 700 active
+button_ability 96 845 active
+button_ability2 166 875 active
+dy_amount 162 910 NewState 1
+button_ability3 194 947 active
+dy_amount 190 982 NewState 3
+army_ability_container 1944 827 default
+
+field-control
+T 46500 1
+CcoUnitAbilityDetailsBattleUnit_1004wh3_dlc25_character_abilities_pigeon_bomb_0 38 700 active
+button_ability 96 845 active
+button_ability2 166 875 active
+dy_amount 162 910 NewState 3
+army_ability_container 1944 827 default
+
+field-personal
+T 49900 1
+CcoUnitAbilityDetailsBattleUnit_1002ulu_strike_bird_0 9 700 active
+button_ability 96 845 active
+dy_amount 92 880 NewState 1
+army_ability_container 1944 827 default
+
+field-one
+T 53400 1
+CcoUnitAbilityDetailsBattleUnit_1003wh3_dlc25_character_abilities_pigeon_bomb_0 67 700 active
+CcoUnitAbilityDetailsBattleUnit_1003ulu_strike_bird_0 38 700 active
+button_ability 96 845 active
+button_ability2 166 875 active
+dy_amount 162 910 NewState 1
+button_ability3 194 947 selected_inactive
+dy_time_remaining 194 947 default 10
+dy_amount 190 982 NewState 2
+army_ability_container 1944 827 default
+
+field-plus-one
+T 72400 4
+CcoUnitAbilityDetailsBattleUnit_1003wh3_dlc25_character_abilities_pigeon_bomb_0 67 700 active
+CcoUnitAbilityDetailsBattleUnit_1003ulu_strike_bird_0 38 700 active
+button_ability 96 845 active
+button_ability2 166 875 selected_inactive
+dy_time_remaining 166 875 default 3
+dy_amount 162 910 NewState 0
+button_ability3 194 947 inactive
+dy_time_remaining 194 947 default 111
+dy_amount 190 982 NewState 2
+army_ability_container 1944 827 default
+
+field-minus-one
+T 75900 4
+CcoUnitAbilityDetailsBattleUnit_1004wh3_dlc25_character_abilities_pigeon_bomb_0 38 700 active
+button_ability 96 845 active
+button_ability2 166 875 inactive
+dy_time_remaining 166 875 default 108
+dy_amount 162 910 NewState 2
+army_ability_container 1944 827 default
+
+field-captain
+T 79600 4
+CcoUnitAbilityDetailsBattleUnit_1002ulu_strike_bird_0 9 700 active
+button_ability 96 845 inactive
+dy_amount 92 880 NewState 0
+army_ability_container 1944 827 default
+
+field-trained2
+T 218500 4
+CcoUnitAbilityDetailsBattleUnit_1003wh3_dlc25_character_abilities_pigeon_bomb_0 67 700 active
+CcoUnitAbilityDetailsBattleUnit_1003ulu_strike_bird_0 38 700 active
+button_ability 96 845 active
+button_ability2 166 875 inactive
+dy_amount 162 910 NewState 0
+button_ability3 194 947 inactive
+dy_time_remaining 194 947 default 100
+dy_amount 190 982 NewState 1
+army_ability_container 1944 827 default
+
+field-normal2
+T 222400 4
+CcoUnitAbilityDetailsBattleUnit_1004wh3_dlc25_character_abilities_pigeon_bomb_0 38 700 active
+button_ability 96 845 active
+button_ability2 166 875 inactive
+dy_time_remaining 166 875 default 96
+dy_amount 162 910 NewState 1
+army_ability_container 1944 827 default
+
+field-trained3
+T 340300 4
+CcoUnitAbilityDetailsBattleUnit_1003wh3_dlc25_character_abilities_pigeon_bomb_0 67 700 active
+CcoUnitAbilityDetailsBattleUnit_1003ulu_strike_bird_0 38 700 active
+button_ability 96 845 active
+button_ability2 166 875 inactive
+dy_amount 162 910 NewState 0
+button_ability3 194 947 inactive
+dy_amount 190 982 NewState 0
+army_ability_container 1944 827 default
+
+field-normal3
+T 344300 4
+CcoUnitAbilityDetailsBattleUnit_1004wh3_dlc25_character_abilities_pigeon_bomb_0 38 700 active
+button_ability 96 845 active
+button_ability2 166 875 inactive
+dy_amount 162 910 NewState 0
+army_ability_container 1944 827 default
+
+Same characters in the next battle, defending Altdorf after the staged sack. The Engineer received the vanilla effect before the recruitment callback.
+BEFORE25 ulu_birds[wh3_dlc25_effect_ability_enable_pigeon_bomb=1] 0
+AFTER25 ulu_birds[wh3_dlc25_effect_ability_enable_pigeon_bomb=1] 1
+AFTER25 ulu_birds[wh3_dlc25_effect_ability_enable_pigeon_bomb=1] 1
+CONTROL25 ulu_birds[wh3_dlc25_effect_ability_enable_pigeon_bomb=1] ulu_birds[wh3_dlc25_effect_ability_enable_pigeon_bomb=1] ulu_birds[wh3_dlc25_effect_ability_enable_pigeon_bomb=1]
+reset-both
+T 17200 1
+CcoUnitAbilityDetailsBattleUnit_1025wh3_dlc25_character_abilities_pigeon_bomb_0 67 700 active
+CcoUnitAbilityDetailsBattleUnit_1025ulu_strike_bird_0 38 700 active
+button_ability 96 845 active
+button_ability2 166 875 active
+dy_amount 162 910 NewState 1
+button_ability3 194 947 active
+dy_amount 190 982 NewState 3
+army_ability_container 1944 827 default
+
+reset-control
+T 19300 1
+CcoUnitAbilityDetailsBattleUnit_1024wh3_dlc25_character_abilities_pigeon_bomb_0 38 700 active
+button_ability 96 845 active
+button_ability2 166 875 active
+dy_amount 162 910 NewState 3
+army_ability_container 1944 827 default
+
+reset-existing
+T 21700 1
+CcoUnitAbilityDetailsBattleUnit_1023wh3_dlc25_character_abilities_pigeon_bomb_0 38 775 active
+CcoUnitAbilityDetailsBattleUnit_1023ulu_strike_bird_0 9 775 active
+button_ability 96 845 active
+dy_amount 92 880 NewState 1
+button_ability2 166 875 active
+dy_amount 162 910 NewState 3
+army_ability_container 1944 827 default
+
+reset-personal
+T 23800 1
+CcoUnitAbilityDetailsBattleUnit_1022ulu_strike_bird_0 9 700 active
+button_ability 96 845 active
+dy_amount 92 880 NewState 1
+army_ability_container 1944 827 default

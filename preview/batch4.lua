@@ -58,13 +58,19 @@ do
     local function meter(k,n) return {"ulu_progress_"..k,"region_to_region_own",n} end
 
     local function bell(s,r,rows)
+        if s.phase=="cracked" then
+            cm:remove_effect_bundle_from_region("ulu_chimes",s.key)
+            region_effect(r,"shard",0,{{"wh3_main_effect_winds_of_magic_pool_cap",province,13}})
+            return false
+        end
+        if s.count>=13 then return true end
         local value=math.floor(corruption(r,"skaven"))
         local steps=value+10*math.min(12,s.count)
         local phase=steps==0 and "bell" or "bell"..steps
         if phase~=s.phase and not transform(s,phase) then return false end
         rows[1]=meter("tolls",s.count)
         rows[2]=meter("taint",value)
-        rows[3]=meter("price",1300+50*steps)
+        rows[3]=meter("price",1300+13*steps)
         rows[4]=meter("receipts",13*value)
         rows[5]={"wh3_main_effect_winds_of_magic_pool_cap",province,13}
         return true
@@ -75,7 +81,19 @@ do
         return math.max(0,math.floor(f:trade_value()*0.1+0.5))
     end
     fourth.trade_share = trade_share
-    function fourth.sync(s,r)
+    -- Replacing the entire foreign slot drops the local income modifier
+    -- until WH3 next recalculates building income. Upgrading the revealed
+    -- slot refreshes both income and defenders immediately.
+    local function congregation(s,r,phase)
+        if not active(s) then return false end
+        local slot=r:foreign_slot_manager_for_faction(owner):slots():item_at(0)
+        local level="ulu_"..phase.."_1"
+        cm:foreign_slot_instantly_upgrade_building(slot,level)
+        if site_building(r)~=level then return false end
+        s.phase=phase
+        return true
+    end
+    function fourth.sync(s,r,created)
         local kind=s.kind
         if not gauges[kind] then return end
         local rows={}
@@ -83,9 +101,17 @@ do
             if not bell(s,r,rows) then return end
         elseif kind=="prophet" and s.phase~="order" then
             local po=r:public_order()
-            local phase=po<=-50 and "frenzy" or po<=-25 and "zeal" or "prophet"
-            if phase~=s.phase then transform(s,phase) end
-            if po<0 then rows[1]={"wh_main_effect_attribute_enable_unbreakable",garrison,1} end
+            -- The player commits before a spawn position is guaranteed. Preserve
+            -- that decision even if Control later changes or a save is loaded.
+            local called=s.must_spawn or s.deployed
+            local phase
+            if called then
+                phase=po<0 and "last_stand_unrest" or "last_stand"
+            else
+                phase=po<=-50 and "frenzy" or po<=-25 and "zeal" or po<0 and "penitents" or "prophet"
+            end
+            if created or phase~=s.phase then congregation(s,r,phase) end
+            if called or po<0 then rows[1]={"wh_main_effect_attribute_enable_unbreakable",garrison,1} end
         elseif kind=="nest" then
             rows[1]=meter("eggs",s.count)
         elseif kind=="tank" then
@@ -122,6 +148,7 @@ do
         elseif has then cm:remove_effect_bundle_from_force("ulu_proceeds",force:command_queue_index()) end
     end
     function fourth.remove(s)
+        if s.kind=="bell" then fourth.bell_remove(s) end
         if gauges[s.kind] then cm:remove_effect_bundle_from_region("ulu_"..gauges[s.kind],s.key) end
         if s.kind=="prophet" and state().hunts then state().hunts.prophet=nil end
         if s.kind=="maw" then
@@ -136,47 +163,6 @@ do
                 cm:remove_effect_bundle_from_force("ulu_roadblock",id)
             end
         end
-    end
-
-    function fourth.transfer_bell(s,r,host)
-        local ids={}
-        each(r:foreign_slot_managers(),function(manager)
-            local f=manager:faction()
-            if f:subculture()=="wh2_main_sc_skv_skaven" then ids[#ids+1]=f:command_queue_index() end
-        end)
-        local old=r:owning_faction()
-        if not close(s) then return false end
-        for _,id in ipairs(ids) do cm:remove_faction_foreign_slots_from_region(id,r:cqi()) end
-        cm:trigger_incident_with_targets(old:command_queue_index(),"ulu_thirteen",0,0,0,0,r:cqi(),0)
-        cm:transfer_region_to_faction(s.key,host:name())
-        return true
-    end
-
-    local function tolls(s,r)
-        if s.count==13 then fourth.deploy(s,r) return end
-        local function change(n)
-            cm:change_corruption_in_province_by(r:province_name(),"wh3_main_corruption_skaven",n,"events")
-            return corruption(r,"skaven")
-        end
-        local value=corruption(r,"skaven")
-        if value>0 then
-            cm:treasury_mod(s.owner,13*math.floor(value))
-            value=change(cm:random_number(3)==1 and -13 or 13)
-        end
-        if value<=0 then
-            if close(s) then incident(r,"silence") end
-            return
-        end
-        for i=1,3 do
-            if s.count==12 and value<100 then break end
-            if cm:model():random_percent(value) then
-                s.count=s.count+1
-                if s.count==13 then fourth.deploy(s,r) return end
-                value=change(math.min(5,100-value))
-                if s.count==10 then incident(r,"warning") end
-            end
-        end
-        fourth.sync(s,r)
     end
 
     local function feast(s,r)
@@ -246,7 +232,7 @@ do
         end
     end
     function fourth.tick(s,r)
-        if s.kind=="bell" then tolls(s,r)
+        if s.kind=="bell" then fourth.bell_tick(s,r)
         elseif s.kind=="prophet" then prophecy(s,r)
         elseif s.kind=="field" then muster(s,r)
         elseif s.kind=="maw" then feast(s,r)
@@ -391,13 +377,15 @@ do
     end
 
     local dedications={"sigmar","lady","ulric","ursun"}
-    fourth.choices={doom=true,hatch=true,horses=true,artillery=true,patron=true,pages=true}
+    fourth.choices={strokes=true,doom=true,hatch=true,horses=true,artillery=true,patron=true,pages=true}
     function fourth.choose(s,r,event,choice)
         if choice<0 or choice>(event=="patron" and 3 or 1) then return false end
         local first=choice==0
+        if event=="strokes" then return fourth.bell_choice(s,r,first) end
         if event=="doom" then
             if first then return close(s) end
             s.must_spawn=true
+            fourth.sync(s,r)
             fourth.deploy(s,r)
             return true
         elseif event=="patron" then
@@ -439,8 +427,8 @@ do
             local s,r=current(kind)
             if not s or s.key~=hunt.region or s.owner~=hunt.owner then return true end
             if not cqi then return close(s) end
-            if not transform(s,"order") then return false end
-            s.invader=nil
+            if not congregation(s,r,"order") then return false end
+            s.invader,s.deployed,s.must_spawn=nil,nil,nil
             fourth.sync(s,r)
             incident(r,"shrine")
         elseif cqi then
@@ -594,6 +582,7 @@ do
     end
     function fourth.listen(listen)
         listen("FactionBeginTurnPhaseNormal",true,invade)
+        listen("FactionBeginTurnPhaseNormal",true,fourth.bell_attack)
         core:add_listener("ulu_doom_aftermath","FactionTurnEnd",true,function(c)
             local job=doom_raid(c:faction():name())
             if job then resolve_invasion(job) end
@@ -613,7 +602,7 @@ do
         end,function()
             cm:callback(function()
                 local s,r=current("bell")
-                if not s or s.count==13 then return end
+                if not s or s.phase=="cracked" or s.count>=13 then return end
                 if corruption(r,"skaven")<=0 then
                     if close(s) then incident(r,"silence") end
                 else fourth.sync(s,r) end

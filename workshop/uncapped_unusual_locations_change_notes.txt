@@ -1,9 +1,11 @@
-r2.11 · The Wretched Wreck
+r2.12 · Nine locations revisited
 
-A Vampire Coast galleon can now turn up halfway up a mountain. It earns port income, produces Golden Idols and adds two Zombie Pirate Gunnery Mobs to the garrison. Every surviving Vampire Coast faction can see the province. Rival admirals can even establish a Pirate Cove there.
+The Prophet of Doom now takes 10% of local building income once Control reaches zero, down from 25%. Hover over the eye to see how many Flagellants will defend the town.
 
-The gallery now shows all 71 Unusual Locations and nine Regiments of Renown, including Loec’s Last Masque, The Caskguard and The Bellringers.
+The Thirteenth Bell gives you a decision at the tenth toll and costs less to demolish. A Squig Infestation gains a brood whenever your province gains a point of Population Surplus. You keep the point.
 
-Twelve locations have revised tooltips. The Temple of Manann covers deep water within its reach. A Blood Dragon’s Challenge gives you three turns to prepare. A Slayer’s Last Stand lets eligible owners recruit ordinary Slayers locally.
+The Unpaid Toll can turn up at 110 river crossings. The Halfling’s Kitchen looks for a building that provides Growth, excluding ports and main settlement buildings. The Abandoned Menagerie now pays 200 gold a turn.
 
-Keep a separate save before upgrading. Existing regiments stay in your armies. The campaign guide and changelog cover the changes to ongoing events and recruitment.
+The Pigeon Loft, Sleeping Guardians and Misplaced Plaque of the Old Ones also have clearer tooltips. All nine gallery pictures show the discovery and full building tooltip together.
+
+Keep a separate save before updating. The campaign guide covers existing locations.

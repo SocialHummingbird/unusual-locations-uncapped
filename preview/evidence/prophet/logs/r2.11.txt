@@ -1,0 +1,11 @@
+ST32 baseline 1 wh_main_emp_empire nil false control 0 corruption 0 income 400 gold 67000 units 16 flags 0 priest 0 unbreakable false queued nil nil army nil nil nil slot nil
+ST32 old-base 1 wh_main_emp_empire prophet ulu_prophet_1 control -1 corruption 0 income 400 gold 60000 units 20 flags 4 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+SAVED prophet-base
+ST32 old-ready 1 wh_main_emp_empire prophet ulu_prophet_1 control 100 corruption 0 income 400 gold 60000 units 20 flags 4 priest 0 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+SAVED prophet-ready
+ST32 old-queued 1 wh_main_emp_empire prophet ulu_prophet_1 control 100 corruption 0 income 400 gold 60000 units 20 flags 4 priest 0 unbreakable false queued doom nil army nil nil nil slot mc_ulu_prophet
+SAVED prophet-queued
+ST32 old-offer 1 wh_main_emp_empire prophet ulu_prophet_1 control 100 corruption 0 income 400 gold 60000 units 20 flags 4 priest 0 unbreakable false queued doom ulu_doom army nil nil nil slot mc_ulu_prophet
+ST32 old-invader 1 wh_main_emp_empire prophet ulu_prophet_1 control 100 corruption 0 income 300 gold 60000 units 20 flags 4 priest 0 unbreakable false queued nil nil army nil true wh_main_chs_chaos_qb1 slot mc_ulu_prophet
+RAID32 old-invader 1062 946 wh3_main_combi_region_altdorf wh_main_emp_empire 1 true 30 nil
+SAVED prophet-invader

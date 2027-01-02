@@ -1,0 +1,196 @@
+--- besieged ---
+ICON 717 1037 73 64
+PANEL 791 821 400 310
+TEXT dy_title 791 822 400 46 A Squig Infestation 0
+TEXT description_window 791 892 400 95 The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name. 0
+building_info_generic_entry0 791 987 400 32 [[col:yellow]]Broods ready 1/3[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry1 791 1019 400 53 [[col:green]][[col:yellow]]Each point of Population Surplus gained in this province produces 1 brood.[[/col]][[/col]]
+building_info_generic_entry2 791 1072 400 32 [[col:red]]Growth −20 (this province)[[/col]]
+ISSUES []
+CROP 580x387+832+955
+
+--- discovery ---
+ITEM dy_title 1511 290 400 218 NewState A Squig Infestation
+ITEM dy_subtitle 1511 340 380 22 NewState Altdorf
+ITEM dy_details_text 1521 362 360 109 NewState The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name.
+ITEM pic_frame 1510 50 382 216 NewState
+ITEM button_accept 1625 493 56 56 active
+CROP 488x620+1757+40
+
+--- empty ---
+ICON 717 1037 73 64
+PANEL 791 800 400 331
+TEXT dy_title 791 801 400 46 A Squig Infestation 0
+TEXT description_window 791 871 400 95 The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name. 0
+building_info_generic_entry0 791 966 400 32 [[col:yellow]]Broods ready 0/3[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry1 791 998 400 53 [[col:green]][[col:yellow]]Each point of Population Surplus gained in this province produces 1 brood.[[/col]][[/col]]
+building_info_generic_entry4 791 1051 400 53 [[col:green]][[col:yellow]]With at least 1 brood, an event is triggered when this settlement is besieged or assaulted.[[/col]][[/col]]
+ISSUES []
+CROP 580x412+832+930
+
+--- full ---
+ICON 717 1037 73 64
+PANEL 791 821 400 310
+TEXT dy_title 791 822 400 46 A Squig Infestation 0
+TEXT description_window 791 892 400 95 The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name. 0
+building_info_generic_entry0 791 987 400 32 [[col:yellow]]Broods ready 3/3 · Pens full[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry2 791 1019 400 32 [[col:red]]Growth −60 (this province)[[/col]]
+building_info_generic_entry4 791 1051 400 53 [[col:yellow]]An event is triggered when this settlement is besieged or assaulted.[[/col]]
+ISSUES []
+CROP 580x387+832+955
+
+--- grn-capped ---
+ICON 943 1037 73 64
+PANEL 1017 695 400 436
+TEXT dy_title 1017 696 400 46 A Squig Infestation 0
+TEXT description_window 1017 766 400 95 The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name. 0
+building_info_generic_entry0 1017 861 400 32 [[col:yellow]]Broods ready 2/3[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry1 1017 893 400 53 [[col:yellow]]At maximum Population Surplus, excess Growth produces 1 brood (0/1875).[[/col]]
+building_info_generic_entry2 1017 946 400 32 [[col:red]]Growth −40 (this province)[[/col]]
+building_info_generic_entry3 1017 978 400 73 [[col:green]]Select a Lord in this region to recruit a Squig Herd for 1 brood. Colossal Squig in service 1/1[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry4 1017 1051 400 53 [[col:yellow]]An event is triggered when this settlement is besieged or assaulted.[[/col]]
+ISSUES []
+CROP 580x535+1098+807
+
+--- grn-discovery ---
+ITEM dy_title 1511 290 400 218 NewState A Squig Infestation
+ITEM dy_subtitle 1511 340 380 22 NewState Eagle Eyries
+ITEM dy_details_text 1521 362 360 109 NewState The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name.
+ITEM pic_frame 1510 50 382 216 NewState
+ITEM button_accept 1625 493 56 56 active
+CROP 488x620+1757+40
+
+--- grn-empty ---
+ICON 943 1037 73 64
+PANEL 1017 727 400 404
+TEXT dy_title 1017 728 400 46 A Squig Infestation 0
+TEXT description_window 1017 798 400 95 The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name. 0
+building_info_generic_entry0 1017 893 400 32 [[col:yellow]]Broods ready 0/3[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry1 1017 925 400 53 [[col:green]][[col:yellow]]Each point of Population Surplus gained in this province produces 1 brood.[[/col]][[/col]]
+building_info_generic_entry3 1017 978 400 73 [[col:green]]Select a Lord in this region to recruit a Squig Herd for 1 brood or a Colossal Squig for 3 broods.[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry4 1017 1051 400 53 [[col:green]][[col:yellow]]With at least 1 brood, an event is triggered when this settlement is besieged or assaulted.[[/col]][[/col]]
+ISSUES []
+CROP 580x498+1098+844
+
+--- grn-full-detail1 ---
+ICON 943 1037 73 64
+PANEL 1017 748 400 383
+TEXT dy_title 1017 749 400 46 A Squig Infestation 0
+TEXT description_window 1017 819 400 95 The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name. 0
+tooltip_default 1271 825 420 104 NewState [[img:ui/campaign ui/effect_bundles/growth.png]][[/img]] The pens hold up to 3 broods. Each reduces
+CROP 905x475+1097+868
+
+--- grn-full-detail2 ---
+ICON 943 1037 73 64
+PANEL 1017 748 400 383
+TEXT dy_title 1017 749 400 46 A Squig Infestation 0
+TEXT description_window 1017 819 400 95 The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name. 0
+tooltip_default 1271 910 404 104 NewState [[img:ui/campaign ui/effect_bundles/army.png]][[/img]] Select a Lord in this region with room in the
+CROP 886x475+1097+868
+
+--- grn-full ---
+ICON 943 1037 73 64
+PANEL 1017 748 400 383
+TEXT dy_title 1017 749 400 46 A Squig Infestation 0
+TEXT description_window 1017 819 400 95 The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name. 0
+building_info_generic_entry0 1017 914 400 32 [[col:yellow]]Broods ready 3/3 · Pens full[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry2 1017 946 400 32 [[col:red]]Growth −60 (this province)[[/col]]
+building_info_generic_entry3 1017 978 400 73 [[col:green]]Select a Lord in this region to recruit a Squig Herd for 1 brood or a Colossal Squig for 3 broods.[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry4 1017 1051 400 53 [[col:yellow]]An event is triggered when this settlement is besieged or assaulted.[[/col]]
+ISSUES []
+CROP 580x473+1098+869
+
+--- grn-in-service-detail1 ---
+ICON 943 1037 73 64
+PANEL 1017 727 400 404
+TEXT dy_title 1017 728 400 46 A Squig Infestation 0
+TEXT description_window 1017 798 400 95 The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name. 0
+tooltip_default 1271 944 420 104 NewState [[img:ui/campaign ui/effect_bundles/growth.png]][[/img]] The pens hold up to 3 broods. Each reduces
+CROP 905x500+1097+843
+
+--- grn-in-service-detail2 ---
+ICON 943 1037 73 64
+PANEL 1017 727 400 404
+TEXT dy_title 1017 728 400 46 A Squig Infestation 0
+TEXT description_window 1017 798 400 95 The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name. 0
+tooltip_default 1271 910 404 104 NewState [[img:ui/campaign ui/effect_bundles/army.png]][[/img]] Select a Lord in this region with room in the
+CROP 886x500+1097+843
+
+--- grn-in-service ---
+ICON 943 1037 73 64
+PANEL 1017 727 400 404
+TEXT dy_title 1017 728 400 46 A Squig Infestation 0
+TEXT description_window 1017 798 400 95 The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name. 0
+building_info_generic_entry0 1017 893 400 32 [[col:yellow]]Broods ready 0/3[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry1 1017 925 400 53 [[col:green]][[col:yellow]]Each point of Population Surplus gained in this province produces 1 brood.[[/col]][[/col]]
+building_info_generic_entry3 1017 978 400 73 [[col:green]]Select a Lord in this region to recruit a Squig Herd for 1 brood. Colossal Squig in service 1/1[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry4 1017 1051 400 53 [[col:green]][[col:yellow]]With at least 1 brood, an event is triggered when this settlement is besieged or assaulted.[[/col]][[/col]]
+ISSUES []
+CROP 580x498+1098+844
+
+--- grn-partial ---
+ICON 943 1037 73 64
+PANEL 1017 695 400 436
+TEXT dy_title 1017 696 400 46 A Squig Infestation 0
+TEXT description_window 1017 766 400 95 The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name. 0
+building_info_generic_entry0 1017 861 400 32 [[col:yellow]]Broods ready 2/3[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry1 1017 893 400 53 [[col:green]][[col:yellow]]Each point of Population Surplus gained in this province produces 1 brood.[[/col]][[/col]]
+building_info_generic_entry2 1017 946 400 32 [[col:red]]Growth −40 (this province)[[/col]]
+building_info_generic_entry3 1017 978 400 73 [[col:green]]Select a Lord in this region to recruit a Squig Herd for 1 brood or a Colossal Squig for 3 broods.[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry4 1017 1051 400 53 [[col:yellow]]An event is triggered when this settlement is besieged or assaulted.[[/col]]
+ISSUES []
+CROP 580x535+1098+807
+
+--- hungry ---
+TT dy_title 187 995 340 30 Hungry Squigs
+TT description_window 187 1025 340 69 Region(s): Altdorf
+TT building_info_generic_entry0 187 1094 340 32 [[col:green]]Broods ready 2/3[[/col]]
+TT building_info_generic_entry1 187 1126 340 53 [[col:red]]Growth: -40
+CROP 436x253+202+1152
+
+--- mine-discovery ---
+ITEM dy_title 1511 290 400 218 NewState A Squig Infestation
+ITEM dy_subtitle 1511 340 380 22 NewState Black Iron Mine
+ITEM dy_details_text 1521 362 360 109 NewState The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name.
+ITEM pic_frame 1510 50 382 216 NewState
+ITEM button_accept 1625 493 56 56 active
+CROP 488x620+1757+40
+
+--- mine ---
+ICON 1130 1037 73 64
+PANEL 1204 768 400 363
+TEXT dy_title 1204 769 400 46 A Squig Infestation 0
+TEXT description_window 1204 839 400 95 The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name. 0
+building_info_generic_entry0 1204 934 400 32 [[col:yellow]]Broods ready 2/3[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry1 1204 966 400 53 [[col:green]][[col:yellow]]Each point of Population Surplus gained in this province produces 1 brood.[[/col]][[/col]]
+building_info_generic_entry2 1204 1019 400 32 [[col:red]]Growth −40 (this province)[[/col]]
+building_info_generic_entry4 1204 1051 400 53 [[col:yellow]]An event is triggered when this settlement is besieged or assaulted.[[/col]]
+ISSUES []
+CROP 580x450+1318+892
+
+--- partial-detail1 ---
+ICON 717 1037 73 64
+PANEL 791 768 400 363
+TEXT dy_title 791 769 400 46 A Squig Infestation 0
+TEXT description_window 791 839 400 95 The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name. 0
+tooltip_default 1045 846 420 104 NewState [[img:ui/campaign ui/effect_bundles/growth.png]][[/img]] The pens hold up to 3 broods. Each reduces
+CROP 905x452+831+891
+
+--- partial ---
+ICON 717 1037 73 64
+PANEL 791 768 400 363
+TEXT dy_title 791 769 400 46 A Squig Infestation 0
+TEXT description_window 791 839 400 95 The farmer has lost two cows, a sheepdog and most of his floor. Whatever is under the boards has learnt to answer to the dog’s name. 0
+building_info_generic_entry0 791 934 400 32 [[col:yellow]]Broods ready 2/3[[/col]][[img:icon_tooltip_available]][[/img]]
+building_info_generic_entry1 791 966 400 53 [[col:green]][[col:yellow]]Each point of Population Surplus gained in this province produces 1 brood.[[/col]][[/col]]
+building_info_generic_entry2 791 1019 400 32 [[col:red]]Growth −40 (this province)[[/col]]
+building_info_generic_entry4 791 1051 400 53 [[col:yellow]]An event is triggered when this settlement is besieged or assaulted.[[/col]]
+ISSUES []
+CROP 580x450+832+892
+
+--- release ---
+ITEM dy_title 1511 290 400 218 NewState A Hole in the Cattle Shed
+ITEM dy_subtitle 1511 340 380 22 NewState Altdorf
+ITEM pic_frame 1510 50 382 216 NewState
+ITEM button_accept 1625 577 56 56 active
+CROP 488x719+1757+40

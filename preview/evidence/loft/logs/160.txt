@@ -1,0 +1,22 @@
+Immortal Empires, 2560 × 1440, 160%
+Discovery
+dy_title 1319 290 400 218 The Pigeon Loft
+description_background 1329 363 360 193
+pic_frame 1318 50 382 216
+button_accept 1433 487 56 56
+
+CROP 530x680+1681+43
+Building
+ICON 621 929 73 64
+PANEL 695 639 400 384
+TEXT dy_title 695 640 400 47 The Pigeon Loft 0
+TEXT dy_secondary_title 695 679 400 31 Imperial Pigeon Post 0
+TEXT description_window 695 710 400 90 The birds can carry a blackpowder charge across a battlefield. The engineer has yet to convince them that the return journey is unnecessary. 0
+FX effects_list 695 800 400 196
+building_info_generic_entry0 695 800 400 49 [[col:green]][[col:green]]Grants 3 uses of the army ability ‘Pigeon Bomb’ when defending this settlement.[[/col]][[/col]]
+building_info_generic_entry1 695 849 400 49 [[col:green]][[col:green]]Heroes recruited in this province gain a permanent trait.[[/col]][[/col]]
+building_info_generic_entry2 695 898 400 49 [[col:green]][[col:yellow]]20% chance of an event at the start of your turn if this settlement is under siege.[[/col]][[/col]]
+building_info_generic_entry3 695 947 400 49 [[col:green]][[col:red]]This location is removed if the settlement is sacked.[[/col]][[/col]]
+UNITS wh_main_emp_cha_wizard_fire_0,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_halberdiers,wh_main_emp_inf_swordsmen,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_greatswords,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_inf_handgunners,wh_main_emp_cav_reiksguard,wh_main_emp_cav_empire_knights,wh_main_emp_art_mortar
+ISSUES []
+CROP 636x520+789+812

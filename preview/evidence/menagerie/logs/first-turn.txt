@@ -1,0 +1,16 @@
+TOWN24 9 wh3_main_combi_region_altdorf wh_main_emp_empire capital true port true wealth 980 condition false slot-free true
+TOWN24 9 wh3_main_combi_region_middenheim wh_main_emp_empire capital true port false wealth 7750 condition true slot-free true
+TOWN24 9 wh3_main_combi_region_grunburg wh_main_emp_empire capital false port false wealth 1000 condition false slot-free true
+TOWN24 9 wh3_main_combi_region_norden wh_main_emp_empire capital false port true wealth 1142 condition true slot-free true
+TOWN24 9 wh3_main_combi_region_dietershafen wh_main_emp_nordland capital false port true wealth 140 condition false slot-free true
+PLACEMENT24 9 same-settlements rolls 0 candidate nil
+MENAGERIE gates-9 turn 9 gold 88820 net 7971 gdp 980 growth 110 control 45 status 0 site nil started nil last nil paid nil defenders 0 0 0 hunt nil tamer 0
+TOWN24 10 wh3_main_combi_region_altdorf wh_main_emp_empire capital true port true wealth 980 condition false slot-free true
+TOWN24 10 wh3_main_combi_region_middenheim wh_main_emp_empire capital true port false wealth 7750 condition true slot-free true
+TOWN24 10 wh3_main_combi_region_grunburg wh_main_emp_empire capital false port false wealth 1000 condition false slot-free true
+TOWN24 10 wh3_main_combi_region_norden wh_main_emp_empire capital false port true wealth 1142 condition true slot-free true
+TOWN24 10 wh3_main_combi_region_dietershafen wh_main_emp_nordland capital false port true wealth 160 condition false slot-free true
+SEARCH24 same-settlements 10 chance 5 actual false forced true
+CANDIDATES24 same-settlements 2
+PLACEMENT24 10 same-settlements rolls 1 candidate wh3_main_combi_region_norden
+MENAGERIE gates-10 turn 10 gold 97791 net 7971 gdp 980 growth 120 control 51 status 0 site nil started nil last nil paid nil defenders 0 0 0 hunt nil tamer 0

@@ -1,0 +1,37 @@
+r2.11. A Colossal Squig in service.
+TROOPS before 1 61000 wh3_main_combi_region_eagle_eyries 144 9 3  source -
+PENS old-recruited 1 eagle_eyries wh_main_grn_greenskins slotFree false stock 0 due 3 siege false false surplus 3 growth 0 rate 30 last nil over nil gold 61000 ulu_tunnels[ulu_progress_broods=0,wh_main_effect_province_growth_building=-0]
+TROOPS recruited 1 61000 wh3_main_combi_region_eagle_eyries 144 10 0 wh3_dlc26_grn_mon_colossal_squig@8075 source 8075
+
+Preview. TROOPS gives the turn, treasury, region, Lord ID, unit count, brood count, Squigs and saved unit ID.
+A replacement shed had a new allowance. A second grant from that shed was rejected.
+TROOPS loaded 1 61000 wh3_main_combi_region_eagle_eyries 144 10 0 wh3_dlc26_grn_mon_colossal_squig@8075 source 8075
+PENS migrated-hired 1 eagle_eyries wh_main_grn_greenskins slotFree false stock 0 due nil siege false false surplus 3 growth 0 rate 30 last 3 over nil gold 61000 ulu_tunnels[ulu_progress_broods=0]
+TROOPS gained-two 1 61000 wh3_main_combi_region_eagle_eyries 144 10 2 wh3_dlc26_grn_mon_colossal_squig@8075 source 8075
+PENS grn-above 1 eagle_eyries wh_main_grn_greenskins slotFree false stock 2 due nil siege false false surplus 5 growth 0 rate 0 last 5 over nil gold 61000 ulu_tunnels[ulu_progress_broods=2,wh_main_effect_province_growth_building=-40]
+TROOPS herd-before 1 61000 wh3_main_combi_region_eagle_eyries 144 10 2 wh3_dlc26_grn_mon_colossal_squig@8075 source 8075
+TROOPS herd-after 1 61000 wh3_main_combi_region_eagle_eyries 144 11 1 wh3_dlc26_grn_mon_colossal_squig@8075,wh_dlc06_grn_inf_squig_herd_0@8076 source 8075
+PENS herd-after 1 eagle_eyries wh_main_grn_greenskins slotFree false stock 1 due nil siege false false surplus 5 growth 0 rate 0 last 5 over nil gold 61000 ulu_tunnels[ulu_progress_broods=1,wh_main_effect_province_growth_building=-20]
+TROOPS hired 1 61000 wh3_main_combi_region_eagle_eyries 144 11 1 wh3_dlc26_grn_mon_colossal_squig@8075,wh_dlc06_grn_inf_squig_herd_0@8076 source 8075
+TROOPS now 1 61000 wh3_main_combi_region_eagle_eyries 144 11 3 wh3_dlc26_grn_mon_colossal_squig@8075,wh_dlc06_grn_inf_squig_herd_0@8076 source -
+TROOPS ui 1 61000 wh3_main_combi_region_eagle_eyries 144 11 3 wh3_dlc26_grn_mon_colossal_squig@8075,wh_dlc06_grn_inf_squig_herd_0@8076 source -
+ulu_enlist_1 823 92 338 36 active Squig Herd  ·  1 brood
+ulu_enlist_2 823 132 338 36 active Colossal Squig  ·  3 broods
+TROOPS button 1 61000 wh3_main_combi_region_eagle_eyries 144 12 0 wh3_dlc26_grn_mon_colossal_squig@8075,wh3_dlc26_grn_mon_colossal_squig@8077,wh_dlc06_grn_inf_squig_herd_0@8076 source 8077
+PENS button 1 eagle_eyries wh_main_grn_greenskins slotFree false stock 0 due nil siege false false surplus 3 growth 0 rate 30 last 3 over nil gold 61000 ulu_tunnels[ulu_progress_broods=0]
+TROOPS rebuilt 1 61000 wh3_main_combi_region_eagle_eyries 144 12 3 wh3_dlc26_grn_mon_colossal_squig@8075,wh3_dlc26_grn_mon_colossal_squig@8077,wh_dlc06_grn_inf_squig_herd_0@8076 source 8077
+TROOPS reject-second-before 1 61000 wh3_main_combi_region_eagle_eyries 144 12 3 wh3_dlc26_grn_mon_colossal_squig@8075,wh3_dlc26_grn_mon_colossal_squig@8077,wh_dlc06_grn_inf_squig_herd_0@8076 source 8077
+TROOPS reject-second-after 1 61000 wh3_main_combi_region_eagle_eyries 144 12 3 wh3_dlc26_grn_mon_colossal_squig@8075,wh3_dlc26_grn_mon_colossal_squig@8077,wh_dlc06_grn_inf_squig_herd_0@8076 source 8077
+TROOPS cleared 1 61000 wh3_main_combi_region_eagle_eyries 144 10 3 wh_dlc06_grn_inf_squig_herd_0@8076 source 8077
+TROOPS outside 1 61000 wh3_main_combi_region_eagle_eyries 144 11 3 wh3_dlc26_grn_mon_colossal_squig@8078,wh_dlc06_grn_inf_squig_herd_0@8076 source 8077
+TROOPS full 1 61000 wh3_main_combi_region_eagle_eyries 144 20 3 wh3_dlc26_grn_mon_colossal_squig@8078,wh_dlc06_grn_inf_squig_herd_0@8076 source 8077
+ulu_enlist_1 823 92 338 36 inactive Squig Herd  ·  1 brood
+ulu_enlist_2 823 132 338 36 inactive Colossal Squig  ·  3 broods
+TROOPS full-army-before 1 61000 wh3_main_combi_region_eagle_eyries 144 20 3 wh3_dlc26_grn_mon_colossal_squig@8078,wh_dlc06_grn_inf_squig_herd_0@8076 source 8077
+TROOPS full-army-after 1 61000 wh3_main_combi_region_eagle_eyries 144 20 3 wh3_dlc26_grn_mon_colossal_squig@8078,wh_dlc06_grn_inf_squig_herd_0@8076 source 8077
+TROOPS full-herd-before 1 61000 wh3_main_combi_region_eagle_eyries 144 20 3 wh3_dlc26_grn_mon_colossal_squig@8078,wh_dlc06_grn_inf_squig_herd_0@8076 source 8077
+TROOPS full-herd-after 1 61000 wh3_main_combi_region_eagle_eyries 144 20 3 wh3_dlc26_grn_mon_colossal_squig@8078,wh_dlc06_grn_inf_squig_herd_0@8076 source 8077
+TROOPS space 1 61000 wh3_main_combi_region_eagle_eyries 144 19 3 wh3_dlc26_grn_mon_colossal_squig@8078,wh_dlc06_grn_inf_squig_herd_0@8076 source 8077
+TROOPS replacement-before 1 61000 wh3_main_combi_region_eagle_eyries 144 19 3 wh3_dlc26_grn_mon_colossal_squig@8078,wh_dlc06_grn_inf_squig_herd_0@8076 source 8077
+TROOPS replacement-after 1 61000 wh3_main_combi_region_eagle_eyries 144 20 0 wh3_dlc26_grn_mon_colossal_squig@8078,wh3_dlc26_grn_mon_colossal_squig@8088,wh_dlc06_grn_inf_squig_herd_0@8076 source 8088
+PENS replacement-after 1 eagle_eyries wh_main_grn_greenskins slotFree false stock 0 due nil siege false false surplus 3 growth 0 rate 30 last 3 over nil gold 61000 ulu_tunnels[ulu_progress_broods=0]

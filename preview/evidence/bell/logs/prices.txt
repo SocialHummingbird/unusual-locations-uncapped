@@ -1,0 +1,24 @@
+BELL gallery 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell45 tolls 0 corruption 45 gold 82597 pending nil nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=1885 ulu_progress_receipts=585 ulu_progress_taint=45 ulu_progress_tolls=0 wh3_main_effect_winds_of_magic_pool_cap=13
+dy_cost 1048 985 70 29 1885 standard
+button_remove 1119 971 55 55  active
+BELL price45-before 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell45 tolls 0 corruption 45 gold 82597 pending nil nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=1885 ulu_progress_receipts=585 ulu_progress_taint=45 ulu_progress_tolls=0 wh3_main_effect_winds_of_magic_pool_cap=13
+BELL price45-removed 10 wh3_main_combi_region_altdorf wh_main_emp_empire nil tolls nil corruption 45 gold 80712 pending nil nil raid nil nil nil nil walls true 0 siege false free true battle nil nil marker nil
+BELL seven 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell140 tolls 7 corruption 70 gold 80712 pending nil nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=3120 ulu_progress_receipts=910 ulu_progress_taint=70 ulu_progress_tolls=7 wh3_main_effect_winds_of_magic_pool_cap=13
+dy_cost 1048 985 70 29 3120 standard
+button_remove 1119 971 55 55  active
+BELL price70-before 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell140 tolls 7 corruption 70 gold 80712 pending nil nil raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=3120 ulu_progress_receipts=910 ulu_progress_taint=70 ulu_progress_tolls=7 wh3_main_effect_winds_of_magic_pool_cap=13
+BELL price70-removed 10 wh3_main_combi_region_altdorf wh_main_emp_empire nil tolls nil corruption 70 gold 77592 pending nil nil raid nil nil nil nil walls true 0 siege false free true battle nil nil marker nil
+BELL twelve 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell219 tolls 12 corruption 99 gold 77592 pending nil true raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=4147 ulu_progress_receipts=1287 ulu_progress_taint=99 ulu_progress_tolls=12 wh3_main_effect_winds_of_magic_pool_cap=13
+dy_cost 1048 985 70 29 4147 standard
+button_remove 1119 971 55 55  active
+BELL price99-before 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell219 tolls 12 corruption 99 gold 77592 pending nil true raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=4147 ulu_progress_receipts=1287 ulu_progress_taint=99 ulu_progress_tolls=12 wh3_main_effect_winds_of_magic_pool_cap=13
+BELL price99-removed 10 wh3_main_combi_region_altdorf wh_main_emp_empire nil tolls nil corruption 99 gold 73445 pending nil nil raid nil nil nil nil walls true 0 siege false free true battle nil nil marker nil
+BELL counter 10 wh3_main_combi_region_altdorf wh_main_emp_empire bell219 tolls 12 corruption 99 gold 74563 pending nil true raid nil nil nil nil walls true 0 siege false free false battle nil nil marker mc_ulu_bell
+ulu_chimes ulu_progress_price=4147 ulu_progress_receipts=1287 ulu_progress_taint=99 ulu_progress_tolls=12 wh3_main_effect_winds_of_magic_pool_cap=13
+BELL negative 10 wh3_main_combi_region_altdorf wh_main_emp_empire nil tolls nil corruption 0 gold 74732 pending nil nil raid nil nil nil nil walls true 0 siege false free true battle nil nil marker nil

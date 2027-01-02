@@ -19,6 +19,12 @@ def index():
     catalogue = (ROOT / "LOCATIONS.md").read_text()
     guide = (ROOT / "preview/README.md").read_text()
     tips = re.findall(r"^\| (\d+) \| \*\*\[(.+?)\]\((preview/evidence/[^)]+\.png)\)", catalogue, re.M)
+    # The catalogue can link a newer playtest next to the public tooltip.
+    # Only an explicit link for this release can supply the archived panel.
+    published = dict(re.findall(
+        rf"^\| (\d+) \| [^|]+? · \[{re.escape(release['release'])}\]\((preview/evidence/[^)]+\.png)\)",
+        catalogue, re.M,
+    ))
     groups = []
     for path in slides[1:]:
         assert (HERE / path).is_file(), path
@@ -45,6 +51,9 @@ def index():
         assert f"]({target})" in guide, target
         if f"| [{name}](" in guide:
             assert f"| [{name}]({target})" in guide, name
+        if number in published:
+            assert (ROOT / tooltip).is_file(), tooltip
+            tooltip = published[number]
         # The right-hand panel is the complete in-game tooltip, inset by six pixels.
         pair, *extras = images
         with Image.open(HERE / pair) as frame, Image.open(ROOT / tooltip) as tip:

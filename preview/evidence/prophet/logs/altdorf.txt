@@ -1,0 +1,21 @@
+ST32 legacy-base 1 wh_main_emp_empire penitents ulu_penitents_1 control -1 corruption 0 income 300 gold 60000 units 20 flags 4 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 check-0 1 wh_main_emp_empire frenzy ulu_frenzy_1 control -50 corruption 0 income 300 gold 60000 units 20 flags 8 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+PANEL32 control-50 dy_wealth 55 804 28 24 300
+ST32 check-1 1 wh_main_emp_empire zeal ulu_zeal_1 control -49 corruption 0 income 300 gold 60000 units 20 flags 6 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 check-2 1 wh_main_emp_empire zeal ulu_zeal_1 control -25 corruption 0 income 300 gold 60000 units 20 flags 6 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+PANEL32 control-25 dy_wealth 55 804 28 24 300
+ST32 check-3 1 wh_main_emp_empire penitents ulu_penitents_1 control -24 corruption 0 income 300 gold 60000 units 20 flags 4 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 check-4 1 wh_main_emp_empire penitents ulu_penitents_1 control -1 corruption 0 income 300 gold 60000 units 20 flags 4 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+PANEL32 control-1 dy_wealth 55 804 28 24 300
+ST32 check-5 1 wh_main_emp_empire prophet ulu_prophet_1 control 0 corruption 0 income 360 gold 60000 units 20 flags 4 priest 0 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+PANEL32 control0 dy_wealth 55 804 28 24 360
+ST32 check-6 1 wh_main_emp_empire prophet ulu_prophet_1 control 1 corruption 0 income 360 gold 60000 units 20 flags 4 priest 0 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 check-7 1 wh_main_emp_empire prophet ulu_prophet_1 control 100 corruption 0 income 360 gold 60000 units 20 flags 4 priest 0 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 check-8 1 wh_main_emp_empire prophet ulu_prophet_1 control 0 corruption 0 income 360 gold 60000 units 20 flags 4 priest 0 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 check-9 1 wh_main_emp_empire penitents ulu_penitents_1 control -1 corruption 0 income 300 gold 60000 units 20 flags 4 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 check-10 1 wh_main_emp_empire penitents ulu_penitents_1 control -24 corruption 0 income 300 gold 60000 units 20 flags 4 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 check-11 1 wh_main_emp_empire zeal ulu_zeal_1 control -25 corruption 0 income 300 gold 60000 units 20 flags 6 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 check-12 1 wh_main_emp_empire zeal ulu_zeal_1 control -49 corruption 0 income 300 gold 60000 units 20 flags 6 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 check-13 1 wh_main_emp_empire frenzy ulu_frenzy_1 control -50 corruption 0 income 300 gold 60000 units 20 flags 8 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 check-14 1 wh_main_emp_empire zeal ulu_zeal_1 control -25 corruption 0 income 300 gold 60000 units 20 flags 6 priest 0 unbreakable 1 queued nil nil army nil nil nil slot mc_ulu_prophet
+ST32 check-15 1 wh_main_emp_empire prophet ulu_prophet_1 control 0 corruption 0 income 360 gold 60000 units 20 flags 4 priest 0 unbreakable false queued nil nil army nil nil nil slot mc_ulu_prophet

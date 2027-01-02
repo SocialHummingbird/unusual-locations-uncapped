@@ -1,0 +1,111 @@
+region	settlement	area	x	y	crossing
+wh3_main_combi_region_bamboo_crossing	Bamboo Crossing	Original			retained
+wh3_main_combi_region_bridge_of_heaven	Bridge of Heaven	Original			retained
+wh3_main_combi_region_altdorf	Altdorf	Original			retained
+wh3_main_combi_region_grunburg	Grunburg	Original			retained
+wh3_main_combi_region_kemperbad	Kemperbad	Original			retained
+wh3_main_combi_region_wurtbad	Wurtbad	Original			retained
+wh3_main_combi_region_ubersreik	Ubersreik	Original			retained
+wh3_main_combi_region_talabheim	Talabheim	Original			retained
+wh3_main_combi_region_bechafen	Bechafen	Original			retained
+wh3_main_combi_region_nuln	Nuln	Original			retained
+wh3_main_combi_region_marienburg	Marienburg	Original			retained
+wh3_main_combi_region_krugenheim	Krugenheim	Original			retained
+wh3_main_combi_region_kappelburg	Kappelburg	Original			retained
+wh3_main_combi_region_praag	Praag	Original			retained
+wh3_main_combi_region_kislev	Kislev	Original			retained
+wh3_main_combi_region_barag_dawazbag	Barag Dawazbag	Estalia, the Border Princes and the Badlands	711	503	Timber bridge
+wh3_main_combi_region_barak_varr	Barak Varr	Estalia, the Border Princes and the Badlands	674	509	Stone bridge
+wh3_main_combi_region_crooked_fang_fort	Crooked Fang Fort	Estalia, the Border Princes and the Badlands	717	431	Timber bridge
+wh3_main_combi_region_deff_gorge	Deff Gorge	Estalia, the Border Princes and the Badlands	714	359	Timber bridge
+wh3_main_combi_region_galbaraz	Galbaraz	Estalia, the Border Princes and the Badlands	605	394	Timber bridge
+wh3_main_combi_region_gronti_mingol	Gronti Mingol	Estalia, the Border Princes and the Badlands	598	417	Timber bridge
+wh3_main_combi_region_iron_rock	Iron Rock	Estalia, the Border Princes and the Badlands	723	494	Timber bridge
+wh3_main_combi_region_karak_angazhar	Karak Angazhar	Estalia, the Border Princes and the Badlands	626	525	Stone bridge
+wh3_main_combi_region_magritta	Magritta	Estalia, the Border Princes and the Badlands	411	433	Stone bridge
+wh3_main_combi_region_matorca	Matorca	Estalia, the Border Princes and the Badlands	624	519	Stone bridge
+wh3_main_combi_region_varenka_hills	Varenka Hills	Estalia, the Border Princes and the Badlands	707	530	Stone bridge
+wh3_main_combi_region_verdanos	Verdanos	Estalia, the Border Princes and the Badlands	576	465	Stone bridge
+wh3_main_combi_region_zvorak	Zvorak	Estalia, the Border Princes and the Badlands	585	493	Stone bridge
+wh3_main_combi_region_brionne	Brionne	Bretonnia	415	552	Stone bridge
+wh3_main_combi_region_castle_carcassonne	Castle Carcassonne	Bretonnia	438	523	Stone bridge
+wh3_main_combi_region_couronne	Couronne	Bretonnia	425	674	Stone bridge
+wh3_main_combi_region_gisoreux	Gisoreux	Bretonnia	434	624	Stone bridge
+wh3_main_combi_region_montfort	Montfort	Bretonnia	466	600	Stone bridge
+wh3_main_combi_region_mousillon	Mousillon	Bretonnia	386	608	Stone bridge
+wh3_main_combi_region_quenelles	Quenelles	Bretonnia	430	561	Stone bridge
+wh3_main_combi_region_baleful_hills	Baleful Hills	Cathay	1217	485	Wooden bridge
+wh3_main_combi_region_li_temple	Li Temple	Cathay	1305	440	Wooden bridge
+wh3_main_combi_region_nonchang	Nongchang	Cathay	1268	503	Wooden bridge
+wh3_main_combi_region_qiang	Qiang	Cathay	1109	499	Wooden bridge
+wh3_main_combi_region_shang_wu	Shang-Wu	Cathay	1183	474	Wooden bridge
+wh3_main_combi_region_shiyamas_rest	Shiyama's Rest	Cathay	1278	453	Wooden bridge
+wh3_main_combi_region_shrine_of_the_alchemist	Shrine of the Alchemist	Cathay	1161	590	Wooden bridge
+wh3_main_combi_region_tai_tzu	Tai Tzu	Cathay	1181	549	Wooden bridge
+wh3_main_combi_region_tower_of_ashung	Tower of Ashung	Cathay	1360	369	Wooden bridge
+wh3_main_combi_region_bilious_cliffs	Bilious Cliffs	Northern Chaos Wastes	598	933	Stone bridge
+wh3_main_combi_region_black_rock	Black Rock	Northern Chaos Wastes	600	942	Stone bridge
+wh3_main_combi_region_monolith_of_bubonicus	Monolith of Bubonicus	Northern Chaos Wastes	824	850	Stone bridge
+wh3_main_combi_region_port_of_secrets	Port of Secrets	Northern Chaos Wastes	732	899	Stone bridge
+wh3_main_combi_region_the_forest_of_decay	The Forest of Decay	Northern Chaos Wastes	671	940	Stone bridge
+wh3_main_combi_region_the_howling_citadel	The Howling Citadel	Northern Chaos Wastes	804	904	Stone bridge
+wh3_main_combi_region_the_tower_of_flies	The Tower of Flies	Northern Chaos Wastes	673	913	Stone bridge
+wh3_main_combi_region_the_twisted_towers	The Twisted Towers	Northern Chaos Wastes	486	932	Stone bridge
+wh3_main_combi_region_flayed_rock	Flayed Rock	Dark Lands	1009	455	Wooden bridge
+wh3_main_combi_region_pigbarter	Pigbarter	Dark Lands	975	451	Wooden bridge
+wh3_main_combi_region_averheim	Averheim	Empire and Kislev	614	604	Stone bridge
+wh3_main_combi_region_castle_von_rauken	Castle von Rauken	Empire and Kislev	640	764	Stone bridge
+wh3_main_combi_region_essen	Essen	Empire and Kislev	713	679	Stone bridge
+wh3_main_combi_region_flensburg	Flensburg	Empire and Kislev	555	621	Stone bridge
+wh3_main_combi_region_nagenhof	Nagenhof	Empire and Kislev	725	690	Stone bridge
+wh3_main_combi_region_niedling	Niedling	Empire and Kislev	649	649	Stone bridge
+wh3_main_combi_region_pfeildorf	Pfeildorf	Empire and Kislev	601	581	Stone bridge
+wh3_main_combi_region_salzenmund	Salzenmund	Empire and Kislev	544	761	Stone bridge
+wh3_main_combi_region_waldenhof	Waldenhof	Empire and Kislev	709	654	Stone bridge
+wh3_main_combi_region_wolfenburg	Wolfenburg	Empire and Kislev	620	721	Stone bridge
+wh3_main_combi_region_zavastra	Zavastra	Empire and Kislev	688	759	Stone bridge
+wh3_main_combi_region_chamber_of_visions	Chamber of Visions	Lustria	67	295	Timber bridge
+wh3_main_combi_region_chupayotl	Chupayotl	Lustria	235	177	Timber bridge
+wh3_main_combi_region_hualotal	Hualotal	Lustria	70	309	Timber bridge
+wh3_main_combi_region_quittax	Qu'ittax	Lustria	151	296	Timber bridge
+wh3_main_combi_region_the_copper_landing	The Copper Landing	Lustria	125	183	Timber bridge
+wh3_main_combi_region_the_golden_colossus	The Golden Colossus	Lustria	98	206	Timber bridge
+wh3_main_combi_region_tlanxla	Tlanxla	Lustria	146	346	Timber bridge
+wh3_main_combi_region_fortress_of_the_damned	Fortress of the Damned	Naggaroth	360	887	Stone bridge
+wh3_main_combi_region_har_ganeth	Har Ganeth	Naggaroth	224	842	Stone bridge
+wh3_main_combi_region_naggarond	Naggarond	Naggaroth	110	809	Stone bridge
+wh3_main_combi_region_shard_bastion	Shard Bastion	Naggaroth	350	895	Stone bridge
+wh3_main_combi_region_temple_of_khaine	Temple of Khaine	Naggaroth	82	797	Stone bridge
+wh3_main_combi_region_the_monoliths	The Monoliths	Naggaroth	207	751	Stone bridge
+wh3_main_combi_region_the_twisted_glade	The Twisted Glade	Naggaroth	184	718	Stone bridge
+wh3_main_combi_region_tyrant_peak	Tyrant Peak	Naggaroth	20	567	Stone bridge
+wh3_main_combi_region_vauls_anvil_naggaroth	Vaul's Anvil	Naggaroth	122	680	Stone bridge
+wh3_main_combi_region_karak_vlag	Karak Vlag	Norsca and the north	842	750	Stone bridge
+wh3_main_combi_region_longship_graveyard	Longship Graveyard	Norsca and the north	557	795	Stone bridge
+wh3_main_combi_region_the_tower_of_khrakk	The Tower of Khrakk	Norsca and the north	636	815	Stone bridge
+wh3_main_combi_region_altar_of_facades	Altar of Facades	Southern Chaos Wastes	815	38	Stone bridge
+wh3_main_combi_region_fateweavers_crevasse	Fateweaver's Crevasse	Southern Chaos Wastes	495	35	Stone bridge
+wh3_main_combi_region_okkams_forever_maze	Okkam's Forever Maze	Southern Chaos Wastes	727	34	Stone bridge
+wh3_main_combi_region_the_lost_palace	The Lost Palace	Southern Chaos Wastes	582	21	Stone bridge
+wh3_main_combi_region_the_sinhall_monolith	The Sinhall Monolith	Southern Chaos Wastes	381	51	Stone bridge
+wh3_main_combi_region_the_skull_carvers_abode	The Skull-Carver's Abode	Southern Chaos Wastes	658	18	Stone bridge
+wh3_main_combi_region_cuexotl	Cuexotl	Southlands	623	162	Timber bridge
+wh3_main_combi_region_doom_glade	Doom Glade	Southlands	792	260	Timber bridge
+wh3_main_combi_region_khemri	Khemri	Southlands	615	283	Timber bridge
+wh3_main_combi_region_lashiek	Lashiek	Southlands	453	307	Timber bridge
+wh3_main_combi_region_lybaras	Lybaras	Southlands	802	303	Timber bridge
+wh3_main_combi_region_rasetra	Rasetra	Southlands	779	262	Timber bridge
+wh3_main_combi_region_soteks_trail	Sotek's Trail	Southlands	719	169	Timber bridge
+wh3_main_combi_region_statues_of_the_gods	Statues of the Gods	Southlands	568	161	Timber bridge
+wh3_main_combi_region_sun_tree_glades	Sun-Tree Glades	Southlands	636	176	Timber bridge
+wh3_main_combi_region_temple_avenue_of_gold	Temple Avenue of Gold	Southlands	707	117	Timber bridge
+wh3_main_combi_region_the_cursed_jungle	The Cursed Jungle	Southlands	763	225	Timber bridge
+wh3_main_combi_region_tlaqua	Tlaqua	Southlands	534	191	Timber bridge
+wh3_main_combi_region_yuatek	Yuatek	Southlands	604	95	Timber bridge
+wh3_main_combi_region_elessaeli	Elessaeli	Ulthuan	315	542	Stone bridge
+wh3_main_combi_region_evershale	Evershale	Ulthuan	250	603	Stone bridge
+wh3_main_combi_region_tor_achare	Tor Achare	Ulthuan	278	629	Stone bridge
+wh3_main_combi_region_tor_anlec	Tor Anlec	Ulthuan	236	641	Stone bridge
+wh3_main_combi_region_tor_dranil	Tor Dranil	Ulthuan	221	630	Stone bridge
+wh3_main_combi_region_tor_finu	Tor Finu	Ulthuan	290	588	Stone bridge
+wh3_main_combi_region_whitefire_tor	Whitefire Tor	Ulthuan	225	594	Stone bridge

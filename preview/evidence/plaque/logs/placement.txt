@@ -1,0 +1,82 @@
+The running game supplied the settlement, group, slot, owner and agreement data. The harness set test turns, candidate lists and the outcome of the percentage roll. Each roll asserted an argument of 8.
+MAP28 gives the location condition before the human turn and free slot checks. SLOT28 true means no foreign slot manager. TRADE28 shows the partner, whether it is dead and whether there is an agreement. ROLL28 gives the first turn, chance and complete-on-removal flag.
+
+CASE before-transfer
+MAP28 itza Lustria capital inland wh2_main_lzd_itza LZD no
+MAP28 chupayotl Lustria minor port wh2_main_lzd_southern_sentinels LZD no
+MAP28 hexoatl Lustria capital inland wh2_main_lzd_hexoatl LZD no
+MAP28 swamp_town Lustria minor port wh2_main_emp_new_world_colonies - eligible
+MAP28 pahuax Lustria capital inland wh2_main_grn_blue_vipers - eligible
+MAP28 khemri Southlands capital inland wh2_dlc09_tmb_khemri - eligible
+MAP28 lashiek Southlands minor port wh2_main_brt_knights_of_the_flame - eligible
+MAP28 marienburg outside capital port wh_main_emp_marienburg - no
+CASE without-trade
+TRADE28 wh2_main_lzd_hexoatl false false
+MAP28 altdorf outside capital port wh_main_emp_empire - no
+SEARCH 10 altdorf rolls 0 selected nil
+MAP28 helmgart outside capital inland wh_main_emp_empire - no
+SEARCH 10 helmgart rolls 0 selected nil
+MAP28 marienburg outside capital port wh_main_emp_empire - no
+SEARCH 10 marienburg rolls 0 selected nil
+MAP28 grunburg outside minor inland wh_main_emp_empire - no
+SEARCH 10 grunburg rolls 0 selected nil
+MAP28 swamp_town Lustria minor port wh_main_emp_empire - eligible
+SEARCH 10 swamp_town rolls 1 selected wh3_main_combi_region_swamp_town
+MAP28 pahuax Lustria capital inland wh_main_emp_empire - eligible
+SEARCH 10 pahuax rolls 1 selected wh3_main_combi_region_pahuax
+MAP28 khemri Southlands capital inland wh_main_emp_empire - eligible
+SEARCH 10 khemri rolls 1 selected wh3_main_combi_region_khemri
+MAP28 lashiek Southlands minor port wh_main_emp_empire - eligible
+SEARCH 10 lashiek rolls 1 selected wh3_main_combi_region_lashiek
+CASE timing-and-roll
+SEARCH 9 swamp_town,pahuax,khemri,lashiek rolls 0 selected nil
+SEARCH 10 swamp_town,pahuax,khemri,lashiek rolls 1 selected nil
+SEARCH 10 swamp_town,pahuax,khemri,lashiek rolls 1 selected wh3_main_combi_region_pahuax
+SEARCH 10 khemri rolls 0 selected nil
+SEARCH 10 khemri,lashiek rolls 1 selected wh3_main_combi_region_lashiek
+CASE occupied
+SEARCH 10 pahuax rolls 0 selected nil
+SEARCH 10 pahuax,khemri rolls 1 selected wh3_main_combi_region_khemri
+CASE free
+SEARCH 10 pahuax rolls 1 selected wh3_main_combi_region_pahuax
+CASE start-trade
+TRADE28 wh2_main_lzd_hexoatl false false
+CASE with-trade
+TRADE28 wh2_main_lzd_hexoatl false true
+MAP28 altdorf outside capital port wh_main_emp_empire - eligible
+SEARCH 10 altdorf rolls 1 selected wh3_main_combi_region_altdorf
+MAP28 helmgart outside capital inland wh_main_emp_empire - eligible
+SEARCH 10 helmgart rolls 0 selected nil
+MAP28 marienburg outside capital port wh_main_emp_empire - eligible
+SEARCH 10 marienburg rolls 1 selected wh3_main_combi_region_marienburg
+MAP28 grunburg outside minor inland wh_main_emp_empire - no
+SEARCH 10 grunburg rolls 0 selected nil
+SEARCH 10 altdorf,helmgart,marienburg,grunburg rolls 1 selected wh3_main_combi_region_marienburg
+SEARCH 10 altdorf,helmgart,marienburg,grunburg rolls 1 selected nil
+CASE chosen
+TRADE28 wh2_main_lzd_hexoatl false true
+CASE ended
+TRADE28 wh2_main_lzd_hexoatl false false
+MAP28 altdorf outside capital port wh_main_emp_empire - no
+SITE28 after-trade 11 altdorf plaque 1 tech 1 points 57 lzd -10 emp 0 guard 0 priest 0 gold 84499 pending - - waiting false deployed false ulu_plaque_1 mc_ulu_plaque ulu_letters[ulu_progress_learned=1,wh2_main_faction_political_diplomacy_mod_technology_lizardmen=-10]
+SEARCH 10 marienburg rolls 0 selected nil
+SEARCH 10 swamp_town rolls 1 selected wh3_main_combi_region_swamp_town
+CASE independent-slots
+ROLL28 10 8 true
+SLOT28 helmgart false mc_peg_street_pawnshop
+MAP28 helmgart outside capital inland wh_main_emp_empire - eligible
+SEARCH 10 helmgart rolls 0 selected nil
+SLOT28 montfort true nil
+MAP28 montfort outside minor inland wh_main_emp_empire - no
+SEARCH 10 montfort rolls 0 selected nil
+SLOT28 grunburg true nil
+MAP28 grunburg outside minor inland wh_main_emp_empire - no
+SEARCH 10 grunburg rolls 0 selected nil
+SLOT28 marienburg true nil
+MAP28 marienburg outside capital port wh_main_emp_empire - eligible
+SEARCH 10 marienburg rolls 1 selected wh3_main_combi_region_marienburg
+CASE additional-capital
+TRADE28 wh2_main_lzd_hexoatl false true
+MAP28 middenheim outside capital inland wh_main_emp_empire - eligible
+SEARCH 10 middenheim rolls 1 selected wh3_main_combi_region_middenheim
+SEARCH 10 altdorf,marienburg,middenheim rolls 1 selected wh3_main_combi_region_altdorf

@@ -6,7 +6,12 @@ do
         skaven="Skaven", vampiric="Vampiric", chaos="Chaos Undivided", khorne="Khorne",
         nurgle="Nurgle", slaanesh="Slaanesh", tzeentch="Tzeentch"
     }
-    local function value(key, s, r)
+    local cooking
+    local function collected(n)
+        local total = tostring(n):gsub("^(%d)(%d%d%d)$", "%1,%2")
+        return "Gold collected " .. total .. "/2,000"
+    end
+    local function value(key, s, r, vacancies)
         local n, phase = s.count, s.phase
         local deciding = s.pending or s.request
         if key == "end_times" then
@@ -93,7 +98,10 @@ do
         elseif key:sub(1,9) == "decision_" then
             if key == "decision_ribs" and s.decided then return false end
             if deciding then return "A decision awaits you" end
-            if key == "decision_renderers" and (s.deployed or s.must_spawn) then
+            if key == "decision_plaque" then
+                if n >= 3 then return false end
+                return "An event is triggered after your faction researches 3 technologies (" .. n .. "/3)."
+            elseif key == "decision_renderers" and (s.deployed or s.must_spawn) then
                 return "Defeat the Troll army to trigger a dilemma."
             elseif key == "decision_runaway" then
                 return n.."% chance each turn of a dilemma. Each defensive battle here adds 1 percentage point, up to 100%."
@@ -154,45 +162,67 @@ do
         elseif key == "slayer_rank" then
             if r:owning_faction():subculture() ~= third.dwf then return false end
         elseif key == "risk" then
-            local odds = third.escape_risk(r)
-            if odds == 0 then return "No escape risk at 0 Control or above", "green" end
-            return "Current escape risk " .. odds .. "% per turn", "red"
+            return third.escape_risk(r) .. "% chance of an event at the start of your turn."
+        elseif key == "dinner" then
+            if vacancies and vacancies <= 0 then
+                return "Cooking has stopped while both places are filled."
+            end
+            return cooking
         elseif key == "joints" then
-            local paused = phase == "regulars" and third.vacancies(s) <= 0
-            return "Joints roasted " .. n .. "/3" .. (paused and "   Cooking paused at capacity" or "")
-        elseif key == "dinner" and phase == "regulars" then
-            if third.vacancies(s) <= 0 then return "Make room for another unit of Maneaters to resume cooking" end
-            return "Start a turn here with a wounded army to roast one joint. Every third joint brings another unit of Maneaters for hire."
+            if vacancies and vacancies <= 0 then return false end
+            return "An event is triggered after 3 joints have been roasted (" .. n .. "/3)."
         elseif key == "stock" then
-            return "Maneaters waiting " .. (s.stock or 0) .. "/2. Select a Lord here to hire them."
-        elseif key == "paid" then return "Gold collected " .. n .. "/2,000"
-        elseif key == "learned" then return "Technologies completed " .. n .. "/3"
+            -- Stock is nil until The Late Sitting, then stays numeric even
+            -- after the last hire. This also distinguishes the r2.11 saves.
+            if s.stock == nil and not s.hired then return false end
+            local waiting, total = s.stock or 0, 2 - vacancies
+            local line = "Maneaters (Ogre Pistols) " .. total .. "/2\nWaiting " .. waiting .. " · In service " .. (total - waiting)
+            if waiting > 0 then
+                line = line .. "\nSelect a Lord in this region with room in the army to hire them for free. Normal upkeep applies."
+            end
+            return line, "green"
+        elseif key == "paid" then return collected(n)
+        elseif key == "deduction" or key == "refund" then
+            if deciding or n >= 2000 then return false end
         elseif key == "relations" then
-            return "Relations with Lizardmen " .. (n == 0 and 0 or -10 * n) .. " (−10 per technology)", n == 0 and "white" or "red"
+            if n > 0 then
+                local cost = "Diplomatic relations −" .. (10 * n) .. " with Lizardmen"
+                return n < 3 and cost .. " (a further −10 per technology researched)" or cost
+            end
         elseif key == "silent" then
-            if not r:settlement():is_walled_settlement() then return "Restore the walls to bring back the guardians", "red" end
-            return "The sleepers can defend the walls but cannot sally out"
-        elseif key == "statues" then
-            if r:owning_faction():subculture() == third.tmb and r:settlement():is_walled_settlement() then
-                return "Unit capacity +2 each for Ushabti and Ushabti (Great Bows)", "green"
-            end
-            return false
+            if not r:settlement():is_walled_settlement() then return "Restore the settlement walls to regain the guardians.", "red" end
+        elseif key == "awaken" then
+            if s.awake or not r:settlement():is_walled_settlement() then return false end
+        elseif key == "statues" or key == "statues_bows" then
+            if r:owning_faction():subculture() ~= third.tmb or not r:settlement():is_walled_settlement() then return false end
         elseif key == "broods" then
-            if n >= 3 then return "Broods ready 3/3   No room to hatch" end
-            return "Broods ready " .. n .. "/3   One hatches every two turns"
-        elseif key == "appetite" then return "Growth " .. (n == 0 and 0 or -20 * n) .. " (−20 per brood)", n == 0 and "white" or "red"
-        elseif key == "release" then
-            if s.siege then return "No more releases during this siege", "white" end
-            return "Once per siege, all broods attack for 8% damage each"
-        elseif key == "squig_hire" then
-            if r:owning_faction():subculture() == third.grn then
-                return "Select a Lord here to trade one brood for a Squig Herd or three for a Colossal Squig", "green"
+            return "Broods ready " .. n .. "/3" .. (n == 3 and " · Pens full" or "")
+        elseif key == "hatching" then
+            if n == 3 then return false end
+            local cost = third.brood_cost(r:development_points())
+            if cost then
+                return "At maximum Population Surplus, excess Growth produces 1 brood (" ..
+                    (s.excess or 0) .. "/" .. cost .. ")."
             end
-            return false
-        elseif key == "tolls" then return "Tolls " .. n .. "/13   Skaven corruption " .. math.floor(corruption(r, "skaven"))
-        elseif key == "receipts" then return "+" .. 13 * math.floor(corruption(r, "skaven")) .. " gold per turn"
+        elseif key == "appetite" then
+            if n == 0 then return false end
+            return "Growth −" .. (20 * n) .. " (this province)", "red"
+        elseif key == "release" then
+            if s.siege or r:garrison_residence():is_under_siege() then return false end
+            if n > 0 then return "An event is triggered when this settlement is besieged or assaulted." end
+        elseif key == "squig_hire" then
+            if r:owning_faction():subculture() ~= third.grn then return false end
+            local herd = "Select a Lord in this region to recruit a Squig Herd for 1 brood"
+            if third.colossal_in_service(s) then return herd .. ".\nColossal Squig in service 1/1", "green" end
+            return herd .. " or a Colossal Squig for 3 broods.", "green"
+        elseif key == "tolls" then return "Tolls heard " .. n .. "/13"
+        elseif key == "tenth" and (n >= 10 or deciding) then return false
+        elseif key == "ring" and n >= 12 then return false
+        elseif key == "receipts" then
+            local gold = tostring(13 * math.floor(corruption(r, "skaven"))):gsub("^(%d)(%d%d%d)$", "%1,%2")
+            return "Income +" .. gold .. " gold per turn"
         elseif key == "prophecy" then
-            if s.deployed or s.must_spawn then return "Defeat the invading army to save the settlement!", "red" end
+            if s.deployed or s.must_spawn then return "Destroy the invading army and hold this settlement.", "red" end
             if deciding then return "The prophet awaits your decision" end
         elseif key == "eggs" then return "Eggs hatched " .. n .. "/3"
         elseif key == "hatchlings" then
@@ -268,8 +298,6 @@ do
         elseif key == "winds" then return corruption(r, "tzeentch") >= 50
         elseif key == "lit" then return r:public_order() >= 50
         elseif key == "rampage" or key == "breach" or key == "tunnel" then return corruption(r, "skaven") >= 100
-        elseif key == "low" then return third.escape_risk(r) == 10
-        elseif key == "riot" then return third.escape_risk(r) == 25
         elseif key == "faith" then return r:public_order() < 0
         elseif key == "prophecy" then
             if s.deployed or s.must_spawn then return true end
@@ -304,7 +332,7 @@ do
         end
     end
 
-    local function refresh(list, s, r)
+    local function refresh(list, s, r, vacancies)
         for i = 0, list:ChildCount() - 1 do
             local row = UIComponent(list:Find(i))
             if row:Visible() then
@@ -312,13 +340,13 @@ do
                 if id:match("^building_info_contextual_effect_entry") then
                     local children = find_uicomponent(row, "effect_list")
                     if children then
-                        if s.kind == "prophet" and (s.deployed or s.must_spawn) then
+                        if s.kind == "prophet" and (s.pending or s.request or s.deployed or s.must_spawn) then
                             local heading = find_uicomponent(row, "tx_effect_requirement")
-                            if heading and heading:GetStateText():match("all corruption") then
+                            if heading and heading:GetStateText():match("100 Control") then
                                 heading:SetVisible(false)
                             end
                         end
-                        refresh(children, s, r)
+                        refresh(children, s, r, vacancies)
                     end
                 else
                     local text = row:GetStateText()
@@ -337,11 +365,16 @@ do
                         end
                     end
                     if key then
-                        local display, colour = value(key, s, r)
+                        local display, colour = value(key, s, r, vacancies)
                         if display == false then
                             row:SetVisible(false)
                         elseif display then
                             local detail = text:match("%[%[img:icon_tooltip_available%]%]%[%[/img%]%]") or ""
+                            if key == "tolls" and detail ~= "" then
+                                local level = math.floor(corruption(r, "skaven"))
+                                local odds = common.get_localised_string("effects_additional_tooltip_details_localised_description_" .. tooltip_keys[key])
+                                row:SetTooltipText("Skaven corruption " .. level .. "/100\n" .. odds, true)
+                            end
                             if key == "decision_workshop" and (s.pending or s.request) and detail ~= "" then
                                 row:SetTooltipText("", true)
                                 detail = ""
@@ -356,6 +389,22 @@ do
         end
     end
 
+    -- The regional popup prints %n without grouping and colours it green.
+    -- Only repaint the Bridge account row, leaving other regional effects alone.
+    local function account_popup(root, s)
+        local popup = root:Find("TechTooltipPopup")
+        if not popup then return end
+        popup = UIComponent(popup)
+        if not popup:Visible() then return end
+        local row = find_uicomponent(popup, "effects_list", "building_info_generic_entry0")
+        if not row or not row:Visible() then return end
+        local text = row:GetStateText()
+        if text:match("Gold collected [%d,]+/2,000") then
+            local display = "[[col:yellow]]" .. collected(s.count) .. "[[/col]]"
+            if text ~= display then row:SetStateText(display) end
+        end
+    end
+
     local function render()
         local data = cm:get_saved_value(save_key)
         if not data or not tooltip_keys or not core:is_ui_created() then return end
@@ -367,6 +416,7 @@ do
             local town = UIComponent(list:Find(i))
             local s = data.sites[town:Id():match("^CcoCampaignSettlement(.+)$")]
             if s and town:Visible() then
+                if s.phase == "arrears" then account_popup(root, s) end
                 local slots_ui = find_uicomponent(town, "settlement_view", "discovered_views",
                     "settlement_hostile_slots", "wh3_minor_cults", "slots")
                 if slots_ui and slots_ui:Visible() then
@@ -379,7 +429,8 @@ do
                                 local r = active(s)
                                 if effects and r then
                                     if s.phase == "caps" or s.phase == "growers" then group_winds(effects) end
-                                    refresh(effects, s, r)
+                                    -- The three Kitchen rows share one count of the owner's fielded units.
+                                    refresh(effects, s, r, s.phase == "regulars" and third.vacancies(s))
                                 end
                             end
                         end
@@ -397,6 +448,7 @@ do
                 if text and text ~= "" then
                     keys[(text:gsub("%%%%", "%%"))] = key
                     colours[key] = text:match("col:(%w+)") or "yellow"
+                    if key == "dinner" then cooking = text:match("^%[%[col:%a+%]%](.*)%[%[/col%]%]$") end
                 end
             end
             real_timer.register_repeating(timer, 150)
