@@ -581,7 +581,7 @@
   "download_sha256": "33d304003fa724eb9278c192058efce65041c2fdc674e9dd7f73ff2b5c08d9ba",
   "download_thumbnail_sha256": "cc64df1fc5e23a7738ebf3dac8d031d914e13ad060a2d41d42d8aeffe9e9006d",
   "download_verified_utc": "2027-01-02T06:57:03.4810652+00:00",
-  "verification_scope": "Steamworks and the public Steam API confirmed the public item, launcher tags, content manifest and collection membership. The subscribed pack and launcher thumbnail match the release. The cover, description and 75 slides are unchanged. Steamworks returned all 84 slides in order, including the new discoveries and tooltips on slides 33–41. All 85 originals match, all 255 display files at the previous Workshop sizes loaded, and the Red Crown illustration matches. Steam Community rate-limited the signed-out page check.",
+  "verification_scope": "Steamworks and the public Steam API confirmed the public item, launcher tags, content manifest and collection membership. The subscribed pack and launcher thumbnail match the release. The cover, description and 75 slides are unchanged. Steamworks returned all 84 slides in order, including the new discoveries and tooltips on slides 33–41. All 85 originals match, all 255 display files at the previous Workshop sizes loaded, and the Red Crown illustration matches. Steam Community rate-limited the signed-out page check. The public GitHub release pack and launcher match the subscribed files. Both offline archives, the nine revised slides and their separate tooltips were downloaded and verified.",
   "steam_published_utc": "2026-12-27T09:24:20.569887+00:00",
   "public_page_verified": false,
   "public_details_api_verified": true,
@@ -629,5 +629,6 @@
     ],
     "additional_buildings": 3,
     "verification_source": "Steamworks gallery order and direct downloads from the public Steam image servers"
-  }
+  },
+  "github_verified_utc": "2027-01-02T06:59:51.384353+00:00"
 }
